@@ -1,0 +1,83 @@
+// Builds the written Issue 001 · Japan in every design from copy.json, checks it, and renders proof sheets.
+//   node issues/001-japan/build.mjs            (run from world-post-designer/)
+// Needs the pre-installed Playwright Chromium; the copy is mapped onto each page's blocks by type and order.
+import { createRequire } from 'module';
+import { spawn } from 'node:child_process';
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+const here = path.dirname(fileURLToPath(import.meta.url));
+const root = path.resolve(here, '..', '..');
+const { chromium } = createRequire(import.meta.url)(process.env.PLAYWRIGHT_DIR || '/opt/node-tools/node_modules/playwright');
+const PORT = process.env.PORT || 8799;
+const PROOFS = process.env.PROOFS || path.join(here, 'proofs');
+const designsWanted = (process.env.DESIGNS || 'society,expedition,fieldnotes,headline').split(',');
+const copy = JSON.parse(fs.readFileSync(path.join(here, 'copy.json'), 'utf8'));
+
+const srv = spawn('node', [path.join(root, 'scripts', 'serve.mjs'), String(PORT)], { stdio: 'ignore' });
+await new Promise((r) => setTimeout(r, 800));
+const browser = await chromium.launch();
+const page = await browser.newPage({ viewport: { width: 1400, height: 900 } });
+const errors = [];
+page.on('pageerror', (e) => errors.push('uncaught: ' + e.message)); page.on('console', (m) => { if (m.type() === 'error') errors.push(m.text()); });
+await page.goto(`http://127.0.0.1:${PORT}/index.html`);
+await page.waitForFunction(() => window.WP && WP.editor && WP.editor.state.issue);
+await page.evaluate(() => document.fonts.ready);
+
+const result = await page.evaluate(async ([copy, designsWanted]) => {
+  const out = {};
+  const host = document.createElement('div'); host.style.cssText = 'position:fixed;left:-30000px;top:0;visibility:hidden;'; document.body.appendChild(host);
+  const FIELDS = { headline: ['text'], deck: ['text'], kicker: ['text'], byline: ['text'], body: ['text'], dateline: ['place', 'date'],
+    pullquote: ['text', 'attribution'], stat: ['number', 'unit', 'label'], image: ['caption', 'placeholder', 'credit'], wordsearch: ['title', 'intro', 'words', 'size'], box: ['text'], sectionhead: ['text', 'sub'] };
+  const apply = (blocks, spec) => {
+    const seen = {};
+    for (const b of blocks) {
+      const list = spec[b.type]; if (!list) continue;
+      const n = seen[b.type] = (seen[b.type] || 0); seen[b.type]++;
+      const entry = list[n]; if (entry === undefined || entry === null) continue;
+      const vals = typeof entry === 'string' ? { [FIELDS[b.type][0]]: entry } : entry;
+      for (const [k, v] of Object.entries(vals)) if (v !== undefined) b[k] = v;
+    }
+  };
+  for (const design of designsWanted) {
+    const issue = WP.buildDefaultIssue('broadsheet', design, copy.edition || 'japan');
+    Object.assign(issue, copy.issue || {});
+    const front = WP.designOf(issue).front || 'classic';
+    copy.pages.forEach((spec, pi) => {
+      if (!issue.pages[pi]) return;
+      const s = pi === 0 ? (spec.front ? spec.front[front] || spec.front.classic : spec) : (spec.map && design === 'headline' && spec.map.wallmap ? spec.map.wallmap : spec);
+      apply(issue.pages[pi].blocks, s);
+    });
+    const over = [];
+    issue.pages.forEach((p, pi) => {
+      const sheet = WP.renderSheet(issue, pi, { mode: 'print' }); host.appendChild(sheet);
+      WP.findOverflows(sheet).forEach((id) => { const b = p.blocks.find((x) => x.id === id); over.push({ page: pi + 1, type: b.type, text: String(b.text || b.caption || b.place || b.label || '').slice(0, 60), words: String(b.text || '').split(/\s+/).length }); });
+      sheet.remove();
+    });
+    const pf = WP.preflight(issue);
+    out[design] = { issue, overflows: over, errors: pf.filter((i) => i.level === 'error').map((i) => `p${(i.page ?? -1) + 1} ${i.msg}`), warnings: pf.filter((i) => i.level === 'warn' && !/No picture|empty/i.test(i.msg)).map((i) => `p${(i.page ?? -1) + 1} ${i.msg}`) };
+  }
+  host.remove();
+  return out;
+}, [copy, designsWanted]);
+
+fs.mkdirSync(PROOFS, { recursive: true });
+let problems = 0;
+for (const [design, r] of Object.entries(result)) {
+  fs.writeFileSync(path.join(here, `issue-001-japan-${design}.json`), JSON.stringify(r.issue, null, 1));
+  console.log(`${design}: overflows ${r.overflows.length}, preflight errors ${r.errors.length}, warnings ${r.warnings.length}`);
+  r.overflows.forEach((o) => console.log(`   OVERFLOW p${o.page} ${o.type} (${o.words} words) "${o.text}"`));
+  r.errors.forEach((e) => console.log('   ERROR ' + e));
+  r.warnings.slice(0, 12).forEach((e) => console.log('   warn ' + e));
+  problems += r.overflows.length + r.errors.length;
+}
+// proof sheets: every page of the first design asked for, fronts of the others
+const dpi = Number(process.env.DPI || 60);
+const wanted = Object.keys(result).flatMap((d, i) => (i === 0 ? result[d].issue.pages.map((_, pi) => [d, pi]) : [[d, 0]]));
+for (const [design, pi] of wanted) {
+  const b64 = await page.evaluate(async ([design, pi, dpi, issue]) => { const blob = await WP.pagePNG(issue, pi, dpi); const buf = new Uint8Array(await blob.arrayBuffer()); let s = ''; for (let i = 0; i < buf.length; i++) s += String.fromCharCode(buf[i]); return btoa(s); }, [design, pi, dpi, result[design].issue]);
+  fs.writeFileSync(path.join(PROOFS, `${design}-p${String(pi + 1).padStart(2, '0')}.png`), Buffer.from(b64, 'base64'));
+}
+console.log('console errors:', JSON.stringify(errors));
+console.log(problems ? `PROBLEMS: ${problems}` : 'CLEAN');
+await browser.close(); srv.kill();

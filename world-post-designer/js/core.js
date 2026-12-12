@@ -56,6 +56,14 @@ window.WP = window.WP || {};
   ];
   WP.EDITIONS.forEach((e) => { e.destination = e.name.toUpperCase(); e.date = (e.month + ' ' + e.year).toUpperCase(); e.label = `${e.no.slice(-2)} · ${e.name} · ${e.month} ${e.year}`; });
 
+  /** Written issues that ship with the designer, one file per design, under issues/. */
+  WP.LIBRARY = [
+    { key: '001-japan', title: 'Issue 001 · Japan', edition: 'japan',
+      note: 'The written edition: every story researched, written and laid out on 16 pages. Pictures are briefs for the illustrator.',
+      files: { society: 'issues/001-japan/issue-001-japan-society.json', expedition: 'issues/001-japan/issue-001-japan-expedition.json',
+        fieldnotes: 'issues/001-japan/issue-001-japan-fieldnotes.json', headline: 'issues/001-japan/issue-001-japan-headline.json' } }
+  ];
+
   WP.ACCENT_PRESETS = WP.EDITIONS.map((e) => ({ name: `${e.color} (${e.name})`, hex: e.accent }))
     .concat([{ name: 'Ink black', hex: '#111111' }, { name: 'Oxford blue', hex: '#1B2A4A' }]);
 

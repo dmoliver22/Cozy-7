@@ -191,3 +191,9 @@ table.keys td { padding: 4px 10px 4px 0; vertical-align: top; }
 .modal .design-card .design-name { font-size: 14px; }
 .modal .design-card .design-line { font-size: 12px; margin-top: 4px; }
 .modal .design-card .design-name, .modal .design-card .design-line { grid-column: 2; }
+
+/* written issues in the New dialog */
+.library { margin-top: 14px; border-top: 1px solid var(--line, #333); padding-top: 10px; }
+.library h3 { margin: 0 0 6px; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; opacity: .8; }
+.lib-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 8px 10px; border: 1px solid var(--line, #333); border-radius: 8px; }
+.lib-row p { margin: 2px 0 0; font-size: 12px; }

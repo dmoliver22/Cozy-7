@@ -668,12 +668,31 @@ window.WP = window.WP || {};
     const drawCards = () => cardsHost.replaceChildren(designCards(pick.design, pick.format, (k) => { pick.design = k; drawCards(); }, 150));
     drawCards();
     const go = () => resetIssue(pick.design, pick.format, pick.edition);
+    const library = (WP.LIBRARY || []).length ? h('div', { class: 'library' },
+      h('h3', null, 'Or open a written issue'),
+      ...WP.LIBRARY.map((e) => h('div', { class: 'lib-row' },
+        h('div', null, h('b', null, e.title), h('p', { class: 'muted' }, e.note)),
+        h('button', { class: 'btn sm', onclick: () => { openLibraryIssue(e, pick.design, pick.format); closeModal(); } }, 'Open in the chosen design')))) : null;
     modal('Start a new issue', h('div', null,
       h('p', { class: 'muted' }, 'Choose the edition, the design and the page size. This replaces the current issue in the editor; save your project file first if you want to keep it.'),
       h('label', { class: 'field' }, h('span', null, 'Edition'), esel),
       cardsHost,
-      h('label', { class: 'field' }, h('span', null, 'Page format'), fsel)),
+      h('label', { class: 'field' }, h('span', null, 'Page format'), fsel),
+      library),
       [{ label: 'Cancel' }, { label: 'Save current file, then new', onclick: () => { WP.storage.download(S.issue).then(go).catch((e) => toast(e.message || 'Could not save the file')); } }, { label: 'New issue', cls: 'primary', onclick: go }], { wide: true });
+  }
+  /** Load one of the written issues that ship with the designer, in the design (and page size) the user picked. */
+  async function openLibraryIssue(entry, design, format) {
+    const file = entry.files[design] || Object.values(entry.files)[0];
+    try {
+      const res = await fetch(file, { cache: 'no-cache' });
+      if (!res.ok) throw new Error(`Could not load ${entry.title} (${res.status})`);
+      let data = WP.migrate(await res.json());
+      if (!data.pages || !Array.isArray(data.pages)) throw new Error('That issue file is not valid.');
+      if (format && data.format !== format) data = WP.rescaleIssue(data, format);
+      applyIssue(data); autosave();
+      toast(`${entry.title} opened in the ${WP.designOf(data).name} design. Picture frames hold the briefs for the illustrator.`, 6000);
+    } catch (e) { toast(e.message || 'Could not open that issue'); }
   }
   function resetIssue(design, format, edition) {
     applyIssue(WP.buildDefaultIssue(format || (S.issue ? S.issue.format : 'broadsheet'), design || (S.issue ? S.issue.design : WP.DEFAULT_DESIGN), edition));
