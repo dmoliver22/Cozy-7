@@ -25,12 +25,39 @@ and essential picture content inside it.
    resize. Blocks snap to the margins, the column grid and other blocks (hold Alt to override).
 3. **Double-click a picture frame** (or drag a file onto it) to place a photo. The panel on the
    right shows the resolution it will print at. Aim for 300 DPI; the tool warns below 220.
-4. Click an empty part of the page for **issue settings**: title, tagline, issue number,
-   destination, date, price, accent colour, format, margin and column grid.
+4. Click an empty part of the page for **issue settings**: pick the **edition** (the issue
+   number, destination, date and accent colour fill in together), or set the title, tagline,
+   number, destination, date, price, colour, format, margin and column grid yourself.
 5. Use **Preflight** to check the issue against the printer's requirements, then **Export PDF**.
 
 The editor autosaves in your browser. Use **Save** to download a `.json` project file you can
 back up, send to someone else, or open again with **Open**.
+
+## The twelve editions
+
+The first year is planned as one country a month. Each edition has its own accent colour, and the
+templates use its places for sample datelines and its figure on the map page. Choose an edition
+when you start an issue or under **Issue settings → Edition**; any other destination can be typed
+by hand and given any colour.
+
+| No. | Month | Edition | Accent colour |
+|---|---|---|---|
+| 01 | January 2027 | Japan | Vermilion `#B5121B` |
+| 02 | February | Egypt | Nile blue `#0E5C8C` |
+| 03 | March | Ireland | Bottle green `#0F6A3A` |
+| 04 | April | Mexico | Marigold `#C98A12` |
+| 05 | May | Iceland | Lava `#C2410C` |
+| 06 | June | Italy | Terracotta `#A3442A` |
+| 07 | July | Peru | Cochineal `#9C1F4B` |
+| 08 | August | India | Indigo `#2F3A86` |
+| 09 | September | Kenya | Turkana `#0E7C7B` |
+| 10 | October | China | Plum `#6B2D5C` |
+| 11 | November | Australia | Eucalypt `#4F7A5B` |
+| 12 | December | Ethiopia | Coffee `#5A3A22` |
+
+The colours are chosen to stay apart from one another on newsprint and to avoid flag clichés.
+Edit `WP.EDITIONS` in `js/core.js` to change a month,
+a colour, the sample places or the map figure.
 
 ## The four designs
 

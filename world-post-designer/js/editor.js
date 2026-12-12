@@ -516,8 +516,15 @@ window.WP = window.WP || {};
     const d = WP.designOf(I);
     dom.props.append(grp('Design', designCards(d.key, I.format, switchDesign), h('p', { class: 'hint' }, d.desc)));
 
-    dom.props.append(grp('Issue', text('title', 'Newspaper title'), text('tagline', 'Tagline'), text('issueNo', 'Issue number'), text('destination', 'Destination'), text('date', 'Issue date'), text('price', 'Price'),
-      h('p', { class: 'hint' }, 'Use {title}, {tagline}, {issue}, {destination}, {date}, {price}, {page} and {pages} inside any text and they fill in automatically.')));
+    const edSel = editionSelect(WP.editionOf(I), true);
+    edSel.addEventListener('change', () => {
+      const e = WP.EDITIONS.find((x) => x.key === edSel.value); if (!e) return;
+      WP.applyEdition(I, e); commit(); renderAll();
+      toast(`Edition ${e.no} · ${e.name}: number, destination, date and colour set. Templates you apply from now on use ${e.name}'s places.`, 5000);
+    });
+    dom.props.append(grp('Issue', h('label', { class: 'field' }, h('span', null, 'Edition'), edSel),
+      text('title', 'Newspaper title'), text('tagline', 'Tagline'), text('issueNo', 'Issue number'), text('destination', 'Destination'), text('date', 'Issue date'), text('price', 'Price'),
+      h('p', { class: 'hint' }, 'Use {title}, {tagline}, {issue}, {issue2}, {destination}, {date}, {price}, {page} and {pages} inside any text and they fill in automatically.')));
 
     // Accent colour
     const acc = h('input', { type: 'color', value: I.accent }); acc.addEventListener('input', () => { I.accent = acc.value; commitSoon(); renderCanvas(); scheduleThumbs(); });
@@ -645,24 +652,36 @@ window.WP = window.WP || {};
     modal('Export print-ready PDF', body, buttons, { wide: true });
   }
 
+  /** A drop-down of the planned editions; with `own`, a first entry for a destination typed by hand. */
+  function editionSelect(current, own) {
+    const opts = (own ? [h('option', { value: '' }, 'Your own destination (type it below)')] : []).concat(WP.EDITIONS.map((e) => h('option', { value: e.key }, e.label)));
+    const sel = h('select', { 'aria-label': 'Edition' }, opts); sel.value = current ? current.key : (own ? '' : WP.EDITIONS[0].key);
+    return sel;
+  }
   function newIssueDialog() {
-    const pick = { design: S.issue ? S.issue.design : WP.DEFAULT_DESIGN, format: S.issue ? S.issue.format : 'broadsheet' };
+    const cur = WP.editionOf(S.issue);
+    const pick = { design: S.issue ? S.issue.design : WP.DEFAULT_DESIGN, format: S.issue ? S.issue.format : 'broadsheet', edition: cur ? cur.key : WP.EDITIONS[0].key };
+    const esel = editionSelect(cur, false); esel.addEventListener('change', () => { pick.edition = esel.value; });
     const fsel = h('select', null, Object.values(WP.FORMATS).map((x) => h('option', { value: x.key }, `${x.name} — ${x.w} × ${x.h} mm`)));
     fsel.value = pick.format; fsel.addEventListener('change', () => { pick.format = fsel.value; });
     const cardsHost = h('div', null);
     const drawCards = () => cardsHost.replaceChildren(designCards(pick.design, pick.format, (k) => { pick.design = k; drawCards(); }, 150));
     drawCards();
-    const go = () => resetIssue(pick.design, pick.format);
+    const go = () => resetIssue(pick.design, pick.format, pick.edition);
     modal('Start a new issue', h('div', null,
-      h('p', { class: 'muted' }, 'Choose the design and the page size. This replaces the current issue in the editor; save your project file first if you want to keep it.'),
+      h('p', { class: 'muted' }, 'Choose the edition, the design and the page size. This replaces the current issue in the editor; save your project file first if you want to keep it.'),
+      h('label', { class: 'field' }, h('span', null, 'Edition'), esel),
       cardsHost,
       h('label', { class: 'field' }, h('span', null, 'Page format'), fsel)),
       [{ label: 'Cancel' }, { label: 'Save current file, then new', onclick: () => { WP.storage.download(S.issue).then(go).catch((e) => toast(e.message || 'Could not save the file')); } }, { label: 'New issue', cls: 'primary', onclick: go }], { wide: true });
   }
-  function resetIssue(design, format) { applyIssue(WP.buildDefaultIssue(format || (S.issue ? S.issue.format : 'broadsheet'), design || (S.issue ? S.issue.design : WP.DEFAULT_DESIGN))); autosave(); toast(`New 16-page issue created in the ${WP.designOf(S.issue).name} design`); }
+  function resetIssue(design, format, edition) {
+    applyIssue(WP.buildDefaultIssue(format || (S.issue ? S.issue.format : 'broadsheet'), design || (S.issue ? S.issue.design : WP.DEFAULT_DESIGN), edition));
+    autosave(); toast(`New 16-page issue: ${S.issue.issueNo} · ${WP.titleCase(S.issue.destination)} in the ${WP.designOf(S.issue).name} design`);
+  }
 
   function helpDialog() {
-    const rows = [['Double-click a text block', 'Edit text in place (Esc to finish)'], ['Double-click an image', 'Choose a picture'], ['Drag / drag handles', 'Move / resize (Shift: keep direction or ratio, Alt: no snapping)'], ['Arrow keys', 'Nudge 1 mm (Shift 5 mm, Alt 0.1 mm)'], ['Delete', 'Remove block'], ['Ctrl+D', 'Duplicate block'], ['Ctrl+C / X / V', 'Copy, cut, paste blocks (also across pages); paste a picture from the clipboard'], ['Ctrl+Z / Ctrl+Shift+Z', 'Undo / redo'], ['Ctrl+S', 'Download project file'], ['Ctrl+P', 'Export PDF'], ['Issue settings → Design', 'Switch between the two designs at any time'], ['Page Up / Page Down', 'Previous / next page'], ['+ / − / 0', 'Zoom in / out / fit']];
+    const rows = [['Double-click a text block', 'Edit text in place (Esc to finish)'], ['Double-click an image', 'Choose a picture'], ['Drag / drag handles', 'Move / resize (Shift: keep direction or ratio, Alt: no snapping)'], ['Arrow keys', 'Nudge 1 mm (Shift 5 mm, Alt 0.1 mm)'], ['Delete', 'Remove block'], ['Ctrl+D', 'Duplicate block'], ['Ctrl+C / X / V', 'Copy, cut, paste blocks (also across pages); paste a picture from the clipboard'], ['Ctrl+Z / Ctrl+Shift+Z', 'Undo / redo'], ['Ctrl+S', 'Download project file'], ['Ctrl+P', 'Export PDF'], ['Issue settings → Edition', 'Pick one of the twelve planned editions: number, destination, date and colour fill in'], ['Issue settings → Design', 'Switch between the four designs at any time'], ['Page Up / Page Down', 'Previous / next page'], ['+ / − / 0', 'Zoom in / out / fit']];
     modal('Keyboard & mouse', h('table', { class: 'keys' }, rows.map(([k, v]) => h('tr', null, h('td', null, h('kbd', null, k)), h('td', null, v)))), [{ label: 'Close' }]);
   }
 

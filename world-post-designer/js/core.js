@@ -22,12 +22,58 @@ window.WP = window.WP || {};
     deck:        { name: 'Playfair Display (deck)',            stack: "'Playfair Display', Georgia, 'Times New Roman', serif" }
   };
 
-  WP.ACCENT_PRESETS = [
-    { name: 'Vermilion (Japan)', hex: '#B5121B' }, { name: 'Nile blue (Egypt)', hex: '#0E5C8C' },
-    { name: 'Forest (Brazil)', hex: '#1E6B3A' }, { name: 'Lava (Iceland)', hex: '#C2410C' },
-    { name: 'Terracotta (Italy)', hex: '#A3442A' }, { name: 'Marigold (Mexico)', hex: '#C98A12' },
-    { name: 'Ink black', hex: '#111111' }, { name: 'Oxford blue', hex: '#1B2A4A' }
+  /**
+   * The first year of editions: one country a month, each with its own accent colour, a handful of
+   * places the templates use for sample datelines, and one figure for the map page. Pick one under
+   * Issue settings → Edition (or when starting a new issue) and the number, destination, date and
+   * colour fill in together. Any other destination can still be typed by hand.
+   */
+  WP.EDITIONS = [
+    { key: 'japan',     no: '001', month: 'January',   year: 2027, name: 'Japan',     color: 'Vermilion',    accent: '#B5121B',
+      places: ['Tokyo', 'Kyoto', 'Osaka', 'Nagasaki', 'Hokkaido', 'Okinawa'], stat: { number: '14,125', unit: 'islands', label: 'Counted in 2023; the old official figure was 6,852' } },
+    { key: 'egypt',     no: '002', month: 'February',  year: 2027, name: 'Egypt',     color: 'Nile blue',    accent: '#0E5C8C',
+      places: ['Cairo', 'Giza', 'Luxor', 'Alexandria', 'Aswan', 'Siwa'], stat: { number: '6,650', unit: 'km', label: 'The length of the Nile, one of the two longest rivers on earth' } },
+    { key: 'ireland',   no: '003', month: 'March',     year: 2027, name: 'Ireland',   color: 'Bottle green', accent: '#0F6A3A',
+      places: ['Dublin', 'Cork', 'Galway', 'Newgrange', 'Skellig Michael', 'Donegal'], stat: { number: '5,200', unit: 'years', label: 'The age of Newgrange, built before the pyramids of Giza' } },
+    { key: 'mexico',    no: '004', month: 'April',     year: 2027, name: 'Mexico',    color: 'Marigold',     accent: '#C98A12',
+      places: ['Mexico City', 'Oaxaca', 'Yucatán', 'Chihuahua', 'Veracruz', 'Teotihuacan'], stat: { number: '68', unit: 'languages', label: 'Indigenous languages recognised alongside Spanish' } },
+    { key: 'iceland',   no: '005', month: 'May',       year: 2027, name: 'Iceland',   color: 'Lava',         accent: '#C2410C',
+      places: ['Reykjavík', 'Þingvellir', 'Heimaey', 'Akureyri', 'Vatnajökull', 'The Westfjords'], stat: { number: '30', unit: 'volcanic systems', label: 'Active across the island; one erupts every few years' } },
+    { key: 'italy',     no: '006', month: 'June',      year: 2027, name: 'Italy',     color: 'Terracotta',   accent: '#A3442A',
+      places: ['Rome', 'Venice', 'Florence', 'Naples', 'Sicily', 'Pompeii'], stat: { number: '7,600', unit: 'km of coast', label: 'From the Alps to the toe of the boot and round again' } },
+    { key: 'peru',      no: '007', month: 'July',      year: 2027, name: 'Peru',      color: 'Cochineal',    accent: '#9C1F4B',
+      places: ['Lima', 'Cusco', 'Machu Picchu', 'Nazca', 'Iquitos', 'Lake Titicaca'], stat: { number: '3,000+', unit: 'kinds of potato', label: 'Grown in the Andes, where the potato was first domesticated' } },
+    { key: 'india',     no: '008', month: 'August',    year: 2027, name: 'India',     color: 'Indigo',       accent: '#2F3A86',
+      places: ['Delhi', 'Mumbai', 'Kolkata', 'Varanasi', 'Kerala', 'Jaipur'], stat: { number: '22', unit: 'official languages', label: 'Named in the constitution, among hundreds that are spoken' } },
+    { key: 'kenya',     no: '009', month: 'September', year: 2027, name: 'Kenya',     color: 'Turkana',      accent: '#0E7C7B',
+      places: ['Nairobi', 'Mombasa', 'Lake Turkana', 'Maasai Mara', 'Mount Kenya', 'Lamu'], stat: { number: '5,199', unit: 'metres', label: 'Mount Kenya, the second-highest peak in Africa' } },
+    { key: 'china',     no: '010', month: 'October',   year: 2027, name: 'China',     color: 'Plum',         accent: '#6B2D5C',
+      places: ['Beijing', 'Shanghai', "Xi'an", 'Dunhuang', 'Guilin', 'Chengdu'], stat: { number: '21,196', unit: 'km', label: 'The Great Wall, as measured in a 2012 survey' } },
+    { key: 'australia', no: '011', month: 'November',  year: 2027, name: 'Australia', color: 'Eucalypt',     accent: '#4F7A5B',
+      places: ['Sydney', 'Melbourne', 'Uluru', 'The Great Barrier Reef', 'Tasmania', 'Perth'], stat: { number: '2,300', unit: 'km', label: 'The Great Barrier Reef, the largest living structure on earth' } },
+    { key: 'ethiopia',  no: '012', month: 'December',  year: 2027, name: 'Ethiopia',  color: 'Coffee',       accent: '#5A3A22',
+      places: ['Addis Ababa', 'Lalibela', 'Aksum', 'Gondar', 'The Afar region', 'Harar'], stat: { number: '3.2', unit: 'million years', label: 'The age of Lucy, found in the Afar region in 1974' } }
   ];
+  WP.EDITIONS.forEach((e) => { e.destination = e.name.toUpperCase(); e.date = (e.month + ' ' + e.year).toUpperCase(); e.label = `${e.no.slice(-2)} · ${e.name} · ${e.month} ${e.year}`; });
+
+  WP.ACCENT_PRESETS = WP.EDITIONS.map((e) => ({ name: `${e.color} (${e.name})`, hex: e.accent }))
+    .concat([{ name: 'Ink black', hex: '#111111' }, { name: 'Oxford blue', hex: '#1B2A4A' }]);
+
+  /** The planned edition an issue belongs to, by destination or number; null for a destination of your own. */
+  WP.editionOf = function (issue) {
+    if (!issue) return null;
+    const dest = String(issue.destination || '').trim().toLowerCase();
+    const no = String(parseInt(issue.issueNo, 10) || '');
+    return WP.EDITIONS.find((e) => e.name.toLowerCase() === dest)
+      || WP.EDITIONS.find((e) => dest === '' && no && String(parseInt(e.no, 10)) === no) || null;
+  };
+  /** Set an issue's number, destination, date and colour from a planned edition. */
+  WP.applyEdition = function (issue, key) {
+    const e = typeof key === 'string' ? WP.EDITIONS.find((x) => x.key === key) : key;
+    if (!e) return issue;
+    issue.issueNo = e.no; issue.destination = e.destination; issue.date = e.date; issue.accent = e.accent;
+    return issue;
+  };
 
   const uid = () => Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-3);
   const clamp = (v, a, b) => Math.max(a, Math.min(b, v));

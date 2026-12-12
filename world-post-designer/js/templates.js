@@ -21,8 +21,15 @@ window.WP = window.WP || {};
     // geometry is laid over the live inner width, so every block still lands inside the safe margins.
     const g = WP.grid(Object.assign({}, issue, { columns: 6 }));
     const vy = g.innerH / 455, sx = g.inner / 312;
+    // Sample datelines and the map figure follow the planned edition; a destination of your own gets neutral text.
+    const ed = WP.editionOf ? WP.editionOf(issue) : null, dest = String(issue.destination || '').toUpperCase() || 'THE COUNTRY';
+    const places = (ed && ed.places) || [dest];
+    const P = (i) => { const pl = String(places[i % places.length]).toUpperCase(); return pl === dest ? dest : `${pl}, ${dest}`; };
+    const stat = (ed && ed.stat) || { number: '1,234', unit: 'units', label: 'Replace with one astonishing figure about this country' };
+    const placeList = (pages) => places.slice(0, 6).map((pl, i) => `${i + 1}. ${pl} · the story on page ${pages[i % pages.length]}`).join('\n') + '\nNumber each place on the map to match this list.';
     const mk = (type, x, y, w, h, props) => {
       const b = WP.newBlock(type, issue, props || {});
+      if (type === 'dateline' && !(props && props.place)) b.place = P(0);
       b.x = WP.round(x, 0.1); b.y = WP.round(g.m + y * vy, 0.1); b.w = WP.round(w, 0.1); b.h = WP.round(h * vy, 0.1);
       ['size', 'titleSize', 'captionSize'].forEach((k) => { if (typeof b[k] === 'number' && sx !== 1) b[k] = WP.round(b[k] * sx, 0.5); });
       if (sx < 1) { // never scale reading text below what prints legibly on newsprint
@@ -31,7 +38,7 @@ window.WP = window.WP || {};
       }
       return b;
     };
-    return { g, mk, X: g.x, W: g.w, m: g.m, inner: g.inner, s: sx, issue };
+    return { g, mk, X: g.x, W: g.w, m: g.m, inner: g.inner, s: sx, issue, places, P, stat, placeList };
   }
 
   const folio = (L) => L.mk('folio', L.m, 0, L.inner, 7);
@@ -55,7 +62,7 @@ window.WP = window.WP || {};
       blocks.push(mk('rule', m, 292, inner, 1, { thickness: 0.6 }));
       blocks.push(mk('kicker', m, 296, W(4), 7, { text: 'ALSO IN THIS ISSUE' }));
       blocks.push(mk('headline', m, 304, W(4), 24, { text: 'A second extraordinary story earns its place on the front', size: 28 }));
-      blocks.push(mk('dateline', m, 330, W(2), 8, { place: 'OSAKA, JAPAN', date: '1970' }));
+      blocks.push(mk('dateline', m, 330, W(2), 8, { place: L.P(2), date: '1970' }));
       blocks.push(mk('body', m, 340, W(4), 115, { columns: 4, dropcap: false, size: 9.25 }));
       blocks.push(mk('box', X(4), 296, W(2), 159));
       blocks.push(mk('kicker', X(4) + 4, 302, W(2) - 8, 8, { text: 'INSIDE THIS ISSUE', color: 'ink' }));
@@ -98,7 +105,7 @@ window.WP = window.WP || {};
       blocks.push(mk('rule', m, y1, inner, 1, { thickness: 0.4 }));
       blocks.push(mk('kicker', m, y1 + 4, W(4), 7, { text: 'ALSO IN THIS ISSUE' }));
       blocks.push(mk('headline', m, y1 + 12, W(4), 26, { text: 'A second story earns its place on the front', size: 30 }));
-      blocks.push(mk('dateline', m, y1 + 40, W(2), 8, { place: 'OSAKA, JAPAN', date: '1970' }));
+      blocks.push(mk('dateline', m, y1 + 40, W(2), 8, { place: L.P(2), date: '1970' }));
       blocks.push(mk('body', m, y1 + 50, W(4), 455 - (y1 + 50), { columns: 4, dropcap: false, size: 9.25 }));
       blocks.push(mk('kicker', X(4), y1 + 4, W(2), 7, { text: 'INSIDE THIS ISSUE', color: 'ink' }));
       blocks.push(mk('body', X(4), y1 + 13, W(2), 455 - (y1 + 13), { columns: 1, dropcap: false, indent: false, justify: false, size: 9.5, leading: 1.6, text: INSIDE }));
@@ -178,7 +185,7 @@ window.WP = window.WP || {};
         mk('image', m, 240, W(2), 110, { caption: 'Caption for the second story picture.' }),
         mk('kicker', X(2), 240, W(4), 7, { text: sec }),
         mk('headline', X(2), 248, W(4), 28, { text: 'Second story headline sits beside its picture', size: 32 }),
-        mk('dateline', X(2), 278, W(2), 8, { place: 'KYOTO, JAPAN', date: 'CIRCA 1600' }),
+        mk('dateline', X(2), 278, W(2), 8, { place: L.P(1), date: 'CIRCA 1600' }),
         mk('body', X(2), 289, W(4), 166, { columns: 4, size: 9.5 }),
         mk('stat', m, 356, W(2), 40, { number: '47', unit: '', label: 'Prefectures in the country' }),
         mk('body', m, 400, W(2), 55, { columns: 1, dropcap: false, size: 9, text: 'A short sidebar note, a timeline, or a "did you know" fact belongs here.' })
@@ -207,11 +214,11 @@ window.WP = window.WP || {};
     build(issue, o) {
       const L = layout(issue); const { mk, X, W, m, inner } = L; const sec = (o && o.section) || 'STRANGE BUT TRUE';
       const blocks = [folio(L), section(L, sec, 11, 'banner')];
-      const places = [['HOKKAIDO, JAPAN', '1902'], ['TOKYO, JAPAN', '1998'], ['NAGASAKI, JAPAN', '1634'], ['NAGANO, JAPAN', '2014'], ['OKINAWA, JAPAN', '1945'], ['NARA, JAPAN', '752']];
+      const years = ['1902', '1998', '1634', '2014', '1945', '752'];
       const colW = W(3), rowH = 140, top = 31;
       for (let i = 0; i < 6; i++) {
         const cx = i % 2 ? X(3) : m, cy = top + Math.floor(i / 2) * rowH;
-        blocks.push(mk('dateline', cx, cy, colW, 8, { place: places[i][0], date: places[i][1], style: 'bar' }));
+        blocks.push(mk('dateline', cx, cy, colW, 8, { place: L.P(i), date: years[i], style: 'bar' }));
         blocks.push(mk('headline', cx, cy + 10, colW, 20, { text: `Short item ${i + 1}: a true story that sounds invented`, size: 22, weight: 700 }));
         blocks.push(mk('body', cx, cy + 32, colW, 100, { columns: 2, size: 9.25, dropcap: false, text: 'Each short item is 120 to 180 words: the surprising fact first, the evidence second, and one line on why it matters.\nIf a story is disputed or a legend, say so plainly in the text.' }));
       }
@@ -230,7 +237,7 @@ window.WP = window.WP || {};
         mk('kicker', X(2), 31, W(4), 7, { text: 'A REMARKABLE LIFE' }),
         mk('headline', X(2), 39, W(4), 48, { text: 'The person history forgot, and why it should not have', size: 42 }),
         mk('deck', X(2), 89, W(4), 20, { size: 14 }),
-        mk('dateline', X(2), 113, W(2), 8, { place: 'JAPAN', date: '1850 – 1920' }),
+        mk('dateline', X(2), 113, W(2), 8, { place: issue.destination, date: '1850 – 1920' }),
         mk('byline', X(4), 113, W(2), 8, { align: 'right' }),
         mk('pullquote', X(2), 125, W(4), 34, { style: 'rules', size: 16 }),
         mk('body', m, 166, inner, 289, { columns: 5, size: 9.5 })
@@ -295,12 +302,12 @@ window.WP = window.WP || {};
     if (!right) {
       blocks.push(mk('box', m + 4, 338, W(2), 113, { fill: '#ffffff', border: 0.3, borderColor: 'ink', frame: 'none' }));
       blocks.push(mk('kicker', m + 8, 343, W(2) - 8, 7, { text: 'PLACES IN THIS ISSUE', color: 'ink' }));
-      blocks.push(mk('body', m + 8, 352, W(2) - 8, 96, { columns: 1, dropcap: false, indent: false, justify: false, size: 8.5, leading: 1.45, text: '1. Tokyo · page 2\n2. Kyoto · page 4\n3. Osaka · page 6\n4. Nagasaki · page 10\n5. Hokkaido · page 12\n6. Okinawa · page 13\nNumber each place on the map to match this list.' }));
+      blocks.push(mk('body', m + 8, 352, W(2) - 8, 96, { columns: 1, dropcap: false, indent: false, justify: false, size: 8.5, leading: 1.45, text: L.placeList([2, 4, 6, 10, 12, 13]) }));
     } else {
       blocks.push(mk('box', X(4) - 4, 338, W(2), 113, { fill: '#ffffff', border: 0.3, borderColor: 'ink', frame: 'none' }));
       blocks.push(mk('kicker', X(4), 343, W(2) - 8, 7, { text: 'KEY', color: 'ink' }));
       blocks.push(mk('body', X(4), 352, W(2) - 8, 60, { columns: 1, dropcap: false, indent: false, justify: false, size: 8.5, leading: 1.45, text: 'Mountains and volcanoes\nRailways, old and new\nSites of stories in this issue (numbered)\nScale and compass' }));
-      blocks.push(mk('stat', X(4), 414, W(2) - 8, 34, { number: '6,852', unit: 'islands', label: 'Only about 430 of them inhabited', size: 26 }));
+      blocks.push(mk('stat', X(4), 414, W(2) - 8, 34, Object.assign({ size: 26 }, L.stat)));
     }
     return blocks;
   }
@@ -319,8 +326,8 @@ window.WP = window.WP || {};
       }));
       if (!right) {
         blocks.push(mk('kicker', m, 356, W(4), 8, { text: 'PLACES IN THIS ISSUE' }));
-        blocks.push(mk('body', m, 366, W(4), 89, { columns: 2, dropcap: false, indent: false, justify: false, size: 9.5, leading: 1.45, text: '1. Tokyo · the great earthquake of 1923 · page 2\n2. Kyoto · the temple that burned twice · page 4\n3. Osaka · the world fair of 1970 · page 6\n4. Nagasaki · a Dutch island in a closed country · page 10\n5. Hokkaido · the drift ice · page 12\n6. Okinawa · the oldest people on earth · page 13\nNumber each place on the map to match this list.' }));
-        blocks.push(mk('stat', X(4), 356, W(2), 44, { number: '6,852', unit: 'islands', label: 'Make up the country, only about 430 of them inhabited' }));
+        blocks.push(mk('body', m, 366, W(4), 89, { columns: 2, dropcap: false, indent: false, justify: false, size: 9.5, leading: 1.45, text: L.placeList([2, 4, 6, 10, 12, 13]) }));
+        blocks.push(mk('stat', X(4), 356, W(2), 44, L.stat));
         blocks.push(mk('body', X(4), 404, W(2), 51, { columns: 1, dropcap: false, size: 9, text: 'Add scale, compass and a line or two on how the map was drawn: which historical maps it follows, and what was invented.' }));
       } else {
         blocks.push(mk('kicker', m, 356, W(2), 8, { text: 'KEY TO THE MAP' }));
@@ -352,8 +359,9 @@ window.WP = window.WP || {};
     ['map', 'right'], ['people', 'PEOPLE'], ['photo', 'CULTURE & EVERYDAY LIFE'], ['lead', 'CULTURE & EVERYDAY LIFE'],
     ['lead', 'THE NATURAL WORLD'], ['shorts', 'STRANGE BUT TRUE'], ['games', 'GAMES & ACTIVITIES'], ['back']
   ];
-  WP.buildDefaultIssue = function (format, design) {
+  WP.buildDefaultIssue = function (format, design, edition) {
     const issue = WP.defaultIssue(format, design);
+    if (edition && WP.applyEdition) WP.applyEdition(issue, edition);
     WP.DEFAULT_PLAN.forEach(([key, arg]) => {
       issue.pages.push({ id: WP.uid(), blocks: [] });
       WP.applyTemplate(issue, issue.pages.length - 1, key, key === 'map' ? { half: arg } : { section: arg });
