@@ -482,7 +482,7 @@ window.WP = window.WP || {};
   }
   /** Two cards, one per design. onpick(key) is called when one is chosen. */
   function designCards(current, format, onpick, width) {
-    return h('div', { class: 'design-cards' }, WP.DESIGN_LIST.map((d) => h('div', { class: 'design-card' + (d.key === current ? ' on' : ''), role: 'button', tabindex: 0, title: d.desc,
+    return h('div', { class: 'design-cards' }, WP.DESIGN_LIST.map((d) => h('div', { class: 'design-card' + (d.key === current ? ' on' : ''), role: 'button', tabindex: 0, title: d.desc, 'aria-label': `Design ${d.order}: ${d.name}`, 'aria-pressed': d.key === current ? 'true' : 'false',
       onclick: () => onpick(d.key), onkeydown: (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onpick(d.key); } } },
       designPreview(d.key, format, width || 120),
       h('div', { class: 'design-name' }, `${d.order}. ${d.name}`),
