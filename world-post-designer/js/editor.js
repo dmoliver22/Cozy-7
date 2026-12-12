@@ -78,7 +78,7 @@ window.WP = window.WP || {};
   }
 
   /* ---------------- rendering ---------------- */
-  function renderAll() { renderCanvas(); renderThumbs(); renderProps(); renderTopbar(); }
+  function renderAll() { if (!S.issue) return; renderCanvas(); renderThumbs(); renderProps(); renderTopbar(); }
 
   function renderTopbar() {
     dom.issueNo.value = S.issue.issueNo; dom.destination.value = S.issue.destination;
@@ -89,6 +89,7 @@ window.WP = window.WP || {};
   }
 
   function renderCanvas() {
+    if (!S.issue) return; // a resize can arrive while the saved issue is still loading
     const f = WP.fmt(S.issue), k = pxmm();
     dom.pageWrap.style.width = f.w * k + 'px'; dom.pageWrap.style.height = f.h * k + 'px';
     const sheet = WP.renderSheet(S.issue, S.cur, { mode: 'edit', newsprint: S.newsprint });
