@@ -58,7 +58,23 @@ window.WP = window.WP || {};
   function updateHistoryButtons() { dom.undoBtn.disabled = !S.undo.length; dom.redoBtn.disabled = !S.redo.length; }
   function autosave() {
     clearTimeout(S.saveTimer);
-    S.saveTimer = setTimeout(async () => { const where = await WP.storage.save(S.issue); dom.saveState.textContent = where ? 'Saved in this browser' : 'Could not autosave (storage full?) — download your project'; }, 400);
+    S.saveTimer = setTimeout(async () => {
+      const at = Date.now();
+      const local = await WP.storage.save(S.issue, at);
+      let cloud = false, err = null;
+      if (WP.cloud.canAutosave()) { try { cloud = await WP.cloud.save(S.issue); } catch (e) { err = (e && e.message) || 'Could not save to your account'; } }
+      const t = new Date(at).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+      dom.saveState.textContent = err ? '⚠ ' + err : cloud ? `Saved to your account · ${t}` : local ? `Saved in this browser · ${t}` : 'Not autosaved here — use Save to download your project file';
+      dom.saveState.classList.toggle('bad', !!err || (!cloud && !local));
+      dom.saveState.title = dom.saveState.textContent;
+    }, 400);
+  }
+  function applyIssue(issue) {
+    finishEdit(); S.issue = issue; S.cur = 0; S.sel = null; S.undo = []; S.redo = []; S.snapshot = snapshot();
+    renderAll(); zoomFit(true); updateHistoryButtons();
+  }
+  function saveProjectFile() {
+    WP.storage.download(S.issue).then(() => toast('Project file saved')).catch((e) => toast(e.message || 'Could not save the file'));
   }
 
   /* ---------------- rendering ---------------- */
@@ -323,7 +339,7 @@ window.WP = window.WP || {};
     const mod = e.ctrlKey || e.metaKey;
     if (mod && e.key.toLowerCase() === 'z') { e.preventDefault(); if (e.shiftKey) redo(); else undo(); return; }
     if (mod && e.key.toLowerCase() === 'y') { e.preventDefault(); redo(); return; }
-    if (mod && e.key.toLowerCase() === 's') { e.preventDefault(); WP.storage.download(S.issue); toast('Project file downloaded'); return; }
+    if (mod && e.key.toLowerCase() === 's') { e.preventDefault(); saveProjectFile(); return; }
     if (mod && e.key.toLowerCase() === 'p') { e.preventDefault(); exportDialog(); return; }
     if (inField) { if (e.key === 'Escape') e.target.blur(); return; }
     if (dom.modal) { if (e.key === 'Escape') closeModal(); return; }
@@ -505,7 +521,12 @@ window.WP = window.WP || {};
         const g = WP.grid(S.issue); const w = g.w(Math.min(2, g.n)); const hh = Math.min(w * img.naturalH / img.naturalW + 8, g.innerH - 20);
         b = addBlock('image', { x: at ? WP.clamp(at.x, 0, g.pageW - w) : g.x(0), y: at ? WP.clamp(at.y, 0, g.pageH - hh) : g.m + 20, w, h: hh });
       }
-      b.src = img.src; b.naturalW = img.naturalW; b.naturalH = img.naturalH;
+      b.src = img.src; b.naturalW = img.naturalW; b.naturalH = img.naturalH; delete b.assetId;
+      if (WP.cloud.inArtifact()) {
+        await WP.cloud.init();
+        const stored = await WP.cloud.storeImage(file);
+        if (stored) { b.src = stored.url; b.assetId = stored.id; }
+      }
       updateBlock(b, 'src', b.src); select(b.id); renderProps();
       const dpi = Math.round(WP.effectiveDPI(b));
       toast(dpi < 200 ? `Image placed. Only about ${dpi} DPI at this size: it may print soft.` : `Image placed (about ${dpi} DPI).`);
@@ -515,7 +536,7 @@ window.WP = window.WP || {};
     try {
       const data = WP.migrate(await WP.storage.readFile(file));
       if (!data.pages || !Array.isArray(data.pages)) throw new Error('Not a World Post project file.');
-      finishEdit(); S.issue = data; S.cur = 0; S.sel = null; S.undo = []; S.redo = []; S.snapshot = snapshot(); renderAll(); zoomFit(); autosave(); updateHistoryButtons(); toast(`Opened ${file.name}`);
+      applyIssue(data); autosave(); toast(`Opened ${file.name}`);
     } catch (e) { toast(e.message || 'Could not open that file'); }
   }
   function onDrop(e) {
@@ -545,28 +566,61 @@ window.WP = window.WP || {};
     finishEdit();
     const items = WP.preflight(S.issue); const f = WP.fmt(S.issue);
     const spec = WP.specText(S.issue);
+    const inArt = WP.cloud.inArtifact();
+    const dpiSel = h('select', null, [['300', 'Print quality · 300 DPI (large file)'], ['200', 'Standard · 200 DPI'], ['150', 'Proof · 150 DPI (small file)']].map(([v, l]) => h('option', { value: v }, l)));
+    const bar = h('div', { class: 'bar' }); const ptext = h('span', { class: 'ptext' });
+    const progress = h('div', { class: 'progress' }, h('div', { class: 'track' }, bar), ptext);
+    const buildBtn = h('button', { class: 'btn primary' }, inArt ? 'Build & save PDF' : 'Build PDF here');
+    const pngBtn = h('button', { class: 'btn' }, `PNG of page ${S.cur + 1} (300 DPI)`);
+    let busy = false;
+    const setProgress = (frac, text) => { progress.style.display = 'flex'; bar.style.width = Math.round(frac * 100) + '%'; ptext.textContent = text; };
+    async function run(task) {
+      if (busy) return; busy = true; buildBtn.disabled = pngBtn.disabled = true;
+      try { await task(); }
+      catch (e) { toast((e && e.message) || 'Export failed'); }
+      finally { busy = false; buildBtn.disabled = pngBtn.disabled = false; progress.style.display = 'none'; }
+    }
+    buildBtn.onclick = () => run(async () => {
+      const dpi = Number(dpiSel.value) || 300; const n = S.issue.pages.length;
+      const blob = await WP.buildRasterPDF(S.issue, { dpi, onProgress: (i) => setProgress(i / n, `Rendering page ${i + 1} of ${n} at ${dpi} DPI…`) });
+      setProgress(1, `PDF ready (${(blob.size / 1048576).toFixed(1)} MB). Saving…`);
+      await WP.cloud.saveFile(blob, WP.storage.filename(S.issue, 'pdf'));
+      toast('PDF saved');
+    });
+    pngBtn.onclick = () => run(async () => {
+      setProgress(0.3, `Rendering page ${S.cur + 1} at 300 DPI…`);
+      const blob = await WP.pagePNG(S.issue, S.cur, 300);
+      setProgress(1, 'Saving…');
+      await WP.cloud.saveFile(blob, `world-post-issue-${S.issue.issueNo || '000'}-page-${String(S.cur + 1).padStart(2, '0')}.png`);
+      toast('PNG saved');
+    });
     const body = h('div', { class: 'export' },
       h('div', { class: 'spec' },
         h('table', null, [['Format', `${f.name} (portrait)`], ['Page size', `${f.w} × ${f.h} mm · ${f.inches}`], ['At 300 DPI', f.px + ' per page'], ['Pages', `${S.issue.pages.length}${S.issue.pages.length % 4 ? ' ⚠ not a multiple of four' : ''}, single pages in order`], ['Safe margin', `${S.issue.margin} mm on all sides, no bleed`]].map(([k, v]) => h('tr', null, h('th', null, k), h('td', null, v)))),
-        h('button', { class: 'btn sm', onclick: () => { navigator.clipboard.writeText(spec).then(() => toast('Specification copied')); } }, 'Copy specification text')),
+        h('button', { class: 'btn sm', onclick: () => { navigator.clipboard.writeText(spec).then(() => toast('Specification copied')).catch(() => toast('Could not copy')); } }, 'Copy specification text')),
       h('h3', null, 'Preflight'), preflightList(items),
       h('h3', null, 'Make the PDF'),
-      h('ol', { class: 'steps' },
-        h('li', null, h('b', null, 'Open the print dialog'), ' with the button below (use Google Chrome or Microsoft Edge for best results).'),
-        h('li', null, 'Destination: ', h('b', null, 'Save as PDF'), '. The paper size is set by the document to ', h('b', null, `${f.w} × ${f.h} mm`), '; if the dialog shows a different size, pick "Custom" or "Managed by document".'),
-        h('li', null, 'More settings: Margins ', h('b', null, 'None'), ', Scale ', h('b', null, '100%'), ', ', h('b', null, 'Background graphics ON'), ', headers and footers OFF.'),
-        h('li', null, 'Save, then check the PDF has ', h('b', null, `${S.issue.pages.length} pages`), ' at the right size and upload it to PRINTNEWSPAPER as single pages.')),
-      h('p', { class: 'hint' }, 'For a fully automatic, pixel-exact PDF (and 300 DPI PNGs of every page) save the project file and run the export script described in the README.'));
-    modal('Export print-ready PDF', body, [
-      { label: 'Download project file (.json)', onclick: () => { WP.storage.download(S.issue); toast('Project file downloaded'); return false; } },
-      { label: 'Open print dialog → Save as PDF', cls: 'primary', onclick: () => { setTimeout(() => WP.printIssue(S.issue), 50); } }], { wide: true });
+      inArt
+        ? h('p', { class: 'muted' }, `Every page is rendered here in your browser as a high-resolution image and packed into one PDF at exactly ${f.w} × ${f.h} mm, pages in order. 300 DPI prints crisply on newsprint; use a lower setting for a quick proof. A 16-page issue takes about a minute.`)
+        : h('ol', { class: 'steps' },
+          h('li', null, h('b', null, 'Open the print dialog'), ' with the button below (Google Chrome or Microsoft Edge).'),
+          h('li', null, 'Destination: ', h('b', null, 'Save as PDF'), '. The paper size is set by the document to ', h('b', null, `${f.w} × ${f.h} mm`), '.'),
+          h('li', null, 'More settings: Margins ', h('b', null, 'None'), ', Scale ', h('b', null, '100%'), ', ', h('b', null, 'Background graphics ON'), ', headers and footers OFF.'),
+          h('li', null, 'Or build an image-based PDF right here with the button below.')),
+      h('div', { class: 'span-row export-actions' }, dpiSel, buildBtn, pngBtn),
+      progress,
+      inArt ? null : h('p', { class: 'hint' }, 'The print dialog gives vector text. For an exact, automated export with 300 DPI PNGs, run the export script described in the README.'));
+    const buttons = [{ label: 'Save project file (.json)', onclick: () => { saveProjectFile(); return false; } }];
+    if (!inArt) buttons.push({ label: 'Open print dialog → Save as PDF', cls: 'primary', onclick: () => { setTimeout(() => WP.printIssue(S.issue), 50); } });
+    buttons.push({ label: 'Close' });
+    modal('Export print-ready PDF', body, buttons, { wide: true });
   }
 
   function newIssueDialog() {
     modal('Start a new issue?', h('p', null, 'This replaces the current issue in the editor. Download your project file first if you want to keep it.'),
-      [{ label: 'Cancel' }, { label: 'Download current, then new', onclick: () => { WP.storage.download(S.issue); resetIssue(); } }, { label: 'New issue', cls: 'danger', onclick: resetIssue }]);
+      [{ label: 'Cancel' }, { label: 'Save current file, then new', onclick: () => { WP.storage.download(S.issue).then(resetIssue).catch((e) => toast(e.message || 'Could not save the file')); } }, { label: 'New issue', cls: 'danger', onclick: resetIssue }]);
   }
-  function resetIssue() { finishEdit(); S.issue = WP.buildDefaultIssue(S.issue ? S.issue.format : 'broadsheet'); S.cur = 0; S.sel = null; S.undo = []; S.redo = []; S.snapshot = snapshot(); renderAll(); zoomFit(); autosave(); updateHistoryButtons(); toast('New 16-page issue created'); }
+  function resetIssue() { applyIssue(WP.buildDefaultIssue(S.issue ? S.issue.format : 'broadsheet')); autosave(); toast('New 16-page issue created'); }
 
   function helpDialog() {
     const rows = [['Double-click a text block', 'Edit text in place (Esc to finish)'], ['Double-click an image', 'Choose a picture'], ['Drag / drag handles', 'Move / resize (Shift: keep direction or ratio, Alt: no snapping)'], ['Arrow keys', 'Nudge 1 mm (Shift 5 mm, Alt 0.1 mm)'], ['Delete', 'Remove block'], ['Ctrl+D', 'Duplicate block'], ['Ctrl+C / X / V', 'Copy, cut, paste blocks (also across pages); paste a picture from the clipboard'], ['Ctrl+Z / Ctrl+Shift+Z', 'Undo / redo'], ['Ctrl+S', 'Download project file'], ['Ctrl+P', 'Export PDF'], ['Page Up / Page Down', 'Previous / next page'], ['+ / − / 0', 'Zoom in / out / fit']];
@@ -600,7 +654,7 @@ window.WP = window.WP || {};
     dom.snapBtn.onclick = () => { S.snap = !S.snap; renderTopbar(); };
     dom.newsprintBtn.onclick = () => { S.newsprint = !S.newsprint; renderCanvas(); renderThumbs(); renderTopbar(); };
     $('#prev-page').onclick = () => goPage(S.cur - 1); $('#next-page').onclick = () => goPage(S.cur + 1);
-    $('#btn-new').onclick = newIssueDialog; $('#btn-open').onclick = () => dom.fileInput.click(); $('#btn-save').onclick = () => { WP.storage.download(S.issue); toast('Project file downloaded'); };
+    $('#btn-new').onclick = newIssueDialog; $('#btn-open').onclick = () => dom.fileInput.click(); $('#btn-save').onclick = saveProjectFile;
     $('#btn-preflight').onclick = preflightDialog; $('#btn-export').onclick = exportDialog; $('#btn-help').onclick = helpDialog;
     $('#btn-template').onclick = templateChooser; $('#btn-add-page').onclick = () => addPages(1); $('#btn-add-4').onclick = () => addPages(4);
     dom.issueNo.addEventListener('input', () => { S.issue.issueNo = dom.issueNo.value; commitSoon(); renderCanvas(); scheduleThumbs(); });
@@ -635,14 +689,33 @@ window.WP = window.WP || {};
     bindDom();
     let saved = null;
     try { saved = await WP.storage.load(); } catch (e) { /* ignore */ }
-    S.issue = saved ? WP.migrate(saved) : WP.buildDefaultIssue('broadsheet');
+    S.issue = saved && saved.issue ? WP.migrate(saved.issue) : WP.buildDefaultIssue('broadsheet');
     if (!S.issue.pages.length) S.issue = WP.buildDefaultIssue('broadsheet');
     S.snapshot = snapshot();
     renderAll(); updateHistoryButtons();
     requestAnimationFrame(() => zoomFit(true));
     document.fonts && document.fonts.ready.then(() => { renderCanvas(); renderThumbs(); });
-    dom.saveState.textContent = saved ? 'Restored your last session' : 'New issue · autosaves in this browser';
+    const inArt = WP.cloud.inArtifact();
+    dom.saveState.textContent = saved ? 'Restored your last session' : inArt ? 'New issue' : 'New issue · autosaves in this browser';
     if (!saved) setTimeout(() => toast('Welcome. Double-click any text to edit it. Click an empty part of the page for issue settings.', 5000), 600);
+    if (inArt) {
+      dom.saveState.textContent += ' · connecting to your account…';
+      WP.cloud.init().then(async () => {
+        if (!WP.cloud.canAutosave()) { dom.saveState.textContent = 'Not signed in to autosave · use Save to download your project file'; return; }
+        let remote = null;
+        try { remote = await WP.cloud.load(); } catch (e) { dom.saveState.textContent = 'Could not reach your saved issue yet'; return; }
+        const localAt = saved ? saved.savedAt || 0 : 0;
+        if (remote && remote.issue.pages.length) {
+          const edited = S.undo.length > 0;
+          const when = new Date(remote.savedAt || 0).toLocaleString();
+          if (!edited && remote.savedAt >= localAt) { applyIssue(WP.migrate(remote.issue)); dom.saveState.textContent = 'Loaded the issue saved to your account'; toast('Loaded the issue saved to your account'); }
+          else if (remote.savedAt > localAt || edited) {
+            modal('A saved copy exists in your account', h('p', null, `Your account holds an issue saved ${when}. Load it, or keep what is on screen now (it will replace the saved copy at the next change)?`),
+              [{ label: 'Keep this one' }, { label: 'Load saved copy', cls: 'primary', onclick: () => { applyIssue(WP.migrate(remote.issue)); } }]);
+          } else dom.saveState.textContent = 'Connected to your account · saves on every change';
+        } else dom.saveState.textContent = 'Connected to your account · saves on every change';
+      });
+    }
   }
   WP.editor = { boot, state: S, addBlock, goPage, exportDialog, startEdit, finishEdit, select };
   document.addEventListener('DOMContentLoaded', boot);

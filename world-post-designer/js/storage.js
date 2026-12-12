@@ -23,22 +23,23 @@ window.WP = window.WP || {};
   }
 
   WP.storage = {
-    async save(issue) {
-      const json = JSON.stringify(issue);
+    async save(issue, savedAt) {
+      const json = JSON.stringify({ savedAt: savedAt || Date.now(), issue });
       try { await idbSet(json); return 'idb'; }
       catch (e) { try { localStorage.setItem(DB + ':' + KEY, json); return 'local'; } catch (e2) { return null; } }
     },
+    /** Returns { issue, savedAt } or null. */
     async load() {
-      try { const v = await idbGet(); if (v) return JSON.parse(v); } catch (e) { /* fall through */ }
-      try { const v = localStorage.getItem(DB + ':' + KEY); if (v) return JSON.parse(v); } catch (e) { /* ignore */ }
-      return null;
+      let v = null;
+      try { v = await idbGet(); } catch (e) { /* fall through */ }
+      if (!v) { try { v = localStorage.getItem(DB + ':' + KEY); } catch (e) { /* ignore */ } }
+      if (!v) return null;
+      try { const o = JSON.parse(v); return o && o.issue ? { issue: o.issue, savedAt: o.savedAt || 0 } : (o && o.pages ? { issue: o, savedAt: 0 } : null); } catch (e) { return null; }
     },
+    filename(issue, ext) { return `world-post-issue-${issue.issueNo || '000'}-${(issue.destination || 'issue').toLowerCase().replace(/[^a-z0-9]+/g, '-') || 'issue'}.${ext}`; },
     download(issue, filename) {
       const blob = new Blob([JSON.stringify(issue, null, 1)], { type: 'application/json' });
-      const a = document.createElement('a');
-      a.href = URL.createObjectURL(blob);
-      a.download = filename || `world-post-issue-${issue.issueNo || '000'}-${(issue.destination || 'issue').toLowerCase().replace(/[^a-z0-9]+/g, '-')}.json`;
-      document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+      return WP.cloud.saveFile(blob, filename || this.filename(issue, 'json'));
     },
     readFile(file) {
       return new Promise((res, rej) => {

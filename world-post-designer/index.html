@@ -4,13 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The World Post — Newspaper Designer</title>
+<meta name="claude:search" content="A newspaper page layout tool for designing issues of The World Post, a monthly newspaper of true stories from one country per issue. Drag headlines, body text columns, pictures, pull quotes and a word search onto broadsheet (332 × 475 mm) or tabloid pages, pick templates, run a print preflight and build a print-ready PDF. A page designer or desktop-publishing editor for newsprint, like a simple InDesign or Canva for newspapers.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23111'/%3E%3Ctext x='16' y='23' font-family='Georgia' font-weight='900' font-size='20' fill='%23e0b054' text-anchor='middle'%3EW%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="css/fonts.css">
 <link rel="stylesheet" href="css/paper.css">
 <link rel="stylesheet" href="css/ui.css">
 </head>
 <body>
-  <header class="topbar">
+  <claude-header class="topbar">
     <div class="brand"><b>The World Post</b><span>Designer</span></div>
     <div class="sep"></div>
     <label class="mini">No. <input id="issue-no" type="text" maxlength="6" title="Issue number"></label>
@@ -39,7 +40,7 @@
     <button class="btn sm" id="btn-preflight" title="Check the issue against the printer's requirements">Preflight</button>
     <button class="btn sm primary" id="btn-export" title="Export a print-ready PDF (Ctrl+P)">Export PDF</button>
     <button class="btn sm" id="btn-help" title="Keyboard shortcuts">?</button>
-  </header>
+  </claude-header>
 
   <aside class="side left">
     <h2>Add to page</h2>
@@ -74,8 +75,10 @@
   <script src="js/wordsearch.js"></script>
   <script src="js/render.js"></script>
   <script src="js/templates.js"></script>
+  <script src="js/cloud.js"></script>
   <script src="js/storage.js"></script>
   <script src="js/export.js"></script>
+  <script src="js/raster.js"></script>
   <script src="js/editor.js"></script>
 </body>
 </html>
