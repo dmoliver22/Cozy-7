@@ -1,0 +1,242 @@
+/* The World Post Designer — core model, constants and helpers.
+   Everything on the page is measured in millimetres; type is measured in points. */
+window.WP = window.WP || {};
+(function (WP) {
+  'use strict';
+
+  // PRINTNEWSPAPER single-page dimensions (portrait). Not spreads.
+  WP.FORMATS = {
+    broadsheet: { key: 'broadsheet', name: 'Broadsheet', w: 332, h: 475, inches: '13.07 × 18.70 in', px: '3921 × 5610 px', columns: 6 },
+    tabloid:    { key: 'tabloid',    name: 'Tabloid',    w: 260, h: 370, inches: '10.24 × 14.57 in', px: '3071 × 4370 px', columns: 5 }
+  };
+  WP.PX_PER_MM = 96 / 25.4;      // CSS pixels per millimetre
+  WP.PT_TO_MM = 25.4 / 72;       // one point in millimetres
+  WP.SCHEMA_VERSION = 1;
+
+  WP.FONTS = {
+    headline:    { name: 'Playfair Display (headline serif)', stack: "'Playfair Display', Georgia, 'Times New Roman', serif" },
+    body:        { name: 'PT Serif (body text)',               stack: "'PT Serif', Georgia, 'Times New Roman', serif" },
+    label:       { name: 'Oswald (condensed labels)',          stack: "'Oswald', 'Arial Narrow', Arial, sans-serif" },
+    blackletter: { name: 'UnifrakturCook (blackletter)',       stack: "'UnifrakturCook', 'Old English Text MT', serif" }
+  };
+
+  WP.ACCENT_PRESETS = [
+    { name: 'Vermilion (Japan)', hex: '#B5121B' }, { name: 'Nile blue (Egypt)', hex: '#0E5C8C' },
+    { name: 'Forest (Brazil)', hex: '#1E6B3A' }, { name: 'Lava (Iceland)', hex: '#C2410C' },
+    { name: 'Terracotta (Italy)', hex: '#A3442A' }, { name: 'Marigold (Mexico)', hex: '#C98A12' },
+    { name: 'Ink black', hex: '#111111' }, { name: 'Oxford blue', hex: '#1B2A4A' }
+  ];
+
+  const uid = () => Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-3);
+  const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+  const round = (v, step = 0.5) => Math.round(v / step) * step;
+  const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const deepClone = (o) => JSON.parse(JSON.stringify(o));
+
+  WP.uid = uid; WP.clamp = clamp; WP.round = round; WP.esc = esc; WP.deepClone = deepClone;
+
+  WP.fmt = (issue) => WP.FORMATS[issue.format] || WP.FORMATS.broadsheet;
+
+  /** Column grid geometry for an issue (all in mm). */
+  WP.grid = function (issue) {
+    const f = WP.fmt(issue);
+    const m = Number(issue.margin) || 10;
+    const n = Math.max(1, Number(issue.columns) || f.columns);
+    const g = Number(issue.gutter) || 5;
+    const inner = f.w - 2 * m;
+    const innerH = f.h - 2 * m;
+    const cw = (inner - g * (n - 1)) / n;
+    return {
+      m, n, g, inner, innerH, cw, pageW: f.w, pageH: f.h, right: f.w - m, bottom: f.h - m,
+      x: (i) => m + i * (cw + g),
+      w: (span) => span * cw + (span - 1) * g
+    };
+  };
+
+  /** Replace {tokens} in text with issue values. */
+  WP.tokens = function (text, issue, pageIndex) {
+    if (text == null) return '';
+    const map = {
+      title: issue.title, tagline: issue.tagline, issue: issue.issueNo, destination: issue.destination,
+      date: issue.date, price: issue.price, page: String((pageIndex | 0) + 1), pages: String(issue.pages.length),
+      year: new Date().getFullYear()
+    };
+    return String(text).replace(/\{(\w+)\}/g, (m, k) => (k in map ? String(map[k] ?? '') : m));
+  };
+
+  WP.colorOf = function (c, issue) {
+    if (!c || c === 'ink') return '#000000';
+    if (c === 'accent') return issue.accent || '#B5121B';
+    if (c === 'paper') return '#ffffff';
+    if (c === 'grey') return '#5a5a5a';
+    return c;
+  };
+  WP.fontOf = (f) => (WP.FONTS[f] ? WP.FONTS[f].stack : (f || WP.FONTS.body.stack));
+
+  const PLACEHOLDER_BODY =
+    'Replace this text with your story. Every article in The World Post must earn its place through genuine fascination, so open with the single most surprising fact and let the reader catch up.\n' +
+    'Press Enter once to start a new paragraph. The text flows automatically across the number of columns you choose in the panel on the right, and a red marker appears on the box if the story runs longer than the space.\n' +
+    'Label every story with the original date and place of the event using the Date & place block, so a tale from 1600 can sit beside a discovery from last year without confusing anyone.\n' +
+    'Keep sensational headlines truthful, separate confirmed facts from legends and open mysteries, and keep your sources in the research notes outside the paper.';
+
+  /** Block type definitions: label, default size (mm), default props and the property fields shown in the editor. */
+  const COLOR_OPTS = [['ink', 'Ink (black)'], ['accent', 'Accent colour'], ['grey', 'Grey'], ['paper', 'Paper (white)']];
+  const ALIGN_OPTS = [['left', 'Left'], ['center', 'Centre'], ['right', 'Right']];
+  const FONT_OPTS = [['headline', 'Playfair Display'], ['body', 'PT Serif'], ['label', 'Oswald'], ['blackletter', 'UnifrakturCook']];
+
+  WP.BLOCKS = {
+    masthead: {
+      label: 'Masthead', icon: '🗞', group: 'Structure', size: { w: 'full', h: 52 }, text: false,
+      defaults: { title: '{title}', tagline: '{tagline}', left: 'ISSUE NO. {issue} · {destination}', right: '{date} · {price}', style: 'classic', titleSize: 78, invert: false, color: 'ink' },
+      fields: [
+        ['title', 'Title', 'text'], ['tagline', 'Tagline', 'text'], ['left', 'Left ear', 'text'], ['right', 'Right ear', 'text'],
+        ['style', 'Style', 'select', [['classic', 'Classic serif'], ['blackletter', 'Blackletter'], ['modern', 'Modern condensed']]],
+        ['titleSize', 'Title size (pt)', 'number', { min: 20, max: 200, step: 1 }],
+        ['invert', 'White on accent colour', 'checkbox']
+      ]
+    },
+    sectionhead: {
+      label: 'Section head', icon: '▬', group: 'Structure', size: { w: 'full', h: 14 }, text: 'text',
+      defaults: { text: 'STRANGE BUT TRUE', sub: 'Extraordinary, unusual and surprising real events', size: 20, style: 'rules', align: 'center', color: 'ink', font: 'label' },
+      fields: [
+        ['text', 'Section name', 'text'], ['sub', 'Subtitle (optional)', 'text'],
+        ['style', 'Style', 'select', [['rules', 'Between rules'], ['banner', 'Filled banner'], ['underline', 'Heavy underline']]],
+        ['size', 'Size (pt)', 'number', { min: 6, max: 80, step: 0.5 }], ['align', 'Align', 'select', ALIGN_OPTS],
+        ['font', 'Font', 'select', FONT_OPTS], ['color', 'Colour', 'color']
+      ]
+    },
+    folio: {
+      label: 'Page header / footer', icon: '≡', group: 'Structure', size: { w: 'full', h: 7 }, text: false,
+      defaults: { left: '{title}', center: '{destination} · ISSUE NO. {issue}', right: 'PAGE {page}', size: 8, rule: 'bottom', color: 'ink' },
+      fields: [['left', 'Left', 'text'], ['center', 'Centre', 'text'], ['right', 'Right', 'text'],
+        ['size', 'Size (pt)', 'number', { min: 5, max: 16, step: 0.5 }],
+        ['rule', 'Rule', 'select', [['bottom', 'Below'], ['top', 'Above'], ['both', 'Above and below'], ['none', 'None']]], ['color', 'Colour', 'color']]
+    },
+    headline: {
+      label: 'Headline', icon: 'H', group: 'Text', size: { w: 'full', h: 30 }, text: 'text',
+      defaults: { text: 'Your headline goes here', size: 40, align: 'left', font: 'headline', weight: 900, italic: false, upper: false, leading: 1.02, color: 'ink' },
+      fields: [['text', 'Headline', 'textarea'], ['size', 'Size (pt)', 'number', { min: 6, max: 200, step: 0.5 }], ['leading', 'Line height', 'number', { min: 0.8, max: 2, step: 0.02 }],
+        ['align', 'Align', 'select', ALIGN_OPTS], ['font', 'Font', 'select', FONT_OPTS],
+        ['weight', 'Weight', 'select', [['400', 'Regular'], ['700', 'Bold'], ['900', 'Black']]], ['italic', 'Italic', 'checkbox'], ['upper', 'ALL CAPS', 'checkbox'], ['color', 'Colour', 'color']]
+    },
+    deck: {
+      label: 'Deck / subhead', icon: 'd', group: 'Text', size: { w: 'full', h: 14 }, text: 'text',
+      defaults: { text: 'A one- or two-sentence summary that pulls the reader into the story and promises them something astonishing.', size: 14, align: 'left', font: 'headline', italic: true, leading: 1.25, color: 'ink' },
+      fields: [['text', 'Text', 'textarea'], ['size', 'Size (pt)', 'number', { min: 6, max: 60, step: 0.5 }], ['leading', 'Line height', 'number', { min: 0.8, max: 2, step: 0.02 }],
+        ['align', 'Align', 'select', ALIGN_OPTS], ['font', 'Font', 'select', FONT_OPTS], ['italic', 'Italic', 'checkbox'], ['color', 'Colour', 'color']]
+    },
+    kicker: {
+      label: 'Kicker / label', icon: 'K', group: 'Text', size: { w: 2, h: 6 }, text: 'text',
+      defaults: { text: 'STRANGE BUT TRUE', size: 10, align: 'left', color: 'accent', rule: true, font: 'label' },
+      fields: [['text', 'Label', 'text'], ['size', 'Size (pt)', 'number', { min: 5, max: 40, step: 0.5 }], ['align', 'Align', 'select', ALIGN_OPTS],
+        ['rule', 'Rule above', 'checkbox'], ['font', 'Font', 'select', FONT_OPTS], ['color', 'Colour', 'color']]
+    },
+    dateline: {
+      label: 'Date & place label', icon: '📍', group: 'Text', size: { w: 3, h: 8 }, text: false,
+      defaults: { place: 'TOKYO, JAPAN', date: 'SEPTEMBER 1923', size: 9.5, style: 'bar', color: 'ink', align: 'left' },
+      fields: [['place', 'Place', 'text'], ['date', 'Date or period', 'text'],
+        ['style', 'Style', 'select', [['bar', 'Rule above'], ['tag', 'Filled tag'], ['plain', 'Plain']]],
+        ['size', 'Size (pt)', 'number', { min: 5, max: 30, step: 0.5 }], ['align', 'Align', 'select', ALIGN_OPTS], ['color', 'Colour', 'color']]
+    },
+    byline: {
+      label: 'Byline', icon: 'by', group: 'Text', size: { w: 2, h: 6 }, text: 'text',
+      defaults: { text: 'By Staff Writer · Illustration by Artist Name', size: 8.5, align: 'left', color: 'ink', font: 'label' },
+      fields: [['text', 'Byline', 'text'], ['size', 'Size (pt)', 'number', { min: 5, max: 30, step: 0.5 }], ['align', 'Align', 'select', ALIGN_OPTS], ['font', 'Font', 'select', FONT_OPTS], ['color', 'Colour', 'color']]
+    },
+    body: {
+      label: 'Body text', icon: '¶', group: 'Text', size: { w: 3, h: 90 }, text: 'text',
+      defaults: { text: PLACEHOLDER_BODY, size: 9.5, leading: 1.32, columns: 2, gutter: 5, justify: true, dropcap: true, columnRules: false, fill: 'balance', font: 'body', indent: true, color: 'ink' },
+      fields: [['text', 'Story text (Enter = new paragraph)', 'textarea'],
+        ['columns', 'Columns', 'number', { min: 1, max: 8, step: 1 }], ['gutter', 'Column gap (mm)', 'number', { min: 2, max: 15, step: 0.5 }],
+        ['size', 'Size (pt)', 'number', { min: 5, max: 30, step: 0.25 }], ['leading', 'Line height', 'number', { min: 0.9, max: 2.2, step: 0.02 }],
+        ['font', 'Font', 'select', FONT_OPTS], ['justify', 'Justify', 'checkbox'], ['dropcap', 'Drop cap', 'checkbox'], ['indent', 'Indent paragraphs', 'checkbox'],
+        ['columnRules', 'Rules between columns', 'checkbox'], ['fill', 'Column fill', 'select', [['balance', 'Balanced'], ['auto', 'Fill in order']]], ['color', 'Colour', 'color']]
+    },
+    pullquote: {
+      label: 'Pull quote', icon: '❝', group: 'Text', size: { w: 2, h: 45 }, text: 'text',
+      defaults: { text: '“A line from the story so astonishing that it stops the reader turning the page.”', attribution: '— Who said it, and when', size: 18, style: 'rules', color: 'ink', font: 'headline', align: 'center' },
+      fields: [['text', 'Quote', 'textarea'], ['attribution', 'Attribution', 'text'],
+        ['style', 'Style', 'select', [['rules', 'Between rules'], ['bigquote', 'Big quotation mark'], ['box', 'Shaded box']]],
+        ['size', 'Size (pt)', 'number', { min: 8, max: 60, step: 0.5 }], ['align', 'Align', 'select', ALIGN_OPTS], ['font', 'Font', 'select', FONT_OPTS], ['color', 'Colour', 'color']]
+    },
+    stat: {
+      label: 'Big number', icon: '#', group: 'Text', size: { w: 2, h: 35 }, text: false,
+      defaults: { number: '3,776', unit: 'm', label: 'Height of Mount Fuji, the highest peak in the country', size: 44, color: 'accent', align: 'left' },
+      fields: [['number', 'Number', 'text'], ['unit', 'Unit (optional)', 'text'], ['label', 'Label', 'textarea'],
+        ['size', 'Number size (pt)', 'number', { min: 10, max: 150, step: 1 }], ['align', 'Align', 'select', ALIGN_OPTS], ['color', 'Number colour', 'color']]
+    },
+    image: {
+      label: 'Image', icon: '🖼', group: 'Visual', size: { w: 3, h: 110 }, text: false,
+      defaults: { src: null, fit: 'cover', posX: 50, posY: 50, caption: 'Caption describing the image, with the date and place where it was taken.', credit: 'PHOTO: CREDIT / SOURCE', border: 0, grayscale: false, captionSize: 8, showCaption: true, naturalW: 0, naturalH: 0 },
+      fields: [['fit', 'Fit', 'select', [['cover', 'Fill frame (crop)'], ['contain', 'Fit inside frame']]],
+        ['posX', 'Crop focus X (%)', 'range', { min: 0, max: 100, step: 1 }], ['posY', 'Crop focus Y (%)', 'range', { min: 0, max: 100, step: 1 }],
+        ['showCaption', 'Show caption', 'checkbox'], ['caption', 'Caption', 'textarea'], ['credit', 'Credit', 'text'],
+        ['captionSize', 'Caption size (pt)', 'number', { min: 5, max: 16, step: 0.5 }], ['border', 'Border (mm)', 'number', { min: 0, max: 3, step: 0.1 }], ['grayscale', 'Black & white', 'checkbox']]
+    },
+    rule: {
+      label: 'Rule (line)', icon: '—', group: 'Visual', size: { w: 'full', h: 2 }, text: false,
+      defaults: { orientation: 'h', thickness: 0.4, style: 'solid', color: 'ink' },
+      fields: [['orientation', 'Direction', 'select', [['h', 'Horizontal'], ['v', 'Vertical']]], ['thickness', 'Thickness (mm)', 'number', { min: 0.1, max: 10, step: 0.1 }],
+        ['style', 'Style', 'select', [['solid', 'Solid'], ['double', 'Double'], ['dotted', 'Dotted'], ['dashed', 'Dashed']]], ['color', 'Colour', 'color']]
+    },
+    box: {
+      label: 'Box / panel', icon: '▢', group: 'Visual', size: { w: 2, h: 80 }, text: false,
+      defaults: { fill: '#efe8d8', border: 0, borderColor: 'ink', pattern: 'none', frame: 'none' },
+      fields: [['fill', 'Fill colour', 'colorhex'], ['pattern', 'Pattern', 'select', [['none', 'None'], ['dots', 'Dots'], ['lines', 'Diagonal lines'], ['rules', 'Horizontal rules']]],
+        ['border', 'Border (mm)', 'number', { min: 0, max: 5, step: 0.1 }], ['borderColor', 'Border colour', 'color'],
+        ['frame', 'Frame', 'select', [['none', 'None'], ['double', 'Double frame'], ['corners', 'Corner marks']]]]
+    },
+    wordsearch: {
+      label: 'Word search', icon: '▦', group: 'Games', size: { w: 3, h: 180 }, text: false,
+      defaults: { title: 'WORD SEARCH', intro: 'Find the hidden words. They run forwards, backwards, up, down and diagonally.', words: 'TOKYO, KYOTO, SUSHI, SAKURA, SAMURAI, FUJI, SHINKANSEN, ORIGAMI, KIMONO, HAIKU, SUMO, TEMPLE', size: 13, seed: 1, grid: null, showList: true, color: 'accent' },
+      fields: [['title', 'Title', 'text'], ['intro', 'Instructions', 'textarea'], ['words', 'Words (comma separated)', 'textarea'],
+        ['size', 'Grid size', 'number', { min: 6, max: 24, step: 1 }], ['showList', 'Show word list', 'checkbox'], ['color', 'Title colour', 'color']]
+    }
+  };
+
+  WP.TEXT_TYPES = Object.keys(WP.BLOCKS).filter((k) => WP.BLOCKS[k].text);
+
+  /** Create a block of a type at a position (mm). w may be a column span or 'full'. */
+  WP.newBlock = function (type, issue, over) {
+    const def = WP.BLOCKS[type];
+    if (!def) throw new Error('Unknown block type ' + type);
+    const g = WP.grid(issue);
+    const size = def.size;
+    const w = size.w === 'full' ? g.inner : (typeof size.w === 'number' && size.w <= 8 ? g.w(Math.min(size.w, g.n)) : size.w);
+    const b = Object.assign({ id: uid(), type, x: g.m, y: g.m, w, h: size.h, locked: false }, deepClone(def.defaults), over || {});
+    return b;
+  };
+
+  WP.defaultIssue = function (format) {
+    const f = WP.FORMATS[format] || WP.FORMATS.broadsheet;
+    return {
+      version: WP.SCHEMA_VERSION,
+      title: 'THE WORLD POST',
+      tagline: 'THE MOST FASCINATING TRUE STORIES FROM A DIFFERENT PART OF THE WORLD',
+      issueNo: '001', destination: 'JAPAN', date: 'JANUARY 2027', price: '$14.99',
+      format: f.key, margin: 10, columns: f.columns, gutter: 5, accent: '#B5121B',
+      pages: []
+    };
+  };
+
+  /** Scale every block when the page format changes. */
+  WP.rescaleIssue = function (issue, newFormat) {
+    const from = WP.fmt(issue), to = WP.FORMATS[newFormat];
+    if (!to || from.key === to.key) return issue;
+    const sx = to.w / from.w, sy = to.h / from.h, sf = (to.w - 2 * issue.margin) / (from.w - 2 * issue.margin);
+    const m = issue.margin;
+    issue.pages.forEach((p) => p.blocks.forEach((b) => {
+      b.x = m + (b.x - m) * sf; b.w = b.w * sf;
+      b.y = m + (b.y - m) * ((to.h - 2 * m) / (from.h - 2 * m)); b.h = b.h * ((to.h - 2 * m) / (from.h - 2 * m));
+      ['size', 'titleSize', 'captionSize'].forEach((k) => { if (typeof b[k] === 'number') b[k] = round(b[k] * sf, 0.5); });
+      [b.x, b.y, b.w, b.h] = [b.x, b.y, b.w, b.h].map((v) => round(v, 0.1));
+    }));
+    issue.format = to.key;
+    issue.columns = to.columns;
+    void sx; void sy;
+    return issue;
+  };
+
+  /** Pixel dimensions at 300 DPI for a size in mm. */
+  WP.px300 = (mm) => Math.round(mm / 25.4 * 300);
+})(window.WP);

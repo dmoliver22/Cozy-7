@@ -1,0 +1,17 @@
+{
+  "name": "world-post-designer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Browser-based layout tool for The World Post newspaper, set up for PRINTNEWSPAPER broadsheet and tabloid pages.",
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "export": "node scripts/export-pdf.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.50.0"
+  },
+  "dependencies": {
+    "pdf-lib": "^1.17.1"
+  }
+}
