@@ -69,6 +69,7 @@ window.WP = window.WP || {};
   WP.migrate = function (issue) {
     const base = WP.defaultIssue(issue.format);
     for (const k of Object.keys(base)) if (!(k in issue)) issue[k] = base[k];
+    if (!WP.DESIGNS[issue.design]) issue.design = WP.DEFAULT_DESIGN;
     if (!Array.isArray(issue.pages)) issue.pages = [];
     issue.pages.forEach((p) => {
       if (!p.id) p.id = WP.uid();
@@ -76,7 +77,11 @@ window.WP = window.WP || {};
       p.blocks.forEach((b) => {
         const def = WP.BLOCKS[b.type];
         if (!def) return;
-        for (const k of Object.keys(def.defaults)) if (!(k in b)) b[k] = WP.deepClone(def.defaults[k]);
+        // Files from before the designs existed: keep their look rather than restyle them.
+        if (b.type === 'image' && 'grayscale' in b && !('treatment' in b)) { b.treatment = b.grayscale ? 'bw' : 'none'; delete b.grayscale; }
+        if (b.type === 'kicker' && 'rule' in b && !('style' in b)) { b.style = b.rule ? 'rule' : 'plain'; delete b.rule; }
+        const dd = WP.designOf(issue).blocks[b.type] || {};
+        for (const k of Object.keys(def.defaults)) if (!(k in b)) b[k] = WP.deepClone(k in dd ? dd[k] : def.defaults[k]);
         if (!b.id) b.id = WP.uid();
       });
     });

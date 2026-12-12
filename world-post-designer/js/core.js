@@ -7,17 +7,19 @@ window.WP = window.WP || {};
   // PRINTNEWSPAPER single-page dimensions (portrait). Not spreads.
   WP.FORMATS = {
     broadsheet: { key: 'broadsheet', name: 'Broadsheet', w: 332, h: 475, inches: '13.07 × 18.70 in', px: '3921 × 5610 px', columns: 6 },
-    tabloid:    { key: 'tabloid',    name: 'Tabloid',    w: 260, h: 370, inches: '10.24 × 14.57 in', px: '3071 × 4370 px', columns: 5 }
+    tabloid:    { key: 'tabloid',    name: 'Tabloid',    w: 260, h: 370, inches: '10.24 × 14.57 in', px: '3071 × 4370 px', columns: 6 }
   };
   WP.PX_PER_MM = 96 / 25.4;      // CSS pixels per millimetre
   WP.PT_TO_MM = 25.4 / 72;       // one point in millimetres
-  WP.SCHEMA_VERSION = 1;
+  WP.SCHEMA_VERSION = 2;
 
   WP.FONTS = {
     headline:    { name: 'Playfair Display (headline serif)', stack: "'Playfair Display', Georgia, 'Times New Roman', serif" },
     body:        { name: 'PT Serif (body text)',               stack: "'PT Serif', Georgia, 'Times New Roman', serif" },
     label:       { name: 'Oswald (condensed labels)',          stack: "'Oswald', 'Arial Narrow', Arial, sans-serif" },
-    blackletter: { name: 'UnifrakturCook (blackletter)',       stack: "'UnifrakturCook', 'Old English Text MT', serif" }
+    blackletter: { name: 'UnifrakturCook (blackletter)',       stack: "'UnifrakturCook', 'Old English Text MT', serif" },
+    masthead:    { name: 'Playfair Display (masthead)',        stack: "'Playfair Display', Georgia, 'Times New Roman', serif" },
+    deck:        { name: 'Playfair Display (deck)',            stack: "'Playfair Display', Georgia, 'Times New Roman', serif" }
   };
 
   WP.ACCENT_PRESETS = [
@@ -71,7 +73,15 @@ window.WP = window.WP || {};
     if (c === 'grey') return '#5a5a5a';
     return c;
   };
-  WP.fontOf = (f) => (WP.FONTS[f] ? WP.FONTS[f].stack : (f || WP.FONTS.body.stack));
+  // WP.fontOf(role, issue) is defined in designs.js: the typeface behind a role depends on the issue's design.
+  /** "TOKYO, JAPAN" → "Tokyo, Japan" for small-capital settings; mixed-case text is left as written. */
+  WP.titleCase = function (s) {
+    s = String(s == null ? '' : s);
+    if (s !== s.toUpperCase()) return s;
+    return s.toLowerCase().replace(/(^|[\s\-–—(\/"“'])(\p{L})/gu, (m, a, c) => a + c.toUpperCase());
+  };
+  /** Like titleCase, but word by word: "Edition No. 001: JAPAN" → "Edition No. 001: Japan". */
+  WP.titleWords = (s) => String(s == null ? '' : s).split(/(\s+)/).map((w) => (w.length > 1 && w === w.toUpperCase() ? WP.titleCase(w) : w)).join('');
 
   const PLACEHOLDER_BODY =
     'Replace this text with your story. Every article in The World Post must earn its place through genuine fascination, so open with the single most surprising fact and let the reader catch up.\n' +
@@ -87,10 +97,10 @@ window.WP = window.WP || {};
   WP.BLOCKS = {
     masthead: {
       label: 'Masthead', icon: '🗞', group: 'Structure', size: { w: 'full', h: 52 }, text: false,
-      defaults: { title: '{title}', tagline: '{tagline}', left: 'ISSUE NO. {issue} · {destination}', right: '{date} · {price}', style: 'classic', titleSize: 78, invert: false, color: 'ink' },
+      defaults: { title: '{title}', tagline: '{tagline}', edition: 'Edition No. {issue}: {destination}', left: 'ISSUE NO. {issue} · {destination}', right: '{date} · {price}', style: 'classic', titleSize: 78, invert: false, color: 'ink' },
       fields: [
-        ['title', 'Title', 'text'], ['tagline', 'Tagline', 'text'], ['left', 'Left ear', 'text'], ['right', 'Right ear', 'text'],
-        ['style', 'Style', 'select', [['classic', 'Classic serif'], ['blackletter', 'Blackletter'], ['modern', 'Modern condensed']]],
+        ['title', 'Title', 'text'], ['tagline', 'Tagline', 'text'], ['edition', 'Edition line (nameplate style)', 'text'], ['left', 'Left ear', 'text'], ['right', 'Right ear', 'text'],
+        ['style', 'Style', 'select', [['classic', 'Classic serif between double rules'], ['edition', 'Nameplate with edition line'], ['blackletter', 'Blackletter'], ['modern', 'Modern condensed']]],
         ['titleSize', 'Title size (pt)', 'number', { min: 20, max: 200, step: 1 }],
         ['invert', 'White on accent colour', 'checkbox']
       ]
@@ -100,21 +110,22 @@ window.WP = window.WP || {};
       defaults: { text: 'STRANGE BUT TRUE', sub: 'Extraordinary, unusual and surprising real events', size: 20, style: 'rules', align: 'center', color: 'ink', font: 'label' },
       fields: [
         ['text', 'Section name', 'text'], ['sub', 'Subtitle (optional)', 'text'],
-        ['style', 'Style', 'select', [['rules', 'Between rules'], ['banner', 'Filled banner'], ['underline', 'Heavy underline']]],
+        ['style', 'Style', 'select', [['rules', 'Between rules'], ['ornament', 'Between rules, with ornaments'], ['tab', 'Solid tab on a rule'], ['banner', 'Filled banner'], ['underline', 'Heavy underline']]],
         ['size', 'Size (pt)', 'number', { min: 6, max: 80, step: 0.5 }], ['align', 'Align', 'select', ALIGN_OPTS],
         ['font', 'Font', 'select', FONT_OPTS], ['color', 'Colour', 'color']
       ]
     },
     folio: {
       label: 'Page header / footer', icon: '≡', group: 'Structure', size: { w: 'full', h: 7 }, text: false,
-      defaults: { left: '{title}', center: '{destination} · ISSUE NO. {issue}', right: 'PAGE {page}', size: 8, rule: 'bottom', color: 'ink' },
+      defaults: { left: '{title}', center: '{destination} · ISSUE NO. {issue}', right: 'PAGE {page}', size: 8, style: 'caps', rule: 'bottom', color: 'ink' },
       fields: [['left', 'Left', 'text'], ['center', 'Centre', 'text'], ['right', 'Right', 'text'],
+        ['style', 'Lettering', 'select', [['caps', 'Condensed capitals'], ['smallcaps', 'Serif small capitals']]],
         ['size', 'Size (pt)', 'number', { min: 5, max: 16, step: 0.5 }],
         ['rule', 'Rule', 'select', [['bottom', 'Below'], ['top', 'Above'], ['both', 'Above and below'], ['none', 'None']]], ['color', 'Colour', 'color']]
     },
     headline: {
       label: 'Headline', icon: 'H', group: 'Text', size: { w: 'full', h: 30 }, text: 'text',
-      defaults: { text: 'Your headline goes here', size: 40, align: 'left', font: 'headline', weight: 900, italic: false, upper: false, leading: 1.02, color: 'ink' },
+      defaults: { text: 'Your headline goes here', size: 40, align: 'left', font: 'headline', weight: 900, italic: false, upper: false, leading: 0.98, color: 'ink' },
       fields: [['text', 'Headline', 'textarea'], ['size', 'Size (pt)', 'number', { min: 6, max: 200, step: 0.5 }], ['leading', 'Line height', 'number', { min: 0.8, max: 2, step: 0.02 }],
         ['align', 'Align', 'select', ALIGN_OPTS], ['font', 'Font', 'select', FONT_OPTS],
         ['weight', 'Weight', 'select', [['400', 'Regular'], ['700', 'Bold'], ['900', 'Black']]], ['italic', 'Italic', 'checkbox'], ['upper', 'ALL CAPS', 'checkbox'], ['color', 'Colour', 'color']]
@@ -127,15 +138,15 @@ window.WP = window.WP || {};
     },
     kicker: {
       label: 'Kicker / label', icon: 'K', group: 'Text', size: { w: 2, h: 6 }, text: 'text',
-      defaults: { text: 'STRANGE BUT TRUE', size: 10, align: 'left', color: 'accent', rule: true, font: 'label' },
+      defaults: { text: 'STRANGE BUT TRUE', size: 10, align: 'left', color: 'accent', style: 'rule', font: 'label' },
       fields: [['text', 'Label', 'text'], ['size', 'Size (pt)', 'number', { min: 5, max: 40, step: 0.5 }], ['align', 'Align', 'select', ALIGN_OPTS],
-        ['rule', 'Rule above', 'checkbox'], ['font', 'Font', 'select', FONT_OPTS], ['color', 'Colour', 'color']]
+        ['style', 'Style', 'select', [['rule', 'Rule above'], ['tab', 'Solid tab (white lettering)'], ['plain', 'Plain']]], ['font', 'Font', 'select', FONT_OPTS], ['color', 'Colour', 'color']]
     },
     dateline: {
       label: 'Date & place label', icon: '📍', group: 'Text', size: { w: 3, h: 8 }, text: false,
       defaults: { place: 'TOKYO, JAPAN', date: 'SEPTEMBER 1923', size: 9.5, style: 'bar', color: 'ink', align: 'left' },
       fields: [['place', 'Place', 'text'], ['date', 'Date or period', 'text'],
-        ['style', 'Style', 'select', [['bar', 'Rule above'], ['tag', 'Filled tag'], ['plain', 'Plain']]],
+        ['style', 'Style', 'select', [['bar', 'Capitals under a rule'], ['smallcaps', 'Serif small capitals'], ['tag', 'Filled tag'], ['plain', 'Plain capitals']]],
         ['size', 'Size (pt)', 'number', { min: 5, max: 30, step: 0.5 }], ['align', 'Align', 'select', ALIGN_OPTS], ['color', 'Colour', 'color']]
     },
     byline: {
@@ -167,11 +178,12 @@ window.WP = window.WP || {};
     },
     image: {
       label: 'Image', icon: '🖼', group: 'Visual', size: { w: 3, h: 110 }, text: false,
-      defaults: { src: null, fit: 'cover', posX: 50, posY: 50, caption: 'Caption describing the image, with the date and place where it was taken.', credit: 'PHOTO: CREDIT / SOURCE', border: 0, grayscale: false, captionSize: 8, showCaption: true, naturalW: 0, naturalH: 0 },
-      fields: [['fit', 'Fit', 'select', [['cover', 'Fill frame (crop)'], ['contain', 'Fit inside frame']]],
+      defaults: { src: null, fit: 'cover', posX: 50, posY: 50, caption: 'Caption describing the picture, with the date and place it shows.', credit: 'ILLUSTRATION: ARTIST / SOURCE', border: 0, treatment: 'none', captionSize: 8, showCaption: true, naturalW: 0, naturalH: 0 },
+      fields: [['treatment', 'Treatment', 'select', [['none', 'As supplied (colour)'], ['engraving', 'Engraving: black & white, crisp'], ['bw', 'Archival photo: high-contrast black & white'], ['duotone', 'Poster duotone in the accent colour']]],
+        ['fit', 'Fit', 'select', [['cover', 'Fill frame (crop)'], ['contain', 'Fit inside frame']]],
         ['posX', 'Crop focus X (%)', 'range', { min: 0, max: 100, step: 1 }], ['posY', 'Crop focus Y (%)', 'range', { min: 0, max: 100, step: 1 }],
         ['showCaption', 'Show caption', 'checkbox'], ['caption', 'Caption', 'textarea'], ['credit', 'Credit', 'text'],
-        ['captionSize', 'Caption size (pt)', 'number', { min: 5, max: 16, step: 0.5 }], ['border', 'Border (mm)', 'number', { min: 0, max: 3, step: 0.1 }], ['grayscale', 'Black & white', 'checkbox']]
+        ['captionSize', 'Caption size (pt)', 'number', { min: 5, max: 16, step: 0.5 }], ['border', 'Plate line / border (mm)', 'number', { min: 0, max: 3, step: 0.05 }]]
     },
     rule: {
       label: 'Rule (line)', icon: '—', group: 'Visual', size: { w: 'full', h: 2 }, text: false,
@@ -181,8 +193,10 @@ window.WP = window.WP || {};
     },
     box: {
       label: 'Box / panel', icon: '▢', group: 'Visual', size: { w: 2, h: 80 }, text: false,
-      defaults: { fill: '#efe8d8', border: 0, borderColor: 'ink', pattern: 'none', frame: 'none' },
-      fields: [['fill', 'Fill colour', 'colorhex'], ['pattern', 'Pattern', 'select', [['none', 'None'], ['dots', 'Dots'], ['lines', 'Diagonal lines'], ['rules', 'Horizontal rules']]],
+      defaults: { fill: '#efe8d8', fillAccent: false, shape: 'rect', border: 0, borderColor: 'ink', pattern: 'none', frame: 'none' },
+      fields: [['fill', 'Fill colour', 'colorhex'], ['fillAccent', 'Fill with the accent colour', 'checkbox'],
+        ['shape', 'Shape', 'select', [['rect', 'Rectangle'], ['circle', 'Circle / oval'], ['arch', 'Arch (rounded top)'], ['pill', 'Rounded (pill)']]],
+        ['pattern', 'Pattern', 'select', [['none', 'None'], ['dots', 'Dots'], ['lines', 'Diagonal lines'], ['rules', 'Horizontal rules']]],
         ['border', 'Border (mm)', 'number', { min: 0, max: 5, step: 0.1 }], ['borderColor', 'Border colour', 'color'],
         ['frame', 'Frame', 'select', [['none', 'None'], ['double', 'Double frame'], ['corners', 'Corner marks']]]]
     },
@@ -203,14 +217,16 @@ window.WP = window.WP || {};
     const g = WP.grid(issue);
     const size = def.size;
     const w = size.w === 'full' ? g.inner : (typeof size.w === 'number' && size.w <= 8 ? g.w(Math.min(size.w, g.n)) : size.w);
-    const b = Object.assign({ id: uid(), type, x: g.m, y: g.m, w, h: size.h, locked: false }, deepClone(def.defaults), over || {});
+    const dd = (WP.designOf ? WP.designOf(issue).blocks[type] : null) || {};
+    const b = Object.assign({ id: uid(), type, x: g.m, y: g.m, w, h: size.h, locked: false }, deepClone(def.defaults), deepClone(dd), over || {});
     return b;
   };
 
-  WP.defaultIssue = function (format) {
+  WP.defaultIssue = function (format, design) {
     const f = WP.FORMATS[format] || WP.FORMATS.broadsheet;
     return {
       version: WP.SCHEMA_VERSION,
+      design: (WP.DESIGNS && WP.DESIGNS[design]) ? design : (WP.DEFAULT_DESIGN || 'expedition'),
       title: 'THE WORLD POST',
       tagline: 'THE MOST FASCINATING TRUE STORIES FROM A DIFFERENT PART OF THE WORLD',
       issueNo: '001', destination: 'JAPAN', date: 'JANUARY 2027', price: '$14.99',

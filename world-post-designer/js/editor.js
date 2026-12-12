@@ -173,11 +173,11 @@ window.WP = window.WP || {};
     const secSel = h('select', null, Object.keys(WP.SECTIONS).filter((s) => s !== 'NEXT MONTH').map((s) => h('option', { value: s }, s)));
     Object.entries(WP.TEMPLATES).forEach(([key, t]) => {
       const preview = h('div', { class: 'tpl-preview' });
-      const tmp = WP.deepClone(S.issue); tmp.pages[S.cur] = { id: 'x', blocks: [] }; WP.applyTemplate(tmp, S.cur, key, { section: 'HISTORY' });
+      const tmp = WP.deepClone(S.issue); tmp.pages[S.cur] = { id: 'x', blocks: [] }; WP.applyTemplate(tmp, S.cur, key, WP.templateOptions(key, 'HISTORY', S.cur, S.issue));
       const f = WP.fmt(tmp); const k = 110 / (f.w * WP.PX_PER_MM);
       const sh = WP.renderSheet(tmp, S.cur, { mode: 'thumb' }); sh.style.transform = `scale(${k})`;
       preview.style.height = f.h * WP.PX_PER_MM * k + 'px'; preview.append(sh);
-      list.append(h('div', { class: 'tpl', onclick: () => { WP.applyTemplate(S.issue, S.cur, key, { section: secSel.value }); S.sel = null; commit(); renderAll(); closeModal(); toast(`Template "${t.name}" applied to page ${S.cur + 1}`); } },
+      list.append(h('div', { class: 'tpl', onclick: () => { WP.applyTemplate(S.issue, S.cur, key, WP.templateOptions(key, secSel.value, S.cur, S.issue)); S.sel = null; commit(); renderAll(); closeModal(); toast(`Template "${t.name}" applied to page ${S.cur + 1}`); } },
         preview, h('div', { class: 'tpl-name' }, t.name), h('div', { class: 'tpl-desc' }, t.desc)));
     });
     modal(`Choose a template for page ${S.cur + 1}`, h('div', null,
@@ -448,6 +448,8 @@ window.WP = window.WP || {};
   function fieldControl(b, [key, label, type, opt]) {
     const wrap = h('label', { class: 'field f-' + type }, h('span', null, label));
     const isNum = typeof WP.BLOCKS[b.type].defaults[key] === 'number';
+    if (type === 'select' && key === 'font') opt = WP.fontOptions(S.issue);
+    if (type === 'select' && key === 'weight') opt = WP.headWeights(S.issue);
     let inp;
     if (type === 'textarea') { inp = h('textarea', { rows: key === 'text' ? 7 : 3 }); inp.value = b[key] ?? ''; inp.addEventListener('input', () => updateBlock(b, key, inp.value, { soon: true })); }
     else if (type === 'text') { inp = h('input', { type: 'text' }); inp.value = b[key] ?? ''; inp.addEventListener('input', () => updateBlock(b, key, inp.value, { soon: true })); }
@@ -469,6 +471,29 @@ window.WP = window.WP || {};
     return wrap;
   }
 
+  /** A miniature front page rendered in a design, for the design cards. */
+  function designPreview(designKey, format, width) {
+    const tmp = WP.buildDefaultIssue ? WP.defaultIssue(format || S.issue.format, designKey) : null;
+    if (S.issue) ['title', 'tagline', 'issueNo', 'destination', 'date', 'price', 'accent'].forEach((k) => { tmp[k] = S.issue[k]; });
+    tmp.pages.push({ id: 'x', blocks: [] }); WP.applyTemplate(tmp, 0, 'front', {});
+    const f = WP.fmt(tmp); const k = width / (f.w * WP.PX_PER_MM);
+    const sh = WP.renderSheet(tmp, 0, { mode: 'thumb', newsprint: true }); sh.style.transform = `scale(${k})`;
+    return h('div', { class: 'design-preview', style: `width:${width}px;height:${(f.h * WP.PX_PER_MM * k).toFixed(0)}px` }, sh);
+  }
+  /** Two cards, one per design. onpick(key) is called when one is chosen. */
+  function designCards(current, format, onpick, width) {
+    return h('div', { class: 'design-cards' }, WP.DESIGN_LIST.map((d) => h('div', { class: 'design-card' + (d.key === current ? ' on' : ''), role: 'button', tabindex: 0, title: d.desc,
+      onclick: () => onpick(d.key), onkeydown: (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onpick(d.key); } } },
+      designPreview(d.key, format, width || 120),
+      h('div', { class: 'design-name' }, `${d.order}. ${d.name}`),
+      h('div', { class: 'design-line' }, d.line))));
+  }
+  function switchDesign(key) {
+    if (!S.issue || key === S.issue.design) return;
+    finishEdit(); WP.applyDesign(S.issue, key); commit(); renderAll();
+    toast(`Design switched to ${WP.DESIGNS[key].name}. Typefaces, rules, labels and pictures follow; your layout and text stay.`);
+  }
+
   function renderIssueProps() {
     const I = S.issue; const f = WP.fmt(I);
     dom.propsTitle.textContent = 'Issue & page settings';
@@ -487,6 +512,9 @@ window.WP = window.WP || {};
         h('button', { class: 'btn sm', onclick: () => addPages(4) }, '+ Add 4 pages')),
       h('p', { class: 'hint' + (I.pages.length % 4 ? ' bad' : '') }, I.pages.length % 4 ? `${I.pages.length} pages: newspapers print in multiples of four.` : `${I.pages.length} pages: a multiple of four, as printers require.`));
     dom.props.append(pg);
+
+    const d = WP.designOf(I);
+    dom.props.append(grp('Design', designCards(d.key, I.format, switchDesign), h('p', { class: 'hint' }, d.desc)));
 
     dom.props.append(grp('Issue', text('title', 'Newspaper title'), text('tagline', 'Tagline'), text('issueNo', 'Issue number'), text('destination', 'Destination'), text('date', 'Issue date'), text('price', 'Price'),
       h('p', { class: 'hint' }, 'Use {title}, {tagline}, {issue}, {destination}, {date}, {price}, {page} and {pages} inside any text and they fill in automatically.')));
@@ -618,13 +646,23 @@ window.WP = window.WP || {};
   }
 
   function newIssueDialog() {
-    modal('Start a new issue?', h('p', null, 'This replaces the current issue in the editor. Download your project file first if you want to keep it.'),
-      [{ label: 'Cancel' }, { label: 'Save current file, then new', onclick: () => { WP.storage.download(S.issue).then(resetIssue).catch((e) => toast(e.message || 'Could not save the file')); } }, { label: 'New issue', cls: 'danger', onclick: resetIssue }]);
+    const pick = { design: S.issue ? S.issue.design : WP.DEFAULT_DESIGN, format: S.issue ? S.issue.format : 'broadsheet' };
+    const fsel = h('select', null, Object.values(WP.FORMATS).map((x) => h('option', { value: x.key }, `${x.name} — ${x.w} × ${x.h} mm`)));
+    fsel.value = pick.format; fsel.addEventListener('change', () => { pick.format = fsel.value; });
+    const cardsHost = h('div', null);
+    const drawCards = () => cardsHost.replaceChildren(designCards(pick.design, pick.format, (k) => { pick.design = k; drawCards(); }, 150));
+    drawCards();
+    const go = () => resetIssue(pick.design, pick.format);
+    modal('Start a new issue', h('div', null,
+      h('p', { class: 'muted' }, 'Choose the design and the page size. This replaces the current issue in the editor; save your project file first if you want to keep it.'),
+      cardsHost,
+      h('label', { class: 'field' }, h('span', null, 'Page format'), fsel)),
+      [{ label: 'Cancel' }, { label: 'Save current file, then new', onclick: () => { WP.storage.download(S.issue).then(go).catch((e) => toast(e.message || 'Could not save the file')); } }, { label: 'New issue', cls: 'primary', onclick: go }], { wide: true });
   }
-  function resetIssue() { applyIssue(WP.buildDefaultIssue(S.issue ? S.issue.format : 'broadsheet')); autosave(); toast('New 16-page issue created'); }
+  function resetIssue(design, format) { applyIssue(WP.buildDefaultIssue(format || (S.issue ? S.issue.format : 'broadsheet'), design || (S.issue ? S.issue.design : WP.DEFAULT_DESIGN))); autosave(); toast(`New 16-page issue created in the ${WP.designOf(S.issue).name} design`); }
 
   function helpDialog() {
-    const rows = [['Double-click a text block', 'Edit text in place (Esc to finish)'], ['Double-click an image', 'Choose a picture'], ['Drag / drag handles', 'Move / resize (Shift: keep direction or ratio, Alt: no snapping)'], ['Arrow keys', 'Nudge 1 mm (Shift 5 mm, Alt 0.1 mm)'], ['Delete', 'Remove block'], ['Ctrl+D', 'Duplicate block'], ['Ctrl+C / X / V', 'Copy, cut, paste blocks (also across pages); paste a picture from the clipboard'], ['Ctrl+Z / Ctrl+Shift+Z', 'Undo / redo'], ['Ctrl+S', 'Download project file'], ['Ctrl+P', 'Export PDF'], ['Page Up / Page Down', 'Previous / next page'], ['+ / − / 0', 'Zoom in / out / fit']];
+    const rows = [['Double-click a text block', 'Edit text in place (Esc to finish)'], ['Double-click an image', 'Choose a picture'], ['Drag / drag handles', 'Move / resize (Shift: keep direction or ratio, Alt: no snapping)'], ['Arrow keys', 'Nudge 1 mm (Shift 5 mm, Alt 0.1 mm)'], ['Delete', 'Remove block'], ['Ctrl+D', 'Duplicate block'], ['Ctrl+C / X / V', 'Copy, cut, paste blocks (also across pages); paste a picture from the clipboard'], ['Ctrl+Z / Ctrl+Shift+Z', 'Undo / redo'], ['Ctrl+S', 'Download project file'], ['Ctrl+P', 'Export PDF'], ['Issue settings → Design', 'Switch between the two designs at any time'], ['Page Up / Page Down', 'Previous / next page'], ['+ / − / 0', 'Zoom in / out / fit']];
     modal('Keyboard & mouse', h('table', { class: 'keys' }, rows.map(([k, v]) => h('tr', null, h('td', null, h('kbd', null, k)), h('td', null, v)))), [{ label: 'Close' }]);
   }
 

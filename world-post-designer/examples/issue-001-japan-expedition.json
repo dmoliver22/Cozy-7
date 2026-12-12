@@ -1,5 +1,6 @@
 {
- "version": 1,
+ "version": 2,
+ "design": "expedition",
  "title": "THE WORLD POST",
  "tagline": "THE MOST FASCINATING TRUE STORIES FROM A DIFFERENT PART OF THE WORLD",
  "issueNo": "001",
@@ -13,10 +14,10 @@
  "accent": "#B5121B",
  "pages": [
   {
-   "id": "v3folinhf88",
+   "id": "i1s2e1eeaqw",
    "blocks": [
     {
-     "id": "yz20m9hkf88",
+     "id": "0cjfvjjeaqw",
      "type": "masthead",
      "x": 10,
      "y": 10,
@@ -25,6 +26,7 @@
      "locked": false,
      "title": "{title}",
      "tagline": "{tagline}",
+     "edition": "Edition No. {issue}: {destination}",
      "left": "ISSUE NO. {issue} · {destination}",
      "right": "{date} · {price}",
      "style": "classic",
@@ -33,7 +35,7 @@
      "color": "ink"
     },
     {
-     "id": "o9ahyfi7f88",
+     "id": "khdumgxwaqw",
      "type": "kicker",
      "x": 10,
      "y": 68,
@@ -44,11 +46,11 @@
      "size": 10,
      "align": "left",
      "color": "accent",
-     "rule": false,
+     "style": "plain",
      "font": "label"
     },
     {
-     "id": "jcjq3k3bf88",
+     "id": "q6co2yunaqw",
      "type": "headline",
      "x": 10,
      "y": 76,
@@ -62,11 +64,11 @@
      "weight": 900,
      "italic": false,
      "upper": false,
-     "leading": 1.02,
+     "leading": 0.96,
      "color": "ink"
     },
     {
-     "id": "2xeez9nhf88",
+     "id": "u0sdobx2aqw",
      "type": "deck",
      "x": 10,
      "y": 118,
@@ -76,13 +78,13 @@
      "text": "A one- or two-sentence summary that pulls the reader into the story and promises them something astonishing.",
      "size": 15,
      "align": "left",
-     "font": "headline",
+     "font": "deck",
      "italic": true,
      "leading": 1.25,
      "color": "ink"
     },
     {
-     "id": "54pj2s6of88",
+     "id": "758gqvnpaqw",
      "type": "image",
      "x": 10,
      "y": 136,
@@ -93,17 +95,17 @@
      "fit": "cover",
      "posX": 50,
      "posY": 50,
-     "caption": "Caption describing the image, with the date and place where it was taken.",
-     "credit": "PHOTO: CREDIT / SOURCE",
-     "border": 0,
-     "grayscale": false,
+     "caption": "Caption describing the picture, with the date and place it shows.",
+     "credit": "ILLUSTRATION: ARTIST / SOURCE",
+     "border": 0.25,
+     "treatment": "engraving",
      "captionSize": 8,
      "showCaption": true,
      "naturalW": 0,
      "naturalH": 0
     },
     {
-     "id": "hw2b68txf88",
+     "id": "iv4stiubaqw",
      "type": "dateline",
      "x": 221.3,
      "y": 136,
@@ -118,7 +120,7 @@
      "align": "left"
     },
     {
-     "id": "ydxwklcdf88",
+     "id": "iqaige27aqw",
      "type": "body",
      "x": 221.3,
      "y": 146,
@@ -139,7 +141,7 @@
      "color": "ink"
     },
     {
-     "id": "tpxa7k5gf88",
+     "id": "fh7pouqzaqw",
      "type": "rule",
      "x": 10,
      "y": 302,
@@ -152,7 +154,7 @@
      "color": "ink"
     },
     {
-     "id": "k0vc209ff88",
+     "id": "0wdjk450aqw",
      "type": "kicker",
      "x": 10,
      "y": 306,
@@ -163,11 +165,11 @@
      "size": 10,
      "align": "left",
      "color": "accent",
-     "rule": true,
+     "style": "rule",
      "font": "label"
     },
     {
-     "id": "49dieq57f88",
+     "id": "oxcxzmewaqw",
      "type": "headline",
      "x": 10,
      "y": 314,
@@ -181,11 +183,11 @@
      "weight": 900,
      "italic": false,
      "upper": false,
-     "leading": 1.02,
+     "leading": 0.96,
      "color": "ink"
     },
     {
-     "id": "3mrqisu4f88",
+     "id": "2s4p7fgmaqw",
      "type": "dateline",
      "x": 10,
      "y": 340,
@@ -200,7 +202,7 @@
      "align": "left"
     },
     {
-     "id": "xlpibwamf88",
+     "id": "tmxeg0loaqw",
      "type": "body",
      "x": 10,
      "y": 350,
@@ -221,7 +223,7 @@
      "color": "ink"
     },
     {
-     "id": "ze441owgf88",
+     "id": "xspc1cvxaqw",
      "type": "box",
      "x": 221.3,
      "y": 306,
@@ -229,13 +231,15 @@
      "h": 159,
      "locked": false,
      "fill": "#efe8d8",
+     "fillAccent": false,
+     "shape": "rect",
      "border": 0,
      "borderColor": "ink",
      "pattern": "none",
      "frame": "double"
     },
     {
-     "id": "lmng42rgf88",
+     "id": "jn9woov6aqw",
      "type": "kicker",
      "x": 225.3,
      "y": 312,
@@ -246,18 +250,18 @@
      "size": 10,
      "align": "left",
      "color": "ink",
-     "rule": true,
+     "style": "rule",
      "font": "label"
     },
     {
-     "id": "svf10uubf88",
+     "id": "c86mmzazaqw",
      "type": "body",
      "x": 225.3,
      "y": 324,
      "w": 92.7,
      "h": 136,
      "locked": false,
-     "text": "Strange but True · page 3\nHistory · page 4\nScience & Discovery · page 6\nThe Natural World · page 8\nPeople · page 10\nCulture & Everyday Life · page 12\nGames & Activities · page 15\nNext month · page 16",
+     "text": "Strange but True · page 3\nHistory · page 4\nScience & Discovery · page 6\nThe illustrated map · pages 8–9\nPeople · page 10\nCulture & Everyday Life · page 12\nThe Natural World · page 13\nGames & Activities · page 15\nNext month · page 16",
      "size": 10,
      "leading": 1.6,
      "columns": 1,
@@ -273,10 +277,10 @@
    ]
   },
   {
-   "id": "dw3mempqf88",
+   "id": "dhtiw671aqw",
    "blocks": [
     {
-     "id": "7pkxzbg2f88",
+     "id": "znyxti4maqw",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -287,11 +291,12 @@
      "center": "{destination} · ISSUE NO. {issue}",
      "right": "PAGE {page}",
      "size": 8,
+     "style": "caps",
      "rule": "bottom",
      "color": "ink"
     },
     {
-     "id": "smyqstjgf88",
+     "id": "tzi3m39naqw",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -301,13 +306,13 @@
      "text": "HISTORY",
      "sub": "Remarkable events, forgotten people and extraordinary episodes from the past",
      "size": 20,
-     "style": "rules",
+     "style": "ornament",
      "align": "center",
      "color": "ink",
      "font": "label"
     },
     {
-     "id": "qooavsevf88",
+     "id": "w1ddncd5aqw",
      "type": "headline",
      "x": 10,
      "y": 40,
@@ -321,11 +326,11 @@
      "weight": 900,
      "italic": false,
      "upper": false,
-     "leading": 1.02,
+     "leading": 0.96,
      "color": "ink"
     },
     {
-     "id": "v9uo2kjtf88",
+     "id": "emhlx84faqw",
      "type": "deck",
      "x": 10,
      "y": 74,
@@ -335,13 +340,13 @@
      "text": "A one- or two-sentence summary that pulls the reader into the story and promises them something astonishing.",
      "size": 14,
      "align": "left",
-     "font": "headline",
+     "font": "deck",
      "italic": true,
      "leading": 1.25,
      "color": "ink"
     },
     {
-     "id": "xw21xl3ef88",
+     "id": "1iig00cqaqw",
      "type": "dateline",
      "x": 221.3,
      "y": 74,
@@ -356,7 +361,7 @@
      "align": "right"
     },
     {
-     "id": "14l50wzuf88",
+     "id": "cgd4vhu1aqw",
      "type": "byline",
      "x": 10,
      "y": 90,
@@ -370,7 +375,7 @@
      "font": "label"
     },
     {
-     "id": "bmijb6epf88",
+     "id": "rscq19n0aqw",
      "type": "image",
      "x": 168.5,
      "y": 99,
@@ -381,17 +386,17 @@
      "fit": "cover",
      "posX": 50,
      "posY": 50,
-     "caption": "Caption describing the image, with the date and place where it was taken.",
-     "credit": "PHOTO: CREDIT / SOURCE",
-     "border": 0,
-     "grayscale": false,
+     "caption": "Caption describing the picture, with the date and place it shows.",
+     "credit": "ILLUSTRATION: ARTIST / SOURCE",
+     "border": 0.25,
+     "treatment": "engraving",
      "captionSize": 8,
      "showCaption": true,
      "naturalW": 0,
      "naturalH": 0
     },
     {
-     "id": "s4q2pcyhf88",
+     "id": "zlmky9ryaqw",
      "type": "body",
      "x": 10,
      "y": 99,
@@ -412,7 +417,7 @@
      "color": "ink"
     },
     {
-     "id": "8sfnwl0vf88",
+     "id": "ewsrk4q7aqw",
      "type": "body",
      "x": 10,
      "y": 222,
@@ -433,7 +438,7 @@
      "color": "ink"
     },
     {
-     "id": "lfvzkirxf88",
+     "id": "8amn4aw7aqw",
      "type": "pullquote",
      "x": 221.3,
      "y": 222,
@@ -445,11 +450,11 @@
      "size": 18,
      "style": "rules",
      "color": "ink",
-     "font": "headline",
+     "font": "deck",
      "align": "center"
     },
     {
-     "id": "ezcf0pr3f88",
+     "id": "bmsl7c32aqw",
      "type": "stat",
      "x": 221.3,
      "y": 285,
@@ -464,7 +469,7 @@
      "align": "left"
     },
     {
-     "id": "7nul0v98f88",
+     "id": "3ja6w1iraqw",
      "type": "image",
      "x": 221.3,
      "y": 332,
@@ -475,10 +480,10 @@
      "fit": "cover",
      "posX": 50,
      "posY": 50,
-     "caption": "Caption describing the image, with the date and place where it was taken.",
-     "credit": "PHOTO: CREDIT / SOURCE",
-     "border": 0,
-     "grayscale": false,
+     "caption": "Caption describing the picture, with the date and place it shows.",
+     "credit": "ILLUSTRATION: ARTIST / SOURCE",
+     "border": 0.25,
+     "treatment": "engraving",
      "captionSize": 8,
      "showCaption": true,
      "naturalW": 0,
@@ -487,10 +492,10 @@
    ]
   },
   {
-   "id": "9m77agh6f88",
+   "id": "3oqu1sc5aqw",
    "blocks": [
     {
-     "id": "2y4p60p7f88",
+     "id": "b9a8hlebaqw",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -501,11 +506,12 @@
      "center": "{destination} · ISSUE NO. {issue}",
      "right": "PAGE {page}",
      "size": 8,
+     "style": "caps",
      "rule": "bottom",
      "color": "ink"
     },
     {
-     "id": "ihbv3l2lf88",
+     "id": "0xb38le1aqw",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -521,7 +527,7 @@
      "font": "label"
     },
     {
-     "id": "8kn0b3mhf88",
+     "id": "bsl738neaqw",
      "type": "dateline",
      "x": 10,
      "y": 41,
@@ -536,7 +542,7 @@
      "align": "left"
     },
     {
-     "id": "dqszbmngf88",
+     "id": "krz3qgh2aqw",
      "type": "headline",
      "x": 10,
      "y": 51,
@@ -550,11 +556,11 @@
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 1.02,
+     "leading": 0.96,
      "color": "ink"
     },
     {
-     "id": "ccrjsizqf88",
+     "id": "j4sw6uisaqw",
      "type": "body",
      "x": 10,
      "y": 73,
@@ -575,7 +581,7 @@
      "color": "ink"
     },
     {
-     "id": "q0o1whrkf88",
+     "id": "0v005xtxaqw",
      "type": "dateline",
      "x": 168.5,
      "y": 41,
@@ -590,7 +596,7 @@
      "align": "left"
     },
     {
-     "id": "hqp57uoff88",
+     "id": "u101uasoaqw",
      "type": "headline",
      "x": 168.5,
      "y": 51,
@@ -604,11 +610,11 @@
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 1.02,
+     "leading": 0.96,
      "color": "ink"
     },
     {
-     "id": "0fjqsh1ff88",
+     "id": "jsznjgevaqw",
      "type": "body",
      "x": 168.5,
      "y": 73,
@@ -629,7 +635,7 @@
      "color": "ink"
     },
     {
-     "id": "gmjq8uu6f88",
+     "id": "976o40alaqw",
      "type": "dateline",
      "x": 10,
      "y": 181,
@@ -644,7 +650,7 @@
      "align": "left"
     },
     {
-     "id": "5cyxly5jf88",
+     "id": "wzy41d1xaqw",
      "type": "headline",
      "x": 10,
      "y": 191,
@@ -658,11 +664,11 @@
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 1.02,
+     "leading": 0.96,
      "color": "ink"
     },
     {
-     "id": "ldicbfl3f88",
+     "id": "ggey43ozaqw",
      "type": "body",
      "x": 10,
      "y": 213,
@@ -683,7 +689,7 @@
      "color": "ink"
     },
     {
-     "id": "hx627u6qf88",
+     "id": "g3pp5yyhaqw",
      "type": "dateline",
      "x": 168.5,
      "y": 181,
@@ -698,7 +704,7 @@
      "align": "left"
     },
     {
-     "id": "e1elnsvaf88",
+     "id": "230de0wiaqw",
      "type": "headline",
      "x": 168.5,
      "y": 191,
@@ -712,11 +718,11 @@
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 1.02,
+     "leading": 0.96,
      "color": "ink"
     },
     {
-     "id": "aofq9yhmf88",
+     "id": "itg5mcdjaqw",
      "type": "body",
      "x": 168.5,
      "y": 213,
@@ -737,7 +743,7 @@
      "color": "ink"
     },
     {
-     "id": "ebut3f00f88",
+     "id": "r5w8z54xaqw",
      "type": "dateline",
      "x": 10,
      "y": 321,
@@ -752,7 +758,7 @@
      "align": "left"
     },
     {
-     "id": "rvhufvxvf88",
+     "id": "crhu2j9daqw",
      "type": "headline",
      "x": 10,
      "y": 331,
@@ -766,11 +772,11 @@
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 1.02,
+     "leading": 0.96,
      "color": "ink"
     },
     {
-     "id": "njbja0r5f88",
+     "id": "kwxb5ashaqw",
      "type": "body",
      "x": 10,
      "y": 353,
@@ -791,7 +797,7 @@
      "color": "ink"
     },
     {
-     "id": "w7zn6co5f88",
+     "id": "1lzaae42aqw",
      "type": "dateline",
      "x": 168.5,
      "y": 321,
@@ -806,7 +812,7 @@
      "align": "left"
     },
     {
-     "id": "dbepsydnf88",
+     "id": "l7toaeviaqw",
      "type": "headline",
      "x": 168.5,
      "y": 331,
@@ -820,11 +826,11 @@
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 1.02,
+     "leading": 0.96,
      "color": "ink"
     },
     {
-     "id": "b78a56esf88",
+     "id": "qc3rngjwaqw",
      "type": "body",
      "x": 168.5,
      "y": 353,
@@ -845,7 +851,7 @@
      "color": "ink"
     },
     {
-     "id": "mdufah77f88",
+     "id": "8bszbjhoaqw",
      "type": "rule",
      "x": 166,
      "y": 41,
@@ -860,10 +866,10 @@
    ]
   },
   {
-   "id": "wjtobvl1f88",
+   "id": "k7y2xykdaqw",
    "blocks": [
     {
-     "id": "g67agl9pf88",
+     "id": "rkc6kkjvaqw",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -874,11 +880,12 @@
      "center": "{destination} · ISSUE NO. {issue}",
      "right": "PAGE {page}",
      "size": 8,
+     "style": "caps",
      "rule": "bottom",
      "color": "ink"
     },
     {
-     "id": "hkr8fjvrf88",
+     "id": "tjiyt42xaqw",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -888,13 +895,13 @@
      "text": "HISTORY",
      "sub": "Remarkable events, forgotten people and extraordinary episodes from the past",
      "size": 20,
-     "style": "rules",
+     "style": "ornament",
      "align": "center",
      "color": "ink",
      "font": "label"
     },
     {
-     "id": "uyovvyf1f88",
+     "id": "9kjwumh0aqw",
      "type": "kicker",
      "x": 10,
      "y": 41,
@@ -905,11 +912,11 @@
      "size": 10,
      "align": "left",
      "color": "accent",
-     "rule": true,
+     "style": "rule",
      "font": "label"
     },
     {
-     "id": "sw5fkt4zf88",
+     "id": "c7odc6pfaqw",
      "type": "headline",
      "x": 10,
      "y": 49,
@@ -923,11 +930,11 @@
      "weight": 900,
      "italic": false,
      "upper": false,
-     "leading": 1.02,
+     "leading": 0.96,
      "color": "ink"
     },
     {
-     "id": "i1iri7ilf88",
+     "id": "3l38xcxlaqw",
      "type": "dateline",
      "x": 10,
      "y": 79,
@@ -942,7 +949,7 @@
      "align": "left"
     },
     {
-     "id": "wgd6ku4vf88",
+     "id": "0c0hthxqaqw",
      "type": "image",
      "x": 221.3,
      "y": 41,
@@ -953,17 +960,17 @@
      "fit": "cover",
      "posX": 50,
      "posY": 50,
-     "caption": "Caption describing the image, with the date and place where it was taken.",
-     "credit": "PHOTO: CREDIT / SOURCE",
-     "border": 0,
-     "grayscale": false,
+     "caption": "Caption describing the picture, with the date and place it shows.",
+     "credit": "ILLUSTRATION: ARTIST / SOURCE",
+     "border": 0.25,
+     "treatment": "engraving",
      "captionSize": 8,
      "showCaption": true,
      "naturalW": 0,
      "naturalH": 0
     },
     {
-     "id": "oqqewffmf88",
+     "id": "tevl6l52aqw",
      "type": "body",
      "x": 10,
      "y": 90,
@@ -984,7 +991,7 @@
      "color": "ink"
     },
     {
-     "id": "kbfhxsxgf88",
+     "id": "080z3cs8aqw",
      "type": "body",
      "x": 221.3,
      "y": 144,
@@ -1005,7 +1012,7 @@
      "color": "ink"
     },
     {
-     "id": "axotxb23f88",
+     "id": "7po4lrwhaqw",
      "type": "rule",
      "x": 10,
      "y": 244,
@@ -1018,7 +1025,7 @@
      "color": "ink"
     },
     {
-     "id": "ksw3vdprf88",
+     "id": "x0ngkffgaqw",
      "type": "image",
      "x": 10,
      "y": 250,
@@ -1030,16 +1037,16 @@
      "posX": 50,
      "posY": 50,
      "caption": "Caption for the second story picture.",
-     "credit": "PHOTO: CREDIT / SOURCE",
-     "border": 0,
-     "grayscale": false,
+     "credit": "ILLUSTRATION: ARTIST / SOURCE",
+     "border": 0.25,
+     "treatment": "engraving",
      "captionSize": 8,
      "showCaption": true,
      "naturalW": 0,
      "naturalH": 0
     },
     {
-     "id": "jreggp5pf88",
+     "id": "c1j4lep5aqw",
      "type": "kicker",
      "x": 115.7,
      "y": 250,
@@ -1050,11 +1057,11 @@
      "size": 10,
      "align": "left",
      "color": "accent",
-     "rule": true,
+     "style": "rule",
      "font": "label"
     },
     {
-     "id": "vbuusxibf88",
+     "id": "ig3aqnwgaqw",
      "type": "headline",
      "x": 115.7,
      "y": 258,
@@ -1068,11 +1075,11 @@
      "weight": 900,
      "italic": false,
      "upper": false,
-     "leading": 1.02,
+     "leading": 0.96,
      "color": "ink"
     },
     {
-     "id": "dvp1lzvgf88",
+     "id": "px0myy0raqw",
      "type": "dateline",
      "x": 115.7,
      "y": 288,
@@ -1087,7 +1094,7 @@
      "align": "left"
     },
     {
-     "id": "jyx58u8kf88",
+     "id": "oelocf1kaqw",
      "type": "body",
      "x": 115.7,
      "y": 299,
@@ -1108,7 +1115,7 @@
      "color": "ink"
     },
     {
-     "id": "2j5evsbnf88",
+     "id": "7vsriwcxaqw",
      "type": "stat",
      "x": 10,
      "y": 366,
@@ -1123,7 +1130,7 @@
      "align": "left"
     },
     {
-     "id": "f2rfh1scf88",
+     "id": "e5gnyoigaqw",
      "type": "body",
      "x": 10,
      "y": 410,
@@ -1146,10 +1153,10 @@
    ]
   },
   {
-   "id": "2sxx122zf88",
+   "id": "ql6dmnetaqw",
    "blocks": [
     {
-     "id": "oa7hrkurf88",
+     "id": "1sseysudaqw",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1160,11 +1167,12 @@
      "center": "{destination} · ISSUE NO. {issue}",
      "right": "PAGE {page}",
      "size": 8,
+     "style": "caps",
      "rule": "bottom",
      "color": "ink"
     },
     {
-     "id": "279hv2uhf88",
+     "id": "ry5is7vjaqw",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -1180,7 +1188,7 @@
      "font": "label"
     },
     {
-     "id": "xxmze6awf88",
+     "id": "1d2gv544aqw",
      "type": "image",
      "x": 10,
      "y": 40,
@@ -1192,16 +1200,16 @@
      "posX": 50,
      "posY": 50,
      "caption": "A caption that tells the reader exactly what they are looking at, where and when.",
-     "credit": "PHOTO: CREDIT / SOURCE",
-     "border": 0,
-     "grayscale": false,
+     "credit": "ILLUSTRATION: ARTIST / SOURCE",
+     "border": 0.25,
+     "treatment": "engraving",
      "captionSize": 8,
      "showCaption": true,
      "naturalW": 0,
      "naturalH": 0
     },
     {
-     "id": "w2y9ezoyf88",
+     "id": "2c6nfn3caqw",
      "type": "headline",
      "x": 10,
      "y": 310,
@@ -1215,11 +1223,11 @@
      "weight": 900,
      "italic": false,
      "upper": false,
-     "leading": 1.02,
+     "leading": 0.96,
      "color": "ink"
     },
     {
-     "id": "91bf3y3of88",
+     "id": "8c9lgh1daqw",
      "type": "dateline",
      "x": 221.3,
      "y": 310,
@@ -1234,7 +1242,7 @@
      "align": "right"
     },
     {
-     "id": "emgxmskvf88",
+     "id": "8gdfgak2aqw",
      "type": "stat",
      "x": 221.3,
      "y": 322,
@@ -1249,7 +1257,7 @@
      "align": "left"
     },
     {
-     "id": "cxbioikxf88",
+     "id": "r6hag0szaqw",
      "type": "body",
      "x": 10,
      "y": 350,
@@ -1270,7 +1278,7 @@
      "color": "ink"
     },
     {
-     "id": "bkeu9o5qf88",
+     "id": "b46hco9qaqw",
      "type": "pullquote",
      "x": 221.3,
      "y": 362,
@@ -1282,16 +1290,16 @@
      "size": 16,
      "style": "bigquote",
      "color": "ink",
-     "font": "headline",
+     "font": "deck",
      "align": "center"
     }
    ]
   },
   {
-   "id": "gj4jacq9f88",
+   "id": "f0dmvrzoaqw",
    "blocks": [
     {
-     "id": "kn3547p8f88",
+     "id": "4ozmx7s7aqw",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1302,11 +1310,12 @@
      "center": "{destination} · ISSUE NO. {issue}",
      "right": "PAGE {page}",
      "size": 8,
+     "style": "caps",
      "rule": "bottom",
      "color": "ink"
     },
     {
-     "id": "8lerpvisf88",
+     "id": "qlmlw2fwaqw",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -1316,13 +1325,13 @@
      "text": "SCIENCE & DISCOVERY",
      "sub": "Breakthroughs, inventions, archaeology and unusual research",
      "size": 20,
-     "style": "rules",
+     "style": "ornament",
      "align": "center",
      "color": "ink",
      "font": "label"
     },
     {
-     "id": "1ifdg03mf88",
+     "id": "5fe6du1haqw",
      "type": "headline",
      "x": 10,
      "y": 40,
@@ -1336,11 +1345,11 @@
      "weight": 900,
      "italic": false,
      "upper": false,
-     "leading": 1.02,
+     "leading": 0.96,
      "color": "ink"
     },
     {
-     "id": "33o9cs6df88",
+     "id": "wmswdw7daqw",
      "type": "deck",
      "x": 10,
      "y": 74,
@@ -1350,13 +1359,13 @@
      "text": "A one- or two-sentence summary that pulls the reader into the story and promises them something astonishing.",
      "size": 14,
      "align": "left",
-     "font": "headline",
+     "font": "deck",
      "italic": true,
      "leading": 1.25,
      "color": "ink"
     },
     {
-     "id": "fqeu2lqyf88",
+     "id": "wbpae5pdaqw",
      "type": "dateline",
      "x": 221.3,
      "y": 74,
@@ -1371,7 +1380,7 @@
      "align": "right"
     },
     {
-     "id": "mw5xlp7rf88",
+     "id": "7n8m95m3aqw",
      "type": "byline",
      "x": 10,
      "y": 90,
@@ -1385,7 +1394,7 @@
      "font": "label"
     },
     {
-     "id": "lowb48tcf88",
+     "id": "f0e8qrvpaqx",
      "type": "image",
      "x": 168.5,
      "y": 99,
@@ -1396,17 +1405,17 @@
      "fit": "cover",
      "posX": 50,
      "posY": 50,
-     "caption": "Caption describing the image, with the date and place where it was taken.",
-     "credit": "PHOTO: CREDIT / SOURCE",
-     "border": 0,
-     "grayscale": false,
+     "caption": "Caption describing the picture, with the date and place it shows.",
+     "credit": "ILLUSTRATION: ARTIST / SOURCE",
+     "border": 0.25,
+     "treatment": "engraving",
      "captionSize": 8,
      "showCaption": true,
      "naturalW": 0,
      "naturalH": 0
     },
     {
-     "id": "gxo3eoh6f88",
+     "id": "scpf4dtyaqx",
      "type": "body",
      "x": 10,
      "y": 99,
@@ -1427,7 +1436,7 @@
      "color": "ink"
     },
     {
-     "id": "4ibyckeaf88",
+     "id": "s6rvk1kaaqx",
      "type": "body",
      "x": 10,
      "y": 222,
@@ -1448,7 +1457,7 @@
      "color": "ink"
     },
     {
-     "id": "yx64vkkwf88",
+     "id": "xyx7hgjgaqx",
      "type": "pullquote",
      "x": 221.3,
      "y": 222,
@@ -1460,11 +1469,11 @@
      "size": 18,
      "style": "rules",
      "color": "ink",
-     "font": "headline",
+     "font": "deck",
      "align": "center"
     },
     {
-     "id": "l2cmg69cf88",
+     "id": "blwbbh5waqx",
      "type": "stat",
      "x": 221.3,
      "y": 285,
@@ -1479,7 +1488,7 @@
      "align": "left"
     },
     {
-     "id": "an64vez4f88",
+     "id": "wi8gzmpkaqx",
      "type": "image",
      "x": 221.3,
      "y": 332,
@@ -1490,10 +1499,10 @@
      "fit": "cover",
      "posX": 50,
      "posY": 50,
-     "caption": "Caption describing the image, with the date and place where it was taken.",
-     "credit": "PHOTO: CREDIT / SOURCE",
-     "border": 0,
-     "grayscale": false,
+     "caption": "Caption describing the picture, with the date and place it shows.",
+     "credit": "ILLUSTRATION: ARTIST / SOURCE",
+     "border": 0.25,
+     "treatment": "engraving",
      "captionSize": 8,
      "showCaption": true,
      "naturalW": 0,
@@ -1502,10 +1511,10 @@
    ]
   },
   {
-   "id": "fzwc1b3of88",
+   "id": "hzvcuvikaqx",
    "blocks": [
     {
-     "id": "d61w49y2f88",
+     "id": "h93xxc4qaqx",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1516,11 +1525,12 @@
      "center": "{destination} · ISSUE NO. {issue}",
      "right": "PAGE {page}",
      "size": 8,
+     "style": "caps",
      "rule": "bottom",
      "color": "ink"
     },
     {
-     "id": "094rpmtcf88",
+     "id": "raq8z3rzaqx",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -1530,13 +1540,13 @@
      "text": "SCIENCE & DISCOVERY",
      "sub": "Breakthroughs, inventions, archaeology and unusual research",
      "size": 20,
-     "style": "rules",
+     "style": "ornament",
      "align": "center",
      "color": "ink",
      "font": "label"
     },
     {
-     "id": "ogmwt7cdf88",
+     "id": "jx9ojapmaqx",
      "type": "kicker",
      "x": 10,
      "y": 41,
@@ -1547,11 +1557,11 @@
      "size": 10,
      "align": "left",
      "color": "accent",
-     "rule": true,
+     "style": "rule",
      "font": "label"
     },
     {
-     "id": "hfo6ox0wf88",
+     "id": "7pslt9edaqx",
      "type": "headline",
      "x": 10,
      "y": 49,
@@ -1565,11 +1575,11 @@
      "weight": 900,
      "italic": false,
      "upper": false,
-     "leading": 1.02,
+     "leading": 0.96,
      "color": "ink"
     },
     {
-     "id": "z2jpsbnnf88",
+     "id": "bao52l09aqx",
      "type": "dateline",
      "x": 10,
      "y": 79,
@@ -1584,7 +1594,7 @@
      "align": "left"
     },
     {
-     "id": "dvtn2efef88",
+     "id": "twt7qeg0aqx",
      "type": "image",
      "x": 221.3,
      "y": 41,
@@ -1595,17 +1605,17 @@
      "fit": "cover",
      "posX": 50,
      "posY": 50,
-     "caption": "Caption describing the image, with the date and place where it was taken.",
-     "credit": "PHOTO: CREDIT / SOURCE",
-     "border": 0,
-     "grayscale": false,
+     "caption": "Caption describing the picture, with the date and place it shows.",
+     "credit": "ILLUSTRATION: ARTIST / SOURCE",
+     "border": 0.25,
+     "treatment": "engraving",
      "captionSize": 8,
      "showCaption": true,
      "naturalW": 0,
      "naturalH": 0
     },
     {
-     "id": "3gn4t8xpf88",
+     "id": "lvjqhkgsaqx",
      "type": "body",
      "x": 10,
      "y": 90,
@@ -1626,7 +1636,7 @@
      "color": "ink"
     },
     {
-     "id": "cehy5uxef88",
+     "id": "f6cdxjl7aqx",
      "type": "body",
      "x": 221.3,
      "y": 144,
@@ -1647,7 +1657,7 @@
      "color": "ink"
     },
     {
-     "id": "c8ahon2if88",
+     "id": "ceayryibaqx",
      "type": "rule",
      "x": 10,
      "y": 244,
@@ -1660,7 +1670,7 @@
      "color": "ink"
     },
     {
-     "id": "o0etjxxdf88",
+     "id": "jnl4u4snaqx",
      "type": "image",
      "x": 10,
      "y": 250,
@@ -1672,16 +1682,16 @@
      "posX": 50,
      "posY": 50,
      "caption": "Caption for the second story picture.",
-     "credit": "PHOTO: CREDIT / SOURCE",
-     "border": 0,
-     "grayscale": false,
+     "credit": "ILLUSTRATION: ARTIST / SOURCE",
+     "border": 0.25,
+     "treatment": "engraving",
      "captionSize": 8,
      "showCaption": true,
      "naturalW": 0,
      "naturalH": 0
     },
     {
-     "id": "st1g08d2f88",
+     "id": "78flqiyuaqx",
      "type": "kicker",
      "x": 115.7,
      "y": 250,
@@ -1692,11 +1702,11 @@
      "size": 10,
      "align": "left",
      "color": "accent",
-     "rule": true,
+     "style": "rule",
      "font": "label"
     },
     {
-     "id": "5xpdjh43f88",
+     "id": "bbpmh942aqx",
      "type": "headline",
      "x": 115.7,
      "y": 258,
@@ -1710,11 +1720,11 @@
      "weight": 900,
      "italic": false,
      "upper": false,
-     "leading": 1.02,
+     "leading": 0.96,
      "color": "ink"
     },
     {
-     "id": "ysxgzg0df88",
+     "id": "vsllx5e3aqx",
      "type": "dateline",
      "x": 115.7,
      "y": 288,
@@ -1729,7 +1739,7 @@
      "align": "left"
     },
     {
-     "id": "zmhffhwlf88",
+     "id": "0u7v9szpaqx",
      "type": "body",
      "x": 115.7,
      "y": 299,
@@ -1750,7 +1760,7 @@
      "color": "ink"
     },
     {
-     "id": "8kxhmgy5f88",
+     "id": "06u6cgpzaqx",
      "type": "stat",
      "x": 10,
      "y": 366,
@@ -1765,7 +1775,7 @@
      "align": "left"
     },
     {
-     "id": "b0jqjqnyf88",
+     "id": "hj78ucnraqx",
      "type": "body",
      "x": 10,
      "y": 410,
@@ -1788,10 +1798,10 @@
    ]
   },
   {
-   "id": "ax8v7oa0f88",
+   "id": "qgqfppp6aqx",
    "blocks": [
     {
-     "id": "hie8f62wf88",
+     "id": "877ycb8laqx",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1802,11 +1812,274 @@
      "center": "{destination} · ISSUE NO. {issue}",
      "right": "PAGE {page}",
      "size": 8,
+     "style": "caps",
      "rule": "bottom",
      "color": "ink"
     },
     {
-     "id": "9y3ijw5cf88",
+     "id": "45ont1tqaqx",
+     "type": "sectionhead",
+     "x": 10,
+     "y": 21,
+     "w": 312,
+     "h": 15,
+     "locked": false,
+     "text": "THE ILLUSTRATED MAP",
+     "sub": "",
+     "size": 20,
+     "style": "ornament",
+     "align": "center",
+     "color": "ink",
+     "font": "label"
+    },
+    {
+     "id": "lbjle4dbaqx",
+     "type": "image",
+     "x": 10,
+     "y": 41,
+     "w": 312,
+     "h": 318,
+     "locked": false,
+     "src": null,
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "Left half of the centre-spread map: place the right half on the next page so the drawing continues across the fold.",
+     "credit": "MAP: ILLUSTRATOR / SOURCES",
+     "border": 0.25,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": true,
+     "naturalW": 0,
+     "naturalH": 0,
+     "placeholder": "Left half of the map"
+    },
+    {
+     "id": "b3mvjw34aqx",
+     "type": "kicker",
+     "x": 10,
+     "y": 366,
+     "w": 206.3,
+     "h": 8,
+     "locked": false,
+     "text": "PLACES IN THIS ISSUE",
+     "size": 10,
+     "align": "left",
+     "color": "accent",
+     "style": "rule",
+     "font": "label"
+    },
+    {
+     "id": "yybv85bqaqx",
+     "type": "body",
+     "x": 10,
+     "y": 376,
+     "w": 206.3,
+     "h": 89,
+     "locked": false,
+     "text": "1. Tokyo · the great earthquake of 1923 · page 2\n2. Kyoto · the temple that burned twice · page 4\n3. Osaka · the world fair of 1970 · page 6\n4. Nagasaki · a Dutch island in a closed country · page 10\n5. Hokkaido · the drift ice · page 12\n6. Okinawa · the oldest people on earth · page 13\nNumber each place on the map to match this list.",
+     "size": 9.5,
+     "leading": 1.45,
+     "columns": 2,
+     "gutter": 5,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": false,
+     "color": "ink"
+    },
+    {
+     "id": "vtdcidi5aqx",
+     "type": "stat",
+     "x": 221.3,
+     "y": 366,
+     "w": 100.7,
+     "h": 44,
+     "locked": false,
+     "number": "6,852",
+     "unit": "islands",
+     "label": "Make up the country, only about 430 of them inhabited",
+     "size": 44,
+     "color": "accent",
+     "align": "left"
+    },
+    {
+     "id": "qm68gg99aqx",
+     "type": "body",
+     "x": 221.3,
+     "y": 414,
+     "w": 100.7,
+     "h": 51,
+     "locked": false,
+     "text": "Add scale, compass and a line or two on how the map was drawn: which historical maps it follows, and what was invented.",
+     "size": 9,
+     "leading": 1.32,
+     "columns": 1,
+     "gutter": 5,
+     "justify": true,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "color": "ink"
+    }
+   ]
+  },
+  {
+   "id": "wk4tzj3yaqx",
+   "blocks": [
+    {
+     "id": "0gtj8uveaqx",
+     "type": "folio",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 7,
+     "locked": false,
+     "left": "{title}",
+     "center": "{destination} · ISSUE NO. {issue}",
+     "right": "PAGE {page}",
+     "size": 8,
+     "style": "caps",
+     "rule": "bottom",
+     "color": "ink"
+    },
+    {
+     "id": "uzktuqvkaqx",
+     "type": "sectionhead",
+     "x": 10,
+     "y": 21,
+     "w": 312,
+     "h": 15,
+     "locked": false,
+     "text": "THE ILLUSTRATED MAP",
+     "sub": "",
+     "size": 20,
+     "style": "ornament",
+     "align": "center",
+     "color": "ink",
+     "font": "label"
+    },
+    {
+     "id": "wbaldnneaqx",
+     "type": "image",
+     "x": 10,
+     "y": 41,
+     "w": 312,
+     "h": 318,
+     "locked": false,
+     "src": null,
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "Right half of the centre-spread map: the two halves meet at the fold. Number every place that appears in this issue and list it in the key.",
+     "credit": "MAP: ILLUSTRATOR / SOURCES",
+     "border": 0.25,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": true,
+     "naturalW": 0,
+     "naturalH": 0,
+     "placeholder": "Right half of the map"
+    },
+    {
+     "id": "fy09120faqx",
+     "type": "kicker",
+     "x": 10,
+     "y": 366,
+     "w": 100.7,
+     "h": 8,
+     "locked": false,
+     "text": "KEY TO THE MAP",
+     "size": 10,
+     "align": "left",
+     "color": "accent",
+     "style": "rule",
+     "font": "label"
+    },
+    {
+     "id": "u9iyzb2maqx",
+     "type": "body",
+     "x": 10,
+     "y": 376,
+     "w": 100.7,
+     "h": 89,
+     "locked": false,
+     "text": "Mountains and volcanoes\nRailways, old and new\nSites of stories in this issue (numbered)\nPlaces mentioned in passing\nDraw the symbols beside each line.",
+     "size": 9.5,
+     "leading": 1.45,
+     "columns": 1,
+     "gutter": 5,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": false,
+     "color": "ink"
+    },
+    {
+     "id": "c89g1pbraqx",
+     "type": "kicker",
+     "x": 115.7,
+     "y": 366,
+     "w": 206.3,
+     "h": 8,
+     "locked": false,
+     "text": "HOW FAR, HOW HIGH, HOW OLD",
+     "size": 10,
+     "align": "left",
+     "color": "accent",
+     "style": "rule",
+     "font": "label"
+    },
+    {
+     "id": "i3hl22l1aqx",
+     "type": "body",
+     "x": 115.7,
+     "y": 376,
+     "w": 206.3,
+     "h": 89,
+     "locked": false,
+     "text": "Three short paragraphs of geography that readers can check against the map: the longest distance you can travel in a straight line, the highest point, and the oldest thing on the map.\nKeep every figure sourced.",
+     "size": 9.5,
+     "leading": 1.32,
+     "columns": 3,
+     "gutter": 5,
+     "justify": true,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "color": "ink"
+    }
+   ]
+  },
+  {
+   "id": "n29plhp7aqx",
+   "blocks": [
+    {
+     "id": "tc749qptaqx",
+     "type": "folio",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 7,
+     "locked": false,
+     "left": "{title}",
+     "center": "{destination} · ISSUE NO. {issue}",
+     "right": "PAGE {page}",
+     "size": 8,
+     "style": "caps",
+     "rule": "bottom",
+     "color": "ink"
+    },
+    {
+     "id": "2rpmtj3uaqx",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -1816,13 +2089,13 @@
      "text": "PEOPLE",
      "sub": "Real individuals with unforgettable stories",
      "size": 20,
-     "style": "rules",
+     "style": "ornament",
      "align": "center",
      "color": "ink",
      "font": "label"
     },
     {
-     "id": "hzmfeu6ff88",
+     "id": "8vvt8se2aqx",
      "type": "image",
      "x": 10,
      "y": 41,
@@ -1834,16 +2107,16 @@
      "posX": 50,
      "posY": 50,
      "caption": "Portrait caption with name, place and date.",
-     "credit": "PHOTO: CREDIT / SOURCE",
-     "border": 0,
-     "grayscale": false,
+     "credit": "ILLUSTRATION: ARTIST / SOURCE",
+     "border": 0.25,
+     "treatment": "engraving",
      "captionSize": 8,
      "showCaption": true,
      "naturalW": 0,
      "naturalH": 0
     },
     {
-     "id": "o2b2icnhf88",
+     "id": "by9kvnwxaqx",
      "type": "kicker",
      "x": 115.7,
      "y": 41,
@@ -1854,11 +2127,11 @@
      "size": 10,
      "align": "left",
      "color": "accent",
-     "rule": true,
+     "style": "rule",
      "font": "label"
     },
     {
-     "id": "zfqrunjzf88",
+     "id": "a2opqkb2aqx",
      "type": "headline",
      "x": 115.7,
      "y": 49,
@@ -1872,11 +2145,11 @@
      "weight": 900,
      "italic": false,
      "upper": false,
-     "leading": 1.02,
+     "leading": 0.96,
      "color": "ink"
     },
     {
-     "id": "9m8fq1h2f88",
+     "id": "okuujyogaqx",
      "type": "deck",
      "x": 115.7,
      "y": 99,
@@ -1886,13 +2159,13 @@
      "text": "A one- or two-sentence summary that pulls the reader into the story and promises them something astonishing.",
      "size": 14,
      "align": "left",
-     "font": "headline",
+     "font": "deck",
      "italic": true,
      "leading": 1.25,
      "color": "ink"
     },
     {
-     "id": "lrsaje9cf88",
+     "id": "clvae71maqx",
      "type": "dateline",
      "x": 115.7,
      "y": 123,
@@ -1907,7 +2180,7 @@
      "align": "left"
     },
     {
-     "id": "gim7f756f88",
+     "id": "t5ks5qc3aqx",
      "type": "byline",
      "x": 221.3,
      "y": 123,
@@ -1921,7 +2194,7 @@
      "font": "label"
     },
     {
-     "id": "2oa8yacof88",
+     "id": "a2rvje6baqx",
      "type": "pullquote",
      "x": 115.7,
      "y": 135,
@@ -1933,11 +2206,11 @@
      "size": 16,
      "style": "rules",
      "color": "ink",
-     "font": "headline",
+     "font": "deck",
      "align": "center"
     },
     {
-     "id": "dun92ernf88",
+     "id": "a41zr66oaqx",
      "type": "body",
      "x": 10,
      "y": 176,
@@ -1960,10 +2233,10 @@
    ]
   },
   {
-   "id": "hqy8j88pf88",
+   "id": "9a84prfjaqx",
    "blocks": [
     {
-     "id": "6i2bnqi2f88",
+     "id": "00ozuc7zaqx",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1974,511 +2247,12 @@
      "center": "{destination} · ISSUE NO. {issue}",
      "right": "PAGE {page}",
      "size": 8,
+     "style": "caps",
      "rule": "bottom",
      "color": "ink"
     },
     {
-     "id": "hsvfzf6cf88",
-     "type": "sectionhead",
-     "x": 10,
-     "y": 21,
-     "w": 312,
-     "h": 15,
-     "locked": false,
-     "text": "THE NATURAL WORLD",
-     "sub": "Astonishing animals, landscapes and natural phenomena",
-     "size": 20,
-     "style": "rules",
-     "align": "center",
-     "color": "ink",
-     "font": "label"
-    },
-    {
-     "id": "p08b3rvqf89",
-     "type": "headline",
-     "x": 10,
-     "y": 40,
-     "w": 312,
-     "h": 32,
-     "locked": false,
-     "text": "A headline that makes the reader stop and ask: wait, that really happened?",
-     "size": 44,
-     "align": "left",
-     "font": "headline",
-     "weight": 900,
-     "italic": false,
-     "upper": false,
-     "leading": 1.02,
-     "color": "ink"
-    },
-    {
-     "id": "7hrrutb9f89",
-     "type": "deck",
-     "x": 10,
-     "y": 74,
-     "w": 206.3,
-     "h": 14,
-     "locked": false,
-     "text": "A one- or two-sentence summary that pulls the reader into the story and promises them something astonishing.",
-     "size": 14,
-     "align": "left",
-     "font": "headline",
-     "italic": true,
-     "leading": 1.25,
-     "color": "ink"
-    },
-    {
-     "id": "gee02anuf89",
-     "type": "dateline",
-     "x": 221.3,
-     "y": 74,
-     "w": 100.7,
-     "h": 8,
-     "locked": false,
-     "place": "TOKYO, JAPAN",
-     "date": "SEPTEMBER 1923",
-     "size": 9.5,
-     "style": "bar",
-     "color": "ink",
-     "align": "right"
-    },
-    {
-     "id": "ljw8vjqqf89",
-     "type": "byline",
-     "x": 10,
-     "y": 90,
-     "w": 153.5,
-     "h": 6,
-     "locked": false,
-     "text": "By Staff Writer · Illustration by Artist Name",
-     "size": 8.5,
-     "align": "left",
-     "color": "ink",
-     "font": "label"
-    },
-    {
-     "id": "ip9520lsf89",
-     "type": "image",
-     "x": 168.5,
-     "y": 99,
-     "w": 153.5,
-     "h": 118,
-     "locked": false,
-     "src": null,
-     "fit": "cover",
-     "posX": 50,
-     "posY": 50,
-     "caption": "Caption describing the image, with the date and place where it was taken.",
-     "credit": "PHOTO: CREDIT / SOURCE",
-     "border": 0,
-     "grayscale": false,
-     "captionSize": 8,
-     "showCaption": true,
-     "naturalW": 0,
-     "naturalH": 0
-    },
-    {
-     "id": "bld6we36f89",
-     "type": "body",
-     "x": 10,
-     "y": 99,
-     "w": 153.5,
-     "h": 118,
-     "locked": false,
-     "text": "Replace this text with your story. Every article in The World Post must earn its place through genuine fascination, so open with the single most surprising fact and let the reader catch up.\nPress Enter once to start a new paragraph. The text flows automatically across the number of columns you choose in the panel on the right, and a red marker appears on the box if the story runs longer than the space.\nLabel every story with the original date and place of the event using the Date & place block, so a tale from 1600 can sit beside a discovery from last year without confusing anyone.\nKeep sensational headlines truthful, separate confirmed facts from legends and open mysteries, and keep your sources in the research notes outside the paper.",
-     "size": 9.5,
-     "leading": 1.32,
-     "columns": 3,
-     "gutter": 5,
-     "justify": true,
-     "dropcap": true,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "body",
-     "indent": true,
-     "color": "ink"
-    },
-    {
-     "id": "hbar0i2mf89",
-     "type": "body",
-     "x": 10,
-     "y": 222,
-     "w": 206.3,
-     "h": 243,
-     "locked": false,
-     "text": "Replace this text with your story. Every article in The World Post must earn its place through genuine fascination, so open with the single most surprising fact and let the reader catch up.\nPress Enter once to start a new paragraph. The text flows automatically across the number of columns you choose in the panel on the right, and a red marker appears on the box if the story runs longer than the space.\nLabel every story with the original date and place of the event using the Date & place block, so a tale from 1600 can sit beside a discovery from last year without confusing anyone.\nKeep sensational headlines truthful, separate confirmed facts from legends and open mysteries, and keep your sources in the research notes outside the paper.",
-     "size": 9.5,
-     "leading": 1.32,
-     "columns": 4,
-     "gutter": 5,
-     "justify": true,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "body",
-     "indent": true,
-     "color": "ink"
-    },
-    {
-     "id": "4acfgzftf89",
-     "type": "pullquote",
-     "x": 221.3,
-     "y": 222,
-     "w": 100.7,
-     "h": 55,
-     "locked": false,
-     "text": "“A line from the story so astonishing that it stops the reader turning the page.”",
-     "attribution": "— Who said it, and when",
-     "size": 18,
-     "style": "rules",
-     "color": "ink",
-     "font": "headline",
-     "align": "center"
-    },
-    {
-     "id": "b8phpsl6f89",
-     "type": "stat",
-     "x": 221.3,
-     "y": 285,
-     "w": 100.7,
-     "h": 40,
-     "locked": false,
-     "number": "3,776",
-     "unit": "m",
-     "label": "Height of Mount Fuji, the highest peak in the country",
-     "size": 44,
-     "color": "accent",
-     "align": "left"
-    },
-    {
-     "id": "9hkjci19f89",
-     "type": "image",
-     "x": 221.3,
-     "y": 332,
-     "w": 100.7,
-     "h": 133,
-     "locked": false,
-     "src": null,
-     "fit": "cover",
-     "posX": 50,
-     "posY": 50,
-     "caption": "Caption describing the image, with the date and place where it was taken.",
-     "credit": "PHOTO: CREDIT / SOURCE",
-     "border": 0,
-     "grayscale": false,
-     "captionSize": 8,
-     "showCaption": true,
-     "naturalW": 0,
-     "naturalH": 0
-    }
-   ]
-  },
-  {
-   "id": "qh6fm6psf89",
-   "blocks": [
-    {
-     "id": "sjmfwtz5f89",
-     "type": "folio",
-     "x": 10,
-     "y": 10,
-     "w": 312,
-     "h": 7,
-     "locked": false,
-     "left": "{title}",
-     "center": "{destination} · ISSUE NO. {issue}",
-     "right": "PAGE {page}",
-     "size": 8,
-     "rule": "bottom",
-     "color": "ink"
-    },
-    {
-     "id": "g35slbumf89",
-     "type": "sectionhead",
-     "x": 10,
-     "y": 21,
-     "w": 312,
-     "h": 15,
-     "locked": false,
-     "text": "PEOPLE",
-     "sub": "Real individuals with unforgettable stories",
-     "size": 20,
-     "style": "rules",
-     "align": "center",
-     "color": "ink",
-     "font": "label"
-    },
-    {
-     "id": "qugo77tgf89",
-     "type": "kicker",
-     "x": 10,
-     "y": 41,
-     "w": 206.3,
-     "h": 7,
-     "locked": false,
-     "text": "PEOPLE",
-     "size": 10,
-     "align": "left",
-     "color": "accent",
-     "rule": true,
-     "font": "label"
-    },
-    {
-     "id": "6zsj1rphf89",
-     "type": "headline",
-     "x": 10,
-     "y": 49,
-     "w": 206.3,
-     "h": 28,
-     "locked": false,
-     "text": "First story headline, two lines long",
-     "size": 34,
-     "align": "left",
-     "font": "headline",
-     "weight": 900,
-     "italic": false,
-     "upper": false,
-     "leading": 1.02,
-     "color": "ink"
-    },
-    {
-     "id": "wz8ibnxyf89",
-     "type": "dateline",
-     "x": 10,
-     "y": 79,
-     "w": 100.7,
-     "h": 8,
-     "locked": false,
-     "place": "TOKYO, JAPAN",
-     "date": "SEPTEMBER 1923",
-     "size": 9.5,
-     "style": "bar",
-     "color": "ink",
-     "align": "left"
-    },
-    {
-     "id": "peqes7skf89",
-     "type": "image",
-     "x": 221.3,
-     "y": 41,
-     "w": 100.7,
-     "h": 100,
-     "locked": false,
-     "src": null,
-     "fit": "cover",
-     "posX": 50,
-     "posY": 50,
-     "caption": "Caption describing the image, with the date and place where it was taken.",
-     "credit": "PHOTO: CREDIT / SOURCE",
-     "border": 0,
-     "grayscale": false,
-     "captionSize": 8,
-     "showCaption": true,
-     "naturalW": 0,
-     "naturalH": 0
-    },
-    {
-     "id": "77plkafif89",
-     "type": "body",
-     "x": 10,
-     "y": 90,
-     "w": 206.3,
-     "h": 148,
-     "locked": false,
-     "text": "Replace this text with your story. Every article in The World Post must earn its place through genuine fascination, so open with the single most surprising fact and let the reader catch up.\nPress Enter once to start a new paragraph. The text flows automatically across the number of columns you choose in the panel on the right, and a red marker appears on the box if the story runs longer than the space.\nLabel every story with the original date and place of the event using the Date & place block, so a tale from 1600 can sit beside a discovery from last year without confusing anyone.\nKeep sensational headlines truthful, separate confirmed facts from legends and open mysteries, and keep your sources in the research notes outside the paper.",
-     "size": 9.5,
-     "leading": 1.32,
-     "columns": 4,
-     "gutter": 5,
-     "justify": true,
-     "dropcap": true,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "body",
-     "indent": true,
-     "color": "ink"
-    },
-    {
-     "id": "yuyaxe28f89",
-     "type": "body",
-     "x": 221.3,
-     "y": 144,
-     "w": 100.7,
-     "h": 94,
-     "locked": false,
-     "text": "Replace this text with your story. Every article in The World Post must earn its place through genuine fascination, so open with the single most surprising fact and let the reader catch up.\nPress Enter once to start a new paragraph. The text flows automatically across the number of columns you choose in the panel on the right, and a red marker appears on the box if the story runs longer than the space.\nLabel every story with the original date and place of the event using the Date & place block, so a tale from 1600 can sit beside a discovery from last year without confusing anyone.\nKeep sensational headlines truthful, separate confirmed facts from legends and open mysteries, and keep your sources in the research notes outside the paper.",
-     "size": 9.5,
-     "leading": 1.32,
-     "columns": 2,
-     "gutter": 5,
-     "justify": true,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "body",
-     "indent": true,
-     "color": "ink"
-    },
-    {
-     "id": "32mii1gxf89",
-     "type": "rule",
-     "x": 10,
-     "y": 244,
-     "w": 312,
-     "h": 1,
-     "locked": false,
-     "orientation": "h",
-     "thickness": 0.6,
-     "style": "solid",
-     "color": "ink"
-    },
-    {
-     "id": "fndbdheif89",
-     "type": "image",
-     "x": 10,
-     "y": 250,
-     "w": 100.7,
-     "h": 110,
-     "locked": false,
-     "src": null,
-     "fit": "cover",
-     "posX": 50,
-     "posY": 50,
-     "caption": "Caption for the second story picture.",
-     "credit": "PHOTO: CREDIT / SOURCE",
-     "border": 0,
-     "grayscale": false,
-     "captionSize": 8,
-     "showCaption": true,
-     "naturalW": 0,
-     "naturalH": 0
-    },
-    {
-     "id": "d4xkpjskf89",
-     "type": "kicker",
-     "x": 115.7,
-     "y": 250,
-     "w": 206.3,
-     "h": 7,
-     "locked": false,
-     "text": "PEOPLE",
-     "size": 10,
-     "align": "left",
-     "color": "accent",
-     "rule": true,
-     "font": "label"
-    },
-    {
-     "id": "is8sy5x2f89",
-     "type": "headline",
-     "x": 115.7,
-     "y": 258,
-     "w": 206.3,
-     "h": 28,
-     "locked": false,
-     "text": "Second story headline sits beside its picture",
-     "size": 32,
-     "align": "left",
-     "font": "headline",
-     "weight": 900,
-     "italic": false,
-     "upper": false,
-     "leading": 1.02,
-     "color": "ink"
-    },
-    {
-     "id": "30wh8muzf89",
-     "type": "dateline",
-     "x": 115.7,
-     "y": 288,
-     "w": 100.7,
-     "h": 8,
-     "locked": false,
-     "place": "KYOTO, JAPAN",
-     "date": "CIRCA 1600",
-     "size": 9.5,
-     "style": "bar",
-     "color": "ink",
-     "align": "left"
-    },
-    {
-     "id": "5s5qi3k4f89",
-     "type": "body",
-     "x": 115.7,
-     "y": 299,
-     "w": 206.3,
-     "h": 166,
-     "locked": false,
-     "text": "Replace this text with your story. Every article in The World Post must earn its place through genuine fascination, so open with the single most surprising fact and let the reader catch up.\nPress Enter once to start a new paragraph. The text flows automatically across the number of columns you choose in the panel on the right, and a red marker appears on the box if the story runs longer than the space.\nLabel every story with the original date and place of the event using the Date & place block, so a tale from 1600 can sit beside a discovery from last year without confusing anyone.\nKeep sensational headlines truthful, separate confirmed facts from legends and open mysteries, and keep your sources in the research notes outside the paper.",
-     "size": 9.5,
-     "leading": 1.32,
-     "columns": 4,
-     "gutter": 5,
-     "justify": true,
-     "dropcap": true,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "body",
-     "indent": true,
-     "color": "ink"
-    },
-    {
-     "id": "un6c74glf89",
-     "type": "stat",
-     "x": 10,
-     "y": 366,
-     "w": 100.7,
-     "h": 40,
-     "locked": false,
-     "number": "47",
-     "unit": "",
-     "label": "Prefectures in the country",
-     "size": 44,
-     "color": "accent",
-     "align": "left"
-    },
-    {
-     "id": "u1fpzk85f89",
-     "type": "body",
-     "x": 10,
-     "y": 410,
-     "w": 100.7,
-     "h": 55,
-     "locked": false,
-     "text": "A short sidebar note, a timeline, or a \"did you know\" fact belongs here.",
-     "size": 9,
-     "leading": 1.32,
-     "columns": 1,
-     "gutter": 5,
-     "justify": true,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "body",
-     "indent": true,
-     "color": "ink"
-    }
-   ]
-  },
-  {
-   "id": "97du8307f89",
-   "blocks": [
-    {
-     "id": "eqlv0gkxf89",
-     "type": "folio",
-     "x": 10,
-     "y": 10,
-     "w": 312,
-     "h": 7,
-     "locked": false,
-     "left": "{title}",
-     "center": "{destination} · ISSUE NO. {issue}",
-     "right": "PAGE {page}",
-     "size": 8,
-     "rule": "bottom",
-     "color": "ink"
-    },
-    {
-     "id": "b10x4jytf89",
+     "id": "wgyvo1ghaqx",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -2494,7 +2268,7 @@
      "font": "label"
     },
     {
-     "id": "te2dgs8wf89",
+     "id": "zcuxyojzaqx",
      "type": "image",
      "x": 10,
      "y": 40,
@@ -2506,16 +2280,16 @@
      "posX": 50,
      "posY": 50,
      "caption": "A caption that tells the reader exactly what they are looking at, where and when.",
-     "credit": "PHOTO: CREDIT / SOURCE",
-     "border": 0,
-     "grayscale": false,
+     "credit": "ILLUSTRATION: ARTIST / SOURCE",
+     "border": 0.25,
+     "treatment": "engraving",
      "captionSize": 8,
      "showCaption": true,
      "naturalW": 0,
      "naturalH": 0
     },
     {
-     "id": "hhkmhezkf89",
+     "id": "dhryjzgfaqx",
      "type": "headline",
      "x": 10,
      "y": 310,
@@ -2529,11 +2303,11 @@
      "weight": 900,
      "italic": false,
      "upper": false,
-     "leading": 1.02,
+     "leading": 0.96,
      "color": "ink"
     },
     {
-     "id": "ex1ik4d5f89",
+     "id": "p7scps15aqx",
      "type": "dateline",
      "x": 221.3,
      "y": 310,
@@ -2548,7 +2322,7 @@
      "align": "right"
     },
     {
-     "id": "0qtssrsnf89",
+     "id": "f5qk9qryaqx",
      "type": "stat",
      "x": 221.3,
      "y": 322,
@@ -2563,7 +2337,7 @@
      "align": "left"
     },
     {
-     "id": "uo9qvum6f89",
+     "id": "u1wnrw0raqx",
      "type": "body",
      "x": 10,
      "y": 350,
@@ -2584,7 +2358,7 @@
      "color": "ink"
     },
     {
-     "id": "93eksraaf89",
+     "id": "nvpe2807aqx",
      "type": "pullquote",
      "x": 221.3,
      "y": 362,
@@ -2596,16 +2370,16 @@
      "size": 16,
      "style": "bigquote",
      "color": "ink",
-     "font": "headline",
+     "font": "deck",
      "align": "center"
     }
    ]
   },
   {
-   "id": "q9q897rjf89",
+   "id": "d65p7ynlaqx",
    "blocks": [
     {
-     "id": "c5ldmgikf89",
+     "id": "o5el1mnxaqx",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2616,11 +2390,12 @@
      "center": "{destination} · ISSUE NO. {issue}",
      "right": "PAGE {page}",
      "size": 8,
+     "style": "caps",
      "rule": "bottom",
      "color": "ink"
     },
     {
-     "id": "getixcn4f89",
+     "id": "pgw5kdnmaqx",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -2630,13 +2405,13 @@
      "text": "CULTURE & EVERYDAY LIFE",
      "sub": "Traditions, celebrations, food, language and daily life",
      "size": 20,
-     "style": "rules",
+     "style": "ornament",
      "align": "center",
      "color": "ink",
      "font": "label"
     },
     {
-     "id": "2yml7cggf89",
+     "id": "ui93yomtaqx",
      "type": "headline",
      "x": 10,
      "y": 40,
@@ -2650,11 +2425,11 @@
      "weight": 900,
      "italic": false,
      "upper": false,
-     "leading": 1.02,
+     "leading": 0.96,
      "color": "ink"
     },
     {
-     "id": "nydlf5w3f89",
+     "id": "qe6s3j81aqx",
      "type": "deck",
      "x": 10,
      "y": 74,
@@ -2664,13 +2439,13 @@
      "text": "A one- or two-sentence summary that pulls the reader into the story and promises them something astonishing.",
      "size": 14,
      "align": "left",
-     "font": "headline",
+     "font": "deck",
      "italic": true,
      "leading": 1.25,
      "color": "ink"
     },
     {
-     "id": "d3mhbg0vf89",
+     "id": "sje3rdgdaqx",
      "type": "dateline",
      "x": 221.3,
      "y": 74,
@@ -2685,7 +2460,7 @@
      "align": "right"
     },
     {
-     "id": "dbp93lx5f89",
+     "id": "134e0cyvaqx",
      "type": "byline",
      "x": 10,
      "y": 90,
@@ -2699,7 +2474,7 @@
      "font": "label"
     },
     {
-     "id": "3khezbhpf89",
+     "id": "9vhpp2pfaqx",
      "type": "image",
      "x": 168.5,
      "y": 99,
@@ -2710,17 +2485,17 @@
      "fit": "cover",
      "posX": 50,
      "posY": 50,
-     "caption": "Caption describing the image, with the date and place where it was taken.",
-     "credit": "PHOTO: CREDIT / SOURCE",
-     "border": 0,
-     "grayscale": false,
+     "caption": "Caption describing the picture, with the date and place it shows.",
+     "credit": "ILLUSTRATION: ARTIST / SOURCE",
+     "border": 0.25,
+     "treatment": "engraving",
      "captionSize": 8,
      "showCaption": true,
      "naturalW": 0,
      "naturalH": 0
     },
     {
-     "id": "8yh8oxxif89",
+     "id": "77oxvs0paqx",
      "type": "body",
      "x": 10,
      "y": 99,
@@ -2741,7 +2516,7 @@
      "color": "ink"
     },
     {
-     "id": "sbojktcxf89",
+     "id": "8sq9ejn9aqx",
      "type": "body",
      "x": 10,
      "y": 222,
@@ -2762,7 +2537,7 @@
      "color": "ink"
     },
     {
-     "id": "vl3n5ddvf89",
+     "id": "mvpc0gkcaqx",
      "type": "pullquote",
      "x": 221.3,
      "y": 222,
@@ -2774,11 +2549,11 @@
      "size": 18,
      "style": "rules",
      "color": "ink",
-     "font": "headline",
+     "font": "deck",
      "align": "center"
     },
     {
-     "id": "xi95zwb3f89",
+     "id": "8ivjyw5oaqx",
      "type": "stat",
      "x": 221.3,
      "y": 285,
@@ -2793,7 +2568,7 @@
      "align": "left"
     },
     {
-     "id": "zie92lqzf89",
+     "id": "j9afptmtaqx",
      "type": "image",
      "x": 221.3,
      "y": 332,
@@ -2804,10 +2579,10 @@
      "fit": "cover",
      "posX": 50,
      "posY": 50,
-     "caption": "Caption describing the image, with the date and place where it was taken.",
-     "credit": "PHOTO: CREDIT / SOURCE",
-     "border": 0,
-     "grayscale": false,
+     "caption": "Caption describing the picture, with the date and place it shows.",
+     "credit": "ILLUSTRATION: ARTIST / SOURCE",
+     "border": 0.25,
+     "treatment": "engraving",
      "captionSize": 8,
      "showCaption": true,
      "naturalW": 0,
@@ -2816,10 +2591,10 @@
    ]
   },
   {
-   "id": "yrqx2ev4f89",
+   "id": "al9ghvtzaqx",
    "blocks": [
     {
-     "id": "tbyh1k9of89",
+     "id": "c3peb01laqx",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2830,63 +2605,65 @@
      "center": "{destination} · ISSUE NO. {issue}",
      "right": "PAGE {page}",
      "size": 8,
+     "style": "caps",
      "rule": "bottom",
      "color": "ink"
     },
     {
-     "id": "pyrchbyhf89",
+     "id": "vykcct97aqx",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
      "w": 312,
      "h": 15,
      "locked": false,
-     "text": "STRANGE BUT TRUE",
-     "sub": "Extraordinary, unusual and surprising real events",
+     "text": "THE NATURAL WORLD",
+     "sub": "Astonishing animals, landscapes and natural phenomena",
      "size": 20,
-     "style": "rules",
+     "style": "ornament",
      "align": "center",
      "color": "ink",
      "font": "label"
     },
     {
-     "id": "sx9mimonf89",
-     "type": "kicker",
-     "x": 10,
-     "y": 41,
-     "w": 206.3,
-     "h": 7,
-     "locked": false,
-     "text": "STRANGE BUT TRUE",
-     "size": 10,
-     "align": "left",
-     "color": "accent",
-     "rule": true,
-     "font": "label"
-    },
-    {
-     "id": "jm4kb3wmf89",
+     "id": "5mjuehbbaqx",
      "type": "headline",
      "x": 10,
-     "y": 49,
-     "w": 206.3,
-     "h": 28,
+     "y": 40,
+     "w": 312,
+     "h": 32,
      "locked": false,
-     "text": "First story headline, two lines long",
-     "size": 34,
+     "text": "A headline that makes the reader stop and ask: wait, that really happened?",
+     "size": 44,
      "align": "left",
      "font": "headline",
      "weight": 900,
      "italic": false,
      "upper": false,
-     "leading": 1.02,
+     "leading": 0.96,
      "color": "ink"
     },
     {
-     "id": "gx7crcxcf89",
-     "type": "dateline",
+     "id": "zoymdbxaaqx",
+     "type": "deck",
      "x": 10,
-     "y": 79,
+     "y": 74,
+     "w": 206.3,
+     "h": 14,
+     "locked": false,
+     "text": "A one- or two-sentence summary that pulls the reader into the story and promises them something astonishing.",
+     "size": 14,
+     "align": "left",
+     "font": "deck",
+     "italic": true,
+     "leading": 1.25,
+     "color": "ink"
+    },
+    {
+     "id": "896czzgbaqx",
+     "type": "dateline",
+     "x": 221.3,
+     "y": 74,
      "w": 100.7,
      "h": 8,
      "locked": false,
@@ -2895,41 +2672,55 @@
      "size": 9.5,
      "style": "bar",
      "color": "ink",
-     "align": "left"
+     "align": "right"
     },
     {
-     "id": "e6zm4bklf89",
+     "id": "rmyijsrvaqx",
+     "type": "byline",
+     "x": 10,
+     "y": 90,
+     "w": 153.5,
+     "h": 6,
+     "locked": false,
+     "text": "By Staff Writer · Illustration by Artist Name",
+     "size": 8.5,
+     "align": "left",
+     "color": "ink",
+     "font": "label"
+    },
+    {
+     "id": "gt3ctzcvaqx",
      "type": "image",
-     "x": 221.3,
-     "y": 41,
-     "w": 100.7,
-     "h": 100,
+     "x": 168.5,
+     "y": 99,
+     "w": 153.5,
+     "h": 118,
      "locked": false,
      "src": null,
      "fit": "cover",
      "posX": 50,
      "posY": 50,
-     "caption": "Caption describing the image, with the date and place where it was taken.",
-     "credit": "PHOTO: CREDIT / SOURCE",
-     "border": 0,
-     "grayscale": false,
+     "caption": "Caption describing the picture, with the date and place it shows.",
+     "credit": "ILLUSTRATION: ARTIST / SOURCE",
+     "border": 0.25,
+     "treatment": "engraving",
      "captionSize": 8,
      "showCaption": true,
      "naturalW": 0,
      "naturalH": 0
     },
     {
-     "id": "54jymt9pf89",
+     "id": "p1vq53bpaqx",
      "type": "body",
      "x": 10,
-     "y": 90,
-     "w": 206.3,
-     "h": 148,
+     "y": 99,
+     "w": 153.5,
+     "h": 118,
      "locked": false,
      "text": "Replace this text with your story. Every article in The World Post must earn its place through genuine fascination, so open with the single most surprising fact and let the reader catch up.\nPress Enter once to start a new paragraph. The text flows automatically across the number of columns you choose in the panel on the right, and a red marker appears on the box if the story runs longer than the space.\nLabel every story with the original date and place of the event using the Date & place block, so a tale from 1600 can sit beside a discovery from last year without confusing anyone.\nKeep sensational headlines truthful, separate confirmed facts from legends and open mysteries, and keep your sources in the research notes outside the paper.",
      "size": 9.5,
      "leading": 1.32,
-     "columns": 4,
+     "columns": 3,
      "gutter": 5,
      "justify": true,
      "dropcap": true,
@@ -2940,17 +2731,17 @@
      "color": "ink"
     },
     {
-     "id": "341zgsigf89",
+     "id": "z3d84jeeaqx",
      "type": "body",
-     "x": 221.3,
-     "y": 144,
-     "w": 100.7,
-     "h": 94,
+     "x": 10,
+     "y": 222,
+     "w": 206.3,
+     "h": 243,
      "locked": false,
      "text": "Replace this text with your story. Every article in The World Post must earn its place through genuine fascination, so open with the single most surprising fact and let the reader catch up.\nPress Enter once to start a new paragraph. The text flows automatically across the number of columns you choose in the panel on the right, and a red marker appears on the box if the story runs longer than the space.\nLabel every story with the original date and place of the event using the Date & place block, so a tale from 1600 can sit beside a discovery from last year without confusing anyone.\nKeep sensational headlines truthful, separate confirmed facts from legends and open mysteries, and keep your sources in the research notes outside the paper.",
      "size": 9.5,
      "leading": 1.32,
-     "columns": 2,
+     "columns": 4,
      "gutter": 5,
      "justify": true,
      "dropcap": false,
@@ -2961,151 +2752,64 @@
      "color": "ink"
     },
     {
-     "id": "rafezt3bf89",
-     "type": "rule",
-     "x": 10,
-     "y": 244,
-     "w": 312,
-     "h": 1,
-     "locked": false,
-     "orientation": "h",
-     "thickness": 0.6,
-     "style": "solid",
-     "color": "ink"
-    },
-    {
-     "id": "b64lzinnf89",
-     "type": "image",
-     "x": 10,
-     "y": 250,
+     "id": "6e433qggaqx",
+     "type": "pullquote",
+     "x": 221.3,
+     "y": 222,
      "w": 100.7,
-     "h": 110,
+     "h": 55,
      "locked": false,
-     "src": null,
-     "fit": "cover",
-     "posX": 50,
-     "posY": 50,
-     "caption": "Caption for the second story picture.",
-     "credit": "PHOTO: CREDIT / SOURCE",
-     "border": 0,
-     "grayscale": false,
-     "captionSize": 8,
-     "showCaption": true,
-     "naturalW": 0,
-     "naturalH": 0
-    },
-    {
-     "id": "as8of528f89",
-     "type": "kicker",
-     "x": 115.7,
-     "y": 250,
-     "w": 206.3,
-     "h": 7,
-     "locked": false,
-     "text": "STRANGE BUT TRUE",
-     "size": 10,
-     "align": "left",
-     "color": "accent",
-     "rule": true,
-     "font": "label"
-    },
-    {
-     "id": "lllzsut3f89",
-     "type": "headline",
-     "x": 115.7,
-     "y": 258,
-     "w": 206.3,
-     "h": 28,
-     "locked": false,
-     "text": "Second story headline sits beside its picture",
-     "size": 32,
-     "align": "left",
-     "font": "headline",
-     "weight": 900,
-     "italic": false,
-     "upper": false,
-     "leading": 1.02,
-     "color": "ink"
-    },
-    {
-     "id": "ysq8d99zf89",
-     "type": "dateline",
-     "x": 115.7,
-     "y": 288,
-     "w": 100.7,
-     "h": 8,
-     "locked": false,
-     "place": "KYOTO, JAPAN",
-     "date": "CIRCA 1600",
-     "size": 9.5,
-     "style": "bar",
+     "text": "“A line from the story so astonishing that it stops the reader turning the page.”",
+     "attribution": "— Who said it, and when",
+     "size": 18,
+     "style": "rules",
      "color": "ink",
-     "align": "left"
+     "font": "deck",
+     "align": "center"
     },
     {
-     "id": "ljjx00jbf89",
-     "type": "body",
-     "x": 115.7,
-     "y": 299,
-     "w": 206.3,
-     "h": 166,
-     "locked": false,
-     "text": "Replace this text with your story. Every article in The World Post must earn its place through genuine fascination, so open with the single most surprising fact and let the reader catch up.\nPress Enter once to start a new paragraph. The text flows automatically across the number of columns you choose in the panel on the right, and a red marker appears on the box if the story runs longer than the space.\nLabel every story with the original date and place of the event using the Date & place block, so a tale from 1600 can sit beside a discovery from last year without confusing anyone.\nKeep sensational headlines truthful, separate confirmed facts from legends and open mysteries, and keep your sources in the research notes outside the paper.",
-     "size": 9.5,
-     "leading": 1.32,
-     "columns": 4,
-     "gutter": 5,
-     "justify": true,
-     "dropcap": true,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "body",
-     "indent": true,
-     "color": "ink"
-    },
-    {
-     "id": "8c82hk2df89",
+     "id": "c5zif6uxaqx",
      "type": "stat",
-     "x": 10,
-     "y": 366,
+     "x": 221.3,
+     "y": 285,
      "w": 100.7,
      "h": 40,
      "locked": false,
-     "number": "47",
-     "unit": "",
-     "label": "Prefectures in the country",
+     "number": "3,776",
+     "unit": "m",
+     "label": "Height of Mount Fuji, the highest peak in the country",
      "size": 44,
      "color": "accent",
      "align": "left"
     },
     {
-     "id": "d29b91mkf89",
-     "type": "body",
-     "x": 10,
-     "y": 410,
+     "id": "v05ym4mjaqx",
+     "type": "image",
+     "x": 221.3,
+     "y": 332,
      "w": 100.7,
-     "h": 55,
+     "h": 133,
      "locked": false,
-     "text": "A short sidebar note, a timeline, or a \"did you know\" fact belongs here.",
-     "size": 9,
-     "leading": 1.32,
-     "columns": 1,
-     "gutter": 5,
-     "justify": true,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "body",
-     "indent": true,
-     "color": "ink"
+     "src": null,
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "Caption describing the picture, with the date and place it shows.",
+     "credit": "ILLUSTRATION: ARTIST / SOURCE",
+     "border": 0.25,
+     "treatment": "engraving",
+     "captionSize": 8,
+     "showCaption": true,
+     "naturalW": 0,
+     "naturalH": 0
     }
    ]
   },
   {
-   "id": "7paej3swf89",
+   "id": "qzqkcxroaqx",
    "blocks": [
     {
-     "id": "4gh2kjcxf89",
+     "id": "gxoa65jwaqx",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3116,11 +2820,12 @@
      "center": "{destination} · ISSUE NO. {issue}",
      "right": "PAGE {page}",
      "size": 8,
+     "style": "caps",
      "rule": "bottom",
      "color": "ink"
     },
     {
-     "id": "uvth75lzf89",
+     "id": "xxr2pgl1aqx",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -3136,7 +2841,7 @@
      "font": "label"
     },
     {
-     "id": "qadooqm6f89",
+     "id": "i0waefpbaqx",
      "type": "dateline",
      "x": 10,
      "y": 41,
@@ -3151,7 +2856,7 @@
      "align": "left"
     },
     {
-     "id": "85pj2sm3f89",
+     "id": "dc8lrkzbaqx",
      "type": "headline",
      "x": 10,
      "y": 51,
@@ -3165,11 +2870,11 @@
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 1.02,
+     "leading": 0.96,
      "color": "ink"
     },
     {
-     "id": "ar6qekd3f89",
+     "id": "fg0wn1c7aqx",
      "type": "body",
      "x": 10,
      "y": 73,
@@ -3190,7 +2895,7 @@
      "color": "ink"
     },
     {
-     "id": "t6ngpdr1f89",
+     "id": "zxfziregaqx",
      "type": "dateline",
      "x": 168.5,
      "y": 41,
@@ -3205,7 +2910,7 @@
      "align": "left"
     },
     {
-     "id": "ock1qhgnf89",
+     "id": "3qd676s0aqx",
      "type": "headline",
      "x": 168.5,
      "y": 51,
@@ -3219,11 +2924,11 @@
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 1.02,
+     "leading": 0.96,
      "color": "ink"
     },
     {
-     "id": "jwtep115f89",
+     "id": "itk7udpiaqx",
      "type": "body",
      "x": 168.5,
      "y": 73,
@@ -3244,7 +2949,7 @@
      "color": "ink"
     },
     {
-     "id": "43wfy2x3f89",
+     "id": "e5833ok7aqx",
      "type": "dateline",
      "x": 10,
      "y": 181,
@@ -3259,7 +2964,7 @@
      "align": "left"
     },
     {
-     "id": "0mben6jff89",
+     "id": "1sv8t23caqx",
      "type": "headline",
      "x": 10,
      "y": 191,
@@ -3273,11 +2978,11 @@
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 1.02,
+     "leading": 0.96,
      "color": "ink"
     },
     {
-     "id": "73opjah5f89",
+     "id": "vosusbb5aqx",
      "type": "body",
      "x": 10,
      "y": 213,
@@ -3298,7 +3003,7 @@
      "color": "ink"
     },
     {
-     "id": "761v0k8af89",
+     "id": "vcz1g99iaqx",
      "type": "dateline",
      "x": 168.5,
      "y": 181,
@@ -3313,7 +3018,7 @@
      "align": "left"
     },
     {
-     "id": "fc0wmtbkf89",
+     "id": "rnf8caynaqx",
      "type": "headline",
      "x": 168.5,
      "y": 191,
@@ -3327,11 +3032,11 @@
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 1.02,
+     "leading": 0.96,
      "color": "ink"
     },
     {
-     "id": "b9466nfvf89",
+     "id": "w59vpwoqaqx",
      "type": "body",
      "x": 168.5,
      "y": 213,
@@ -3352,7 +3057,7 @@
      "color": "ink"
     },
     {
-     "id": "rt2f7hfpf89",
+     "id": "mtxwetxjaqx",
      "type": "dateline",
      "x": 10,
      "y": 321,
@@ -3367,7 +3072,7 @@
      "align": "left"
     },
     {
-     "id": "uqth71wxf89",
+     "id": "8uisg0yfaqx",
      "type": "headline",
      "x": 10,
      "y": 331,
@@ -3381,11 +3086,11 @@
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 1.02,
+     "leading": 0.96,
      "color": "ink"
     },
     {
-     "id": "ofvn101hf89",
+     "id": "t0nfspjaaqx",
      "type": "body",
      "x": 10,
      "y": 353,
@@ -3406,7 +3111,7 @@
      "color": "ink"
     },
     {
-     "id": "pnpnpcuwf89",
+     "id": "sl4ksvfiaqx",
      "type": "dateline",
      "x": 168.5,
      "y": 321,
@@ -3421,7 +3126,7 @@
      "align": "left"
     },
     {
-     "id": "o8p0h31df89",
+     "id": "z8yq7jcmaqx",
      "type": "headline",
      "x": 168.5,
      "y": 331,
@@ -3435,11 +3140,11 @@
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 1.02,
+     "leading": 0.96,
      "color": "ink"
     },
     {
-     "id": "e9xnz31if89",
+     "id": "no9hp4coaqx",
      "type": "body",
      "x": 168.5,
      "y": 353,
@@ -3460,7 +3165,7 @@
      "color": "ink"
     },
     {
-     "id": "zx8qysbwf89",
+     "id": "06bhewroaqx",
      "type": "rule",
      "x": 166,
      "y": 41,
@@ -3475,10 +3180,10 @@
    ]
   },
   {
-   "id": "w5leqgpzf89",
+   "id": "y3t8jfchaqx",
    "blocks": [
     {
-     "id": "vluenqn0f89",
+     "id": "ybiivbm6aqx",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3489,11 +3194,12 @@
      "center": "{destination} · ISSUE NO. {issue}",
      "right": "PAGE {page}",
      "size": 8,
+     "style": "caps",
      "rule": "bottom",
      "color": "ink"
     },
     {
-     "id": "qw052956f89",
+     "id": "y3x0zdrpaqx",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -3503,13 +3209,13 @@
      "text": "GAMES & ACTIVITIES",
      "sub": "Traditional games, quizzes and challenges from {destination}",
      "size": 20,
-     "style": "rules",
+     "style": "ornament",
      "align": "center",
      "color": "ink",
      "font": "label"
     },
     {
-     "id": "68u61a3df89",
+     "id": "ksfxcqvcaqx",
      "type": "wordsearch",
      "x": 10,
      "y": 41,
@@ -3526,7 +3232,7 @@
      "color": "accent"
     },
     {
-     "id": "xrf91w0mf89",
+     "id": "4vj5sjikaqx",
      "type": "box",
      "x": 168.5,
      "y": 41,
@@ -3534,13 +3240,15 @@
      "h": 200,
      "locked": false,
      "fill": "#efe8d8",
+     "fillAccent": false,
+     "shape": "rect",
      "border": 0,
      "borderColor": "ink",
      "pattern": "none",
      "frame": "double"
     },
     {
-     "id": "lhjogjqyf89",
+     "id": "4xjlwzvaaqx",
      "type": "kicker",
      "x": 173.5,
      "y": 47,
@@ -3551,11 +3259,11 @@
      "size": 10,
      "align": "left",
      "color": "ink",
-     "rule": true,
+     "style": "rule",
      "font": "label"
     },
     {
-     "id": "tk8fmlzbf89",
+     "id": "xx7f05ghaqx",
      "type": "body",
      "x": 173.5,
      "y": 59,
@@ -3576,7 +3284,7 @@
      "color": "ink"
     },
     {
-     "id": "v9p89omif89",
+     "id": "u8pf5ymraqx",
      "type": "sectionhead",
      "x": 10,
      "y": 248,
@@ -3592,7 +3300,7 @@
      "font": "label"
     },
     {
-     "id": "030hh936f89",
+     "id": "1naoz98eaqx",
      "type": "image",
      "x": 10,
      "y": 266,
@@ -3604,16 +3312,16 @@
      "posX": 50,
      "posY": 50,
      "caption": "Illustrate the board, pieces or playing area.",
-     "credit": "PHOTO: CREDIT / SOURCE",
-     "border": 0,
-     "grayscale": false,
+     "credit": "ILLUSTRATION: ARTIST / SOURCE",
+     "border": 0.25,
+     "treatment": "engraving",
      "captionSize": 8,
      "showCaption": true,
      "naturalW": 0,
      "naturalH": 0
     },
     {
-     "id": "4toa2xgaf89",
+     "id": "4hdkxc4daqx",
      "type": "body",
      "x": 115.7,
      "y": 266,
@@ -3634,7 +3342,7 @@
      "color": "ink"
     },
     {
-     "id": "i6q94vyjf89",
+     "id": "k9ltjah1aqx",
      "type": "stat",
      "x": 10,
      "y": 372,
@@ -3649,7 +3357,7 @@
      "align": "left"
     },
     {
-     "id": "9nf4ykl9f89",
+     "id": "4qylis3gaqx",
      "type": "body",
      "x": 115.7,
      "y": 372,
@@ -3672,10 +3380,10 @@
    ]
   },
   {
-   "id": "9cz5sp3xf89",
+   "id": "bfc7shlwaqx",
    "blocks": [
     {
-     "id": "vg2x4johf89",
+     "id": "70y6yxbvaqx",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3686,11 +3394,12 @@
      "center": "{destination} · ISSUE NO. {issue}",
      "right": "PAGE {page}",
      "size": 8,
+     "style": "caps",
      "rule": "bottom",
      "color": "ink"
     },
     {
-     "id": "pvjrvbjlf89",
+     "id": "r4ib5prhaqx",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -3706,7 +3415,7 @@
      "font": "label"
     },
     {
-     "id": "r28mymnwf89",
+     "id": "xnr7fjsyaqx",
      "type": "headline",
      "x": 10,
      "y": 42,
@@ -3720,11 +3429,11 @@
      "weight": 900,
      "italic": false,
      "upper": false,
-     "leading": 1.02,
+     "leading": 0.96,
      "color": "ink"
     },
     {
-     "id": "1dzg0hxgf89",
+     "id": "yuwjgssaaqx",
      "type": "deck",
      "x": 10,
      "y": 88,
@@ -3734,13 +3443,13 @@
      "text": "Every month, {title} explores a different part of the world through its most extraordinary true stories.",
      "size": 14,
      "align": "center",
-     "font": "headline",
+     "font": "deck",
      "italic": true,
      "leading": 1.25,
      "color": "ink"
     },
     {
-     "id": "rolct9acf89",
+     "id": "um8exassaqx",
      "type": "image",
      "x": 10,
      "y": 108,
@@ -3752,16 +3461,16 @@
      "posX": 50,
      "posY": 50,
      "caption": "A teasing picture of next month's destination, without giving the whole game away.",
-     "credit": "PHOTO: CREDIT / SOURCE",
-     "border": 0,
-     "grayscale": false,
+     "credit": "ILLUSTRATION: ARTIST / SOURCE",
+     "border": 0.25,
+     "treatment": "engraving",
      "captionSize": 8,
      "showCaption": true,
      "naturalW": 0,
      "naturalH": 0
     },
     {
-     "id": "hb1mo5ctf89",
+     "id": "p4nkf9m9aqx",
      "type": "box",
      "x": 10,
      "y": 326,
@@ -3769,13 +3478,15 @@
      "h": 139,
      "locked": false,
      "fill": "#efe8d8",
+     "fillAccent": false,
+     "shape": "rect",
      "border": 0,
      "borderColor": "ink",
      "pattern": "none",
      "frame": "double"
     },
     {
-     "id": "emlwu644f89",
+     "id": "0cuurr6eaqx",
      "type": "kicker",
      "x": 15,
      "y": 332,
@@ -3786,11 +3497,11 @@
      "size": 10,
      "align": "left",
      "color": "ink",
-     "rule": true,
+     "style": "rule",
      "font": "label"
     },
     {
-     "id": "6poves65f89",
+     "id": "vn6fpgaraqx",
      "type": "body",
      "x": 15,
      "y": 344,
@@ -3811,7 +3522,7 @@
      "color": "ink"
     },
     {
-     "id": "vov0l59nf89",
+     "id": "r716hakuaqx",
      "type": "kicker",
      "x": 168.5,
      "y": 326,
@@ -3822,11 +3533,11 @@
      "size": 10,
      "align": "left",
      "color": "accent",
-     "rule": true,
+     "style": "rule",
      "font": "label"
     },
     {
-     "id": "bb5muw9vf89",
+     "id": "sxjgn7vnaqx",
      "type": "body",
      "x": 168.5,
      "y": 338,

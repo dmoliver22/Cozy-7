@@ -9,7 +9,7 @@ Everything is set up for the printer's exact single-page sizes:
 | Format | Size | Inches | At 300 DPI | Column grid |
 |---|---|---|---|---|
 | **Broadsheet** (default) | **332 × 475 mm** | 13.07 × 18.70 in | 3921 × 5610 px | 6 columns |
-| Tabloid | 260 × 370 mm | 10.24 × 14.57 in | 3071 × 4370 px | 5 columns |
+| Tabloid | 260 × 370 mm | 10.24 × 14.57 in | 3071 × 4370 px | 6 columns |
 
 Portrait, single pages (not spreads), **10 mm safe margin** on all sides, no bleed, page
 count a multiple of four. The dashed red line on the canvas is the safe margin; keep all text
@@ -32,6 +32,29 @@ and essential picture content inside it.
 The editor autosaves in your browser. Use **Save** to download a `.json` project file you can
 back up, send to someone else, or open again with **Open**.
 
+## The two designs
+
+Every issue is set in one of two designs. Choose one when you start an issue (**New**) and switch
+at any time under **Issue settings → Design**: typefaces, rules, labels, section heads and picture
+treatments follow the design, while your layout and text stay where they are. Anything you have
+set by hand on a block is left alone.
+
+| | 1 · Expedition | 2 · Field Notes |
+|---|---|---|
+| Brief | An explorer's field newspaper: vintage discovery meets modern editorial design | A classic broadsheet with one bold colour per country, illustrated like an explorer's field notes |
+| Masthead | Playfair Display Black between double rules, small ornaments either side of the tagline | Libre Caslon Bold nameplate with an edition line (*Edition No. 001: Japan*) over a heavy accent bar |
+| Headlines | Noto Serif Display, extra-condensed Black: tall and dramatic | Frank Ruhl Libre Black: big, bold, readable in a second |
+| Body | PT Serif, Playfair italic decks and drop caps | Noticia Text, drop caps in the accent colour |
+| Dates & places | Letterspaced condensed capitals under a rule | Serif small capitals with a small accent square |
+| Section heads | Capitals between double rules with ◆ ornaments | A solid accent tab on thin rules, subtitle in small capitals |
+| Kickers | Condensed capitals over an accent rule | White lettering on a solid accent tab |
+| Pictures | "Engraving" treatment by default (crisp black and white) with a 0.25 mm plate line | As supplied; "poster duotone" in the accent colour and high-contrast archival black and white available |
+| Paper on screen | Lightly textured off-white | Plain off-white |
+
+Neither design prints a paper tint or texture: the PDF is black ink and the accent colour on
+white, so the real newsprint supplies the paper. Both designs share the same grid and
+templates, including the **Map spread** template for the centre pages (8 and 9 of 16).
+
 ## Building pages
 
 - **Add to page** (left panel): masthead, section head, page header/footer, headline, deck,
@@ -39,8 +62,12 @@ back up, send to someone else, or open again with **Open**.
   body text with drop caps, pull quote, big number, image with caption and credit, rules,
   shaded boxes, and a word search generator for the games pages.
 - **Templates** (▤ button): Front page, Lead story, Two stories, Photo feature, Strange but
-  True short items, People profile, Games & activities, Back page, Blank. Applying a template
-  replaces the page; pick the section name first.
+  True short items, People profile, Map spread (one half), Games & activities, Back page, Blank.
+  Applying a template replaces the page; pick the section name first. The map template gives
+  the left half on any page and the right half on the page just after the middle of the issue.
+- **Picture treatments**: as supplied, engraving (black and white, crisp), archival photo
+  (high-contrast black and white) or poster duotone in the accent colour. Boxes can be
+  rectangles, circles, arches or pills, filled with the accent colour for poster-style shapes.
 - **Tokens**: `{title}`, `{tagline}`, `{issue}`, `{destination}`, `{date}`, `{price}`,
   `{page}` and `{pages}` are replaced automatically in any text, so the masthead and the
   page headers update when you change the issue settings.
@@ -96,7 +123,7 @@ This renders the saved project in headless Chromium, sets every page box to exac
 300 DPI PNG of every page (handy for social media previews). Use `--chrome /path/to/chrome` or the
 `WP_CHROME` environment variable to use an installed Chrome instead of downloading one.
 
-Two starter projects are in `examples/`.
+Starter projects are in `examples/`: Issue 001 · Japan in each design, and a tabloid version.
 
 ## Notes for the printer
 
@@ -108,15 +135,18 @@ Two starter projects are in `examples/`.
 
 ## Fonts
 
-Playfair Display (headlines), PT Serif (body), Oswald (labels) and UnifrakturCook (optional
-blackletter masthead) are bundled in `fonts/` under the SIL Open Font License as static
-instances, so the tool works offline and PDFs embed proper TrueType fonts.
+All typefaces are bundled in `fonts/` under the SIL Open Font License as static instances, so
+the tool works offline and PDFs embed proper TrueType fonts: Playfair Display, Noto Serif Display
+(extra-condensed instances), PT Serif and Oswald for the Expedition design; Libre Caslon Text,
+Frank Ruhl Libre, Noticia Text and Oswald for Field Notes; UnifrakturCook for an optional
+blackletter masthead.
 
 ## Files
 
 ```
 index.html          the app
 css/paper.css       how the printed page looks (shared by editor, thumbnails and PDF)
+js/designs.js       the two designs: typefaces per role, block defaults, how to switch
 css/ui.css          the editor chrome
 js/core.js          page sizes, block definitions, column grid
 js/render.js        renders a page to DOM in millimetres and points

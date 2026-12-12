@@ -17,7 +17,9 @@ window.WP = window.WP || {};
 
   /** Helper that converts a broadsheet-based layout (inner 312 × 455 mm) to the live grid. */
   function layout(issue) {
-    const g = WP.grid(issue);
+    // Templates are drawn on a six-column grid. If the issue uses another column count, the same six-column
+    // geometry is laid over the live inner width, so every block still lands inside the safe margins.
+    const g = WP.grid(Object.assign({}, issue, { columns: 6 }));
     const vy = g.innerH / 455, sx = g.inner / 312;
     const mk = (type, x, y, w, h, props) => {
       const b = WP.newBlock(type, issue, props || {});
@@ -25,11 +27,11 @@ window.WP = window.WP || {};
       ['size', 'titleSize', 'captionSize'].forEach((k) => { if (typeof b[k] === 'number' && sx !== 1) b[k] = WP.round(b[k] * sx, 0.5); });
       return b;
     };
-    return { g, mk, X: g.x, W: g.w, m: g.m, inner: g.inner, s: sx };
+    return { g, mk, X: g.x, W: g.w, m: g.m, inner: g.inner, s: sx, issue };
   }
 
   const folio = (L) => L.mk('folio', L.m, 0, L.inner, 7);
-  const section = (L, name, y, style) => L.mk('sectionhead', L.m, y, L.inner, 15, { text: name, sub: SECTIONS[name] || '', style: style || 'rules' });
+  const section = (L, name, y, hint) => L.mk('sectionhead', L.m, y, L.inner, 15, { text: name, sub: SECTIONS[name] || '', style: WP.sectionStyle(L.issue, hint) });
 
   const T = {};
 
@@ -39,7 +41,7 @@ window.WP = window.WP || {};
       const L = layout(issue); const { mk, X, W, m, inner } = L;
       const blocks = [];
       blocks.push(mk('masthead', m, 0, inner, 54, { titleSize: 78 }));
-      blocks.push(mk('kicker', m, 58, W(4), 7, { text: 'THE MOST ASTONISHING TRUE STORY IN THIS ISSUE', rule: false }));
+      blocks.push(mk('kicker', m, 58, W(4), 7, { text: 'THE MOST ASTONISHING TRUE STORY IN THIS ISSUE', style: 'plain' }));
       blocks.push(mk('headline', m, 66, inner, 40, { text: 'Headline of the story people will tell their friends about', size: 56 }));
       blocks.push(mk('deck', m, 108, inner, 15, { size: 15 }));
       blocks.push(mk('image', m, 126, W(4), 160));
@@ -50,9 +52,9 @@ window.WP = window.WP || {};
       blocks.push(mk('headline', m, 304, W(4), 24, { text: 'A second extraordinary story earns its place on the front', size: 28 }));
       blocks.push(mk('dateline', m, 330, W(2), 8, { place: 'OSAKA, JAPAN', date: '1970' }));
       blocks.push(mk('body', m, 340, W(4), 115, { columns: 4, dropcap: false, size: 9.25 }));
-      blocks.push(mk('box', X(4), 296, W(2), 159, { fill: '#efe8d8', pattern: 'none', frame: 'double' }));
-      blocks.push(mk('kicker', X(4) + 4, 302, W(2) - 8, 8, { text: 'INSIDE THIS ISSUE', color: 'ink', rule: true }));
-      blocks.push(mk('body', X(4) + 4, 314, W(2) - 8, 136, { columns: 1, dropcap: false, indent: false, justify: false, size: 10, leading: 1.6, text: 'Strange but True · page 3\nHistory · page 4\nScience & Discovery · page 6\nThe Natural World · page 8\nPeople · page 10\nCulture & Everyday Life · page 12\nGames & Activities · page 15\nNext month · page 16' }));
+      blocks.push(mk('box', X(4), 296, W(2), 159));
+      blocks.push(mk('kicker', X(4) + 4, 302, W(2) - 8, 8, { text: 'INSIDE THIS ISSUE', color: 'ink' }));
+      blocks.push(mk('body', X(4) + 4, 314, W(2) - 8, 136, { columns: 1, dropcap: false, indent: false, justify: false, size: 10, leading: 1.6, text: 'Strange but True · page 3\nHistory · page 4\nScience & Discovery · page 6\nThe illustrated map · pages 8–9\nPeople · page 10\nCulture & Everyday Life · page 12\nThe Natural World · page 13\nGames & Activities · page 15\nNext month · page 16' }));
       return blocks;
     }
   };
@@ -160,7 +162,7 @@ window.WP = window.WP || {};
       return [
         folio(L), section(L, sec, 11),
         mk('wordsearch', m, 31, W(3), 200),
-        mk('box', X(3), 31, W(3), 200, { fill: '#efe8d8', frame: 'double' }),
+        mk('box', X(3), 31, W(3), 200),
         mk('kicker', X(3) + 5, 37, W(3) - 10, 8, { text: 'THE {destination} QUIZ', color: 'ink' }),
         mk('body', X(3) + 5, 49, W(3) - 10, 176, { columns: 1, dropcap: false, indent: false, justify: false, size: 9.5, leading: 1.5, text: '1. Write ten questions that can all be answered from stories in this issue.\n2. Number them and leave room for the reader to write.\n3. Put the answers upside down at the foot of the page, or on the back page.\n4. Keep every answer verifiable.' }),
         mk('sectionhead', m, 238, inner, 12, { text: 'HOW TO PLAY: A TRADITIONAL GAME', sub: '', style: 'underline', size: 14, align: 'left' }),
@@ -181,12 +183,38 @@ window.WP = window.WP || {};
         mk('headline', m, 32, inner, 44, { text: 'Where in the world are we going next?', size: 58, align: 'center' }),
         mk('deck', m, 78, inner, 14, { align: 'center', text: 'Every month, {title} explores a different part of the world through its most extraordinary true stories.' }),
         mk('image', m, 98, inner, 210, { caption: 'A teasing picture of next month\'s destination, without giving the whole game away.' }),
-        mk('box', m, 316, W(3), 139, { fill: '#efe8d8', frame: 'double' }),
+        mk('box', m, 316, W(3), 139),
         mk('kicker', m + 5, 322, W(3) - 10, 8, { text: 'SUBSCRIBE', color: 'ink' }),
         mk('body', m + 5, 334, W(3) - 10, 116, { columns: 1, dropcap: false, indent: false, justify: false, size: 10, leading: 1.5, text: 'One country. One newspaper. A thousand unbelievable stories.\nA new destination arrives in your mailbox every month. Back issues of every destination stay available, so you can collect the whole world.\nYour website, price and ordering instructions go here.' }),
         mk('kicker', X(3), 316, W(3), 8, { text: 'COLLECT EVERY EDITION' }),
         mk('body', X(3), 328, W(3), 127, { columns: 2, dropcap: false, size: 9.5, text: 'List the destinations published so far, with issue numbers, and how to order them individually or as a bundle.\nRemind readers that every story in this paper was researched and sourced, and tell them how to write in with corrections or story tips.' })
       ];
+    }
+  };
+
+  T.map = {
+    name: 'Map spread (one half)', desc: 'The centre spread: one giant illustrated map of the country across two facing pages, with every place from this issue marked and listed. Apply it to the two middle pages (8 and 9 of 16), left half then right half.',
+    build(issue, o) {
+      const L = layout(issue); const { mk, X, W, m, inner } = L;
+      const right = (o && o.half) === 'right';
+      const blocks = [folio(L), section(L, 'THE ILLUSTRATED MAP', 11)];
+      blocks.push(mk('image', m, 31, inner, 318, {
+        placeholder: right ? 'Right half of the map' : 'Left half of the map',
+        caption: right ? 'Right half of the centre-spread map: the two halves meet at the fold. Number every place that appears in this issue and list it in the key.' : 'Left half of the centre-spread map: place the right half on the next page so the drawing continues across the fold.',
+        credit: 'MAP: ILLUSTRATOR / SOURCES', treatment: 'none', border: 0.25
+      }));
+      if (!right) {
+        blocks.push(mk('kicker', m, 356, W(4), 8, { text: 'PLACES IN THIS ISSUE' }));
+        blocks.push(mk('body', m, 366, W(4), 89, { columns: 2, dropcap: false, indent: false, justify: false, size: 9.5, leading: 1.45, text: '1. Tokyo · the great earthquake of 1923 · page 2\n2. Kyoto · the temple that burned twice · page 4\n3. Osaka · the world fair of 1970 · page 6\n4. Nagasaki · a Dutch island in a closed country · page 10\n5. Hokkaido · the drift ice · page 12\n6. Okinawa · the oldest people on earth · page 13\nNumber each place on the map to match this list.' }));
+        blocks.push(mk('stat', X(4), 356, W(2), 44, { number: '6,852', unit: 'islands', label: 'Make up the country, only about 430 of them inhabited' }));
+        blocks.push(mk('body', X(4), 404, W(2), 51, { columns: 1, dropcap: false, size: 9, text: 'Add scale, compass and a line or two on how the map was drawn: which historical maps it follows, and what was invented.' }));
+      } else {
+        blocks.push(mk('kicker', m, 356, W(2), 8, { text: 'KEY TO THE MAP' }));
+        blocks.push(mk('body', m, 366, W(2), 89, { columns: 1, dropcap: false, indent: false, justify: false, size: 9.5, leading: 1.45, text: 'Mountains and volcanoes\nRailways, old and new\nSites of stories in this issue (numbered)\nPlaces mentioned in passing\nDraw the symbols beside each line.' }));
+        blocks.push(mk('kicker', X(2), 356, W(4), 8, { text: 'HOW FAR, HOW HIGH, HOW OLD' }));
+        blocks.push(mk('body', X(2), 366, W(4), 89, { columns: 3, dropcap: false, size: 9.5, text: 'Three short paragraphs of geography that readers can check against the map: the longest distance you can travel in a straight line, the highest point, and the oldest thing on the map.\nKeep every figure sourced.' }));
+      }
+      return blocks;
     }
   };
 
@@ -197,19 +225,24 @@ window.WP = window.WP || {};
     const t = T[key]; if (!t) return;
     issue.pages[pageIndex].blocks = t.build(issue, opts || {});
   };
+  WP.templateOptions = function (key, section, pageIndex, issue) {
+    if (key !== 'map') return { section };
+    const n = issue ? issue.pages.length : 0;
+    return { half: n && pageIndex === Math.floor(n / 2) ? 'right' : 'left' };
+  };
 
   /** The default 16-page issue. */
   WP.DEFAULT_PLAN = [
     ['front'], ['lead', 'HISTORY'], ['shorts', 'STRANGE BUT TRUE'], ['two', 'HISTORY'],
-    ['photo', 'THE NATURAL WORLD'], ['lead', 'SCIENCE & DISCOVERY'], ['two', 'SCIENCE & DISCOVERY'], ['people', 'PEOPLE'],
-    ['lead', 'THE NATURAL WORLD'], ['two', 'PEOPLE'], ['photo', 'CULTURE & EVERYDAY LIFE'], ['lead', 'CULTURE & EVERYDAY LIFE'],
-    ['two', 'STRANGE BUT TRUE'], ['shorts', 'STRANGE BUT TRUE'], ['games', 'GAMES & ACTIVITIES'], ['back']
+    ['photo', 'THE NATURAL WORLD'], ['lead', 'SCIENCE & DISCOVERY'], ['two', 'SCIENCE & DISCOVERY'], ['map', 'left'],
+    ['map', 'right'], ['people', 'PEOPLE'], ['photo', 'CULTURE & EVERYDAY LIFE'], ['lead', 'CULTURE & EVERYDAY LIFE'],
+    ['lead', 'THE NATURAL WORLD'], ['shorts', 'STRANGE BUT TRUE'], ['games', 'GAMES & ACTIVITIES'], ['back']
   ];
-  WP.buildDefaultIssue = function (format) {
-    const issue = WP.defaultIssue(format);
-    WP.DEFAULT_PLAN.forEach(([key, section]) => {
+  WP.buildDefaultIssue = function (format, design) {
+    const issue = WP.defaultIssue(format, design);
+    WP.DEFAULT_PLAN.forEach(([key, arg]) => {
       issue.pages.push({ id: WP.uid(), blocks: [] });
-      WP.applyTemplate(issue, issue.pages.length - 1, key, { section });
+      WP.applyTemplate(issue, issue.pages.length - 1, key, key === 'map' ? { half: arg } : { section: arg });
     });
     return issue;
   };
