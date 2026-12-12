@@ -599,7 +599,6 @@ window.WP = window.WP || {};
       h('div', { class: 'spec' },
         h('table', null, [['Format', `${f.name} (portrait)`], ['Page size', `${f.w} × ${f.h} mm · ${f.inches}`], ['At 300 DPI', f.px + ' per page'], ['Pages', `${S.issue.pages.length}${S.issue.pages.length % 4 ? ' ⚠ not a multiple of four' : ''}, single pages in order`], ['Safe margin', `${S.issue.margin} mm on all sides, no bleed`]].map(([k, v]) => h('tr', null, h('th', null, k), h('td', null, v)))),
         h('button', { class: 'btn sm', onclick: () => { navigator.clipboard.writeText(spec).then(() => toast('Specification copied')).catch(() => toast('Could not copy')); } }, 'Copy specification text')),
-      h('h3', null, 'Preflight'), preflightList(items),
       h('h3', null, 'Make the PDF'),
       inArt
         ? h('p', { class: 'muted' }, `Every page is rendered here in your browser as a high-resolution image and packed into one PDF at exactly ${f.w} × ${f.h} mm, pages in order. 300 DPI prints crisply on newsprint; use a lower setting for a quick proof. A 16-page issue takes about a minute.`)
@@ -610,7 +609,8 @@ window.WP = window.WP || {};
           h('li', null, 'Or build an image-based PDF right here with the button below.')),
       h('div', { class: 'span-row export-actions' }, dpiSel, buildBtn, pngBtn),
       progress,
-      inArt ? null : h('p', { class: 'hint' }, 'The print dialog gives vector text. For an exact, automated export with 300 DPI PNGs, run the export script described in the README.'));
+      inArt ? null : h('p', { class: 'hint' }, 'The print dialog gives vector text. For an exact, automated export with 300 DPI PNGs, run the export script described in the README.'),
+      h('h3', null, 'Preflight'), preflightList(items));
     const buttons = [{ label: 'Save project file (.json)', onclick: () => { saveProjectFile(); return false; } }];
     if (!inArt) buttons.push({ label: 'Open print dialog → Save as PDF', cls: 'primary', onclick: () => { setTimeout(() => WP.printIssue(S.issue), 50); } });
     buttons.push({ label: 'Close' });
