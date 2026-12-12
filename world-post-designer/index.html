@@ -34,7 +34,8 @@
     </div>
     <div class="grow"></div>
     <span id="save-state"></span>
-    <button class="btn sm" id="btn-new">New</button>
+    <button class="btn sm accent" id="btn-issues" title="Open one of the issues that have been researched, written and laid out">Written issues</button>
+    <button class="btn sm" id="btn-new" title="Start a blank issue">New</button>
     <button class="btn sm" id="btn-open" title="Open a saved .json project file">Open</button>
     <button class="btn sm" id="btn-save" title="Download the project as a .json file (Ctrl+S)">Save</button>
     <button class="btn sm" id="btn-preflight" title="Check the issue against the printer's requirements">Preflight</button>
@@ -51,6 +52,7 @@
   </aside>
 
   <main id="canvas">
+    <div id="notice" hidden></div>
     <div id="page-wrap">
       <div id="overlay"><div id="guides"></div><div id="snaplines"></div><div id="selbox"></div></div>
     </div>

@@ -71,7 +71,7 @@ window.WP = window.WP || {};
   }
   function applyIssue(issue) {
     finishEdit(); S.issue = issue; S.cur = 0; S.sel = null; S.undo = []; S.redo = []; S.snapshot = snapshot();
-    renderAll(); zoomFit(true); updateHistoryButtons();
+    renderAll(); zoomFit(true); updateHistoryButtons(); offerWrittenIssue();
   }
   function saveProjectFile() {
     WP.storage.download(S.issue).then(() => toast('Project file saved')).catch((e) => toast(e.message || 'Could not save the file'));
@@ -511,6 +511,7 @@ window.WP = window.WP || {};
         h('button', { class: 'btn sm', onclick: () => addPages(1) }, '+ Add a page after this'),
         h('button', { class: 'btn sm', onclick: () => addPages(4) }, '+ Add 4 pages')),
       h('p', { class: 'hint' + (I.pages.length % 4 ? ' bad' : '') }, I.pages.length % 4 ? `${I.pages.length} pages: newspapers print in multiples of four.` : `${I.pages.length} pages: a multiple of four, as printers require.`));
+    if ((WP.LIBRARY || []).length) dom.props.append(grp('Written issues', libraryCards({ compact: true }), h('p', { class: 'hint' }, 'Click a design to open the issue in it; this replaces what is on screen.')));
     dom.props.append(pg);
 
     const d = WP.designOf(I);
@@ -669,17 +670,60 @@ window.WP = window.WP || {};
     drawCards();
     const go = () => resetIssue(pick.design, pick.format, pick.edition);
     const library = (WP.LIBRARY || []).length ? h('div', { class: 'library' },
-      h('h3', null, 'Or open a written issue'),
-      ...WP.LIBRARY.map((e) => h('div', { class: 'lib-row' },
-        h('div', null, h('b', null, e.title), h('p', { class: 'muted' }, e.note)),
-        h('button', { class: 'btn sm', onclick: () => { openLibraryIssue(e, pick.design, pick.format); closeModal(); } }, 'Open in the chosen design')))) : null;
-    modal('Start a new issue', h('div', null,
-      h('p', { class: 'muted' }, 'Choose the edition, the design and the page size. This replaces the current issue in the editor; save your project file first if you want to keep it.'),
+      h('h3', null, 'Open a written issue'),
+      libraryCards({ format: () => pick.format, after: closeModal }),
+      h('h3', null, 'Or start a blank issue')) : null;
+    modal('New issue', h('div', null,
+      h('p', { class: 'muted' }, 'Either opens in place of the issue on screen; save your project file first if you want to keep it.'),
+      library,
       h('label', { class: 'field' }, h('span', null, 'Edition'), esel),
       cardsHost,
-      h('label', { class: 'field' }, h('span', null, 'Page format'), fsel),
-      library),
+      h('label', { class: 'field' }, h('span', null, 'Page format'), fsel)),
       [{ label: 'Cancel' }, { label: 'Save current file, then new', onclick: () => { WP.storage.download(S.issue).then(go).catch((e) => toast(e.message || 'Could not save the file')); } }, { label: 'New issue', cls: 'primary', onclick: go }], { wide: true });
+  }
+  /** The written issues: one card per issue with the edition's colour and number, and a button for each design it can open in. */
+  function libraryCards(opts) {
+    const o = Object.assign({ format: null, compact: false, after: null }, opts || {});
+    const curDesign = S.issue ? S.issue.design : WP.DEFAULT_DESIGN;
+    const fmt = () => (typeof o.format === 'function' ? o.format() : o.format) || (S.issue ? S.issue.format : 'broadsheet');
+    return h('div', { class: 'lib-cards' + (o.compact ? ' compact' : '') }, (WP.LIBRARY || []).map((e) => {
+      const ed = WP.EDITIONS.find((x) => x.key === e.edition);
+      const designs = Object.keys(e.files).map((k) => {
+        const d = WP.DESIGNS[k]; const name = d ? d.name : k;
+        return h('button', { class: 'btn sm' + (k === curDesign ? ' primary' : ''), title: `Open ${e.title} in the ${name} design`, onclick: () => { openLibraryIssue(e, k, fmt()); if (o.after) o.after(); } }, o.compact ? name : 'Open in ' + name);
+      });
+      return h('div', { class: 'lib-card' },
+        h('div', { class: 'lib-swatch', style: `background:${ed ? ed.accent : '#444'}` }, ed ? ed.no.slice(-2) : '·'),
+        h('div', { class: 'lib-text' }, h('b', null, e.title), h('p', { class: 'muted' }, e.note)),
+        h('div', { class: 'lib-designs' }, designs));
+    }));
+  }
+  function libraryDialog() {
+    finishEdit();
+    if (!(WP.LIBRARY || []).length) { toast('No written issues yet'); return; }
+    modal('Written issues', h('div', null,
+      h('p', { class: 'muted' }, 'Issues that have been researched, written and laid out, all 16 pages. Pick the design to open one in; you can switch designs afterwards in the issue settings. Opening replaces what is on screen, so save your project file first if you want to keep it.'),
+      libraryCards({ after: closeModal })),
+      [{ label: 'Save current file first', onclick: () => { saveProjectFile(); return false; } }, { label: 'Close' }], { wide: true });
+  }
+  /** True for an issue whose front page still carries the template's placeholder headline: nothing written yet. */
+  function isBlankIssue(issue) {
+    const p = issue && issue.pages && issue.pages[0];
+    return !!(p && p.blocks.some((b) => b.type === 'headline' && /Headline of the story people will tell|The night a volcano swallowed/.test(String(b.text || ''))));
+  }
+  /** While a blank template is on screen and a written issue exists, say so above the page. */
+  function offerWrittenIssue() {
+    const n = dom.notice; if (!n || !S.issue) return;
+    const I = S.issue; const ed = WP.editionOf(I);
+    const lib = WP.LIBRARY || [];
+    const entry = lib.find((e) => ed && e.edition === ed.key) || lib[0];
+    if (!entry || !isBlankIssue(I) || S.noticeDismissed) { n.hidden = true; return; }
+    n.replaceChildren(h('span', { class: 'lib-mark' }),
+      h('span', null, h('b', null, entry.title), ' is written and laid out. The page on screen is still the blank template.'),
+      h('button', { class: 'btn sm primary', onclick: () => openLibraryIssue(entry, I.design, I.format) }, `Open it in ${WP.designOf(I).name}`),
+      h('button', { class: 'btn sm', onclick: libraryDialog }, 'Choose a design'),
+      h('button', { class: 'btn xs', title: 'Hide this', onclick: () => { S.noticeDismissed = true; n.hidden = true; } }, '✕'));
+    n.hidden = false;
   }
   /** Load one of the written issues that ship with the designer, in the design (and page size) the user picked. */
   async function openLibraryIssue(entry, design, format) {
@@ -711,7 +755,7 @@ window.WP = window.WP || {};
       thumbs: $('#thumbs'), pageCount: $('#page-count'), props: $('#props'), propsTitle: $('#props-title'), toasts: $('#toasts'), editHint: $('#edit-hint'),
       undoBtn: $('#undo'), redoBtn: $('#redo'), zoomLabel: $('#zoom-label'), pageLabel: $('#page-label'), formatLabel: $('#format-label'), saveState: $('#save-state'),
       guidesBtn: $('#toggle-guides'), snapBtn: $('#toggle-snap'), newsprintBtn: $('#toggle-newsprint'), issueNo: $('#issue-no'), destination: $('#destination'),
-      imgInput: $('#img-input'), fileInput: $('#file-input'), palette: $('#palette')
+      imgInput: $('#img-input'), fileInput: $('#file-input'), palette: $('#palette'), notice: $('#notice')
     });
     dom.pageWrap.addEventListener('pointerdown', onPointerDown);
     dom.pageWrap.addEventListener('pointermove', onPointerMove);
@@ -731,7 +775,7 @@ window.WP = window.WP || {};
     dom.snapBtn.onclick = () => { S.snap = !S.snap; renderTopbar(); };
     dom.newsprintBtn.onclick = () => { S.newsprint = !S.newsprint; renderCanvas(); renderThumbs(); renderTopbar(); };
     $('#prev-page').onclick = () => goPage(S.cur - 1); $('#next-page').onclick = () => goPage(S.cur + 1);
-    $('#btn-new').onclick = newIssueDialog; $('#btn-open').onclick = () => dom.fileInput.click(); $('#btn-save').onclick = saveProjectFile;
+    $('#btn-issues').onclick = libraryDialog; $('#btn-new').onclick = newIssueDialog; $('#btn-open').onclick = () => dom.fileInput.click(); $('#btn-save').onclick = saveProjectFile;
     $('#btn-preflight').onclick = preflightDialog; $('#btn-export').onclick = exportDialog; $('#btn-help').onclick = helpDialog;
     $('#btn-template').onclick = templateChooser; $('#btn-add-page').onclick = () => addPages(1); $('#btn-add-4').onclick = () => addPages(4);
     dom.issueNo.addEventListener('input', () => { S.issue.issueNo = dom.issueNo.value; commitSoon(); renderCanvas(); scheduleThumbs(); });
@@ -769,12 +813,16 @@ window.WP = window.WP || {};
     S.issue = saved && saved.issue ? WP.migrate(saved.issue) : WP.buildDefaultIssue('broadsheet');
     if (!S.issue.pages.length) S.issue = WP.buildDefaultIssue('broadsheet');
     S.snapshot = snapshot();
-    renderAll(); updateHistoryButtons();
+    renderAll(); updateHistoryButtons(); offerWrittenIssue();
     requestAnimationFrame(() => zoomFit(true));
     document.fonts && document.fonts.ready.then(() => { renderCanvas(); renderThumbs(); });
     const inArt = WP.cloud.inArtifact();
     dom.saveState.textContent = saved ? 'Restored your last session' : inArt ? 'New issue' : 'New issue · autosaves in this browser';
-    if (!saved) setTimeout(() => toast('Welcome. Double-click any text to edit it. Click an empty part of the page for issue settings.', 5000), 600);
+    if (!saved && (WP.LIBRARY || []).length) {
+      // first visit: show the written issue, not an empty template
+      await openLibraryIssue(WP.LIBRARY[0], S.issue.design, S.issue.format);
+      setTimeout(() => toast('Double-click any text to edit it. Written issues is in the top bar; New starts a blank issue.', 6000), 600);
+    } else if (!saved) setTimeout(() => toast('Welcome. Double-click any text to edit it. Click an empty part of the page for issue settings.', 5000), 600);
     if (inArt) {
       dom.saveState.textContent += ' · connecting to your account…';
       WP.cloud.init().then(async () => {
@@ -782,7 +830,10 @@ window.WP = window.WP || {};
         let remote = null;
         try { remote = await WP.cloud.load(); } catch (e) { dom.saveState.textContent = 'Could not reach your saved issue yet'; return; }
         const localAt = saved ? saved.savedAt || 0 : 0;
-        if (remote && remote.issue.pages.length) {
+        if (remote && remote.issue.pages.length && isBlankIssue(remote.issue) && !isBlankIssue(S.issue)) {
+          // the account holds only an untouched template while a written issue is on screen: keep the written one
+          autosave(); dom.saveState.textContent = 'Connected to your account · saves on every change';
+        } else if (remote && remote.issue.pages.length) {
           const edited = S.undo.length > 0;
           const when = new Date(remote.savedAt || 0).toLocaleString();
           if (!edited && remote.savedAt >= localAt) { applyIssue(WP.migrate(remote.issue)); dom.saveState.textContent = 'Loaded the issue saved to your account'; toast('Loaded the issue saved to your account'); }
