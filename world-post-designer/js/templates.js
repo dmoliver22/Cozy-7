@@ -66,7 +66,7 @@ window.WP = window.WP || {};
       blocks.push(mk('body', m, 340, W(4), 115, { columns: 4, dropcap: false, size: 9.25 }));
       blocks.push(mk('box', X(4), 296, W(2), 159));
       blocks.push(mk('kicker', X(4) + 4, 302, W(2) - 8, 8, { text: 'INSIDE THIS ISSUE', color: 'ink' }));
-      blocks.push(mk('body', X(4) + 4, 314, W(2) - 8, 136, { columns: 1, dropcap: false, indent: false, justify: false, size: 10, leading: 1.6, text: INSIDE }));
+      blocks.push(mk('body', X(4) + 4, 314, W(2) - 8, 136, { columns: 1, dropcap: false, indent: false, justify: false, size: 10, gap: 0.3, leading: 1.6, text: INSIDE }));
       return blocks;
   }
 
@@ -83,7 +83,7 @@ window.WP = window.WP || {};
       mk('body', m, 394, W(4), 61, { columns: 3, size: 9.5, dropcap: false, text: 'The opening of the story: the single most surprising fact first, then the evidence. The story continues inside, where the reader is told the page.\nContinued on page 2.' }),
       mk('box', X(4), 394, W(2), 61),
       mk('kicker', X(4) + 4, 398, W(2) - 8, 7, { text: 'INSIDE THIS ISSUE', color: 'ink' }),
-      mk('body', X(4) + 4, 407, W(2) - 8, 46, { columns: 2, dropcap: false, indent: false, justify: false, size: 8.5, leading: 1.45, text: 'Strange but True · 3\nHistory · 4\nScience & Discovery · 6\nThe map · 8–9\nPeople · 10\nCulture · 12\nGames · 15' })
+      mk('body', X(4) + 4, 407, W(2) - 8, 46, { columns: 2, dropcap: false, indent: false, justify: false, size: 8.5, gap: 0.3, leading: 1.45, text: 'Strange but True · 3\nHistory · 4\nScience & Discovery · 6\nThe map · 8–9\nPeople · 10\nCulture · 12\nGames · 15' })
     ];
   }
 
@@ -108,11 +108,11 @@ window.WP = window.WP || {};
       blocks.push(mk('dateline', m, y1 + 40, W(2), 8, { place: L.P(2), date: '1970' }));
       blocks.push(mk('body', m, y1 + 50, W(4), 455 - (y1 + 50), { columns: 4, dropcap: false, size: 9.25 }));
       blocks.push(mk('kicker', X(4), y1 + 4, W(2), 7, { text: 'INSIDE THIS ISSUE', color: 'ink' }));
-      blocks.push(mk('body', X(4), y1 + 13, W(2), 455 - (y1 + 13), { columns: 1, dropcap: false, indent: false, justify: false, size: 9.5, leading: 1.6, text: INSIDE }));
+      blocks.push(mk('body', X(4), y1 + 13, W(2), 455 - (y1 + 13), { columns: 1, dropcap: false, indent: false, justify: false, size: 9.5, gap: 0.3, leading: 1.6, text: INSIDE }));
     } else {
       blocks.push(mk('rule', m, y1, inner, 1, { thickness: 0.4 }));
       blocks.push(mk('kicker', m, y1 + 4, inner, 7, { text: 'INSIDE THIS ISSUE', color: 'ink' }));
-      blocks.push(mk('body', m, y1 + 13, inner, 455 - (y1 + 13), { columns: 3, dropcap: false, indent: false, justify: false, size: 9.5, leading: 1.6, text: INSIDE }));
+      blocks.push(mk('body', m, y1 + 13, inner, 455 - (y1 + 13), { columns: 3, dropcap: false, indent: false, justify: false, size: 9.5, gap: 0.3, leading: 1.6, text: INSIDE }));
     }
     return blocks;
   }
@@ -210,17 +210,17 @@ window.WP = window.WP || {};
   };
 
   T.shorts = {
-    name: 'Strange but True (short items)', desc: 'Six short, punchy items in two columns, each with its own date and place.',
+    name: 'Strange but True (short items)', desc: 'Eight short, punchy items in two columns, each with its own date and place.',
     build(issue, o) {
       const L = layout(issue); const { mk, X, W, m, inner } = L; const sec = (o && o.section) || 'STRANGE BUT TRUE';
       const blocks = [folio(L), section(L, sec, 11, 'banner')];
-      const years = ['1902', '1998', '1634', '2014', '1945', '752'];
-      const colW = W(3), rowH = 140, top = 31;
-      for (let i = 0; i < 6; i++) {
+      const years = ['1902', '1998', '1634', '2014', '1945', '752', '1889', '2023'];
+      const colW = W(3), rowH = 106, top = 31;
+      for (let i = 0; i < 8; i++) {
         const cx = i % 2 ? X(3) : m, cy = top + Math.floor(i / 2) * rowH;
         blocks.push(mk('dateline', cx, cy, colW, 8, { place: L.P(i), date: years[i], style: 'bar' }));
-        blocks.push(mk('headline', cx, cy + 10, colW, 20, { text: `Short item ${i + 1}: a true story that sounds invented`, size: 22, weight: 700 }));
-        blocks.push(mk('body', cx, cy + 32, colW, 100, { columns: 2, size: 9.25, dropcap: false, text: 'Each short item is 120 to 180 words: the surprising fact first, the evidence second, and one line on why it matters.\nIf a story is disputed or a legend, say so plainly in the text.' }));
+        blocks.push(mk('headline', cx, cy + 9, colW, 18, { text: `Short item ${i + 1}: a true story that sounds invented`, size: 20, weight: 700 }));
+        blocks.push(mk('body', cx, cy + 29, colW, 71, { columns: 2, size: 9.5, dropcap: false, text: 'Each short item is 180 to 230 words: the surprising fact first, the evidence second, and one line on why it matters.\nIf a story is disputed or a legend, say so plainly in the text.' }));
       }
       blocks.push(mk('rule', X(3) - 2.5, 31, 1, 424, { orientation: 'v', thickness: 0.3 }));
       return blocks;
@@ -254,7 +254,7 @@ window.WP = window.WP || {};
         mk('wordsearch', m, 31, W(3), 200),
         mk('box', X(3), 31, W(3), 200),
         mk('kicker', X(3) + 5, 37, W(3) - 10, 8, { text: 'THE {destination} QUIZ', color: 'ink' }),
-        mk('body', X(3) + 5, 49, W(3) - 10, 176, { columns: 1, dropcap: false, indent: false, justify: false, size: 9.5, leading: 1.5, text: '1. Write ten questions that can all be answered from stories in this issue.\n2. Number them and leave room for the reader to write.\n3. Put the answers upside down at the foot of the page, or on the back page.\n4. Keep every answer verifiable.' }),
+        mk('body', X(3) + 5, 49, W(3) - 10, 176, { columns: 1, dropcap: false, indent: false, justify: false, size: 9.5, gap: 0.3, leading: 1.5, text: '1. Write ten questions that can all be answered from stories in this issue.\n2. Number them and leave room for the reader to write.\n3. Put the answers upside down at the foot of the page, or on the back page.\n4. Keep every answer verifiable.' }),
         mk('sectionhead', m, 238, inner, 12, { text: 'HOW TO PLAY: A TRADITIONAL GAME', sub: '', style: 'underline', size: 14, align: 'left' }),
         mk('image', m, 256, W(2), 100, { caption: 'Illustrate the board, pieces or playing area.' }),
         mk('body', X(2), 256, W(4), 100, { columns: 3, size: 9.5, dropcap: false, text: 'Describe where the game comes from and how it is played, step by step. Pick a game readers can actually try at home with paper, stones or cards.' }),
@@ -302,11 +302,11 @@ window.WP = window.WP || {};
     if (!right) {
       blocks.push(mk('box', m + 4, 338, W(2), 113, { fill: '#ffffff', border: 0.3, borderColor: 'ink', frame: 'none' }));
       blocks.push(mk('kicker', m + 8, 343, W(2) - 8, 7, { text: 'PLACES IN THIS ISSUE', color: 'ink' }));
-      blocks.push(mk('body', m + 8, 352, W(2) - 8, 96, { columns: 1, dropcap: false, indent: false, justify: false, size: 8.5, leading: 1.45, text: L.placeList([2, 4, 6, 10, 12, 13]) }));
+      blocks.push(mk('body', m + 8, 352, W(2) - 8, 96, { columns: 1, dropcap: false, indent: false, justify: false, size: 8.5, gap: 0.3, leading: 1.45, text: L.placeList([2, 4, 6, 10, 12, 13]) }));
     } else {
       blocks.push(mk('box', X(4) - 4, 338, W(2), 113, { fill: '#ffffff', border: 0.3, borderColor: 'ink', frame: 'none' }));
       blocks.push(mk('kicker', X(4), 343, W(2) - 8, 7, { text: 'KEY', color: 'ink' }));
-      blocks.push(mk('body', X(4), 352, W(2) - 8, 60, { columns: 1, dropcap: false, indent: false, justify: false, size: 8.5, leading: 1.45, text: 'Mountains and volcanoes\nRailways, old and new\nSites of stories in this issue (numbered)\nScale and compass' }));
+      blocks.push(mk('body', X(4), 352, W(2) - 8, 60, { columns: 1, dropcap: false, indent: false, justify: false, size: 8.5, gap: 0.3, leading: 1.45, text: 'Mountains and volcanoes\nRailways, old and new\nSites of stories in this issue (numbered)\nScale and compass' }));
       blocks.push(mk('stat', X(4), 414, W(2) - 8, 34, Object.assign({ size: 26 }, L.stat)));
     }
     return blocks;
@@ -326,12 +326,12 @@ window.WP = window.WP || {};
       }));
       if (!right) {
         blocks.push(mk('kicker', m, 356, W(4), 8, { text: 'PLACES IN THIS ISSUE' }));
-        blocks.push(mk('body', m, 366, W(4), 89, { columns: 2, dropcap: false, indent: false, justify: false, size: 9.5, leading: 1.45, text: L.placeList([2, 4, 6, 10, 12, 13]) }));
+        blocks.push(mk('body', m, 366, W(4), 89, { columns: 2, dropcap: false, indent: false, justify: false, size: 9.5, gap: 0.3, leading: 1.45, text: L.placeList([2, 4, 6, 10, 12, 13]) }));
         blocks.push(mk('stat', X(4), 356, W(2), 44, L.stat));
         blocks.push(mk('body', X(4), 404, W(2), 51, { columns: 1, dropcap: false, size: 9, text: 'Add scale, compass and a line or two on how the map was drawn: which historical maps it follows, and what was invented.' }));
       } else {
         blocks.push(mk('kicker', m, 356, W(2), 8, { text: 'KEY TO THE MAP' }));
-        blocks.push(mk('body', m, 366, W(2), 89, { columns: 1, dropcap: false, indent: false, justify: false, size: 9.5, leading: 1.45, text: 'Mountains and volcanoes\nRailways, old and new\nSites of stories in this issue (numbered)\nPlaces mentioned in passing\nDraw the symbols beside each line.' }));
+        blocks.push(mk('body', m, 366, W(2), 89, { columns: 1, dropcap: false, indent: false, justify: false, size: 9.5, gap: 0.3, leading: 1.45, text: 'Mountains and volcanoes\nRailways, old and new\nSites of stories in this issue (numbered)\nPlaces mentioned in passing\nDraw the symbols beside each line.' }));
         blocks.push(mk('kicker', X(2), 356, W(4), 8, { text: 'HOW FAR, HOW HIGH, HOW OLD' }));
         blocks.push(mk('body', X(2), 366, W(4), 89, { columns: 3, dropcap: false, size: 9.5, text: 'Three short paragraphs of geography that readers can check against the map: the longest distance you can travel in a straight line, the highest point, and the oldest thing on the map.\nKeep every figure sourced.' }));
       }

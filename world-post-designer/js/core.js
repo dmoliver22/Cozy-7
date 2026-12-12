@@ -218,11 +218,11 @@ window.WP = window.WP || {};
     },
     body: {
       label: 'Body text', icon: '¶', group: 'Text', size: { w: 3, h: 90 }, text: 'text',
-      defaults: { text: PLACEHOLDER_BODY, size: 9.5, leading: 1.32, columns: 2, gutter: 5, justify: true, dropcap: true, columnRules: false, fill: 'balance', font: 'body', indent: true, color: 'ink' },
+      defaults: { text: PLACEHOLDER_BODY, size: 9.5, leading: 1.32, columns: 2, gutter: 5, justify: true, dropcap: true, columnRules: false, fill: 'balance', font: 'body', indent: true, gap: 0.9, color: 'ink' },
       fields: [['text', 'Story text (Enter = new paragraph)', 'textarea'],
         ['columns', 'Columns', 'number', { min: 1, max: 8, step: 1 }], ['gutter', 'Column gap (mm)', 'number', { min: 2, max: 15, step: 0.5 }],
         ['size', 'Size (pt)', 'number', { min: 5, max: 30, step: 0.25 }], ['leading', 'Line height', 'number', { min: 0.9, max: 2.2, step: 0.02 }],
-        ['font', 'Font', 'select', FONT_OPTS], ['justify', 'Justify', 'checkbox'], ['dropcap', 'Drop cap', 'checkbox'], ['indent', 'Indent paragraphs', 'checkbox'],
+        ['font', 'Font', 'select', FONT_OPTS], ['justify', 'Justify', 'checkbox'], ['dropcap', 'Drop cap', 'checkbox'], ['indent', 'Indent paragraphs', 'checkbox'], ['gap', 'Paragraph gap (em)', 'number', { min: 0, max: 3, step: 0.05 }],
         ['columnRules', 'Rules between columns', 'checkbox'], ['fill', 'Column fill', 'select', [['balance', 'Balanced'], ['auto', 'Fill in order']]], ['color', 'Colour', 'color']]
     },
     pullquote: {

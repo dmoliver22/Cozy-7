@@ -94,7 +94,7 @@ window.WP = window.WP || {};
   };
 
   R.body = (b, issue, pi) => {
-    const style = styleText(b, issue, `column-count:${b.columns};column-gap:${b.gutter}mm;column-fill:${b.fill || 'balance'};text-align:${b.justify ? 'justify' : 'left'}` +
+    const style = styleText(b, issue, `column-count:${b.columns};column-gap:${b.gutter}mm;column-fill:${b.fill || 'balance'};text-align:${b.justify ? 'justify' : 'left'};--pgap:${b.gap === undefined ? 0.9 : b.gap}em` +
       (b.columnRules ? `;column-rule:0.2mm solid ${WP.colorOf(b.color, issue)}` : ''));
     return `<div class="body-text text-content${b.indent ? ' indent' : ''}" lang="en" style="${style}">${paragraphsHTML(b.text, issue, pi, b)}${EOT}</div>`;
   };
@@ -200,6 +200,11 @@ window.WP = window.WP || {};
       const first = marker.parentElement.firstElementChild;
       if (!over && first && first !== marker) { const fr = first.getBoundingClientRect(); if (fr.top < er.top - tol) over = true; }
       if (over) out.push(el.dataset.id);
+    });
+    // single-line blocks (datelines, kickers, mastheads, stats) do not wrap: text wider than the box is clipped, so flag that too
+    sheetEl.querySelectorAll('.blk').forEach((el) => {
+      if (out.includes(el.dataset.id)) return;
+      if (el.scrollWidth > el.clientWidth + 2) out.push(el.dataset.id);
     });
     return out;
   };

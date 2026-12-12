@@ -47,11 +47,28 @@ const result = await page.evaluate(async ([copy, designsWanted]) => {
       if (!issue.pages[pi]) return;
       const s = pi === 0 ? (spec.front ? spec.front[front] || spec.front.classic : spec) : (spec.map && design === 'headline' && spec.map.wallmap ? spec.map.wallmap : spec);
       apply(issue.pages[pi].blocks, s);
+      // per-issue layout adjustments: resize a template block, or add one
+      (s._layout || []).forEach((op) => {
+        const blocks = issue.pages[pi].blocks;
+        if (op.find) {
+          const hits = blocks.filter((b) => b.type === op.find.type);
+          const b = hits[op.find.nth || 0]; if (b) Object.assign(b, op.set || {});
+        }
+        if (op.add) { const { type, ...props } = op.add; blocks.push(WP.newBlock(type, issue, props)); }
+      });
     });
     const over = [];
     issue.pages.forEach((p, pi) => {
       const sheet = WP.renderSheet(issue, pi, { mode: 'print' }); host.appendChild(sheet);
       WP.findOverflows(sheet).forEach((id) => { const b = p.blocks.find((x) => x.id === id); over.push({ page: pi + 1, type: b.type, text: String(b.text || b.caption || b.place || b.label || '').slice(0, 60), words: String(b.text || '').split(/\s+/).length }); });
+      // how full each text box is: the end-of-text marker's position against the box (balanced columns share the slack evenly)
+      sheet.querySelectorAll('.blk').forEach((el) => {
+        const b = p.blocks.find((x) => x.id === el.dataset.id); const marker = el.querySelector('.eot');
+        if (!b || !marker || !['body', 'headline', 'deck', 'pullquote'].includes(b.type)) return;
+        const er = el.getBoundingClientRect(), mr = marker.getBoundingClientRect();
+        const fill = Math.round(100 * (mr.bottom - er.top) / (er.height || 1));
+        (out._fills = out._fills || []).push({ design, page: pi + 1, type: b.type, fill, words: String(b.text || '').split(/\s+/).length, text: String(b.text || '').slice(0, 40) });
+      });
       sheet.remove();
     });
     const pf = WP.preflight(issue);
@@ -64,6 +81,7 @@ const result = await page.evaluate(async ([copy, designsWanted]) => {
 fs.mkdirSync(PROOFS, { recursive: true });
 let problems = 0;
 for (const [design, r] of Object.entries(result)) {
+  if (design.startsWith('_')) continue;
   fs.writeFileSync(path.join(here, `issue-001-japan-${design}.json`), JSON.stringify(r.issue, null, 1));
   console.log(`${design}: overflows ${r.overflows.length}, preflight errors ${r.errors.length}, warnings ${r.warnings.length}`);
   r.overflows.forEach((o) => console.log(`   OVERFLOW p${o.page} ${o.type} (${o.words} words) "${o.text}"`));
@@ -71,9 +89,10 @@ for (const [design, r] of Object.entries(result)) {
   r.warnings.slice(0, 12).forEach((e) => console.log('   warn ' + e));
   problems += r.overflows.length + r.errors.length;
 }
+if (result._fills && process.env.FILLS) result._fills.filter((f) => f.fill < Number(process.env.FILLS)).forEach((f) => console.log(`   fill ${f.design} p${f.page} ${f.type} ${f.fill}% (${f.words} words) "${f.text}"`));
 // proof sheets: every page of the first design asked for, fronts of the others
 const dpi = Number(process.env.DPI || 60);
-const wanted = Object.keys(result).flatMap((d, i) => (i === 0 ? result[d].issue.pages.map((_, pi) => [d, pi]) : [[d, 0]]));
+const wanted = Object.keys(result).filter((d) => !d.startsWith('_')).flatMap((d, i) => (i === 0 ? result[d].issue.pages.map((_, pi) => [d, pi]) : [[d, 0]]));
 for (const [design, pi] of wanted) {
   const b64 = await page.evaluate(async ([design, pi, dpi, issue]) => { const blob = await WP.pagePNG(issue, pi, dpi); const buf = new Uint8Array(await blob.arrayBuffer()); let s = ''; for (let i = 0; i < buf.length; i++) s += String.fromCharCode(buf[i]); return btoa(s); }, [design, pi, dpi, result[design].issue]);
   fs.writeFileSync(path.join(PROOFS, `${design}-p${String(pi + 1).padStart(2, '0')}.png`), Buffer.from(b64, 'base64'));
