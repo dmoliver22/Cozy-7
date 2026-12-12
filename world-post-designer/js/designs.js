@@ -13,6 +13,10 @@ window.WP = window.WP || {};
   const FRANK = "'Frank Ruhl Libre', 'Playfair Display', Georgia, serif";
   const NOTICIA = "'Noticia Text', 'PT Serif', Georgia, serif";
   const BLACKLETTER = "'UnifrakturCook', 'Old English Text MT', serif";
+  const FRAUNCES = "'Fraunces', 'Playfair Display', Georgia, serif";
+  const NEWSREADER = "'Newsreader', 'PT Serif', Georgia, serif";
+  // A faint paper grain for the screen preview of the textured designs. Never printed.
+  const GRAIN = "url(\"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='g'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.30 0 0 0 0 0.26 0 0 0 0 0.20 0 0 0 0.10 0'/></filter><rect width='100%25' height='100%25' filter='url(%23g)'/></svg>\")";
 
   WP.DESIGNS = {
     expedition: {
@@ -22,8 +26,8 @@ window.WP = window.WP || {};
       fonts: { masthead: PLAYFAIR, headline: XCOND, deck: PLAYFAIR, body: PTSERIF, label: OSWALD, blackletter: BLACKLETTER },
       fontNames: { masthead: 'Playfair Display', headline: 'Noto Serif Display Condensed', deck: 'Playfair Display', body: 'PT Serif', label: 'Oswald', blackletter: 'UnifrakturCook' },
       weights: [['700', 'Bold'], ['900', 'Black']],
-      vars: { '--f-mast': PLAYFAIR, '--f-head': XCOND, '--f-deck': PLAYFAIR, '--f-body': PTSERIF, '--f-label': OSWALD, '--f-drop': PLAYFAIR, '--f-stat': PLAYFAIR, '--paper': '#f3efe6' },
-      smallcaps: false,
+      vars: { '--f-mast': PLAYFAIR, '--f-head': XCOND, '--f-deck': PLAYFAIR, '--f-body': PTSERIF, '--f-label': OSWALD, '--f-drop': PLAYFAIR, '--f-stat': PLAYFAIR, '--paper': '#f3efe6', '--paper-grain': GRAIN },
+      smallcaps: false, front: 'classic', map: 'spread',
       sectionStyles: { default: 'ornament', banner: 'banner', underline: 'underline' },
       blocks: {
         masthead: { style: 'classic', titleSize: 78, left: 'ISSUE NO. {issue} · {destination}', right: '{date} · {price}' },
@@ -48,8 +52,9 @@ window.WP = window.WP || {};
       fonts: { masthead: CASLON, headline: FRANK, deck: NOTICIA, body: NOTICIA, label: OSWALD, blackletter: BLACKLETTER },
       fontNames: { masthead: 'Libre Caslon', headline: 'Frank Ruhl Libre', deck: 'Noticia Text', body: 'Noticia Text', label: 'Oswald', blackletter: 'UnifrakturCook' },
       weights: [['700', 'Bold'], ['900', 'Black']],
-      vars: { '--f-mast': CASLON, '--f-head': FRANK, '--f-deck': NOTICIA, '--f-body': NOTICIA, '--f-label': OSWALD, '--f-drop': FRANK, '--f-stat': FRANK, '--paper': '#f5f2ec' },
+      vars: { '--f-mast': CASLON, '--f-head': FRANK, '--f-deck': NOTICIA, '--f-body': NOTICIA, '--f-label': OSWALD, '--f-drop': FRANK, '--f-stat': FRANK, '--paper': '#f5f2ec', '--paper-grain': 'none' },
       smallcaps: true, // labels, credits and ears are set in small capitals, so shouting capitals are title-cased
+      front: 'classic', map: 'spread',
       sectionStyles: { default: 'tab', banner: 'banner', underline: 'tab' },
       blocks: {
         masthead: { style: 'edition', titleSize: 74, left: '{date}', right: '{price}' },
@@ -65,6 +70,60 @@ window.WP = window.WP || {};
         stat: { color: 'accent' },
         image: { treatment: 'none', border: 0 },
         box: { fill: '#ecebe4', frame: 'none', shape: 'rect' }
+      }
+    },
+    society: {
+      key: 'society', order: 3,
+      name: 'Society', line: 'A modern explorer\u2019s newspaper: historic in spirit, iconic in execution',
+      desc: 'The newspaper of an imaginary exploration society, designed by a contemporary editorial studio. An oversized soft-serif wordmark, monumental headlines with generous white space, and a big edition number (01 \u2014 JAPAN) on every front page. The colour is used in large graphic elements, pictures are black-ink engravings, and the paper is lightly textured on screen. Half classic authority, a third explorer\u2019s wonder, a fifth bold contemporary design.',
+      fonts: { masthead: FRAUNCES, headline: FRAUNCES, deck: NEWSREADER, body: NEWSREADER, label: OSWALD, blackletter: BLACKLETTER },
+      fontNames: { masthead: 'Fraunces', headline: 'Fraunces', deck: 'Newsreader', body: 'Newsreader', label: 'Oswald', blackletter: 'UnifrakturCook' },
+      weights: [['700', 'Bold'], ['900', 'Black']],
+      vars: { '--f-mast': FRAUNCES, '--f-head': FRAUNCES, '--f-deck': NEWSREADER, '--f-body': NEWSREADER, '--f-label': OSWALD, '--f-drop': FRAUNCES, '--f-stat': FRAUNCES, '--paper': '#f3efe6', '--paper-grain': GRAIN },
+      smallcaps: false, front: 'monumental', map: 'spread',
+      sectionStyles: { default: 'underline', banner: 'banner', underline: 'underline' },
+      blocks: {
+        masthead: { style: 'wordmark', titleSize: 96, left: 'ISSUE NO. {issue} · {destination}', right: '{date} · {price}' },
+        sectionhead: { style: 'underline', font: 'label', color: 'accent' },
+        folio: { style: 'caps', rule: 'bottom' },
+        headline: { font: 'headline', weight: 900, leading: 0.94 },
+        deck: { font: 'deck', italic: true, size: 14 },
+        kicker: { style: 'rule', font: 'label' },
+        dateline: { style: 'tag' },
+        byline: { font: 'label' },
+        body: { font: 'body', size: 9.5, leading: 1.34 },
+        pullquote: { style: 'box', font: 'headline' },
+        stat: { color: 'accent' },
+        image: { treatment: 'engraving', border: 0 },
+        box: { fill: '#f1ede4', frame: 'none', shape: 'rect' },
+        edition: { color: 'accent', font: 'label', style: 'inline' }
+      }
+    },
+    headline: {
+      key: 'headline', order: 4,
+      name: 'Headline', line: 'A classic broadsheet whose front page is one giant sentence, with a pull-out wall map in the middle',
+      desc: 'Version two of the Field Notes identity, with two signatures: the front page is a single \u201cwait, that happened?\u201d sentence filling half the page in huge condensed black type, over a short opening paragraph and one small drawing; and the centre spread is a pull-out wall map in a format that stays the same from issue to issue. Caslon nameplate with an edition line, small-caps date and place lines, plain newsprint and one colour per country. An optional accent band across the top of the front page is a template of its own.',
+      fonts: { masthead: CASLON, headline: XCOND, deck: NOTICIA, body: NOTICIA, label: OSWALD, blackletter: BLACKLETTER },
+      fontNames: { masthead: 'Libre Caslon', headline: 'Noto Serif Display Condensed', deck: 'Noticia Text', body: 'Noticia Text', label: 'Oswald', blackletter: 'UnifrakturCook' },
+      weights: [['700', 'Bold'], ['900', 'Black']],
+      vars: { '--f-mast': CASLON, '--f-head': XCOND, '--f-deck': NOTICIA, '--f-body': NOTICIA, '--f-label': OSWALD, '--f-drop': XCOND, '--f-stat': XCOND, '--paper': '#f5f2ec', '--paper-grain': 'none' },
+      smallcaps: true, front: 'sentence', map: 'wallmap',
+      sectionStyles: { default: 'rules', banner: 'banner', underline: 'underline' },
+      blocks: {
+        masthead: { style: 'edition', titleSize: 74, left: '{date}', right: '{price}' },
+        sectionhead: { style: 'rules', font: 'label', color: 'ink' },
+        folio: { style: 'smallcaps', rule: 'top' },
+        headline: { font: 'headline', weight: 900, leading: 0.94 },
+        deck: { font: 'deck', italic: false, size: 13 },
+        kicker: { style: 'rule', font: 'label' },
+        dateline: { style: 'smallcaps' },
+        byline: { font: 'body' },
+        body: { font: 'body', size: 9.25, leading: 1.3 },
+        pullquote: { style: 'rules', font: 'headline' },
+        stat: { color: 'accent' },
+        image: { treatment: 'none', border: 0 },
+        box: { fill: '#ecebe4', frame: 'none', shape: 'rect' },
+        edition: { color: 'accent', font: 'headline', style: 'inline' }
       }
     }
   };

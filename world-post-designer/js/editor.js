@@ -491,7 +491,7 @@ window.WP = window.WP || {};
   function switchDesign(key) {
     if (!S.issue || key === S.issue.design) return;
     finishEdit(); WP.applyDesign(S.issue, key); commit(); renderAll();
-    toast(`Design switched to ${WP.DESIGNS[key].name}. Typefaces, rules, labels and pictures follow; your layout and text stay.`);
+    toast(`Design switched to ${WP.DESIGNS[key].name}. Typefaces, rules, labels and pictures follow; your layout and text stay. Re-apply the Front page template to get this design's front.`, 6000);
   }
 
   function renderIssueProps() {

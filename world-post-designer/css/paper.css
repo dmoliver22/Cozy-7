@@ -16,10 +16,7 @@
 }
 /* Screen-only paper tint. The print and export paths never add the .newsprint class, so the PDF stays white. */
 .sheet.newsprint { background-color: var(--paper, #f4efe3); }
-.sheet.newsprint[data-design="expedition"] {
-  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='g'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.30 0 0 0 0 0.26 0 0 0 0 0.20 0 0 0 0.10 0'/></filter><rect width='100%25' height='100%25' filter='url(%23g)'/></svg>");
-  background-size: 240px 240px;
-}
+.sheet.newsprint { background-image: var(--paper-grain, none); background-size: 240px 240px; }
 .sheet * { box-sizing: border-box; }
 .sheet p { margin: 0; }
 
@@ -48,6 +45,14 @@
 .mh-modern .mh-bar { border-top-color: var(--accent); border-top-width: 0.8mm; }
 /* Expedition: small ornaments either side of the tagline */
 .sheet[data-design="expedition"] .mh-classic .mh-tag::before, .sheet[data-design="expedition"] .mh-classic .mh-tag::after { content: '\2726'; color: var(--accent); font-size: 0.8em; margin: 0 1.4em; vertical-align: 0.05em; }
+/* Oversized wordmark (Society): no rule above, the word dominates, one thin rule and a line of condensed capitals below */
+.masthead.mh-wordmark { border-top: 0; border-bottom: 0.35mm solid var(--mh-ink); padding: 0 0 0.8mm; }
+.mh-wordmark .mh-title { justify-content: flex-start; text-align: left; letter-spacing: -0.03em; line-height: 0.86; align-items: flex-end; padding-bottom: 0.04em; }
+.mh-wordmark .mh-bar { border-top: 0.35mm solid var(--mh-ink); border-bottom: 0; margin-top: 0.5mm; padding: 1mm 0 0.4mm; font-size: 9pt; font-weight: 700; letter-spacing: 0.18em; }
+.mh-wordmark .mh-bar .mh-tag { text-align: right; flex: 1; }
+.mh-wordmark .mh-bar .mh-right { display: none; }
+.mh-wordmark .mh-bar .mh-left { color: var(--accent); }
+.masthead.invert.mh-wordmark .mh-bar .mh-left { color: #fff; }
 /* Nameplate with an edition line (Field Notes) */
 .masthead.mh-edition { border-top: 0.3mm solid var(--mh-ink); border-bottom: 0; padding-top: 1.5mm; }
 .mh-edition .mh-title { letter-spacing: 0.005em; }
@@ -91,13 +96,25 @@
 .folio.folio-smallcaps { font-family: var(--f-body); text-transform: none; font-variant-caps: small-caps; letter-spacing: 0.08em; font-weight: 400; }
 .folio.folio-smallcaps .f-left, .folio.folio-smallcaps .f-right { font-weight: 700; }
 
+/* ---------- Edition number: 01 — JAPAN ---------- */
+.edition { display: flex; align-items: baseline; gap: 0.3em; line-height: 0.85; white-space: nowrap; overflow: hidden; }
+.edition[style*="text-align:center"] { justify-content: center; }
+.edition[style*="text-align:right"] { justify-content: flex-end; }
+.ed-num { font-weight: 700; letter-spacing: -0.02em; }
+.ed-text { font-family: var(--f-label); font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #000; }
+.edition.ed-stack { flex-direction: column; align-items: flex-start; gap: 0.15em; line-height: 0.8; }
+.edition.ed-stack[style*="text-align:center"] { align-items: center; }
+.edition.ed-stack[style*="text-align:right"] { align-items: flex-end; }
+.sheet[data-caps="small"] .ed-text { font-family: var(--f-body); text-transform: none; font-variant-caps: small-caps; letter-spacing: 0.08em; }
+
 /* ---------- Text ---------- */
 .headline { font-weight: 900; letter-spacing: -0.01em; overflow-wrap: break-word; }
-.sheet[data-design="expedition"] .headline { letter-spacing: 0; }
+.sheet[data-design="expedition"] .headline, .sheet[data-design="headline"] .headline { letter-spacing: 0; }
+.sheet[data-design="society"] .headline { letter-spacing: -0.02em; }
 .deck { overflow-wrap: break-word; }
 .byline { font-family: var(--f-label); letter-spacing: 0.08em; text-transform: uppercase; display: flex; align-items: center; }
 .byline .text-content, .byline { line-height: 1.2; }
-.sheet[data-design="fieldnotes"] .byline { text-transform: none; font-variant-caps: small-caps; letter-spacing: 0.05em; }
+.sheet[data-caps="small"] .byline { text-transform: none; font-variant-caps: small-caps; letter-spacing: 0.05em; }
 .kicker { display: flex; flex-direction: column; justify-content: flex-end; }
 .kicker .text-content { font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; line-height: 1.1; padding-top: 0.8mm; }
 .kicker.k-rule .text-content { border-top: 0.8mm solid var(--k); }
@@ -127,13 +144,15 @@
 .body-text p.dropcap::first-letter {
   float: left; font-family: var(--f-drop); font-weight: 700; font-size: 3.1em; line-height: 0.82; padding: 0.06em 0.08em 0 0; margin-top: 0.02em;
 }
-.sheet[data-design="fieldnotes"] .body-text p.dropcap::first-letter { font-weight: 900; color: var(--accent); }
+.sheet[data-design="fieldnotes"] .body-text p.dropcap::first-letter, .sheet[data-design="headline"] .body-text p.dropcap::first-letter { font-weight: 900; color: var(--accent); }
+.sheet[data-design="society"] .body-text p.dropcap::first-letter { font-weight: 900; }
 
 .pullquote { display: flex; flex-direction: column; justify-content: center; gap: 1.5mm; padding: 2mm 1.5mm; }
 .pq-text { font-style: italic; font-weight: 700; line-height: 1.18; letter-spacing: -0.005em; }
 .sheet[data-design="fieldnotes"] .pq-text { font-style: normal; font-weight: 900; line-height: 1.1; }
+.sheet[data-design="society"] .pq-text, .sheet[data-design="headline"] .pq-text { font-weight: 900; line-height: 1.1; }
 .pq-attr { font-family: var(--f-label); font-size: 8pt; letter-spacing: 0.14em; text-transform: uppercase; color: var(--pq); }
-.sheet[data-design="fieldnotes"] .pq-attr { font-family: var(--f-body); text-transform: none; font-variant-caps: small-caps; letter-spacing: 0.06em; font-weight: 700; }
+.sheet[data-caps="small"] .pq-attr { font-family: var(--f-body); text-transform: none; font-variant-caps: small-caps; letter-spacing: 0.06em; font-weight: 700; }
 .pq-rules { border-top: 1mm solid var(--pq); border-bottom: 0.3mm solid var(--pq); }
 .pq-bigquote { position: relative; padding-top: 4mm; }
 .pq-bigquote::before { content: '\201C'; position: absolute; top: -1mm; left: 0; right: 0; font-family: var(--f-mast); font-weight: 900; font-size: 60pt; line-height: 0.8; color: var(--accent); opacity: 0.9; text-align: inherit; }
@@ -144,7 +163,7 @@
 .stat-num { font-family: var(--f-stat); font-weight: 900; line-height: 0.95; letter-spacing: -0.02em; }
 .stat-unit { font-size: 45%; font-weight: 700; margin-left: 0.15em; vertical-align: 0.1em; }
 .stat-label { font-family: var(--f-label); font-size: 8.5pt; letter-spacing: 0.08em; text-transform: uppercase; line-height: 1.25; color: #000; }
-.sheet[data-design="fieldnotes"] .stat-label { font-family: var(--f-body); text-transform: none; font-variant-caps: small-caps; letter-spacing: 0.05em; font-weight: 700; font-size: 9pt; }
+.sheet[data-caps="small"] .stat-label { font-family: var(--f-body); text-transform: none; font-variant-caps: small-caps; letter-spacing: 0.05em; font-weight: 700; font-size: 9pt; }
 
 /* ---------- Image ---------- */
 .image-block { display: flex; flex-direction: column; }
@@ -158,7 +177,7 @@
 .img-caption .cap { font-weight: 400; }
 .sheet[data-design="expedition"] .img-caption .cap { font-style: italic; }
 .img-caption .credit { font-family: var(--f-label); font-size: 80%; letter-spacing: 0.1em; text-transform: uppercase; color: #555; }
-.sheet[data-design="fieldnotes"] .img-caption .credit { font-family: var(--f-body); text-transform: none; font-variant-caps: small-caps; letter-spacing: 0.06em; font-size: 90%; }
+.sheet[data-caps="small"] .img-caption .credit { font-family: var(--f-body); text-transform: none; font-variant-caps: small-caps; letter-spacing: 0.06em; font-size: 90%; }
 
 /* ---------- Rules & boxes ---------- */
 .rule-h { height: 0 !important; width: 100%; }

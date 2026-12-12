@@ -32,12 +32,13 @@ and essential picture content inside it.
 The editor autosaves in your browser. Use **Save** to download a `.json` project file you can
 back up, send to someone else, or open again with **Open**.
 
-## The two designs
+## The four designs
 
-Every issue is set in one of two designs. Choose one when you start an issue (**New**) and switch
+Every issue is set in one of four designs. Choose one when you start an issue (**New**) and switch
 at any time under **Issue settings → Design**: typefaces, rules, labels, section heads and picture
 treatments follow the design, while your layout and text stay where they are. Anything you have
-set by hand on a block is left alone.
+set by hand on a block is left alone. Each design has its own front page: re-apply the **Front page**
+template after switching to get it.
 
 | | 1 · Expedition | 2 · Field Notes |
 |---|---|---|
@@ -51,25 +52,43 @@ set by hand on a block is left alone.
 | Pictures | "Engraving" treatment by default (crisp black and white) with a 0.25 mm plate line | As supplied; "poster duotone" in the accent colour and high-contrast archival black and white available |
 | Paper on screen | Lightly textured off-white | Plain off-white |
 
-Neither design prints a paper tint or texture: the PDF is black ink and the accent colour on
-white, so the real newsprint supplies the paper. Both designs share the same grid and
-templates, including the **Map spread** template for the centre pages (8 and 9 of 16).
+| | 3 · Society | 4 · Headline |
+|---|---|---|
+| Brief | A modern explorer's newspaper: historic in spirit, iconic in execution | A classic broadsheet whose front page is one giant sentence, with a pull-out wall map in the middle |
+| Masthead | Oversized Fraunces Black wordmark, left-aligned, one thin rule under it | Libre Caslon nameplate with an edition line, as in Field Notes |
+| Front page | Monumental Fraunces headline, one oversized illustration and the **edition number** block (*01 — JAPAN*) | One "wait, that happened?" sentence in extra-condensed black type filling half the page, a short opening paragraph and one small drawing |
+| Headlines | Fraunces Black, generous white space | Noto Serif Display extra-condensed Black |
+| Body | Newsreader, Newsreader italic decks | Noticia Text |
+| Dates & places | Filled accent tags | Serif small capitals with an accent square |
+| Section heads | Condensed capitals over a heavy accent rule | Capitals between thin rules |
+| Pull quotes | Shaded box with an accent bar | Between rules, condensed black italic |
+| Pictures | Engraving treatment by default | As supplied, duotone and archival options |
+| Centre spread | The illustrated map spread | The **pull-out wall map**: no page furniture, a title strip, the map to the margins, a small key laid over one corner, the same format every issue |
+| Paper on screen | Lightly textured off-white | Plain off-white |
+
+No design prints a paper tint or texture: the PDF is black ink and the accent colour on white,
+so the real newsprint supplies the paper. All four share the same grid and templates, including
+the **Map spread** template for the centre pages (8 and 9 of 16). **Front page with accent band**
+lays a solid band of the country's colour across the top of any design's front page with white
+lettering on it; the brief for design 4 suggests it only if a test copy shows the ink prints cleanly.
 
 ## Building pages
 
-- **Add to page** (left panel): masthead, section head, page header/footer, headline, deck,
+- **Add to page** (left panel): masthead, section head, page header/footer, edition number
+  (`01 — JAPAN`, using the `{issue2}` token), headline, deck,
   kicker, **date & place label** (`TOKYO, JAPAN — SEPTEMBER 1923`), byline, multi-column
   body text with drop caps, pull quote, big number, image with caption and credit, rules,
   shaded boxes, and a word search generator for the games pages.
-- **Templates** (▤ button): Front page, Lead story, Two stories, Photo feature, Strange but
-  True short items, People profile, Map spread (one half), Games & activities, Back page, Blank.
+- **Templates** (▤ button): Front page, Front page with accent band, Lead story, Two stories,
+  Photo feature, Strange but True short items, People profile, Map spread (one half), Games &
+  activities, Back page, Blank. The front page and the map spread follow the current design.
   Applying a template replaces the page; pick the section name first. The map template gives
   the left half on any page and the right half on the page just after the middle of the issue.
 - **Picture treatments**: as supplied, engraving (black and white, crisp), archival photo
   (high-contrast black and white) or poster duotone in the accent colour. Boxes can be
   rectangles, circles, arches or pills, filled with the accent colour for poster-style shapes.
-- **Tokens**: `{title}`, `{tagline}`, `{issue}`, `{destination}`, `{date}`, `{price}`,
-  `{page}` and `{pages}` are replaced automatically in any text, so the masthead and the
+- **Tokens**: `{title}`, `{tagline}`, `{issue}`, `{issue2}` (two digits), `{destination}`,
+  `{date}`, `{price}`, `{page}` and `{pages}` are replaced automatically in any text, so the masthead and the
   page headers update when you change the issue settings.
 - **Page header/footer**: edit it once and use "Copy this header/footer to all pages".
 - A red **TEXT OVERFLOWS** marker appears on any block whose text does not fit. Preflight lists
@@ -123,7 +142,7 @@ This renders the saved project in headless Chromium, sets every page box to exac
 300 DPI PNG of every page (handy for social media previews). Use `--chrome /path/to/chrome` or the
 `WP_CHROME` environment variable to use an installed Chrome instead of downloading one.
 
-Starter projects are in `examples/`: Issue 001 · Japan in each design, and a tabloid version.
+Starter projects are in `examples/`: Issue 001 · Japan in each of the four designs, and a tabloid version.
 
 ## Notes for the printer
 
@@ -137,8 +156,9 @@ Starter projects are in `examples/`: Issue 001 · Japan in each design, and a ta
 
 All typefaces are bundled in `fonts/` under the SIL Open Font License as static instances, so
 the tool works offline and PDFs embed proper TrueType fonts: Playfair Display, Noto Serif Display
-(extra-condensed instances), PT Serif and Oswald for the Expedition design; Libre Caslon Text,
-Frank Ruhl Libre, Noticia Text and Oswald for Field Notes; UnifrakturCook for an optional
+(extra-condensed instances), PT Serif and Oswald for Expedition; Libre Caslon Text, Frank Ruhl
+Libre, Noticia Text and Oswald for Field Notes; Fraunces and Newsreader for Society; Headline
+shares Field Notes' faces with the extra-condensed headlines; UnifrakturCook for an optional
 blackletter masthead.
 
 ## Files
@@ -146,7 +166,7 @@ blackletter masthead.
 ```
 index.html          the app
 css/paper.css       how the printed page looks (shared by editor, thumbnails and PDF)
-js/designs.js       the two designs: typefaces per role, block defaults, how to switch
+js/designs.js       the four designs: typefaces per role, block defaults, how to switch
 css/ui.css          the editor chrome
 js/core.js          page sizes, block definitions, column grid
 js/render.js        renders a page to DOM in millimetres and points

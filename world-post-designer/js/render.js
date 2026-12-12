@@ -38,7 +38,7 @@ window.WP = window.WP || {};
     const ink = b.invert ? '#fff' : WP.colorOf(b.color || 'ink', issue);
     const style = b.style || 'classic';
     const titleFont = style === 'blackletter' ? WP.fontOf('blackletter', issue) : style === 'modern' ? WP.fontOf('label', issue) : WP.fontOf('masthead', issue);
-    const weight = style === 'edition' ? 700 : style === 'modern' ? 700 : style === 'blackletter' ? 700 : 900;
+    const weight = style === 'edition' ? 700 : style === 'modern' ? 700 : style === 'blackletter' ? 700 : 900; // 'classic' and 'wordmark' are black
     const bar = style === 'edition' ? wordsHTML : inlineHTML; // the edition nameplate sets its small lines in small capitals
     const edition = style === 'edition' ? `<div class="mh-edline">${wordsHTML(b.edition, issue, pi)}</div>` : '';
     return `<div class="masthead mh-${esc(style)}${b.invert ? ' invert' : ''}" style="--mh-ink:${ink};--mh-bg:${b.invert ? accent : 'transparent'};--accent:${accent}">
@@ -65,6 +65,12 @@ window.WP = window.WP || {};
     const txt = sc ? smallcapsHTML : inlineHTML;
     return `<div class="folio rule-${esc(b.rule)}${sc ? ' folio-smallcaps' : ''}" style="font-size:${b.size}pt;color:${col};--rule:${col}">
       <span class="f-left">${txt(b.left, issue, pi)}</span><span class="f-center">${txt(b.center, issue, pi)}</span><span class="f-right">${txt(b.right, issue, pi)}</span></div>`;
+  };
+
+  R.edition = (b, issue, pi) => {
+    const col = WP.colorOf(b.color, issue);
+    return `<div class="edition ed-${esc(b.style || 'inline')}" style="text-align:${b.align};--ed:${col}">
+      <span class="ed-num" style="font-family:${WP.fontOf(b.font, issue)};font-size:${b.size}pt;color:${col}">${inlineHTML(b.number, issue, pi)}</span><span class="ed-text" style="font-size:${(b.size * 0.3).toFixed(1)}pt">${inlineHTML(b.text, issue, pi)}</span>${EOT}</div>`;
   };
 
   R.headline = (b, issue, pi) => `<div class="headline text-content" style="${styleText(b, issue)}">${inlineHTML(b.text, issue, pi)}${EOT}</div>`;
@@ -171,7 +177,9 @@ window.WP = window.WP || {};
     sheet.className = 'sheet' + (opts.newsprint && opts.mode !== 'print' ? ' newsprint' : '');
     sheet.style.cssText = `width:${f.w}mm;height:${f.h}mm;${WP.designVars(issue)}`;
     sheet.dataset.page = pi;
-    sheet.dataset.design = WP.designOf(issue).key;
+    const d = WP.designOf(issue);
+    sheet.dataset.design = d.key;
+    sheet.dataset.caps = d.smallcaps ? 'small' : 'caps';
     if (page) page.blocks.forEach((b) => sheet.appendChild(WP.renderBlock(b, issue, pi, opts)));
     return sheet;
   };

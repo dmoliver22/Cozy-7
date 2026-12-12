@@ -25,6 +25,10 @@ window.WP = window.WP || {};
       const b = WP.newBlock(type, issue, props || {});
       b.x = WP.round(x, 0.1); b.y = WP.round(g.m + y * vy, 0.1); b.w = WP.round(w, 0.1); b.h = WP.round(h * vy, 0.1);
       ['size', 'titleSize', 'captionSize'].forEach((k) => { if (typeof b[k] === 'number' && sx !== 1) b[k] = WP.round(b[k] * sx, 0.5); });
+      if (sx < 1) { // never scale reading text below what prints legibly on newsprint
+        if (type === 'body') b.size = Math.max(8, b.size);
+        if (type === 'image') b.captionSize = Math.max(6.5, b.captionSize);
+      }
       return b;
     };
     return { g, mk, X: g.x, W: g.w, m: g.m, inner: g.inner, s: sx, issue };
@@ -35,12 +39,13 @@ window.WP = window.WP || {};
 
   const T = {};
 
-  T.front = {
-    name: 'Front page', desc: 'Masthead, the single most astonishing story with a big picture, a second story and an "inside this issue" panel.',
-    build(issue) {
+  const INSIDE = 'Strange but True · page 3\nHistory · page 4\nScience & Discovery · page 6\nThe illustrated map · pages 8–9\nPeople · page 10\nCulture & Everyday Life · page 12\nThe Natural World · page 13\nGames & Activities · page 15\nNext month · page 16';
+
+  /* Front pages differ by design: 'classic' (Expedition, Field Notes), 'monumental' (Society) and 'sentence' (Headline). */
+  function frontClassic(issue) {
       const L = layout(issue); const { mk, X, W, m, inner } = L;
       const blocks = [];
-      blocks.push(mk('masthead', m, 0, inner, 54, { titleSize: 78 }));
+      blocks.push(mk('masthead', m, 0, inner, 54));
       blocks.push(mk('kicker', m, 58, W(4), 7, { text: 'THE MOST ASTONISHING TRUE STORY IN THIS ISSUE', style: 'plain' }));
       blocks.push(mk('headline', m, 66, inner, 40, { text: 'Headline of the story people will tell their friends about', size: 56 }));
       blocks.push(mk('deck', m, 108, inner, 15, { size: 15 }));
@@ -54,9 +59,87 @@ window.WP = window.WP || {};
       blocks.push(mk('body', m, 340, W(4), 115, { columns: 4, dropcap: false, size: 9.25 }));
       blocks.push(mk('box', X(4), 296, W(2), 159));
       blocks.push(mk('kicker', X(4) + 4, 302, W(2) - 8, 8, { text: 'INSIDE THIS ISSUE', color: 'ink' }));
-      blocks.push(mk('body', X(4) + 4, 314, W(2) - 8, 136, { columns: 1, dropcap: false, indent: false, justify: false, size: 10, leading: 1.6, text: 'Strange but True · page 3\nHistory · page 4\nScience & Discovery · page 6\nThe illustrated map · pages 8–9\nPeople · page 10\nCulture & Everyday Life · page 12\nThe Natural World · page 13\nGames & Activities · page 15\nNext month · page 16' }));
+      blocks.push(mk('body', X(4) + 4, 314, W(2) - 8, 136, { columns: 1, dropcap: false, indent: false, justify: false, size: 10, leading: 1.6, text: INSIDE }));
       return blocks;
+  }
+
+  /* Society: oversized wordmark, a big edition number, one monumental headline and one oversized illustration. */
+  function frontMonumental(issue) {
+    const L = layout(issue); const { mk, X, W, m, inner } = L;
+    return [
+      mk('masthead', m, 0, inner, 46),
+      mk('edition', m, 50, W(3), 28, { size: 66 }),
+      mk('dateline', X(3), 52, W(3), 8, { align: 'right' }),
+      mk('deck', X(3), 63, W(3), 15, { size: 11.5, align: 'right', text: 'The single most astonishing true story in this issue, told in one monumental headline and one extraordinary picture.' }),
+      mk('headline', m, 84, inner, 90, { text: 'Headline of the story people will tell their friends about', size: 84, leading: 0.92 }),
+      mk('image', m, 180, inner, 208, { caption: 'One extraordinary, oversized illustration: an engraving, a scientific diagram or a map detail from the story.', credit: 'ENGRAVING: ARTIST / SOURCE' }),
+      mk('body', m, 394, W(4), 61, { columns: 3, size: 9.5, dropcap: false, text: 'The opening of the story: the single most surprising fact first, then the evidence. The story continues inside, where the reader is told the page.\nContinued on page 2.' }),
+      mk('box', X(4), 394, W(2), 61),
+      mk('kicker', X(4) + 4, 398, W(2) - 8, 7, { text: 'INSIDE THIS ISSUE', color: 'ink' }),
+      mk('body', X(4) + 4, 407, W(2) - 8, 46, { columns: 2, dropcap: false, indent: false, justify: false, size: 8.5, leading: 1.45, text: 'Strange but True · 3\nHistory · 4\nScience & Discovery · 6\nThe map · 8–9\nPeople · 10\nCulture · 12\nGames · 15' })
+    ];
+  }
+
+  /* Headline: the front page is one giant sentence, a short opening paragraph and one small drawing.
+     With band=true the sentence is shortened to fit a solid band of the accent colour across the top. */
+  function frontSentence(issue, band) {
+    const L = layout(issue); const { mk, X, W, m, inner } = L;
+    const hh = band ? 100 : 206, size = band ? 76 : 108;
+    const y0 = 54 + hh + 6;
+    const blocks = [
+      mk('masthead', m, 0, inner, 50),
+      mk('headline', m, 54, inner, hh, { text: 'The night a volcano swallowed a village, and the morning it gave it back', size, leading: 0.88 }),
+      mk('dateline', m, y0, W(4), 8),
+      mk('body', m, y0 + 10, W(4), 100, { columns: 2, size: 10.5, leading: 1.36, text: 'A short opening paragraph, no more than this box holds: the single most surprising fact, who saw it, and why it matters. The full story runs inside; say which page.\nContinued on page 2.' }),
+      mk('image', X(4), y0, W(2), 110, { caption: 'One small drawing.', credit: 'DRAWING: ARTIST' })
+    ];
+    const y1 = y0 + 116;
+    if (band) {
+      blocks.push(mk('rule', m, y1, inner, 1, { thickness: 0.4 }));
+      blocks.push(mk('kicker', m, y1 + 4, W(4), 7, { text: 'ALSO IN THIS ISSUE' }));
+      blocks.push(mk('headline', m, y1 + 12, W(4), 26, { text: 'A second story earns its place on the front', size: 30 }));
+      blocks.push(mk('dateline', m, y1 + 40, W(2), 8, { place: 'OSAKA, JAPAN', date: '1970' }));
+      blocks.push(mk('body', m, y1 + 50, W(4), 455 - (y1 + 50), { columns: 4, dropcap: false, size: 9.25 }));
+      blocks.push(mk('kicker', X(4), y1 + 4, W(2), 7, { text: 'INSIDE THIS ISSUE', color: 'ink' }));
+      blocks.push(mk('body', X(4), y1 + 13, W(2), 455 - (y1 + 13), { columns: 1, dropcap: false, indent: false, justify: false, size: 9.5, leading: 1.6, text: INSIDE }));
+    } else {
+      blocks.push(mk('rule', m, y1, inner, 1, { thickness: 0.4 }));
+      blocks.push(mk('kicker', m, y1 + 4, inner, 7, { text: 'INSIDE THIS ISSUE', color: 'ink' }));
+      blocks.push(mk('body', m, y1 + 13, inner, 455 - (y1 + 13), { columns: 3, dropcap: false, indent: false, justify: false, size: 9.5, leading: 1.6, text: INSIDE }));
     }
+    return blocks;
+  }
+
+  function buildFront(issue, band) {
+    const v = WP.designOf(issue).front;
+    if (v === 'sentence') return frontSentence(issue, band);
+    if (v === 'monumental') return frontMonumental(issue);
+    return frontClassic(issue);
+  }
+
+  /* Lay a solid band of the accent colour behind the masthead and the top of the front page, white lettering on it. */
+  function bandify(issue, blocks) {
+    const f = WP.fmt(issue);
+    const firstText = Math.min(...blocks.filter((b) => b.type === 'image' || b.type === 'body').map((b) => b.y));
+    const inBand = blocks.filter((b) => ['masthead', 'kicker', 'headline', 'deck', 'edition', 'dateline', 'byline'].includes(b.type) && b.y < firstText);
+    let bottom = 0;
+    inBand.forEach((b) => {
+      bottom = Math.max(bottom, b.y + b.h);
+      if (b.type === 'masthead') b.invert = true;
+      else if (b.type === 'kicker' || b.type === 'dateline') { b.style = 'plain'; b.color = 'paper'; }
+      else b.color = 'paper';
+    });
+    const band = WP.newBlock('box', issue, { x: 0, y: 0, w: f.w, h: WP.round(bottom + 3, 0.1), fillAccent: true, frame: 'none', shape: 'rect', pattern: 'none', border: 0, locked: true });
+    return [band, ...blocks];
+  }
+
+  T.front = {
+    name: 'Front page', desc: 'The front page of the current design: Expedition and Field Notes lead with the most astonishing story and a big picture; Society with a monumental headline, an oversized illustration and the edition number; Headline with one giant sentence.',
+    build(issue) { return buildFront(issue, false); }
+  };
+  T.frontband = {
+    name: 'Front page with accent band', desc: 'The same front page with a solid band of the accent colour across the top and white lettering on it. Use it only if a test copy from the printer shows the colour prints cleanly.',
+    build(issue) { return bandify(issue, buildFront(issue, true)); }
   };
 
   T.lead = {
@@ -192,9 +275,40 @@ window.WP = window.WP || {};
     }
   };
 
+  /* Headline design: the centre spread is a pull-out wall map. No page furniture, a title strip, the map to the margins,
+     and a small key laid over one corner. Every issue's map keeps this format, so a year of them hangs as a set. */
+  function wallMap(issue, o) {
+    const L = layout(issue); const { mk, X, W, m, inner } = L;
+    const right = (o && o.half) === 'right';
+    const blocks = [];
+    if (!right) {
+      blocks.push(mk('headline', m, 0, W(4), 26, { text: '{destination}', size: 64, leading: 0.9, color: 'accent' }));
+      blocks.push(mk('kicker', X(4), 0, W(2), 26, { text: '{title} · PULL-OUT WALL MAP', style: 'plain', align: 'right', size: 11 }));
+    } else {
+      blocks.push(mk('kicker', m, 0, W(3), 26, { text: 'EDITION NO. {issue} · {date}', style: 'plain', size: 11 }));
+      blocks.push(mk('headline', X(3), 0, W(3), 26, { text: 'An illustrated map', size: 40, leading: 0.9, align: 'right' }));
+    }
+    blocks.push(mk('image', m, 30, inner, 425, {
+      placeholder: right ? 'Right half of the wall map' : 'Left half of the wall map', showCaption: false, border: 0.3, treatment: 'none',
+      caption: right ? 'Right half of the wall map.' : 'Left half of the wall map: the right half is on the next page and the drawing continues across the fold.'
+    }));
+    if (!right) {
+      blocks.push(mk('box', m + 4, 338, W(2), 113, { fill: '#ffffff', border: 0.3, borderColor: 'ink', frame: 'none' }));
+      blocks.push(mk('kicker', m + 8, 343, W(2) - 8, 7, { text: 'PLACES IN THIS ISSUE', color: 'ink' }));
+      blocks.push(mk('body', m + 8, 352, W(2) - 8, 96, { columns: 1, dropcap: false, indent: false, justify: false, size: 8.5, leading: 1.45, text: '1. Tokyo · page 2\n2. Kyoto · page 4\n3. Osaka · page 6\n4. Nagasaki · page 10\n5. Hokkaido · page 12\n6. Okinawa · page 13\nNumber each place on the map to match this list.' }));
+    } else {
+      blocks.push(mk('box', X(4) - 4, 338, W(2), 113, { fill: '#ffffff', border: 0.3, borderColor: 'ink', frame: 'none' }));
+      blocks.push(mk('kicker', X(4), 343, W(2) - 8, 7, { text: 'KEY', color: 'ink' }));
+      blocks.push(mk('body', X(4), 352, W(2) - 8, 60, { columns: 1, dropcap: false, indent: false, justify: false, size: 8.5, leading: 1.45, text: 'Mountains and volcanoes\nRailways, old and new\nSites of stories in this issue (numbered)\nScale and compass' }));
+      blocks.push(mk('stat', X(4), 414, W(2) - 8, 34, { number: '6,852', unit: 'islands', label: 'Only about 430 of them inhabited', size: 26 }));
+    }
+    return blocks;
+  }
+
   T.map = {
-    name: 'Map spread (one half)', desc: 'The centre spread: one giant illustrated map of the country across two facing pages, with every place from this issue marked and listed. Apply it to the two middle pages (8 and 9 of 16), left half then right half.',
+    name: 'Map spread (one half)', desc: 'The centre spread: one giant illustrated map of the country across two facing pages, with every place from this issue marked and listed. Apply it to the two middle pages (8 and 9 of 16), left half then right half. In the Headline design this is the pull-out wall map.',
     build(issue, o) {
+      if (WP.designOf(issue).map === 'wallmap') return wallMap(issue, o);
       const L = layout(issue); const { mk, X, W, m, inner } = L;
       const right = (o && o.half) === 'right';
       const blocks = [folio(L), section(L, 'THE ILLUSTRATED MAP', 11)];

@@ -61,6 +61,7 @@ window.WP = window.WP || {};
     const map = {
       title: issue.title, tagline: issue.tagline, issue: issue.issueNo, destination: issue.destination,
       date: issue.date, price: issue.price, page: String((pageIndex | 0) + 1), pages: String(issue.pages.length),
+      issue2: String(parseInt(issue.issueNo, 10) || issue.issueNo || '').padStart(2, '0'),
       year: new Date().getFullYear()
     };
     return String(text).replace(/\{(\w+)\}/g, (m, k) => (k in map ? String(map[k] ?? '') : m));
@@ -100,7 +101,7 @@ window.WP = window.WP || {};
       defaults: { title: '{title}', tagline: '{tagline}', edition: 'Edition No. {issue}: {destination}', left: 'ISSUE NO. {issue} · {destination}', right: '{date} · {price}', style: 'classic', titleSize: 78, invert: false, color: 'ink' },
       fields: [
         ['title', 'Title', 'text'], ['tagline', 'Tagline', 'text'], ['edition', 'Edition line (nameplate style)', 'text'], ['left', 'Left ear', 'text'], ['right', 'Right ear', 'text'],
-        ['style', 'Style', 'select', [['classic', 'Classic serif between double rules'], ['edition', 'Nameplate with edition line'], ['blackletter', 'Blackletter'], ['modern', 'Modern condensed']]],
+        ['style', 'Style', 'select', [['classic', 'Classic serif between double rules'], ['edition', 'Nameplate with edition line'], ['wordmark', 'Oversized wordmark'], ['blackletter', 'Blackletter'], ['modern', 'Modern condensed']]],
         ['titleSize', 'Title size (pt)', 'number', { min: 20, max: 200, step: 1 }],
         ['invert', 'White on accent colour', 'checkbox']
       ]
@@ -122,6 +123,13 @@ window.WP = window.WP || {};
         ['style', 'Lettering', 'select', [['caps', 'Condensed capitals'], ['smallcaps', 'Serif small capitals']]],
         ['size', 'Size (pt)', 'number', { min: 5, max: 16, step: 0.5 }],
         ['rule', 'Rule', 'select', [['bottom', 'Below'], ['top', 'Above'], ['both', 'Above and below'], ['none', 'None']]], ['color', 'Colour', 'color']]
+    },
+    edition: {
+      label: 'Edition number', icon: '01', group: 'Structure', size: { w: 2, h: 28 }, text: false,
+      defaults: { number: '{issue2}', text: '— {destination}', size: 64, style: 'inline', color: 'accent', font: 'label', align: 'left' },
+      fields: [['number', 'Number', 'text'], ['text', 'After the number', 'text'],
+        ['style', 'Style', 'select', [['inline', 'On one line: 01 — JAPAN'], ['stack', 'Number above the name']]],
+        ['size', 'Number size (pt)', 'number', { min: 12, max: 300, step: 1 }], ['align', 'Align', 'select', ALIGN_OPTS], ['font', 'Font', 'select', FONT_OPTS], ['color', 'Colour', 'color']]
     },
     headline: {
       label: 'Headline', icon: 'H', group: 'Text', size: { w: 'full', h: 30 }, text: 'text',
