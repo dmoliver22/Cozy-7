@@ -65,7 +65,17 @@ back up, send to someone else, or open again with **Open**.
 
 ## Exporting the print-ready PDF
 
-### In the browser
+### Inside Claude (the hosted artifact)
+
+When the designer runs as a Claude artifact, the browser's print dialog is not available, so
+**Export PDF → Build & save PDF** renders every page in the browser itself (the browser's own
+layout engine, via SVG) at 300, 200 or 150 DPI and packs the pages into one PDF with every page
+box set to exactly 332 × 475 mm. Text and pictures are rasterised at that resolution; 300 DPI
+prints crisply on newsprint. "PNG of page N" saves a single page at 300 DPI for social media.
+Your issue autosaves to your Claude account on every change, and photos you place are stored
+with the artifact, so you can come back to it from any device.
+
+### In a normal browser
 
 **Export PDF → Open print dialog**, then in Chrome's dialog choose *Save as PDF*, margins
 *None*, scale *100 %*, *Background graphics* on, headers and footers off. The page size is set
