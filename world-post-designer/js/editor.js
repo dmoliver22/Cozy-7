@@ -735,7 +735,7 @@ window.WP = window.WP || {};
       if (!data.pages || !Array.isArray(data.pages)) throw new Error('That issue file is not valid.');
       if (format && data.format !== format) data = WP.rescaleIssue(data, format);
       applyIssue(data); autosave();
-      toast(`${entry.title} opened in the ${WP.designOf(data).name} design. Every picture frame carries a sourced picture except the three drawings to commission.`, 6000);
+      toast(`${entry.title} opened in the ${WP.designOf(data).name} design. Every picture frame carries a sourced picture or a drawing made for the issue.`, 6000);
     } catch (e) { toast(e.message || 'Could not open that issue'); }
   }
   function resetIssue(design, format, edition) {

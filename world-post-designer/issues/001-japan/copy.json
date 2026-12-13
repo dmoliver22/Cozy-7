@@ -127,7 +127,7 @@
     }
    ],
    "byline": [
-    "Written and researched by The World Post · Engraving commissioned for this issue"
+    "Written and researched by The World Post"
    ],
    "image": [
     {
@@ -316,7 +316,7 @@
     }
    ],
    "byline": [
-    "Written and researched by The World Post · Engraving commissioned for this issue"
+    "Written and researched by The World Post"
    ],
    "image": [
     {
@@ -450,22 +450,28 @@
   {
    "image": [
     {
+     "treatment": "none",
      "caption": "The World Post map of Japan, western half: the Ryūkyū islands, Kyushu, Shikoku and Honshu as far as Nagoya. The numbers refer to the list below; the drawing continues across the fold.",
-     "placeholder": "MAP TO COMMISSION, LEFT HALF: a two-page illustrated map of Japan in engraving style. This half holds Okinawa and the Ryūkyū chain (as an inset if the scale needs it), Kyushu, Shikoku and western Honshu to about Nagoya, with named mountains and volcanoes, the Shinkansen lines, prefectural boundaries and the numbered story sites listed below. The halves must meet exactly at the fold.",
-     "credit": "MAP: ILLUSTRATOR TO BE CREDITED · COASTLINES AFTER THE GEOSPATIAL INFORMATION AUTHORITY OF JAPAN"
+     "credit": "MAP: THE WORLD POST · COASTLINES AND BOUNDARIES: NATURAL EARTH, PUBLIC DOMAIN",
+     "src": "issues/001-japan/images/p08-map.jpg",
+     "naturalW": 3685,
+     "naturalH": 3638
     }
    ],
    "body": [
     "1. Aneyoshi, Miyako, Iwate · front page\n2. Ōura Church and Urakami, Nagasaki · 2, 14\n3. Tsukuba, Ibaraki · 3, 14\n4. Akashi Strait, Hyōgo · 3\n5. Mount Fuji, Shizuoka and Yamanashi · 3, 14\n6. Minami-Nagareyama, Chiba · 3\n7. Tokyo: Hibiya, Shinjuku, Ginza, Iidabashi · 3, 11, 12, 14\n8. Sapporo and Yūbari, Hokkaido · 3\n9. Hōryū-ji, Ikaruga, Nara · 4\n10. Ōdai Yamamoto, Aomori · 4\n11. Takashima, Imari Bay, Nagasaki · 4\n12. Kushiro Marsh, Hokkaido · 5\n13. Sagamihara, Kanagawa · 6\n14. Kii Province, now Wakayama · 7\n15. Kamioka, Hida, Gifu · 7\n16. Shimabara and Unzen, Nagasaki · 9\n17. Yakushima, Kagoshima · 9\n18. Sawara, Katori, Chiba · 10\n19. Kyoto · 13\n20. Hiroshima · 14\n21. Ōkunoshima, Hiroshima · 14\n22. Kawasaki, Kanagawa · 14\n23. Aoshima, Ehime · 14\n24. Zentsūji, Kagawa · 14",
-    "Japan's islands stretch more than 3,200 kilometres from north-east to south-west, between about 20 and 45 degrees north and 123 and 154 degrees east: in European terms, from the latitude of the Sahara to that of Venice. There are 14,125 of them with a coastline of 100 metres or more, by the Geospatial Information Authority's count of 2023 (page 3), and 111 active volcanoes. The coastlines on this map follow the Authority's base maps; the Ryūkyū chain, which runs south-west towards Taiwan, is drawn as an inset. Mountains carry their height in metres. The numbers in circles mark where this issue's stories happened, and are listed on the left."
+    "Japan's islands stretch more than 3,200 kilometres from north-east to south-west, between about 20 and 45 degrees north and 123 and 154 degrees east: in European terms, from the latitude of the Sahara to that of Venice. There are 14,125 of them with a coastline of 100 metres or more, by the Geospatial Information Authority's count of 2023 (page 3), and 111 active volcanoes. Coastlines follow Natural Earth, the public-domain world map, at about one to 4,300,000; the Ryūkyū chain, running south-west towards Taiwan, is an inset at half that scale. Mountains carry their height in metres. The numbers in circles mark where this issue's stories happened, and are listed on the left."
    ],
    "map": {
     "wallmap": {
      "image": [
       {
+       "treatment": "none",
        "caption": "The World Post map of Japan, western half: the Ryūkyū islands, Kyushu, Shikoku and Honshu as far as Nagoya. The numbers refer to the list below; the drawing continues across the fold.",
-       "placeholder": "MAP TO COMMISSION, LEFT HALF: a two-page illustrated map of Japan in engraving style. This half holds Okinawa and the Ryūkyū chain (as an inset if the scale needs it), Kyushu, Shikoku and western Honshu to about Nagoya, with named mountains and volcanoes, the Shinkansen lines, prefectural boundaries and the numbered story sites listed below. The halves must meet exactly at the fold.",
-       "credit": "MAP: ILLUSTRATOR TO BE CREDITED · COASTLINES AFTER THE GEOSPATIAL INFORMATION AUTHORITY OF JAPAN"
+       "credit": "MAP: THE WORLD POST · COASTLINES AND BOUNDARIES: NATURAL EARTH, PUBLIC DOMAIN",
+       "src": "issues/001-japan/images/p08-map-tall.jpg",
+       "naturalW": 3685,
+       "naturalH": 5020
       }
      ],
      "body": [
@@ -483,9 +489,12 @@
   {
    "image": [
     {
+     "treatment": "none",
      "caption": "Eastern half: Honshu from Nagoya through Tokyo to Aomori, and Hokkaido. The numbered places are listed on the facing page.",
-     "placeholder": "MAP TO COMMISSION, RIGHT HALF: Honshu from Nagoya through Tokyo and the Kantō plain to Tōhoku and Aomori, and Hokkaido, with the Sanriku coast and Aneyoshi (1) marked prominently; same style and scale as the left half, meeting it exactly at the fold.",
-     "credit": "MAP: ILLUSTRATOR TO BE CREDITED · COASTLINES AFTER THE GEOSPATIAL INFORMATION AUTHORITY OF JAPAN"
+     "credit": "MAP: THE WORLD POST · COASTLINES AND BOUNDARIES: NATURAL EARTH, PUBLIC DOMAIN",
+     "src": "issues/001-japan/images/p09-map.jpg",
+     "naturalW": 3685,
+     "naturalH": 3638
     }
    ],
    "body": [
@@ -496,9 +505,12 @@
     "wallmap": {
      "image": [
       {
+       "treatment": "none",
        "caption": "Eastern half: Honshu from Nagoya through Tokyo to Aomori, and Hokkaido. The numbered places are listed on the facing page.",
-       "placeholder": "MAP TO COMMISSION, RIGHT HALF: Honshu from Nagoya through Tokyo and the Kantō plain to Tōhoku and Aomori, and Hokkaido, with the Sanriku coast and Aneyoshi (1) marked prominently; same style and scale as the left half, meeting it exactly at the fold.",
-       "credit": "MAP: ILLUSTRATOR TO BE CREDITED · COASTLINES AFTER THE GEOSPATIAL INFORMATION AUTHORITY OF JAPAN"
+       "credit": "MAP: THE WORLD POST · COASTLINES AND BOUNDARIES: NATURAL EARTH, PUBLIC DOMAIN",
+       "src": "issues/001-japan/images/p09-map-tall.jpg",
+       "naturalW": 3685,
+       "naturalH": 5020
       }
      ],
      "body": [
@@ -682,7 +694,7 @@
     }
    ],
    "byline": [
-    "Written and researched by The World Post · Engraving commissioned for this issue"
+    "Written and researched by The World Post"
    ],
    "image": [
     {
@@ -734,9 +746,12 @@
       "y": 416,
       "w": 206,
       "h": 39,
+      "treatment": "none",
       "caption": "Where a lost wallet goes in Tokyo: about two weeks at the nearest kōban or station office, then the Lost and Found Center at Iidabashi until three months are up; then back to its owner, to its finder, or into the metropolitan budget.",
-      "placeholder": "DIAGRAM TO COMMISSION, WIDE STRIP: five small engraved vignettes joined by a dotted line: a wallet on a pavement; a kōban (about two weeks); the Iidabashi centre (three months); then three branches: owner, with a 5–20% reward to the finder; finder, if no owner; Tokyo Metropolitan Government, if neither.",
-      "credit": "DIAGRAM: AFTER THE NATIONAL POLICE AGENCY AND THE TOKYO METROPOLITAN POLICE DEPARTMENT"
+      "credit": "DIAGRAM: AFTER THE NATIONAL POLICE AGENCY AND THE TOKYO METROPOLITAN POLICE DEPARTMENT",
+      "src": "issues/001-japan/images/p12-route.png",
+      "naturalW": 2433,
+      "naturalH": 345
      }
     }
    ]
@@ -755,7 +770,7 @@
     }
    ],
    "byline": [
-    "Written and researched by The World Post · Engraving commissioned for this issue"
+    "Written and researched by The World Post"
    ],
    "image": [
     {
@@ -809,9 +824,12 @@
       "y": 401,
       "w": 206,
       "h": 54,
-      "caption": "Full-bloom dates in Kyoto, 812 to 2021, after the series compiled by Yasuyuki Aono: each dot is a year for which a diary survives. The lowest dot on the chart is 26 March 2021.",
-      "placeholder": "CHART TO COMMISSION, WIDE STRIP: years 800–2030 along the bottom, date of full bloom (20 March to 10 May) up the side; a scatter of small dots with gaps, drifting downwards at the right-hand edge; 2021 circled. Redraw from Aono's published data; do not reproduce his figure.",
-      "credit": "CHART: THE WORLD POST, AFTER Y. AONO, OSAKA PREFECTURE UNIVERSITY"
+      "treatment": "none",
+      "caption": "Full-bloom dates in Kyoto, 812 to 2021, after the series compiled by Yasuyuki Aono: each dot is a year for which a written record survives, and the red line is the fifty-year running average. The lowest dot on the chart is 26 March 2021.",
+      "credit": "CHART: THE WORLD POST, AFTER Y. AONO, OSAKA PREFECTURE UNIVERSITY",
+      "src": "issues/001-japan/images/p13-bloom.png",
+      "naturalW": 2433,
+      "naturalH": 520
      }
     }
    ]

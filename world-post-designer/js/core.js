@@ -59,7 +59,7 @@ window.WP = window.WP || {};
   /** Written issues that ship with the designer, one file per design, under issues/. */
   WP.LIBRARY = [
     { key: '001-japan', title: 'Issue 001 · Japan', edition: 'japan',
-      note: 'The written edition: every story researched, written and laid out on 16 pages, with public-domain and Creative Commons pictures in nineteen frames; the wall map, the wallet-route strip and the blossom chart are drawings to commission.',
+      note: 'The written edition: every story researched, written and laid out on 16 pages, with public-domain and Creative Commons pictures in nineteen frames and three drawings made for the issue: the wall map, the wallet-route strip and the blossom chart.',
       files: { society: 'issues/001-japan/issue-001-japan-society.json', expedition: 'issues/001-japan/issue-001-japan-expedition.json',
         fieldnotes: 'issues/001-japan/issue-001-japan-fieldnotes.json', headline: 'issues/001-japan/issue-001-japan-headline.json' } }
   ];
