@@ -12,6 +12,8 @@ const { chromium } = createRequire(import.meta.url)(process.env.PLAYWRIGHT_DIR |
 const PORT = process.env.PORT || 8799;
 const PROOFS = process.env.PROOFS || path.join(here, 'proofs');
 const designsWanted = (process.env.DESIGNS || 'society,expedition,fieldnotes,headline').split(',');
+// Every build stamps the issue files with a revision, so the designer can tell a republished issue from a copy saved in a browser.
+const REV = new Date().toISOString().replace(/\.\d{3}Z$/, 'Z');
 const copy = JSON.parse(fs.readFileSync(path.join(here, 'copy.json'), 'utf8'));
 
 const srv = spawn('node', [path.join(root, 'scripts', 'serve.mjs'), String(PORT)], { stdio: 'ignore' });
@@ -83,6 +85,7 @@ fs.mkdirSync(PROOFS, { recursive: true });
 let problems = 0;
 for (const [design, r] of Object.entries(result)) {
   if (design.startsWith('_')) continue;
+  r.issue.library = { key: '001-japan', revision: REV };
   fs.writeFileSync(path.join(here, `issue-001-japan-${design}.json`), JSON.stringify(r.issue, null, 1));
   console.log(`${design}: overflows ${r.overflows.length}, preflight errors ${r.errors.length}, warnings ${r.warnings.length}`);
   r.overflows.forEach((o) => console.log(`   OVERFLOW p${o.page} ${o.type} (${o.words} words) "${o.text}"`));

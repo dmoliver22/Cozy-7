@@ -45,7 +45,7 @@ window.WP = window.WP || {};
     const now = snapshot();
     if (now === S.snapshot) return;
     S.undo.push(S.snapshot); if (S.undo.length > 80) S.undo.shift();
-    S.redo.length = 0; S.snapshot = now;
+    S.redo.length = 0; S.issue.edited = true; S.snapshot = snapshot();
     updateHistoryButtons(); autosave();
   }
   function commitSoon() { clearTimeout(S.commitTimer); S.commitTimer = setTimeout(commit, 450); }
@@ -733,10 +733,46 @@ window.WP = window.WP || {};
       if (!res.ok) throw new Error(`Could not load ${entry.title} (${res.status})`);
       let data = WP.migrate(await res.json());
       if (!data.pages || !Array.isArray(data.pages)) throw new Error('That issue file is not valid.');
+      S.libraryRevision = data.library ? data.library.revision : null;
       if (format && data.format !== format) data = WP.rescaleIssue(data, format);
       applyIssue(data); autosave();
       toast(`${entry.title} opened in the ${WP.designOf(data).name} design. Every picture frame carries a sourced picture or a drawing made for the issue.`, 6000);
     } catch (e) { toast(e.message || 'Could not open that issue'); }
+  }
+  /** The library entry an issue on screen came from: by its stamp, or, for copies saved before stamps existed, by its edition. */
+  function libraryEntryOf(issue) {
+    const lib = WP.LIBRARY || []; if (!issue) return null;
+    if (issue.library && issue.library.key) return lib.find((e) => e.key === issue.library.key) || null;
+    const ed = WP.editionOf(issue);
+    return (ed && lib.find((e) => e.edition === ed.key)) || null;
+  }
+  /** True when an issue is a copy of a library issue whose published file is now a different revision. */
+  function isStaleLibraryCopy(issue) {
+    if (!libraryEntryOf(issue) || !S.libraryRevision) return false;
+    return !(issue.library && issue.library.revision === S.libraryRevision);
+  }
+  /** A restored copy of a written issue may be older than the file now published with the designer: load the new version,
+      or offer it when the copy has edits of its own (or predates the revision stamps, so that edits cannot be ruled out). */
+  async function refreshFromLibrary() {
+    const entry = libraryEntryOf(S.issue); if (!entry || isBlankIssue(S.issue)) return false;
+    const file = entry.files[S.issue.design] || Object.values(entry.files)[0];
+    let data = null;
+    try { const res = await fetch(file, { cache: 'no-cache' }); if (res.ok) data = await res.json(); } catch (e) { /* offline: keep the copy */ }
+    if (!data || !Array.isArray(data.pages) || !data.library) return false;
+    S.libraryRevision = data.library.revision;
+    const have = S.issue.library && S.issue.library.revision;
+    if (have === data.library.revision || S.issue.declinedRevision === data.library.revision) return false;
+    let fresh = WP.migrate(data);
+    if (S.issue.format && fresh.format !== S.issue.format) fresh = WP.rescaleIssue(fresh, S.issue.format);
+    const load = () => { applyIssue(fresh); autosave(); };
+    if (have && !S.issue.edited) {
+      load(); toast(`${entry.title} was republished since you last opened it: the new version is now on screen.`, 7000); return true;
+    }
+    modal(`A newer version of ${entry.title}`,
+      h('p', null, `${entry.title} has been republished since this copy was saved${S.issue.edited ? ', and this copy has edits of your own' : ''}. Load the new version, or keep this copy?`),
+      [{ label: 'Keep this copy', onclick: () => { S.issue.declinedRevision = data.library.revision; autosave(); } },
+       { label: 'Load the new version', cls: 'primary', onclick: load }]);
+    return false;
   }
   function resetIssue(design, format, edition) {
     applyIssue(WP.buildDefaultIssue(format || (S.issue ? S.issue.format : 'broadsheet'), design || (S.issue ? S.issue.design : WP.DEFAULT_DESIGN), edition));
@@ -818,6 +854,7 @@ window.WP = window.WP || {};
     document.fonts && document.fonts.ready.then(() => { renderCanvas(); renderThumbs(); });
     const inArt = WP.cloud.inArtifact();
     dom.saveState.textContent = saved ? 'Restored your last session' : inArt ? 'New issue' : 'New issue · autosaves in this browser';
+    if (saved) { try { await refreshFromLibrary(); } catch (e) { /* keep the restored copy */ } }
     if (!saved && (WP.LIBRARY || []).length) {
       // first visit: show the written issue, not an empty template
       await openLibraryIssue(WP.LIBRARY[0], S.issue.design, S.issue.format);
@@ -833,13 +870,17 @@ window.WP = window.WP || {};
         if (remote && remote.issue.pages.length && isBlankIssue(remote.issue) && !isBlankIssue(S.issue)) {
           // the account holds only an untouched template while a written issue is on screen: keep the written one
           autosave(); dom.saveState.textContent = 'Connected to your account · saves on every change';
+        } else if (remote && remote.issue.pages.length && remote.issue.library && isStaleLibraryCopy(remote.issue) && !remote.issue.edited) {
+          // the account holds an older, unedited copy of a written issue that has since been republished: keep the new version and let it replace the copy
+          // (a copy saved before revision stamps existed cannot be told from an edited one, so it goes through the choice below)
+          autosave(); dom.saveState.textContent = 'Connected to your account · saves on every change';
         } else if (remote && remote.issue.pages.length) {
           const edited = S.undo.length > 0;
           const when = new Date(remote.savedAt || 0).toLocaleString();
-          if (!edited && remote.savedAt >= localAt) { applyIssue(WP.migrate(remote.issue)); dom.saveState.textContent = 'Loaded the issue saved to your account'; toast('Loaded the issue saved to your account'); }
+          if (!edited && remote.savedAt >= localAt) { applyIssue(WP.migrate(remote.issue)); dom.saveState.textContent = 'Loaded the issue saved to your account'; toast('Loaded the issue saved to your account'); if (isStaleLibraryCopy(S.issue)) refreshFromLibrary(); }
           else if (remote.savedAt > localAt || edited) {
             modal('A saved copy exists in your account', h('p', null, `Your account holds an issue saved ${when}. Load it, or keep what is on screen now (it will replace the saved copy at the next change)?`),
-              [{ label: 'Keep this one' }, { label: 'Load saved copy', cls: 'primary', onclick: () => { applyIssue(WP.migrate(remote.issue)); } }]);
+              [{ label: 'Keep this one' }, { label: 'Load saved copy', cls: 'primary', onclick: () => { applyIssue(WP.migrate(remote.issue)); if (isStaleLibraryCopy(S.issue)) setTimeout(refreshFromLibrary, 50); } }]);
           } else dom.saveState.textContent = 'Connected to your account · saves on every change';
         } else dom.saveState.textContent = 'Connected to your account · saves on every change';
       });
