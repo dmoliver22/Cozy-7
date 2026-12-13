@@ -24,7 +24,7 @@ Every picture in this folder is in the public domain or under a Creative Commons
 | 15 · games | p15-chikanobu.jpg | Toyohara (Yōshū) Chikanobu, Fukuwarai, from the series Azuma fūzoku fuku zukushi, 1889 (publisher Takekawa Unokichi); cropped to the print | National Diet Library, Tokyo, Digital Collections, doi 10.11501/1309703, marked Public Domain | Public domain (age; NDL PDM) | https://dl.ndl.go.jp/pid/1309703 |
 | 16 · next month | p16-abu.jpg | Abou Simbel: the Great Temple with a standing figure, albumen print; cropped to the frame | Frank Mason Good (1839–1928); Library of Congress, Prints and Photographs Division, ppmsca 04474 (the catalogue's date of 1856 predates Good's travels, so the caption gives no year) | No known restrictions on publication (Library of Congress rights statement) | https://www.loc.gov/item/2004671974/ |
 
-Resolution: the files are sized for about 300 DPI at the frame they fill, except two that arrived as 2,000-pixel copies and print below the designer's 150 DPI floor until the full-size originals replace them: p01-stone.jpg (2000 × 1333; the original is 3648 × 2432) and p05-otowa.jpg (2000 × 1333; the original is 5570 × 3713). Save the originals under the same names in this folder and re-run the build.
+Resolution: every file is sized for about 300 DPI at the frame it fills, from the full-size originals.
 
 ESO's schematic of Itokawa's two densities (eso1405a, CC BY 4.0) stood in for the page 6 large frame until the re-entry photograph arrived; it is no longer used.
 
