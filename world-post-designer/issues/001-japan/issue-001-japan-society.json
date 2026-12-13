@@ -14,10 +14,10 @@
  "accent": "#B5121B",
  "pages": [
   {
-   "id": "wv6bxjvj2sh",
+   "id": "qdjoaluv5vl",
    "blocks": [
     {
-     "id": "s6jzcy3q2sh",
+     "id": "br3x3co55vl",
      "type": "masthead",
      "x": 10,
      "y": 10,
@@ -35,7 +35,7 @@
      "color": "ink"
     },
     {
-     "id": "4a710qr52sh",
+     "id": "666mf6od5vm",
      "type": "edition",
      "x": 10,
      "y": 60,
@@ -51,7 +51,7 @@
      "align": "left"
     },
     {
-     "id": "bwu06s3m2sh",
+     "id": "zb2lkl6f5vm",
      "type": "dateline",
      "x": 168.5,
      "y": 62,
@@ -66,7 +66,7 @@
      "align": "right"
     },
     {
-     "id": "f42d59sq2sh",
+     "id": "1zq0t39z5vm",
      "type": "deck",
      "x": 168.5,
      "y": 73,
@@ -82,7 +82,7 @@
      "color": "ink"
     },
     {
-     "id": "ca6v3qw82sh",
+     "id": "6no99onf5vm",
      "type": "headline",
      "x": 10,
      "y": 94,
@@ -100,14 +100,14 @@
      "color": "ink"
     },
     {
-     "id": "rtg0qg062sh",
+     "id": "1ad13krv5vm",
      "type": "image",
      "x": 10,
      "y": 148,
      "w": 312,
      "h": 240,
      "locked": false,
-     "src": null,
+     "src": "issues/001-japan/images/p01-stone.jpg",
      "fit": "cover",
      "posX": 50,
      "posY": 50,
@@ -117,12 +117,11 @@
      "treatment": "engraving",
      "captionSize": 8,
      "showCaption": true,
-     "naturalW": 0,
-     "naturalH": 0,
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: Wikimedia Commons, File:大津波記念碑.JPG, by T. KISHIMOTO, CC BY-SA 4.0. The source host was rate-limiting downloads; see images/CREDITS.md for the link."
+     "naturalW": 2000,
+     "naturalH": 1333
     },
     {
-     "id": "rriu4gug2si",
+     "id": "4rwie9nm5vm",
      "type": "body",
      "x": 10,
      "y": 404,
@@ -144,7 +143,7 @@
      "color": "ink"
     },
     {
-     "id": "3pe1b98w2si",
+     "id": "fybvtogl5vm",
      "type": "box",
      "x": 221.3,
      "y": 404,
@@ -160,7 +159,7 @@
      "frame": "none"
     },
     {
-     "id": "slxazpdi2si",
+     "id": "y0zvfps75vm",
      "type": "kicker",
      "x": 225.3,
      "y": 408,
@@ -175,7 +174,7 @@
      "font": "label"
     },
     {
-     "id": "zvk3afui2si",
+     "id": "29cbhqsw5vm",
      "type": "body",
      "x": 225.3,
      "y": 417,
@@ -199,10 +198,10 @@
    ]
   },
   {
-   "id": "lrvgxljp2si",
+   "id": "zu1tst535vm",
    "blocks": [
     {
-     "id": "of4v5l4g2si",
+     "id": "zb6djaxn5vm",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -218,7 +217,7 @@
      "color": "ink"
     },
     {
-     "id": "onzdbq5d2si",
+     "id": "kroquy2c5vm",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -234,7 +233,7 @@
      "font": "label"
     },
     {
-     "id": "j2of3o8p2si",
+     "id": "dc1h7jn25vm",
      "type": "headline",
      "x": 10,
      "y": 40,
@@ -252,7 +251,7 @@
      "color": "ink"
     },
     {
-     "id": "5wcox8ik2si",
+     "id": "kocmtjbw5vm",
      "type": "deck",
      "x": 10,
      "y": 74,
@@ -268,7 +267,7 @@
      "color": "ink"
     },
     {
-     "id": "k5ie2pfz2si",
+     "id": "xafw9gfl5vm",
      "type": "dateline",
      "x": 221.3,
      "y": 74,
@@ -283,7 +282,7 @@
      "align": "right"
     },
     {
-     "id": "t7ty9o2e2si",
+     "id": "6xr6w72y5vm",
      "type": "byline",
      "x": 10,
      "y": 90,
@@ -297,14 +296,14 @@
      "font": "label"
     },
     {
-     "id": "dmzlwrxn2si",
+     "id": "1ny6galn5vm",
      "type": "image",
      "x": 168.5,
      "y": 99,
      "w": 153.5,
      "h": 118,
      "locked": false,
-     "src": null,
+     "src": "issues/001-japan/images/p02-oura-inside.jpg",
      "fit": "cover",
      "posX": 50,
      "posY": 50,
@@ -314,12 +313,11 @@
      "treatment": "engraving",
      "captionSize": 8,
      "showCaption": true,
-     "naturalW": 0,
-     "naturalH": 0,
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: Wikimedia Commons, File:Inside of Oura Church - panoramio (2).jpg, by Masoud Akbari, CC BY-SA 3.0. The source host was rate-limiting downloads; see images/CREDITS.md for the link."
+     "naturalW": 2000,
+     "naturalH": 1500
     },
     {
-     "id": "g1mp2x082si",
+     "id": "pz2hcqi15vm",
      "type": "body",
      "x": 10,
      "y": 99,
@@ -341,7 +339,7 @@
      "color": "ink"
     },
     {
-     "id": "yjokrjyo2si",
+     "id": "1udnvf555vm",
      "type": "body",
      "x": 10,
      "y": 222,
@@ -363,7 +361,7 @@
      "color": "ink"
     },
     {
-     "id": "q3atlonz2si",
+     "id": "itij9kex5vm",
      "type": "pullquote",
      "x": 221.3,
      "y": 222,
@@ -379,7 +377,7 @@
      "align": "center"
     },
     {
-     "id": "l09pqmpb2si",
+     "id": "6teivwsv5vm",
      "type": "stat",
      "x": 221.3,
      "y": 285,
@@ -394,14 +392,14 @@
      "align": "left"
     },
     {
-     "id": "uwtqga4r2si",
+     "id": "ap90yk9y5vm",
      "type": "image",
      "x": 221.3,
      "y": 332,
      "w": 100.7,
      "h": 133,
      "locked": false,
-     "src": null,
+     "src": "issues/001-japan/images/p02-oura-1864.jpg",
      "fit": "cover",
      "posX": 50,
      "posY": 50,
@@ -411,17 +409,16 @@
      "treatment": "engraving",
      "captionSize": 8,
      "showCaption": true,
-     "naturalW": 0,
-     "naturalH": 0,
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: Wikimedia Commons, File:Oura Church 1864.jpg, photographer unknown, public domain. The source host was rate-limiting downloads; see images/CREDITS.md for the link."
+     "naturalW": 1278,
+     "naturalH": 1500
     }
    ]
   },
   {
-   "id": "seung8ua2si",
+   "id": "qp3t316l5vm",
    "blocks": [
     {
-     "id": "pnh4xfq62si",
+     "id": "c1od6tzh5vm",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -437,7 +434,7 @@
      "color": "ink"
     },
     {
-     "id": "bkjdjo1w2si",
+     "id": "kxlmkjhf5vm",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -453,7 +450,7 @@
      "font": "label"
     },
     {
-     "id": "eux3052i2si",
+     "id": "jktf4fmo5vm",
      "type": "dateline",
      "x": 10,
      "y": 41,
@@ -468,7 +465,7 @@
      "align": "left"
     },
     {
-     "id": "d08sugxc2si",
+     "id": "0lol5oew5vm",
      "type": "headline",
      "x": 10,
      "y": 50,
@@ -486,7 +483,7 @@
      "color": "ink"
     },
     {
-     "id": "hp9jo4s62si",
+     "id": "579gefkx5vm",
      "type": "body",
      "x": 10,
      "y": 70,
@@ -508,7 +505,7 @@
      "color": "ink"
     },
     {
-     "id": "4qn7m0uh2si",
+     "id": "tiu47ogh5vm",
      "type": "dateline",
      "x": 168.5,
      "y": 41,
@@ -523,7 +520,7 @@
      "align": "left"
     },
     {
-     "id": "tnmn0ih12si",
+     "id": "2l0ahsft5vm",
      "type": "headline",
      "x": 168.5,
      "y": 50,
@@ -541,7 +538,7 @@
      "color": "ink"
     },
     {
-     "id": "k300h35y2si",
+     "id": "ya0bex7j5vm",
      "type": "body",
      "x": 168.5,
      "y": 70,
@@ -563,7 +560,7 @@
      "color": "ink"
     },
     {
-     "id": "tvo1bdr52si",
+     "id": "5fndkzdc5vm",
      "type": "dateline",
      "x": 10,
      "y": 147,
@@ -578,7 +575,7 @@
      "align": "left"
     },
     {
-     "id": "d0wo8s4o2si",
+     "id": "8om10pfu5vm",
      "type": "headline",
      "x": 10,
      "y": 156,
@@ -596,7 +593,7 @@
      "color": "ink"
     },
     {
-     "id": "de09cwbe2si",
+     "id": "3xgo9tax5vm",
      "type": "body",
      "x": 10,
      "y": 176,
@@ -618,7 +615,7 @@
      "color": "ink"
     },
     {
-     "id": "4c19v8752si",
+     "id": "bh3apx345vm",
      "type": "dateline",
      "x": 168.5,
      "y": 147,
@@ -633,7 +630,7 @@
      "align": "left"
     },
     {
-     "id": "rnyfdsqk2si",
+     "id": "me86db095vm",
      "type": "headline",
      "x": 168.5,
      "y": 156,
@@ -651,7 +648,7 @@
      "color": "ink"
     },
     {
-     "id": "qg599sex2si",
+     "id": "uwe9d9en5vm",
      "type": "body",
      "x": 168.5,
      "y": 176,
@@ -673,7 +670,7 @@
      "color": "ink"
     },
     {
-     "id": "slzvb5wd2si",
+     "id": "s5v3kgcy5vm",
      "type": "dateline",
      "x": 10,
      "y": 253,
@@ -688,7 +685,7 @@
      "align": "left"
     },
     {
-     "id": "ndc2g1vr2si",
+     "id": "ov2wn3b15vm",
      "type": "headline",
      "x": 10,
      "y": 262,
@@ -706,7 +703,7 @@
      "color": "ink"
     },
     {
-     "id": "1dblwrs92si",
+     "id": "rztve9ds5vm",
      "type": "body",
      "x": 10,
      "y": 282,
@@ -728,7 +725,7 @@
      "color": "ink"
     },
     {
-     "id": "8kc0agk02si",
+     "id": "pc7gu4h15vm",
      "type": "dateline",
      "x": 168.5,
      "y": 253,
@@ -743,7 +740,7 @@
      "align": "left"
     },
     {
-     "id": "9vyw9fni2si",
+     "id": "13zhhzh35vm",
      "type": "headline",
      "x": 168.5,
      "y": 262,
@@ -761,7 +758,7 @@
      "color": "ink"
     },
     {
-     "id": "n9rppq9c2si",
+     "id": "51zyjgt05vm",
      "type": "body",
      "x": 168.5,
      "y": 282,
@@ -783,7 +780,7 @@
      "color": "ink"
     },
     {
-     "id": "134ky6wn2si",
+     "id": "bkayvjc55vm",
      "type": "dateline",
      "x": 10,
      "y": 359,
@@ -798,7 +795,7 @@
      "align": "left"
     },
     {
-     "id": "tozx9m5t2si",
+     "id": "r1hwlbdb5vm",
      "type": "headline",
      "x": 10,
      "y": 368,
@@ -816,7 +813,7 @@
      "color": "ink"
     },
     {
-     "id": "kquaezjv2si",
+     "id": "66ykteyg5vm",
      "type": "body",
      "x": 10,
      "y": 388,
@@ -838,7 +835,7 @@
      "color": "ink"
     },
     {
-     "id": "fkn8dztu2si",
+     "id": "fop2jqfm5vm",
      "type": "dateline",
      "x": 168.5,
      "y": 359,
@@ -853,7 +850,7 @@
      "align": "left"
     },
     {
-     "id": "ji20e12q2si",
+     "id": "ub6bv85v5vm",
      "type": "headline",
      "x": 168.5,
      "y": 368,
@@ -871,7 +868,7 @@
      "color": "ink"
     },
     {
-     "id": "qtsfhn9j2si",
+     "id": "9gumm9n65vm",
      "type": "body",
      "x": 168.5,
      "y": 388,
@@ -893,7 +890,7 @@
      "color": "ink"
     },
     {
-     "id": "bnwvilna2si",
+     "id": "2ev3whm35vm",
      "type": "rule",
      "x": 166,
      "y": 41,
@@ -908,10 +905,10 @@
    ]
   },
   {
-   "id": "dxxtqq3q2si",
+   "id": "qmyfk23g5vm",
    "blocks": [
     {
-     "id": "hui6ijwe2si",
+     "id": "ik3nofot5vm",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -927,7 +924,7 @@
      "color": "ink"
     },
     {
-     "id": "y51g03v82si",
+     "id": "nr34jai65vm",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -943,7 +940,7 @@
      "font": "label"
     },
     {
-     "id": "q3dv955c2si",
+     "id": "l9skjtoo5vm",
      "type": "kicker",
      "x": 10,
      "y": 41,
@@ -958,7 +955,7 @@
      "font": "label"
     },
     {
-     "id": "6xvxjfpn2si",
+     "id": "po0jjo1v5vm",
      "type": "headline",
      "x": 10,
      "y": 49,
@@ -976,7 +973,7 @@
      "color": "ink"
     },
     {
-     "id": "bqx2au6f2si",
+     "id": "7pc2ow005vm",
      "type": "dateline",
      "x": 10,
      "y": 79,
@@ -991,29 +988,28 @@
      "align": "left"
     },
     {
-     "id": "d5w6khq82si",
+     "id": "2bvvwqd65vm",
      "type": "image",
      "x": 221.3,
      "y": 41,
      "w": 100.7,
      "h": 100,
      "locked": false,
-     "src": null,
+     "src": "issues/001-japan/images/p04-pagoda.jpg",
      "fit": "cover",
      "posX": 50,
-     "posY": 50,
+     "posY": 25,
      "caption": "The five-storey pagoda of Hōryū-ji, rebuilt after the fire of 670. Its central pillar is a single cypress trunk, felled in 594.",
      "credit": "PHOTOGRAPH: DADEROT · WIKIMEDIA COMMONS · CC0",
      "border": 0,
      "treatment": "engraving",
      "captionSize": 8,
      "showCaption": true,
-     "naturalW": 0,
-     "naturalH": 0,
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: Wikimedia Commons, File:Five-storied Pagoda - Hōryū-ji - Ikaruga, Nara, Japan - DSC07559.jpg, by Daderot, CC0. The source host was rate-limiting downloads; see images/CREDITS.md for the link."
+     "naturalW": 1225,
+     "naturalH": 1838
     },
     {
-     "id": "htxxfwpq2si",
+     "id": "chlnybcg5vm",
      "type": "body",
      "x": 10,
      "y": 90,
@@ -1035,7 +1031,7 @@
      "color": "ink"
     },
     {
-     "id": "so4ocaoq2si",
+     "id": "p7mpt3jo5vm",
      "type": "body",
      "x": 221.3,
      "y": 144,
@@ -1057,7 +1053,7 @@
      "color": "ink"
     },
     {
-     "id": "ukwhoib82si",
+     "id": "5wewg10k5vm",
      "type": "rule",
      "x": 10,
      "y": 244,
@@ -1070,7 +1066,7 @@
      "color": "ink"
     },
     {
-     "id": "ak266dms2si",
+     "id": "yfs3099o5vm",
      "type": "image",
      "x": 10,
      "y": 250,
@@ -1091,7 +1087,7 @@
      "naturalH": 1217
     },
     {
-     "id": "4u0hk94v2si",
+     "id": "m6h0dqzs5vm",
      "type": "kicker",
      "x": 115.7,
      "y": 250,
@@ -1106,7 +1102,7 @@
      "font": "label"
     },
     {
-     "id": "pdzu4fpn2si",
+     "id": "qq623r1u5vm",
      "type": "headline",
      "x": 115.7,
      "y": 258,
@@ -1124,7 +1120,7 @@
      "color": "ink"
     },
     {
-     "id": "kxbizceg2si",
+     "id": "ywqq5jn15vm",
      "type": "dateline",
      "x": 115.7,
      "y": 288,
@@ -1139,7 +1135,7 @@
      "align": "left"
     },
     {
-     "id": "d3q039a22si",
+     "id": "ul9v98c45vm",
      "type": "body",
      "x": 115.7,
      "y": 299,
@@ -1161,7 +1157,7 @@
      "color": "ink"
     },
     {
-     "id": "xz00iqtb2si",
+     "id": "6zfc26k15vm",
      "type": "stat",
      "x": 10,
      "y": 366,
@@ -1176,7 +1172,7 @@
      "align": "left"
     },
     {
-     "id": "wvwwdxxs2si",
+     "id": "ru5505kw5vm",
      "type": "body",
      "x": 10,
      "y": 410,
@@ -1200,10 +1196,10 @@
    ]
   },
   {
-   "id": "3pmq69u82si",
+   "id": "anmdc8lq5vm",
    "blocks": [
     {
-     "id": "2pohma7m2si",
+     "id": "axp6kd0s5vm",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1219,7 +1215,7 @@
      "color": "ink"
     },
     {
-     "id": "rt14dxwf2si",
+     "id": "yeu3aly75vm",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -1235,14 +1231,14 @@
      "font": "label"
     },
     {
-     "id": "0t5z934h2si",
+     "id": "8h424klz5vm",
      "type": "image",
      "x": 10,
      "y": 40,
      "w": 312,
      "h": 265,
      "locked": false,
-     "src": null,
+     "src": "issues/001-japan/images/p05-otowa.jpg",
      "fit": "cover",
      "posX": 50,
      "posY": 50,
@@ -1252,12 +1248,11 @@
      "treatment": "engraving",
      "captionSize": 8,
      "showCaption": true,
-     "naturalW": 0,
-     "naturalH": 0,
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: Wikimedia Commons, File:Pre-dawn (Otowa-bashi bridge, Tsurui).jpg, by Julie Edgley, CC BY-SA 2.0. The source host was rate-limiting downloads; see images/CREDITS.md for the link."
+     "naturalW": 2000,
+     "naturalH": 1333
     },
     {
-     "id": "iufcw7j52si",
+     "id": "jmmc66vf5vm",
      "type": "headline",
      "x": 10,
      "y": 310,
@@ -1275,7 +1270,7 @@
      "color": "ink"
     },
     {
-     "id": "f361wu7b2si",
+     "id": "ib6npmv65vm",
      "type": "dateline",
      "x": 221.3,
      "y": 310,
@@ -1290,7 +1285,7 @@
      "align": "right"
     },
     {
-     "id": "zqr6a2cu2si",
+     "id": "ifjb6ub75vm",
      "type": "stat",
      "x": 221.3,
      "y": 322,
@@ -1305,7 +1300,7 @@
      "align": "left"
     },
     {
-     "id": "u1oseo702si",
+     "id": "7r3f91bo5vm",
      "type": "body",
      "x": 10,
      "y": 350,
@@ -1327,7 +1322,7 @@
      "color": "ink"
     },
     {
-     "id": "xmre3cw42si",
+     "id": "3zpx1rqr5vm",
      "type": "pullquote",
      "x": 221.3,
      "y": 362,
@@ -1345,10 +1340,10 @@
    ]
   },
   {
-   "id": "crwszaw22si",
+   "id": "ldqsi8nl5vm",
    "blocks": [
     {
-     "id": "zss0r6322si",
+     "id": "mrh0czz55vm",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1364,7 +1359,7 @@
      "color": "ink"
     },
     {
-     "id": "25xurjzv2si",
+     "id": "segg7ckq5vm",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -1380,7 +1375,7 @@
      "font": "label"
     },
     {
-     "id": "icvn1b9p2si",
+     "id": "pefgxtrn5vm",
      "type": "headline",
      "x": 10,
      "y": 40,
@@ -1398,7 +1393,7 @@
      "color": "ink"
     },
     {
-     "id": "dw8md3wn2si",
+     "id": "5yt5u4zg5vm",
      "type": "deck",
      "x": 10,
      "y": 74,
@@ -1414,7 +1409,7 @@
      "color": "ink"
     },
     {
-     "id": "xiueb4l92sj",
+     "id": "ukvy24sq5vm",
      "type": "dateline",
      "x": 221.3,
      "y": 74,
@@ -1429,7 +1424,7 @@
      "align": "right"
     },
     {
-     "id": "smzd9tbk2sj",
+     "id": "yof7wuzr5vm",
      "type": "byline",
      "x": 10,
      "y": 90,
@@ -1443,28 +1438,28 @@
      "font": "label"
     },
     {
-     "id": "4irnilnx2sj",
+     "id": "skcpq3qv5vm",
      "type": "image",
      "x": 168.5,
      "y": 99,
      "w": 153.5,
      "h": 118,
      "locked": false,
-     "src": "issues/001-japan/images/p06-schematic.jpg",
+     "src": "issues/001-japan/images/p06-nasa.jpg",
      "fit": "cover",
      "posX": 50,
      "posY": 50,
-     "caption": "Itokawa in two halves. In 2014 astronomers using ESO's New Technology Telescope in Chile found that the asteroid's two lobes have different densities, 1,750 and 2,850 kilograms per cubic metre: it is two bodies that drifted together.",
-     "credit": "ILLUSTRATION: ESO · CC BY 4.0",
+     "caption": "The re-entry over the Woomera Prohibited Area, South Australia, 13 June 2010, photographed from NASA's observation aircraft: the spacecraft breaks up in a train of fragments while the small, intact capsule carrying the samples flies on ahead of it.",
+     "credit": "PHOTOGRAPH: NASA / ED SCHILLING · PUBLIC DOMAIN",
      "border": 0,
-     "treatment": "none",
+     "treatment": "engraving",
      "captionSize": 8,
      "showCaption": true,
-     "naturalW": 2103,
-     "naturalH": 1314
+     "naturalW": 2000,
+     "naturalH": 1258
     },
     {
-     "id": "ssma8i9c2sj",
+     "id": "dapvcjbm5vm",
      "type": "body",
      "x": 10,
      "y": 99,
@@ -1486,7 +1481,7 @@
      "color": "ink"
     },
     {
-     "id": "pfaqgre22sj",
+     "id": "axu23fg45vm",
      "type": "body",
      "x": 10,
      "y": 222,
@@ -1508,7 +1503,7 @@
      "color": "ink"
     },
     {
-     "id": "t6ecfs5r2sj",
+     "id": "u5oa76xr5vm",
      "type": "pullquote",
      "x": 221.3,
      "y": 222,
@@ -1524,7 +1519,7 @@
      "align": "center"
     },
     {
-     "id": "v2m7ycef2sj",
+     "id": "gf9bka3l5vm",
      "type": "stat",
      "x": 221.3,
      "y": 285,
@@ -1539,7 +1534,7 @@
      "align": "left"
     },
     {
-     "id": "dwcqmpq12sj",
+     "id": "fez02ner5vm",
      "type": "image",
      "x": 221.3,
      "y": 332,
@@ -1560,7 +1555,7 @@
      "naturalH": 1276
     },
     {
-     "id": "95ap27dp2sl",
+     "id": "3p4xtp0m5vo",
      "type": "box",
      "x": 10,
      "y": 406,
@@ -1576,7 +1571,7 @@
      "frame": "none"
     },
     {
-     "id": "hvof25872sl",
+     "id": "993upjec5vo",
      "type": "kicker",
      "x": 14,
      "y": 409,
@@ -1591,7 +1586,7 @@
      "font": "label"
     },
     {
-     "id": "nf6x8zp42sl",
+     "id": "3lyx23q55vo",
      "type": "body",
      "x": 14,
      "y": 418,
@@ -1615,10 +1610,10 @@
    ]
   },
   {
-   "id": "u54catsd2sj",
+   "id": "ff8abi8w5vm",
    "blocks": [
     {
-     "id": "ovclmedm2sj",
+     "id": "ppg4aq4r5vm",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1634,7 +1629,7 @@
      "color": "ink"
     },
     {
-     "id": "mq0mzadb2sj",
+     "id": "5ktunsux5vm",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -1650,7 +1645,7 @@
      "font": "label"
     },
     {
-     "id": "dt9tpzxn2sj",
+     "id": "nwgop8975vm",
      "type": "kicker",
      "x": 10,
      "y": 41,
@@ -1665,7 +1660,7 @@
      "font": "label"
     },
     {
-     "id": "7ltrley42sj",
+     "id": "0a7ks0z25vm",
      "type": "headline",
      "x": 10,
      "y": 49,
@@ -1683,7 +1678,7 @@
      "color": "ink"
     },
     {
-     "id": "3v3f6ld92sj",
+     "id": "nqmd1ou75vm",
      "type": "dateline",
      "x": 10,
      "y": 79,
@@ -1698,7 +1693,7 @@
      "align": "left"
     },
     {
-     "id": "bg3huh4j2sj",
+     "id": "2h0o54c85vm",
      "type": "image",
      "x": 221.3,
      "y": 41,
@@ -1719,7 +1714,7 @@
      "naturalH": 1095
     },
     {
-     "id": "j8s9fyxq2sj",
+     "id": "9vfgxxgl5vm",
      "type": "body",
      "x": 10,
      "y": 90,
@@ -1741,7 +1736,7 @@
      "color": "ink"
     },
     {
-     "id": "uoxamfhl2sj",
+     "id": "33c9qpbo5vm",
      "type": "body",
      "x": 221.3,
      "y": 144,
@@ -1763,7 +1758,7 @@
      "color": "ink"
     },
     {
-     "id": "c89bqn8l2sj",
+     "id": "t329wnha5vm",
      "type": "rule",
      "x": 10,
      "y": 244,
@@ -1776,14 +1771,14 @@
      "color": "ink"
     },
     {
-     "id": "4eilsmij2sj",
+     "id": "ncx4eu2p5vm",
      "type": "image",
      "x": 10,
      "y": 250,
      "w": 100.7,
      "h": 110,
      "locked": false,
-     "src": null,
+     "src": "issues/001-japan/images/p07-superk.jpg",
      "fit": "cover",
      "posX": 50,
      "posY": 50,
@@ -1793,12 +1788,11 @@
      "treatment": "engraving",
      "captionSize": 8,
      "showCaption": true,
-     "naturalW": 0,
-     "naturalH": 0,
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: Wikimedia Commons, File:Super Kamiokande, 1 to 135th.jpg, by Motokoka, CC BY-SA 4.0. The source host was rate-limiting downloads; see images/CREDITS.md for the link."
+     "naturalW": 1225,
+     "naturalH": 1838
     },
     {
-     "id": "rs9p61nm2sj",
+     "id": "mv1am5yv5vm",
      "type": "kicker",
      "x": 115.7,
      "y": 250,
@@ -1813,7 +1807,7 @@
      "font": "label"
     },
     {
-     "id": "7ei3fcvz2sj",
+     "id": "wqnqri7y5vm",
      "type": "headline",
      "x": 115.7,
      "y": 258,
@@ -1831,7 +1825,7 @@
      "color": "ink"
     },
     {
-     "id": "qnasp8pj2sj",
+     "id": "ldy7oy4d5vm",
      "type": "dateline",
      "x": 115.7,
      "y": 288,
@@ -1846,7 +1840,7 @@
      "align": "left"
     },
     {
-     "id": "w9sv6b8x2sj",
+     "id": "0jfkfilk5vm",
      "type": "body",
      "x": 115.7,
      "y": 299,
@@ -1868,7 +1862,7 @@
      "color": "ink"
     },
     {
-     "id": "laxom4nc2sj",
+     "id": "7w3cwigm5vm",
      "type": "stat",
      "x": 10,
      "y": 366,
@@ -1883,7 +1877,7 @@
      "align": "left"
     },
     {
-     "id": "ja7gpd862sj",
+     "id": "kozxy5lx5vm",
      "type": "body",
      "x": 10,
      "y": 410,
@@ -1907,10 +1901,10 @@
    ]
   },
   {
-   "id": "0c6y8z7c2sj",
+   "id": "0pt02ypt5vm",
    "blocks": [
     {
-     "id": "nqcfr2pn2sj",
+     "id": "mvajvouv5vm",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1926,7 +1920,7 @@
      "color": "ink"
     },
     {
-     "id": "rzovdruc2sj",
+     "id": "arcxcoba5vm",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -1942,7 +1936,7 @@
      "font": "label"
     },
     {
-     "id": "higtwrcw2sj",
+     "id": "ev4dh96w5vm",
      "type": "image",
      "x": 10,
      "y": 41,
@@ -1964,7 +1958,7 @@
      "placeholder": "MAP TO COMMISSION, LEFT HALF: a two-page illustrated map of Japan in engraving style. This half holds Okinawa and the Ryūkyū chain (as an inset if the scale needs it), Kyushu, Shikoku and western Honshu to about Nagoya, with named mountains and volcanoes, the Shinkansen lines, prefectural boundaries and the numbered story sites listed below. The halves must meet exactly at the fold."
     },
     {
-     "id": "ovm0q5eo2sj",
+     "id": "b2qk6pq65vm",
      "type": "kicker",
      "x": 10,
      "y": 366,
@@ -1979,7 +1973,7 @@
      "font": "label"
     },
     {
-     "id": "w5mxfh4d2sj",
+     "id": "a4gz0z2j5vm",
      "type": "body",
      "x": 10,
      "y": 376,
@@ -2001,7 +1995,7 @@
      "color": "ink"
     },
     {
-     "id": "9x5ij7sk2sj",
+     "id": "rtlwozhk5vm",
      "type": "stat",
      "x": 221.3,
      "y": 366,
@@ -2016,7 +2010,7 @@
      "align": "left"
     },
     {
-     "id": "yywegu1z2sj",
+     "id": "pklr5mc35vm",
      "type": "body",
      "x": 221.3,
      "y": 414,
@@ -2040,10 +2034,10 @@
    ]
   },
   {
-   "id": "2pvws5992sj",
+   "id": "1bbvi7ia5vm",
    "blocks": [
     {
-     "id": "m4ffgnfr2sj",
+     "id": "v3niuhxv5vm",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2059,7 +2053,7 @@
      "color": "ink"
     },
     {
-     "id": "12w1aedg2sj",
+     "id": "fu8rxdqo5vm",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -2075,7 +2069,7 @@
      "font": "label"
     },
     {
-     "id": "wzhzrbai2sj",
+     "id": "jgwm3zy15vm",
      "type": "image",
      "x": 10,
      "y": 41,
@@ -2097,7 +2091,7 @@
      "placeholder": "MAP TO COMMISSION, RIGHT HALF: Honshu from Nagoya through Tokyo and the Kantō plain to Tōhoku and Aomori, and Hokkaido, with the Sanriku coast and Aneyoshi (1) marked prominently; same style and scale as the left half, meeting it exactly at the fold."
     },
     {
-     "id": "lgf53yuw2sj",
+     "id": "0eyc66ge5vm",
      "type": "kicker",
      "x": 10,
      "y": 366,
@@ -2112,7 +2106,7 @@
      "font": "label"
     },
     {
-     "id": "u5t1cg1r2sj",
+     "id": "l3c8q5jf5vm",
      "type": "body",
      "x": 10,
      "y": 376,
@@ -2134,7 +2128,7 @@
      "color": "ink"
     },
     {
-     "id": "ghw8rb8m2sj",
+     "id": "4sseks2s5vm",
      "type": "kicker",
      "x": 115.7,
      "y": 366,
@@ -2149,7 +2143,7 @@
      "font": "label"
     },
     {
-     "id": "lc58nbow2sj",
+     "id": "djulf5fw5vm",
      "type": "body",
      "x": 115.7,
      "y": 376,
@@ -2173,10 +2167,10 @@
    ]
   },
   {
-   "id": "cksqnarq2sj",
+   "id": "7fas840x5vm",
    "blocks": [
     {
-     "id": "d3ulsciq2sj",
+     "id": "egbebw7w5vm",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2192,7 +2186,7 @@
      "color": "ink"
     },
     {
-     "id": "wfqb8tdx2sj",
+     "id": "q7mbd21f5vm",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -2208,14 +2202,14 @@
      "font": "label"
     },
     {
-     "id": "vbvo21ne2sj",
+     "id": "o5f5av9t5vm",
      "type": "image",
      "x": 10,
      "y": 41,
      "w": 100.7,
      "h": 128,
      "locked": false,
-     "src": null,
+     "src": "issues/001-japan/images/p10-ino.jpg",
      "fit": "cover",
      "posX": 50,
      "posY": 50,
@@ -2225,12 +2219,11 @@
      "treatment": "none",
      "captionSize": 8,
      "showCaption": true,
-     "naturalW": 0,
-     "naturalH": 0,
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: Wikimedia Commons, File:Ino Tadataka (cropped).jpg, Aoki Katsujirō 1821, public domain. The source host was rate-limiting downloads; see images/CREDITS.md for the link."
+     "naturalW": 1056,
+     "naturalH": 1248
     },
     {
-     "id": "0sjhcxel2sj",
+     "id": "stuv6f7a5vm",
      "type": "kicker",
      "x": 115.7,
      "y": 41,
@@ -2245,7 +2238,7 @@
      "font": "label"
     },
     {
-     "id": "61cwfnc72sj",
+     "id": "heg5vwp85vm",
      "type": "headline",
      "x": 115.7,
      "y": 49,
@@ -2263,7 +2256,7 @@
      "color": "ink"
     },
     {
-     "id": "b9r0bzql2sj",
+     "id": "8ruxqd6i5vm",
      "type": "deck",
      "x": 115.7,
      "y": 99,
@@ -2279,7 +2272,7 @@
      "color": "ink"
     },
     {
-     "id": "ow02ovzh2sj",
+     "id": "tg5zfk5m5vm",
      "type": "dateline",
      "x": 115.7,
      "y": 123,
@@ -2294,7 +2287,7 @@
      "align": "left"
     },
     {
-     "id": "kab4bll72sj",
+     "id": "qdmn5bep5vm",
      "type": "byline",
      "x": 221.3,
      "y": 123,
@@ -2308,7 +2301,7 @@
      "font": "label"
     },
     {
-     "id": "q24t5cg82sj",
+     "id": "mem7q0tv5vm",
      "type": "pullquote",
      "x": 115.7,
      "y": 135,
@@ -2324,7 +2317,7 @@
      "align": "center"
     },
     {
-     "id": "64k5oklr2sj",
+     "id": "5dvhvel45vm",
      "type": "body",
      "x": 10,
      "y": 176,
@@ -2346,7 +2339,7 @@
      "color": "ink"
     },
     {
-     "id": "15bp82lp2sl",
+     "id": "pe9ss5ft5vo",
      "type": "image",
      "x": 10,
      "y": 374,
@@ -2369,10 +2362,10 @@
    ]
   },
   {
-   "id": "7z4wjzfd2sj",
+   "id": "twxo6b095vm",
    "blocks": [
     {
-     "id": "xspurbiw2sj",
+     "id": "2cu74up65vm",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2388,7 +2381,7 @@
      "color": "ink"
     },
     {
-     "id": "w64qne412sj",
+     "id": "62ah91hc5vm",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -2404,7 +2397,7 @@
      "font": "label"
     },
     {
-     "id": "6uxczatt2sj",
+     "id": "pxh2la175vm",
      "type": "image",
      "x": 10,
      "y": 40,
@@ -2425,7 +2418,7 @@
      "naturalH": 2594
     },
     {
-     "id": "o1dj609n2sj",
+     "id": "e9edwsc15vm",
      "type": "headline",
      "x": 10,
      "y": 255,
@@ -2443,7 +2436,7 @@
      "color": "ink"
     },
     {
-     "id": "6r4opgkz2sj",
+     "id": "7l0pg2pg5vm",
      "type": "dateline",
      "x": 221.3,
      "y": 255,
@@ -2458,7 +2451,7 @@
      "align": "right"
     },
     {
-     "id": "woxuo3i52sj",
+     "id": "4eb6oq785vm",
      "type": "stat",
      "x": 221.3,
      "y": 267,
@@ -2473,7 +2466,7 @@
      "align": "left"
     },
     {
-     "id": "2ioivc612sj",
+     "id": "sz9ufee15vm",
      "type": "body",
      "x": 10,
      "y": 295,
@@ -2495,7 +2488,7 @@
      "color": "ink"
     },
     {
-     "id": "o0w6w7wk2sj",
+     "id": "56sq0dza5vm",
      "type": "pullquote",
      "x": 221.3,
      "y": 307,
@@ -2513,10 +2506,10 @@
    ]
   },
   {
-   "id": "6xe4bcz12sj",
+   "id": "kdd4tejx5vm",
    "blocks": [
     {
-     "id": "ct1bv56y2sj",
+     "id": "8jwsl3wt5vm",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2532,7 +2525,7 @@
      "color": "ink"
     },
     {
-     "id": "32gaipa42sj",
+     "id": "haq0l3ss5vm",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -2548,7 +2541,7 @@
      "font": "label"
     },
     {
-     "id": "yzmq07n92sj",
+     "id": "ngm4fczz5vm",
      "type": "headline",
      "x": 10,
      "y": 40,
@@ -2566,7 +2559,7 @@
      "color": "ink"
     },
     {
-     "id": "h4zxbqtf2sj",
+     "id": "4fpc047j5vm",
      "type": "deck",
      "x": 10,
      "y": 74,
@@ -2582,7 +2575,7 @@
      "color": "ink"
     },
     {
-     "id": "l8ed96py2sj",
+     "id": "2m96iyaj5vm",
      "type": "dateline",
      "x": 221.3,
      "y": 74,
@@ -2597,7 +2590,7 @@
      "align": "right"
     },
     {
-     "id": "uf7o1jqn2sj",
+     "id": "zyorhv6i5vm",
      "type": "byline",
      "x": 10,
      "y": 90,
@@ -2611,29 +2604,28 @@
      "font": "label"
     },
     {
-     "id": "tn6uihn02sj",
+     "id": "5zmdxi3s5vm",
      "type": "image",
      "x": 168.5,
      "y": 99,
      "w": 153.5,
      "h": 118,
      "locked": false,
-     "src": null,
+     "src": "issues/001-japan/images/p12-lostfound.jpg",
      "fit": "cover",
      "posX": 50,
      "posY": 50,
-     "caption": "Shelves at the Metropolitan Police Department's Lost and Found Center, Iidabashi, Tokyo, in November 2022. About 300,000 umbrellas arrived in 2023; about 3,700 were reclaimed.",
+     "caption": "The Metropolitan Police Department's Lost and Found Center at Iidabashi, Tokyo, in November 2022: the building where everything handed in across the city ends up. About 300,000 umbrellas arrived in 2023; about 3,700 were reclaimed.",
      "credit": "PHOTOGRAPH: NESNAD · WIKIMEDIA COMMONS · CC BY 4.0",
      "border": 0,
      "treatment": "engraving",
      "captionSize": 8,
      "showCaption": true,
-     "naturalW": 0,
-     "naturalH": 0,
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: Wikimedia Commons, File:Metropolitan Police Department Lost and Found Center - 2022 Nov 28 various.jpeg, by Nesnad, CC BY 4.0. The source host was rate-limiting downloads; see images/CREDITS.md for the link."
+     "naturalW": 2000,
+     "naturalH": 1500
     },
     {
-     "id": "n4oh1t6b2sj",
+     "id": "83eycraw5vm",
      "type": "body",
      "x": 10,
      "y": 99,
@@ -2655,7 +2647,7 @@
      "color": "ink"
     },
     {
-     "id": "xomuqo042sj",
+     "id": "t45gql1x5vm",
      "type": "body",
      "x": 10,
      "y": 222,
@@ -2677,7 +2669,7 @@
      "color": "ink"
     },
     {
-     "id": "ovs3thpx2sj",
+     "id": "5log9tf55vm",
      "type": "pullquote",
      "x": 221.3,
      "y": 222,
@@ -2693,7 +2685,7 @@
      "align": "center"
     },
     {
-     "id": "nd04ivjf2sj",
+     "id": "h0kz33kz5vm",
      "type": "stat",
      "x": 221.3,
      "y": 285,
@@ -2708,14 +2700,14 @@
      "align": "left"
     },
     {
-     "id": "d23tj7js2sj",
+     "id": "ynikx8ym5vm",
      "type": "image",
      "x": 221.3,
      "y": 332,
      "w": 100.7,
      "h": 133,
      "locked": false,
-     "src": null,
+     "src": "issues/001-japan/images/p12-koban.jpg",
      "fit": "cover",
      "posX": 50,
      "posY": 50,
@@ -2725,12 +2717,11 @@
      "treatment": "engraving",
      "captionSize": 8,
      "showCaption": true,
-     "naturalW": 0,
-     "naturalH": 0,
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: Wikimedia Commons, File:Kabukicho Koban 2024-07-04.jpg, by Asanagi, CC0. The source host was rate-limiting downloads; see images/CREDITS.md for the link."
+     "naturalW": 1496,
+     "naturalH": 1496
     },
     {
-     "id": "sbl0y8rh2sl",
+     "id": "7yfn5lef5vo",
      "type": "image",
      "x": 10,
      "y": 416,
@@ -2754,10 +2745,10 @@
    ]
   },
   {
-   "id": "oxici1ud2sj",
+   "id": "7bebpopr5vm",
    "blocks": [
     {
-     "id": "mkwv9nfe2sj",
+     "id": "5a22ke085vm",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2773,7 +2764,7 @@
      "color": "ink"
     },
     {
-     "id": "07953alj2sj",
+     "id": "glk9zr3u5vm",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -2789,7 +2780,7 @@
      "font": "label"
     },
     {
-     "id": "atul6i4z2sj",
+     "id": "hdqfysyb5vm",
      "type": "headline",
      "x": 10,
      "y": 40,
@@ -2807,7 +2798,7 @@
      "color": "ink"
     },
     {
-     "id": "qiutc09x2sj",
+     "id": "cg7cqk605vm",
      "type": "deck",
      "x": 10,
      "y": 74,
@@ -2823,7 +2814,7 @@
      "color": "ink"
     },
     {
-     "id": "sxxk4jr62sj",
+     "id": "jwr7mrqs5vm",
      "type": "dateline",
      "x": 221.3,
      "y": 74,
@@ -2838,7 +2829,7 @@
      "align": "right"
     },
     {
-     "id": "17znvsdo2sj",
+     "id": "bhi041655vm",
      "type": "byline",
      "x": 10,
      "y": 90,
@@ -2852,7 +2843,7 @@
      "font": "label"
     },
     {
-     "id": "rxmzkgwu2sj",
+     "id": "4avce6ij5vm",
      "type": "image",
      "x": 168.5,
      "y": 99,
@@ -2873,7 +2864,7 @@
      "naturalH": 1314
     },
     {
-     "id": "nik5b39r2sj",
+     "id": "d9pdcgev5vm",
      "type": "body",
      "x": 10,
      "y": 99,
@@ -2895,7 +2886,7 @@
      "color": "ink"
     },
     {
-     "id": "vcvc1s9q2sj",
+     "id": "xbup8h1h5vm",
      "type": "body",
      "x": 10,
      "y": 222,
@@ -2917,7 +2908,7 @@
      "color": "ink"
     },
     {
-     "id": "dcuj97ic2sj",
+     "id": "x2l6xbm95vm",
      "type": "pullquote",
      "x": 221.3,
      "y": 222,
@@ -2933,7 +2924,7 @@
      "align": "center"
     },
     {
-     "id": "8ks0kezv2sj",
+     "id": "wml7ettx5vm",
      "type": "stat",
      "x": 221.3,
      "y": 285,
@@ -2948,29 +2939,28 @@
      "align": "left"
     },
     {
-     "id": "xykmcfk02sj",
+     "id": "2kheyl0m5vm",
      "type": "image",
      "x": 221.3,
      "y": 332,
      "w": 100.7,
      "h": 133,
      "locked": false,
-     "src": null,
+     "src": "issues/001-japan/images/p13-kamo.jpg",
      "fit": "cover",
      "posX": 50,
-     "posY": 50,
+     "posY": 100,
      "caption": "Cherry trees along the Kamo river, Kyoto, in spring 2011. The Japan Meteorological Agency's own Kyoto record, kept since 1953, also had 26 March 2021 as its earliest full bloom.",
      "credit": "PHOTOGRAPH: TAKESHI KUBOKI · WIKIMEDIA COMMONS · CC BY 2.0",
      "border": 0,
      "treatment": "engraving",
      "captionSize": 8,
      "showCaption": true,
-     "naturalW": 0,
-     "naturalH": 0,
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: Wikimedia Commons, File:Cherry blossom 2011 (5640990349).jpg, by Takeshi Kuboki, CC BY 2.0. The source host was rate-limiting downloads; see images/CREDITS.md for the link."
+     "naturalW": 1325,
+     "naturalH": 2000
     },
     {
-     "id": "q3rhqq342sl",
+     "id": "kmerxjyk5vo",
      "type": "image",
      "x": 10,
      "y": 401,
@@ -2994,10 +2984,10 @@
    ]
   },
   {
-   "id": "qx1nl44m2sj",
+   "id": "rdb0cn245vm",
    "blocks": [
     {
-     "id": "xs3pmzi92sj",
+     "id": "b2am2gld5vm",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3013,7 +3003,7 @@
      "color": "ink"
     },
     {
-     "id": "o1wpmr6w2sj",
+     "id": "5x2nb8vf5vm",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -3029,7 +3019,7 @@
      "font": "label"
     },
     {
-     "id": "3vglfixg2sj",
+     "id": "7383tbir5vm",
      "type": "dateline",
      "x": 10,
      "y": 41,
@@ -3044,7 +3034,7 @@
      "align": "left"
     },
     {
-     "id": "w8so4act2sj",
+     "id": "dhnhvxhu5vm",
      "type": "headline",
      "x": 10,
      "y": 50,
@@ -3062,7 +3052,7 @@
      "color": "ink"
     },
     {
-     "id": "nytm9syj2sj",
+     "id": "gdttv4b15vm",
      "type": "body",
      "x": 10,
      "y": 70,
@@ -3084,7 +3074,7 @@
      "color": "ink"
     },
     {
-     "id": "0qf46rc42sj",
+     "id": "2lewhntv5vm",
      "type": "dateline",
      "x": 168.5,
      "y": 41,
@@ -3099,7 +3089,7 @@
      "align": "left"
     },
     {
-     "id": "34m8tz7l2sj",
+     "id": "4irnud5l5vm",
      "type": "headline",
      "x": 168.5,
      "y": 50,
@@ -3117,7 +3107,7 @@
      "color": "ink"
     },
     {
-     "id": "yyslut3f2sj",
+     "id": "bv7wjw9q5vm",
      "type": "body",
      "x": 168.5,
      "y": 70,
@@ -3139,7 +3129,7 @@
      "color": "ink"
     },
     {
-     "id": "qtvpogpx2sj",
+     "id": "2jhmrwxj5vn",
      "type": "dateline",
      "x": 10,
      "y": 147,
@@ -3154,7 +3144,7 @@
      "align": "left"
     },
     {
-     "id": "lj2y32wq2sj",
+     "id": "cvecge1d5vn",
      "type": "headline",
      "x": 10,
      "y": 156,
@@ -3172,7 +3162,7 @@
      "color": "ink"
     },
     {
-     "id": "stukt60w2sj",
+     "id": "kqvika0h5vn",
      "type": "body",
      "x": 10,
      "y": 176,
@@ -3194,7 +3184,7 @@
      "color": "ink"
     },
     {
-     "id": "bjkhamjp2sj",
+     "id": "otu3jq2k5vn",
      "type": "dateline",
      "x": 168.5,
      "y": 147,
@@ -3209,7 +3199,7 @@
      "align": "left"
     },
     {
-     "id": "atxskodk2sj",
+     "id": "bdsdcug85vn",
      "type": "headline",
      "x": 168.5,
      "y": 156,
@@ -3227,7 +3217,7 @@
      "color": "ink"
     },
     {
-     "id": "qogbvmr72sj",
+     "id": "lundoik35vn",
      "type": "body",
      "x": 168.5,
      "y": 176,
@@ -3249,7 +3239,7 @@
      "color": "ink"
     },
     {
-     "id": "z3klprtr2sj",
+     "id": "16yqpkau5vn",
      "type": "dateline",
      "x": 10,
      "y": 253,
@@ -3264,7 +3254,7 @@
      "align": "left"
     },
     {
-     "id": "gavzszfs2sj",
+     "id": "8h5bqwvw5vn",
      "type": "headline",
      "x": 10,
      "y": 262,
@@ -3282,7 +3272,7 @@
      "color": "ink"
     },
     {
-     "id": "xdgxjtte2sj",
+     "id": "lqen3ccf5vn",
      "type": "body",
      "x": 10,
      "y": 282,
@@ -3304,7 +3294,7 @@
      "color": "ink"
     },
     {
-     "id": "51t62gi62sj",
+     "id": "w2inutb05vn",
      "type": "dateline",
      "x": 168.5,
      "y": 253,
@@ -3319,7 +3309,7 @@
      "align": "left"
     },
     {
-     "id": "he0fqeu92sk",
+     "id": "wiq1ocek5vn",
      "type": "headline",
      "x": 168.5,
      "y": 262,
@@ -3337,7 +3327,7 @@
      "color": "ink"
     },
     {
-     "id": "r9c4jghf2sk",
+     "id": "ga3rvwgo5vn",
      "type": "body",
      "x": 168.5,
      "y": 282,
@@ -3359,7 +3349,7 @@
      "color": "ink"
     },
     {
-     "id": "vwdqyxhg2sk",
+     "id": "jf0u6td05vn",
      "type": "dateline",
      "x": 10,
      "y": 359,
@@ -3374,7 +3364,7 @@
      "align": "left"
     },
     {
-     "id": "kqp9fzpa2sk",
+     "id": "9q7yd4ff5vn",
      "type": "headline",
      "x": 10,
      "y": 368,
@@ -3392,7 +3382,7 @@
      "color": "ink"
     },
     {
-     "id": "wyxt31iu2sk",
+     "id": "nouqjbpa5vn",
      "type": "body",
      "x": 10,
      "y": 388,
@@ -3414,7 +3404,7 @@
      "color": "ink"
     },
     {
-     "id": "meuljrow2sk",
+     "id": "kvdwv6er5vn",
      "type": "dateline",
      "x": 168.5,
      "y": 359,
@@ -3429,7 +3419,7 @@
      "align": "left"
     },
     {
-     "id": "6ygx63m22sk",
+     "id": "emuh4r7p5vn",
      "type": "headline",
      "x": 168.5,
      "y": 368,
@@ -3447,7 +3437,7 @@
      "color": "ink"
     },
     {
-     "id": "etw8908o2sk",
+     "id": "1rpse77m5vn",
      "type": "body",
      "x": 168.5,
      "y": 388,
@@ -3469,7 +3459,7 @@
      "color": "ink"
     },
     {
-     "id": "ys7kix462sk",
+     "id": "9k1vkngn5vn",
      "type": "rule",
      "x": 166,
      "y": 41,
@@ -3484,10 +3474,10 @@
    ]
   },
   {
-   "id": "i3vhfabp2sk",
+   "id": "g21ul1yp5vn",
    "blocks": [
     {
-     "id": "v5vaswmz2sk",
+     "id": "08unq82s5vn",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3503,7 +3493,7 @@
      "color": "ink"
     },
     {
-     "id": "jx2n9uak2sk",
+     "id": "enmdsb0o5vn",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -3519,7 +3509,7 @@
      "font": "label"
     },
     {
-     "id": "dbnpy8332sk",
+     "id": "g9gfcttl5vn",
      "type": "wordsearch",
      "x": 10,
      "y": 41,
@@ -3536,7 +3526,7 @@
      "color": "accent"
     },
     {
-     "id": "83htrfoh2sk",
+     "id": "rcpqdqgs5vn",
      "type": "box",
      "x": 168.5,
      "y": 41,
@@ -3552,7 +3542,7 @@
      "frame": "none"
     },
     {
-     "id": "pkxhhm1j2sk",
+     "id": "g4np4l5d5vn",
      "type": "kicker",
      "x": 173.5,
      "y": 47,
@@ -3567,7 +3557,7 @@
      "font": "label"
     },
     {
-     "id": "lxnqsx2n2sk",
+     "id": "o6r9ansq5vn",
      "type": "body",
      "x": 173.5,
      "y": 59,
@@ -3589,7 +3579,7 @@
      "color": "ink"
     },
     {
-     "id": "f4n5tzb12sk",
+     "id": "s9k1dlbq5vn",
      "type": "sectionhead",
      "x": 10,
      "y": 248,
@@ -3605,7 +3595,7 @@
      "font": "label"
     },
     {
-     "id": "9f8hmb9a2sk",
+     "id": "06vgu1un5vn",
      "type": "image",
      "x": 10,
      "y": 266,
@@ -3626,7 +3616,7 @@
      "naturalH": 1896
     },
     {
-     "id": "9u498s4g2sk",
+     "id": "b22nuwvv5vn",
      "type": "body",
      "x": 115.7,
      "y": 266,
@@ -3648,7 +3638,7 @@
      "color": "ink"
     },
     {
-     "id": "rkvs1vfa2sk",
+     "id": "8dhrrsu25vn",
      "type": "stat",
      "x": 10,
      "y": 420,
@@ -3663,7 +3653,7 @@
      "align": "left"
     },
     {
-     "id": "fddtqcdk2sk",
+     "id": "z6nenzld5vn",
      "type": "body",
      "x": 115.7,
      "y": 372,
@@ -3687,10 +3677,10 @@
    ]
   },
   {
-   "id": "ao30un1l2sk",
+   "id": "d2vrtkmb5vn",
    "blocks": [
     {
-     "id": "sg55nqle2sk",
+     "id": "s4s2zl9b5vn",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3706,7 +3696,7 @@
      "color": "ink"
     },
     {
-     "id": "d7yo76x52sk",
+     "id": "re7mo0sx5vn",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -3722,7 +3712,7 @@
      "font": "label"
     },
     {
-     "id": "czdhr33s2sk",
+     "id": "kfqrzg7m5vn",
      "type": "headline",
      "x": 10,
      "y": 42,
@@ -3740,7 +3730,7 @@
      "color": "ink"
     },
     {
-     "id": "dmkehgnu2sk",
+     "id": "c3wkpejb5vn",
      "type": "deck",
      "x": 10,
      "y": 88,
@@ -3756,7 +3746,7 @@
      "color": "ink"
     },
     {
-     "id": "ubjffy1a2sk",
+     "id": "wx0wng8v5vn",
      "type": "image",
      "x": 10,
      "y": 108,
@@ -3777,7 +3767,7 @@
      "naturalH": 2435
     },
     {
-     "id": "eifr7zkc2sk",
+     "id": "qftvsnmw5vn",
      "type": "box",
      "x": 10,
      "y": 326,
@@ -3793,7 +3783,7 @@
      "frame": "none"
     },
     {
-     "id": "4ymtcb6i2sk",
+     "id": "56pccfeq5vn",
      "type": "kicker",
      "x": 15,
      "y": 332,
@@ -3808,7 +3798,7 @@
      "font": "label"
     },
     {
-     "id": "xfpg5fjc2sk",
+     "id": "u3qd3sz45vn",
      "type": "body",
      "x": 15,
      "y": 344,
@@ -3830,7 +3820,7 @@
      "color": "ink"
     },
     {
-     "id": "xhzgch6a2sk",
+     "id": "e5g0t1d45vn",
      "type": "kicker",
      "x": 168.5,
      "y": 326,
@@ -3845,7 +3835,7 @@
      "font": "label"
     },
     {
-     "id": "af8le2so2sk",
+     "id": "e41f4i7u5vn",
      "type": "body",
      "x": 168.5,
      "y": 338,

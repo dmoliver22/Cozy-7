@@ -20,6 +20,7 @@ const browser = await chromium.launch();
 const page = await browser.newPage({ viewport: { width: 1400, height: 900 } });
 const errors = [];
 page.on('pageerror', (e) => errors.push('uncaught: ' + e.message)); page.on('console', (m) => { if (m.type() === 'error') errors.push(m.text()); });
+page.on('response', (r) => { if (r.status() >= 400) errors.push(`HTTP ${r.status()} ${r.url()}`); });
 await page.goto(`http://127.0.0.1:${PORT}/index.html`);
 await page.waitForFunction(() => window.WP && WP.editor && WP.editor.state.issue);
 await page.evaluate(() => document.fonts.ready);

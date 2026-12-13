@@ -18,7 +18,9 @@
       {
        "caption": "The Aneyoshi tsunami stone on its hillside above the Omoe peninsula, Iwate. In 2011 the water stopped about 90 metres below it.",
        "credit": "PHOTOGRAPH: T. KISHIMOTO · WIKIMEDIA COMMONS · CC BY-SA 4.0",
-       "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: Wikimedia Commons, File:大津波記念碑.JPG, by T. KISHIMOTO, CC BY-SA 4.0. The source host was rate-limiting downloads; see images/CREDITS.md for the link."
+       "src": "issues/001-japan/images/p01-stone.jpg",
+       "naturalW": 2000,
+       "naturalH": 1333
       }
      ],
      "dateline": [
@@ -54,7 +56,9 @@
       {
        "caption": "The Aneyoshi tsunami stone on its hillside above the Omoe peninsula, Iwate. In 2011 the water stopped about 90 metres below it.",
        "credit": "PHOTOGRAPH: T. KISHIMOTO · WIKIMEDIA COMMONS · CC BY-SA 4.0",
-       "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: Wikimedia Commons, File:大津波記念碑.JPG, by T. KISHIMOTO, CC BY-SA 4.0. The source host was rate-limiting downloads; see images/CREDITS.md for the link."
+       "src": "issues/001-japan/images/p01-stone.jpg",
+       "naturalW": 2000,
+       "naturalH": 1333
       }
      ],
      "body": [
@@ -101,7 +105,9 @@
       {
        "caption": "The Aneyoshi tsunami stone on its hillside above the Omoe peninsula, Iwate. In 2011 the water stopped about 90 metres below it.",
        "credit": "PHOTOGRAPH: T. KISHIMOTO · WIKIMEDIA COMMONS · CC BY-SA 4.0",
-       "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: Wikimedia Commons, File:大津波記念碑.JPG, by T. KISHIMOTO, CC BY-SA 4.0. The source host was rate-limiting downloads; see images/CREDITS.md for the link."
+       "src": "issues/001-japan/images/p01-stone.jpg",
+       "naturalW": 2000,
+       "naturalH": 1333
       }
      ]
     }
@@ -127,12 +133,16 @@
     {
      "caption": "Inside Ōura Church, Nagasaki, built in 1864–65 by French missionaries for the port's foreign residents. It is now part of a World Heritage site.",
      "credit": "PHOTOGRAPH: MASOUD AKBARI · WIKIMEDIA COMMONS · CC BY-SA 3.0",
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: Wikimedia Commons, File:Inside of Oura Church - panoramio (2).jpg, by Masoud Akbari, CC BY-SA 3.0. The source host was rate-limiting downloads; see images/CREDITS.md for the link."
+     "src": "issues/001-japan/images/p02-oura-inside.jpg",
+     "naturalW": 2000,
+     "naturalH": 1500
     },
     {
      "caption": "Ōura Church in its first years, photographed by an unknown hand. The church was enlarged, and its front rebuilt in brick, in 1879.",
      "credit": "PHOTOGRAPHER UNKNOWN, 1860s · PUBLIC DOMAIN · VIA WIKIMEDIA COMMONS",
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: Wikimedia Commons, File:Oura Church 1864.jpg, photographer unknown, public domain. The source host was rate-limiting downloads; see images/CREDITS.md for the link."
+     "src": "issues/001-japan/images/p02-oura-1864.jpg",
+     "naturalW": 1278,
+     "naturalH": 1500
     }
    ],
    "body": [
@@ -226,9 +236,12 @@
    ],
    "image": [
     {
+     "posY": 25,
      "caption": "The five-storey pagoda of Hōryū-ji, rebuilt after the fire of 670. Its central pillar is a single cypress trunk, felled in 594.",
      "credit": "PHOTOGRAPH: DADEROT · WIKIMEDIA COMMONS · CC0",
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: Wikimedia Commons, File:Five-storied Pagoda - Hōryū-ji - Ikaruga, Nara, Japan - DSC07559.jpg, by Daderot, CC0. The source host was rate-limiting downloads; see images/CREDITS.md for the link."
+     "src": "issues/001-japan/images/p04-pagoda.jpg",
+     "naturalW": 1225,
+     "naturalH": 1838
     },
     {
      "treatment": "none",
@@ -258,7 +271,9 @@
     {
      "caption": "Red-crowned cranes, tanchō, roosting in the Setsuri river before dawn, seen from the Otowa bridge at Tsurui, on the edge of Kushiro Marsh, eastern Hokkaido. The winter count of 1952 found 33 birds in all of Hokkaido.",
      "credit": "PHOTOGRAPH: JULIE EDGLEY · WIKIMEDIA COMMONS · CC BY-SA 2.0",
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: Wikimedia Commons, File:Pre-dawn (Otowa-bashi bridge, Tsurui).jpg, by Julie Edgley, CC BY-SA 2.0. The source host was rate-limiting downloads; see images/CREDITS.md for the link."
+     "src": "issues/001-japan/images/p05-otowa.jpg",
+     "naturalW": 2000,
+     "naturalH": 1333
     }
    ],
    "headline": [
@@ -305,12 +320,11 @@
    ],
    "image": [
     {
-     "treatment": "none",
-     "caption": "Itokawa in two halves. In 2014 astronomers using ESO's New Technology Telescope in Chile found that the asteroid's two lobes have different densities, 1,750 and 2,850 kilograms per cubic metre: it is two bodies that drifted together.",
-     "credit": "ILLUSTRATION: ESO · CC BY 4.0",
-     "src": "issues/001-japan/images/p06-schematic.jpg",
-     "naturalW": 2103,
-     "naturalH": 1314
+     "caption": "The re-entry over the Woomera Prohibited Area, South Australia, 13 June 2010, photographed from NASA's observation aircraft: the spacecraft breaks up in a train of fragments while the small, intact capsule carrying the samples flies on ahead of it.",
+     "credit": "PHOTOGRAPH: NASA / ED SCHILLING · PUBLIC DOMAIN",
+     "src": "issues/001-japan/images/p06-nasa.jpg",
+     "naturalW": 2000,
+     "naturalH": 1258
     },
     {
      "treatment": "none",
@@ -414,7 +428,9 @@
     {
      "caption": "Super-Kamiokande at one to 135: a model of the tank, which in reality stands 41 metres tall a kilometre under Mount Ikeno in Gifu, its walls tiled with about 11,000 half-metre light sensors.",
      "credit": "PHOTOGRAPH: MOTOKOKA · WIKIMEDIA COMMONS · CC BY-SA 4.0",
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: Wikimedia Commons, File:Super Kamiokande, 1 to 135th.jpg, by Motokoka, CC BY-SA 4.0. The source host was rate-limiting downloads; see images/CREDITS.md for the link."
+     "src": "issues/001-japan/images/p07-superk.jpg",
+     "naturalW": 1225,
+     "naturalH": 1838
     }
    ],
    "body": [
@@ -497,7 +513,9 @@
      "treatment": "none",
      "caption": "Inō Tadataka (1745–1818), surveyor, painted by Aoki Katsujirō in 1821, three years after his death. His maps, instruments and diaries, kept by his family in Sawara, were made a National Treasure in 2010.",
      "credit": "PORTRAIT: AOKI KATSUJIRŌ, 1821 · PUBLIC DOMAIN · VIA WIKIMEDIA COMMONS",
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: Wikimedia Commons, File:Ino Tadataka (cropped).jpg, Aoki Katsujirō 1821, public domain. The source host was rate-limiting downloads; see images/CREDITS.md for the link."
+     "src": "issues/001-japan/images/p10-ino.jpg",
+     "naturalW": 1056,
+     "naturalH": 1248
     }
    ],
    "kicker": [
@@ -668,14 +686,18 @@
    ],
    "image": [
     {
-     "caption": "Shelves at the Metropolitan Police Department's Lost and Found Center, Iidabashi, Tokyo, in November 2022. About 300,000 umbrellas arrived in 2023; about 3,700 were reclaimed.",
+     "caption": "The Metropolitan Police Department's Lost and Found Center at Iidabashi, Tokyo, in November 2022: the building where everything handed in across the city ends up. About 300,000 umbrellas arrived in 2023; about 3,700 were reclaimed.",
      "credit": "PHOTOGRAPH: NESNAD · WIKIMEDIA COMMONS · CC BY 4.0",
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: Wikimedia Commons, File:Metropolitan Police Department Lost and Found Center - 2022 Nov 28 various.jpeg, by Nesnad, CC BY 4.0. The source host was rate-limiting downloads; see images/CREDITS.md for the link."
+     "src": "issues/001-japan/images/p12-lostfound.jpg",
+     "naturalW": 2000,
+     "naturalH": 1500
     },
     {
      "caption": "The Kabukichō kōban in Shinjuku, Tokyo, in 2024: one of about 6,300 urban police boxes in Japan, staffed by three to five officers, and the first stop for anything found in the street.",
      "credit": "PHOTOGRAPH: ASANAGI · WIKIMEDIA COMMONS · CC0",
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: Wikimedia Commons, File:Kabukicho Koban 2024-07-04.jpg, by Asanagi, CC0. The source host was rate-limiting downloads; see images/CREDITS.md for the link."
+     "src": "issues/001-japan/images/p12-koban.jpg",
+     "naturalW": 1496,
+     "naturalH": 1496
     }
    ],
    "body": [
@@ -745,9 +767,12 @@
      "naturalH": 1314
     },
     {
+     "posY": 100,
      "caption": "Cherry trees along the Kamo river, Kyoto, in spring 2011. The Japan Meteorological Agency's own Kyoto record, kept since 1953, also had 26 March 2021 as its earliest full bloom.",
      "credit": "PHOTOGRAPH: TAKESHI KUBOKI · WIKIMEDIA COMMONS · CC BY 2.0",
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: Wikimedia Commons, File:Cherry blossom 2011 (5640990349).jpg, by Takeshi Kuboki, CC BY 2.0. The source host was rate-limiting downloads; see images/CREDITS.md for the link."
+     "src": "issues/001-japan/images/p13-kamo.jpg",
+     "naturalW": 1325,
+     "naturalH": 2000
     }
    ],
    "body": [
