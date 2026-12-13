@@ -18,18 +18,20 @@ Every picture in this folder is in the public domain or under a Creative Commons
 
 Wikimedia's file host (upload.wikimedia.org) was rate-limiting this session's downloads, so these frames still show a note instead of the picture. Each picture is chosen and its licence read from the file page; download the original from the link, save it under the file name given, and the designer's image panel will take it (or re-run the build with the file in place).
 
-| Page · frame | Save as | Picture | Author | Licence | Source |
+| Page · frame | Save as | Picture | Author | Licence | Source page · direct file |
 |---|---|---|---|---|---|
-| 1 · front page | p01-stone.jpg | The Aneyoshi tsunami stone, Miyako, Iwate | T. KISHIMOTO | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:大津波記念碑.JPG |
-| 2 · large | p02-oura-inside.jpg | Interior of Ōura Church, Nagasaki | Masoud Akbari (Panoramio) | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Inside_of_Oura_Church_-_panoramio_(2).jpg |
-| 2 · small | p02-oura-1864.jpg | Ōura Church in the 1860s | Unknown photographer | Public domain (age) | https://commons.wikimedia.org/wiki/File:Oura_Church_1864.jpg |
-| 4 · top right | p04-pagoda.jpg | Five-storey pagoda, Hōryū-ji, Ikaruga | Daderot | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Five-storied_Pagoda_-_Hōryū-ji_-_Ikaruga,_Nara,_Japan_-_DSC07559.jpg |
-| 5 · full width | p05-otowa.jpg | Red-crowned cranes in the Setsuri river before dawn, Otowa bridge, Tsurui, Hokkaido | Julie Edgley | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Pre-dawn_(Otowa-bashi_bridge,_Tsurui).jpg |
-| 7 · lower left | p07-superk.jpg | Super-Kamiokande, 1:135 model | Motokoka | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Super_Kamiokande,_1_to_135th.jpg |
-| 10 · portrait | p10-ino.jpg | Inō Tadataka, portrait by Aoki Katsujirō, 1821 | Aoki Katsujirō (d. 19th c.) | Public domain (age) | https://commons.wikimedia.org/wiki/File:Ino_Tadataka_(cropped).jpg |
-| 12 · large | p12-lostfound.jpg | Metropolitan Police Department Lost and Found Center, Iidabashi, Tokyo, 28 November 2022 | Nesnad | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Metropolitan_Police_Department_Lost_and_Found_Center_-_2022_Nov_28_various.jpeg |
-| 12 · small | p12-koban.jpg | Kabukichō kōban, Shinjuku, Tokyo, 4 July 2024 | Asanagi | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Kabukicho_Koban_2024-07-04.jpg |
-| 13 · small | p13-kamo.jpg | Cherry blossom along the Kamo river, Kyoto, 2011 | Takeshi Kuboki (Flickr) | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Cherry_blossom_2011_(5640990349).jpg |
+| 1 · front page | p01-stone.jpg | The Aneyoshi tsunami stone, Miyako, Iwate | T. KISHIMOTO | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:大津波記念碑.JPG · Direct file: https://upload.wikimedia.org/wikipedia/commons/9/90/%E5%A4%A7%E6%B4%A5%E6%B3%A2%E8%A8%98%E5%BF%B5%E7%A2%91.JPG |
+| 2 · large | p02-oura-inside.jpg | Interior of Ōura Church, Nagasaki | Masoud Akbari (Panoramio) | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Inside_of_Oura_Church_-_panoramio_(2).jpg · Direct file: https://upload.wikimedia.org/wikipedia/commons/e/e8/Inside_of_Oura_Church_-_panoramio_%282%29.jpg |
+| 2 · small | p02-oura-1864.jpg | Ōura Church in the 1860s | Unknown photographer | Public domain (age) | https://commons.wikimedia.org/wiki/File:Oura_Church_1864.jpg · Direct file: https://upload.wikimedia.org/wikipedia/commons/2/2b/Oura_Church_1864.jpg |
+| 4 · top right | p04-pagoda.jpg | Five-storey pagoda, Hōryū-ji, Ikaruga | Daderot | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Five-storied_Pagoda_-_Hōryū-ji_-_Ikaruga,_Nara,_Japan_-_DSC07559.jpg · Direct file: https://upload.wikimedia.org/wikipedia/commons/b/b9/Five-storied_Pagoda_-_H%C5%8Dry%C5%AB-ji_-_Ikaruga%2C_Nara%2C_Japan_-_DSC07559.jpg |
+| 5 · full width | p05-otowa.jpg | Red-crowned cranes in the Setsuri river before dawn, Otowa bridge, Tsurui, Hokkaido | Julie Edgley | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Pre-dawn_(Otowa-bashi_bridge,_Tsurui).jpg · Direct file: https://upload.wikimedia.org/wikipedia/commons/7/7f/Pre-dawn_%28Otowa-bashi_bridge%2C_Tsurui%29.jpg |
+| 7 · lower left | p07-superk.jpg | Super-Kamiokande, 1:135 model | Motokoka | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Super_Kamiokande,_1_to_135th.jpg · Direct file: https://upload.wikimedia.org/wikipedia/commons/3/3c/Super_Kamiokande%2C_1_to_135th.jpg |
+| 10 · portrait | p10-ino.jpg | Inō Tadataka, portrait by Aoki Katsujirō, 1821 | Aoki Katsujirō (d. 19th c.) | Public domain (age) | https://commons.wikimedia.org/wiki/File:Ino_Tadataka_(cropped).jpg · Direct file: https://upload.wikimedia.org/wikipedia/commons/d/d7/Ino_Tadataka_%28cropped%29.jpg |
+| 12 · large | p12-lostfound.jpg | Metropolitan Police Department Lost and Found Center, Iidabashi, Tokyo, 28 November 2022 | Nesnad | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Metropolitan_Police_Department_Lost_and_Found_Center_-_2022_Nov_28_various.jpeg · Direct file: https://upload.wikimedia.org/wikipedia/commons/1/1c/Metropolitan_Police_Department_Lost_and_Found_Center_-_2022_Nov_28_various.jpeg |
+| 12 · small | p12-koban.jpg | Kabukichō kōban, Shinjuku, Tokyo, 4 July 2024 | Asanagi | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Kabukicho_Koban_2024-07-04.jpg · Direct file: https://upload.wikimedia.org/wikipedia/commons/2/28/Kabukicho_Koban_2024-07-04.jpg |
+| 13 · small | p13-kamo.jpg | Cherry blossom along the Kamo river, Kyoto, 2011 | Takeshi Kuboki (Flickr) | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Cherry_blossom_2011_(5640990349).jpg · Direct file: https://upload.wikimedia.org/wikipedia/commons/1/11/Cherry_blossom_2011_%285640990349%29.jpg |
+
+Optional swap for page 6, large frame (now ESO's schematic): the Hayabusa re-entry photograph, NASA / Ed Schilling, public domain, save as p06-nasa.jpg: https://commons.wikimedia.org/wiki/File:Hayabusa_Re-Entery.jpg · Direct file: https://upload.wikimedia.org/wikipedia/commons/2/2b/Hayabusa_Re-Entery.jpg
 
 Still to commission (no picture placed): the two halves of the wall map on pages 8–9, the wallet-route strip on page 12 and the full-bloom chart on page 13.
 
