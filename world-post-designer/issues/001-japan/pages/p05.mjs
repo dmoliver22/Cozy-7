@@ -1,0 +1,16 @@
+const body = `The tanchō, the red-crowned crane, is the bird of ten thousand Japanese paintings: white, with black flight feathers and a cap of bare red skin, dancing in pairs on the snow. By the start of the twentieth century it had been hunted so hard that it was thought to have vanished from Japan. Then, in 1924, about a dozen were found living in the Kushiro wetlands of eastern Hokkaido. The next year the marsh was declared a no-hunting zone, and the slow business of protection began.
+Hokkaido's cranes do not migrate. The danger was winter, when the marsh froze and the birds starved. A local man began scattering maize for them. The feeding is said to have taken hold in the winter of 1952, when he watched the cranes come down to the corn in a morning snowstorm. The count that winter found 33 birds in the whole of Hokkaido.
+Feeding stations at Akan and, from the 1960s, Tsurui have run every winter since, and the counts have climbed. A survey in 1987 found 383. The count of late January 2025 found 1,927, the most ever, and the next, a year later, found 1,902, so the record stood. On the strength of that, the Ministry of the Environment has moved the species out of the threatened categories of its Red List, to Near Threatened. That is the official way of saying that a bird once given up for dead is no longer in immediate danger.
+The recovery is real, and it is also managed. Birds fed in winter gather in dense flocks, which raises the risk of a disease running through them, so in recent years the managers have been cutting the feed to spread the cranes out and make them forage for themselves. Hokkaido's resident birds are separate from the migratory flocks of the Asian mainland, and the species as a whole is still classed as Vulnerable worldwide. Kushiro Marsh itself, the largest wetland in Japan, became the country's first site under the Ramsar convention in 1980 and a national park in 1987.
+Which leaves the dance. Pairs face each other, bow, leap with wings thrown wide, toss grass and sticks into the air and call together. Both sexes dance, and they do it most in the cold months, which is why the photograph everyone knows is of cranes on snow. In January, at the feeding grounds near Kushiro, you can watch a bird that your great-grandparents' generation had given up for lost perform it in front of a hundred cameras.`;
+
+export default {
+  image: [{ img: 'p05-otowa',
+    caption: 'Red-crowned cranes, tanchō, roosting in the Setsuri river before dawn, seen from the Otowa bridge at Tsurui, on the edge of Kushiro Marsh, eastern Hokkaido. The winter count of 1952 found 33 birds in all of Hokkaido.',
+    credit: 'PHOTOGRAPH: JULIE EDGLEY · WIKIMEDIA COMMONS · CC BY-SA 2.0' }],
+  headline: ['A dozen were found in 1924. In January 2025 there were 1,927.'],
+  dateline: [{ place: 'KUSHIRO MARSH, HOKKAIDO', date: '1924 – JANUARY 2025' }],
+  stat: [{ number: '1,927', unit: 'cranes', label: 'Counted in Hokkaido in late January 2025. In 1952 the winter count found 33.' }],
+  body: [body],
+  pullquote: [{ text: 'A hunted bird, believed gone, was found again in a frozen marsh: about a dozen of them. The people who had nearly lost it have fed it through every Hokkaido winter since.', attribution: '' }]
+};
