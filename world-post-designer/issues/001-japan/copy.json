@@ -17,7 +17,8 @@
      "image": [
       {
        "caption": "The Aneyoshi tsunami stone on its hillside above the Omoe peninsula, Iwate. In 2011 the water stopped about 90 metres below it.",
-       "credit": "PHOTOGRAPH: T. KISHIMOTO · WIKIMEDIA COMMONS · CC BY-SA 4.0"
+       "credit": "PHOTOGRAPH: T. KISHIMOTO · WIKIMEDIA COMMONS · CC BY-SA 4.0",
+       "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: Wikimedia Commons, File:大津波記念碑.JPG, by T. KISHIMOTO, CC BY-SA 4.0. The source host was rate-limiting downloads; see images/CREDITS.md for the link."
       }
      ],
      "dateline": [
@@ -52,7 +53,8 @@
      "image": [
       {
        "caption": "The Aneyoshi tsunami stone on its hillside above the Omoe peninsula, Iwate. In 2011 the water stopped about 90 metres below it.",
-       "credit": "PHOTOGRAPH: T. KISHIMOTO · WIKIMEDIA COMMONS · CC BY-SA 4.0"
+       "credit": "PHOTOGRAPH: T. KISHIMOTO · WIKIMEDIA COMMONS · CC BY-SA 4.0",
+       "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: Wikimedia Commons, File:大津波記念碑.JPG, by T. KISHIMOTO, CC BY-SA 4.0. The source host was rate-limiting downloads; see images/CREDITS.md for the link."
       }
      ],
      "body": [
@@ -98,7 +100,8 @@
      "image": [
       {
        "caption": "The Aneyoshi tsunami stone on its hillside above the Omoe peninsula, Iwate. In 2011 the water stopped about 90 metres below it.",
-       "credit": "PHOTOGRAPH: T. KISHIMOTO · WIKIMEDIA COMMONS · CC BY-SA 4.0"
+       "credit": "PHOTOGRAPH: T. KISHIMOTO · WIKIMEDIA COMMONS · CC BY-SA 4.0",
+       "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: Wikimedia Commons, File:大津波記念碑.JPG, by T. KISHIMOTO, CC BY-SA 4.0. The source host was rate-limiting downloads; see images/CREDITS.md for the link."
       }
      ]
     }
@@ -123,11 +126,13 @@
    "image": [
     {
      "caption": "Inside Ōura Church, Nagasaki, built in 1864–65 by French missionaries for the port's foreign residents. It is now part of a World Heritage site.",
-     "credit": "PHOTOGRAPH: MASOUD AKBARI · WIKIMEDIA COMMONS · CC BY-SA 3.0"
+     "credit": "PHOTOGRAPH: MASOUD AKBARI · WIKIMEDIA COMMONS · CC BY-SA 3.0",
+     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: Wikimedia Commons, File:Inside of Oura Church - panoramio (2).jpg, by Masoud Akbari, CC BY-SA 3.0. The source host was rate-limiting downloads; see images/CREDITS.md for the link."
     },
     {
      "caption": "Ōura Church in its first years, photographed by an unknown hand. The church was enlarged, and its front rebuilt in brick, in 1879.",
-     "credit": "PHOTOGRAPHER UNKNOWN, 1860s · PUBLIC DOMAIN · VIA WIKIMEDIA COMMONS"
+     "credit": "PHOTOGRAPHER UNKNOWN, 1860s · PUBLIC DOMAIN · VIA WIKIMEDIA COMMONS",
+     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: Wikimedia Commons, File:Oura Church 1864.jpg, photographer unknown, public domain. The source host was rate-limiting downloads; see images/CREDITS.md for the link."
     }
    ],
    "body": [
@@ -222,7 +227,8 @@
    "image": [
     {
      "caption": "The five-storey pagoda of Hōryū-ji, rebuilt after the fire of 670. Its central pillar is a single cypress trunk, felled in 594.",
-     "credit": "PHOTOGRAPH: DADEROT · WIKIMEDIA COMMONS · CC0"
+     "credit": "PHOTOGRAPH: DADEROT · WIKIMEDIA COMMONS · CC0",
+     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: Wikimedia Commons, File:Five-storied Pagoda - Hōryū-ji - Ikaruga, Nara, Japan - DSC07559.jpg, by Daderot, CC0. The source host was rate-limiting downloads; see images/CREDITS.md for the link."
     },
     {
      "treatment": "none",
@@ -251,7 +257,8 @@
    "image": [
     {
      "caption": "Red-crowned cranes, tanchō, roosting in the Setsuri river before dawn, seen from the Otowa bridge at Tsurui, on the edge of Kushiro Marsh, eastern Hokkaido. The winter count of 1952 found 33 birds in all of Hokkaido.",
-     "credit": "PHOTOGRAPH: JULIE EDGLEY · WIKIMEDIA COMMONS · CC BY-SA 2.0"
+     "credit": "PHOTOGRAPH: JULIE EDGLEY · WIKIMEDIA COMMONS · CC BY-SA 2.0",
+     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: Wikimedia Commons, File:Pre-dawn (Otowa-bashi bridge, Tsurui).jpg, by Julie Edgley, CC BY-SA 2.0. The source host was rate-limiting downloads; see images/CREDITS.md for the link."
     }
    ],
    "headline": [
@@ -298,13 +305,20 @@
    ],
    "image": [
     {
-     "caption": "The re-entry over the Woomera Prohibited Area, South Australia, 13 June 2010, photographed from NASA's DC-8 observation aircraft: the spacecraft breaks up in a train of fragments while the small, intact capsule carrying the samples flies on ahead of it.",
-     "credit": "PHOTOGRAPH: NASA / ED SCHILLING · PUBLIC DOMAIN"
+     "treatment": "none",
+     "caption": "Itokawa in two halves. In 2014 astronomers using ESO's New Technology Telescope in Chile found that the asteroid's two lobes have different densities, 1,750 and 2,850 kilograms per cubic metre: it is two bodies that drifted together.",
+     "credit": "ILLUSTRATION: ESO · CC BY 4.0",
+     "src": "issues/001-japan/images/p06-schematic.jpg",
+     "naturalW": 2103,
+     "naturalH": 1314
     },
     {
      "treatment": "none",
      "caption": "Itokawa as an artist imagines it: a loose pile of rubble about 535 metres long, which Hayabusa reached in September 2005 after a two-year flight.",
-     "credit": "ILLUSTRATION: JAXA / ESO / L. CALÇADA / M. KORNMESSER / N. RISINGER · CC BY 4.0"
+     "credit": "ILLUSTRATION: JAXA / ESO / L. CALÇADA / M. KORNMESSER / N. RISINGER · CC BY 4.0",
+     "src": "issues/001-japan/images/p06-itokawa.jpg",
+     "naturalW": 1330,
+     "naturalH": 1276
     }
    ],
    "body": [
@@ -391,13 +405,16 @@
    ],
    "image": [
     {
-     "treatment": "none",
      "caption": "Cutting out a growth: a page from Geka kihai, the surgical manual of Kamata Keishū, a pupil of Hanaoka Seishū. Hanaoka's patients drank tsūsensan, an herbal draught, before the knife; his exact recipe is not securely known.",
-     "credit": "WELLCOME COLLECTION, LONDON · CC BY 4.0"
+     "credit": "WELLCOME COLLECTION, LONDON · CC BY 4.0",
+     "src": "issues/001-japan/images/p07-wellcome.jpg",
+     "naturalW": 1226,
+     "naturalH": 1095
     },
     {
      "caption": "Super-Kamiokande at one to 135: a model of the tank, which in reality stands 41 metres tall a kilometre under Mount Ikeno in Gifu, its walls tiled with about 11,000 half-metre light sensors.",
-     "credit": "PHOTOGRAPH: MOTOKOKA · WIKIMEDIA COMMONS · CC BY-SA 4.0"
+     "credit": "PHOTOGRAPH: MOTOKOKA · WIKIMEDIA COMMONS · CC BY-SA 4.0",
+     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: Wikimedia Commons, File:Super Kamiokande, 1 to 135th.jpg, by Motokoka, CC BY-SA 4.0. The source host was rate-limiting downloads; see images/CREDITS.md for the link."
     }
    ],
    "body": [
@@ -479,7 +496,8 @@
     {
      "treatment": "none",
      "caption": "Inō Tadataka (1745–1818), surveyor, painted by Aoki Katsujirō in 1821, three years after his death. His maps, instruments and diaries, kept by his family in Sawara, were made a National Treasure in 2010.",
-     "credit": "PORTRAIT: AOKI KATSUJIRŌ, 1821 · PUBLIC DOMAIN · VIA WIKIMEDIA COMMONS"
+     "credit": "PORTRAIT: AOKI KATSUJIRŌ, 1821 · PUBLIC DOMAIN · VIA WIKIMEDIA COMMONS",
+     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: Wikimedia Commons, File:Ino Tadataka (cropped).jpg, Aoki Katsujirō 1821, public domain. The source host was rate-limiting downloads; see images/CREDITS.md for the link."
     }
    ],
    "kicker": [
@@ -541,10 +559,10 @@
     {
      "treatment": "none",
      "caption": "Under the Wave off Kanagawa, from Katsushika Hokusai's Thirty-six Views of Mount Fuji, published in Edo about 1831. This impression came to the Metropolitan Museum of Art, New York, in the Havemeyer bequest of 1929.",
-     "credit": "THE METROPOLITAN MUSEUM OF ART, NEW YORK · H. O. HAVEMEYER COLLECTION, BEQUEST OF MRS. H. O. HAVEMEYER, 1929 · OPEN ACCESS (CC0)",
+     "credit": "THE METROPOLITAN MUSEUM OF ART, NEW YORK · H. O. HAVEMEYER COLLECTION, 1929 · OPEN ACCESS (CC0)",
      "src": "issues/001-japan/images/p11-wave.jpg",
-     "naturalW": 3801,
-     "naturalH": 2555
+     "naturalW": 3859,
+     "naturalH": 2594
     }
    ],
    "_layout": [
@@ -601,7 +619,8 @@
      },
      "set": {
       "y": 307,
-      "h": 148
+      "h": 148,
+      "size": 19
      }
     }
    ],
@@ -650,11 +669,13 @@
    "image": [
     {
      "caption": "Shelves at the Metropolitan Police Department's Lost and Found Center, Iidabashi, Tokyo, in November 2022. About 300,000 umbrellas arrived in 2023; about 3,700 were reclaimed.",
-     "credit": "PHOTOGRAPH: NESNAD · WIKIMEDIA COMMONS · CC BY 4.0"
+     "credit": "PHOTOGRAPH: NESNAD · WIKIMEDIA COMMONS · CC BY 4.0",
+     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: Wikimedia Commons, File:Metropolitan Police Department Lost and Found Center - 2022 Nov 28 various.jpeg, by Nesnad, CC BY 4.0. The source host was rate-limiting downloads; see images/CREDITS.md for the link."
     },
     {
      "caption": "The Kabukichō kōban in Shinjuku, Tokyo, in 2024: one of about 6,300 urban police boxes in Japan, staffed by three to five officers, and the first stop for anything found in the street.",
-     "credit": "PHOTOGRAPH: ASANAGI · WIKIMEDIA COMMONS · CC0"
+     "credit": "PHOTOGRAPH: ASANAGI · WIKIMEDIA COMMONS · CC0",
+     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: Wikimedia Commons, File:Kabukicho Koban 2024-07-04.jpg, by Asanagi, CC0. The source host was rate-limiting downloads; see images/CREDITS.md for the link."
     }
    ],
    "body": [
@@ -718,11 +739,15 @@
     {
      "treatment": "none",
      "caption": "Cherry Blossoms at Arashiyama, from Utagawa Hiroshige's Famous Places of Kyōto, about 1834: full bloom on the Ōi river, west of the city whose diarists have noted the date, with gaps, since 812.",
-     "credit": "UTAGAWA HIROSHIGE, c. 1834 · THE METROPOLITAN MUSEUM OF ART, NEW YORK · OPEN ACCESS (CC0)"
+     "credit": "UTAGAWA HIROSHIGE, c. 1834 · THE METROPOLITAN MUSEUM OF ART, NEW YORK, ROGERS FUND, 1914 · OPEN ACCESS (CC0)",
+     "src": "issues/001-japan/images/p13-arashiyama.jpg",
+     "naturalW": 2029,
+     "naturalH": 1314
     },
     {
      "caption": "Cherry trees along the Kamo river, Kyoto, in spring 2011. The Japan Meteorological Agency's own Kyoto record, kept since 1953, also had 26 March 2021 as its earliest full bloom.",
-     "credit": "PHOTOGRAPH: TAKESHI KUBOKI · WIKIMEDIA COMMONS · CC BY 2.0"
+     "credit": "PHOTOGRAPH: TAKESHI KUBOKI · WIKIMEDIA COMMONS · CC BY 2.0",
+     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: Wikimedia Commons, File:Cherry blossom 2011 (5640990349).jpg, by Takeshi Kuboki, CC BY 2.0. The source host was rate-limiting downloads; see images/CREDITS.md for the link."
     }
    ],
    "body": [
@@ -849,7 +874,30 @@
     {
      "treatment": "none",
      "caption": "Fukuwarai at New Year, as Toyohara Chikanobu printed it in 1889: a blindfolded player sets the features on the blank face while the room looks on.",
-     "credit": "TOYOHARA CHIKANOBU, 1889 · NATIONAL DIET LIBRARY, TOKYO · PUBLIC DOMAIN"
+     "credit": "TOYOHARA CHIKANOBU, 1889 · NATIONAL DIET LIBRARY, TOKYO · PUBLIC DOMAIN",
+     "src": "issues/001-japan/images/p15-chikanobu.jpg",
+     "naturalW": 1225,
+     "naturalH": 1896
+    }
+   ],
+   "_layout": [
+    {
+     "find": {
+      "type": "image",
+      "nth": 0
+     },
+     "set": {
+      "h": 148
+     }
+    },
+    {
+     "find": {
+      "type": "stat",
+      "nth": 0
+     },
+     "set": {
+      "y": 420
+     }
     }
    ],
    "stat": [
@@ -869,8 +917,11 @@
    ],
    "image": [
     {
-     "caption": "Abu Simbel, 1965: a face of Ramesses II, sawn free from the Great Temple, is lifted towards its new home 65 metres higher up the cliff.",
-     "credit": "PHOTOGRAPH: UNESCO ARCHIVES, 1965 · CC BY-SA 3.0 IGO"
+     "caption": "Abu Simbel a century before the move: the Great Temple of Ramesses II, the sand still drifted against its colossi, photographed by Frank Mason Good. In 1964–68 the whole façade was sawn into blocks and rebuilt 65 metres higher up the cliff.",
+     "credit": "PHOTOGRAPH: FRANK MASON GOOD · LIBRARY OF CONGRESS, PRINTS AND PHOTOGRAPHS DIVISION · NO KNOWN RESTRICTIONS",
+     "src": "issues/001-japan/images/p16-abu.jpg",
+     "naturalW": 3796,
+     "naturalH": 2435
     }
    ],
    "kicker": [
