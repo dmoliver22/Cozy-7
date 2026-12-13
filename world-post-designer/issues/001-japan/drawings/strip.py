@@ -51,7 +51,7 @@ row(4, 'THE OWNER', 'who must give the finder a reward of 5 to 20 per cent of it
 row(y0 + 1, 'THE FINDER', 'if no owner comes forward within three months')
 row(y0 + 8.5, 'TOKYO METROPOLITAN GOVERNMENT', 'if neither claims it: sold, and the money goes into the budget')
 lab(10, y0 + 10.4, 'FOUND IN THE STREET', 2.0, weight=500)
-lab(40, y0 + 10.4, 'THE NEAREST KŌBAN', 2.0, weight=500); lab(40, y0 + 13.2, 'held about two weeks', 2.0, fill=SOFT, italic=True)
+lab(40, y0 + 10.4, 'THE NEAREST KŌBAN', 2.0, weight=500); lab(40, y0 + 13.2, 'logged, then sent on', 2.0, fill=SOFT, italic=True)
 lab(76, y0 + 10.4, 'LOST AND FOUND CENTER, IIDABASHI', 2.0, weight=500); lab(76, y0 + 13.2, 'held until three months are up', 2.0, fill=SOFT, italic=True)
 o.append('</svg>')
 open(sys.argv[1], 'w', encoding='utf-8').write('\n'.join(o)); print('strip written')
