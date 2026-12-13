@@ -8,7 +8,7 @@ export default {
   image: [{ img: 'p05-otowa',
     caption: 'Red-crowned cranes, tanchō, roosting in the Setsuri river before dawn, seen from the Otowa bridge at Tsurui, on the edge of Kushiro Marsh, eastern Hokkaido. The winter count of 1952 found 33 birds in all of Hokkaido.',
     credit: 'PHOTOGRAPH: JULIE EDGLEY · WIKIMEDIA COMMONS · CC BY-SA 2.0' }],
-  headline: ['A dozen were found in 1924. In January 2025 there were 1,927.'],
+  headline: ['Hunted to a dozen. A century on, 1,927 dance in the snow.'],
   dateline: [{ place: 'KUSHIRO MARSH, HOKKAIDO', date: '1924 – JANUARY 2025' }],
   stat: [{ number: '1,927', unit: 'cranes', label: 'Counted in Hokkaido in late January 2025. In 1952 the winter count found 33.' }],
   body: [body],

@@ -15,7 +15,7 @@ The Urakami Christians who came home in 1873 built, over the following decades, 
 What stays with a visitor to Ōura, a small Gothic church that would not look out of place in a French provincial town, is how small the moment was. No army, no proclamation: fifteen farmers at a door, a woman's sentence, a question about a statue. Petitjean's letter does not give her name.`;
 
 export default {
-  headline: ['Seven generations in hiding, then a whisper about a statue'],
+  headline: ['They hid their religion for 250 years. Then a woman asked a priest where the statue was.'],
   deck: ['Christianity was banned in 1614. On 17 March 1865 a group of villagers walked into a new church in Nagasaki and told its priest their hearts were the same as his.'],
   dateline: [{ place: 'ŌURA CHURCH, NAGASAKI', date: '17 MARCH 1865' }],
   byline: ['Written and researched by The World Post'],

@@ -50,13 +50,13 @@ export default {
   ],
   headline: [
     'Japan counted its islands again, and found twice as many',
-    'The bridge that came out of an earthquake a metre longer',
+    'An earthquake struck mid-build. The bridge came out a metre longer.',
     'The summit of Mount Fuji belongs to a shrine',
     'Sorry: your train left twenty seconds early',
-    'The hotel that held its opening on the morning of the earthquake',
+    'The grand opening was set for noon. At 11.58 the earthquake struck.',
     'Two melons for ¥5.8 million',
     'A station that swallows a Yokohama every day',
-    'A hamburger counter in Ginza, built overnight'
+    "Japan's first McDonald's was built in 39 hours, inside a department store"
   ],
   body: [islands, bridge, fuji, train, hotel, melons, shinjuku, mcdonalds]
 };

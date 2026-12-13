@@ -11,7 +11,7 @@ Tourists complicate the picture at both ends. Record numbers of visitors lose th
 The department will publish the figures for 2026 in March. If the pattern holds, somebody in Tokyo is at this moment walking a stranger's ¥10,000 note to the nearest police box, filling in a form, and waiting to see whether, in three months, it is theirs.`;
 
 export default {
-  headline: ['The city where ¥4.49 billion in lost cash was handed to the police'],
+  headline: ["US$30 million in lost cash was handed to Tokyo's police. Most of it went home."],
   deck: ['In 2024 Tokyo handed a record ¥4.49 billion in found cash to the police, and nearly three-quarters went back to its owners. An 1899 law and the police box explain how.'],
   dateline: [{ place: 'IIDABASHI, TOKYO', date: 'THE YEAR 2024' }],
   byline: ['Written and researched by The World Post'],

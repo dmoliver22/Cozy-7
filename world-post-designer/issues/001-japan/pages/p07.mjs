@@ -16,7 +16,7 @@ It is still there, the water still dark, the tubes still waiting. Sooner or late
 const quake = `The day the Earth sped up. The earthquake of 11 March 2011 moved more than the sea. Richard Gross of NASA's Jet Propulsion Laboratory calculated from the fault models that the shift of mass had shortened the day by about 1.8 microseconds, and had moved the axis about which the Earth's mass is balanced by about 17 centimetres. Neither change, he said, would make any difference to daily life. On the seabed the changes were larger. Japan's marine science agency found that the ocean floor near the Japan Trench had moved about 50 metres east-south-east and risen seven to ten metres. The water that climbed 38.9 metres at Aneyoshi (front page) came from that.`;
 
 export default {
-  headline: ['The surgeon who put a patient to sleep 42 years before Boston did', 'The tank under a mountain that waits for a neutrino'],
+  headline: ['She drank the herbs, slept, and woke without her tumour. It was 1804.', 'Fifty thousand tonnes of water in the dark, waiting for a star to explode'],
   dateline: [{ place: 'KII PROVINCE, NOW WAKAYAMA', date: '13 OCTOBER 1804' }, { place: 'KAMIOKA, GIFU', date: '23 FEBRUARY 1987 · 1 APRIL 1996' }],
   image: [
     { img: 'p07-wellcome',

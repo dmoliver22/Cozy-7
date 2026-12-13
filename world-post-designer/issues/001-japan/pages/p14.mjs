@@ -49,7 +49,7 @@ export default {
     'Sixteen days of ash: the last time Fuji erupted',
     'The fire they blamed on a kimono',
     "The world's shortest escalator: five steps, eight seconds",
-    'Old warning stones now have their own map symbol',
+    'A new symbol on Japan\'s maps: the stone that says a disaster happened here',
     'The island where the cats are getting old too',
     'Square watermelons, grown to be looked at'
   ],

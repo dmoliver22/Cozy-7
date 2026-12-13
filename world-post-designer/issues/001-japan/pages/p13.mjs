@@ -13,7 +13,7 @@ Which is what makes the record stick in the mind. A climate scientist's graph of
 The trees will be in bud when this issue is read. Kyoto's blossom in 2027 will open at the end of March or the beginning of April, as it almost always has, and somebody will write down the day. Whether it beats 25 March, you will know by Easter.`;
 
 export default {
-  headline: ['Twelve centuries of blossom diaries, and the earliest date in all of them'],
+  headline: ['Kyoto has written down the day the cherries bloom since 812. It has never been this early.'],
   deck: ['Since AD 812 emperors, courtiers, governors and monks have noted the day Kyoto\'s cherry trees reached full bloom. In 2021, then 2023, the trees beat every entry in the record.'],
   dateline: [{ place: 'KYOTO', date: '25 MARCH 2023' }],
   byline: ['Written and researched by The World Post'],
