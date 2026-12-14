@@ -11,7 +11,7 @@ Date: 14 December 2026. Build: `node issues/002-egypt/build.mjs` at FILLS=85, al
 | Field Notes | 0 | 0 | 0 |
 | Headline | 0 | 0 | 0 |
 
-Result line: `CLEAN`. Every picture frame carries a picture at 300 DPI or better at its frame size (the Tarkhan dress on page 12 is the one exception, at about 225 DPI from the only free photograph, which is 680 px wide).
+Result line: `CLEAN`. Every picture frame carries a picture at 300 DPI or better at its frame size (the Tarkhan dress on page 12 is the one exception, at about 250 DPI from the only free photograph, which is 680 px wide).
 
 ## Proofs looked at
 
