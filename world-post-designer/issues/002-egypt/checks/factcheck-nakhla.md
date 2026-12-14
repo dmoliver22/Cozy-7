@@ -34,10 +34,9 @@ Every claim in the printed copy of `pages/p05.mjs` (second story, caption, stat 
 | some stayed in Egypt, at the Geological Museum in Cairo | SUPPORTED-WEAK | §6, Wikipedia "Egyptian Geological Museum"; Cairo press; Compendium ("Cairo") | "largest stone in Cairo" not claimed |
 | nothing marks the fields, so far as any record shows | SUPPORTED | §7 (no marker found in any source) | stated as an absence |
 | molten on Mars when nothing on Earth had eyes | SUPPORTED | 1.3 Ga against the Cambrian origin of eyes, c. 540 Ma | |
-| caption: Viking orbiters, 1970s, assembled into one view; Valles Marineris lower middle; north polar cap at top; Viking landers 1976 | SUPPORTED | NASA Photojournal PIA00407 metadata (Viking, NASA/JPL/USGS); features read off the image | |
+| Mars caption: a mosaic of Viking orbiter photographs from the 1970s; Viking landers measured its air in 1976 | SUPPORTED | NASA Photojournal PIA00407 metadata (Viking, NASA/JPL/USGS); §4 | |
 | stat: 10 kg, about forty stones, 28 June 1911; roughly 400 Martian meteorites; third seen to fall | SUPPORTED | §1, §8 (Meteoritical Society 2025); Smithsonian (Chassigny, Shergotty before; Zagami after) | |
-| Two ages: 37 million years; 1.3 billion, 35 times older; 11 million; fossils for 26 million years | SUPPORTED | the two stories' own figures; arithmetic | |
-| Survey started 1896; Beadnell in the Fayum, winter 1902; Hume in the Delta 1911; museum 1901, now near Maadi, Beadnell's fossils of 1898 and Nakhla under one roof | SUPPORTED-WEAK | Wikipedia "Egyptian Geological Museum" (read); the whales story; §2 | |
+| stone caption: a Nakhla stone at the Natural History Museum, London; dark crust from the fall, broken face the rock inside; left Mars some 11 million years ago, when the whales had been fossils for 26 million years | SUPPORTED | Commons file page (Daderot, NHM London, CC0); the photograph itself; §4; 37 − 11 from the two stories | the "Two ages" box was dropped for the picture |
 | p01 "a piece of Mars"; p08 key "11. El Nakhla el Baharia, Abu Hummus, Beheira"; map marker at 31.15° N, 30.35° E | SUPPORTED | Wikipedia "Nakhla meteorite" coordinates | |
 | p09 "the stones that fell on the Delta in 1911 were lava on Mars about 1.3 billion years ago" | SUPPORTED | as above | |
 | p15 Q8/A8: about 10 kilograms of Mars, some forty stones, the Nakhla meteorite | SUPPORTED | as above | |

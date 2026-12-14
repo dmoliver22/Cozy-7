@@ -21,9 +21,6 @@ Then it turned out to have been wet. In 1991 scientists at the same centre found
 The stones are scattered now: several in London, one of 480 grams on show in Washington, pieces in Paris, Berlin, Vienna, Oxford and New York, one at the Vatican Observatory, which calls it the pride of its collection. Some stayed in Egypt, at the Geological Museum in Cairo. So far as any record shows, nothing marks the fields where they fell. But in Cairo there is a rock that was molten on Mars when nothing on Earth had eyes, and that came down one June morning on a farm in the Delta, where somebody picked it up.`;
 
 
-const ages = `Two ages. The whales at the top of this page died about 37 million years ago, which sounds old. The stone at the foot of it set hard on Mars some 1.3 billion years ago, 35 times older, and it left its planet about 11 million years ago, when the whales of Wadi al-Hitan had already been fossils for 26 million years.
-Both finds belong to one small office. The Geological Survey of Egypt was started in 1896. Beadnell was its man in the Fayum in the winter of 1902; Hume was its man in the Delta in 1911. Its museum, opened in Cairo in 1901 and now near Maadi, keeps Beadnell's Fayum fossils of 1898 and pieces of the Nakhla fall under the same roof.`;
-
 export default {
   template: 'two',
   section: 'THE NATURAL WORLD',
@@ -35,9 +32,18 @@ export default {
       caption: 'Basilosaurus and Dorudon, the two whales of Wadi al-Hitan, drawn to scale with a person for comparison, and the hind leg of 1989 enlarged. Drawn for this issue.',
       credit: 'DRAWING: THE WORLD POST · AFTER GINGERICH, SMITH AND SIMONS (1990) AND VOSS AND OTHERS (2019)' },
     { img: 'p05-mars', treatment: 'none', posY: 50,
-      caption: 'Mars, photographed by the Viking orbiters in the 1970s and assembled into one view: the canyons of Valles Marineris run across the lower middle, the north polar cap is at the top. In 1976 the Viking landers measured its air, which is how the stones on this page were traced home.',
+      caption: 'Mars, in a mosaic of Viking orbiter photographs from the 1970s. In 1976 the Viking landers measured its air, which is how the stones on this page were traced home.',
       credit: 'MOSAIC OF VIKING ORBITER IMAGES · NASA / JPL / USGS' }
   ],
-  body: [whales, whalesSide, nakhla, ages],
-  stat: [{ number: '10', unit: 'kg', label: 'of Mars, in about forty stones, fell on the fields around El Nakhla el Baharia on the morning of 28 June 1911. Roughly 400 Martian meteorites are known today. This was the third that anyone saw fall.' }]
+  body: [whales, whalesSide, nakhla],
+  stat: [{ number: '10', unit: 'kg', label: 'of Mars, in about forty stones, fell on the fields around El Nakhla el Baharia on the morning of 28 June 1911. Roughly 400 Martian meteorites are known today. This was the third that anyone saw fall.' }],
+  // Left column of the lower story: the stone (added), then Mars (moved down and shortened), then the stat; the fourth body box is not used.
+  _layout: [
+    { remove: { type: 'body', nth: 3 } },
+    { find: { type: 'image', nth: 1 }, set: { y: 333, h: 88 } },
+    { find: { type: 'stat', nth: 0 }, set: { y: 425, h: 40 } },
+    { add: { type: 'image', x: 10, y: 250, w: 100.7, h: 79, img: 'p05-stone', treatment: 'none', posY: 35,
+      caption: 'A Nakhla stone at the Natural History Museum in London: the dark skin is the crust it grew falling through the air, the broken face the rock inside. It left Mars some 11 million years ago, when the whales above had been fossils for 26 million years.',
+      credit: 'PHOTOGRAPH: DADEROT · NATURAL HISTORY MUSEUM, LONDON · CC0' } }
+  ]
 };
