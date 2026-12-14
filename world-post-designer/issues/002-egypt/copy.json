@@ -580,6 +580,42 @@
        "size": 8,
        "gap": 0.2
       }
+     ],
+     "_layout": [
+      {
+       "find": {
+        "type": "box",
+        "nth": 0
+       },
+       "set": {
+        "x": 200,
+        "y": 330,
+        "w": 101.33,
+        "h": 80
+       }
+      },
+      {
+       "find": {
+        "type": "kicker",
+        "nth": 1
+       },
+       "set": {
+        "x": 204,
+        "y": 335
+       }
+      },
+      {
+       "find": {
+        "type": "body",
+        "nth": 0
+       },
+       "set": {
+        "x": 204,
+        "y": 344,
+        "w": 93.33,
+        "h": 62
+       }
+      }
      ]
     }
    }
@@ -614,6 +650,32 @@
      ],
      "body": [
       "Hachured peak: mountain, height in metres\nPalm: oasis\nDouble line: Nile and Suez Canal\nSingle line: main railway\nDotted line: governorate boundary\nNumber in a circle: a story in this issue\nSmall dot: other place named in this issue\nScale bar and compass at the foot of the fold"
+     ],
+     "_layout": [
+      {
+       "remove": {
+        "type": "stat",
+        "nth": 0
+       }
+      },
+      {
+       "remove": {
+        "type": "body",
+        "nth": 0
+       }
+      },
+      {
+       "remove": {
+        "type": "kicker",
+        "nth": 1
+       }
+      },
+      {
+       "remove": {
+        "type": "box",
+        "nth": 0
+       }
+      }
      ]
     }
    }
