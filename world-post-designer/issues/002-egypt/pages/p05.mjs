@@ -20,8 +20,11 @@ For two seasons he studied one patch, Farsh Shoeib, a shelf of thyme the size of
 Its life is short and particular. The eggs are laid on thyme buds in spring. The caterpillars are tended by one species of ant and eaten by another. The pupae wait out the winter. The adults fly from April to June, and then they are gone until next year. The numbers rise and crash on a cycle of about three years, so that in a bad year a whole colony can seem to vanish.
 What threatens it is the obvious thing and the slow thing. The obvious thing is goats. The Jebeliya Bedouin, who have lived around St Katherine for some fourteen centuries and number about 4,500 today, graze sheep and goats on the mountain, and goats eat thyme. The slow thing is heat. A model built by James and Martin Hoyle found the butterfly could survive the goats eating more than half the thyme, but would collapse once average temperatures rose past a threshold. The International Union for Conservation of Nature listed it as Critically Endangered in 2012.
 Against that, there is this. The Jebeliya have an old institution called the hilf, a sworn agreement among families to leave a piece of mountain ungrazed for a season so that it can recover. It had fallen out of use. In the 2000s, working with the protectorate and the Nottingham ecologists, they revived it. They declared a hilf on the slopes of Gebel Safsafa for the butterfly: no goats among the thyme while the caterpillars are feeding. In February 2023 the protectorate reported that numbers at Farsh Shoeib and at a second patch, Farsh Loza, were rising.
-No photograph of it could be cleared for print, so we drew it; the plate is at the foot of this page. On a ledge in the mountain picture above it, in April, if the goats have kept away and the winter was not too warm, there will be a scattering of grey-blue flecks on the thyme. Each one carries a species.`;
+No photograph of it could be cleared for print, which is why the picture on this page is of its mountain and not of the animal. On a ledge in that picture, in April, if the goats have kept away and the winter was not too warm, there will be a scattering of grey-blue flecks on the thyme. Each one carries a species.`;
 
+
+const scales = `Two scales. The largest animal on this page, Basilosaurus isis, grew to 18 metres and has been dead for about 37 million years. The smallest, the Sinai baton blue, has a forewing under a centimetre and has been known to science for 52 years. Egypt covers a little over a million square kilometres; the butterfly uses seven of them.
+Between the two lie the things a visitor is more likely to meet. There are the hoopoe on a Cairo lawn, the dorcas gazelle of the Western Desert and the Nile crocodile, now confined to Lake Nasser above the High Dam. Egypt has 500 or so recorded species of bird; its Nile valley is a flyway between Europe and Africa each spring and autumn. Storks, cranes and birds of prey pass over Suez in their tens of thousands.`;
 
 export default {
   template: 'two',
@@ -37,13 +40,6 @@ export default {
       caption: 'Looking east from the peak of Ras Safsaf, in the Sinai mountains above St Katherine, in January 1913. The butterfly lives on patches of thyme on ledges like these, above 1,800 metres.',
       credit: 'STEREOGRAPH: UNDERWOOD & UNDERWOOD, 1913 · LIBRARY OF CONGRESS' }
   ],
-  body: [whales, whalesSide, butterfly],
-  // The stat and the 'Two scales' box give way to the drawn plate of the butterfly (coordinates are the built page's own).
-  _layout: [
-    { remove: { type: 'stat', nth: 0 } },
-    { remove: { type: 'body', nth: 3 } },
-    { add: { type: 'image', x: 10, y: 364, w: 100.7, h: 101, img: 'p05-butterfly', treatment: 'none', fit: 'cover', posX: 50, posY: 0,
-      caption: 'Drawn for this issue from the description, measurements and photographs in Mike James\'s paper of 2006. In life the male is brilliant blue above and the female dark brown; the band on the hindwing beneath is orange, printed here in the red of this paper\'s drawings.',
-      credit: 'DRAWING: THE WORLD POST · AFTER JAMES (2006) AND NAKAMURA (1975)' } }
-  ]
+  body: [whales, whalesSide, butterfly, scales],
+  stat: [{ number: '7', unit: 'km²', label: 'the entire known range of the Sinai baton blue, all of it above 1,800 metres and within three kilometres of the town of St Katherine.' }]
 };
