@@ -368,9 +368,9 @@ for c in CROSSINGS:
     for la, lo in (c['from'], c['to']):
         x, y = npj(la, lo); o.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="0.6" fill="{style[0]}"/>')
     if c.get('label'):
-        mid = gc(c['from'], c['to'], 2).split(' L')[1].split(',')
+        pts_ = gc(c['from'], c['to'], 40).replace('M', '').split(' L'); mid = pts_[max(0, min(40, round(c.get('at', 0.5) * 40)))].split(',')
         o.append(f'<text x="{float(mid[0]):.2f}" y="{float(mid[1]) + c.get("dy", -1.5):.2f}" text-anchor="middle" font-size="2.1" font-style="italic" fill="{style[0]}">{c["label"]}</text>')
-for name, la, lo, anc in [('New York',40.71,-74.0,'end'),('St John’s',47.56,-52.71,'start'),('Reykjavík',64.14,-21.9,'start'),('London',51.5,-0.12,'start'),('Lisbon',38.72,-9.14,'start'),('Boston',42.36,-71.06,'end'),('Halifax',44.65,-63.57,'end')]:
+for name, la, lo, anc in [('New York',40.71,-74.0,'start'),('St John’s',47.56,-52.71,'start'),('Reykjavík',64.14,-21.9,'start'),('London',51.5,-0.12,'start'),('Lisbon',38.72,-9.14,'start'),('Boston',42.36,-71.06,'end'),('Halifax',44.65,-63.57,'end')]:
     x, y = npj(la, lo); o.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="0.6" fill="{INK}"/><text x="{x+(1.3 if anc=="start" else -1.3):.2f}" y="{y+0.8:.2f}" text-anchor="{anc}" font-size="2.1" font-family="Oswald">{name}</text>')
 for text, la, lo, size in [('IRELAND',51.0,-9.5,2.6),('BRITAIN',54.0,-2.0,2.4),('FRANCE',47.0,2.0,2.4),('SPAIN',40.5,-3.5,2.4),('ICELAND',65.0,-18.5,2.4),('GREENLAND',63.0,-44.0,2.4),('NEWFOUNDLAND',49.0,-56.5,2.0),('CANADA',52.0,-70.0,2.6),('UNITED STATES',43.5,-76.0,2.4),('NORTH ATLANTIC OCEAN',48.0,-33.0,3.4),('PORTUGAL',39.5,-8.2,1.8)]:
     x, y = npj(la, lo); o.append(f'<text x="{x:.2f}" y="{y:.2f}" text-anchor="middle" font-size="{size}" font-family="Oswald" letter-spacing="0.7" fill="#8d877b">{text}</text>')
@@ -382,6 +382,89 @@ ATL_CAPTION = json.loads(os.environ.get('ATL_CAPTION', '[]'))
 for i, line in enumerate(ATL_CAPTION):
     o.append(f'<text x="{NX+3}" y="{NY+NH+5+i*3.4}" font-size="2.4" font-style="italic" fill="{SOFT}">{line}</text>')
 print('atlantic inset scale ratio', round((nk / 1.0) and (k / nk), 1))
+
+# ---------- two islands at the edge: a plan of the Great Blasket and a profile of Skellig Michael
+PX, PY, PW, PH = 10.0, 10.0, 150.0, 118.0
+o.append(f'<rect x="{PX}" y="{PY}" width="{PW}" height="{PH}" fill="#fff" stroke="{INK}" stroke-width="0.35"/>')
+o.append(f'<text x="{PX+3}" y="{PY+5.8}" font-size="3.8" font-family="Oswald" font-weight="500" letter-spacing="0.8">TWO ISLANDS AT THE EDGE</text>')
+o.append(f'<text x="{PX+3}" y="{PY+9.6}" font-size="2.4" font-style="italic" fill="{SOFT}">Left, the Great Blasket and its sound, drawn to scale and simplified; right, Skellig Michael in profile from the south, heights doubled for clarity.</text>')
+# the Blasket plan: kilometres east and north of the island’s north-eastern tip
+BS = 8.6; BX0, BY0 = PX + 48.0, PY + 44.0
+def bp(x, y): return BX0 + x * BS, BY0 - y * BS
+def bpoly(pts, fill, stroke=INK, wdt=0.3, dash=None):
+    d = 'M' + ' L'.join(f'{x:.2f},{y:.2f}' for x, y in (bp(*q) for q in pts)) + 'Z'
+    o.append(f'<path d="{d}" fill="{fill}" stroke="{stroke}" stroke-width="{wdt}"' + (f' stroke-dasharray="{dash}"' if dash else '') + '/>')
+o.append(f'<rect x="{PX+2}" y="{PY+12}" width="78" height="66" fill="{SEA}"/>')
+o.append(f'<clipPath id="blasketclip"><rect x="{PX+2}" y="{PY+12}" width="78" height="66"/></clipPath><g clip-path="url(#blasketclip)">')
+island = [(0,0),(-0.25,0.32),(-0.8,0.48),(-1.5,0.40),(-2.2,0.12),(-2.9,-0.32),(-3.5,-0.85),(-4.1,-1.55),(-4.65,-2.35),(-4.45,-2.62),(-3.8,-2.15),(-3.15,-1.6),(-2.5,-1.1),(-1.8,-0.75),(-1.1,-0.5),(-0.5,-0.32),(-0.15,-0.2)]
+bpoly(island, LAND)
+mainland = [(1.15,0.55),(1.45,0.42),(1.75,0.55),(1.9,0.95),(2.25,1.3),(2.45,1.75),(2.3,2.2),(2.6,2.7),(3.2,3.2),(4.5,3.4),(4.5,-3.5),(3.3,-2.4),(2.6,-1.6),(2.15,-1.1),(1.85,-0.6),(1.6,-0.1),(1.3,0.2)]
+bpoly(mainland, LAND)
+bpoly([(0.55,1.05),(0.85,1.2),(1.05,1.08),(0.95,0.85),(0.65,0.82)], LAND)   # Beginish
+o.append('</g>')
+o.append(f'<rect x="{PX+2}" y="{PY+12}" width="78" height="66" fill="none" stroke="{INK}" stroke-width="0.25"/>')
+def blabel(text, x, y, size=2.3, italic=True, fill=SOFT, anchor='middle', rot=0, fam=None, ls=0):
+    px_, py_ = bp(x, y)
+    st = f'font-size="{size}" fill="{fill}" text-anchor="{anchor}"' + (' font-style="italic"' if italic else '') + (f' font-family="{fam}"' if fam else '') + (f' letter-spacing="{ls}"' if ls else '')
+    tr = f' transform="rotate({rot} {px_:.2f} {py_:.2f})"' if rot else ''
+    o.append(f'<text x="{px_:.2f}" y="{py_:.2f}" {st}{tr}>{text}</text>')
+blabel('AN BLASCAOD MÓR · THE GREAT BLASKET', -2.4, -1.05, 2.4, False, INK, rot=29, fam='Oswald', ls=0.5)
+blabel('An Trá Bhán, the White Strand', -0.9, 0.85, 2.0)
+o.append(f'<line x1="{bp(-0.55,0.42)[0]:.2f}" y1="{bp(-0.55,0.42)[1]:.2f}" x2="{bp(-0.75,0.72)[0]:.2f}" y2="{bp(-0.75,0.72)[1]:.2f}" stroke="{SOFT}" stroke-width="0.2"/>')
+vx, vy = bp(-0.55, 0.05)
+for i in range(7):   # the village, a handful of roofs on the north-facing slope
+    o.append(f'<rect x="{vx-2.6+ (i%4)*1.3:.2f}" y="{vy-0.9+(i//4)*1.1:.2f}" width="0.8" height="0.6" fill="{INK}"/>')
+blabel('the village, left in 1953', 0.15, -0.62, 2.0, anchor='start')
+blabel('Beginish', 0.8, 1.42, 1.9)
+blabel('Blasket Sound', 1.05, -1.75, 2.4, rot=-62)
+blabel('Dunmore Head', 1.75, 0.2, 2.0, anchor='start')
+blabel('Dún Chaoin · Dunquin', 2.75, 2.35, 2.2, anchor='start', italic=False, fill=INK, fam='Oswald')
+o.append(f'<circle cx="{bp(2.55,2.3)[0]:.2f}" cy="{bp(2.55,2.3)[1]:.2f}" r="0.7" fill="{INK}"/>')
+blabel('the pier', 2.65, 1.75, 1.9, anchor='start')
+blabel('Slea Head', 2.3, -1.45, 2.0, anchor='start')
+blabel('THE MAINLAND', 3.35, -1.6, 2.4, False, '#a39d91', fam='Oswald', ls=0.8, rot=-90)
+blabel('ATLANTIC', -3.4, 0.15, 2.6, False, '#a39d91', fam='Oswald', ls=1.2)
+bx0, by0 = bp(-4.6, -3.1)
+o.append(f'<rect x="{bx0:.2f}" y="{by0:.2f}" width="{BS:.2f}" height="1.0" fill="{INK}"/><rect x="{bx0+BS:.2f}" y="{by0:.2f}" width="{BS:.2f}" height="1.0" fill="#fff" stroke="{INK}" stroke-width="0.25"/>')
+o.append(f'<text x="{bx0:.2f}" y="{by0-1.0:.2f}" font-size="2.0" font-family="Oswald" text-anchor="middle">0</text><text x="{bx0+2*BS:.2f}" y="{by0-1.0:.2f}" font-size="2.0" font-family="Oswald" text-anchor="middle">2 km</text>')
+o.append(f'<text x="{PX+3}" y="{PY+PH-3.2}" font-size="2.2" font-style="italic" fill="{SOFT}">Great Blasket: 5.2 km long, 160 people in 1911, 21 on the day it was left. Skellig Michael: 12 km out, 21.9 hectares, peaks of 218 and 185 m.</text>')
+# the Skellig profile, from the south: metres across and up, with the height doubled
+SKX, SKY = PX + 84.0, PY + 70.0
+sk = 0.078; vex = 2.0
+def sp(xm, hm): return SKX + xm * sk, SKY - hm * sk * vex
+o.append(f'<rect x="{PX+82}" y="{PY+12}" width="66" height="66" fill="none" stroke="{INK}" stroke-width="0.25"/>')
+o.append(f'<text x="{PX+84}" y="{PY+16.2}" font-size="2.6" font-family="Oswald" font-weight="500" letter-spacing="0.6">SCEILG MHICHÍL · SKELLIG MICHAEL</text>')
+prof = [(0,0),(30,40),(70,95),(110,140),(150,185),(190,218),(230,205),(270,170),(300,150),(330,135),(360,130),(390,140),(430,160),(470,178),(510,185),(545,178),(580,150),(620,110),(660,70),(700,35),(740,0)]
+d = 'M' + ' L'.join(f'{x:.2f},{y:.2f}' for x, y in (sp(*q) for q in prof)) + 'Z'
+o.append(f'<path d="{d}" fill="{LAND}" stroke="{INK}" stroke-width="0.35"/>')
+o.append(f'<rect x="{PX+82}" y="{SKY:.2f}" width="66" height="{PY+78-SKY:.2f}" fill="{SEA}"/><line x1="{PX+82}" y1="{SKY:.2f}" x2="{PX+148}" y2="{SKY:.2f}" stroke="{INK}" stroke-width="0.3"/>')
+for h in (50, 100, 150, 200):
+    x, y = sp(0, h); o.append(f'<line x1="{PX+82.5}" y1="{y:.2f}" x2="{PX+85}" y2="{y:.2f}" stroke="{SOFT}" stroke-width="0.2"/><text x="{PX+85.6}" y="{y+0.7:.2f}" font-size="1.9" fill="{SOFT}">{h} m</text>')
+# the steps: from Blind Man’s Cove on the east side up to the saddle and on to the monastery
+steps = [(700,30),(640,80),(560,115),(470,125),(400,130),(360,130),(420,152),(480,172),(510,180)]
+o.append(f'<path d="M' + ' L'.join(f'{x:.2f},{y:.2f}' for x, y in (sp(*q) for q in steps)) + f'" fill="none" stroke="{RED}" stroke-width="0.5" stroke-dasharray="0.7 0.6"/>')
+for i, (xm, hm) in enumerate([(500,186),(515,188),(530,186),(508,192),(523,193)]):   # the beehive cells on the shelf
+    x, y = sp(xm, hm); o.append(f'<path d="M{x-1.1:.2f},{y:.2f} a1.1,1.1 0 0 1 2.2,0Z" fill="#fff" stroke="{INK}" stroke-width="0.25"/>')
+lx, ly = sp(120, 56); o.append(f'<rect x="{lx-0.6:.2f}" y="{ly-3.2:.2f}" width="1.2" height="3.2" fill="#fff" stroke="{INK}" stroke-width="0.25"/>')
+def slabel(text, xm, hm, size=2.0, anchor='middle', fill=SOFT, italic=True, dx=0, dy=0):
+    x, y = sp(xm, hm); o.append(f'<text x="{x+dx:.2f}" y="{y+dy:.2f}" font-size="{size}" text-anchor="{anchor}" fill="{fill}"' + (' font-style="italic"' if italic else '') + f'>{text}</text>')
+slabel('South Peak, 218 m', 190, 218, dy=-1.6)
+slabel('the hermitage', 232, 200, 1.8, anchor='start', dx=1.5, dy=4.0)
+slabel('Christ’s Saddle, 130 m', 362, 130, 1.9, dy=5.5)
+slabel('the monastery: six cells, two oratories', 515, 196, 1.9, dy=-2.2)
+slabel('about 600 steps', 470, 120, 1.9, fill=RED, dy=5.5)
+slabel('Blind Man’s Cove, the landing', 700, 30, 1.8, anchor='end', dx=-1.5, dy=-1)
+slabel('the lighthouse, 1826', 120, 56, 1.8, anchor='start', dx=1.5, dy=-2.2)
+slabel('SEA LEVEL', 10, 0, 1.8, anchor='start', dy=2.6, italic=False)
+o.append(f'<rect x="{sp(560,0)[0]:.2f}" y="{SKY+2.2:.2f}" width="{100*sk:.2f}" height="0.9" fill="{INK}"/><rect x="{sp(660,0)[0]:.2f}" y="{SKY+2.2:.2f}" width="{100*sk:.2f}" height="0.9" fill="#fff" stroke="{INK}" stroke-width="0.25"/><text x="{sp(548,0)[0]:.2f}" y="{SKY+3.1:.2f}" font-size="1.8" font-family="Oswald" text-anchor="end">200 m across</text>')
+o.append(f'<text x="{PX+84}" y="{PY+76.6}" font-size="1.9" font-style="italic" fill="{SOFT}">Schematic; the steps and buildings are placed, not surveyed.</text>')
+# the facts beneath, in two columns
+for col, lines_ in enumerate([
+    ['THE GREAT BLASKET, CO. KERRY', 'Three miles off Dún Chaoin at the end of the Dingle', 'peninsula. A village of fishermen and Irish speakers', 'that produced three of the best books in the language', 'between 1929 and 1936. After a young man died in', 'January 1947 with no boat able to cross for a doctor,', 'the islanders asked to be moved; the state took the', 'last of them off on 17 November 1953. Page 11.'],
+    ['SKELLIG MICHAEL, CO. KERRY', 'A sandstone pyramid 12 km into the Atlantic. Monks', 'built six stone cells on its shelf some time before', 'the ninth century; the Annals of Ulster record the', 'Vikings carrying off the abbot Étgal in 824. A', 'lighthouse since 1826; a World Heritage Site since', '1996; 180 visitors a day between mid-May and the', 'end of September, when the sea allows. Page 11.']]):
+    for i, line in enumerate(lines_):
+        bold = (i == 0)
+        o.append(f'<text x="{PX+3+col*74}" y="{PY+83.5+i*3.3:.2f}" font-size="{2.4 if bold else 2.2}"' + (' font-family="Oswald" font-weight="500" letter-spacing="0.5"' if bold else f' font-style="italic" fill="{SOFT}"') + f'>{line}</text>')
 
 # ---------- key to the symbols
 LX, LY, LW, LH = IX + IW - 74, IY + IH + 8, 74.0, 50.0
