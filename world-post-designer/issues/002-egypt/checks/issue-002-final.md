@@ -11,7 +11,7 @@ Date: 14 December 2026. Build: `node issues/002-egypt/build.mjs` at FILLS=85, al
 | Field Notes | 0 | 0 | 0 |
 | Headline | 0 | 0 | 0 |
 
-Result line: `CLEAN`. Every picture frame carries a picture at 300 DPI or better at its frame size (the Roberts lithograph on page 13 is the one exception, at about 240 DPI from the Library of Congress master, which is the best copy available).
+Result line: `CLEAN`. Every picture frame carries a picture at 300 DPI or better at its frame size (the Tarkhan dress on page 12 is the one exception, at about 225 DPI from the only free photograph, which is 680 px wide).
 
 ## Proofs looked at
 
@@ -44,7 +44,7 @@ Three reports in this folder (`factcheck-A.md`, pages 1–5; `factcheck-B.md`, p
 
 ## Pictures
 
-Sources and licences for all 24 files are in `images/CREDITS.md`. Wikimedia Commons could not be used for this issue (the client was rate-limited throughout), so every photograph comes from the Library of Congress, the Metropolitan Museum of Art or NASA, and six pictures are drawings made for the issue. Three subjects could not be pictured and the copy says so: the Sinai baton blue butterfly, Dinshaway village in 1906 and the Tarkhan dress itself (its tomb-mate linen is shown instead).
+Sources and licences for all 25 files are in `images/CREDITS.md`. Wikimedia Commons could not be read by this session (rate-limited throughout), so the three Commons files were downloaded by the publisher and handed over on 14 December: the 1906 court photograph for the Dinshaway page, Nic McPhee's photograph of the Tarkhan dress (CC BY-SA 2.0) and the Cleveland Museum of Art's CC0 copy of the Roberts plate, which replaces the softer Library of Congress scan. The rest come from the Library of Congress, the Metropolitan Museum of Art and NASA, and six pictures are drawings made for the issue. One subject could not be pictured and the copy says so: the Sinai baton blue butterfly.
 
 ## Published
 

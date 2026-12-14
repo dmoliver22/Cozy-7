@@ -32,13 +32,21 @@ export default {
   headline: ['The oldest dress in the world spent 64 years in a bag of rags', '250 million loaves a day, at a fifth of a pound each'],
   dateline: [{ place: 'TARKHAN · LONDON', date: '1913 · 1977 · 2016' }, { place: 'CAIRO', date: '1977 · 1 JUNE 2024 · 2026' }],
   image: [
-    { img: 'p12-linen',
-      caption: 'Linen from the same tomb: a piece of gauze-like cloth from Mastaba 2050 at Tarkhan, the grave the dress was found beside, woven in about 3000 BC and now in the Metropolitan Museum of Art, New York. We could not clear a photograph of the dress itself for print.',
-      credit: 'PHOTOGRAPH: THE METROPOLITAN MUSEUM OF ART, 14.4.76 · CC0' },
+    { img: 'p12-dress',
+      caption: 'The dress itself, in its case at the Petrie Museum in London in 2008, pleats and all. The hem is gone, so nobody knows how long it was.',
+      credit: 'PHOTOGRAPH: NIC McPHEE, 2008 · CC BY-SA 2.0' },
     { img: 'p12-baker',
       caption: 'A baker at work in Alexandria in about 1905, photographed for a stereograph card. The round loaf has changed less than the price.',
       credit: 'STEREOGRAPH: KEYSTONE VIEW COMPANY, 1905 · LIBRARY OF CONGRESS' }
   ],
   body: [dress, cloth, bread, word],
-  stat: [{ number: '5', unit: 'loaves a day', label: 'per person on a ration card, at 20 piastres each; more than 70 million people were entitled to them in 2024.' }]
+  stat: [{ number: '5', unit: 'loaves a day', label: 'per person on a ration card, at 20 piastres each; more than 70 million people were entitled to them in 2024.' }],
+  // the dress photograph is a portrait and only 600 px wide, so its frame is 68 mm; the Met linen fills the rest of the column as a strip
+  _layout: [
+    { find: { type: 'image', nth: 0 }, set: { w: 68, h: 112 } },
+    { add: { type: 'image', x: 291, y: 31, w: 31, h: 112, img: 'p12-linen',
+      caption: 'Linen from the same tomb, close up: gauze from Mastaba 2050, now in the Met, New York.',
+      credit: 'THE MET, 14.4.76 · CC0' } },
+    { find: { type: 'body', nth: 1 }, set: { y: 147, h: 81 } }
+  ]
 };

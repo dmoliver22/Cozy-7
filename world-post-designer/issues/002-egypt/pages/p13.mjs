@@ -31,7 +31,7 @@ export default {
   image: [
     { img: 'p13-roberts', treatment: 'none',
       caption: 'The well as David Roberts drew it in 1838, lithographed by Louis Haghe. The reading was taken against the column.',
-      credit: 'LITHOGRAPH AFTER DAVID ROBERTS · LIBRARY OF CONGRESS' },
+      credit: 'LITHOGRAPH AFTER DAVID ROBERTS, 1849 · CLEVELAND MUSEUM OF ART · CC0' },
     { img: 'p13-column', treatment: 'none',
       caption: 'The column, drawn to scale. Nineteen cubits of 54 centimetres, each divided into palms and fingers. The marks that decided the year are named.',
       credit: "DRAWING: THE WORLD POST · AFTER THE PLATES OF THE DESCRIPTION DE L'ÉGYPTE, 1809" }

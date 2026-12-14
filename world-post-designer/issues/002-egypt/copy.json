@@ -408,11 +408,11 @@
    ],
    "image": [
     {
-     "caption": "Tanta, the market town of the central Delta, photographed in 1903. Dinshaway lies about thirty kilometres to the south, in the same flat country of cotton fields, canals and pigeon towers. No photograph of the village in 1906 could be cleared for print.",
-     "credit": "STEREOGRAPH: WILLIAM H. RAU, 1903 · LIBRARY OF CONGRESS",
-     "src": "issues/002-egypt/images/p06-tanta.jpg",
-     "naturalW": 1873,
-     "naturalH": 1892
+     "caption": "Prisoner number 48 leaving the court at Shibin el-Kom under sentence of death, 27 June 1906, in a retouched photograph as an illustrated paper printed it in July 1906. The paper's own caption called the men culprits and presumed number 48 to be Mohamed Zahran, one of the four who were hanged.",
+     "credit": "PHOTOGRAPH, 1906, PHOTOGRAPHER UNKNOWN · PUBLIC DOMAIN",
+     "src": "issues/002-egypt/images/p06-trial.jpg",
+     "naturalW": 1885,
+     "naturalH": 1276
     }
    ],
    "body": [
@@ -881,11 +881,11 @@
    ],
    "image": [
     {
-     "caption": "Linen from the same tomb: a piece of gauze-like cloth from Mastaba 2050 at Tarkhan, the grave the dress was found beside, woven in about 3000 BC and now in the Metropolitan Museum of Art, New York. We could not clear a photograph of the dress itself for print.",
-     "credit": "PHOTOGRAPH: THE METROPOLITAN MUSEUM OF ART, 14.4.76 · CC0",
-     "src": "issues/002-egypt/images/p12-linen.jpg",
-     "naturalW": 1233,
-     "naturalH": 1230
+     "caption": "The dress itself, in its case at the Petrie Museum in London in 2008, pleats and all. The hem is gone, so nobody knows how long it was.",
+     "credit": "PHOTOGRAPH: NIC McPHEE, 2008 · CC BY-SA 2.0",
+     "src": "issues/002-egypt/images/p12-dress.jpg",
+     "naturalW": 600,
+     "naturalH": 900
     },
     {
      "caption": "A baker at work in Alexandria in about 1905, photographed for a stereograph card. The round loaf has changed less than the price.",
@@ -906,6 +906,42 @@
      "number": "5",
      "unit": "loaves a day",
      "label": "per person on a ration card, at 20 piastres each; more than 70 million people were entitled to them in 2024."
+    }
+   ],
+   "_layout": [
+    {
+     "find": {
+      "type": "image",
+      "nth": 0
+     },
+     "set": {
+      "w": 68,
+      "h": 112
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 291,
+      "y": 31,
+      "w": 31,
+      "h": 112,
+      "caption": "Linen from the same tomb, close up: gauze from Mastaba 2050, now in the Met, New York.",
+      "credit": "THE MET, 14.4.76 · CC0",
+      "src": "issues/002-egypt/images/p12-linen.jpg",
+      "naturalW": 1233,
+      "naturalH": 1230
+     }
+    },
+    {
+     "find": {
+      "type": "body",
+      "nth": 1
+     },
+     "set": {
+      "y": 147,
+      "h": 81
+     }
     }
    ]
   },
@@ -937,10 +973,10 @@
     {
      "treatment": "none",
      "caption": "The well as David Roberts drew it in 1838, lithographed by Louis Haghe. The reading was taken against the column.",
-     "credit": "LITHOGRAPH AFTER DAVID ROBERTS · LIBRARY OF CONGRESS",
+     "credit": "LITHOGRAPH AFTER DAVID ROBERTS, 1849 · CLEVELAND MUSEUM OF ART · CC0",
      "src": "issues/002-egypt/images/p13-roberts.jpg",
-     "naturalW": 652,
-     "naturalH": 1102
+     "naturalW": 913,
+     "naturalH": 1265
     },
     {
      "treatment": "none",

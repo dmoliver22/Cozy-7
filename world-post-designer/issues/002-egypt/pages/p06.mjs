@@ -32,9 +32,9 @@ export default {
   dateline: [{ place: 'DINSHAWAY, MENOUFIA', date: '13 TO 28 JUNE 1906' }],
   byline: ['From our correspondent in the Delta'],
   image: [
-    { img: 'p06-tanta',
-      caption: 'Tanta, the market town of the central Delta, photographed in 1903. Dinshaway lies about thirty kilometres to the south, in the same flat country of cotton fields, canals and pigeon towers. No photograph of the village in 1906 could be cleared for print.',
-      credit: 'STEREOGRAPH: WILLIAM H. RAU, 1903 · LIBRARY OF CONGRESS' }
+    { img: 'p06-trial',
+      caption: 'Prisoner number 48 leaving the court at Shibin el-Kom under sentence of death, 27 June 1906, in a retouched photograph as an illustrated paper printed it in July 1906. The paper\'s own caption called the men culprits and presumed number 48 to be Mohamed Zahran, one of the four who were hanged.',
+      credit: 'PHOTOGRAPH, 1906, PHOTOGRAPHER UNKNOWN · PUBLIC DOMAIN' }
   ],
   body: [opening, main],
   pullquote: [{ text: 'The sentences were ordered to be carried out in public on the scene of the outrage.', attribution: 'Sir Edward Grey, Foreign Secretary, House of Commons, 2 July 1906' }],
