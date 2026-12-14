@@ -26,7 +26,6 @@ How old. The whales of Wadi al-Hitan swam here some 37 to 40 million years ago (
 const image = {
   img: 'p09-map', treatment: 'none',
   caption: 'Eastern half: Cairo and the Delta, the Nile valley south through Minya and Luxor to Aswan and Abu Simbel, the Eastern Desert, the Red Sea coast with Wadi al-Jarf, the Suez Canal and its lakes, and the Sinai peninsula, with a plan of Greater Cairo inset. The numbered places are listed on the facing page.',
-  placeholder: 'MAP TO COMMISSION, RIGHT HALF: the Nile from Luxor to Aswan, Lake Nasser and Abu Simbel; the Eastern Desert and Red Sea coast with Wadi al-Jarf and Wadi al-Hitan on the facing half; the Suez Canal with Port Said, the Great Bitter Lake and Suez; Sinai with Mount Catherine and St Katherine. Same style and scale as the left half, meeting it exactly at the fold.',
   credit: 'MAP: THE WORLD POST · COASTLINES AND RIVERS: NATURAL EARTH, PUBLIC DOMAIN'
 };
 
@@ -34,5 +33,12 @@ export default {
   template: 'map',
   image: [image],
   body: [key, geography],
-  map: { wallmap: { image: [{ img: 'p09-map-tall', treatment: image.treatment, caption: image.caption, placeholder: image.placeholder, credit: image.credit }], body: [keyShort] } }
+  map: { wallmap: { image: [{ img: 'p09-map-tall', treatment: image.treatment, caption: image.caption, credit: image.credit }], body: [keyShort],
+    // Headline only: the drawing carries its own key and footer at the bottom right, so the template's key box and Nile statistic come off
+    _layout: [
+      { remove: { type: 'stat', nth: 0 } },
+      { remove: { type: 'body', nth: 0 } },
+      { remove: { type: 'kicker', nth: 1 } },
+      { remove: { type: 'box', nth: 0 } }
+    ] } }
 };

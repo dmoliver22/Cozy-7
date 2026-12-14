@@ -49,7 +49,6 @@ const note = `Egypt is drawn here at one scale on both pages, with the fold runn
 const image = {
   img: 'p08-map', treatment: 'none',
   caption: 'The World Post map of Egypt, western half: the Mediterranean coast from Sollum to Alexandria, the Western Desert with Siwa, the Qattara Depression and the Great Sand Sea, the Fayum and Wadi al-Hitan, and the western Delta. Hassanein\'s camel route of 1923 runs down the far left. The numbers refer to the list below; the drawing continues across the fold.',
-  placeholder: 'MAP TO COMMISSION, LEFT HALF: a two-page illustrated map of Egypt in engraving style. This half holds the Mediterranean coast from Sollum to Alexandria, the Western Desert with Siwa, the Qattara Depression and the Great Sand Sea, Uweinat in the far south-west corner, the Delta, Cairo and the Fayum, and the Nile valley south to Luxor. Mountains hachured, oases as palm symbols, the river in a double line, the numbered story sites in circles. The halves must meet exactly at the fold.',
   credit: 'MAP: THE WORLD POST · COASTLINES AND RIVERS: NATURAL EARTH, PUBLIC DOMAIN'
 };
 
@@ -58,5 +57,12 @@ export default {
   image: [image],
   body: [places, note],
   stat: [{ number: '95%', unit: '', label: 'of Egyptians, by the usual reckoning, live on the land along the Nile and in the Delta, which is about five per cent of the country.' }],
-  map: { wallmap: { image: [{ img: 'p08-map-tall', treatment: image.treatment, caption: image.caption, placeholder: image.placeholder, credit: image.credit }], body: [{ text: placesShort, columns: 2, gutter: 4, size: 8, gap: 0.2 }] } }
+  map: { wallmap: { image: [{ img: 'p08-map-tall', treatment: image.treatment, caption: image.caption, credit: image.credit }], body: [{ text: placesShort, columns: 2, gutter: 4, size: 8, gap: 0.2 }],
+    // Headline only: the template puts the places box at the bottom left, across Hassanein's route between Kufra and Arkenu;
+    // it moves to the empty desert east of the Gilf Kebir, where nothing is drawn
+    _layout: [
+      { find: { type: 'box', nth: 0 }, set: { x: 200, y: 330, w: 101.33, h: 72 } },
+      { find: { type: 'kicker', nth: 1 }, set: { x: 204, y: 335 } },
+      { find: { type: 'body', nth: 0 }, set: { x: 204, y: 344, w: 93.33, h: 56 } }
+    ] } }
 };
