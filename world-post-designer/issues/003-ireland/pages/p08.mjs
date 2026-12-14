@@ -67,7 +67,7 @@ export default {
   image: [image],
   body: [places, note],
   stat: [{ number: '499', unit: 'km', label: 'of border between the Republic of Ireland and Northern Ireland, which is part of the United Kingdom. The map shows the whole island; the border is the heavy line.' }],
-  map: { wallmap: { image: [{ img: 'p08-map-tall', treatment: image.treatment, caption: image.caption, credit: image.credit }], body: [{ text: placesShort, columns: 2, gutter: 4, size: 7.6, gap: 0.15 }],
+  map: { wallmap: { image: [{ img: 'p08-map-tall', treatment: image.treatment, caption: image.caption, credit: image.credit }], body: [{ text: placesShort, columns: 2, gutter: 4, size: 8, gap: 0.15 }],
     _layout: [
       { find: { type: 'box', nth: 0 }, set: { x: 14, y: 300, w: 140, h: 151 } },
       { find: { type: 'kicker', nth: 1 }, set: { x: 18, y: 305, w: 132 } },

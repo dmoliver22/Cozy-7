@@ -44,7 +44,7 @@ Traditional; the three verses most often sung, as printed together in a Glasgow 
 
 const almanac = `St Patrick's Day falls on Wednesday 17 March. It has been a public holiday since an Act of 1903, pushed through Parliament by a Limerick member, James O'Mara; Waterford held Ireland's first parade that year, two days early, on the Sunday. For thirty-four years, from 1927 to 1961, the pubs were shut by law on the day. Dublin's St Patrick's Festival, founded in 1995 and first held in 1996, now runs for several days around the 17th; every town has a parade, and the smallest are the best.
 The spring equinox is on Saturday 20 March, at 20:24 Universal Time. The clocks go forward an hour at 1 a.m. on Sunday 28 March, which in 2027 is also Easter Sunday.
-The sun rises in Dublin at 7.14 on 1 March and sets at 6.01; on 31 March, in summer time, it rises at 7.02 and sets at 7.56. The day lengthens by more than two hours in the month.
+The sun rises in Dublin at 7.13 on 1 March and sets at 6.02; on 31 March, in summer time, it rises at 7.01 and sets at 7.57. The day lengthens by more than two hours in the month.
 March at Dublin Airport, by the thirty-year averages of 1991 to 2020: 6.6 degrees, with 51 millimetres of rain on about sixteen days, three and three-quarter hours of sun a day, and five or six nights of air frost.
 In season: purple-sprouting broccoli, leeks, kale, the last of the parsnips and swedes, forced rhubarb, wild garlic in the woods, mussels and oysters, Dublin Bay prawns, and the first spring lamb for Easter.`;
 
