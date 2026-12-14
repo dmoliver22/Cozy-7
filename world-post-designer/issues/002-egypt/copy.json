@@ -515,14 +515,784 @@
     }
    ]
   },
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {}
+  {
+   "template": "map",
+   "image": [
+    {
+     "treatment": "none",
+     "caption": "The World Post map of Egypt, western half: the Mediterranean coast from Sollum to Alexandria, the Western Desert and its oases, the Delta, Cairo and the Nile valley south to Luxor. The numbers refer to the list below; the drawing continues across the fold.",
+     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p08-map. Save the file in images/ and re-run the build; see images/CREDITS.md for the link.",
+     "credit": "MAP: THE WORLD POST · COASTLINES AND RIVERS: NATURAL EARTH, PUBLIC DOMAIN"
+    }
+   ],
+   "body": [
+    "1. Great Bitter Lake, Suez Canal · front page, 2\n2. Mohamed Mahmoud Khalil Museum, Giza · front page\n3. Alexandria: the Needle, the tram, the Pillar · 3, 14\n4. Dendera, Qena · 3\n5. Port Said · 3\n6. Almaza airfield, Cairo · 3\n7. Ramses Square, Cairo · 3\n8. Qubbet el-Hawa, Aswan · 4\n9. Oxyrhynchus (el-Bahnasa), Minya · 4\n10. Wadi al-Hitan, Fayum · 5\n11. Gebel Safsafa, St Katherine, South Sinai · 5\n12. Dinshaway, Menoufia · 6\n13. Ben Ezra Synagogue, Fustat, Old Cairo · 7\n14. Sollum, Kufra road and Uweinat · 10\n15. Deir el-Medina and the Valley of the Kings, Luxor · 11, 14\n16. Tarkhan, near Kafr Ammar · 12\n17. The Nilometer, Roda Island, Cairo · 13, 14\n18. Shali, Siwa Oasis · 14\n19. Wadi al-Jarf, Red Sea coast · 14\n20. Tura quarries, Helwan · 14\n21. Abu Simbel, Aswan · 14",
+    "Egypt is drawn here at one scale on both pages, with the fold running north to south through the Nile valley near Minya. Coastlines, lakes and the river follow the public-domain Natural Earth data; the roads and railways are simplified. Place names are given in the forms used in this issue. The ships of the Yellow Fleet (1) are drawn at anchor where they lay, in the Great Bitter Lake, and are not to scale."
+   ],
+   "stat": [
+    {
+     "number": "95%",
+     "unit": "",
+     "label": "of Egyptians, by the usual reckoning, live on the land along the Nile and in the Delta, which is about five per cent of the country."
+    }
+   ],
+   "map": {
+    "wallmap": {
+     "image": [
+      {
+       "treatment": "none",
+       "caption": "The World Post map of Egypt, western half: the Mediterranean coast from Sollum to Alexandria, the Western Desert and its oases, the Delta, Cairo and the Nile valley south to Luxor. The numbers refer to the list below; the drawing continues across the fold.",
+       "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p08-map-tall. Save the file in images/ and re-run the build; see images/CREDITS.md for the link.",
+       "credit": "MAP: THE WORLD POST · COASTLINES AND RIVERS: NATURAL EARTH, PUBLIC DOMAIN"
+      }
+     ],
+     "body": [
+      {
+       "text": "1. Great Bitter Lake · 1, 2\n2. Khalil Museum, Giza · 1\n3. Alexandria · 3, 14\n4. Dendera · 3\n5. Port Said · 3\n6. Almaza, Cairo · 3\n7. Ramses Square, Cairo · 3\n8. Qubbet el-Hawa, Aswan · 4\n9. Oxyrhynchus · 4\n10. Wadi al-Hitan · 5\n11. Gebel Safsafa, Sinai · 5\n12. Dinshaway · 6\n13. Fustat, Old Cairo · 7\n14. Sollum and Uweinat · 10\n15. Deir el-Medina, Luxor · 11, 14\n16. Tarkhan · 12\n17. Roda Island, Cairo · 13\n18. Shali, Siwa · 14\n19. Wadi al-Jarf · 14\n20. Tura · 14\n21. Abu Simbel · 14",
+       "columns": 2,
+       "gutter": 4,
+       "size": 8,
+       "gap": 0.2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "template": "map",
+   "image": [
+    {
+     "treatment": "none",
+     "caption": "Eastern half: the Nile valley from Luxor south to Aswan and Abu Simbel, the Eastern Desert, the Red Sea coast with Wadi al-Jarf, the Suez Canal and its lakes, and the Sinai peninsula. The numbered places are listed on the facing page.",
+     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p09-map. Save the file in images/ and re-run the build; see images/CREDITS.md for the link.",
+     "credit": "MAP: THE WORLD POST · COASTLINES AND RIVERS: NATURAL EARTH, PUBLIC DOMAIN"
+    }
+   ],
+   "body": [
+    "Hachured peak: mountain, with its height in metres\nPalm symbol: oasis\nDouble line: the Nile and the Suez Canal\nSingle line: main railway\nDotted line: governorate boundary\nNumber in a circle: where a story in this issue happened\nSmall dot: other place named in this issue\nStipple: sand sea and desert plateau\nScale bar and compass at the foot of the fold",
+    "How far. Egypt covers about a million square kilometres, four times the area of the United Kingdom, and nearly all of it is desert. The Nile crosses the country from the Sudanese border to the sea in about 1,500 kilometres, and almost everyone lives within sight of it. The Suez Canal, opened on 17 November 1869, is 193 kilometres long from Port Said to Suez and has no locks; it is the lake in the middle of it, the Great Bitter Lake, that held fourteen ships for eight years (page 2). From Sollum on the Libyan border to Uweinat in the far south-west, Ahmed Hassanein's camels covered some 3,500 kilometres by the long way round (page 10).\nHow high. The highest point is Mount Catherine in South Sinai, 2,629 metres; its neighbour Gebel Safsafa holds the whole world of a butterfly (page 5). The lowest is the floor of the Qattara Depression in the Western Desert, 133 metres below the sea, among the lowest places in Africa. The Great Pyramid of Khufu stood about 147 metres high when Merer's boats were bringing its casing stones from Tura (page 14); it has lost its top nine metres since. The Nile at Cairo once rose by several metres every summer, and the column on Roda Island measured exactly how many (page 13).\nHow old. The whales of Wadi al-Hitan swam here some 37 to 40 million years ago (page 5). The linen dress from Tarkhan was woven more than 5,000 years ago (page 12), and Merer's papyri were written about 2560 BC (page 14). The tomb-builders' village at Deir el-Medina was lived in for about four centuries from around 1500 BC (page 11). The Nile record kept on Roda Island begins in AD 622 (page 13), the letters of the Cairo Geniza in the ninth century (page 7), and the tram of Alexandria, which ran until last April, in 1863 (page 14)."
+   ],
+   "map": {
+    "wallmap": {
+     "image": [
+      {
+       "treatment": "none",
+       "caption": "Eastern half: the Nile valley from Luxor south to Aswan and Abu Simbel, the Eastern Desert, the Red Sea coast with Wadi al-Jarf, the Suez Canal and its lakes, and the Sinai peninsula. The numbered places are listed on the facing page.",
+       "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p09-map-tall. Save the file in images/ and re-run the build; see images/CREDITS.md for the link.",
+       "credit": "MAP: THE WORLD POST · COASTLINES AND RIVERS: NATURAL EARTH, PUBLIC DOMAIN"
+      }
+     ],
+     "body": [
+      "Hachured peak: mountain, height in metres\nPalm: oasis\nDouble line: Nile and Suez Canal\nSingle line: main railway\nDotted line: governorate boundary\nNumber in a circle: a story in this issue\nSmall dot: other place named in this issue\nScale bar and compass at the foot of the fold"
+     ]
+    }
+   }
+  },
+  {
+   "template": "people",
+   "section": "PEOPLE",
+   "image": [
+    {
+     "caption": "Ahmed Hassanein Bey with his theodolite in the Libyan Desert in 1923, from the account he wrote for the National Geographic Magazine of September 1924. The instrument fixed the position of two oases that no published map had shown.",
+     "credit": "PHOTOGRAPH: NATIONAL GEOGRAPHIC MAGAZINE, SEPTEMBER 1924 · PUBLIC DOMAIN · VIA WIKIMEDIA COMMONS",
+     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p10-theodolite. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+    }
+   ],
+   "kicker": [
+    "THE DESERT, THE PALACE AND THE BRIDGE"
+   ],
+   "headline": [
+    "The Olympic fencer who found the lost oases and raised a king"
+   ],
+   "deck": [
+    "Ahmed Hassanein crossed the Libyan Desert by camel in 1923 and came back with two oases, a gold medal and photographs of giraffes carved by people who had never seen a camel. He then ran a king's household, and died in the rain on a Cairo bridge."
+   ],
+   "dateline": [
+    {
+     "place": "GIZA · UWEINAT · CAIRO",
+     "date": "1889 – 1946"
+    }
+   ],
+   "byline": [
+    "Written and researched by The World Post"
+   ],
+   "pullquote": [
+    {
+     "text": "There are no camels among the carvings, and one cannot penetrate to this oasis now except with camels.",
+     "attribution": "Ahmed Hassanein on the rock art of Uweinat, 1924, as quoted by the archaeologists who followed him"
+    }
+   ],
+   "body": [
+    "The photograph was taken in New York in March 1924 and printed in the Detroit Free Press under a caption that got most of it right: Professor F. Darriculat, left, and A. M. Hassanein Bey, who represent Egypt in the Olympic Games. Two men in fencing whites, foils crossed. The one on the right had, eight months earlier, walked out of the Libyan Desert at El Obeid in Sudan after some 2,200 miles by camel, and nobody at the fencing hall seems to have thought it worth mentioning.\nAhmed Mohamed Hassanein was born in Giza in 1889. He read law in Cairo and then went up to Balliol College, Oxford, where among other things he fenced. He fenced for Egypt at the Antwerp Olympics of 1920 and again at Paris in 1924, where he placed tenth in the épée. That alone would earn a man a footnote. It is the least interesting thing about him.\nIn December 1922 he left Sollum, on the Mediterranean coast where Egypt meets Libya, with a small caravan, a theodolite and a camera, and turned south. The journey took eight months. He went by way of Kufra, the oasis capital of the Senussi order, round the western edge of the Great Sand Sea, across Darfur and on to El Obeid, where the railway began. The Royal Geographical Society, which does not hand out its Founder's Medal lightly, gave him one the following year for his journey to Kufra and Darfur, in those five words.\nWhat the five words leave out is the middle of the trip. South of Kufra, in country that no map showed with any confidence, he found two mountains with water. The first was Arkenu, which Arab travellers had spoken of for thirty years and nobody had fixed. The second was Uweinat, a great mass of rock on what is now the meeting point of Egypt, Libya and Sudan, whose springs were unknown even to the Senussi at Kufra. He was the first to put it on a published map, in 1923, and the first to report what was carved on its rocks: giraffes, lions, ostriches and gazelles, cut into the stone by people who lived there when it was green. He noticed something about the pictures. There were no camels among them, and nobody could reach the place now except by camel. The artists had known the giraffe, which had long since left the region, and not the camel. So they must be very ancient. He was right. The rock art of Uweinat is now reckoned to be thousands of years older than the pyramids, and surveyors were still recording new figures there in 2025.\nThe journey itself was of the kind that kills people. The caravan carried its water between wells that could be many days apart, and in the sand sea there were none. He fixed his position by theodolite and the stars at night and wrote up each day's march by lamplight, and he photographed everything: the dunes, the camels, the Senussi notables on whose goodwill the whole enterprise depended, the carvings. He came out at the far end eight months after he had gone in, with his notebooks and his photographic plates intact.\nThe National Geographic Magazine ran his account in September 1924, with his photographs and his map. King Fuad made him a Bey. His book, The Lost Oases, came out in 1925 with an introduction by Sir Rennell Rodd, who opened by observing that a traveller honoured with the Founder's Medal of the Royal Geographical Society needed no introduction, and then supplied one. The book is out of copyright and freely available, and it is good: dry, observant, modest about the dangers and exact about the water. A decade later the motorists who went looking for the legendary lost oasis of Zerzura, Ralph Bagnold, Pat Clayton and the Hungarian Count Almásy whom a novel later turned into the English Patient, drove to Uweinat with his map.\nThen he went indoors. In 1935 King Fuad chose him to take the crown prince, Farouk, to England and supervise his schooling. When Fuad died in April 1936 Hassanein brought the sixteen-year-old boy home to be king, and stayed at his side: chamberlain, then chief of the royal cabinet, the man between the palace, the British Embassy and the politicians in the years when Egypt was independent on paper and occupied in fact. He was raised to Pasha. He was also, by every account, the one adult in the palace whom the young king respected, which made him the most important man in Egypt whom nobody outside Egypt had heard of.\nThe test of that came on the night of 4 February 1942, when British tanks surrounded Abdeen Palace and the ambassador, Sir Miles Lampson, gave the king a choice between appointing a prime minister of Britain's liking and abdicating. By the standard accounts Hassanein was among the men in the room who told Farouk to give way, and he did. The king never forgave the humiliation. His chamberlain spent the rest of the war trying to repair what that night had broken, between a sulking monarch and an embassy that had shown its hand.\nThere was talk. Queen Nazli, Farouk's mother, widowed at 41, was said to be in love with her son's chamberlain, and one account, repeated in popular histories and absent from the serious ones, has the two of them secretly married in 1942 by the Sheikh of al-Azhar. We print it as what it is: a rumour that half of Cairo believed and nobody has proved.\nOn 19 February 1946, in the rain, his car collided with a British Army lorry on the Qasr al-Nil bridge in the middle of Cairo, and he was killed. He was 56. The official report blamed the weather. Within a week Al-Ahram was asking in a headline what the engineers' report really said, and there are Egyptians who do not believe the official version now. The lorry belonged to the army whose departure from Egypt he had spent a decade trying to negotiate.\nQueen Nazli left Egypt that year and never came back. The architect Hassan Fathy, who had married Hassanein's sister Aziza, designed a mausoleum for him in the old Mamluk style, and about 1950 his body was moved into it; a Cairo magazine reported that it had cost 22,000 Egyptian pounds. Fathy was by then building his village of mud brick for the people of Gourna, across the river from Luxor, the subject of his book Architecture for the Poor, and his brother-in-law's tomb is an unusual thing among his works, a grand one. Farouk lasted until 1952.\nHassanein's afterlife has been quieter than his life. His book is read by desert travellers and almost nobody else. He turns up in the acknowledgments of an American mystery novel set among the Egyptologists, and in the footnotes of the books about Almásy, who got the film. Time magazine, in the week of his death, headed its account of him Saga in Sand, and then the world moved on to other sagas.\nThe desert kept the better memorial. On the rocks of Uweinat the giraffes are still there, where a fencer with a camel and a camera found them, photographed them, and wrote down why they mattered. That is the whole of the explorer's job, and he did it in a single season, between one Olympic Games and the next."
+   ],
+   "_layout": [
+    {
+     "find": {
+      "type": "body",
+      "nth": 0
+     },
+     "set": {
+      "h": 203
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 374,
+      "w": 150,
+      "h": 81,
+      "caption": "Hassanein, right, with his fencing master Professor F. Darriculat in New York, March 1924, five months before the Paris Olympics, where he placed tenth in the épée.",
+      "credit": "PHOTOGRAPH: KADEL & HERBERT, DETROIT FREE PRESS, 16 MARCH 1924 · PUBLIC DOMAIN",
+      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p10-fencing. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 164,
+      "y": 374,
+      "w": 80,
+      "h": 81,
+      "treatment": "none",
+      "caption": "His route, as the National Geographic printed it in 1924: Sollum to El Obeid by way of Kufra, Arkenu and Uweinat.",
+      "credit": "NATIONAL GEOGRAPHIC MAGAZINE, 1924 · PUBLIC DOMAIN",
+      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p10-map. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     }
+    },
+    {
+     "add": {
+      "type": "stat",
+      "x": 248,
+      "y": 374,
+      "w": 74,
+      "h": 81,
+      "number": "2,200",
+      "unit": "miles",
+      "label": "by camel, Sollum to El Obeid, December 1922 to the summer of 1923: about 3,500 kilometres, most of it where no map was reliable."
+     }
+    }
+   ]
+  },
+  {
+   "template": "lead",
+   "section": "HISTORY",
+   "sectionhead": [
+    {
+     "text": "HISTORY",
+     "sub": "One episode, told from the documents"
+    }
+   ],
+   "headline": [
+    "The men who cut the royal tombs walked out shouting that they were hungry"
+   ],
+   "deck": [
+    "In the 29th year of Ramesses III the crew of the Valley of the Kings, weeks behind on their rations, sat down behind a temple. The scribe's report survives in Turin."
+   ],
+   "dateline": [
+    {
+     "place": "DEIR EL-MEDINA, THEBES",
+     "date": "ABOUT 1157 BC"
+    }
+   ],
+   "byline": [
+    "From our correspondent at Luxor"
+   ],
+   "image": [
+    {
+     "treatment": "none",
+     "caption": "The report of the scribe Amennakhte on the strikes of year 29, written in hieratic, the everyday script of the New Kingdom. The roll is now in the Museo Egizio in Turin, which calls it the Strike Papyrus.",
+     "credit": "PHOTOGRAPH: MUSEO EGIZIO, TURIN · CC0",
+     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p11-strike. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+    }
+   ],
+   "body": [
+    "The village had no name that anyone remembers. The Egyptians called it the Place of Truth, and the men who lived in it called themselves the crew. Their job, for some four hundred years, was to cut and paint the tombs of the kings in the valley on the far side of the hill. The ruin is known today by its Arabic name, Deir el-Medina, and it is the best-documented working community of the ancient world, because the crew wrote everything down.\nThey were not slaves. They were salaried craftsmen, paid by the state in grain, with fish, vegetables, oil and firewood delivered to the village, a working week of eight days followed by two days off, and a scribe who kept the attendance register. The grain was the wage. It came from the granaries of the great temples on the edge of the fields, and in good years it came on time.\nIn the 29th year of the reign of Ramesses III, about 1157 BC, it stopped coming. The king had fought off invaders from Libya and from the sea, and the state, by every sign in the papyri of the period, was short of grain and of order. The crew's rations fell weeks into arrears. The men complained to their foremen, and the foremen to the scribes, and nothing arrived.\nSo the crew did something that nobody, as far as the written record goes, had done before. They put down their tools, walked out past the guard posts that sealed off the royal necropolis, and sat down behind one of the great mortuary temples on the edge of the cultivation. As they passed the checkpoint, the scribe recorded, they were shouting. What they shouted was: we are hungry.\nThe scribe was Amennakhte, the scribe of the Tomb, the official in charge of the crew's paperwork. His report of that year's trouble was written on a long roll of papyrus that is now in the Museo Egizio in Turin, where it is known, with some understatement, as the Strike Papyrus. Guinness World Records lists it as the first recorded strike in history. The scholars who read hieratic prefer a longer phrase, the earliest recorded collective labour action, which means the same thing and is harder to fit on a banner.",
+    "The temple the men sat behind was the funerary temple of Thutmose III, a king who had been dead for three centuries. The museum's translation of the papyrus gives their words at the checkpoint and then a line of accounting that explains them. It is eighteen days this month, the scribe wrote, that the men go and sit at the back of the funerary temple. Their grain had been due at the start of the month. On the eighteenth day there was still none, and by one account the crew had been reduced to buying their own wheat.\nThe officials came out to talk to them. There were speeches, and the men swore great oaths. Two days later, by the translation that historians of labour now quote, they put their case in words that could go into any strike bulletin printed since. The prospect of hunger and thirst has driven us to this. There is no clothing, there is no ointment, there is no fish, there are no vegetables. Send to Pharaoh, our good lord, about it, and send to the vizier, our superior, that we may be supplied with provisions.\nOintment sounds like a luxury. It was not. In the dry heat of the Theban hills, oil for the skin was issued as a ration, like bread, and its absence was felt as a wrong. The list is the list of a household that has run out of everything at once.\nThat was the first walkout. By the account in the standard histories there were three that year, and some were held at night, by torchlight. The men moved from temple to temple along the edge of the desert: to Medinet Habu, the vast mortuary temple of the reigning king himself, still under construction; back to the temple of Thutmose; and on to the Ramesseum, the temple of Ramesses the Great, whose granaries were among the largest in the land. There, the record says, they loudly demanded grain, meat, oil and vegetables.\nWhat strikes a reader three thousand years on is how little anyone seems to have thought of punishing them. Nobody was flogged. Nobody was arrested. The crew were specialists, the only men in Egypt who knew how to cut a king's tomb, and everybody involved seems to have known it. Instead the system creaked into motion. The officials sent for grain, and some grain came; then it ran out again, and the men went out again. The scribe recorded each round with the same flat care he gave to deliveries of firewood.\nAnother scribe, Neferhotep, wrote a letter that went up the chain of command towards the king. We are exceedingly impoverished, it says. All supplies for us that are from the treasury, that are from the granary and that are from the storehouse have been allowed to be exhausted. Let our lord make for us a means for keeping alive. Indeed we are dying besides. We do not live at all. The last sentence is as close to despair as the Egyptian official register ever gets.\nWhy did the grain stop? The crew blamed the officials between them and the granaries, and they may have been right. The larger answer lies in the reign. Ramesses III was the last great king of the New Kingdom, and his thirty-odd years on the throne were spent holding together a state that was coming apart: wars on two frontiers, a court full of factions, temples that owned more of the country's grain than the crown did. The men of the Place of Truth were simply the first to feel it and the first to say so in a form that survived. The last strike reported on the papyrus, the museum notes, took place in January of the following year.\nWithin three years the king was dead, and not of old age. The court papers of the trial that followed describe a conspiracy hatched in his own harem, and a scan of his mummy in 2012 found that his throat had been cut. His successors reigned briefly and poorly. Within a century or so the royal tombs stopped being cut, raiding parties from the western desert made the west bank unsafe, and the crew abandoned the village for the shelter of the temple walls at Medinet Habu, where they had once sat down in protest. Sand filled the houses, which is why the houses, and the papers in them, survived.\nThe papers are the point. Because the crew could read, and because they wrote on the one material that cost nothing, flakes of limestone from the tomb spoil, the village has left behind laundry lists, love songs, lawsuits, letters, a register of who was absent and why (see the panel), and a strike report. From these it is possible to know a Bronze Age community of a few dozen families better than any town in Europe before the late Middle Ages. We know the names of their dogs. We know that they argued with their wives and came to work with hangovers, because the scribe wrote that down too.\nAnd we know what they shouted at the checkpoint. It is the only sentence of theirs most people will ever hear, and it is a good one to be remembered by. They were hungry, they said so, and they sat down until somebody listened."
+   ],
+   "pullquote": [
+    {
+     "text": "There is no clothing, there is no ointment, there is no fish, there are no vegetables.",
+     "attribution": "The crew of the royal tomb to the officials of Thebes, year 29 of Ramesses III"
+    }
+   ],
+   "stat": [
+    {
+     "number": "18",
+     "unit": "days",
+     "label": "into the month the men had waited for their grain when they walked out and sat down behind the temple of Thutmose III, by the scribe's own count."
+    }
+   ],
+   "_layout": [
+    {
+     "remove": {
+      "type": "image",
+      "nth": 1
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 220.67,
+      "y": 322,
+      "w": 101.33,
+      "h": 133,
+      "pattern": "rules",
+      "border": 0.3,
+      "borderColor": "ink",
+      "fill": "#ffffff"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 224.67,
+      "y": 325.5,
+      "w": 93.33,
+      "h": 7,
+      "text": "THE REGISTER · WHY THE MEN DID NOT COME TO WORK",
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 224.67,
+      "y": 334,
+      "w": 93.33,
+      "h": 118,
+      "columns": 1,
+      "size": 9.6,
+      "leading": 1.5,
+      "gap": 0.3,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "A century before the strike, in year 40 of Ramesses II, about 1250 BC, the crew's scribe kept the attendance of forty workmen on a flake of limestone. It is now in the British Museum, catalogued as EA 5634, and it covers about 280 days of the year. Only about seventy of them appear to have been full working days.\nAgainst each absence the scribe wrote a reason. The ones that have been read with confidence include: brewing beer; embalming brother; scorpion bit him; drinking with Khonsu. Khonsu was a man in the village, not the moon god of the same name.\nTen men were marked off because a wife or daughter was, in the scribe's phrase, in purification, which is understood to mean menstruating. Why that kept a man from the tomb, scholars do not agree.\nIllness accounts for more days than anything else; two entries name diseases of the eyes, and one workman, Aapehti, appears again and again, simply as sick. The village kept a physician on its books, and a scorpion charmer."
+     }
+    }
+   ]
+  },
+  {
+   "template": "two",
+   "section": "THE OBJECT · HOW IT WORKS",
+   "kicker": [
+    "THE OBJECT · A GARMENT FROM THE FIRST KINGS",
+    "HOW IT WORKS · SUBSIDISED BREAD"
+   ],
+   "headline": [
+    "The oldest dress in the world spent 64 years in a bag of rags",
+    "250 million loaves a day, at a fifth of a pound each"
+   ],
+   "dateline": [
+    {
+     "place": "TARKHAN · LONDON",
+     "date": "1913 · 1977 · 2016"
+    },
+    {
+     "place": "CAIRO",
+     "date": "1977 · 1 JUNE 2024 · 2026"
+    }
+   ],
+   "image": [
+    {
+     "caption": "The Tarkhan dress in its case at the Petrie Museum of Egyptian Archaeology, University College London. The pleated sleeves and bodice survive; the hem does not.",
+     "credit": "PHOTOGRAPH: NIC MCPHEE · WIKIMEDIA COMMONS · CC BY-SA 2.0",
+     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p12-dress. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+    },
+    {
+     "caption": "A baker at work in Alexandria in about 1905, photographed for a stereograph card. The round loaf has changed less than the price.",
+     "credit": "STEREOGRAPH: KEYSTONE VIEW COMPANY, 1905 · LIBRARY OF CONGRESS",
+     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p12-baker. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+    }
+   ],
+   "body": [
+    "In 1913 Flinders Petrie, the most prolific digger Egyptology has ever had, was clearing a cemetery at Tarkhan, about 60 kilometres south of Cairo on the west bank of the Nile. The graves there belong to the very beginning of Egyptian history, the generation or two around the first kings. Outside one large mud-brick tomb, Mastaba 2050, his workmen found a heap of linen. It was bagged, numbered and sent to London with everything else, and there, in the storerooms of University College, it lay for 64 years as what the labels called funerary rags.\nIn 1977 the college's textiles went to the Victoria and Albert Museum's conservation workshop to be cleaned. Sorting through the pile before washing it, the conservators found, folded among the rags, a complete garment: a linen shirt or dress with a pleated bodice and long pleated sleeves, made from three pieces of cloth sewn together with the care of a tailor rather than the haste of an undertaker. It was inside out. When they turned it, they found something that no reproduction conveys. At the elbows, and under the arms, the linen was creased, the way a shirt creases on a person who wears it. Somebody had lived in this.\nSheila Landi of the V&A and Rosalind Hall of the Petrie Museum published the find in 1979, and the dress went on display at University College's Petrie Museum, where it still is. The trouble was proving how old it was. Petrie's tomb was early, but the linen had been found outside it, not in it, and a date obtained in the 1980s came from other cloth in the heap, not the dress. For thirty years the claim that this was the oldest woven garment in the world was repeated in guidebooks and doubted in seminars.\nIn 2015 Alice Stevenson, then the museum's curator, asked Michael Dee of the Oxford Radiocarbon Accelerator Unit whether he could settle it. He could, if she would let him cut a piece off. The sample weighed 2.24 milligrams, lighter than a grain of rice. Linen is good material for the method, because flax grows in a single season and so carries the carbon of one year. The result came back in 2016: the flax for the dress was harvested between 3482 and 3102 BC, with 95 per cent confidence, most probably in the century either side of 3250 BC. It was just so small, Dee said, so I am actually pleased, and somewhat surprised, we were able to produce a date.\nThat makes it the oldest woven garment known anywhere, and more precisely the oldest piece of tailored clothing, cut and sewn to a body rather than wrapped round one. Older scraps of cloth exist, from Turkey and the Judaean desert, but they are scraps. This is a dress, or a shirt; the hem is missing, so nobody can say how long it was, and the museum, with a scholar's caution, calls it a dress because that is what it has always been called.\nIts wearer was alive when the first kings were uniting the valley and the Delta, before the pyramids, before hieroglyphs settled into a system, before almost everything we picture when we picture Egypt. The grave it came from was rich, and the wear suggests the owner put it on more than once. Who they were, what they looked like, whether the dress went into the tomb on a body or in a bundle, no one knows. The creases are the only portrait we have.",
+    "What the cloth says. The dress is woven from flax at 22 to 23 threads per centimetre one way and 13 to 14 the other, which is fine work, and the weaver ran a faint grey stripe along the warp for decoration. The body is a single straight piece 76 centimetres wide. The sleeves and the bodice are knife-pleated, a technique Egyptians went on using for three thousand years, and the pleats have held. Where the hem should be, the linen simply stops: it was torn or cut, in antiquity or in the heap, and the lower part has never been found. Landi and Hall called it, in the careful title of their 1979 paper, an ancient Egyptian linen tunic; the museum calls it a dress; National Geographic, reporting the 2016 date, called it the oldest shirt. All three are defensible, and none can be proved.\nThe garment is small. The museum does not say who it fitted, and we will not guess. What it does say is that the creasing at the elbows and under the arms was made by wearing, not by folding. The dress was clothing before it was an offering, and a person before it was an object.",
+    "Every day the bakeries of Egypt turn out about 250 million round, bran-flecked loaves of aish baladi, country bread, under a state programme that sells each one for 20 piastres: a fifth of an Egyptian pound, less than half a US cent. That is about 100 billion loaves a year, and by the Supply Ministry's reckoning it takes about 8.5 million tonnes of wheat. In 2024 more than 70 million of the country's 105 million people were entitled to the bread, five loaves a day each, on a card.\nThe card is the machine that makes the system work. In April 2014 the government tried something else in Port Said: a smart card for each family, swiped at the bakery counter, allowing five loaves per person per day, 150 a month. Loaves not taken were credited as points that could be spent on sugar, oil and other rationed goods in the first ten days of the next month. The minister of supply at the time, Khaled Hanafi, explained the thinking to Reuters: a motivation was needed, so we came up with a system to give citizens points for the bread that they do not use. The ministry said Port Said's wheat consumption fell by 30 per cent. By October the cards were national.\nThe price is the part nobody touches. The 5-piastre loaf dates from the late 1980s, and for 36 years no government dared change the number. Instead the loaf changed. It weighed about 150 grams in the 1980s, 130 by the 2010s, then 120 in 2014, 110 in 2016 and 90 since August 2020. In October 2026 officials floated 70. On 29 May 2024 the prime minister, Mostafa Madbouly, finally announced that from 1 June the loaf would cost 20 piastres. He said the state was spending between 110 and 115 billion pounds a year on bread and getting 5 billion back. Even the new price, the supply minister told Reuters, covered about 16 per cent of what a loaf cost to make.\nEgyptians took it quietly, which surprised people who remembered 1977. On 17 January that year the government of Anwar Sadat announced cuts to the subsidies on a range of staples. The cheap baladi loaf itself was not on the list, but finer bread, sugar, tea, rice and cooking oil were, and the distinction was lost on the street. For two days Cairo, Alexandria, Suez and other cities rioted. About 80 people died, hundreds were hurt and more than a thousand were arrested before the army restored order and the government, on the afternoon of 19 January, cancelled every increase. Sadat called it an uprising of thieves. His successors called it a lesson, and left the loaf alone for the rest of the century.\nIn 2024 there were complaints rather than riots. We now have to pay 20 pounds to get the same quota of bread we used to get for 5, a cleaner told the Cairo weekly Watani. We are barely getting by, a pensioner told Reuters. The ministry said it had received no complaints.\nWhat is changing now is not the price but the list. From 1 June 2026 new rules decided who deserved the card. A child at a private school with fees above 20,000 pounds a year was grounds for removal, among other tests, and by July about 850,000 people had been struck off, with fifteen days to appeal online. The government has said it wants to fold the bread subsidy into a cash allowance on the card, and to try the idea first in Beheira governorate from January 2027. Reports citing unnamed officials have put the number who might eventually lose the bread at 10 to 12 million.\nThe wheat comes mostly from abroad. Egypt imports about 12.5 million tonnes a year, among the largest totals of any country, and in 2024 about 80 per cent of it came from Russia. When the war in Ukraine cut one supplier in 2022, Egypt bought more from the other, and in late 2026 it was signing for Polish wheat too. A quarter of a billion loaves a day have to come from somewhere, and most of the somewhere is the Black Sea.",
+    "The word Egyptians use for bread is aish, and aish also means life. Everywhere else in the Arab world bread is khubz; only Egypt eats life. The ordinary phrase for earning a living is akl el aish, eating bread. The riots of 1977 are remembered as the bread uprising, and the chant of the revolution of 2011 began with the word: bread, freedom, social justice. The loaf reaches the shops by bicycle, on long wooden racks balanced on the carrier's head through the Cairo traffic, a trade with its own skill and its own casualties. An anthropologist's paper on buying baladi bread in Cairo is titled Care and Conveyance, which is about right. Politicians who have forgotten everything else about 1977 remember the bicycles."
+   ],
+   "stat": [
+    {
+     "number": "5",
+     "unit": "loaves a day",
+     "label": "per person on a ration card, at 20 piastres each; more than 70 million people were entitled to them in 2024."
+    }
+   ]
+  },
+  {
+   "template": "lead",
+   "section": "THE LEDGER",
+   "sectionhead": [
+    {
+     "text": "THE LEDGER",
+     "sub": "A long record, and the people who kept it"
+    }
+   ],
+   "headline": [
+    "Sixteen cubits and the city feasted. Twelve, and it starved."
+   ],
+   "deck": [
+    "Each summer from AD 622 into the twentieth century a keeper went down a well on Roda Island and read the height of the Nile. The numbers form the longest record of its kind."
+   ],
+   "dateline": [
+    {
+     "place": "RODA ISLAND, CAIRO",
+     "date": "AD 715 TO 1970"
+    }
+   ],
+   "byline": [
+    "From our correspondent in Cairo"
+   ],
+   "image": [
+    {
+     "treatment": "none",
+     "caption": "The well of the Nilometer on Roda Island as David Roberts drew it on his Egyptian journey of 1838 and 1839, published as a lithograph by Louis Haghe between 1846 and 1849. The reading was taken against the column in the middle.",
+     "credit": "LITHOGRAPH: LOUIS HAGHE AFTER DAVID ROBERTS · LIBRARY OF CONGRESS · NO KNOWN RESTRICTIONS",
+     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p13-roberts. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+    },
+    {
+     "treatment": "none",
+     "caption": "The column, drawn to scale. Nineteen cubits of 54 centimetres, each divided into palms and fingers. The marks that decided the year are named.",
+     "credit": "DRAWING: THE WORLD POST · AFTER THE PLATES OF THE DESCRIPTION DE L'ÉGYPTE, 1809",
+     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p13-column. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+    }
+   ],
+   "body": [
+    "The well is still there. It stands at the southern tip of Roda Island, in the middle of the Nile at Cairo, under a conical roof that is newer than it looks, beside a palace that is newer still. You go down a flight of stone steps into a square shaft lined with cut stone, and in the middle of the shaft, rising from a millstone on the floor to a Corinthian capital near the roof, is an eight-sided column of marble scored with lines. The lines are cubits. For about thirteen hundred years the most important number in Egypt was read off them.\nThe number was the height of the flood. Every summer, when the rains of the Ethiopian highlands came down the Blue Nile, the river at Cairo rose by several metres and spread over the fields of the valley and the Delta, leaving behind the silt that was the only fertiliser the country had. Too little water and the higher fields stayed dry, the harvest failed and the price of grain went through the roof. Too much and the villages drowned, the dykes burst and, the chroniclers say, the plague followed. In between lay a narrow band of cubits in which everyone ate.\nThe band was known to the fingerbreadth. A tradition that goes back to the Arab conquest has the general Amr ibn al-As explaining it to the caliph Umar in the 640s: fourteen cubits gave a sufficient harvest, sixteen an abundant one, seventeen the best of all. At eighteen a quarter of Egypt was under water. Later centuries tightened the scale. Under the Fatimid caliphs, fifteen cubits was the least that kept famine away, sixteen was a full harvest, seventeen a bumper one, and anything over eighteen a disaster.\nSixteen was the number that mattered, because sixteen was the law. Until the column showed sixteen cubits the land tax could not be collected. When it did, the Nilometer was ceremonially anointed, and two or three days later the earthen dam that closed the mouth of the Khalij, the canal that ran through the heart of Cairo, was cut in front of the caliph and the crowds, and the river came into the city to music. In a year when the column did not reach sixteen, the festival was cancelled, and the city prayed and fasted instead.",
+    "The man who read the column was not a priest, though the job had begun with priests. The first nilometer on this spot was built in 715 by Usama ibn Zayd, the official who collected the land tax for the Umayyad caliphs, which tells you what the instrument was for. Its readings, by the account of the medieval geographer Yaqut, were taken by Christians, the heirs of the gauges that the pharaohs and the Romans had kept up and down the river. In March 861 the Abbasid caliph al-Mutawakkil, far away in Samarra, ordered the Nilometer rebuilt and the privilege of measuring the river taken away from the Christians. The well and column you can visit today are, in their bones, his. He never saw them. He was murdered by his own guards that December, a few months after the work was finished.\nThe man who designed it was an astronomer. The biographer Ibn Khallikan names him Ahmad ibn Muhammad al-Hasib, the Reckoner. Other writers name Ahmad al-Farghani, the Alfraganus whose handbook of the heavens was later read in Latin across Europe, and the best modern authorities think the two are the same man. Either way, the Nilometer is a scientific instrument of the ninth century that happens to be made of marble. Its cubit, fixed by the marks on the column, was 54.04 centimetres, and each cubit was divided into seven palms and each palm into four fingers, so that the river could be reported to within two centimetres.\nTo keep it, the governor of Egypt appointed a scholar from Basra named Abu'r-Raddad, who had come to Egypt to teach the sayings of the Prophet. He died in 879 or 880. Three and a half centuries later Yaqut recorded that the supervision of the Nilometer had remained in the hands of his descendants until the present day. Few family businesses anywhere have a longer attested run. The keeper's reading was not a private matter: by the accounts of nineteenth-century visitors it was cried through the streets each day as the river rose, so that a city of several hundred thousand people followed the flood the way cities now follow a cup final.\nWhat makes the column more than a curiosity is that somebody wrote the numbers down, and kept writing them down. The Arabic chroniclers of Egypt recorded the maximum and the minimum of the river in cubits and fingers, year after year, and in the twentieth century two scholars gathered the scattered entries into tables. Prince Omar Toussoun of Alexandria published a three-volume memoir on the history of the Nile in 1925. William Popper of Berkeley followed in 1951 with The Cairo Nilometer, drawn chiefly from the annals of the fifteenth-century historian Ibn Taghribirdi. The series begins in AD 622, the year of the Prophet's flight to Medina, and the minima run without a gap to 1284. With a few gaps the record continues to 1470, and then more thinly into the twentieth century. The climatologists who use it call it the longest annually recorded hydrological series in the world.\nRead the lows and you read the famines. In 1064 the flood failed, and kept failing, for seven years. The chroniclers of the Mustansirite Hardship, named for the Fatimid caliph who reigned through it, say that some forty thousand people starved in Cairo, that dogs were sold for five silver dirhams each, and worse. In 1200 the river failed again. The physician Abd al-Latif of Baghdad, who was in Cairo at the time, wrote down what he saw with a clinical steadiness that is still hard to read: the poor eating the dead, and then the living. In 1201 and 1202, the records say, the well of the Nilometer stayed dry.\nThe numbers hold other things. One historian who counted the years from 622 to 999 found that on average 28 in every hundred fell short. In 1999 a team at the Massachusetts Institute of Technology showed that the low years line up with El Niño in the Pacific, a connection that reaches back a thousand years before anyone had a name for it. In 2017 a group led by the Yale historian Joseph Manning matched the Roda record against the dates of big volcanic eruptions preserved in polar ice and found that in the summer after an eruption the flood averaged 22 centimetres lower. They then turned the same logic on the Ptolemies, whose reigns had no Nilometer tables but plenty of revolts, and found that the revolts tended to follow the eruptions.\nThe ledger stops because the river was stopped. In 1897 the Khalij canal, whose annual opening had been the festival of the Cairo year, began to be filled in for the sake of the drains and a tramline; by 1899 it was a street. In December 1902 the first dam at Aswan closed across the river. The readings at Roda continue, by one count, to 1921 and by another to 1922, but by then the sluices at Aswan were deciding how much water came down, and the number on the column measured engineering rather than weather. Between 1960 and 1970 the High Dam ended the flood altogether. The river at Cairo now rises and falls by order.\nIn 1937 the well, which had silted up, was drained and dug out under Kamil Bey Ghalib of the Ministry of Public Works, and a Swiss geologist named Leo Wehrli went down with a camera and hand-coloured the slides. In them the column stands in a dry pit, the inscriptions in Kufic script that al-Mutawakkil's builders cut around the walls still sharp, and the whole thing looks like what it has become, a monument to a measurement.\nThe building is open. Visitors walk down the steps the keepers used and read the cubits for themselves, out of curiosity now. The district across the water is still called El Manial, which means the Nilometer. And every August the country takes a fortnight's holiday called Wafaa El-Nil, the Fulfilment of the Nile, for a flood that has not come since 1970."
+   ],
+   "pullquote": [
+    {
+     "text": "The supervision of the Nilometer has remained in the hands of his descendants until the present day.",
+     "attribution": "Yaqut al-Hamawi, writing about 1225, on the family of the keeper appointed in 861"
+    }
+   ],
+   "stat": [
+    {
+     "number": "16",
+     "unit": "cubits",
+     "label": "the height the summer flood had to reach on the column before the land tax could be levied and the canal dam cut to let the river into Cairo."
+    }
+   ]
+  },
+  {
+   "template": "shorts",
+   "section": "STRANGE BUT TRUE · SECOND HELPING",
+   "dateline": [
+    {
+     "place": "SIWA OASIS",
+     "date": "1926"
+    },
+    {
+     "place": "BULAQ AND TAHRIR SQUARE, CAIRO",
+     "date": "18 JANUARY 1881 · 17 MARCH 1904"
+    },
+    {
+     "place": "ALEXANDRIA",
+     "date": "8 JANUARY 1863 · 1 APRIL 2026"
+    },
+    {
+     "place": "ALEXANDRIA",
+     "date": "ABOUT AD 300"
+    },
+    {
+     "place": "WADI AL-JARF, RED SEA COAST",
+     "date": "ABOUT 2560 BC · MARCH 2013"
+    },
+    {
+     "place": "DEIR EL-MEDINA, THEBES",
+     "date": "ABOUT 1160 BC"
+    }
+   ],
+   "headline": [
+    "The fortress that stood seven centuries and melted in three days' rain",
+    "The museum's founder is buried in the garden, as he asked",
+    "Africa's oldest tram ran for 163 years. Last April it stopped.",
+    "Pompey's Pillar has nothing to do with Pompey, and never did",
+    "The oldest papyrus in the world is a pyramid builder's timesheet",
+    "'Sister without rival': love songs from the tomb-builders' village"
+   ],
+   "body": [
+    "The old town of Siwa, called Shali, was built in about the thirteenth century on a rock in the middle of the oasis, far out in the Western Desert near the Libyan border. Its walls and houses were made of kershef, the local building material: a mixture of salt, rock and clay.\nFor seven centuries this was a good idea. Kershef is cheap, sets as hard as concrete, keeps out the heat by day and the cold by night, and in a place where it almost never rains it lasts. The town grew upwards inside its wall, storey on storey, until it looked less like a village than a single building.\nIn 1926 it rained for three days. Salt dissolves in water. Much of Shali ran down the hill, and the people of Siwa, who had lived inside it since the Middle Ages, moved out into new houses on the flat ground below.\nFrom 2018 the European Union and an Egyptian firm, Environmental Quality International, spent more than 600,000 dollars putting part of it back with the same mud and salt. The restored quarter was opened in November 2020. Some Siwans complained that the money would have been better spent on the 30,000 living people of the oasis.",
+    "Auguste Mariette came to Egypt in 1850 to buy Coptic manuscripts for the Louvre and stayed to dig. He found the Serapeum at Saqqara, the underground galleries where the sacred bulls were buried, and in 1858 the ruler of Egypt put him in charge of a new Antiquities Service, to stop the export of the past. In 1863 he opened the first national museum of antiquities at Bulaq, on the Cairo waterfront.\nHe died in Cairo on 18 January 1881 and asked to be buried among the antiquities he had spent his life gathering. He was laid in a sarcophagus beside the Bulaq museum. When the collection moved to the new Egyptian Museum on what is now Tahrir Square, completed in July 1902, Mariette moved with it: his tomb was carried to the museum garden.\nA statue of him came from France in February 1904, and the monument, a semicircle of marble holding the sarcophagus and the statue, was inaugurated on 17 March 1904. Around him now stand 26 busts of Egyptian and foreign Egyptologists.\nMuch of the museum's treasure has lately gone to the Grand Egyptian Museum at Giza. Mariette has not. He is still in the garden, where he asked to be.",
+    "Alexandria's tram was older than the Suez Canal. The licence was issued on 16 August 1860, and on 8 January 1863 the first cars, drawn by horses, ran between the city and the seaside suburb of Ramleh. The canal opened six years later. The line went on, through steam and electricity, two world wars, a revolution and the loss of most of the city's foreigners, for 163 years. It was the oldest tramway in Africa, and the city was, with Hong Kong, one of the last places on Earth where double-decker trams ran in ordinary daily service.\nOn 11 February 2026 services were cut back, and on 1 April 2026 the Ramleh line stopped altogether. It is to be rebuilt as an elevated light railway, due in 2027 or 2028. In the weeks before the end, Alexandrians young and old queued for farewell rides, saying goodbye, as one of them put it, not just to a tram but to a piece of the city's soul.\nNobody disputes that the old cars were slow and the track was tired. What the farewell crowds mourned was something else: a thing that had run, in the same streets, since before their great-great-grandparents were born. There are not many of those left anywhere.",
+    "The tallest thing in ancient Alexandria still standing where it was built is a single shaft of red Aswan granite, 20.46 metres high and 2.71 metres thick at the base, weighing by the usual estimate some 285 tonnes, on the hill of the Serapeum in the south of the city. It is one of the largest single-piece columns ever raised anywhere.\nFor seven hundred years it has been called Pompey's Pillar. Pompey had nothing to do with it. He was murdered on an Egyptian beach in 48 BC, and the column went up about 350 years later, between AD 297 and 303, on the orders of a prefect of Egypt named Publius, in honour of the emperor Diocletian, who had just besieged the rebellious city into surrender.\nThe mistake is a misreading. The dedication is in Greek, and the prefect's name, POUPLIOS, was taken by medieval visitors for POMPEIOS. The name stuck, the guidebooks repeated it, and the city of Alexandria has never seen a reason to change it.\nThe Coptic Church still counts its years from the start of Diocletian's reign, in 284, the Era of the Martyrs, for the persecution of Christians that began under him. The column that honours him stands in a city that dates its calendar from the man it hates.",
+    "In March 2013 a French team led by Pierre Tallet and Gregory Marouard was digging at Wadi al-Jarf, a 4,500-year-old harbour 119 kilometres south of Suez, when they found rolls of papyrus by the boat stores. Among them, the oldest written papyri ever found, was the work diary of an official called Merer.\nMerer was an inspector in charge of a gang of about forty boatmen, and his job, in the year after the 13th cattle count of King Khufu, about 2560 BC, was to ferry blocks of fine white limestone from the quarries at Tura to a building site the diary calls Akhet-Khufu, the Horizon of Khufu: the Great Pyramid of Giza. The diary is the only eyewitness record of its construction.\nIt is a timesheet. Day 25, in the edition published by Tallet in 2017: Inspector Merer spends the day with his phyle hauling stones in Tura South; spends the night at Tura South. Day 26: casts off from Tura South, loaded with stone, for Akhet-Khufu. And so on, for months: about 200 blocks a month went downriver. One entry has the gang loading alongside the noble Ankhhaf, the king's half-brother.\nZahi Hawass called it the greatest discovery in Egypt this century. Tallet, who made it, said one must not enlarge this kind of find.",
+    "Papyrus Chester Beatty I was written at Thebes in about 1160 BC, almost certainly in the village of the royal tomb-builders (see page 11), and it is a scribe's own anthology. On the front is a long comic tale, The Contendings of Horus and Seth. On the back the scribe copied out a cycle of seven love songs.\nThe boy and the girl call each other brother and sister, which was the convention and did not mean what it sounds like. The boy sighs, in the translation used by University College London: Sister without rival, most beautiful of all. The girl lies awake and talks to her own heart about him. They are not the oldest love poems in the world, since a Sumerian song for a king is older still, but they are among the earliest to survive anywhere, and the most elaborate set from Egypt.\nScholars have been comparing these songs with the Song of Songs since the papyrus was published in 1931, and the family resemblance, the orchards, the gazelles, the beloved as a sister, is hard to miss.\nThe roll is now in the Chester Beatty Library in Dublin, where next month's issue happens to be going. The men who copied out love songs in the village also went on strike (page 11)."
+   ],
+   "_layout": [
+    {
+     "remove": {
+      "type": "body",
+      "nth": 7
+     }
+    },
+    {
+     "remove": {
+      "type": "headline",
+      "nth": 7
+     }
+    },
+    {
+     "remove": {
+      "type": "dateline",
+      "nth": 7
+     }
+    },
+    {
+     "remove": {
+      "type": "body",
+      "nth": 6
+     }
+    },
+    {
+     "remove": {
+      "type": "headline",
+      "nth": 6
+     }
+    },
+    {
+     "remove": {
+      "type": "dateline",
+      "nth": 6
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 10,
+      "y": 349,
+      "w": 154,
+      "h": 106,
+      "fill": "#efe8d8",
+      "border": 0
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 14,
+      "y": 353,
+      "w": 146,
+      "h": 7,
+      "text": "THE MONTH AHEAD · EGYPT IN FEBRUARY 2027",
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 14,
+      "y": 361.5,
+      "w": 146,
+      "h": 91,
+      "columns": 2,
+      "size": 8.6,
+      "leading": 1.38,
+      "gap": 0.2,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "Ramadan is expected to begin on Monday 8 February, subject to the sighting of the new moon on the evening of Sunday 7 February; Dar al-Ifta makes the announcement. Eid al-Fitr falls in March.\nThe 58th Cairo International Book Fair, with Qatar as guest of honour, is due to close on 2 February.\n3 February is the 52nd anniversary of the death of Umm Kulthum, in 1975. Her museum stands beside the Nilometer on Roda Island (page 13).\nIn the Coptic calendar the month of Amshir begins on 8 February. The Fast of Nineveh runs from Monday 22 to Wednesday 24 February; Great Lent begins on 8 March and Coptic Easter falls on 2 May.\nOn 22 February, at sunrise, the sun reaches the innermost sanctuary of the Great Temple at Abu Simbel, one of two days a year on which it does so; the date is a day later than it was before the temple was moved in the 1960s.\nThere are no public holidays in Egypt in February.\nWeather: Cairo airport's February normals for 1991 to 2020 are a daily high of 20.5 degrees, a low of 11, 3.8 millimetres of rain on two days, and 234 hours of sunshine. The first khamsin, the hot dust-laden wind from the south, can arrive from March.\nSun, Cairo, computed: rises 06:46 and sets 17:32 on 1 February; rises 06:23 and sets 17:53 on the 28th."
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 168,
+      "y": 349,
+      "w": 154,
+      "h": 106,
+      "fill": "#ffffff",
+      "border": 0.3,
+      "borderColor": "ink",
+      "pattern": "rules"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 172,
+      "y": 353,
+      "w": 146,
+      "h": 7,
+      "text": "WHAT THINGS COST",
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 172,
+      "y": 361.5,
+      "w": 146,
+      "h": 91,
+      "columns": 2,
+      "size": 8.6,
+      "leading": 1.38,
+      "gap": 0.2,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "Prices in Egyptian pounds, late 2026, at about 54 pounds to the US dollar.\nA subsidised baladi loaf, 90 grams, on a ration card, up to five a day: 20 piastres, a fifth of a pound, less than half a US cent. The price was 5 piastres from the late 1980s until 1 June 2024 (page 12).\nAn unsubsidised baladi loaf, 80 grams: capped at 2 pounds, about 4 cents.\nCairo Metro: 10 pounds for up to nine stations, 20 pounds for the longest ride, since 27 March 2026. About 19 to 37 cents. The rechargeable card itself costs 80 pounds.\nA litre of 92-octane petrol: 24.50 pounds from 9 December 2026, about 45 cents. It has risen in three steps in fourteen months, from 17.25 pounds in October 2025.\nThe Grand Egyptian Museum: 220 pounds for Egyptians, 110 for Egyptian students and pensioners, 920 for foreigners living in Egypt and 1,830 for foreign visitors, about 34 dollars, since 1 November 2026.\nThe minimum monthly wage for state employees: 8,000 pounds from July 2026, about 150 dollars. For the private sector, 8,500 pounds from 1 January 2027. The government's stated aim is 15,000 pounds by 2030.\nA cup of tea at a street cafe, a kilo of tomatoes, a litre of milk and a daily newspaper: we could not find a published price we trusted for any of them, so we have printed none."
+     }
+    }
+   ]
+  },
+  {
+   "template": "games",
+   "section": "GAMES & ACTIVITIES",
+   "wordsearch": [
+    {
+     "title": "WORD SEARCH: FOURTEEN WORDS ENGLISH OWES TO EGYPT",
+     "intro": "Find them forwards, backwards, up, down and diagonally. Pharaoh and ebony came through Hebrew and Greek, adobe arrived from Spanish in the early 1700s, and ammonia was coined in 1782 after the salt of the temple of Amun.",
+     "words": "PHARAOH, EBONY, ADOBE, OASIS, IBIS, ANKH, MASTABA, COPT, CANOPIC, DELTA, AMMONIA, IVORY, NATRON, BARGE",
+     "size": 13
+    }
+   ],
+   "kicker": [
+    "THE EGYPT QUIZ: FIFTEEN QUESTIONS"
+   ],
+   "body": [
+    "Every answer is somewhere in this issue. Five easy, six harder, four for the experts. Answers at the foot of the page.\n1. How many ships were trapped in the Great Bitter Lake in June 1967, and for how many years?\n2. What does a subsidised loaf of baladi bread cost, and how many may each person buy a day?\n3. What did the tomb-builders of Deir el-Medina shout as they walked past the checkpoint in year 29 of Ramesses III?\n4. How many cubits did the Nile have to reach on the Roda column before the land tax could be collected?\n5. How many men were hanged at Dinshaway in June 1906?\n6. Which painting was stolen from the Mohamed Mahmoud Khalil Museum in 2010, and in which year had it been stolen before?\n7. What was surprising about the whales of Wadi al-Hitan?\n8. How large is the whole known range of the Sinai baton blue butterfly?\n9. Who wrote, in about AD 200: If you don't, I won't eat, I won't drink; there now!\n10. Which two Scottish sisters brought the scrap of parchment that led Solomon Schechter to the Cairo Geniza?\n11. Name the two lost oases that Ahmed Hassanein put on the map in 1923.\n12. In whose honour was Pompey's Pillar really raised?\n13. What did the river fail to do in 1064, 1200, 1201 and 1202?\n14. Which founder of a museum is buried in its garden, and in which square?\n15. In which city is the Strike Papyrus kept, and in which city are the love songs of Papyrus Chester Beatty I?",
+    "Senet is the oldest board game whose equipment, players and rules we can see, if not read. Boards survive from the first dynasty of Egyptian kings, about 3100 BC, and the earliest picture of the game being played, in the tomb of the official Hesy-Ra, is some 4,600 years old. Queen Nefertari, wife of Ramesses the Great, is painted playing it in her tomb, around 1250 BC, against nobody. By then the game had become a picture of the soul's passage through the underworld, and the Book of the Dead has the dead play it against an invisible opponent.\nThe Egyptians never wrote the rules down, or if they did the papyrus has not turned up. What follows is the reconstruction published by Timothy Kendall in 1978, which most modern sets use.\nYou need a grid of 30 squares in three rows of ten, five coins each (heads for one player, tails for the other), and four flat sticks, or four more coins, to throw.\nThe track runs in an S: top row 1 to 10 left to right, middle row 11 to 20 right to left, bottom row 21 to 30 left to right. Both players travel the same way. Set up the coins alternately on squares 1 to 10: one player on 1, 3, 5, 7 and 9, the other on 2, 4, 6, 8 and 10. The player on square 1 begins.\nThrow the four sticks and count the light sides (or heads) showing, 1 to 4; none showing counts 5. Move one piece forward that many squares. A throw of 1, 4 or 5 earns another throw; 2 or 3 ends your turn. If no forward move is legal you must move a piece backward; if that is impossible too, you lose the turn.\nNever land on your own piece. Landing on a lone enemy swaps the two pieces. Two enemy pieces side by side protect each other, and three or more in a row form a wall nobody may pass.\nSquare 26, the House of Beauty, must be landed on exactly, and no piece may jump past it. Square 27, the House of Water, drowns a piece, which goes back to 15, the House of Rebirth, or the first free square below it. From 26, a throw of 5 carries a piece off the board; 2, 3 and 4 reach 28, 29 and 30, from which a piece can leave only with an exact 3, 2 or 1.\nThe first to bear off all five pieces wins. The Egyptians believed the winner had passed safely into the next world. You may settle for the next game.",
+    "Answers. 1. Fourteen ships, for eight years, from June 1967 to 1975 (pages 1 and 2). 2. Twenty piastres, a fifth of an Egyptian pound; five loaves a day (page 12). 3. We are hungry (page 11). 4. Sixteen cubits (page 13). 5. Four; another twelve were flogged (page 6). 6. Poppy Flowers, also called Vase with Viscaria, by Vincent van Gogh; first stolen in 1977 and recovered a decade later (page 1). 7. They had hind legs and feet (page 5). 8. About seven square kilometres, all above 1,800 metres (page 5). 9. Theon, a schoolboy of Oxyrhynchus, to his father (page 4). 10. Agnes Lewis and Margaret Gibson (page 7). 11. Arkenu and Uweinat (page 10). 12. The emperor Diocletian, by the prefect Publius, between AD 297 and 303 (page 14). 13. Rise. Those were years when the flood failed and famine followed (page 13). 14. Auguste Mariette, in the garden of the Egyptian Museum on Tahrir Square, Cairo (page 14). 15. Turin and Dublin (pages 11 and 14).\nWrite your name in hieroglyphs: the panel at the left gives the 24 signs that Egyptologists call the alphabet, with the English letters they are usually matched to. Egyptian wrote no vowels and had no e, o, v or x and no separate l, so a modern name can only be approximated. The lion stood for l in the names of the Ptolemies and Cleopatra, which is how Champollion read them. To write a name, pick the sign for each sound you hear, not each letter you write: Philip is f-i-l-i-p, and a double l needs only one lion. Names ran in a line, left to right or right to left, with the birds and animals facing the start of the line, and a king's name went inside a loop of rope called a cartouche. You may give yourself one.\nNot from Egypt, despite appearances: mummy comes from a Persian word for bitumen by way of Arabic; pyramid, sphinx and obelisk are Greek; papyrus is Greek too, of uncertain origin. Alchemy and chemistry are often traced to Khem, an old name for Egypt. The dictionaries call that unproven."
+   ],
+   "sectionhead": [
+    null,
+    {
+     "text": "HOW TO PLAY: SENET, THE GAME OF PASSING"
+    }
+   ],
+   "image": [
+    {
+     "treatment": "none",
+     "caption": "Queen Nefertari at the senet board, as painted in her tomb in the Valley of the Queens about 1250 BC, copied at half size by Nina de Garis Davies in the 1920s. She plays against no one.",
+     "credit": "FACSIMILE: NINA DE GARIS DAVIES · THE METROPOLITAN MUSEUM OF ART, NEW YORK · PUBLIC DOMAIN",
+     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p15-nefertari. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+    }
+   ],
+   "stat": [
+    {
+     "number": "30",
+     "unit": "squares",
+     "label": "in three rows of ten, five pieces a side and four sticks to throw: everything senet needs."
+    }
+   ],
+   "_layout": [
+    {
+     "find": {
+      "type": "image",
+      "nth": 0
+     },
+     "set": {
+      "h": 92
+     }
+    },
+    {
+     "remove": {
+      "type": "stat",
+      "nth": 0
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 352,
+      "w": 101.33,
+      "h": 103,
+      "treatment": "none",
+      "caption": "The hieroglyphic alphabet as museum charts give it: 24 one-sound signs, after Gardiner (1927).",
+      "credit": "DRAWING: THE WORLD POST",
+      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p15-alphabet. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     }
+    }
+   ]
+  },
+  {
+   "template": "back",
+   "section": "NEXT MONTH",
+   "headline": [
+    "Next month: Ireland, and a tomb older than the pyramids"
+   ],
+   "deck": [
+    "Issue 003 crosses to the Atlantic edge on 1 March: a tomb that catches the midwinter sun, monks on a rock in the ocean, the islanders who left the Blaskets in 1953, and the jewels that vanished from Dublin Castle in 1907 and have never been found."
+   ],
+   "image": [
+    {
+     "caption": "Skellig Michael, the rock off the coast of Kerry where monks lived for six centuries. The island, and its beehive cells, are on the cover of Issue 003.",
+     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p16-ireland. Save the file in images/ and re-run the build; see images/CREDITS.md for the link.",
+     "credit": "PHOTOGRAPH: TO BE CREDITED"
+    }
+   ],
+   "kicker": [
+    "SUBSCRIBE, AND COLLECT EVERY EDITION",
+    "OBITUARY · NAHED YOUSRI, 1947–2026"
+   ],
+   "body": [
+    "One country. One newspaper. A month of extraordinary true stories, each printed with the date and the place it happened.\nThe World Post is published once a month on real newsprint, in a single edition. When an edition sells out it is not reprinted, so the simplest way to keep every country is to subscribe: twelve issues delivered flat, with each year's map pages ready to pull out and pin up. The first year, one country a month: Japan, Egypt, Ireland, Mexico, Iceland, Italy, Peru, India, Kenya, China, Australia and Ethiopia.\nDetails of how to subscribe, and of gift subscriptions, are on our website; the address is printed inside the front cover of every issue. [Publisher: add website and price here.]",
+    "Nahed Yousri, who died in Cairo on 2 December 2026 at the age of 79, was one of the faces of Egyptian cinema in the years when it still filled the picture houses of the whole Arab world.\nShe was born Nahed Hassan Shukri in Cairo on 6 February 1947, by the most common account, and began acting in films in 1965, at eighteen. Her breakthrough came in 1971 with two pictures released in the same year, The Lady of the Black Moons and A Woman of Fire, which made her one of the most photographed women in the country and fixed the type she would play for a decade: glamorous, knowing and slightly dangerous. When Egyptian studios faltered in the 1970s she worked, as many of her generation did, in Lebanon, and in the 1980s she moved to the television serials that had become the Arab world's evening habit. Her last film, Disappeared Wife, was released in 1990, after which she withdrew from acting altogether.\nShe would have been 80 this month. Egyptian newspapers reported her death with the long filmographies they reserve for the stars of the old studios, and the Arabic channels ran the films again, as they do."
+   ],
+   "_layout": [
+    {
+     "find": {
+      "type": "image",
+      "nth": 0
+     },
+     "set": {
+      "h": 120
+     }
+    },
+    {
+     "find": {
+      "type": "box",
+      "nth": 0
+     },
+     "set": {
+      "x": 10,
+      "y": 310,
+      "w": 101.33,
+      "h": 145
+     }
+    },
+    {
+     "find": {
+      "type": "kicker",
+      "nth": 0
+     },
+     "set": {
+      "x": 15,
+      "y": 316,
+      "w": 91.33
+     }
+    },
+    {
+     "find": {
+      "type": "body",
+      "nth": 0
+     },
+     "set": {
+      "x": 15,
+      "y": 327,
+      "w": 91.33,
+      "h": 124,
+      "size": 9.5,
+      "leading": 1.5
+     }
+    },
+    {
+     "find": {
+      "type": "kicker",
+      "nth": 1
+     },
+     "set": {
+      "x": 115.33,
+      "y": 310,
+      "w": 101.33
+     }
+    },
+    {
+     "find": {
+      "type": "body",
+      "nth": 1
+     },
+     "set": {
+      "x": 115.33,
+      "y": 321,
+      "w": 101.33,
+      "h": 134,
+      "columns": 1,
+      "size": 9.5,
+      "leading": 1.45,
+      "dropcap": false,
+      "indent": true,
+      "justify": true
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 10,
+      "y": 224,
+      "w": 206.67,
+      "h": 7,
+      "text": "IN ISSUE 003 · IRELAND · MARCH 2027"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 233,
+      "w": 206.67,
+      "h": 71,
+      "columns": 3,
+      "size": 9.5,
+      "leading": 1.4,
+      "gap": 0.3,
+      "dropcap": false,
+      "indent": false,
+      "justify": true,
+      "text": "Older than the pyramids. The passage tomb at Newgrange, in the valley of the Boyne, was built about 3200 BC, some five centuries before the Great Pyramid of Giza. At dawn on the days around the winter solstice the sun shines down its 19-metre passage and lights the chamber for about seventeen minutes.\nA monastery on a rock. Skellig Michael stands twelve kilometres off the coast of Kerry, and monks lived on it in beehive cells of dry stone, 600 steps above the sea, from about the sixth century to the twelfth.\nThe last of the islanders. In November 1953 the remaining two dozen people of the Great Blasket were taken off to the mainland. The island had produced three of the classics of modern Irish prose, written by a fisherman, a storyteller and a young woman who left.\nThe jewels that vanished. In July 1907, days before a royal visit, the Irish Crown Jewels were found to be missing from a safe in Dublin Castle. Nobody was ever charged, and they have never been found.\nAlso in Issue 003: the book that a monk illuminated 1,200 years ago and tourists queue to see; the ship built in Belfast that everybody has heard of and the ones nobody has; and the love songs of Deir el-Medina's neighbours in the Chester Beatty Library, which turn out to be in Dublin (see page 14)."
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 220.67,
+      "y": 224,
+      "w": 101.33,
+      "h": 7,
+      "text": "CORRECTIONS & LETTERS"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 220.67,
+      "y": 233,
+      "w": 101.33,
+      "h": 71,
+      "columns": 1,
+      "size": 9,
+      "leading": 1.42,
+      "gap": 0.3,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "Corrections. No corrections to Issue 001, Japan, have reached us. When they do we will print them here, with the page number and what the sentence should have said.\nLetters. We read everything. If you know a true story about a country we have not yet visited, or have one to add about a country we have, write to the address inside the front cover; the strangest ones usually arrive by post. Write about this issue too: if a date, a name or a translation is wrong, we would rather hear it from you than from nobody. Letters chosen for print may be shortened, and we print a writer's name and town unless asked not to."
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 220.67,
+      "y": 310,
+      "w": 101.33,
+      "h": 7,
+      "text": "HOW THIS PAPER IS MADE"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 220.67,
+      "y": 321,
+      "w": 101.33,
+      "h": 134,
+      "columns": 1,
+      "size": 9,
+      "leading": 1.42,
+      "gap": 0.3,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "The World Post is written, checked and laid out once a month, one country at a time, on sixteen pages of 332 by 475 millimetres.\nEvery story is researched from the record: the documents themselves where they survive, the museums that hold them, the newspapers of the day and the scholars who have studied them. Each fact in this issue was checked against a source listed in our research notes before it was set in type, and where the sources disagree, or the evidence is thin, the sentence says so. We print rumour as rumour and superlatives with their owner's name attached.\nThe photographs are taken from collections that have placed them in the public domain or released them under open licences, chiefly the Library of Congress, the Metropolitan Museum of Art, the Museo Egizio in Turin and Wikimedia Commons; the credit line under each one names the source and the licence. The maps and diagrams are drawn for the paper.\nIssue 002 was researched and written in December 2026 and January 2027. The research notes and a list of sources are kept with each issue; readers who want to see them can ask."
+     }
+    }
+   ]
+  }
  ]
 }
