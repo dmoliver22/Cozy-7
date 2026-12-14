@@ -17,7 +17,7 @@ export default {
   section: 'FROM PAGE ONE',
   sectionhead: [{ text: 'FROM PAGE ONE', sub: 'The front-page story, continued' }],
   headline: ['Dismissed first and tried afterwards: the jewels nobody stole'],
-  deck: ['A Commission found the keeper careless and said nothing about the thief. A Chief Secretary spent six years telling the Commons he wished he knew. The box came back in 1928. It was empty.'],
+  deck: ['A Commission found the keeper careless and said nothing about the thief. The Chief Secretary spent six years telling the Commons he wished he knew where they were.'],
   dateline: [{ place: 'BEDFORD TOWER, DUBLIN CASTLE', date: '1907–1928' }],
   byline: ['From our correspondent at the Castle'],
   image: [

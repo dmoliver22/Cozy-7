@@ -61,7 +61,7 @@ export default {
       headline: ['The safe was too big for the strongroom. Then it was empty.', 'He wore hair gel from France, 2,300 years ago'],
       deck: [deck],
       image: [image],
-      dateline: [datelineShort, { place: 'BALLIVOR, MEATH · CROGHAN HILL, OFFALY', date: 'FEBRUARY AND MAY 2003' }],
+      dateline: [datelineShort, { place: 'BALLIVOR AND CROGHAN HILL', date: '2003' }],
       body: [lead, bog, inside]
     },
     monumental: {
@@ -76,7 +76,7 @@ export default {
       ]
     },
     sentence: {
-      headline: ['On 6 July 1907 the jewels of the Order of St Patrick were gone from Dublin Castle. They still are.'],
+      headline: ['In July 1907 the Crown Jewels of Ireland vanished from Dublin Castle. They have never been found.'],
       dateline: [dateline],
       body: [lead, inside],
       image: [image]

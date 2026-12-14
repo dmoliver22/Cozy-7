@@ -17,7 +17,7 @@ export default {
   section: 'THE NATURAL WORLD',
   kicker: ['THE NATURAL WORLD · THE LARGEST', 'THE NATURAL WORLD · THE STRANGEST NEIGHBOURS'],
   headline: ['The largest deer that ever lived was not an elk, and not Irish', 'An Arctic flower and a Mediterranean fern, a hand’s breadth apart'],
-  dateline: [{ place: 'BALLYBETAGH BOG, COUNTY DUBLIN', date: '12,500 YEARS AGO · 1697' }, { place: 'THE BURREN, COUNTY CLARE', date: 'NOVEMBER 1651 · EVERY APRIL' }],
+  dateline: [{ place: 'BALLYBETAGH BOG, DUBLIN', date: '1697' }, { place: 'THE BURREN, CLARE', date: 'NOVEMBER 1651' }],
   image: [
     { img: 'p05-deer', treatment: 'none',
       caption: 'Megaloceros giganteus drawn to scale beside a red deer stag and a person of average height. The antlers, up to 3.6 metres across and 40 kilograms, were grown and shed every year. Drawn for this issue.',

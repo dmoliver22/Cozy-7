@@ -16,7 +16,7 @@ export default {
   section: 'FOUND',
   sectionhead: [{ text: 'FOUND', sub: 'A discovery, told as it happened' }],
   headline: ['The window in the roof: a professor sat alone in a tomb and waited for the sun'],
-  deck: ['Five thousand years ago farmers in the Boyne valley built a mound that lets the dawn in on one morning of the year. The caretakers knew. In 1967 an archaeologist went in before sunrise to see whether they were right.'],
+  deck: ['A mound built in the Boyne valley 5,000 years ago lets the dawn in on one morning of the year. The caretakers knew. In 1967 an archaeologist went in to see.'],
   dateline: [{ place: 'NEWGRANGE, COUNTY MEATH', date: '21 DECEMBER 1967, BEFORE DAWN' }],
   byline: ['From our correspondent in the Boyne valley'],
   image: [
@@ -28,7 +28,7 @@ export default {
       credit: 'PHOTOGRAPH: DENTP, 17 DECEMBER 2013 · CC BY-SA 4.0' }
   ],
   body: [opening, main],
-  pullquote: [{ text: 'For 17 minutes, therefore, at sunrise on the shortest day of the year, direct sunlight can enter Newgrange, not through the doorway, but through the specially contrived slit which lies under the roof-box.', attribution: 'Michael J. O’Kelly, Newgrange: Archaeology, Art and Legend, 1982' }],
+  pullquote: [{ text: 'Direct sunlight can enter Newgrange, not through the doorway, but through the specially contrived slit which lies under the roof-box.', attribution: 'Michael J. O’Kelly, Newgrange: Archaeology, Art and Legend, 1982' }],
   stat: [{ number: '30,000', unit: 'people', label: 'apply in a typical year for a few dozen places in the chamber at the midwinter sunrise. The names are drawn by local schoolchildren. Most of the winners see cloud.' }],
   _layout: [
     { find: { type: 'pullquote', nth: 0 }, set: { h: 50 } },

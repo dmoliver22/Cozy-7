@@ -17,8 +17,8 @@ export default {
   template: 'two',
   section: 'THE PLACE',
   kicker: ['THE PLACE · AN ISLAND THAT WROTE THREE BOOKS AND LEFT', 'THE PLACE · A ROCK IN THE OCEAN'],
-  headline: ['Twenty-one people, four of them old women, on the day the Great Blasket was left', 'Monks built six stone huts on a pyramid in the Atlantic, and they are still there'],
-  dateline: [{ place: 'THE GREAT BLASKET, KERRY', date: '17 NOVEMBER 1953' }, { place: 'SKELLIG MICHAEL, 12 KM OUT', date: 'AD 824 · EVERY SUMMER' }],
+  headline: ['The island that wrote three classics, and the day it was left', 'Monks built six stone huts on a pyramid in the Atlantic, and they are still there'],
+  dateline: [{ place: 'THE GREAT BLASKET, KERRY', date: '17 NOVEMBER 1953' }, { place: 'SKELLIG MICHAEL', date: 'AD 824' }],
   image: [
     { img: 'p11-tomas',
       caption: 'Tomás Ó Criomhthain, fisherman and author of An tOileánach, outside his house on the Great Blasket. He learned to write Irish in his forties and finished the book at about seventy. He died on the island in March 1937.',

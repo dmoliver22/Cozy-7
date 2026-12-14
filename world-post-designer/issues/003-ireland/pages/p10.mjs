@@ -19,7 +19,7 @@ export default {
     caption: 'Petty Officer Thomas Crean, Royal Navy, photographed in Antarctica by Herbert Ponting in about 1911, during Scott’s last expedition. He was thirty-four. The pipe went everywhere with him.',
     credit: 'PHOTOGRAPH: HERBERT PONTING, c. 1911 · PUBLIC DOMAIN' }],
   kicker: ['THE ICE, THE PUB AND THE DRAWER'],
-  headline: ['He walked 35 miles alone across the ice to save a man, came home, and never said a word'],
+  headline: ['He walked 35 miles across the ice alone, came home, and never said a word'],
   deck: ['Tom Crean of Annascaul went south three times, with Scott and with Shackleton, and came back from each with somebody’s life to his credit. Then he opened a pub in Kerry called the South Pole Inn and put the medals in a drawer.'],
   dateline: [{ place: 'ANNASCAUL, COUNTY KERRY', date: '1877 – 1938' }],
   byline: ['Written and researched by The World Post'],

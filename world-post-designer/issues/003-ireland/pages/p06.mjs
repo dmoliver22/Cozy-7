@@ -11,16 +11,16 @@ The photographs did what the questions could not. French's plates of Kilrush wen
 The twenty-two families of July 1888 were a very small part of a very large thing. The constabulary did not begin counting evictions until 1849; from the police and court records that survive, the historians of the Great Famine reckon that at least 100,000 families, about half a million people, were put out on the road between 1846 and 1852, and Clare bore seven per cent of it. Balfour, asked for the figures, called them "utterly deceptive".`;
 
 const leader = `This newspaper exists to give pleasure, and there is no pleasure on this page. We print it anyway, once an issue, because a country is not only its wonders, and because the pleasure of the other fifteen pages is cheaper if it is bought by looking away.
-We chose Kilrush over larger wrongs for the reason we always choose: it is proven, by the people responsible. Every fact above is in Hansard, in the mouth of the Chief Secretary who defended it, or on a glass plate exposed by a commercial photographer who was there to sell views. Nobody has to take a tenant's word for anything, which was precisely the complaint in 1888.
-It is also small enough to feel. Twenty-two families, one fortnight, one beam of iron-shod timber. The half million of the Famine years are too many to picture; the Berminghams behind their barricade are not. And the ram is a confession. You do not bring a siege engine to a cottage unless you have decided, in advance, that the people inside will not go quietly, and that it does not matter.
-If you are reading this in Britain, this was done in your Parliament's name, with your soldiers, and defended at your despatch box. That is the other reason it is here. The tenants went back in 1889. The photographs did not go away, and should not.`;
+We chose Kilrush because it is proven, by the people responsible. Every fact above is in Hansard, in the mouth of the Chief Secretary who defended it, or on a glass plate exposed by a photographer who was there to sell views. Nobody has to take a tenant's word for anything, which was precisely the complaint in 1888.
+It is also small enough to feel. Twenty-two families, one fortnight, one beam of iron-shod timber. The half million of the Famine years are too many to picture; the Berminghams behind their barricade are not. And the ram is a confession: you do not bring a siege engine to a cottage unless you have decided beforehand that the people inside will not go quietly, and that it does not matter.
+If you are reading this in Britain, this was done in your Parliament's name and defended at its despatch box. The tenants went back in 1889. The photographs did not go away, and should not.`;
 
 export default {
   template: 'lead',
   section: 'THE WRONG',
   sectionhead: [{ text: 'THE WRONG', sub: 'One injustice, told straight' }],
   headline: ['They brought a battering ram to put twenty-two families on the road'],
-  deck: ['In the last fortnight of July 1888, with soldiers and hundreds of police watching, the sheriff’s men broke open barricaded cabins on the Vandeleur estate at Kilrush while a Dublin photographer set up his camera. The Chief Secretary told the Commons he believed the officials.'],
+  deck: ['In July 1888 the sheriff\u2019s men broke open barricaded cabins at Kilrush with a battering ram while a Dublin photographer watched. The Chief Secretary said he believed the officials.'],
   dateline: [{ place: 'KILRUSH, COUNTY CLARE', date: '18 TO 31 JULY 1888' }],
   byline: ['From our correspondent in the west of Clare'],
   image: [

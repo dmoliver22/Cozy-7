@@ -54,7 +54,7 @@ const placesShort = `1. Dublin Castle · 1, 2
 25. National Museum · 1, 5, 12
 26. Croke Park · 12`;
 
-const note = `The whole island is drawn at one scale across both pages, with the fold running north to south through Tipperary and Offaly. The heavy line is the border: Northern Ireland, the six counties in the north-east, is part of the United Kingdom, and is shaded as every other state is on the maps in this series. County boundaries are dashed. Coastlines, lakes and rivers follow the public-domain Natural Earth data; the roads are left out, and the railways are the lines that run today. Place names are given in the forms used in this issue. The panel at the top left draws the two islands of page 11, and the panel at the foot of this page the Atlantic crossings in this issue. The map was drawn for the paper and the numbers refer to the list below.`;
+const note = `The whole island is drawn at one scale across both pages, with the fold running north to south through Tipperary and Offaly. The heavy line is the border: Northern Ireland, the six counties in the north-east, is part of the United Kingdom. County boundaries are dashed. Coastlines, lakes and rivers follow the public-domain Natural Earth data; the railways are those running today. Place names are in the forms used in this issue. The numbers refer to the list at the left.`;
 
 const image = {
   img: 'p08-map', treatment: 'none',

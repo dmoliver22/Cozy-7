@@ -27,7 +27,7 @@ Issue 003 was researched and written in December 2026 and January 2027. The rese
 export default {
   template: 'back',
   section: 'NEXT MONTH',
-  headline: ['Next month: Mexico, and a volcano that was born in a cornfield'],
+  headline: ['Next month: Mexico, and a volcano born in a cornfield'],
   deck: ['Issue 004 crosses the Atlantic on 1 April. A volcano that grew out of a farmer’s field in 1943, a temple inside a Metro station, the butterflies that fly thousands of kilometres to the same few forests every winter, and a capital city sinking into the lake it was built on.'],
   image: [{ img: 'p16-popocatepetl',
     caption: 'Popocatépetl, 5,400 metres, the smoking mountain of the Aztecs, seventy kilometres south-east of Mexico City. It has been erupting on and off since 1994.',

@@ -18,7 +18,7 @@ export default {
   section: 'THE OBJECT · HOW IT WORKS',
   kicker: ['THE OBJECT · FOUND IN A POTATO FIELD, 1868', 'HOW IT WORKS · HURLING'],
   headline: ['Two men digging potatoes struck the finest thing ever made in Ireland', 'Fifteen a side, an ash stick and a ball at 150 kilometres an hour'],
-  dateline: [{ place: 'REERASTA, ARDAGH, COUNTY LIMERICK', date: 'SEPTEMBER 1868' }, { place: 'THURLES · CROKE PARK', date: '1 NOVEMBER 1884 · EVERY JULY' }],
+  dateline: [{ place: 'ARDAGH, CO. LIMERICK', date: 'SEPTEMBER 1868' }, { place: 'THURLES', date: '1 NOVEMBER 1884' }],
   image: [
     { img: 'p12-chalice',
       caption: 'The Ardagh Chalice in the National Museum of Ireland, Kildare Street, Dublin: eighth century, 354 pieces, silver, gilt bronze, gold filigree, enamel and glass, 17.8 centimetres high. The names of the apostles are scratched in a band below the girdle.',

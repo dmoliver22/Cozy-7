@@ -23,7 +23,7 @@ export default {
   section: 'THE LETTER',
   sectionhead: [{ text: 'THE LETTER', sub: 'A real document, printed in full, and the story around it' }],
   headline: ['"Like a flock of famishing crows": a letter from Christmas Eve 1846'],
-  deck: ['A Board of Works inspector in Clare, "a man not easily moved", wrote to Dublin that he could not stand what he had seen. Three months later, on the far side of the Atlantic, a people sixteen years off their own death march passed a hat for Ireland.'],
+  deck: ['An inspector in Clare, "a man not easily moved", wrote that he could not stand what he had seen. Three months later the Choctaw passed a hat for Ireland.'],
   dateline: [{ place: 'ENNIS · SKIBBEREEN · SKULLYVILLE', date: '24 DECEMBER 1846 · 23 MARCH 1847' }],
   byline: ['From our correspondent in Clare and Cork'],
   image: [
