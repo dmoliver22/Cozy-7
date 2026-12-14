@@ -915,32 +915,21 @@
       "nth": 0
      },
      "set": {
-      "w": 68,
-      "h": 112
+      "w": 60
      }
     },
     {
      "add": {
       "type": "image",
-      "x": 291,
-      "y": 31,
-      "w": 31,
-      "h": 112,
+      "x": 283.3,
+      "y": 41,
+      "w": 38.7,
+      "h": 100,
       "caption": "Linen from the same tomb, close up: gauze from Mastaba 2050, now in the Met, New York.",
       "credit": "THE MET, 14.4.76 · CC0",
       "src": "issues/002-egypt/images/p12-linen.jpg",
       "naturalW": 1233,
       "naturalH": 1230
-     }
-    },
-    {
-     "find": {
-      "type": "body",
-      "nth": 1
-     },
-     "set": {
-      "y": 147,
-      "h": 81
      }
     }
    ]
