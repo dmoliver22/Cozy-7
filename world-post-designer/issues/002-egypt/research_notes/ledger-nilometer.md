@@ -67,7 +67,7 @@ Suspense renewed annually: a city waiting on a single number. Dread at the low e
 
 ## 4. Named people and dates
 
-- Usama b. Zayd b. Adi (al-Tanukhi), finance official, built the first Roda nilometer 715–716 under al-Walid I and Sulayman ibn Abd al-Malik.
+- Usama b. Zayd b. Adi, finance official (collected the kharaj), built the first Roda nilometer 715–716 under al-Walid I and Sulayman ibn Abd al-Malik.
 - Caliph Umar and Amr ibn al-As (640s): the 14/16/17/18-cubit tradition.
 - al-Mutawakkil, Abbasid caliph (r. 847–861): ordered the "new" nilometer, 861; assassinated December 861.
 - Yazid ibn Abd Allah al-Turki, governor of Egypt in 861.
@@ -76,7 +76,7 @@ Suspense renewed annually: a city waiting on a single number. Dread at the low e
 - Ahmad ibn Tulun, restored the nilometer 872–873.
 - al-Mustansir, Fatimid caliph: the Mustansirite Hardship 1064–1071.
 - al-Ma'mun al-Bata'ihi, Fatimid vizier, 1120s: instituted the Nilometer anointing ceremony.
-- Abd al-Latif al-Baghdadi (1162–1231), physician; Kitab al-Ifada wa-l-i'tibar; famine of 597–598 AH / 1200–1202.
+- Abd al-Latif al-Baghdadi, physician (dates not verified here); Kitab al-Ifada wa-l-i'tibar; famine of 597–598 AH / 1200–1202.
 - Ibn Taghribirdi (d. 1470), chronicler whose annals are Popper's main source for 641–1470.
 - al-Maqrizi (d. 1442), chronicler of the famines.
 - Richard Pococke, published a plan and section of the "Mikias", 1743–45.
@@ -86,7 +86,7 @@ Suspense renewed annually: a city waiting on a single number. Dread at the low e
 - Kamil Bey Ghalib, Under-Secretary for Public Works, drained and excavated the well, 1937.
 - Leo Wehrli, Swiss geologist, photographed the interior in 1937 (ETH-Bibliothek slides).
 - William Popper (1874–1963), The Cairo Nilometer, 1951.
-- Fekri Hassan (1981, 2007, 2011); Elfatih Eltahir and Guiling Wang (1999); Dmitri Kondrashov, Yizhak Feliks and Michael Ghil (2005); Demetris Koutsoyiannis (2006, 2024); Joseph Manning, Francis Ludlow et al. (2017).
+- Fekri Hassan (1981, 2007, 2011); E. A. B. Eltahir and G. Wang (1999); Dmitri Kondrashov, Yizhak Feliks and M. Ghil (2005); Demetris Koutsoyiannis (2006, 2024); J. G. Manning et al. (2017).
 - Dates of the end: Khalij canal filled 1897–99; Aswan Low Dam 1902; last tabulated readings 1921/1922; High Dam 1960–70; flood ceases 1970.
 
 ## 5. Obscurity check
