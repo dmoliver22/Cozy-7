@@ -14,10 +14,10 @@
  "accent": "#0E5C8C",
  "pages": [
   {
-   "id": "m5gaty24ezu",
+   "id": "fvh4fidfyw5",
    "blocks": [
     {
-     "id": "fz8oe9t0ezu",
+     "id": "b4ca0on8yw6",
      "type": "masthead",
      "x": 10,
      "y": 10,
@@ -35,7 +35,7 @@
      "color": "ink"
     },
     {
-     "id": "psiwi1i9ezu",
+     "id": "1xcb4gbiyw6",
      "type": "edition",
      "x": 10,
      "y": 60,
@@ -51,7 +51,7 @@
      "align": "left"
     },
     {
-     "id": "0q6hqx0oezu",
+     "id": "lhtp2j2byw6",
      "type": "dateline",
      "x": 168.5,
      "y": 62,
@@ -66,7 +66,7 @@
      "align": "right"
     },
     {
-     "id": "jqn7an4tezu",
+     "id": "hpg4z0esyw6",
      "type": "deck",
      "x": 168.5,
      "y": 73,
@@ -82,7 +82,7 @@
      "color": "ink"
     },
     {
-     "id": "v1682o0yezu",
+     "id": "4xhxexuuyw6",
      "type": "headline",
      "x": 10,
      "y": 94,
@@ -100,7 +100,7 @@
      "color": "ink"
     },
     {
-     "id": "eujfczmpezu",
+     "id": "mhh8wmx2yw6",
      "type": "image",
      "x": 10,
      "y": 148,
@@ -122,7 +122,7 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p01-muensterland. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "yiqd4oifezu",
+     "id": "xjvgp7s5yw6",
      "type": "body",
      "x": 10,
      "y": 404,
@@ -144,7 +144,7 @@
      "color": "ink"
     },
     {
-     "id": "k6gw11pwezu",
+     "id": "q4v1qrj3yw6",
      "type": "box",
      "x": 221.3,
      "y": 404,
@@ -160,7 +160,7 @@
      "frame": "none"
     },
     {
-     "id": "msyuske9ezu",
+     "id": "dr8rhz24yw6",
      "type": "kicker",
      "x": 225.3,
      "y": 408,
@@ -175,7 +175,7 @@
      "font": "label"
     },
     {
-     "id": "eijsw6tvezu",
+     "id": "3o732utzyw6",
      "type": "body",
      "x": 225.3,
      "y": 417,
@@ -199,10 +199,10 @@
    ]
   },
   {
-   "id": "phwa439aezu",
+   "id": "ts4dvp69yw6",
    "blocks": [
     {
-     "id": "eafacmu7ezv",
+     "id": "470txtf9yw8",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -218,7 +218,7 @@
      "color": "ink"
     },
     {
-     "id": "txfvrf79ezv",
+     "id": "gl2mbwuqyw8",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -234,7 +234,7 @@
      "font": "label"
     },
     {
-     "id": "gygqlvhuezv",
+     "id": "7atgo04jyw8",
      "type": "headline",
      "x": 10,
      "y": 40,
@@ -252,7 +252,7 @@
      "color": "ink"
     },
     {
-     "id": "tea8r9swezv",
+     "id": "j9enlo7byw8",
      "type": "deck",
      "x": 10,
      "y": 74,
@@ -268,7 +268,7 @@
      "color": "ink"
     },
     {
-     "id": "gmd9nsa1ezv",
+     "id": "2jaoc405yw8",
      "type": "dateline",
      "x": 221.3,
      "y": 74,
@@ -283,7 +283,7 @@
      "align": "right"
     },
     {
-     "id": "gpy7fmsdezv",
+     "id": "f3tk11nlyw8",
      "type": "byline",
      "x": 10,
      "y": 90,
@@ -297,14 +297,14 @@
      "font": "label"
     },
     {
-     "id": "ydn46c53ezv",
+     "id": "vzvnn12syw8",
      "type": "image",
      "x": 168.5,
      "y": 99,
      "w": 153.5,
      "h": 118,
      "locked": false,
-     "src": null,
+     "src": "issues/002-egypt/images/p02-canal.jpg",
      "fit": "cover",
      "posX": 50,
      "posY": 50,
@@ -314,12 +314,11 @@
      "treatment": "none",
      "captionSize": 8,
      "showCaption": true,
-     "naturalW": 0,
-     "naturalH": 0,
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p02-canal. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     "naturalW": 1819,
+     "naturalH": 1394
     },
     {
-     "id": "809bxyooezv",
+     "id": "oyk2oooeyw8",
      "type": "body",
      "x": 10,
      "y": 99,
@@ -341,7 +340,7 @@
      "color": "ink"
     },
     {
-     "id": "60qgxfpcezv",
+     "id": "bmcxxh41yw8",
      "type": "body",
      "x": 10,
      "y": 222,
@@ -363,7 +362,7 @@
      "color": "ink"
     },
     {
-     "id": "dm7sjbytezv",
+     "id": "k35auyxhyw8",
      "type": "pullquote",
      "x": 221.3,
      "y": 222,
@@ -379,7 +378,7 @@
      "align": "center"
     },
     {
-     "id": "t5om6pnvezv",
+     "id": "c6en2i5yyw8",
      "type": "stat",
      "x": 221.3,
      "y": 285,
@@ -394,7 +393,7 @@
      "align": "left"
     },
     {
-     "id": "6uhqtoiiezv",
+     "id": "4yulyrd9yw8",
      "type": "image",
      "x": 221.3,
      "y": 332,
@@ -418,10 +417,10 @@
    ]
   },
   {
-   "id": "3m4pdy2mezu",
+   "id": "whx6heivyw6",
    "blocks": [
     {
-     "id": "g9aeam1cezw",
+     "id": "luxdlwueyw8",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -437,7 +436,7 @@
      "color": "ink"
     },
     {
-     "id": "qa3z36mcezw",
+     "id": "4y062kfwyw8",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -453,7 +452,7 @@
      "font": "label"
     },
     {
-     "id": "y3og1nmnezw",
+     "id": "55eih509yw8",
      "type": "dateline",
      "x": 10,
      "y": 41,
@@ -468,7 +467,7 @@
      "align": "left"
     },
     {
-     "id": "d6x7b2suezw",
+     "id": "wczfp67nyw8",
      "type": "headline",
      "x": 10,
      "y": 50,
@@ -486,7 +485,7 @@
      "color": "ink"
     },
     {
-     "id": "lto97adsezw",
+     "id": "5kx3n5qnyw8",
      "type": "body",
      "x": 10,
      "y": 70,
@@ -508,7 +507,7 @@
      "color": "ink"
     },
     {
-     "id": "qoj6ic5tezw",
+     "id": "gp548d0gyw8",
      "type": "dateline",
      "x": 168.5,
      "y": 41,
@@ -523,7 +522,7 @@
      "align": "left"
     },
     {
-     "id": "ta7qqnh2ezw",
+     "id": "3xedb2zcyw8",
      "type": "headline",
      "x": 168.5,
      "y": 50,
@@ -541,7 +540,7 @@
      "color": "ink"
     },
     {
-     "id": "gk0xryavezw",
+     "id": "0l1mvbbvyw8",
      "type": "body",
      "x": 168.5,
      "y": 70,
@@ -563,7 +562,7 @@
      "color": "ink"
     },
     {
-     "id": "ppi5ta3iezw",
+     "id": "sx8fptynyw8",
      "type": "dateline",
      "x": 10,
      "y": 147,
@@ -578,7 +577,7 @@
      "align": "left"
     },
     {
-     "id": "y5asi8mdezw",
+     "id": "dn1db7s4yw8",
      "type": "headline",
      "x": 10,
      "y": 156,
@@ -596,7 +595,7 @@
      "color": "ink"
     },
     {
-     "id": "dbsumjqaezw",
+     "id": "107v79l3yw8",
      "type": "body",
      "x": 10,
      "y": 176,
@@ -618,7 +617,7 @@
      "color": "ink"
     },
     {
-     "id": "ef59ndl6ezw",
+     "id": "z3byeztoyw8",
      "type": "dateline",
      "x": 168.5,
      "y": 147,
@@ -633,7 +632,7 @@
      "align": "left"
     },
     {
-     "id": "bvp8xk8tezw",
+     "id": "pisam3pryw8",
      "type": "headline",
      "x": 168.5,
      "y": 156,
@@ -651,7 +650,7 @@
      "color": "ink"
     },
     {
-     "id": "xqotlcnaezw",
+     "id": "bcyat5eeyw8",
      "type": "body",
      "x": 168.5,
      "y": 176,
@@ -673,7 +672,7 @@
      "color": "ink"
     },
     {
-     "id": "v0th3y1kezw",
+     "id": "moingflfyw8",
      "type": "dateline",
      "x": 10,
      "y": 253,
@@ -688,7 +687,7 @@
      "align": "left"
     },
     {
-     "id": "yx1dhfknezw",
+     "id": "esxn8n6hyw8",
      "type": "headline",
      "x": 10,
      "y": 262,
@@ -706,7 +705,7 @@
      "color": "ink"
     },
     {
-     "id": "zspbo80zezw",
+     "id": "tz1k3n18yw8",
      "type": "body",
      "x": 10,
      "y": 282,
@@ -728,7 +727,7 @@
      "color": "ink"
     },
     {
-     "id": "tv8nrmw6ezw",
+     "id": "3aypjwn1yw8",
      "type": "dateline",
      "x": 168.5,
      "y": 253,
@@ -743,7 +742,7 @@
      "align": "left"
     },
     {
-     "id": "jplvare2ezw",
+     "id": "cer97iv7yw8",
      "type": "headline",
      "x": 168.5,
      "y": 262,
@@ -761,7 +760,7 @@
      "color": "ink"
     },
     {
-     "id": "e9ybz9xrezw",
+     "id": "xxxuvgp9yw8",
      "type": "body",
      "x": 168.5,
      "y": 282,
@@ -783,7 +782,7 @@
      "color": "ink"
     },
     {
-     "id": "52sn441tezw",
+     "id": "uzwk3drmyw8",
      "type": "dateline",
      "x": 10,
      "y": 359,
@@ -798,7 +797,7 @@
      "align": "left"
     },
     {
-     "id": "edr107cgezw",
+     "id": "k9dvigbsyw8",
      "type": "headline",
      "x": 10,
      "y": 368,
@@ -816,7 +815,7 @@
      "color": "ink"
     },
     {
-     "id": "v4d1ybi6ezw",
+     "id": "z5n5bs4fyw8",
      "type": "body",
      "x": 10,
      "y": 388,
@@ -838,7 +837,7 @@
      "color": "ink"
     },
     {
-     "id": "hze80jytezw",
+     "id": "nh0dxaliyw8",
      "type": "dateline",
      "x": 168.5,
      "y": 359,
@@ -853,7 +852,7 @@
      "align": "left"
     },
     {
-     "id": "7457h93xezw",
+     "id": "6htbahp3yw8",
      "type": "headline",
      "x": 168.5,
      "y": 368,
@@ -871,7 +870,7 @@
      "color": "ink"
     },
     {
-     "id": "78abzs0oezw",
+     "id": "9pc9bsdxyw8",
      "type": "body",
      "x": 168.5,
      "y": 388,
@@ -893,7 +892,7 @@
      "color": "ink"
     },
     {
-     "id": "aoeodruhezw",
+     "id": "omtrnnj2yw8",
      "type": "rule",
      "x": 166,
      "y": 41,
@@ -908,10 +907,10 @@
    ]
   },
   {
-   "id": "a29y88jvezu",
+   "id": "ihw5ox8byw6",
    "blocks": [
     {
-     "id": "gxla1x8kezw",
+     "id": "05ogl9n7yw8",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -927,7 +926,7 @@
      "color": "ink"
     },
     {
-     "id": "s0xzvcf0ezw",
+     "id": "jifsfimgyw8",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -943,7 +942,7 @@
      "font": "label"
     },
     {
-     "id": "9ey3opgfezw",
+     "id": "0j4erhe2yw8",
      "type": "headline",
      "x": 10,
      "y": 40,
@@ -961,7 +960,7 @@
      "color": "ink"
     },
     {
-     "id": "mmk8p3axezw",
+     "id": "5ket6i3gyw8",
      "type": "deck",
      "x": 10,
      "y": 74,
@@ -977,7 +976,7 @@
      "color": "ink"
     },
     {
-     "id": "oh4kz206ezw",
+     "id": "tymzn1a1yw8",
      "type": "dateline",
      "x": 221.3,
      "y": 74,
@@ -992,7 +991,7 @@
      "align": "right"
     },
     {
-     "id": "6bs36aqxezw",
+     "id": "3fvun99nyw8",
      "type": "byline",
      "x": 10,
      "y": 90,
@@ -1006,7 +1005,7 @@
      "font": "label"
     },
     {
-     "id": "l6a5ay6sezw",
+     "id": "kgsnxvgsyw8",
      "type": "image",
      "x": 168.5,
      "y": 99,
@@ -1028,7 +1027,7 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p04-harkhuf. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "a4ox7sw7ezw",
+     "id": "s52b0djayw8",
      "type": "body",
      "x": 10,
      "y": 99,
@@ -1050,7 +1049,7 @@
      "color": "ink"
     },
     {
-     "id": "z9e3sgvoezw",
+     "id": "zfmn3p54yw8",
      "type": "body",
      "x": 10,
      "y": 222,
@@ -1072,7 +1071,7 @@
      "color": "ink"
     },
     {
-     "id": "4kem61zjezw",
+     "id": "9ttlsan3yw8",
      "type": "pullquote",
      "x": 221.3,
      "y": 222,
@@ -1088,7 +1087,7 @@
      "align": "center"
     },
     {
-     "id": "h6p3o2mbezw",
+     "id": "vhirb2qjyw8",
      "type": "stat",
      "x": 221.3,
      "y": 285,
@@ -1103,7 +1102,7 @@
      "align": "left"
     },
     {
-     "id": "4acv6khsezw",
+     "id": "jpyvaxbmyw8",
      "type": "box",
      "x": 220.67,
      "y": 322,
@@ -1119,7 +1118,7 @@
      "frame": "none"
     },
     {
-     "id": "byolwbysezw",
+     "id": "4e8jkwa2yw8",
      "type": "kicker",
      "x": 224.67,
      "y": 325.5,
@@ -1134,7 +1133,7 @@
      "font": "label"
     },
     {
-     "id": "hdk7fcb6ezw",
+     "id": "yj5wbi0byw8",
      "type": "body",
      "x": 224.67,
      "y": 334,
@@ -1158,10 +1157,10 @@
    ]
   },
   {
-   "id": "87wdwsfkezu",
+   "id": "718lyebyyw6",
    "blocks": [
     {
-     "id": "d3o7im82ezw",
+     "id": "hwj0gd94yw8",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1177,7 +1176,7 @@
      "color": "ink"
     },
     {
-     "id": "0bbjnwo5ezw",
+     "id": "ritno7xryw8",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -1193,7 +1192,7 @@
      "font": "label"
     },
     {
-     "id": "b7w6rn7cezw",
+     "id": "3qj5vrpjyw8",
      "type": "kicker",
      "x": 10,
      "y": 41,
@@ -1208,7 +1207,7 @@
      "font": "label"
     },
     {
-     "id": "uexwtifqezw",
+     "id": "mu9upvvfyw8",
      "type": "headline",
      "x": 10,
      "y": 49,
@@ -1226,7 +1225,7 @@
      "color": "ink"
     },
     {
-     "id": "d00hpeeoezw",
+     "id": "n0lr2faryw8",
      "type": "dateline",
      "x": 10,
      "y": 79,
@@ -1241,7 +1240,7 @@
      "align": "left"
     },
     {
-     "id": "y5afc2lwezw",
+     "id": "e8h6jijryw8",
      "type": "image",
      "x": 221.3,
      "y": 41,
@@ -1263,7 +1262,7 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p05-whales. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "r3mxcjxjezw",
+     "id": "670la2u2yw8",
      "type": "body",
      "x": 10,
      "y": 90,
@@ -1285,7 +1284,7 @@
      "color": "ink"
     },
     {
-     "id": "ltc3olp6ezw",
+     "id": "m08z67amyw8",
      "type": "body",
      "x": 221.3,
      "y": 144,
@@ -1307,7 +1306,7 @@
      "color": "ink"
     },
     {
-     "id": "0356i9coezw",
+     "id": "w52tfhf7yw8",
      "type": "rule",
      "x": 10,
      "y": 244,
@@ -1320,7 +1319,7 @@
      "color": "ink"
     },
     {
-     "id": "pytogj7kezw",
+     "id": "xuq4wgapyw8",
      "type": "image",
      "x": 10,
      "y": 250,
@@ -1342,7 +1341,7 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p05-safsaf. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "s9pfn88xezw",
+     "id": "kg0dxtx1yw8",
      "type": "kicker",
      "x": 115.7,
      "y": 250,
@@ -1357,7 +1356,7 @@
      "font": "label"
     },
     {
-     "id": "2bjc23qwezw",
+     "id": "ceehyl10yw8",
      "type": "headline",
      "x": 115.7,
      "y": 258,
@@ -1375,7 +1374,7 @@
      "color": "ink"
     },
     {
-     "id": "hfrpgkmjezw",
+     "id": "4peke5o3yw8",
      "type": "dateline",
      "x": 115.7,
      "y": 288,
@@ -1390,7 +1389,7 @@
      "align": "left"
     },
     {
-     "id": "o50gr3qgezw",
+     "id": "u2gfv87uyw8",
      "type": "body",
      "x": 115.7,
      "y": 299,
@@ -1412,7 +1411,7 @@
      "color": "ink"
     },
     {
-     "id": "u96zp74lezw",
+     "id": "ht1aqff0yw8",
      "type": "stat",
      "x": 10,
      "y": 366,
@@ -1427,7 +1426,7 @@
      "align": "left"
     },
     {
-     "id": "n8c6s57jezw",
+     "id": "po4gbazdyw8",
      "type": "body",
      "x": 10,
      "y": 410,
@@ -1451,10 +1450,10 @@
    ]
   },
   {
-   "id": "hd6l5b34ezu",
+   "id": "jylui4obyw6",
    "blocks": [
     {
-     "id": "ru931zk1ezw",
+     "id": "shkceuo9yw8",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1470,7 +1469,7 @@
      "color": "ink"
     },
     {
-     "id": "iimudjkiezw",
+     "id": "lidgirspyw8",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -1486,7 +1485,7 @@
      "font": "label"
     },
     {
-     "id": "wx0jw11qezw",
+     "id": "eu1ncugnyw8",
      "type": "headline",
      "x": 10,
      "y": 40,
@@ -1504,7 +1503,7 @@
      "color": "ink"
     },
     {
-     "id": "l55213l0ezw",
+     "id": "stgor478yw8",
      "type": "deck",
      "x": 10,
      "y": 74,
@@ -1520,7 +1519,7 @@
      "color": "ink"
     },
     {
-     "id": "rnx952ifezw",
+     "id": "42zqv67vyw8",
      "type": "dateline",
      "x": 221.3,
      "y": 74,
@@ -1535,7 +1534,7 @@
      "align": "right"
     },
     {
-     "id": "fixzaf09ezw",
+     "id": "q0sdrs1iyw8",
      "type": "byline",
      "x": 10,
      "y": 90,
@@ -1549,7 +1548,7 @@
      "font": "label"
     },
     {
-     "id": "09lpwmq6ezw",
+     "id": "mehw95liyw8",
      "type": "image",
      "x": 168.5,
      "y": 99,
@@ -1571,7 +1570,7 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p06-prisoners. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "909rst11ezw",
+     "id": "on6b3zahyw8",
      "type": "body",
      "x": 10,
      "y": 99,
@@ -1593,7 +1592,7 @@
      "color": "ink"
     },
     {
-     "id": "ebh558n8ezw",
+     "id": "ftdd6b0xyw8",
      "type": "body",
      "x": 10,
      "y": 222,
@@ -1615,7 +1614,7 @@
      "color": "ink"
     },
     {
-     "id": "47i8yyiwezw",
+     "id": "8xlz483ayw8",
      "type": "pullquote",
      "x": 221.3,
      "y": 222,
@@ -1631,7 +1630,7 @@
      "align": "center"
     },
     {
-     "id": "66pdxjlzezw",
+     "id": "v9dobu0xyw8",
      "type": "box",
      "x": 220.67,
      "y": 275,
@@ -1647,7 +1646,7 @@
      "frame": "none"
     },
     {
-     "id": "qcihau65ezw",
+     "id": "v1pu00pcyw8",
      "type": "kicker",
      "x": 224.67,
      "y": 279,
@@ -1662,7 +1661,7 @@
      "font": "label"
     },
     {
-     "id": "jnpmg43oezw",
+     "id": "llfe5s3ryw8",
      "type": "body",
      "x": 224.67,
      "y": 288,
@@ -1686,10 +1685,10 @@
    ]
   },
   {
-   "id": "lu3y24ytezu",
+   "id": "g4r280inyw6",
    "blocks": [
     {
-     "id": "nkivxwojezw",
+     "id": "q87nisauyw8",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1705,7 +1704,7 @@
      "color": "ink"
     },
     {
-     "id": "wixe17n2ezw",
+     "id": "8zwfmnchyw8",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -1721,7 +1720,7 @@
      "font": "label"
     },
     {
-     "id": "uongogx7ezw",
+     "id": "bnve2r0tyw8",
      "type": "headline",
      "x": 10,
      "y": 40,
@@ -1739,7 +1738,7 @@
      "color": "ink"
     },
     {
-     "id": "pw7ohy27ezw",
+     "id": "y2wfmtlfyw8",
      "type": "deck",
      "x": 10,
      "y": 74,
@@ -1755,7 +1754,7 @@
      "color": "ink"
     },
     {
-     "id": "h0f4azwfezw",
+     "id": "t4bcc4f9yw8",
      "type": "dateline",
      "x": 221.3,
      "y": 74,
@@ -1770,7 +1769,7 @@
      "align": "right"
     },
     {
-     "id": "jc0ldjvsezw",
+     "id": "jvjtin7uyw8",
      "type": "byline",
      "x": 10,
      "y": 90,
@@ -1784,7 +1783,7 @@
      "font": "label"
     },
     {
-     "id": "i9eyhj82ezw",
+     "id": "q9dtpv7cyw8",
      "type": "image",
      "x": 168.5,
      "y": 99,
@@ -1806,7 +1805,7 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p07-schechter. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "1fq8p747ezw",
+     "id": "t0u6xumjyw8",
      "type": "body",
      "x": 10,
      "y": 99,
@@ -1828,7 +1827,7 @@
      "color": "ink"
     },
     {
-     "id": "6lyu1svnezw",
+     "id": "xwr0i6u2yw8",
      "type": "body",
      "x": 10,
      "y": 222,
@@ -1850,7 +1849,7 @@
      "color": "ink"
     },
     {
-     "id": "kkwyutkrezw",
+     "id": "1v1n22pcyw8",
      "type": "pullquote",
      "x": 221.3,
      "y": 222,
@@ -1866,7 +1865,7 @@
      "align": "center"
     },
     {
-     "id": "csxz4cghezw",
+     "id": "lx9jabzkyw8",
      "type": "stat",
      "x": 221.3,
      "y": 285,
@@ -1881,7 +1880,7 @@
      "align": "left"
     },
     {
-     "id": "vfdmm6joezw",
+     "id": "a3ov28k6yw8",
      "type": "image",
      "x": 221.3,
      "y": 332,
@@ -1905,10 +1904,10 @@
    ]
   },
   {
-   "id": "3kdhbkwmezu",
+   "id": "6bm4srd0yw6",
    "blocks": [
     {
-     "id": "a1u6hd59ezw",
+     "id": "mkv3y7pvyw9",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1924,7 +1923,7 @@
      "color": "ink"
     },
     {
-     "id": "lkr1g1r6ezw",
+     "id": "cqsgw88fyw9",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -1940,14 +1939,14 @@
      "font": "label"
     },
     {
-     "id": "8wxfyaq2ezw",
+     "id": "fpch0vwlyw9",
      "type": "image",
      "x": 10,
      "y": 41,
      "w": 312,
      "h": 318,
      "locked": false,
-     "src": null,
+     "src": "issues/002-egypt/images/p08-map.jpg",
      "fit": "cover",
      "posX": 50,
      "posY": 50,
@@ -1957,12 +1956,12 @@
      "treatment": "none",
      "captionSize": 8,
      "showCaption": true,
-     "naturalW": 0,
-     "naturalH": 0,
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p08-map. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     "naturalW": 3685,
+     "naturalH": 3756,
+     "placeholder": "Left half of the map"
     },
     {
-     "id": "ws9zw9hmezw",
+     "id": "qo6klrijyw9",
      "type": "kicker",
      "x": 10,
      "y": 366,
@@ -1977,7 +1976,7 @@
      "font": "label"
     },
     {
-     "id": "vdq2rzm1ezw",
+     "id": "ilpf11hbyw9",
      "type": "body",
      "x": 10,
      "y": 376,
@@ -1999,7 +1998,7 @@
      "color": "ink"
     },
     {
-     "id": "g67uugcnezw",
+     "id": "dly4xl39yw9",
      "type": "stat",
      "x": 221.3,
      "y": 366,
@@ -2014,7 +2013,7 @@
      "align": "left"
     },
     {
-     "id": "rz05hb34ezw",
+     "id": "cjs3gywlyw9",
      "type": "body",
      "x": 221.3,
      "y": 414,
@@ -2038,10 +2037,10 @@
    ]
   },
   {
-   "id": "cjxo2zzrezu",
+   "id": "yjux0rfxyw6",
    "blocks": [
     {
-     "id": "bef7sg7hezw",
+     "id": "ac7oqu9eyw9",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2057,7 +2056,7 @@
      "color": "ink"
     },
     {
-     "id": "3yx8gjl8ezw",
+     "id": "ztysswxtyw9",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -2073,14 +2072,14 @@
      "font": "label"
     },
     {
-     "id": "z0ppwwouezw",
+     "id": "dgj6v7yyyw9",
      "type": "image",
      "x": 10,
      "y": 41,
      "w": 312,
      "h": 318,
      "locked": false,
-     "src": null,
+     "src": "issues/002-egypt/images/p09-map.jpg",
      "fit": "cover",
      "posX": 50,
      "posY": 50,
@@ -2090,12 +2089,12 @@
      "treatment": "none",
      "captionSize": 8,
      "showCaption": true,
-     "naturalW": 0,
-     "naturalH": 0,
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p09-map. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     "naturalW": 3685,
+     "naturalH": 3756,
+     "placeholder": "Right half of the map"
     },
     {
-     "id": "6z77xydsezw",
+     "id": "ihbzfckpyw9",
      "type": "kicker",
      "x": 10,
      "y": 366,
@@ -2110,7 +2109,7 @@
      "font": "label"
     },
     {
-     "id": "dhdhlnhpezw",
+     "id": "2vjw14b6yw9",
      "type": "body",
      "x": 10,
      "y": 376,
@@ -2132,7 +2131,7 @@
      "color": "ink"
     },
     {
-     "id": "ehva9zs1ezw",
+     "id": "0m4rrpunyw9",
      "type": "kicker",
      "x": 115.7,
      "y": 366,
@@ -2147,7 +2146,7 @@
      "font": "label"
     },
     {
-     "id": "3kt8u6a3ezw",
+     "id": "myztk8u0yw9",
      "type": "body",
      "x": 115.7,
      "y": 376,
@@ -2171,10 +2170,10 @@
    ]
   },
   {
-   "id": "o90pit9pezu",
+   "id": "bc88qt6uyw7",
    "blocks": [
     {
-     "id": "wf07ee7fezw",
+     "id": "s5npvu69yw9",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2190,7 +2189,7 @@
      "color": "ink"
     },
     {
-     "id": "1s6r12y9ezw",
+     "id": "jimumpzwyw9",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -2206,7 +2205,7 @@
      "font": "label"
     },
     {
-     "id": "dzf57mcwezw",
+     "id": "v9r3zs5fyw9",
      "type": "image",
      "x": 10,
      "y": 41,
@@ -2228,7 +2227,7 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p10-theodolite. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "a28yzrk5ezw",
+     "id": "omwlgdejyw9",
      "type": "kicker",
      "x": 115.7,
      "y": 41,
@@ -2243,7 +2242,7 @@
      "font": "label"
     },
     {
-     "id": "nepxmnjyezw",
+     "id": "xlv2ksfpyw9",
      "type": "headline",
      "x": 115.7,
      "y": 49,
@@ -2261,7 +2260,7 @@
      "color": "ink"
     },
     {
-     "id": "u3nj1014ezw",
+     "id": "tmo2qyp4yw9",
      "type": "deck",
      "x": 115.7,
      "y": 99,
@@ -2277,7 +2276,7 @@
      "color": "ink"
     },
     {
-     "id": "6i60ejrmezw",
+     "id": "co4fntrkyw9",
      "type": "dateline",
      "x": 115.7,
      "y": 123,
@@ -2292,7 +2291,7 @@
      "align": "left"
     },
     {
-     "id": "y08wzzb9ezw",
+     "id": "qy6nir3zyw9",
      "type": "byline",
      "x": 221.3,
      "y": 123,
@@ -2306,7 +2305,7 @@
      "font": "label"
     },
     {
-     "id": "6ouzd2geezw",
+     "id": "qilnldzgyw9",
      "type": "pullquote",
      "x": 115.7,
      "y": 135,
@@ -2322,7 +2321,7 @@
      "align": "center"
     },
     {
-     "id": "pg9uddxsezw",
+     "id": "m7flvncdyw9",
      "type": "body",
      "x": 10,
      "y": 176,
@@ -2344,7 +2343,7 @@
      "color": "ink"
     },
     {
-     "id": "yvga6lo6ezw",
+     "id": "02w82xutyw9",
      "type": "image",
      "x": 10,
      "y": 374,
@@ -2366,29 +2365,28 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p10-fencing. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "6gn5aqxyezw",
+     "id": "sbkhzuaxyw9",
      "type": "image",
      "x": 164,
      "y": 374,
      "w": 80,
      "h": 81,
      "locked": false,
-     "src": null,
+     "src": "issues/002-egypt/images/p10-map.jpg",
      "fit": "cover",
      "posX": 50,
      "posY": 50,
-     "caption": "His route, as the National Geographic printed it in 1924: Sollum to El Obeid by way of Kufra, Arkenu and Uweinat.",
-     "credit": "NATIONAL GEOGRAPHIC MAGAZINE, 1924 · PUBLIC DOMAIN",
+     "caption": "His route: Sollum to El Obeid by way of Jaghbub, Jalo, Kufra, Arkenu and Uweinat, about 3,500 kilometres in eight months. Drawn for this issue.",
+     "credit": "DRAWING: THE WORLD POST",
      "border": 0,
      "treatment": "none",
      "captionSize": 8,
      "showCaption": true,
-     "naturalW": 0,
-     "naturalH": 0,
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p10-map. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     "naturalW": 945,
+     "naturalH": 957
     },
     {
-     "id": "z52378ajezw",
+     "id": "14y8qt1ayw9",
      "type": "stat",
      "x": 248,
      "y": 374,
@@ -2405,10 +2403,10 @@
    ]
   },
   {
-   "id": "2ueqmjwgezu",
+   "id": "nhdcc4lvyw7",
    "blocks": [
     {
-     "id": "ze0l9esbezw",
+     "id": "1zblj3qqyw9",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2424,7 +2422,7 @@
      "color": "ink"
     },
     {
-     "id": "uzyxohvkezw",
+     "id": "lsdblzgvyw9",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -2440,7 +2438,7 @@
      "font": "label"
     },
     {
-     "id": "vaaje2oeezw",
+     "id": "xgkun0twyw9",
      "type": "headline",
      "x": 10,
      "y": 40,
@@ -2458,7 +2456,7 @@
      "color": "ink"
     },
     {
-     "id": "k0h9owmfezw",
+     "id": "y6yiuprsyw9",
      "type": "deck",
      "x": 10,
      "y": 74,
@@ -2474,7 +2472,7 @@
      "color": "ink"
     },
     {
-     "id": "1hw6w4tgezw",
+     "id": "mokbdutkyw9",
      "type": "dateline",
      "x": 221.3,
      "y": 74,
@@ -2489,7 +2487,7 @@
      "align": "right"
     },
     {
-     "id": "oustehqxezw",
+     "id": "arhy6iglyw9",
      "type": "byline",
      "x": 10,
      "y": 90,
@@ -2503,7 +2501,7 @@
      "font": "label"
     },
     {
-     "id": "pa82je59ezw",
+     "id": "m6dcy1khyw9",
      "type": "image",
      "x": 168.5,
      "y": 99,
@@ -2525,7 +2523,7 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p11-strike. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "d9ppc9q7ezw",
+     "id": "900bgschyw9",
      "type": "body",
      "x": 10,
      "y": 99,
@@ -2547,7 +2545,7 @@
      "color": "ink"
     },
     {
-     "id": "hakk58uoezw",
+     "id": "ewuldnhmyw9",
      "type": "body",
      "x": 10,
      "y": 222,
@@ -2569,7 +2567,7 @@
      "color": "ink"
     },
     {
-     "id": "ddqj64llezw",
+     "id": "xg8wu07myw9",
      "type": "pullquote",
      "x": 221.3,
      "y": 222,
@@ -2585,7 +2583,7 @@
      "align": "center"
     },
     {
-     "id": "26rhuqeuezw",
+     "id": "9d0cecaqyw9",
      "type": "stat",
      "x": 221.3,
      "y": 285,
@@ -2600,7 +2598,7 @@
      "align": "left"
     },
     {
-     "id": "3ydcd75kezx",
+     "id": "q7ckb4yjyw9",
      "type": "box",
      "x": 220.67,
      "y": 322,
@@ -2616,7 +2614,7 @@
      "frame": "none"
     },
     {
-     "id": "tplsoraeezx",
+     "id": "4t30ivxkyw9",
      "type": "kicker",
      "x": 224.67,
      "y": 325.5,
@@ -2631,7 +2629,7 @@
      "font": "label"
     },
     {
-     "id": "2p3hsedpezx",
+     "id": "848mxiwzyw9",
      "type": "body",
      "x": 224.67,
      "y": 334,
@@ -2655,10 +2653,10 @@
    ]
   },
   {
-   "id": "lveddanaezv",
+   "id": "4gnps0mryw7",
    "blocks": [
     {
-     "id": "boyma1qjezx",
+     "id": "h9h9m4ixyw9",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2674,7 +2672,7 @@
      "color": "ink"
     },
     {
-     "id": "hfg5fq24ezx",
+     "id": "f6puxemzyw9",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -2690,7 +2688,7 @@
      "font": "label"
     },
     {
-     "id": "iimxdm1sezx",
+     "id": "uqs8tcqfyw9",
      "type": "kicker",
      "x": 10,
      "y": 41,
@@ -2705,7 +2703,7 @@
      "font": "label"
     },
     {
-     "id": "oczhcqaxezx",
+     "id": "awkjegfryw9",
      "type": "headline",
      "x": 10,
      "y": 49,
@@ -2723,7 +2721,7 @@
      "color": "ink"
     },
     {
-     "id": "7u7e0cspezx",
+     "id": "dctq0zexyw9",
      "type": "dateline",
      "x": 10,
      "y": 79,
@@ -2738,7 +2736,7 @@
      "align": "left"
     },
     {
-     "id": "139xagyiezx",
+     "id": "84gpsjgeyw9",
      "type": "image",
      "x": 221.3,
      "y": 41,
@@ -2760,7 +2758,7 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p12-dress. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "d4skyk0sezx",
+     "id": "fm74lo11yw9",
      "type": "body",
      "x": 10,
      "y": 90,
@@ -2782,7 +2780,7 @@
      "color": "ink"
     },
     {
-     "id": "h8y9fdr4ezx",
+     "id": "vcd9isbsyw9",
      "type": "body",
      "x": 221.3,
      "y": 144,
@@ -2804,7 +2802,7 @@
      "color": "ink"
     },
     {
-     "id": "y2xzpfwiezx",
+     "id": "knffm3i7yw9",
      "type": "rule",
      "x": 10,
      "y": 244,
@@ -2817,7 +2815,7 @@
      "color": "ink"
     },
     {
-     "id": "sg0ncbhmezx",
+     "id": "sa44bljpyw9",
      "type": "image",
      "x": 10,
      "y": 250,
@@ -2839,7 +2837,7 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p12-baker. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "tbhawalfezx",
+     "id": "lqspvee3yw9",
      "type": "kicker",
      "x": 115.7,
      "y": 250,
@@ -2854,7 +2852,7 @@
      "font": "label"
     },
     {
-     "id": "hnq225z1ezx",
+     "id": "fdiy87veyw9",
      "type": "headline",
      "x": 115.7,
      "y": 258,
@@ -2872,7 +2870,7 @@
      "color": "ink"
     },
     {
-     "id": "aywead7cezx",
+     "id": "dcbl5gt7yw9",
      "type": "dateline",
      "x": 115.7,
      "y": 288,
@@ -2887,7 +2885,7 @@
      "align": "left"
     },
     {
-     "id": "wf1gltmlezx",
+     "id": "38sin8mayw9",
      "type": "body",
      "x": 115.7,
      "y": 299,
@@ -2909,7 +2907,7 @@
      "color": "ink"
     },
     {
-     "id": "tlupq4jbezx",
+     "id": "yvd9jo21yw9",
      "type": "stat",
      "x": 10,
      "y": 366,
@@ -2924,7 +2922,7 @@
      "align": "left"
     },
     {
-     "id": "gxvj3a1yezx",
+     "id": "8qijwwbbyw9",
      "type": "body",
      "x": 10,
      "y": 410,
@@ -2948,10 +2946,10 @@
    ]
   },
   {
-   "id": "ew633ig0ezv",
+   "id": "1pnpq7soyw7",
    "blocks": [
     {
-     "id": "c5fguf2gezx",
+     "id": "2vti5wm2yw9",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2967,7 +2965,7 @@
      "color": "ink"
     },
     {
-     "id": "rgt61dczezx",
+     "id": "y07goyvyyw9",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -2983,7 +2981,7 @@
      "font": "label"
     },
     {
-     "id": "razduswfezx",
+     "id": "wk5t059wyw9",
      "type": "headline",
      "x": 10,
      "y": 40,
@@ -3001,7 +2999,7 @@
      "color": "ink"
     },
     {
-     "id": "ozripvn7ezx",
+     "id": "99ybekgtyw9",
      "type": "deck",
      "x": 10,
      "y": 74,
@@ -3017,7 +3015,7 @@
      "color": "ink"
     },
     {
-     "id": "xyhc0l3jezx",
+     "id": "q2qznqzgyw9",
      "type": "dateline",
      "x": 221.3,
      "y": 74,
@@ -3032,7 +3030,7 @@
      "align": "right"
     },
     {
-     "id": "qaq4cy73ezx",
+     "id": "r6dtc5o5yw9",
      "type": "byline",
      "x": 10,
      "y": 90,
@@ -3046,7 +3044,7 @@
      "font": "label"
     },
     {
-     "id": "fu9hhejvezx",
+     "id": "7uas6kxdyw9",
      "type": "image",
      "x": 168.5,
      "y": 99,
@@ -3068,7 +3066,7 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p13-roberts. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "6mwb3fzxezx",
+     "id": "hu1icavzyw9",
      "type": "body",
      "x": 10,
      "y": 99,
@@ -3090,7 +3088,7 @@
      "color": "ink"
     },
     {
-     "id": "25luodh9ezx",
+     "id": "la8khrnayw9",
      "type": "body",
      "x": 10,
      "y": 222,
@@ -3112,7 +3110,7 @@
      "color": "ink"
     },
     {
-     "id": "f1nsfy6gezx",
+     "id": "ulh81mpdyw9",
      "type": "pullquote",
      "x": 221.3,
      "y": 222,
@@ -3128,7 +3126,7 @@
      "align": "center"
     },
     {
-     "id": "x01dkixtezx",
+     "id": "fpdcnzlwyw9",
      "type": "stat",
      "x": 221.3,
      "y": 285,
@@ -3143,14 +3141,14 @@
      "align": "left"
     },
     {
-     "id": "x08uh053ezx",
+     "id": "o0vsyk3nyw9",
      "type": "image",
      "x": 221.3,
      "y": 332,
      "w": 100.7,
      "h": 133,
      "locked": false,
-     "src": null,
+     "src": "issues/002-egypt/images/p13-column.jpg",
      "fit": "cover",
      "posX": 50,
      "posY": 50,
@@ -3160,17 +3158,16 @@
      "treatment": "none",
      "captionSize": 8,
      "showCaption": true,
-     "naturalW": 0,
-     "naturalH": 0,
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p13-column. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     "naturalW": 1197,
+     "naturalH": 1571
     }
    ]
   },
   {
-   "id": "wugg6kfmezv",
+   "id": "y1in5gcpyw7",
    "blocks": [
     {
-     "id": "wut7dchtezx",
+     "id": "enjpkpapyw9",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3186,7 +3183,7 @@
      "color": "ink"
     },
     {
-     "id": "wqf0n43kezx",
+     "id": "4kdessqeyw9",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -3202,7 +3199,7 @@
      "font": "label"
     },
     {
-     "id": "mzqxwt1nezx",
+     "id": "quofh9k0yw9",
      "type": "dateline",
      "x": 10,
      "y": 41,
@@ -3217,7 +3214,7 @@
      "align": "left"
     },
     {
-     "id": "dcrtmh7lezx",
+     "id": "ysr9107yyw9",
      "type": "headline",
      "x": 10,
      "y": 50,
@@ -3235,7 +3232,7 @@
      "color": "ink"
     },
     {
-     "id": "nez1rkhrezx",
+     "id": "zr9hkqvcyw9",
      "type": "body",
      "x": 10,
      "y": 70,
@@ -3257,7 +3254,7 @@
      "color": "ink"
     },
     {
-     "id": "hbxf29qzezx",
+     "id": "u7moeivsyw9",
      "type": "dateline",
      "x": 168.5,
      "y": 41,
@@ -3272,7 +3269,7 @@
      "align": "left"
     },
     {
-     "id": "66m5e1mrezx",
+     "id": "jprc7lg5yw9",
      "type": "headline",
      "x": 168.5,
      "y": 50,
@@ -3290,7 +3287,7 @@
      "color": "ink"
     },
     {
-     "id": "fyw2vddrezx",
+     "id": "ovzvsteryw9",
      "type": "body",
      "x": 168.5,
      "y": 70,
@@ -3312,7 +3309,7 @@
      "color": "ink"
     },
     {
-     "id": "7g7tkkdxezx",
+     "id": "tq0itgg7yw9",
      "type": "dateline",
      "x": 10,
      "y": 147,
@@ -3327,7 +3324,7 @@
      "align": "left"
     },
     {
-     "id": "kkzkvz7gezx",
+     "id": "m7tlpjb6yw9",
      "type": "headline",
      "x": 10,
      "y": 156,
@@ -3345,7 +3342,7 @@
      "color": "ink"
     },
     {
-     "id": "10g2yp4jezx",
+     "id": "jwwfdn4jyw9",
      "type": "body",
      "x": 10,
      "y": 176,
@@ -3367,7 +3364,7 @@
      "color": "ink"
     },
     {
-     "id": "ibdm84zaezx",
+     "id": "v30ao26syw9",
      "type": "dateline",
      "x": 168.5,
      "y": 147,
@@ -3382,7 +3379,7 @@
      "align": "left"
     },
     {
-     "id": "1f94axagezx",
+     "id": "q7llnficyw9",
      "type": "headline",
      "x": 168.5,
      "y": 156,
@@ -3400,7 +3397,7 @@
      "color": "ink"
     },
     {
-     "id": "hwv7qlg8ezx",
+     "id": "ybas0m0hyw9",
      "type": "body",
      "x": 168.5,
      "y": 176,
@@ -3422,7 +3419,7 @@
      "color": "ink"
     },
     {
-     "id": "jfgsc2snezx",
+     "id": "elmxklh5yw9",
      "type": "dateline",
      "x": 10,
      "y": 253,
@@ -3437,7 +3434,7 @@
      "align": "left"
     },
     {
-     "id": "mikeqhsuezx",
+     "id": "nxq85dujyw9",
      "type": "headline",
      "x": 10,
      "y": 262,
@@ -3455,7 +3452,7 @@
      "color": "ink"
     },
     {
-     "id": "k5yeazqfezx",
+     "id": "f3rmgk5iyw9",
      "type": "body",
      "x": 10,
      "y": 282,
@@ -3477,7 +3474,7 @@
      "color": "ink"
     },
     {
-     "id": "epzdoqbcezx",
+     "id": "x41i80rmyw9",
      "type": "dateline",
      "x": 168.5,
      "y": 253,
@@ -3492,7 +3489,7 @@
      "align": "left"
     },
     {
-     "id": "klkqsgo2ezx",
+     "id": "c0mvfqu4yw9",
      "type": "headline",
      "x": 168.5,
      "y": 262,
@@ -3510,7 +3507,7 @@
      "color": "ink"
     },
     {
-     "id": "4wcl9r2cezx",
+     "id": "74utudikyw9",
      "type": "body",
      "x": 168.5,
      "y": 282,
@@ -3532,7 +3529,7 @@
      "color": "ink"
     },
     {
-     "id": "fybwcyvmezx",
+     "id": "03it8o1ayw9",
      "type": "rule",
      "x": 166,
      "y": 41,
@@ -3545,7 +3542,7 @@
      "color": "ink"
     },
     {
-     "id": "vuczo9t5ezx",
+     "id": "qviol7fvyw9",
      "type": "box",
      "x": 10,
      "y": 349,
@@ -3561,7 +3558,7 @@
      "frame": "none"
     },
     {
-     "id": "87f38i98ezx",
+     "id": "ajostvrjyw9",
      "type": "kicker",
      "x": 14,
      "y": 353,
@@ -3576,7 +3573,7 @@
      "font": "label"
     },
     {
-     "id": "divtyuoqezx",
+     "id": "8oy9hdipyw9",
      "type": "body",
      "x": 14,
      "y": 361.5,
@@ -3598,7 +3595,7 @@
      "color": "ink"
     },
     {
-     "id": "tqhldl6tezx",
+     "id": "t5op0uwsyw9",
      "type": "box",
      "x": 168,
      "y": 349,
@@ -3614,7 +3611,7 @@
      "frame": "none"
     },
     {
-     "id": "tw2xpe3xezx",
+     "id": "nycqb9x7yw9",
      "type": "kicker",
      "x": 172,
      "y": 353,
@@ -3629,7 +3626,7 @@
      "font": "label"
     },
     {
-     "id": "kcfn54yyezx",
+     "id": "xouw4hngyw9",
      "type": "body",
      "x": 172,
      "y": 361.5,
@@ -3653,10 +3650,10 @@
    ]
   },
   {
-   "id": "3cbhglkeezv",
+   "id": "8needho4yw7",
    "blocks": [
     {
-     "id": "nhrcuvd6ezx",
+     "id": "7pnpxqm2yw9",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3672,7 +3669,7 @@
      "color": "ink"
     },
     {
-     "id": "qeejh4gfezx",
+     "id": "tijjpishyw9",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -3688,7 +3685,7 @@
      "font": "label"
     },
     {
-     "id": "110vfk0jezx",
+     "id": "z7rmb2bvyw9",
      "type": "wordsearch",
      "x": 10,
      "y": 41,
@@ -3705,7 +3702,7 @@
      "color": "accent"
     },
     {
-     "id": "2iuigqrhezx",
+     "id": "d367ocexyw9",
      "type": "box",
      "x": 168.5,
      "y": 41,
@@ -3721,7 +3718,7 @@
      "frame": "none"
     },
     {
-     "id": "lpe693n2ezx",
+     "id": "rg7fm5ehyw9",
      "type": "kicker",
      "x": 173.5,
      "y": 47,
@@ -3736,7 +3733,7 @@
      "font": "label"
     },
     {
-     "id": "7rsafeqhezx",
+     "id": "5bplmdu0yw9",
      "type": "body",
      "x": 173.5,
      "y": 59,
@@ -3758,7 +3755,7 @@
      "color": "ink"
     },
     {
-     "id": "u3a9sqn1ezx",
+     "id": "ff8n7boiyw9",
      "type": "sectionhead",
      "x": 10,
      "y": 248,
@@ -3774,7 +3771,7 @@
      "font": "label"
     },
     {
-     "id": "c156m1p6ezx",
+     "id": "axw9e442yw9",
      "type": "image",
      "x": 10,
      "y": 266,
@@ -3796,7 +3793,7 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p15-nefertari. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "ndegss8sezx",
+     "id": "w9hxa3b2yw9",
      "type": "body",
      "x": 115.7,
      "y": 266,
@@ -3818,7 +3815,7 @@
      "color": "ink"
     },
     {
-     "id": "jdpb1tveezx",
+     "id": "r74ivq5dyw9",
      "type": "body",
      "x": 115.7,
      "y": 372,
@@ -3840,14 +3837,14 @@
      "color": "ink"
     },
     {
-     "id": "klyr9a5sezx",
+     "id": "6vh52wsxyw9",
      "type": "image",
      "x": 10,
      "y": 352,
      "w": 101.33,
      "h": 103,
      "locked": false,
-     "src": null,
+     "src": "issues/002-egypt/images/p15-alphabet.jpg",
      "fit": "cover",
      "posX": 50,
      "posY": 50,
@@ -3857,17 +3854,16 @@
      "treatment": "none",
      "captionSize": 8,
      "showCaption": true,
-     "naturalW": 0,
-     "naturalH": 0,
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p15-alphabet. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     "naturalW": 1197,
+     "naturalH": 1217
     }
    ]
   },
   {
-   "id": "v4g1ptfqezv",
+   "id": "fap18tw6yw7",
    "blocks": [
     {
-     "id": "0wk1q7rqezx",
+     "id": "mf184xe2yw9",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3883,7 +3879,7 @@
      "color": "ink"
     },
     {
-     "id": "z2a328yvezx",
+     "id": "48txs966yw9",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -3899,7 +3895,7 @@
      "font": "label"
     },
     {
-     "id": "e7xtibe5ezx",
+     "id": "uox14j5syw9",
      "type": "headline",
      "x": 10,
      "y": 42,
@@ -3917,7 +3913,7 @@
      "color": "ink"
     },
     {
-     "id": "pqncd1ltezx",
+     "id": "okvqh1xqyw9",
      "type": "deck",
      "x": 10,
      "y": 88,
@@ -3933,7 +3929,7 @@
      "color": "ink"
     },
     {
-     "id": "acxomna6ezx",
+     "id": "0tun6teoyw9",
      "type": "image",
      "x": 10,
      "y": 108,
@@ -3955,7 +3951,7 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p16-ireland. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "uejvcrw0ezx",
+     "id": "xc1y33jzyw9",
      "type": "box",
      "x": 10,
      "y": 310,
@@ -3971,7 +3967,7 @@
      "frame": "none"
     },
     {
-     "id": "2c85dh5dezx",
+     "id": "4bp1u2vjyw9",
      "type": "kicker",
      "x": 15,
      "y": 316,
@@ -3986,7 +3982,7 @@
      "font": "label"
     },
     {
-     "id": "duc6skk4ezx",
+     "id": "rufcle3eyw9",
      "type": "body",
      "x": 15,
      "y": 327,
@@ -4008,7 +4004,7 @@
      "color": "ink"
     },
     {
-     "id": "ioiet85jezx",
+     "id": "vvf67c9eyw9",
      "type": "kicker",
      "x": 115.33,
      "y": 310,
@@ -4023,7 +4019,7 @@
      "font": "label"
     },
     {
-     "id": "b9uxawouezx",
+     "id": "pgobzv9byw9",
      "type": "body",
      "x": 115.33,
      "y": 321,
@@ -4045,7 +4041,7 @@
      "color": "ink"
     },
     {
-     "id": "96lva6rfezx",
+     "id": "vdi4dm4uyw9",
      "type": "kicker",
      "x": 10,
      "y": 224,
@@ -4060,7 +4056,7 @@
      "font": "label"
     },
     {
-     "id": "7opko0mxezx",
+     "id": "1w261rnryw9",
      "type": "body",
      "x": 10,
      "y": 233,
@@ -4082,7 +4078,7 @@
      "color": "ink"
     },
     {
-     "id": "kz7ykoozezx",
+     "id": "fm2gxa67yw9",
      "type": "kicker",
      "x": 220.67,
      "y": 224,
@@ -4097,7 +4093,7 @@
      "font": "label"
     },
     {
-     "id": "j9inxudhezx",
+     "id": "71vhx3z1yw9",
      "type": "body",
      "x": 220.67,
      "y": 233,
@@ -4119,7 +4115,7 @@
      "color": "ink"
     },
     {
-     "id": "pws3827sezx",
+     "id": "fcr4j4iyyw9",
      "type": "kicker",
      "x": 220.67,
      "y": 310,
@@ -4134,7 +4130,7 @@
      "font": "label"
     },
     {
-     "id": "3iuovy0sezx",
+     "id": "ctko3h3yyw9",
      "type": "body",
      "x": 220.67,
      "y": 321,
@@ -4160,6 +4156,6 @@
  ],
  "library": {
   "key": "002-egypt",
-  "revision": "2026-12-14T02:55:44Z"
+  "revision": "2026-12-14T03:29:36Z"
  }
 }

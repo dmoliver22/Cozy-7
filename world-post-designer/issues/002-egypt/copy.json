@@ -612,7 +612,7 @@
     "THE DESERT, THE PALACE AND THE BRIDGE"
    ],
    "headline": [
-    "The Olympic fencer who found the lost oases and raised a king"
+    "The Olympic fencer who crossed the desert by camel, found two lost oases and raised a king"
    ],
    "deck": [
     "Ahmed Hassanein crossed the Libyan Desert by camel in 1923 and came back with two oases, a gold medal and photographs of giraffes carved by people who had never seen a camel. He then ran a king's household, and died in the rain on a Cairo bridge."
@@ -1084,7 +1084,9 @@
      "treatment": "none",
      "caption": "Queen Nefertari at the senet board, as painted in her tomb in the Valley of the Queens about 1250 BC, copied at half size by Nina de Garis Davies in the 1920s. She plays against no one.",
      "credit": "FACSIMILE: NINA DE GARIS DAVIES · THE METROPOLITAN MUSEUM OF ART, NEW YORK · PUBLIC DOMAIN",
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p15-nefertari. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     "src": "issues/002-egypt/images/p15-nefertari.jpg",
+     "naturalW": 1233,
+     "naturalH": 1150
     }
    ],
    "stat": [
@@ -1101,7 +1103,7 @@
       "nth": 0
      },
      "set": {
-      "h": 92
+      "h": 86
      }
     },
     {
@@ -1114,7 +1116,7 @@
      "add": {
       "type": "image",
       "x": 10,
-      "y": 352,
+      "y": 358,
       "w": 101.33,
       "h": 103,
       "treatment": "none",

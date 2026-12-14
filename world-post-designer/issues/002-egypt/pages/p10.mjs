@@ -22,7 +22,7 @@ export default {
     caption: 'Ahmed Hassanein Bey with his theodolite in the Libyan Desert in 1923, from the account he wrote for the National Geographic Magazine of September 1924. The instrument fixed the position of two oases that no published map had shown.',
     credit: 'PHOTOGRAPH: NATIONAL GEOGRAPHIC MAGAZINE, SEPTEMBER 1924 · PUBLIC DOMAIN · VIA WIKIMEDIA COMMONS' }],
   kicker: ['THE DESERT, THE PALACE AND THE BRIDGE'],
-  headline: ['The Olympic fencer who found the lost oases and raised a king'],
+  headline: ['The Olympic fencer who crossed the desert by camel, found two lost oases and raised a king'],
   deck: ['Ahmed Hassanein crossed the Libyan Desert by camel in 1923 and came back with two oases, a gold medal and photographs of giraffes carved by people who had never seen a camel. He then ran a king\'s household, and died in the rain on a Cairo bridge.'],
   dateline: [{ place: 'GIZA · UWEINAT · CAIRO', date: '1889 – 1946' }],
   byline: ['Written and researched by The World Post'],
