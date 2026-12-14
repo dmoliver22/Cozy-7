@@ -15,7 +15,19 @@ Result line: `CLEAN`. Every picture frame carries a picture at 300 DPI or better
 
 ## Proofs looked at
 
-Society design, every page 1–16, after the last build; the front page in all four designs. Fixed on the way: the front-page picture moved down 6 mm to clear the headline descenders; the page 13 deck and opening shortened to fit the new two-picture layout; the page 10 headline shortened to two lines in every design; the datelines on pages 4 and 7 shortened to fit their box; the page 16 strip caption shortened so it no longer runs into the "In Issue 003" header; the hieroglyph alphabet panel on page 15 set to fit inside its frame instead of being cropped.
+Every page 1–16 in all four designs (Society first, then Expedition, Field Notes and Headline page by page). Two faults showed only outside Society and are fixed: the back-page strip picture is now 114 mm tall so its caption clears the Issue 003 header in every design, and on the Headline wall map the template's "Places in this issue" box, which sat across Hassanein's route between Kufra and Arkenu, is moved to the empty desert east of the Gilf Kebir, while the template's key box and Nile statistic on the right half are removed, because the drawing carries its own key and footer there. Earlier in the same round, looking at Society: Fixed on the way: the front-page picture moved down 6 mm to clear the headline descenders; the page 13 deck and opening shortened to fit the new two-picture layout; the page 10 headline shortened to two lines in every design; the datelines on pages 4 and 7 shortened to fit their box; the page 16 strip caption shortened so it no longer runs into the "In Issue 003" header; the hieroglyph alphabet panel on page 15 set to fit inside its frame instead of being cropped.
+
+## Print PDF
+
+`node scripts/export-pdf.mjs issues/002-egypt/issue-002-egypt-society.json` was run and the file checked with Poppler and pypdf: 16 pages, every page box exactly 332.0 × 475.0 mm, producer "The World Post Designer", every font embedded (none missing), 22 raster images and none narrower than 600 px. The PDF itself is not committed (it is 37 MB and regenerates from the issue file in about a minute).
+
+## Readability edit
+
+After the fact-check, a readability pass went over every page: long sentences split, paragraphs over about 120 words broken, no fact, figure, name, date or quotation changed, and no paragraph made longer. The build was CLEAN in all four designs after it, and the pages whose text moved were looked at again.
+
+## Before press
+
+`before-press.md` in this folder lists every dated or priced fact on pages 12, 14 and 16 (Ramadan, the book fair, the Coptic dates, prices, the minimum wage, the obituary dates) and how to re-check each one in the week before the issue is printed.
 
 ## Fact-check
 
