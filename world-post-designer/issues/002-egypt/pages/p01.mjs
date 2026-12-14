@@ -22,7 +22,7 @@ The Khalil museum, a collector's mansion on the west bank of the Nile, closed af
 const inside = `Strange but True · 3, 14
 The Yellow Fleet, continued · 2
 Two boys write, 2,500 years apart · 4
-Whales with feet; a very small butterfly · 5
+Whales with feet; a piece of Mars · 5
 Dinshaway, 1906 · 6
 A room full of paper · 7
 The illustrated map of Egypt · 8–9

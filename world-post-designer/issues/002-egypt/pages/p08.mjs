@@ -10,7 +10,7 @@ const places = `1. Great Bitter Lake, Suez Canal · front page, 2
 8. Qubbet el-Hawa, Aswan · 4
 9. Oxyrhynchus (el-Bahnasa), Minya · 4
 10. Wadi al-Hitan, Fayum · 5
-11. Gebel Safsafa, St Katherine, South Sinai · 5
+11. El Nakhla el Baharia, Abu Hummus, Beheira · 5
 12. Dinshaway, Menoufia · 6
 13. Ben Ezra Synagogue, Fustat, Old Cairo · 7
 14. Sollum, Kufra road and Uweinat · 10
@@ -32,7 +32,7 @@ const placesShort = `1. Great Bitter Lake · 1, 2
 8. Qubbet el-Hawa, Aswan · 4
 9. Oxyrhynchus · 4
 10. Wadi al-Hitan · 5
-11. Gebel Safsafa, Sinai · 5
+11. El Nakhla el Baharia, Beheira · 5
 12. Dinshaway · 6
 13. Fustat, Old Cairo · 7
 14. Sollum and Uweinat · 10
