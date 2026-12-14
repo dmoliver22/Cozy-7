@@ -64,7 +64,7 @@ export default {
     "The museum's founder is buried in the garden, as he asked",
     "Africa's oldest tram ran for 163 years. Last April it stopped.",
     "Pompey's Pillar has nothing to do with Pompey, and never did",
-    "The oldest written papyri are a pyramid builder's timesheet",
+    "The oldest written papyrus in the world is a pyramid builder's timesheet",
     "'Sister without rival': love songs from the tomb-builders' village"
   ],
   body: [shali, mariette, tram, pompey, merer, songs],
