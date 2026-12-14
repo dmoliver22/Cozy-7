@@ -65,7 +65,11 @@ window.WP = window.WP || {};
     { key: '002-egypt', title: 'Issue 002 · Egypt', edition: 'egypt',
       note: 'The second written edition: sixteen pages on Egypt, from the Yellow Fleet of the Great Bitter Lake to the Nilometer on Roda Island, with public-domain pictures from the Library of Congress, the Metropolitan Museum of Art and NASA, and six drawings made for the issue: the wall map, the canal panel, the Hassanein route, the whales to scale, the Nilometer column and the hieroglyph alphabet.',
       files: { society: 'issues/002-egypt/issue-002-egypt-society.json', expedition: 'issues/002-egypt/issue-002-egypt-expedition.json',
-        fieldnotes: 'issues/002-egypt/issue-002-egypt-fieldnotes.json', headline: 'issues/002-egypt/issue-002-egypt-headline.json' } }
+        fieldnotes: 'issues/002-egypt/issue-002-egypt-fieldnotes.json', headline: 'issues/002-egypt/issue-002-egypt-headline.json' } },
+    { key: '003-ireland', title: 'Issue 003 · Ireland', edition: 'ireland',
+      note: 'The third written edition: sixteen pages on Ireland, from the jewels that vanished from Dublin Castle in 1907 to the weather written down at Armagh every morning since 1795, with public-domain pictures from the National Library of Ireland and the Library of Congress, Creative Commons photographs from Wikimedia Commons, and the drawings made for the issue: the wall map with its islands and Atlantic panels, the giant deer to scale, the Newgrange section, the hurling pitch, the Armagh rain chart, the soda loaf, the ogham alphabet and the road-bowling score.',
+      files: { society: 'issues/003-ireland/issue-003-ireland-society.json', expedition: 'issues/003-ireland/issue-003-ireland-expedition.json',
+        fieldnotes: 'issues/003-ireland/issue-003-ireland-fieldnotes.json', headline: 'issues/003-ireland/issue-003-ireland-headline.json' } }
   ];
 
   WP.ACCENT_PRESETS = WP.EDITIONS.map((e) => ({ name: `${e.color} (${e.name})`, hex: e.accent }))
