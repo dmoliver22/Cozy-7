@@ -370,8 +370,8 @@ for c in CROSSINGS:
     if c.get('label'):
         pts_ = gc(c['from'], c['to'], 40).replace('M', '').split(' L'); mid = pts_[max(0, min(40, round(c.get('at', 0.5) * 40)))].split(',')
         o.append(f'<text x="{float(mid[0]):.2f}" y="{float(mid[1]) + c.get("dy", -1.5):.2f}" text-anchor="middle" font-size="2.1" font-style="italic" fill="{style[0]}">{c["label"]}</text>')
-for name, la, lo, anc in [('New York',40.71,-74.0,'start'),('St John’s',47.56,-52.71,'start'),('Reykjavík',64.14,-21.9,'start'),('London',51.5,-0.12,'start'),('Lisbon',38.72,-9.14,'start'),('Boston',42.36,-71.06,'end'),('Halifax',44.65,-63.57,'end')]:
-    x, y = npj(la, lo); o.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="0.6" fill="{INK}"/><text x="{x+(1.3 if anc=="start" else -1.3):.2f}" y="{y+0.8:.2f}" text-anchor="{anc}" font-size="2.1" font-family="Oswald">{name}</text>')
+for name, la, lo, anc in [('New York',40.71,-74.0,'start'),('St John’s',47.56,-52.71,'start'),('Reykjavík',64.14,-21.9,'start'),('London',51.5,-0.12,'start'),('Lisbon',38.72,-9.14,'start'),('Boston',42.36,-71.06,'start'),('Halifax',44.65,-63.57,'end')]:
+    x, y = npj(la, lo); o.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="0.6" fill="{INK}"/><text x="{x+(1.3 if anc=="start" else -1.3):.2f}" y="{y+0.8-(2.6 if name=="Boston" else 0):.2f}" text-anchor="{anc}" font-size="2.1" font-family="Oswald">{name}</text>')
 for text, la, lo, size in [('IRELAND',51.0,-9.5,2.6),('BRITAIN',54.0,-2.0,2.4),('FRANCE',47.0,2.0,2.4),('SPAIN',40.5,-3.5,2.4),('ICELAND',65.0,-18.5,2.4),('GREENLAND',63.0,-44.0,2.4),('NEWFOUNDLAND',49.0,-56.5,2.0),('CANADA',52.0,-70.0,2.6),('UNITED STATES',43.5,-76.0,2.4),('NORTH ATLANTIC OCEAN',48.0,-33.0,3.4),('PORTUGAL',39.5,-8.2,1.8)]:
     x, y = npj(la, lo); o.append(f'<text x="{x:.2f}" y="{y:.2f}" text-anchor="middle" font-size="{size}" font-family="Oswald" letter-spacing="0.7" fill="#8d877b">{text}</text>')
 o.append('</g>')

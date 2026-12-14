@@ -367,13 +367,17 @@
      "treatment": "none",
      "caption": "Megaloceros giganteus drawn to scale beside a red deer stag and a person of average height. The antlers, up to 3.6 metres across and 40 kilograms, were grown and shed every year. Drawn for this issue.",
      "credit": "DRAWING: THE WORLD POST · AFTER LISTER (2005), GEIST (1998) AND THE NATIONAL MUSEUM OF IRELAND SKELETONS",
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p05-deer. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     "src": "issues/003-ireland/images/p05-deer.jpg",
+     "naturalW": 1197,
+     "naturalH": 1181
     },
     {
      "treatment": "none",
      "caption": "A spring gentian, Gentiana verna, on the limestone at Fahee North near Carron, County Clare, on 24 April 2025. It flowers in late April and May, and in these islands grows nowhere else but the Burren and Teesdale.",
      "credit": "PHOTOGRAPH: \"MUNSTER MAD\", iNATURALIST, 24 APRIL 2025 · CC0",
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p05-gentian. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     "src": "issues/003-ireland/images/p05-gentian.jpg",
+     "naturalW": 1233,
+     "naturalH": 1348
     }
    ],
    "body": [
@@ -587,7 +591,9 @@
       "posY": 50,
       "caption": "How it works: the passage floor rises as it goes in, so the doorway is blind to the low sun; the roof-box above the lintel is not. Drawn for this issue, after O’Kelly’s survey.",
       "credit": "DRAWING: THE WORLD POST",
-      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p07-section. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+      "src": "issues/003-ireland/images/p07-section.jpg",
+      "naturalW": 1197,
+      "naturalH": 614
      }
     }
    ]
@@ -599,7 +605,9 @@
      "treatment": "none",
      "caption": "The World Post map of Ireland, western half: Donegal, Mayo and Galway down to Kerry and Cork, with the Shannon, the Burren, the Dingle and Iveragh peninsulas and the islands off them. In the panel at the top, the Great Blasket and Skellig Michael drawn large; in the panel at the foot, the North Atlantic and the four crossings in this issue. The numbers refer to the list below; the drawing continues across the fold.",
      "credit": "MAP: THE WORLD POST · COASTLINES AND RIVERS: NATURAL EARTH, PUBLIC DOMAIN",
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p08-map. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     "src": "issues/003-ireland/images/p08-map.jpg",
+     "naturalW": 3685,
+     "naturalH": 3756
     }
    ],
    "body": [
@@ -620,7 +628,9 @@
        "treatment": "none",
        "caption": "The World Post map of Ireland, western half: Donegal, Mayo and Galway down to Kerry and Cork, with the Shannon, the Burren, the Dingle and Iveragh peninsulas and the islands off them. In the panel at the top, the Great Blasket and Skellig Michael drawn large; in the panel at the foot, the North Atlantic and the four crossings in this issue. The numbers refer to the list below; the drawing continues across the fold.",
        "credit": "MAP: THE WORLD POST · COASTLINES AND RIVERS: NATURAL EARTH, PUBLIC DOMAIN",
-       "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p08-map-tall. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+       "src": "issues/003-ireland/images/p08-map-tall.jpg",
+       "naturalW": 3685,
+       "naturalH": 5020
       }
      ],
      "body": [
@@ -679,7 +689,9 @@
      "treatment": "none",
      "caption": "Eastern half: Dublin and the Irish Sea coast from Wexford to the Boyne, the midlands with Birr, Croghan Hill and the bogs, Armagh and the six counties of Northern Ireland beyond the border, and Donegal in the north-west. A plan of central Dublin is inset at the top right. The numbered places are listed on the facing page.",
      "credit": "MAP: THE WORLD POST · COASTLINES AND RIVERS: NATURAL EARTH, PUBLIC DOMAIN",
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p09-map. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     "src": "issues/003-ireland/images/p09-map.jpg",
+     "naturalW": 3685,
+     "naturalH": 3756
     }
    ],
    "body": [
@@ -693,7 +705,9 @@
        "treatment": "none",
        "caption": "Eastern half: Dublin and the Irish Sea coast from Wexford to the Boyne, the midlands with Birr, Croghan Hill and the bogs, Armagh and the six counties of Northern Ireland beyond the border, and Donegal in the north-west. A plan of central Dublin is inset at the top right. The numbered places are listed on the facing page.",
        "credit": "MAP: THE WORLD POST · COASTLINES AND RIVERS: NATURAL EARTH, PUBLIC DOMAIN",
-       "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p09-map-tall. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+       "src": "issues/003-ireland/images/p09-map-tall.jpg",
+       "naturalW": 3685,
+       "naturalH": 5020
       }
      ],
      "body": [
@@ -785,7 +799,9 @@
       "h": 72,
       "caption": "Queenstown, now Cobh, County Cork, in a hand-coloured photochrom of the 1890s: the harbour the Moores sailed from, and two and a half million other emigrants.",
       "credit": "PHOTOCHROM: DETROIT PUBLISHING CO. · LIBRARY OF CONGRESS · NO KNOWN RESTRICTIONS",
-      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p10-queenstown. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+      "src": "issues/003-ireland/images/p10-queenstown.jpg",
+      "naturalW": 1233,
+      "naturalH": 879
      }
     },
     {
@@ -958,7 +974,9 @@
       "treatment": "none",
       "caption": "The pitch: 130 to 145 metres by 80 to 90, with lines at 13, 20, 45 and 65 metres from each end, and posts at least seven metres high. Drawn for this issue from the GAA’s playing rules.",
       "credit": "DRAWING: THE WORLD POST",
-      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p12-pitch. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+      "src": "issues/003-ireland/images/p12-pitch.jpg",
+      "naturalW": 1189,
+      "naturalH": 650
      }
     }
    ]
@@ -997,12 +1015,14 @@
      "treatment": "none",
      "caption": "Rain, year by year, 1850 to 2010, at Armagh (above) and at Valentia Observatory in Kerry (below), from the homogenised Island of Ireland series. The thick line is the ten-year average. Valentia, on the Atlantic, gets nearly twice Armagh’s rain. Drawn for this issue.",
      "credit": "DRAWING: THE WORLD POST · DATA: MET ÉIREANN / MAYNOOTH UNIVERSITY (NOONE AND OTHERS, 2016)",
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p13-rainfall. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     "src": "issues/003-ireland/images/p13-rainfall.jpg",
+     "naturalW": 1197,
+     "naturalH": 1571
     }
    ],
    "body": [
     "At nine o'clock every morning, Greenwich time, somebody walks out of the observatory on College Hill in Armagh, in Northern Ireland, crosses the lawn to a white wooden box on legs, opens it, reads the thermometers inside, reads the rain gauge, and goes back in to write the numbers down in a book with a pen. It has been done every day since 14 July 1795. There were measurements before that, from December 1794, but the unbroken run of daily readings starts on that July morning, and it is the longest at any one place on the island of Ireland and among the longest anywhere on earth. In 2018 the World Meteorological Organization listed Armagh among its Centennial Observing Stations. The observatory has an automatic station too, and has had since 2004, but the person still goes out, because the day they stop the line breaks.\nThe place was founded in 1790 by Richard Robinson, Church of Ireland Archbishop of Armagh, who meant it as the first piece of a university and got as far as the observatory, a library, an infirmary and a gaol. He appointed a clergyman, James Archibald Hamilton, as \"astronomer and keeper\" on 31 July 1790, and it was Hamilton and his assistant John Palmer who began the register. Pressure and temperature came first; rainfall has been measured continuously since 1838, daily maximum and minimum temperatures since 1843, the soil since 1904. And from 1796 the observers kept a diary of the weather in words, which is where the storm comes in.",
-    "The entry for Sunday 6 January 1839 says, in its entirety, \"tremendous gale in the night\". There was nothing else the observer could write: no instrument existed anywhere in Ireland that could measure wind, and the one that would, the four-cup anemometer that spins on weather stations all over the world today, was invented at this observatory seven years later by its director, Thomas Romney Robinson. It is often said that the storm gave him the idea. No document says so.\nThe night itself is the best-remembered in Irish history. It was Epiphany Sunday, after days of snow, and the afternoon was strangely calm and close; the wife of the vicar of Swords, north of Dublin, thought the evening air was \"like air in a hot house\". By nine o'clock a gale was blowing from the west, by midnight a strong gale, and between two and four in the morning, over the whole country at once, something for which the only available word was hurricane. The nearest barometer that caught the depression's heart was at Sumburgh Head in Shetland, which read 922.7 millibars at a quarter past seven on the Monday morning; two forecasters of the Irish Meteorological Service, Lisa Shields and Denis Fitzgerald, who reconstructed the storm from every barometer and diary they could find in 1989, estimated gusts of 75 to 90 knots across the country and more than 100 in the north and west.\nIn Dublin the Liffey came over the quay walls, and a chapel, an orphanage and five houses in Dorset Street burned down because nobody could fight a fire in that wind; the police put the damage to the city's houses at £6,405, \"or £3 per house on average\", which means something over two thousand of them. Limerick reckoned £20,000 of damage and not a public building unharmed; in Newry \"hardly a house remained unstripped\"; in Armagh the roofs came off. Across the countryside the thatch and the winter's hay went, and 42 ships were lost, among them the Andrew Nugent off Arranmore in Donegal with her captain, pilot and crew of fourteen. The newspapers said three hundred dead. Shields and Fitzgerald could document about ninety, more than half of them on land, killed by falling masonry and floods, and thought the papers had overestimated. On the Wednesday the Dublin Evening Post wrote: \"We dare not call this hurricane a phenomenon, however rare or unprecedented. But it will, nevertheless, become a study to our meteorologists.\"\nIt became something else too. The night had fallen on the Epiphany, and on a Monday, the day the old prophecies gave for the end of the world; at Bundoran, where the sea came over the town, people thought that was what it was. A hundred years later the children of Ireland's national schools, set to collect their grandparents' stories for the Folklore Commission, filled 276 pages with the Big Wind, and a child at Mullagh in County Cavan wrote down what the old people said: that before it there had been fairies in every fort, and after it they were gone, swept away. In County Galway a girl born that night was known to the end of her days as Brighdín na Gaoithe, Bridget of the Wind.\nAnd seventy years after, the storm did one more thing. On 1 January 1909 the first old-age pensions were paid in Ireland under the Act of 1908: five shillings a week to anyone over seventy whose means were small. Civil registration of births had begun in Ireland only in 1864, so almost nobody who qualified had a birth certificate, and the Local Government Board, as the Attorney General for Ireland told the Commons that August, accepted the census returns of 1841 and 1851 as proof of age \"in the absence of a baptismal certificate or other conclusive evidence\". But the census had missed people, and the parish priests and the local committees who sat with the claimants found, as Shields and Fitzgerald put it, \"a convenient way of ascertaining the true age of claimants\": they asked whether they remembered the Night of the Big Wind. If you could describe the roof going, you were over seventy. By the end of 1908 Ireland had granted 170,365 pensions, far more than the Treasury had budgeted for, and the Board was soon refusing claims whose names could not be found in the census. The Big Wind was never an official test. It was what people had instead of paper.\nRobinson kept the register at Armagh for fifty-nine years, from 1823 until his death in 1882, a world record for the director of an observatory, through the Famine and the invention of his anemometer and the death of his first wife, in the year of the storm. In 1917 the newly appointed director, Joseph Hardcastle, died before he could take up the post, and his widow Theresa, who had just arrived from England with their children to a house she did not know, went out to the instruments every morning for a year until the next man came, because somebody had to. The observatory's list of observers has her name between two clergymen.\nThe book records the rest as it happens. The hottest day since the readings began was 21 July 2021, at 30.5 degrees. The wettest month since the rain gauge was set up in 1838 was October 2023, with 195.4 millimetres, beating October 1870 by a millimetre and a half; the warmest year, as this issue went to press, was 2023. The coldest month in the whole run is still January 1814, which averaged two degrees below freezing. The average year brings about 816 millimetres of rain, and about twice as much falls at Valentia in Kerry, where the Republic's own longest record began on 8 October 1860 with the first weather observation ever telegraphed in real time. The line of ink from July 1795 is now more than 84,000 mornings long."
+    "The entry for Sunday 6 January 1839 says, in its entirety, \"tremendous gale in the night\". There was nothing else the observer could write: no instrument existed anywhere in Ireland that could measure wind, and the one that would, the four-cup anemometer that spins on weather stations all over the world today, was invented at this observatory seven years later by its director, Thomas Romney Robinson. It is often said that the storm gave him the idea. No document says so.\nThe night itself is the best-remembered in Irish history. It was Epiphany Sunday, after days of snow, and the afternoon was strangely calm and close; the wife of the vicar of Swords, north of Dublin, thought the evening air was \"like air in a hot house\". By nine o'clock a gale was blowing from the west, by midnight a strong gale, and between two and four in the morning, over the whole country at once, something for which the only available word was hurricane. The nearest barometer that caught the depression's heart was at Sumburgh Head in Shetland, which read 922.7 millibars at a quarter past seven on the Monday morning; two forecasters of the Irish Meteorological Service, Lisa Shields and Denis Fitzgerald, who reconstructed the storm from every barometer and diary they could find in 1989, estimated gusts of 75 to 90 knots across the country and more than 100 in the north and west.\nIn Dublin the Liffey came over the quay walls, and a chapel, an orphanage and five houses in Dorset Street burned down because nobody could fight a fire in that wind; the police put the damage to the city's houses at £6,405, \"or £3 per house on average\", which means something over two thousand of them. Limerick reckoned £20,000 of damage and not a public building unharmed; in Newry \"hardly a house remained unstripped\"; in Armagh the roofs came off. Across the countryside the thatch and the winter's hay went, and 42 ships were lost, among them the Andrew Nugent off Arranmore in Donegal with her captain, pilot and crew of fourteen. The newspapers said three hundred dead. Shields and Fitzgerald could document about ninety, more than half of them on land, killed by falling masonry and floods, and thought the papers had overestimated. On the Wednesday the Dublin Evening Post wrote: \"We dare not call this hurricane a phenomenon, however rare or unprecedented. But it will, nevertheless, become a study to our meteorologists.\"\nIt became something else too. The night had fallen on the Epiphany, and on a Monday, the day the old prophecies gave for the end of the world; at Bundoran, where the sea came over the town, people thought that was what it was. A hundred years later the children of Ireland's national schools, set to collect their grandparents' stories for the Folklore Commission, filled 276 pages with the Big Wind, and a child at Mullagh in County Cavan wrote down what the old people said: that before it there had been fairies in every fort, and after it they were gone, swept away. In County Galway a girl born that night was known to the end of her days as Brighdín na Gaoithe, Bridget of the Wind.\nAnd seventy years after, the storm did one more thing. On 1 January 1909 the first old-age pensions were paid in Ireland under the Act of 1908: five shillings a week to anyone over seventy whose means were small. Civil registration of births had begun in Ireland only in 1864, so almost nobody who qualified had a birth certificate, and the Local Government Board, as the Attorney General for Ireland told the Commons that August, accepted the census returns of 1841 and 1851 as proof of age \"in the absence of a baptismal certificate or other conclusive evidence\". But the census had missed people, and the parish priests and the local committees who sat with the claimants found, as Shields and Fitzgerald put it, \"a convenient way of ascertaining the true age of claimants\": they asked whether they remembered the Night of the Big Wind. If you could describe the roof going, you were over seventy. By the end of 1908 Ireland had granted 170,365 pensions, far more than the Treasury had budgeted for, and the Board was soon refusing claims whose names could not be found in the census. The Big Wind was never an official test. It was what people had instead of paper.\nRobinson kept the register at Armagh for fifty-nine years, from 1823 until his death in 1882, a world record for the director of an observatory, through the Famine and the invention of his anemometer and the death of his first wife, in the year of the storm. In 1917 the newly appointed director, Joseph Hardcastle, died before he could take up the post, and his widow Theresa, who had just arrived from England with their children to a house she did not know, went out to the instruments every morning for a year until the next man came, because somebody had to. The observatory's list of observers has her name between two clergymen.\nThe book records the rest as it happens. The hottest day since the readings began was 21 July 2021, at 30.5 degrees. The wettest month since the rain gauge was set up in 1838 was October 2023, with 195.4 millimetres, beating October 1870 by a millimetre and a half; the warmest year, as this issue went to press, was 2023. The coldest month in the whole run is still January 1814, which averaged two degrees below freezing. The average year brings a little over 800 millimetres of rain, and nearly twice as much falls at Valentia in Kerry, where the Republic's own longest record began on 8 October 1860 with the first weather observation ever telegraphed in real time. The line of ink from July 1795 is now more than 84,000 mornings long."
    ],
    "pullquote": [
     {
@@ -1218,7 +1238,9 @@
       "fit": "contain",
       "caption": "A soda loaf cut into its four farls, and the bastible it was baked in: a lidded iron pot set in the embers of the hearth, with more embers on the lid. Drawn for this issue.",
       "credit": "DRAWING: THE WORLD POST",
-      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p14-loaf. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+      "src": "issues/003-ireland/images/p14-loaf.jpg",
+      "naturalW": 1819,
+      "naturalH": 1181
      }
     },
     {
@@ -1333,7 +1355,9 @@
      "treatment": "none",
      "caption": "A score on a country road: the butt where the last bowl stopped, the road shower dropping a sop of grass on the line, and a bowl lofted over the bend. Drawn for this issue.",
      "credit": "DRAWING: THE WORLD POST",
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p15-bowling. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     "src": "issues/003-ireland/images/p15-bowling.jpg",
+     "naturalW": 1197,
+     "naturalH": 1016
     }
    ],
    "stat": [
@@ -1370,7 +1394,9 @@
       "fit": "contain",
       "caption": "The ogham alphabet: four groups of five letters, read from the bottom up, after McManus (1991).",
       "credit": "DRAWING: THE WORLD POST",
-      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p15-ogham. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+      "src": "issues/003-ireland/images/p15-ogham.jpg",
+      "naturalW": 1197,
+      "naturalH": 1217
      }
     }
    ]
