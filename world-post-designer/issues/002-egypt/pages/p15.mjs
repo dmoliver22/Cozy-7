@@ -48,9 +48,9 @@ export default {
     credit: 'FACSIMILE: NINA DE GARIS DAVIES · THE METROPOLITAN MUSEUM OF ART, NEW YORK · PUBLIC DOMAIN' }],
   stat: [{ number: '30', unit: 'squares', label: 'in three rows of ten, five pieces a side and four sticks to throw: everything senet needs.' }],
   _layout: [
-    { find: { type: 'image', nth: 0 }, set: { h: 92 } },
+    { find: { type: 'image', nth: 0 }, set: { h: 86 } },
     { remove: { type: 'stat', nth: 0 } },
-    { add: { type: 'image', x: 10, y: 352, w: 101.33, h: 103, img: 'p15-alphabet', treatment: 'none',
+    { add: { type: 'image', x: 10, y: 358, w: 101.33, h: 103, img: 'p15-alphabet', treatment: 'none',
       caption: 'The hieroglyphic alphabet as museum charts give it: 24 one-sound signs, after Gardiner (1927).',
       credit: 'DRAWING: THE WORLD POST' } }
   ]

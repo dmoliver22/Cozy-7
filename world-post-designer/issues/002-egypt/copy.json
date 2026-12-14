@@ -136,7 +136,9 @@
      "treatment": "none",
      "caption": "The Suez Canal from Port Said to Suez. The Great Bitter Lake, halfway along it, is where the fourteen ships anchored; the Observer waited alone in Lake Timsah to the north. Drawn for this issue.",
      "credit": "DRAWING: THE WORLD POST",
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p02-canal. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     "src": "issues/002-egypt/images/p02-canal.jpg",
+     "naturalW": 1819,
+     "naturalH": 1394
     },
     {
      "caption": "Nordwind, the second of the two West German ships to come home under her own power in May 1975.",
@@ -521,8 +523,10 @@
     {
      "treatment": "none",
      "caption": "The World Post map of Egypt, western half: the Mediterranean coast from Sollum to Alexandria, the Western Desert and its oases, the Delta, Cairo and the Nile valley south to Luxor. The numbers refer to the list below; the drawing continues across the fold.",
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p08-map. Save the file in images/ and re-run the build; see images/CREDITS.md for the link.",
-     "credit": "MAP: THE WORLD POST · COASTLINES AND RIVERS: NATURAL EARTH, PUBLIC DOMAIN"
+     "credit": "MAP: THE WORLD POST · COASTLINES AND RIVERS: NATURAL EARTH, PUBLIC DOMAIN",
+     "src": "issues/002-egypt/images/p08-map.jpg",
+     "naturalW": 3685,
+     "naturalH": 3756
     }
    ],
    "body": [
@@ -542,8 +546,10 @@
       {
        "treatment": "none",
        "caption": "The World Post map of Egypt, western half: the Mediterranean coast from Sollum to Alexandria, the Western Desert and its oases, the Delta, Cairo and the Nile valley south to Luxor. The numbers refer to the list below; the drawing continues across the fold.",
-       "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p08-map-tall. Save the file in images/ and re-run the build; see images/CREDITS.md for the link.",
-       "credit": "MAP: THE WORLD POST · COASTLINES AND RIVERS: NATURAL EARTH, PUBLIC DOMAIN"
+       "credit": "MAP: THE WORLD POST · COASTLINES AND RIVERS: NATURAL EARTH, PUBLIC DOMAIN",
+       "src": "issues/002-egypt/images/p08-map-tall.jpg",
+       "naturalW": 3685,
+       "naturalH": 5020
       }
      ],
      "body": [
@@ -564,8 +570,10 @@
     {
      "treatment": "none",
      "caption": "Eastern half: the Nile valley from Luxor south to Aswan and Abu Simbel, the Eastern Desert, the Red Sea coast with Wadi al-Jarf, the Suez Canal and its lakes, and the Sinai peninsula. The numbered places are listed on the facing page.",
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p09-map. Save the file in images/ and re-run the build; see images/CREDITS.md for the link.",
-     "credit": "MAP: THE WORLD POST · COASTLINES AND RIVERS: NATURAL EARTH, PUBLIC DOMAIN"
+     "credit": "MAP: THE WORLD POST · COASTLINES AND RIVERS: NATURAL EARTH, PUBLIC DOMAIN",
+     "src": "issues/002-egypt/images/p09-map.jpg",
+     "naturalW": 3685,
+     "naturalH": 3756
     }
    ],
    "body": [
@@ -578,8 +586,10 @@
       {
        "treatment": "none",
        "caption": "Eastern half: the Nile valley from Luxor south to Aswan and Abu Simbel, the Eastern Desert, the Red Sea coast with Wadi al-Jarf, the Suez Canal and its lakes, and the Sinai peninsula. The numbered places are listed on the facing page.",
-       "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p09-map-tall. Save the file in images/ and re-run the build; see images/CREDITS.md for the link.",
-       "credit": "MAP: THE WORLD POST · COASTLINES AND RIVERS: NATURAL EARTH, PUBLIC DOMAIN"
+       "credit": "MAP: THE WORLD POST · COASTLINES AND RIVERS: NATURAL EARTH, PUBLIC DOMAIN",
+       "src": "issues/002-egypt/images/p09-map-tall.jpg",
+       "naturalW": 3685,
+       "naturalH": 5020
       }
      ],
      "body": [
@@ -655,9 +665,11 @@
       "w": 80,
       "h": 81,
       "treatment": "none",
-      "caption": "His route, as the National Geographic printed it in 1924: Sollum to El Obeid by way of Kufra, Arkenu and Uweinat.",
-      "credit": "NATIONAL GEOGRAPHIC MAGAZINE, 1924 · PUBLIC DOMAIN",
-      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p10-map. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+      "caption": "His route: Sollum to El Obeid by way of Jaghbub, Jalo, Kufra, Arkenu and Uweinat, about 3,500 kilometres in eight months. Drawn for this issue.",
+      "credit": "DRAWING: THE WORLD POST",
+      "src": "issues/002-egypt/images/p10-map.jpg",
+      "naturalW": 945,
+      "naturalH": 957
      }
     },
     {
@@ -855,7 +867,9 @@
      "treatment": "none",
      "caption": "The column, drawn to scale. Nineteen cubits of 54 centimetres, each divided into palms and fingers. The marks that decided the year are named.",
      "credit": "DRAWING: THE WORLD POST · AFTER THE PLATES OF THE DESCRIPTION DE L'ÉGYPTE, 1809",
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p13-column. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     "src": "issues/002-egypt/images/p13-column.jpg",
+     "naturalW": 1197,
+     "naturalH": 1571
     }
    ],
    "body": [
@@ -1106,7 +1120,9 @@
       "treatment": "none",
       "caption": "The hieroglyphic alphabet as museum charts give it: 24 one-sound signs, after Gardiner (1927).",
       "credit": "DRAWING: THE WORLD POST",
-      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p15-alphabet. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+      "src": "issues/002-egypt/images/p15-alphabet.jpg",
+      "naturalW": 1197,
+      "naturalH": 1217
      }
     }
    ]

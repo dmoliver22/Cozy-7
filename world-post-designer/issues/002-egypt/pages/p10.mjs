@@ -34,8 +34,8 @@ export default {
       caption: 'Hassanein, right, with his fencing master Professor F. Darriculat in New York, March 1924, five months before the Paris Olympics, where he placed tenth in the épée.',
       credit: 'PHOTOGRAPH: KADEL & HERBERT, DETROIT FREE PRESS, 16 MARCH 1924 · PUBLIC DOMAIN' } },
     { add: { type: 'image', x: 164, y: 374, w: 80, h: 81, img: 'p10-map', treatment: 'none',
-      caption: 'His route, as the National Geographic printed it in 1924: Sollum to El Obeid by way of Kufra, Arkenu and Uweinat.',
-      credit: 'NATIONAL GEOGRAPHIC MAGAZINE, 1924 · PUBLIC DOMAIN' } },
+      caption: 'His route: Sollum to El Obeid by way of Jaghbub, Jalo, Kufra, Arkenu and Uweinat, about 3,500 kilometres in eight months. Drawn for this issue.',
+      credit: 'DRAWING: THE WORLD POST' } },
     { add: { type: 'stat', x: 248, y: 374, w: 74, h: 81, number: '2,200', unit: 'miles', label: 'by camel, Sollum to El Obeid, December 1922 to the summer of 1923: about 3,500 kilometres, most of it where no map was reliable.' } }
   ]
 };
