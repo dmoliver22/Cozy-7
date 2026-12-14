@@ -15,7 +15,9 @@ const quiz = `Every answer is somewhere in this issue. Five easy, six harder, fo
 12. How many people were living on the Great Blasket on the day it was left, and how many of them were women?
 13. How many separate pieces make up the Ardagh Chalice?
 14. In hurling, how many points is a scoreboard reading 2-17, and which flag goes up for a goal?
-15. What did the Armagh Observatory register say for 6 January 1839?`;
+15. What did the Armagh Observatory register say for 6 January 1839?
+
+Scoring, on your honour. Twelve or more: you may set next month's. Eight to eleven: respectable, and you read the ledger. Under eight: read the issue again, which was the idea. No prizes, apart from knowing.`;
 
 const bowling = `On the back roads of County Cork and County Armagh, and almost nowhere else on earth, people throw an iron ball along the road and bet on it. Road bowling is the simplest game in this issue and the hardest to explain to the police.
 The ball, called the bowl in Cork and the bullet in Armagh, is solid iron, 28 ounces, about 18 centimetres round, and sits in the palm like a small cannonball. The course is a stretch of ordinary country road, usually two or three kilometres with bends in it, and the aim is to get the bowl from the start to the finishing line in the fewest throws. If two players reach the line in the same number of throws, whoever's last bowl travels farthest past it wins.
