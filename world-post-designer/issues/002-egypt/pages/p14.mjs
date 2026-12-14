@@ -4,7 +4,7 @@
 const shali = `The old town of Siwa, called Shali, was built in about the thirteenth century on a rock in the middle of the oasis, far out in the Western Desert near the Libyan border. Its walls and houses were made of kershef, the local building material: a mixture of salt, rock and clay.
 For seven centuries this was a good idea. Kershef is cheap, sets as hard as concrete, keeps out the heat by day and the cold by night, and in a place where it almost never rains it lasts. The town grew upwards inside its wall, storey on storey, until it looked less like a village than a single building.
 In 1926 it rained for three days. Salt dissolves in water. Much of Shali ran down the hill, and the people of Siwa, who had lived inside it since the Middle Ages, moved out into new houses on the flat ground below.
-From 2018 the European Union and an Egyptian firm, Environmental Quality International, spent more than 600,000 dollars putting part of it back with the same mud and salt. The restored quarter was opened in November 2020. Some Siwans complained that the money would have been better spent on the 30,000 living people of the oasis.`;
+From 2018 the European Union and an Egyptian firm, Environmental Quality International, spent more than 600,000 dollars putting part of it back with the same mud and salt. The restored quarter was opened in November 2020. Some Siwans complained that nobody had asked the 30,000 living people of the oasis what they wanted.`;
 
 const mariette = `Auguste Mariette came to Egypt in 1850 to buy Coptic manuscripts for the Louvre and stayed to dig. He found the Serapeum at Saqqara, the underground galleries where the sacred bulls were buried, and in 1858 the ruler of Egypt put him in charge of a new Antiquities Service, to stop the export of the past. In 1863 he opened the first national museum of antiquities at Bulaq, on the Cairo waterfront.
 He died in Cairo on 18 January 1881 and asked to be buried among the antiquities he had spent his life gathering. He was laid in a sarcophagus beside the Bulaq museum. When the collection moved to the new Egyptian Museum on what is now Tahrir Square, completed in July 1902, Mariette moved with it: his tomb was carried to the museum garden.
@@ -12,7 +12,7 @@ A statue of him came from France in February 1904, and the monument, a semicircl
 Much of the museum's treasure has lately gone to the Grand Egyptian Museum at Giza. Mariette has not. He is still in the garden, where he asked to be.`;
 
 const tram = `Alexandria's tram was older than the Suez Canal. The licence was issued on 16 August 1860, and on 8 January 1863 the first cars, drawn by horses, ran between the city and the seaside suburb of Ramleh. The canal opened six years later. The line went on, through steam and electricity, two world wars, a revolution and the loss of most of the city's foreigners, for 163 years. It was the oldest tramway in Africa, and the city was, with Hong Kong, one of the last places on Earth where double-decker trams ran in ordinary daily service.
-On 11 February 2026 services were cut back, and on 1 April 2026 the Ramleh line stopped altogether. It is to be rebuilt as an elevated light railway, due in 2027 or 2028. In the weeks before the end, Alexandrians young and old queued for farewell rides, saying goodbye, as one of them put it, not just to a tram but to a piece of the city's soul.
+On 11 February 2026 services were cut back, and on 1 April 2026 the Ramleh line stopped altogether. It is to be rebuilt as an elevated light railway, due in 2027 or 2028. In the weeks before the end, Alexandrians young and old queued for farewell rides, saying goodbye, as one report put it, not just to a tram but to a piece of the city's soul.
 Nobody disputes that the old cars were slow and the track was tired. What the farewell crowds mourned was something else: a thing that had run, in the same streets, since before their great-great-grandparents were born. There are not many of those left anywhere.`;
 
 const pompey = `The tallest thing in ancient Alexandria still standing where it was built is a single shaft of red Aswan granite, 20.46 metres high and 2.71 metres thick at the base, weighing by the usual estimate some 285 tonnes, on the hill of the Serapeum in the south of the city. It is one of the largest single-piece columns ever raised anywhere.
@@ -64,7 +64,7 @@ export default {
     "The museum's founder is buried in the garden, as he asked",
     "Africa's oldest tram ran for 163 years. Last April it stopped.",
     "Pompey's Pillar has nothing to do with Pompey, and never did",
-    "The oldest papyrus in the world is a pyramid builder's timesheet",
+    "The oldest written papyri are a pyramid builder's timesheet",
     "'Sister without rival': love songs from the tomb-builders' village"
   ],
   body: [shali, mariette, tram, pompey, merer, songs],

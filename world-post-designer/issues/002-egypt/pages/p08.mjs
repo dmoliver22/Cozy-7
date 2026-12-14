@@ -1,7 +1,7 @@
 // Issue 002 · page 8 · THE ILLUSTRATED MAP, left half (Western Desert, the Delta, Cairo and the Nile to Luxor).
 
 const places = `1. Great Bitter Lake, Suez Canal · front page, 2
-2. Mohamed Mahmoud Khalil Museum, Giza · front page
+2. Mohamed Mahmoud Khalil Museum, Dokki · front page
 3. Alexandria: the Needle, the tram, the Pillar · 3, 14
 4. Dendera, Qena · 3
 5. Port Said · 3
@@ -23,7 +23,7 @@ const places = `1. Great Bitter Lake, Suez Canal · front page, 2
 21. Abu Simbel, Aswan · 14`;
 
 const placesShort = `1. Great Bitter Lake · 1, 2
-2. Khalil Museum, Giza · 1
+2. Khalil Museum, Dokki · 1
 3. Alexandria · 3, 14
 4. Dendera · 3
 5. Port Said · 3
@@ -44,11 +44,11 @@ const placesShort = `1. Great Bitter Lake · 1, 2
 20. Tura · 14
 21. Abu Simbel · 14`;
 
-const note = `Egypt is drawn here at one scale on both pages, with the fold running north to south through the Nile valley near Minya. Coastlines, lakes and the river follow the public-domain Natural Earth data; the roads and railways are simplified. Place names are given in the forms used in this issue. The ships of the Yellow Fleet (1) are drawn at anchor where they lay, in the Great Bitter Lake, and are not to scale.`;
+const note = `Egypt is drawn here at one scale on both pages, with the fold running north to south across the Western Desert and the Delta, a little west of Cairo and the Nile valley. Coastlines, lakes and the river follow the public-domain Natural Earth data; the roads and railways are simplified. Place names are given in the forms used in this issue. The ships of the Yellow Fleet (1) are drawn at anchor where they lay, in the Great Bitter Lake, and are not to scale.`;
 
 const image = {
   img: 'p08-map', treatment: 'none',
-  caption: 'The World Post map of Egypt, western half: the Mediterranean coast from Sollum to Alexandria, the Western Desert and its oases, the Delta, Cairo and the Nile valley south to Luxor. The numbers refer to the list below; the drawing continues across the fold.',
+  caption: 'The World Post map of Egypt, western half: the Mediterranean coast from Sollum to Alexandria, the Western Desert with Siwa, the Qattara Depression and the Great Sand Sea, the Fayum and Wadi al-Hitan, and the western Delta. Hassanein\'s camel route of 1923 runs down the far left. The numbers refer to the list below; the drawing continues across the fold.',
   placeholder: 'MAP TO COMMISSION, LEFT HALF: a two-page illustrated map of Egypt in engraving style. This half holds the Mediterranean coast from Sollum to Alexandria, the Western Desert with Siwa, the Qattara Depression and the Great Sand Sea, Uweinat in the far south-west corner, the Delta, Cairo and the Fayum, and the Nile valley south to Luxor. Mountains hachured, oases as palm symbols, the river in a double line, the numbered story sites in circles. The halves must meet exactly at the fold.',
   credit: 'MAP: THE WORLD POST · COASTLINES AND RIVERS: NATURAL EARTH, PUBLIC DOMAIN'
 };

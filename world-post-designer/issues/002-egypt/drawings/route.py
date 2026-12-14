@@ -2,7 +2,8 @@
 python3 -I route.py <geo dir> out.svg"""
 import json, math, sys
 G = sys.argv[1]; OUT = sys.argv[2]
-W, H = 80.0, 81.0
+W, H = (float(sys.argv[3]), float(sys.argv[4])) if len(sys.argv) > 4 else (80.0, 81.0)
+S = W / 80.0  # type scales with the width
 INK = '#1d1b18'; RED = '#B5121B'; LAND = '#f3eee2'; FOREIGN = '#ebe6d9'; SEA = '#ffffff'; GREY = '#8d877b'; SOFT = '#4a463f'
 def load(n): return json.load(open(f'{G}/{n}.geojson', encoding='utf-8'))
 R = 6371.0; L0D = 27.0; p1, p2, p0, l0 = map(math.radians, (15, 30, 22, L0D))
@@ -59,18 +60,18 @@ for name, la, lo, side, big in STOPS:
     x, y = proj(la, lo)
     o.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="{0.9 if big else 0.7}" fill="{RED}"/>')
     dx, dy, anc = {'E': (1.4, 0.7, 'start'), 'W': (-1.4, 0.7, 'end'), 'S': (0, 2.6, 'middle')}[side]
-    o.append(f'<text x="{x+dx:.2f}" y="{y+dy:.2f}" text-anchor="{anc}" font-size="2.1" font-family="Oswald" font-weight="500" fill="{RED}">{name}</text>')
+    o.append(f'<text x="{x+dx:.2f}" y="{y+dy:.2f}" text-anchor="{anc}" font-size="{2.1*S:.2f}" font-family="Oswald" font-weight="500" fill="{RED}">{name}</text>')
 for name, la, lo, anc in [('Cairo',30.05,31.25,'start'),('Khartoum',15.59,32.53,'start'),('Alexandria',31.2,29.95,'end'),('Aswan',24.09,32.9,'start'),('Benghazi',32.12,20.07,'start')]:
-    x, y = proj(la, lo); o.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="0.6" fill="{INK}"/><text x="{x+(1.3 if anc=="start" else -1.3):.2f}" y="{y+0.7:.2f}" text-anchor="{anc}" font-size="2.0" font-family="Oswald">{name}</text>')
+    x, y = proj(la, lo); o.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="0.6" fill="{INK}"/><text x="{x+(1.3 if anc=="start" else -1.3):.2f}" y="{y+0.7:.2f}" text-anchor="{anc}" font-size="{2.0*S:.2f}" font-family="Oswald">{name}</text>')
 def lab(text, la, lo, size=2.6, italic=False, fill=GREY, ls=0.6, rot=0):
     x, y = proj(la, lo); st = ' font-style="italic"' if italic else ' font-family="Oswald"'
-    o.append(f'<text x="{x:.2f}" y="{y:.2f}" text-anchor="middle" font-size="{size}" letter-spacing="{ls}" fill="{fill}"{st} transform="rotate({rot} {x:.2f} {y:.2f})">{text}</text>')
-lab('LIBYA', 26.5, 18.5, 2.8); lab('EGYPT', 27.0, 30.0, 2.8); lab('SUDAN', 17.5, 30.5, 2.8); lab('CHAD', 17.0, 20.0, 2.6)
+    o.append(f'<text x="{x:.2f}" y="{y:.2f}" text-anchor="middle" font-size="{size*S:.2f}" letter-spacing="{ls}" fill="{fill}"{st} transform="rotate({rot} {x:.2f} {y:.2f})">{text}</text>')
+lab('LIBYA', 26.5, 19.3, 2.8); lab('EGYPT', 27.0, 30.0, 2.8); lab('SUDAN', 17.5, 30.5, 2.8); lab('CHAD', 17.0, 20.0, 2.6)
 lab('Libyan Desert', 25.8, 26.0, 2.4, True, '#9d978b', 0.3); lab('Darfur', 15.0, 24.0, 2.2, True, '#9d978b', 0.3); lab('Great Sand Sea', 26.9, 26.1, 1.9, True, '#9d978b', 0.2, -75)
-lab('Mediterranean Sea', 32.25, 29.8, 2.4, True, '#b3ada1', 0.6); lab('Red Sea', 22.5, 37.5, 2.4, True, '#b3ada1', 0.6, 60)
+lab('Mediterranean Sea', 32.25, 29.8, 2.4, True, '#b3ada1', 0.6); lab('Red Sea', 23.6, 35.1, 2.4, True, '#b3ada1', 0.6, 62)
 # scale bar and note
 bx, by = 4, H - 7.5
-o.append(f'<rect x="{bx}" y="{by}" width="{500*K:.2f}" height="1.1" fill="{INK}"/><text x="{bx+500*K/2:.2f}" y="{by-1.0:.2f}" text-anchor="middle" font-size="2.0" font-family="Oswald">500 km</text>')
-o.append(f'<text x="{W-3}" y="{H-2.6}" text-anchor="end" font-size="1.9" font-family="Oswald" font-weight="500" letter-spacing="0.3" fill="{RED}">SOLLUM TO EL OBEID, 1922 TO 1923: ABOUT 3,500 KM</text>')
+o.append(f'<rect x="{bx}" y="{by}" width="{500*K:.2f}" height="1.1" fill="{INK}"/><text x="{bx+500*K/2:.2f}" y="{by-1.0:.2f}" text-anchor="middle" font-size="{2.0*S:.2f}" font-family="Oswald">500 km</text>')
+o.append(f'<text x="{W-3}" y="{H-2.6}" text-anchor="end" font-size="{1.9*S:.2f}" font-family="Oswald" font-weight="500" letter-spacing="0.3" fill="{RED}">SOLLUM TO EL OBEID, 1922 TO 1923: ABOUT 3,500 KM</text>')
 o.append(f'<rect x="0.2" y="0.2" width="{W-0.4}" height="{H-0.4}" fill="none" stroke="{INK}" stroke-width="0.3"/></svg>')
 open(OUT, 'w', encoding='utf-8').write('\n'.join(o)); print('route ok, scale 1 :', round(1e6 / K))

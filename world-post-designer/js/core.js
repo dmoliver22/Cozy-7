@@ -61,7 +61,11 @@ window.WP = window.WP || {};
     { key: '001-japan', title: 'Issue 001 · Japan', edition: 'japan',
       note: 'The written edition: every story researched, written and laid out on 16 pages, with public-domain and Creative Commons pictures in nineteen frames and three drawings made for the issue: the wall map, the wallet-route strip and the blossom chart.',
       files: { society: 'issues/001-japan/issue-001-japan-society.json', expedition: 'issues/001-japan/issue-001-japan-expedition.json',
-        fieldnotes: 'issues/001-japan/issue-001-japan-fieldnotes.json', headline: 'issues/001-japan/issue-001-japan-headline.json' } }
+        fieldnotes: 'issues/001-japan/issue-001-japan-fieldnotes.json', headline: 'issues/001-japan/issue-001-japan-headline.json' } },
+    { key: '002-egypt', title: 'Issue 002 · Egypt', edition: 'egypt',
+      note: 'The second written edition: sixteen pages on Egypt, from the Yellow Fleet of the Great Bitter Lake to the Nilometer on Roda Island, with public-domain pictures from the Library of Congress, the Metropolitan Museum of Art and NASA, and six drawings made for the issue: the wall map, the canal panel, the Hassanein route, the whales to scale, the Nilometer column and the hieroglyph alphabet.',
+      files: { society: 'issues/002-egypt/issue-002-egypt-society.json', expedition: 'issues/002-egypt/issue-002-egypt-expedition.json',
+        fieldnotes: 'issues/002-egypt/issue-002-egypt-fieldnotes.json', headline: 'issues/002-egypt/issue-002-egypt-headline.json' } }
   ];
 
   WP.ACCENT_PRESETS = WP.EDITIONS.map((e) => ({ name: `${e.color} (${e.name})`, hex: e.accent }))
