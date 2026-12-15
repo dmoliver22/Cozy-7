@@ -369,10 +369,10 @@ for c in CROSSINGS:
         x, y = npj(la, lo); o.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="0.6" fill="{style[0]}"/>')
     if c.get('label'):
         pts_ = gc(c['from'], c['to'], 40).replace('M', '').split(' L'); mid = pts_[max(0, min(40, round(c.get('at', 0.5) * 40)))].split(',')
-        o.append(f'<text x="{float(mid[0]):.2f}" y="{float(mid[1]) + c.get("dy", -1.5):.2f}" text-anchor="middle" font-size="2.1" font-style="italic" fill="{style[0]}">{c["label"]}</text>')
+        o.append(f'<text x="{float(mid[0]) + c.get("dx", 0):.2f}" y="{float(mid[1]) + c.get("dy", -1.5):.2f}" text-anchor="{c.get('anchor', 'middle')}" font-size="2.1" font-style="italic" fill="{style[0]}">{c["label"]}</text>')
 for name, la, lo, anc in [('New York',40.71,-74.0,'start'),('St John’s',47.56,-52.71,'start'),('Reykjavík',64.14,-21.9,'start'),('London',51.5,-0.12,'start'),('Lisbon',38.72,-9.14,'start'),('Boston',42.36,-71.06,'start'),('Halifax',44.65,-63.57,'end')]:
     x, y = npj(la, lo); o.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="0.6" fill="{INK}"/><text x="{x+(1.3 if anc=="start" else -1.3):.2f}" y="{y+0.8-(2.6 if name=="Boston" else 0):.2f}" text-anchor="{anc}" font-size="2.1" font-family="Oswald">{name}</text>')
-for text, la, lo, size in [('IRELAND',51.0,-9.5,2.6),('BRITAIN',54.0,-2.0,2.4),('FRANCE',47.0,2.0,2.4),('SPAIN',40.5,-3.5,2.4),('ICELAND',65.0,-18.5,2.4),('GREENLAND',63.0,-44.0,2.4),('NEWFOUNDLAND',49.0,-56.5,2.0),('CANADA',52.0,-70.0,2.6),('UNITED STATES',43.5,-76.0,2.4),('NORTH ATLANTIC OCEAN',48.0,-33.0,3.4),('PORTUGAL',39.5,-8.2,1.8)]:
+for text, la, lo, size in [('IRELAND',51.0,-9.5,2.6),('BRITAIN',54.0,-2.0,2.4),('FRANCE',47.0,2.0,2.4),('SPAIN',40.5,-3.5,2.4),('ICELAND',65.0,-18.5,2.4),('GREENLAND',63.0,-44.0,2.4),('NEWFOUNDLAND',49.0,-56.5,2.0),('CANADA',52.0,-70.0,2.6),('UNITED STATES',44.2,-71.6,2.2),('NORTH ATLANTIC OCEAN',48.0,-33.0,3.4),('PORTUGAL',39.5,-8.2,1.8)]:
     x, y = npj(la, lo); o.append(f'<text x="{x:.2f}" y="{y:.2f}" text-anchor="middle" font-size="{size}" font-family="Oswald" letter-spacing="0.7" fill="#8d877b">{text}</text>')
 o.append('</g>')
 o.append(f'<rect x="{NX}" y="{NY+NH}" width="{NW}" height="{CAP}" fill="#fff"/><line x1="{NX}" y1="{NY+NH}" x2="{NX+NW}" y2="{NY+NH}" stroke="{GREY}" stroke-width="0.2"/>')
@@ -387,7 +387,7 @@ print('atlantic inset scale ratio', round((nk / 1.0) and (k / nk), 1))
 PX, PY, PW, PH = 10.0, 10.0, 150.0, 118.0
 o.append(f'<rect x="{PX}" y="{PY}" width="{PW}" height="{PH}" fill="#fff" stroke="{INK}" stroke-width="0.35"/>')
 o.append(f'<text x="{PX+3}" y="{PY+5.8}" font-size="3.8" font-family="Oswald" font-weight="500" letter-spacing="0.8">TWO ISLANDS AT THE EDGE</text>')
-o.append(f'<text x="{PX+3}" y="{PY+9.6}" font-size="2.4" font-style="italic" fill="{SOFT}">Left, the Great Blasket and its sound, drawn to scale and simplified; right, Skellig Michael in profile from the south, heights doubled for clarity.</text>')
+o.append(f'<text x="{PX+3}" y="{PY+9.6}" font-size="2.4" font-style="italic" fill="{SOFT}">Left, the Great Blasket and its sound, to scale and simplified; right, Skellig Michael in profile from the south, heights doubled.</text>')
 # the Blasket plan: kilometres east and north of the island’s north-eastern tip
 BS = 8.6; BX0, BY0 = PX + 48.0, PY + 44.0
 def bp(x, y): return BX0 + x * BS, BY0 - y * BS
@@ -418,11 +418,10 @@ blabel('the village, left in 1953', 0.15, -0.62, 2.0, anchor='start')
 blabel('Beginish', 0.8, 1.42, 1.9)
 blabel('Blasket Sound', 1.05, -1.75, 2.4, rot=-62)
 blabel('Dunmore Head', 1.75, 0.2, 2.0, anchor='start')
-blabel('Dún Chaoin · Dunquin', 2.75, 2.35, 2.2, anchor='start', italic=False, fill=INK, fam='Oswald')
+blabel('Dún Chaoin · Dunquin', 2.38, 2.42, 2.2, anchor='end', italic=False, fill=INK, fam='Oswald')
 o.append(f'<circle cx="{bp(2.55,2.3)[0]:.2f}" cy="{bp(2.55,2.3)[1]:.2f}" r="0.7" fill="{INK}"/>')
 blabel('the pier', 2.65, 1.75, 1.9, anchor='start')
 blabel('Slea Head', 2.3, -1.45, 2.0, anchor='start')
-blabel('THE MAINLAND', 3.35, -1.6, 2.4, False, '#a39d91', fam='Oswald', ls=0.8, rot=-90)
 blabel('ATLANTIC', -3.4, 0.15, 2.6, False, '#a39d91', fam='Oswald', ls=1.2)
 bx0, by0 = bp(-4.6, -3.1)
 o.append(f'<rect x="{bx0:.2f}" y="{by0:.2f}" width="{BS:.2f}" height="1.0" fill="{INK}"/><rect x="{bx0+BS:.2f}" y="{by0:.2f}" width="{BS:.2f}" height="1.0" fill="#fff" stroke="{INK}" stroke-width="0.25"/>')
@@ -460,8 +459,8 @@ o.append(f'<rect x="{sp(560,0)[0]:.2f}" y="{SKY+2.2:.2f}" width="{100*sk:.2f}" h
 o.append(f'<text x="{PX+84}" y="{PY+76.6}" font-size="1.9" font-style="italic" fill="{SOFT}">Schematic; the steps and buildings are placed, not surveyed.</text>')
 # the facts beneath, in two columns
 for col, lines_ in enumerate([
-    ['THE GREAT BLASKET, CO. KERRY', 'Three miles off Dún Chaoin at the end of the Dingle', 'peninsula. A village of fishermen and Irish speakers', 'that produced three of the best books in the language', 'between 1929 and 1936. After a young man died in', 'January 1947 with no boat able to cross for a doctor,', 'the islanders asked to be moved; the state took the', 'last of them off on 17 November 1953. Page 11.'],
-    ['SKELLIG MICHAEL, CO. KERRY', 'A sandstone pyramid 12 km into the Atlantic. Monks', 'built six stone cells on its shelf some time before', 'the ninth century; the Annals of Ulster record the', 'Vikings carrying off the abbot Étgal in 824. A', 'lighthouse since 1826; a World Heritage Site since', '1996; 180 visitors a day between mid-May and the', 'end of September, when the sea allows. Page 11.']]):
+    ['THE GREAT BLASKET, CO. KERRY', 'Three miles off Dún Chaoin at the end of the Dingle', 'peninsula. A village of fishermen and Irish speakers', 'that produced three of the best books in the language', 'between 1929 and 1936. After a young man died in', 'January 1947 with no boat able to cross for a doctor,', 'the islanders asked to be moved; the state moved', 'most of them on 17 November 1953. Page 11.'],
+    ['SKELLIG MICHAEL, CO. KERRY', 'A sandstone pyramid 12 km into the Atlantic. Monks', 'built six stone cells on its shelf some time before', 'the ninth century; the Annals of Ulster record the', 'Vikings carrying off the abbot Étgal in 823. A', 'lighthouse since 1826; a World Heritage Site since', '1996; 180 visitors a day between mid-May and the', 'end of September, when the sea allows. Page 11.']]):
     for i, line in enumerate(lines_):
         bold = (i == 0)
         o.append(f'<text x="{PX+3+col*74}" y="{PY+83.5+i*3.3:.2f}" font-size="{2.4 if bold else 2.2}"' + (' font-family="Oswald" font-weight="500" letter-spacing="0.5"' if bold else f' font-style="italic" fill="{SOFT}"') + f'>{line}</text>')

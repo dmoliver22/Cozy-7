@@ -25,7 +25,7 @@ XC = XE - 19 * S                                     # the chamber threshold, 19
 XB = XC - 6.5 * S                                    # the back of the chamber
 FC = GY - 2 * S                                      # the chamber floor, about 2 m above the entrance floor
 lintel_u, lintel_t = GY - 1.6 * S, GY - 2.1 * S      # the doorway lintel
-sill, rb_top = GY - 2.45 * S, GY - 2.9 * S           # the roof-box slit (drawn a little taller than its 25 cm)
+sill, rb_top = GY - 2.45 * S, GY - 2.9 * S           # the roof-box slit (drawn a little taller than it is)
 vault_top = FC - 6 * S
 left = [(XB, FC)]
 n = 9; apex_x = XB + 6.0
@@ -89,7 +89,7 @@ o.append(f'<path d="M{XC:.2f},{GY+1.4:.2f} v1.2 M{XE:.2f},{GY+1.4:.2f} v1.2 M{XC
 t(sun[0] - 1.5, 26.6, 'SUNRISE', 2.1, 'middle', 'Oswald', 500, RED, ls=0.5)
 t(sun[0] - 1.5, 29.2, 'MIDWINTER', 2.1, 'middle', 'Oswald', 500, RED, ls=0.5)
 t(80.0, 18.0, 'THE ROOF-BOX', 2.1, 'middle', 'Oswald', 500, RED, ls=0.5)
-t(80.0, 20.6, 'a slit above the door, 1 m wide and 25 cm high', 1.8, 'middle', italic=True, fill=SOFT)
+t(80.0, 20.6, 'a slit above the doorway', 1.8, 'middle', italic=True, fill=SOFT)
 o.append(f'<line x1="81.5" y1="21.6" x2="{XE-1.0:.2f}" y2="{rb_top-1.2:.2f}" stroke="{RED}" stroke-width="0.3"/>')
 t(XE + 6.0, GY - 0.6, 'DOORWAY', 1.8, 'start', 'Oswald', 500, INK, ls=0.4)
 t(57.0, GY + 5.0, 'PASSAGE: 19 M LONG, FLOOR RISING ABOUT 2 M', 1.9, 'middle', 'Oswald', 500, INK, ls=0.3)
@@ -97,8 +97,8 @@ t(XB - 2.0, 24.0, 'CHAMBER', 2.1, 'end', 'Oswald', 500, INK, ls=0.5)
 t(XB - 2.0, 26.6, 'a corbelled vault 6 m', 1.9, 'end', italic=True, fill=SOFT)
 t(XB - 2.0, 29.2, 'high, dark for all but', 1.9, 'end', italic=True, fill=SOFT)
 t(XB - 2.0, 31.8, 'a few mornings a year', 1.9, 'end', italic=True, fill=SOFT)
-t(XBRK + 3, 10.5, 'THE MOUND: ABOUT 85 M ACROSS AND 12 M HIGH, FACED WITH WHITE QUARTZ', 1.9, 'start', 'Oswald', 500, INK, ls=0.3)
-t(XBRK + 3, 13.1, 'the drawing breaks it off here; it runs on another 50 m to the west', 1.8, 'start', italic=True, fill=SOFT)
+t(XBRK + 3, 10.5, 'THE MOUND: ABOUT 85 M ACROSS AND 12 M HIGH', 1.9, 'start', 'Oswald', 500, INK, ls=0.3)
+t(XBRK + 3, 13.1, 'the drawing breaks it off here; it runs on to the west', 1.8, 'start', italic=True, fill=SOFT)
 t(92.0, 45.0, 'through the doorway,', 1.8, 'middle', italic=True, fill=SOFT)
 t(92.0, 47.4, 'the light stops here', 1.8, 'middle', italic=True, fill=SOFT)
 o.append(f'<line x1="{xr+0.6:.2f}" y1="{ray_y(xr)+0.8:.2f}" x2="87.0" y2="43.6" stroke="{SOFT}" stroke-width="0.25"/>')

@@ -21,7 +21,7 @@ const places = `1. Dublin Castle, the Bedford Tower (plan) · 1, 2
 19. Midleton, County Cork · 4
 20. Skibbereen, County Cork · 4
 21. Ennis and Clare Abbey · 4
-22. Valentia Observatory · 13
+22. Valentia Island · 13
 23. The Ha'penny Bridge, Dublin (plan) · 3
 24. Dublin Zoo, Phoenix Park (plan) · 3
 25. National Museum, Kildare Street (plan) · 1, 5, 12
@@ -54,7 +54,7 @@ const placesShort = `1. Dublin Castle · 1, 2
 25. National Museum · 1, 5, 12
 26. Croke Park · 12`;
 
-const note = `The whole island is drawn at one scale across both pages, with the fold running north to south through Tipperary and Offaly. The heavy line is the border: Northern Ireland, the six counties in the north-east, is part of the United Kingdom. County boundaries are dashed. Coastlines, lakes and rivers follow the public-domain Natural Earth data; the railways are those running today. Place names are in the forms used in this issue. The numbers refer to the list at the left.`;
+const note = `The whole island is drawn at one scale across both pages, with the fold running north to south through Tipperary and Offaly. The heavy line is the border: Northern Ireland, the six counties in the north-east, is part of the United Kingdom. County boundaries are dashed. Coastlines, boundaries and the main rivers follow the public-domain Natural Earth data, and the smaller rivers and lakes are drawn by hand; the railways are those running in 2026. Place names are in the forms used in this issue. The numbers refer to the list at the left.`;
 
 const image = {
   img: 'p08-map', treatment: 'none',

@@ -57,7 +57,7 @@ The minimum wage, €14.15 an hour, from 1 January 2026. The full contributory s
 The median price of a home bought in the twelve months to September 2026, €400,000 across the state: €680,000 in Dún Laoghaire-Rathdown, the dearest county, and €200,000 in Longford, the cheapest (CSO, 18 November 2026).
 Consumer prices rose 4.2 per cent in the year to November 2026.
 Measured in work at that minimum wage, before tax: a pint is 27 minutes, two litres of milk ten, a bus fare eight and a half, and the median home about 28,300 hours, which is nearly fourteen years of 39-hour weeks without a holiday.
-And some prices from the stories in this issue: a walk across the Ha'penny Bridge, a halfpenny in 1816 (page 3); the Choctaw gift, $170 in New York's accounts (page 4); a whole skeleton of the giant deer, £38 in 1847 (page 5); the Skellig lighthouses, £41,651 in 1826 (page 11); and the Crown Jewels, a reward of £1,000 in 1907, never claimed (page 2).`;
+And some prices from the stories in this issue: a walk across the Ha'penny Bridge, a halfpenny in 1816 (page 3); the Choctaw gift, $170 in New York's accounts (page 4); a whole skeleton of the giant deer, £38 in 1847 (page 5); the Skellig lighthouses, £41,651 when finished in 1827 (page 11); and the Crown Jewels, a reward of £1,000 in 1907, never claimed (page 2).`;
 
 export default {
   template: 'shorts',

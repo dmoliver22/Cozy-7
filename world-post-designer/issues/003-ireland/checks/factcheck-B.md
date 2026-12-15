@@ -40,7 +40,7 @@ Web budget: 14 of the 20 permitted fetches were made, all with the WorldPostDesi
 | "Balfour afterwards assured the House that the men had batons, not rifles ... 'There is no law,' he observed, 'regarding the pointing of unloaded rifles.'" | SUPPORTED | Hansard (saved) HC Deb 30 Jul 1888 c743: "without rifles, being armed with bâtons"; "There is no law regarding the pointing of unloaded rifles." | none |
 | "On 30 July a child of six, 'afflicted with spinal complaint', was carried out of the O'Deas' house at Tullycrine." | SUPPORTED (date, quotation); "Tullycrine" NOT IN NOTES for Joanna O'Dea | WE:39; Hansard (saved) HC Deb 2 Aug 1888 cc1238-9: "a sick child six years old, afflicted with spinal complaint"; Balfour: "taken outside by the woman of the house". WE:41 places Mary O'Dea, a different case, at Tullycrine; Joanna O'Dea's townland is not given | "out of Joanna O'Dea's house" (drop "at Tullycrine" unless Clare Library confirms) |
 | "On 31 July the ram was brought to the house of Thomas Bermingham at Moyasta, where the family had barricaded themselves in" | SUPPORTED | WE:40; NLI date L_ROY_01771 (WE:132); NLI itself says "probably" of the Bermingham identification (WE:141) | none in body; see caption |
-| "and this time there was a photographer" | CONTRADICTED | WE:38, WE:62, WE:135–138: French's plates include Mathias Magrath's house before and after the ram (c. 26 July) and Michael Connell after eviction (dated 30 July 1888); he was there before 31 July | "and Robert French ... was there with his camera" (drop "this time") |
+| "and this time there was a photographer" | CONTRADICTED | WE:38, WE:62, WE:135–138: French's plates include Mathias Magrath's house before and after the ram (c. 26 July) and Michael Connell after eviction (dated 30 July 1888); he was there before 31 July | "and there was a photographer." (drop "this time") |
 | "Robert French ... who had been photographing Ireland for twenty years for postcards and stereoscopic views" | PARTLY SUPPORTED; "postcards" NOT IN NOTES and anachronistic | WE:61: hired by Lawrence March 1865 (23 years by 1888). Picture postcards were not allowed in the British and Irish post until 1894 (general knowledge) | "who had been photographing Ireland for the studio for more than twenty years, for prints and stereoscopic views" |
 | "The Freeman's Journal reported the Emergency captain shouting 'Back, away with them'." | SUPPORTED (Low confidence) | WE:40 ("per NLI"); WE:132 (NLI title "Back with them, away with them") | none |
 | "By the end of the month about twenty-two families had been put on the road." | SUPPORTED (Low confidence) | WE:44 (see headline) | "about twenty families" |
@@ -283,7 +283,7 @@ Note: the page's _layout removes the stat box ("30,000 people apply ..."), so it
 | "across a sound that is calm perhaps one day in three" | NOT IN NOTES | no figure for calm days in any note; PBS:84 says only that the ferry runs "when it can" in season | "across a sound that is often too rough to cross" |
 | "an island five kilometres long and one wide, with a village at its eastern end looking back at the mainland and a white strand below the village" | SUPPORTED | PBS:22 (5.2 km × 1 km; village at the eastern end; An Trá Bhán below it) | none |
 | "where grey seals haul out" | SUPPORTED | PBS:85 | none (no number printed, rightly) |
-| "Nobody has lived on the Great Blasket since 17 November 1953." | CONTRADICTED | PBS:74: "The last family left the following year" (1954), and this page's own sidebar says so; PBS:86: seasonal caretakers have lived on the island every summer since 2020 | "The state took the islanders off on 17 November 1953." |
+| "Nobody has lived on the Great Blasket since 17 November 1953." | CONTRADICTED | PBS:74: "The last family left the following year" (1954), and this page's own sidebar says so; PBS:86: seasonal caretakers have lived on the island every summer since 2020 | "The Great Blasket was officially abandoned on 17 November 1953." |
 | "On that day, by the count of the Blasket Centre ... twenty-one people left, four elderly women and seventeen men" | SUPPORTED | PBS:27 (Blasket Centre, "An Imirce", verbatim Irish: 21 people, 4 elderly women, 17 men; most press says 22, and the copy rightly attributes the count) | none |
 | "the state took them off to new houses at Dunquin" | SUPPORTED | PBS:74 ("a house and a few acres of land on the mainland in Dunquin"); PBS:76 (some also went to Muiríoch) | none |
 | "In 1911 there had been 160." | SUPPORTED (Low confidence) | PBS:25 (census table, Wikipedia-only; "could be checked against" the census) | none, or check the 1911 census return |
@@ -363,3 +363,121 @@ Note: the page's _layout removes the stat box ("30,000 people apply ..."), so it
 | Village caption "with Dunquin and the mainland across the sound" | NOT IN NOTES | PBS:178 says only "wider view"; the companion shot of the same month (PBS:177) looks north-west, away from the mainland, over the houses to An Trá Bhán | check the picture; if the mainland is not in it, "looking over the houses to the White Strand" |
 | Village caption "Most of the houses have no roofs now." | SUPPORTED; EVERGREEN | Blasket Centre (saved) "Visiting the Island" (ruins of the old village; five modern houses roofed); PBS:83 (OPW restoration under way) | "Most of the houses are still roofless." |
 | Credit "PHOTOGRAPH: M J RICHARDSON, JULY 1960 · CC BY-SA 2.0" | SUPPORTED | PBS:177–178; CREDITS.md:47. PBS:177 notes that the licence wants an attribution line naming the photographer, title and licence | add the title if the house style allows: "M J RICHARDSON · GREAT BLASKET ISLAND - 1960 · CC BY-SA 2.0" |
+
+---
+
+## Open items
+
+Every CONTRADICTED and NOT IN NOTES claim, most serious first; then the EVERGREEN sentences; then supported claims whose wording still needs a change. Each gives the exact printed words and a suggested replacement.
+
+**Contradicted: wrong as printed**
+
+1. p. 10, Crean body: "At Stromness the two of them were given a room with electric light and beds". The previous sentence names Crean and Worsley, but Shackleton's *South* says "Crean and I shared a beautiful room" (PCM:76). Change to "At Stromness Shackleton and Crean shared a room with electric light and two beds".
+2. p. 11, Blasket body: "Nobody has lived on the Great Blasket since 17 November 1953." The last family left in 1954, as the page's own sidebar says (PBS:74), and caretakers have lived there every summer since 2020 (PBS:86). Change to "The Great Blasket was officially abandoned on 17 November 1953."
+3. p. 11, Blasket sidebar: "and walk up through the roofless houses to the one that is roofed, and there is nobody to ask." Five houses are roofed and run as a hostel and café with resident caretakers, Ó Criomhthain's house has been restored, and OPW guides are on the island in season (PBS:83, PBS:86; Blasket Centre "Visiting the Island"). Change to "and walk up through the roofless houses of the old village, where in summer the guides will show you the one Ó Criomhthain wrote in."
+4. p. 7, Newgrange body: "He thought the Danes had built it. For the next two hundred and fifty years nobody thought it much older." Lhwyd argued it was older than the Danes; the Danish theory was Molyneux's (1725), and the 19th-century antiquaries thought it prehistoric. Cut both sentences, or write "He thought it older than the Danes; a Dublin professor, Thomas Molyneux, soon decided the Danes had built it." Check Lhwyd's letter before printing.
+5. p. 9, geography text: "486 kilometres from Malin Head in the north to Mizen Head in the south". Malin Head to Mizen Head is about 466 km; 486 km is the Fair Head–Mizen diagonal. Change to "some 470 kilometres from Malin Head in the north to Mizen Head in the south".
+6. p. 9, geography text: "The giant deer died out in Ireland about twelve and a half thousand years ago, before people arrived (page 5)." A butchered bear bone puts people in Ireland 12,500 years ago, and a cut reindeer bone has been dated to 33,000 years ago (Wikipedia "Ireland"). Cut "before people arrived", and give the same flag to whoever checks page 5.
+7. p. 6, Kilrush body: "'thrown into the yard, and broke into pieces'". This is a misquotation: Hansard reads "threw it into the yard, and broke it into pieces". Either quote it exactly or paraphrase without quotation marks: "their furniture, the local member of Parliament said, thrown into the yard and broken in pieces".
+8. p. 9, geography text: "the Great Blasket about three from Dunquin" (that is, kilometres). It is 5 km by boat (PBS:22), and page 11 says "Three miles". Change to "the Great Blasket about five by boat from Dunquin".
+9. p. 6, Kilrush body: "and this time there was a photographer." French had already photographed the Magrath and Connell evictions before 31 July (WE:38, WE:135–138). Change to "and there was a photographer.", dropping "this time".
+10. p. 6, Kilrush body: "French's plates of Kilrush went round the world, were reprinted as far away as New Zealand". It was the newspaper reports that New Zealand reprinted; papers of 1888 could not print photographs (WE:58). Change to "The reports went round the world, as far as New Zealand, and French's plates outlasted them all".
+11. p. 6, Kilrush body: "A Scottish magistrate who had been there telegraphed the London papers:". Kerr's telegram was addressed to Clancy MP at the House of Commons and printed in *The Star* (HC Deb 2 Aug 1888 cc1239-40). Change to "A Scottish magistrate who had been there telegraphed an Irish member at the House of Commons, and The Star printed it:".
+12. p. 6, Kilrush body: "In the Famine their agent and the Poor Law inspector had quarrelled over the clearances". It was the landlord himself (WE:25). Change to "In the Famine the landlord, Colonel Crofton Moore Vandeleur, and the Poor Law inspector had quarrelled over the clearances".
+13. p. 11, Skellig body: "It still stands, every stone of it, because nobody has had a reason to take it down." The state has carried out conservation since 1978 and rebuilt fallen work since 1986 (PBS:109), and the same page calls the church "ruined". Change to "Most of it still stands, because nobody had a reason to take it down, and since 1978 the state has put back what the weather took."
+14. p. 10, Crean body: "Crean was thirty-four and had been in the navy since he was sixteen." He was born on or just before 16 February 1877 and walked on 18–19 February 1912 (PCM:23). Change to "Crean was thirty-five". The caption's "He was thirty-four" in about 1911 can stay.
+15. p. 10, Crean body: "He did not think it worth mentioning afterwards". His own letter describes the walk (Wikipedia, quoting it). Change to "He made light of it afterwards ('So it fell to my lot to do the 30 miles for help,' he wrote)".
+16. p. 10, Crean body: "one of ten children". Wikipedia gives eleven. Change to "one of eleven children".
+17. p. 10, Crean body: "was named RV Tom Crean". The name was announced in February 2021; the ship entered service in 2022 (PCM:41). Change to "went into service as RV Tom Crean".
+18. p. 10, Annie Moore panel: "in a tenement a few blocks from where she had landed". She landed at Ellis Island, and "tenement" is not in the notes (PCM:113). Change to "a few blocks from Monroe Street, where her parents had waited for her".
+19. p. 7, Newgrange body: "is the double spiral that has been drawn on everything Irish since". The motif is the triple spiral, chiefly the one inside the chamber (FN:109). Change to "are the spirals, the triple spiral among them, that have been drawn on everything Irish since".
+20. p. 7, Newgrange body: "faced, when it was new, with white quartz". This contradicts the page's own later paragraph, where the facing is a contested reconstruction (FN:106). Change to "set, when it was new, with white quartz".
+21. p. 8, map note: "Coastlines, lakes and rivers follow the public-domain Natural Earth data". The map's own footer says the smaller rivers and lakes are drawn by hand. Change to "Coastlines, boundaries and the main rivers follow the public-domain Natural Earth data; the smaller rivers and lakes are drawn by hand."
+22. pp. 8–9, Atlantic panel caption (drawings/map-env.sh): "sent from Skullyville, Oklahoma, in 1847". Oklahoma did not exist until 1907 (WE:99). Change to "sent from Skullyville, in what is now Oklahoma, in 1847". Also do not end the arrow at Cork as if Cork were where the money went (WE:109).
+
+**Not in notes: unsourced, overstated or misread**
+
+23. p. 7, Newgrange body: "since the Bronze Age at least". The mound is Neolithic, c. 3200 BC (FN:88), and the page itself says five thousand years. Change to "since the mound was built".
+24. p. 6, Kilrush body: "the Plan of Campaign, the Land League's successor". The successor was the National League; the Plan was a tactic launched in 1886 (WE:17). Change to "the Plan of Campaign, launched by the nationalist leaders in 1886".
+25. p. 11, Blasket body: "which in a typical year it does not for about a third of the days". PBS:143 says weather keeps visitor numbers below 70% of the maximum, which is not a count of days. Change to "and the weather usually keeps the real total below seventy per cent of that".
+26. p. 11, Blasket body: "which Irish schoolchildren were made to study for fifty years". The notes have no start date, only "until the mid-1990s" (PBS:42). Change to "which generations of Irish schoolchildren were made to study".
+27. p. 11, Skellig body: "in the most extreme form of Christian retreat anywhere in Europe". The source says "one of the most dramatic examples" (PBS:106). Change to "in what UNESCO calls one of the most dramatic examples of the extremes of Christian monasticism".
+28. p. 10, deck: "and came back from each with somebody's life to his credit". No life was saved on Discovery (PCM:25). Change to "and came back from two of them with other men's lives to his credit".
+29. p. 6, Kilrush body: "and are the reason that every picture anyone has ever seen of a battering ram at an Irish eviction shows this one ram." Change to "and every known photograph of a battering ram at a Victorian Irish eviction shows this one".
+30. p. 6, Kilrush body: "The photographs did what the questions could not." The notes show no causal link to the 1889 arbitration. Cut it, or write "The photographs outlasted the questions."
+31. p. 6, Kilrush body: "never got over what he saw". The note says only "shocked" (WE:25). Change to "was shocked by what he saw".
+32. p. 11, Blasket body: "a man of seventy setting down". The book was completed in 1923, when he was about 67. Change to "a man in his late sixties setting down". In the caption, change "finished the book at about seventy" to "finished the book in his late sixties".
+33. p. 11, Skellig caption: "in a Lawrence studio photograph of about 1900". In the credit, "LAWRENCE COLLECTION, NATIONAL LIBRARY OF IRELAND". The source names no collection (PBS:193, CREDITS.md:46). Change to "in a photograph of about 1900" and "PHOTOGRAPH: NATIONAL LIBRARY OF IRELAND · NO KNOWN COPYRIGHT RESTRICTIONS", unless the NLI record says Lawrence.
+34. p. 11, Tomás caption: "outside his house on the Great Blasket". The NLI title gives no place on the island (PBS:176). Change to "on the Great Blasket".
+35. p. 11, village caption: "with Dunquin and the mainland across the sound". Not in the notes; the companion shot of the same month looks north-west, away from the mainland (PBS:177–178). Check the picture. If the mainland is not in it, change to "looking over the houses to the White Strand".
+36. p. 10: "drawer" appears four times and is not in the notes (PCM:38: "he put all of his medals away"):
+    - Kicker "THE ICE, THE PUB AND THE DRAWER": change to "THE ICE, THE PUB AND THE MEDALS".
+    - Deck "put the medals in a drawer": change to "put the medals away".
+    - Body "He put his medals in a drawer.": change to "He put his medals away."
+    - Last line "The drawer, as far as anyone knows, was never opened by him again.": cut.
+37. p. 10, body: "Scott's journal, which is where most of what we know about Crean comes from, is full of him." Change to "Scott's journal is full of him."
+38. p. 10, body: "and his daughters said he did not talk about the ice at home". Cut, or source it first.
+39. p. 10, Annie Moore panel: "A former Treasury clerk, Charles Hendley". Change to "A former Treasury official, Charles Hendley".
+40. p. 10, Annie Moore panel: "of fifteen, which is what the ticket said." Cut ", which is what the ticket said".
+41. p. 10, Queenstown caption: "and two and a half million other emigrants". Change to "and millions of other emigrants".
+42. p. 10, Annie Moore panel: "The register with her name in it is gone". Change to "The register she signed was presumably lost with it".
+43. p. 10, body: "a mile from the pub". Change to "outside the village".
+44. p. 10, body: "He kept the bar, grew vegetables,". Change to "He kept the bar,".
+45. p. 10, caption: "The pipe went everywhere with him." Cut it, or write "He has his pipe."
+46. p. 10, body: "with two companions and four ponies". The standard accounts agree, but it is not in the notes. Keep it, or confirm in Scott vol. I.
+47. p. 7, Newgrange body: "within a fraction of a degree". Change to "the box is set precisely to the midwinter sunrise".
+48. p. 7, Newgrange body: "full width at nine". Change to "narrowing from 9.09".
+49. p. 7, Newgrange body: "In 1969 he recorded it with a stopwatch". Change to "In 1969 he timed it".
+50. p. 7, Newgrange body: "with its own lintel and its own carved sill". Change to "with its own carved lintel".
+51. p. 7, Newgrange body: "the genomes of forty-four people from Irish Neolithic tombs". Change to "forty-four ancient Irish genomes, most of them from Neolithic tombs".
+52. p. 7, Newgrange body: "the names pulled from a drum each autumn by children from the three national schools nearest the mound". Change to "the names drawn each autumn by children from three local national schools".
+53. p. 7, body and stat: "Most of the winners see cloud." Change to "Many of the winners see cloud."
+54. p. 7, Newgrange body: "watched online by more people than had seen it in the previous five millennia put together". Change to "watched online around the world".
+55. p. 7, section drawing labels: "FLOOR RISING ABOUT 2 M", "a corbelled vault 6 m high" and "1 m wide and 25 cm high" (the roof-box). Confirm each in O'Kelly 1982, or cut the figures.
+56. p. 7, headline: "a professor sat alone in a tomb". The word "alone" is widely told but not in the notes. It can stay.
+57. p. 6, Kilrush body: "hundreds of constables of the Royal Irish Constabulary". No count exists. Change to "constables of the Royal Irish Constabulary in strength", or keep it under the existing "Whatever the exact number".
+58. p. 6, Kilrush body: "so that a dozen men could swing it". Change to "so that a team of men could swing it".
+59. p. 6, Kilrush body: "threw boiling water from the windows". Change to "threw boiling water".
+60. p. 6, Kilrush body: "carried out of the O'Deas' house at Tullycrine". Change to "carried out of Joanna O'Dea's house", unless the townland is confirmed.
+61. p. 6, Kilrush body: "photographing Ireland for twenty years for postcards and stereoscopic views". Picture postcards were not allowed in the British and Irish post until 1894. Change to "photographing Ireland for the studio for more than twenty years, for prints and stereoscopic views".
+62. p. 9, geography text: "was some 3,100 kilometres long". Unverified; the great circle is about 3,070 km. Change to "crossed some 3,000 kilometres of ocean".
+63. p. 11, Blasket body: "across a sound that is calm perhaps one day in three". Change to "across a sound that is often too rough to cross".
+64. p. 11, Blasket body: "They had no shop, no doctor, no priest and no pub." Change to "They had no shop, no doctor and no priest."
+65. p. 11, Blasket body: "J. M. Synge spent a fortnight in the King's house". Synge's own text does not settle how long he stayed. Change to "J. M. Synge stayed in the King's house".
+66. p. 11, Skellig body: "since a fence would end the thing people come for". The review's reasons are not in the notes. Cut it, or make it plainly the paper's own comment.
+67. p. 11, Skellig body: "which is why the boats are booked out months ahead". This is also EVERGREEN. Cut it, or write "and the boats are often booked well ahead".
+68. p. 11, Skellig body: "George Bernard Shaw, rowed out in September 1910". Change to "George Bernard Shaw, who went out by boat in September 1910".
+69. p. 11, Skellig body: "on fish and seabirds and whatever the gardens gave". This is plausible general knowledge. Keep it, or write "living, it is thought, on fish, seabirds and their eggs".
+70. Correct general knowledge, no change needed: the mountain heights other than Carrauntoohil (map); "the north bank of the Boyne" (p. 7); "A village of 150 people with no electricity" (p. 11, "no electricity"); and "The cells are corbelled" (p. 11 caption).
+
+**Evergreen: true now, but dated by the time of reading**
+
+71. pp. 8–9, map note and key: "the railways are those running today" and "Single line: railway in use". Change to "running in 2026" and "railway in use in 2026".
+72. p. 9, geography text: "a little over seven million people live on it". Change to "about seven million people lived on it at the censuses of 2021 and 2022".
+73. p. 7, Newgrange body: "in a typical year some thirty thousand people from around the world apply". Change to "tens of thousands apply each year".
+74. p. 10, body: "The pub is still open." Cut it, or write "The pub still carries the name he gave it."
+75. p. 11, Blasket body: "where there is still a corner of the city called Hungry Hill and where West Kerry Irish can still be heard". Change to "where a corner of the city is called Hungry Hill and where West Kerry Irish was spoken for generations".
+76. p. 11, Blasket sidebar: "the Office of Public Works gives free tours of the village in summer" and "The ferry crosses from April to September when it can". Change to "the Office of Public Works has given free tours of the village in summer since 2010" and "The ferries usually cross from April to September".
+77. p. 11, village caption: "Most of the houses have no roofs now." Change to "Most of the houses are still roofless."
+78. p. 11, Skellig body and stat: "lets fifteen licensed boats land 180 people a day". This is a standing rule (PBS:142) and acceptable. Optionally, "The rule is fifteen licensed boats and 180 people a day". p. 6, "Its walled garden is a public garden now", is acceptable as it stands.
+
+**Supported, but the wording should change**
+
+79. p. 6, headline, body and leader: "twenty-two families" / "about twenty-two families" / "Twenty-two families". The sources give 21 or 22, and the notes advise "about twenty" (WE:44). Change to "some twenty families" / "about twenty families" / "Twenty-odd families".
+80. p. 6, leader: "Every fact above is in Hansard". Change to "The heart of it is in Hansard".
+81. p. 6, Kilrush body: "Balfour, asked for the figures, called them 'utterly deceptive'." He said it in March 1888, of the eviction returns. Change to "Balfour, asked in March 1888 about the government's own eviction returns, called them 'utterly deceptive'."
+82. p. 10, body: "the pub was once ransacked by men who stopped". Change to "the pub was once ransacked by Black and Tans, who stopped".
+83. p. 7, deck: "lets the dawn in on one morning of the year". The body says a few mornings either side. Change to "lets the dawn in on the mornings around midwinter".
+84. p. 7, Newgrange body: "What he saw he described in the book he published fifteen years later." The account describes 1969 as well. Change to "What he saw, and saw again two years later, he described in the book he published fifteen years later."
+85. p. 10, Annie Moore panel: "A younger child travelled cheaper." Change to "A younger child probably travelled cheaper." Also change "died under a streetcar" to "died in a streetcar accident".
+86. p. 6, Kilrush body: "Within thirty years, under a series of Land Acts". Change to "By 1921, under a series of Land Acts". Also change "the chapel bell was tolled throughout" to "the chapel bell was tolled".
+87. p. 6, lead caption: "at the house of Thomas Bermingham". Change to "at what is probably the house of Thomas Bermingham".
+88. p. 11, Skellig body: "The lights were first shown on 4 December 1826, at a cost of £41,651". The upper light and the cost date from 1827 (PBS:124). Change to "The lights were first shown on 4 December 1826; finished the next year, at £41,651, they were the dearest lighthouses in nineteenth-century Ireland".
+89. p. 11, Skellig body: "Puffins nest beside the steps in May and June." Change to "from May into July". Also change "On Little Skellig, a kilometre away" to "little more than a kilometre away".
+90. To confirm against primary sources before printing:
+    - the Dáil answer of 18 February 1953 (p. 11; seen only as a search snippet);
+    - O'Kelly's p. 124 for the p. 7 pullquote;
+    - the 97 kerbstones (p. 7);
+    - the p. 7 drawing label "another 50 m" (arithmetic gives about 45 m);
+    - the "Valentia Observatory" dot (pp. 8–9), which sits on the island although the observatory has been at Cahersiveen since 1892 (LA:221–223); relabel it "Valentia" or move it;
+    - the p. 11 dateline "AD 824": the Annals' year, AD 823 after the standard correction; optionally change it to "AD 823".
