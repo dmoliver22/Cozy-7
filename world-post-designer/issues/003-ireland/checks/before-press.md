@@ -37,7 +37,7 @@ Every figure in the panel carries its date in print, and the panel opens by sayi
 |---|---|
 | Brendan Behan obituary "at the anniversary": he died on 20 March 1964 | The kicker is true in any March. Do not print a count of years ("sixty-three years ago this month" was removed for this reason); if it reappears, cut it. |
 | "No corrections to Issue 002, Egypt, have reached us" | Replace with any correction received before the pages lock, with the page number and the corrected sentence |
-| "Issue 003 was researched and written in December 2026 and January 2027" | A fact with its own date; leave it |
+| "Issue 003 was researched and written in December 2026" | A fact with its own date; leave it. If work on the issue runs into January 2027, add "and January 2027" |
 | Colophon: "Nothing in this issue depends on the month it was printed except the two dated panels on page 14" | Keep this sentence true: if any other dated copy is added, name it here |
 | Next month: Mexico | The four teased stories (Parícutin, the Pino Suárez temple, the monarchs, the sinking city) must appear in Issue 004 or the teaser is changed before press |
 
