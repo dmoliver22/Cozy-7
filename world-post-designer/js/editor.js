@@ -736,7 +736,11 @@ window.WP = window.WP || {};
       S.libraryRevision = data.library ? data.library.revision : null;
       if (format && data.format !== format) data = WP.rescaleIssue(data, format);
       applyIssue(data); autosave();
-      toast(`${entry.title} opened in the ${WP.designOf(data).name} design. Every picture frame carries a sourced picture or a drawing made for the issue.`, 6000);
+      const frames = data.pages.flatMap((pg) => pg.blocks || []).filter((b) => b.type === 'image');
+      const empty = frames.filter((b) => !b.src).length;
+      toast(`${entry.title} opened in the ${WP.designOf(data).name} design. ` + (empty
+        ? `${empty} of its ${frames.length} picture frames are still waiting for their pictures; each names the file chosen for it.`
+        : 'Every picture frame carries a sourced picture or a drawing made for the issue.'), 6000);
     } catch (e) { toast(e.message || 'Could not open that issue'); }
   }
   /** The library entry an issue on screen came from: by its stamp, or, for copies saved before stamps existed, by its edition. */
