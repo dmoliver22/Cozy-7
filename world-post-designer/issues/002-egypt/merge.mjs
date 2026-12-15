@@ -1,11 +1,13 @@
 // Merges the per-page copy files into copy.json and prints word counts against the budgets.
 import fs from 'node:fs';
 import path from 'node:path';
-const dir = '/tmp/claude-0/s/504754327388/scratchpad/issue002/pages';
-const target = '/home/user/Cozy-7/world-post-designer/issues/002-egypt/copy.json';
+import { fileURLToPath } from 'node:url';
+const here = path.dirname(fileURLToPath(import.meta.url));
+const dir = path.join(here, 'pages');
+const target = path.join(here, 'copy.json');
 const copy = JSON.parse(fs.readFileSync(target, 'utf8'));
 // Pictures: an image entry with img: '<name>' gets src/naturalW/naturalH from the processed-picture manifest.
-const IMAGES = JSON.parse(fs.readFileSync('/tmp/claude-0/s/504754327388/scratchpad/issue002/pics/images.json', 'utf8'));
+const IMAGES = JSON.parse(fs.readFileSync(path.join(here, 'images', 'images.json'), 'utf8'));
 const CHOSEN = {};
 const place = (e) => {
   const m = IMAGES[e.img];

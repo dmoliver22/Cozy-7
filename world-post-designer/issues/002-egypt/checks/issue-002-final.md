@@ -61,3 +61,13 @@ The butterfly story was replaced the same day, at the publisher's decision, beca
 ## Page 5, the stone (14 December, last)
 
 At the publisher's request the stone itself joins the page: Daderot's CC0 photograph of a Nakhla stone at the Natural History Museum, London, which the publisher downloaded from Wikimedia Commons and handed over (2000 × 1934 px, the same proportions as the 2350 × 2272 original). It sits at the top of the lower story's left column, with Mars below it, shortened, and the stat beneath; the "Two ages" box went, its best line into the stone's caption. Done with a `_layout` block in `pages/p05.mjs` (remove the fourth body box; move the Mars image to y 333, h 88; move the stat to y 425; add the stone at y 250, h 79). Checked: merge and build CLEAN in all four designs; the page 5 proofs in each (both pictures whole in their frames, the stat clear of the foot); the print PDF with three pictures embedded on page 5. `images/CREDITS.md` and `checks/factcheck-nakhla.md` updated.
+
+## Page 16, the address (15 December)
+
+The paper has no address inside its front cover, so page 16's two references to one are changed. The subscription box now ends "…are on our website." The letters column now says "write to us at the address on our website", as Issue 003 does. The colophon says the issue was researched and written in December 2026; it had said "and January 2027", which was not the case.
+
+The same subscription sentence is corrected in Issue 001. A bracketed note to the publisher, "[Publisher: add website and price here.]", was also removed from Issue 001's page 16, where it would have printed.
+
+`merge.mjs` now reads the page files and the picture manifest (`images/images.json`, added) from this folder instead of a temporary working copy.
+
+Checked: Issues 001 and 002 merged and built CLEAN in all four designs; page 16 proofs of both looked at.

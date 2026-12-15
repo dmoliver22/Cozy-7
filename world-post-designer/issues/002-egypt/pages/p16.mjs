@@ -9,19 +9,19 @@ Also in Issue 003: the book that monks illuminated 1,200 years ago and tourists 
 
 const subscribe = `One country. One newspaper. A month of extraordinary true stories, each printed with the date and the place it happened.
 The World Post is published once a month on real newsprint, in a single edition. When an edition sells out it is not reprinted, so the simplest way to keep every country is to subscribe. Twelve issues are delivered flat, each year's map pages ready to pull out and pin up. The first year, one country a month: Japan, Egypt, Ireland, Mexico, Iceland, Italy, Peru, India, Kenya, China, Australia and Ethiopia.
-Details of how to subscribe, and of gift subscriptions, are on our website; the address is printed inside the front cover of every issue.`;
+Details of how to subscribe, and of gift subscriptions, are on our website.`;
 
 const obituary = `Nahed Yousri, who died in Cairo on 2 December 2026 at the age of 79, was one of the faces of Egyptian cinema in the years when it still filled the picture houses of the whole Arab world.
 She was born Nahed Hassan Shukri in Cairo on 6 February 1947, by the most common account, and began acting in films in 1965, at eighteen. Her breakthrough came in 1971 with two pictures released that year, The Lady of the Black Moons and A Woman of Fire. They fixed the type she would play for a decade: glamorous, knowing and slightly dangerous. In the 1970s she also worked, as many of her generation did, in Lebanon, and in the 1980s she moved to the television serials that had become the Arab world's evening habit. Her last film, Disappeared Wife, was released in 1990, after which she withdrew from acting altogether.
 She would have been 80 this month. Egyptian newspapers reported her death with the long filmographies they reserve for the stars of the old studios, and the Arabic channels ran the films again, as they do.`;
 
 const letters = `Corrections. No corrections to Issue 001, Japan, have reached us. When they do we will print them here, with the page number and what the sentence should have said.
-Letters. We read everything. If you know a true story about a country we have not yet visited, or have one to add about a country we have, write to the address inside the front cover. The strangest ones usually arrive by post. Write about this issue too: if a date, a name or a translation is wrong, we would rather hear it from you than from nobody. Letters chosen for print may be shortened, and we print a writer's name and town unless asked not to.`;
+Letters. We read everything. If you know a true story about a country we have not yet visited, or have one to add about a country we have, write to us at the address on our website. The strangest ones usually arrive by post. Write about this issue too: if a date, a name or a translation is wrong, we would rather hear it from you than from nobody. Letters chosen for print may be shortened, and we print a writer's name and town unless asked not to.`;
 
 const colophon = `The World Post is written, checked and laid out once a month, one country at a time, on sixteen pages of 332 by 475 millimetres.
 Every story is researched from the record: the documents themselves where they survive, the museums that hold them, the newspapers of the day and the scholars who have studied them. The facts in this issue were checked against the sources listed in our research notes before they were set in type. Where the sources disagree, or the evidence is thin, or we could not reach the document itself, the sentence says so. We print rumour as rumour and superlatives with their owner's name attached.
 The photographs are taken from collections that have placed them in the public domain or released them under open licences, chiefly the Library of Congress, the Metropolitan Museum of Art and NASA. The credit line under each one names the source and the licence. The maps and diagrams are drawn for the paper.
-Issue 002 was researched and written in December 2026 and January 2027. The research notes and a list of sources are kept with each issue; readers who want to see them can ask.`;
+Issue 002 was researched and written in December 2026. The research notes and a list of sources are kept with each issue; readers who want to see them can ask.`;
 
 export default {
   template: 'back',
