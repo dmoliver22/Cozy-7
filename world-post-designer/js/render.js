@@ -206,6 +206,13 @@ window.WP = window.WP || {};
       if (out.includes(el.dataset.id)) return;
       if (el.scrollWidth > el.clientWidth + 2) out.push(el.dataset.id);
     });
+    // a right-aligned or centred dateline spills out to the left, where scrollWidth cannot see it: compare its parts with the box
+    sheetEl.querySelectorAll('.blk .dateline').forEach((dl) => {
+      const el = dl.closest('.blk');
+      if (out.includes(el.dataset.id)) return;
+      const er = el.getBoundingClientRect();
+      if ([...dl.children].some((c) => { const r = c.getBoundingClientRect(); return r.left < er.left - tol || r.right > er.right + tol; })) out.push(el.dataset.id);
+    });
     return out;
   };
 })(window.WP);

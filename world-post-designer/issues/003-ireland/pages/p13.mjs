@@ -17,7 +17,7 @@ export default {
   sectionhead: [{ text: 'THE LEDGER', sub: 'A long record, and the people who kept it' }],
   headline: ['Nine o’clock every morning since 1795, and one night nobody who lived through it forgot'],
   deck: ['The weather at Armagh has been written by hand every day since 1795. The line for 6 January 1839 reads "tremendous gale in the night". Remembering it proved you were old.'],
-  dateline: [{ place: 'ARMAGH OBSERVATORY, NORTHERN IRELAND', date: '14 JULY 1795 TO THIS MORNING' }],
+  dateline: [{ place: 'ARMAGH, NORTHERN IRELAND', date: 'SINCE 14 JULY 1795' }],
   byline: ['From our correspondent on College Hill'],
   image: [
     { img: 'p13-wrecks',

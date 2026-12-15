@@ -17,7 +17,7 @@ export default {
   sectionhead: [{ text: 'FOUND', sub: 'A discovery, told as it happened' }],
   headline: ['The window in the roof: a professor sat alone in a tomb and waited for the sun'],
   deck: ['A mound built in the Boyne valley 5,000 years ago lets the dawn in on one morning of the year. The caretakers knew. In 1967 an archaeologist went in to see.'],
-  dateline: [{ place: 'NEWGRANGE, COUNTY MEATH', date: '21 DECEMBER 1967, BEFORE DAWN' }],
+  dateline: [{ place: 'NEWGRANGE, COUNTY MEATH', date: '21 DECEMBER 1967' }],
   byline: ['From our correspondent in the Boyne valley'],
   image: [
     { img: 'p07-entrance',
