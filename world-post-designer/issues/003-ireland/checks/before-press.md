@@ -28,7 +28,7 @@ Every figure in the panel carries its date in print, and the panel opens by sayi
 | Television licence €160 a year, unchanged since 2008 | the Department of Culture; the licence fee has been under review since 2023 |
 | Median house price €400,000 across the state in the twelve months to September 2026; €680,000 in Dún Laoghaire-Rathdown; €200,000 in Longford (CSO, 18 November 2026) | the CSO Residential Property Price Index for December 2026 or January 2027 |
 | "Measured in work at that minimum wage, before tax": pint 27 minutes, two litres of milk ten, bus fare eight and a half, median house about 28,300 hours, nearly fourteen years of 39-hour weeks | computed from the printed figures at €14.15 an hour | **Recompute if any of the pint, milk, fare, house price or minimum wage figures is changed.** At €14.94 (the 2027 rate one payroll site reports): pint 25 min, milk 9.5, fare 8, house about 26,800 hours, about 13¼ years |
-| "Prices from the stories in this issue": Ha'penny Bridge toll a halfpenny in 1816, the Choctaw gift of $170, £38 deer skeleton 1847, Skellig lighthouses £41,651 in 1826, Crown Jewels reward £1,000 in 1907 | the stories on pages 2, 3, 4, 5 and 11 | Keep in step if any of those stories is edited |
+| "Prices from the stories in this issue": Ha'penny Bridge toll a halfpenny in 1816, the Choctaw gift of $170, £38 deer skeleton 1847, Skellig lighthouses £41,651 when finished in 1827, Crown Jewels star and badge some £30,000 by the 1907 police notice | the stories on pages 2, 3, 4, 5 and 11 | Keep in step if any of those stories is edited |
 | Consumer prices up 4.2 per cent in the year to November 2026 | the CSO CPI release for December 2026 |
 
 ## Page 16 · Back page

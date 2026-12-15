@@ -14,10 +14,10 @@
  "accent": "#0F6A3A",
  "pages": [
   {
-   "id": "6l2gg2m4831",
+   "id": "26tnrd29sbd",
    "blocks": [
     {
-     "id": "05mahvxg831",
+     "id": "ma5e30ggsbd",
      "type": "masthead",
      "x": 10,
      "y": 10,
@@ -35,7 +35,7 @@
      "color": "ink"
     },
     {
-     "id": "91cr2zpm831",
+     "id": "cucqe3iysbd",
      "type": "kicker",
      "x": 10,
      "y": 68,
@@ -50,7 +50,7 @@
      "font": "label"
     },
     {
-     "id": "uk6xio4q831",
+     "id": "adw83uktsbd",
      "type": "headline",
      "x": 10,
      "y": 76,
@@ -68,14 +68,14 @@
      "color": "ink"
     },
     {
-     "id": "2px2edul831",
+     "id": "pp0ixcs6sbd",
      "type": "deck",
      "x": 10,
      "y": 118,
      "w": 312,
      "h": 15,
      "locked": false,
-     "text": "Four days before the King arrived in Dublin, the jewelled regalia of the Order of St Patrick vanished from a safe that had been too big for its strongroom. Nobody was ever charged, and they have never been found.",
+     "text": "Four days before the King arrived in Dublin, the jewelled regalia of the Order of St Patrick went missing from a safe that had been too big for its strongroom. Nobody was ever charged, and they have never been found.",
      "size": 15,
      "align": "left",
      "font": "deck",
@@ -84,7 +84,7 @@
      "color": "ink"
     },
     {
-     "id": "o700nj1p832",
+     "id": "jtg5dec3sbd",
      "type": "image",
      "x": 10,
      "y": 136,
@@ -95,7 +95,7 @@
      "fit": "cover",
      "posX": 50,
      "posY": 50,
-     "caption": "The Upper Castle Yard of Dublin Castle at about the time of the theft. The Bedford Tower, with the clock, is the range on the north side of the yard; the Office of Arms, its library and the safe were on its ground floor. The sentries are at the Cork Hill gate.",
+     "caption": "The Upper Castle Yard of Dublin Castle at about the time of the theft. The Bedford Tower, with the clock, is the range on the north side of the yard; the Office of Arms, its library and the safe were inside it. Sentries stand at the gate.",
      "credit": "PHOTOGRAPH: UNKNOWN, c. 1905 · PUBLIC DOMAIN",
      "border": 0,
      "treatment": "none",
@@ -106,7 +106,7 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p01-castle. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "ysi85ho9832",
+     "id": "fhlip3p1sbd",
      "type": "dateline",
      "x": 221.3,
      "y": 136,
@@ -121,14 +121,14 @@
      "align": "left"
     },
     {
-     "id": "utt53mn4832",
+     "id": "da60e9zesbd",
      "type": "body",
      "x": 221.3,
      "y": 146,
      "w": 100.7,
      "h": 150,
      "locked": false,
-     "text": "On the afternoon of Saturday 6 July 1907 a safe in the library of the Office of Arms, in the Bedford Tower of Dublin Castle, was found to be unlocked. Inside it should have been the jewelled star and badge of the Grand Master of the Order of St Patrick, the regalia a Lord Lieutenant of Ireland wore on state occasions, made in 1831 from 394 stones that had belonged to Queen Charlotte. The box was there. The jewels were not.\nFour days later King Edward VII and Queen Alexandra arrived in Dublin to open the Irish International Exhibition. The investiture of a new knight, which needed the jewels, was quietly cancelled. The King, by every account, was furious.\nThe man responsible for the regalia was Sir Arthur Vicars, Ulster King of Arms, a genealogist of forty-two who had moved his office into the Bedford Tower four years earlier. A strongroom had been built for the jewels in 1903. When the new safe arrived it was too wide to go through the strongroom door, so it stayed in Vicars's library, and the two keys that opened it stayed with Vicars. The jewels had last been seen inside it on 11 June. Whoever took them had, in the words of the Chief Secretary for Ireland, done so \"between 11th June and 6th July\".\nA reward of £1,000 was posted. Scotland Yard sent its Chief Inspector Kane, who wrote a report that has never been published. Nobody was charged. Nobody has ever been charged. The jewels have not been seen since, and the questions about them went on being asked in the House of Commons for six years.\nContinued on page 2.",
+     "text": "On the afternoon of Saturday 6 July 1907 a safe in the library of the Office of Arms, in the Bedford Tower of Dublin Castle, was found open. Inside it should have been the jewelled star and badge of the Grand Master of the Order of St Patrick, the regalia a Lord Lieutenant of Ireland wore on state occasions, made in 1831 from 394 stones taken from Queen Charlotte's jewels and a star of George III's. The jewels were gone, and so was their box.\nFour days later King Edward VII and Queen Alexandra arrived in Dublin to visit the Irish International Exhibition. The investiture of a new knight, which needed the jewels, was quietly cancelled. The King, by the accounts of the time, was furious.\nThe man responsible for the regalia was Sir Arthur Vicars, Ulster King of Arms, a genealogist of forty-two who had moved his office into the Bedford Tower four years earlier. A strongroom had been built for the jewels in 1903. When the new safe arrived it was too wide to go through the strongroom door, so it stayed in Vicars's library, and the two keys that opened it stayed with Vicars. The jewels had last been seen inside it on 11 June. Whoever took them had, in the words of the Chief Secretary for Ireland, done so \"between 11th June and 6th July\".\nScotland Yard sent its Chief Inspector Kane, who wrote a report that has never been published. Nobody was charged. Nobody has ever been charged. The jewels have not been seen since, and the questions about them went on being asked in the House of Commons for six years.\nContinued on page 2.",
      "size": 9.5,
      "leading": 1.3,
      "columns": 2,
@@ -143,7 +143,7 @@
      "color": "ink"
     },
     {
-     "id": "i1kpklwq832",
+     "id": "zfwu910hsbd",
      "type": "rule",
      "x": 10,
      "y": 302,
@@ -156,7 +156,7 @@
      "color": "ink"
     },
     {
-     "id": "c8599crw832",
+     "id": "exqw9faxsbd",
      "type": "kicker",
      "x": 10,
      "y": 306,
@@ -171,14 +171,14 @@
      "font": "label"
     },
     {
-     "id": "qkt7ccf9832",
+     "id": "lc1qaz6nsbd",
      "type": "headline",
      "x": 10,
      "y": 314,
      "w": 206.3,
      "h": 24,
      "locked": false,
-     "text": "He wore hair gel from France, 2,300 years ago",
+     "text": "He wore hair gel from France or Spain, 2,300 years ago",
      "size": 28,
      "align": "left",
      "font": "headline",
@@ -189,7 +189,7 @@
      "color": "ink"
     },
     {
-     "id": "ttrd6q32832",
+     "id": "06vwjpdtsbd",
      "type": "dateline",
      "x": 10,
      "y": 340,
@@ -204,14 +204,14 @@
      "align": "left"
     },
     {
-     "id": "v5rk987x832",
+     "id": "b1ijl463sbd",
      "type": "body",
      "x": 10,
      "y": 350,
      "w": 206.3,
      "h": 115,
      "locked": false,
-     "text": "In February 2003 a Bord na Móna excavator at Ballivor, County Meath, lifted a block of peat on to the screening machine, and the men working it saw that there was a person in it. He was small, about 1.57 metres, in his early twenties, and he had been dead for something over two thousand years. His hair stood up in a crest, held in place with a dressing of plant oil and pine resin. The resin came from trees that grow in south-western France or northern Spain. Three centuries before Christ, a young man in the Irish midlands was wearing imported hair gel.\nThree months later, in May, men cutting a drain in a bog at the foot of Croghan Hill, County Offaly, about 40 kilometres to the south-west, found another. This one was a giant. From the span of his arms he had stood about 1.98 metres. His fingernails were neatly kept, he wore a plaited leather armband with bronze mounts, and his last meal had been wheat and buttermilk after a winter of meat. He had been stabbed in the chest, and holes had been cut through his upper arms and hazel rods threaded through them, to hold him.\nBoth men had been killed with care. The small man, Clonycavan Man, had been struck across the face and the top of the head, probably with an axe. The tall one, Old Croghan Man, had been cut under each nipple, beheaded and halved. Radiocarbon dates put the first between about 392 and 201 BC and the second between 362 and 175 BC.\nThe National Museum of Ireland assembled thirty-five specialists to study them. Its Keeper of Irish Antiquities, Eamonn Kelly, noticed that these and older bog bodies had all been laid down on what were, long afterwards, the boundaries of baronies, the lines that fossilise the old tribal kingdoms. His reading, which he has always called a theory, is that they were kings, or men who had tried to be kings, killed in bad years and given to the goddess of the land at the edges of their territory. To suck a king's nipples was a gesture of submission; to cut them was to unmake him. \"In Ireland, the king is the pivotal member of society,\" Kelly told the Smithsonian magazine in 2017, \"so when things go wrong, he pays the price.\"\nThe two men lie today in a quiet, darkened room of the museum in Kildare Street, Dublin, in an exhibition called Kingship and Sacrifice, with an older neighbour: Gallagh Man, dug up in County Galway in 1821 by a family who, for eight years, dug him up again for anyone who paid and put him back afterwards. Bord na Móna stopped cutting peat for fuel in 2021. Whatever else the bogs hold, they are likely to keep.",
+     "text": "In February 2003 a Bord na Móna excavator at Ballivor, County Meath, lifted a block of peat on to the screening machine, and the men working it saw that there was a person in it. He was small, about 1.57 metres, in his early twenties, and he had been dead for something over two thousand years. His hair stood up in a crest, held in place with a dressing of plant oil and pine resin. The resin came from trees that grow in south-western France or northern Spain. Three centuries before Christ, a young man in the Irish midlands was wearing imported hair gel.\nThree months later, in May, men cutting a drain in a bog at the foot of Croghan Hill, County Offaly, about 30 kilometres to the south-west, found another. This one was a giant. From the span of his arms he had stood as much as 1.98 metres. His fingernails were neatly kept, he wore a plaited leather armband with bronze mounts, and his last meal had been wheat and buttermilk after months of eating meat. He had been stabbed in the chest, and holes had been cut through his upper arms and hazel rods threaded through them, to hold him.\nBoth men had been killed with care. The small man, Clonycavan Man, had been struck across the face and the top of the head, probably with an axe. The tall one, Old Croghan Man, had been cut under each nipple, beheaded and halved. Radiocarbon dates put the first between about 392 and 201 BC and the second between 362 and 175 BC.\nThe National Museum of Ireland assembled thirty-five specialists to study them. Its Keeper of Irish Antiquities, Eamonn Kelly, noticed that these and older bog bodies had all been laid down on what were, long afterwards, the boundaries of baronies, the lines that fossilise the old tribal kingdoms. His reading, which the museum presents as a theory, is that they were kings, or men who had tried to be kings, killed in bad years and given to the goddess of the land at the edges of their territory. To suck a king's nipples was a gesture of submission; to cut them was to unmake him. \"In Ireland, the king is the pivotal member of society,\" Kelly told the Smithsonian magazine in 2017, \"so when things go wrong, he pays the price.\"\nThe two men were put on show in 2006 in a quiet, darkened room of the museum in Kildare Street, Dublin, in an exhibition called Kingship and Sacrifice. With them went a neighbour found long before them: Gallagh Man, dug up in County Galway in 1821 by a family who, for eight years, dug him up again for anyone who paid and put him back afterwards. Bord na Móna stopped cutting peat for fuel in 2021. Whatever else the bogs hold, they are likely to keep.",
      "size": 9.25,
      "leading": 1.3,
      "columns": 4,
@@ -226,7 +226,7 @@
      "color": "ink"
     },
     {
-     "id": "c2bw59k0832",
+     "id": "qonxlbfdsbd",
      "type": "box",
      "x": 221.3,
      "y": 306,
@@ -242,7 +242,7 @@
      "frame": "none"
     },
     {
-     "id": "70f9ax5r832",
+     "id": "ahxlrj6qsbd",
      "type": "kicker",
      "x": 225.3,
      "y": 312,
@@ -257,14 +257,14 @@
      "font": "label"
     },
     {
-     "id": "7n48v8l2832",
+     "id": "a2mj7zpdsbd",
      "type": "body",
      "x": 225.3,
      "y": 324,
      "w": 92.7,
      "h": 136,
      "locked": false,
-     "text": "Strange but True · 3\nThe jewels, continued · 2\nA letter from Christmas Eve 1846 · 4\nThe largest deer that ever lived · 5\nKilrush, July 1888 · 6\nThe window in the roof at Newgrange · 7\nThe illustrated map of Ireland · 8–9\nTom Crean and Annie Moore · 10\nTwo islands at the edge · 11\nA chalice from a potato field; hurling · 12\nNine o'clock at Armagh since 1795 · 13\nA song, a loaf and the month ahead · 14\nGames and your name in ogham · 15\nLetters, an obituary, next month · 16",
+     "text": "Strange but True · 3\nThe jewels, continued · 2\nA letter from Christmas Eve 1846 · 4\nThe deer with the widest antlers · 5\nKilrush, July 1888 · 6\nThe window in the roof at Newgrange · 7\nThe illustrated map of Ireland · 8–9\nTom Crean and Annie Moore · 10\nTwo islands at the edge · 11\nA chalice from a potato field; hurling · 12\nNine o'clock at Armagh since 1795 · 13\nA song, a loaf and the month ahead · 14\nGames and your name in ogham · 15\nLetters, an obituary, next month · 16",
      "size": 10,
      "leading": 1.6,
      "columns": 1,
@@ -281,10 +281,10 @@
    ]
   },
   {
-   "id": "fraedxww832",
+   "id": "cehw5cvssbd",
    "blocks": [
     {
-     "id": "sr9ecyjg833",
+     "id": "iibogspssbe",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -300,7 +300,7 @@
      "color": "ink"
     },
     {
-     "id": "rz1765sr833",
+     "id": "12vbuzqzsbe",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -316,7 +316,7 @@
      "font": "label"
     },
     {
-     "id": "k48y85vl833",
+     "id": "x6z2t62xsbe",
      "type": "headline",
      "x": 10,
      "y": 40,
@@ -334,14 +334,14 @@
      "color": "ink"
     },
     {
-     "id": "yz3ghefd833",
+     "id": "m3bkghnvsbe",
      "type": "deck",
      "x": 10,
      "y": 74,
      "w": 206.3,
      "h": 14,
      "locked": false,
-     "text": "A Commission found the keeper careless and said nothing about the thief. The Chief Secretary spent six years telling the Commons he wished he knew where they were.",
+     "text": "A Commission found the keeper careless and said nothing about the thief. The Chief Secretary spent six years telling the Commons he did not know where they were.",
      "size": 13,
      "align": "left",
      "font": "deck",
@@ -350,7 +350,7 @@
      "color": "ink"
     },
     {
-     "id": "ayxwdhc7833",
+     "id": "yinmlrw6sbe",
      "type": "dateline",
      "x": 221.3,
      "y": 74,
@@ -365,7 +365,7 @@
      "align": "right"
     },
     {
-     "id": "pp5cmtpf833",
+     "id": "sjt29hhosbe",
      "type": "byline",
      "x": 10,
      "y": 90,
@@ -379,7 +379,7 @@
      "font": "body"
     },
     {
-     "id": "12dni0hw833",
+     "id": "q9512zt6sbe",
      "type": "image",
      "x": 168.5,
      "y": 99,
@@ -390,7 +390,7 @@
      "fit": "cover",
      "posX": 50,
      "posY": 50,
-     "caption": "The star and badge of the Order of St Patrick, from the notice the Dublin Metropolitan Police printed for jewellers and pawnbrokers in July 1907. The badge has a shamrock of emeralds on a ruby cross inside the motto Quis Separabit, \"who shall separate\", in rose diamonds.",
+     "caption": "The star and badge of the Order of St Patrick, from the notice the Dublin Metropolitan Police printed in July 1907. The badge has a shamrock of emeralds on a ruby cross inside the motto Quis Separabit, \"who shall separate\", in rose diamonds.",
      "credit": "PHOTOGRAPH: DUBLIN METROPOLITAN POLICE, 1907 · PUBLIC DOMAIN",
      "border": 0,
      "treatment": "none",
@@ -401,14 +401,14 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p02-jewels. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "epncaw1u833",
+     "id": "ck29dziisbe",
      "type": "body",
      "x": 10,
      "y": 99,
      "w": 153.5,
      "h": 118,
      "locked": false,
-     "text": "The Most Illustrious Order of St Patrick was founded in 1783 as Ireland's answer to the Garter and the Thistle, a ribbon for peers who could be relied on. Its Grand Master was whoever happened to be Lord Lieutenant, and in 1831 King William IV gave the office a star and a badge to go with the job. Rundell and Bridge, the Crown jewellers, made them from 394 stones taken out of Queen Charlotte's jewels and a star of George III's: Brazilian diamonds \"of the purest water\", a shamrock of emeralds on a ruby cross, the motto Quis Separabit in rose diamonds, a crowned harp. They came to Dublin that March in a mahogany box.\nFor seventy years they were simply \"the regalia\". The Order's statutes of 1905 called them the Crown Jewels for the first time, and after July 1907 the newspapers never called them anything else.\nTheir keeper was Sir Arthur Vicars, Ulster King of Arms since 1893: a bachelor genealogist, meticulous about pedigrees and, it would turn out, about little else. In 1903 he moved the Office of Arms into the Bedford Tower, the clock-tower range on the north side of the Upper Castle Yard, and a strongroom was built there for the regalia. A new safe arrived from the Board of Works. It would not go through the strongroom door. Vicars asked for another safe and was refused, so the safe stood in his library, and the seven latch keys to the office were shared out among the staff while the two keys to the safe stayed with Vicars.\nThe jewels were last worn on 15 March 1907, by the Lord Lieutenant, Lord Aberdeen. They were last seen in the safe on 11 June. On Saturday 6 July the safe was found open and the mahogany box inside it empty. Five knights' collars went with them, and Vicars's own family jewels, kept in the same safe.",
+     "text": "The Most Illustrious Order of St Patrick was founded in 1783 as Ireland's answer to the Garter and the Thistle, a ribbon for peers who could be relied on. Its Grand Master was whoever happened to be Lord Lieutenant, and in 1831 King William IV gave the office a star and a badge to go with the job. Rundell and Bridge, the Crown jewellers, made them from 394 stones taken out of Queen Charlotte's jewels and a star of George III's: Brazilian diamonds \"of the purest water\", a shamrock of emeralds on a ruby cross, the motto Quis Separabit in rose diamonds, a crowned harp. They came to Dublin that March in a mahogany box.\nFor seventy years they were simply \"the regalia\". The Order's statutes of 1905 called them the Crown Jewels for the first time, and after July 1907 the newspapers made the name stick.\nTheir keeper was Sir Arthur Vicars, Ulster King of Arms since 1893: a bachelor genealogist, meticulous about pedigrees and, it would turn out, about little else. In 1903 he moved the Office of Arms into the Bedford Tower, the clock-tower range on the north side of the Upper Castle Yard, and a strongroom was built there for the regalia. A new safe arrived from the Board of Works. It would not go through the strongroom door. Vicars asked for another safe and was refused, so the safe stood in his library, and the seven latch keys to the office were shared out among the staff while the two keys to the safe stayed with Vicars.\nThe jewels were last worn on 15 March 1907, by the Lord Lieutenant, Lord Aberdeen. They were last seen in the safe on 11 June. On Saturday 6 July the safe was found open and the jewels gone, box and all. Five knights' collars went with them, and Vicars's own family jewels, kept in the same safe.",
      "size": 9.5,
      "leading": 1.3,
      "columns": 3,
@@ -423,14 +423,14 @@
      "color": "ink"
     },
     {
-     "id": "d5s47dzb833",
+     "id": "tjqjfh0psbe",
      "type": "body",
      "x": 10,
      "y": 222,
      "w": 206.3,
      "h": 243,
      "locked": false,
-     "text": "The King arrived on Wednesday 10 July. The Dublin Metropolitan Police printed a description of the missing pieces for every jeweller and pawnbroker in the kingdom, with a reward of £1,000, and on 12 July Chief Inspector John Kane of Scotland Yard arrived from London. His report, dated 16 July 1907, has never been published. By August a Member of Parliament was asking whether the jewels had been \"traced, recovered, or redeemed\". \"The reply is in the negative,\" said Augustine Birrell, the Chief Secretary for Ireland. Patrick O'Brien, the Member for Kilkenny, wanted to know whether the police had searched \"the haunts of the aristocratic loyal and patriotic Unionist criminals, the Kildare Street Club, for instance\". Birrell replied that as nobody knew who the thieves were, \"any speculation as to their politics would be out of place\".\nWhat followed was not a trial. At the request of the Knights of St Patrick a Viceregal Commission was appointed, three men under the Recorder of Belfast, with one question to answer: whether Sir Arthur Vicars had \"exercised due vigilance and proper care as the custodian\" of the regalia. It sat from 10 January 1908. Vicars, who wanted a public inquiry under oath, refused to appear, and his counsel walked out. On 25 January the Commission found that he had not exercised due vigilance or proper care. Within the week he was out of office. In July a Unionist member asked the House: \"Is it a fact that Sir Arthur Vicars was dismissed first and tried afterwards?\" \"I dare say that may be so,\" said Birrell.\nThe men around Vicars were a small and vivid company. Francis Shackleton, Dublin Herald, was the younger brother of the Antarctic explorer, shared a house with Vicars in Clonskeagh, and lived well beyond his means. Captain Richard Gorges, a Boer War veteran, was a friend of Shackleton's with a reputation. Pierce Gun Mahony, Cork Herald, was Vicars's half-nephew. Francis Bennett-Goldney, Athlone Pursuivant, was also the Mayor of Canterbury. In October 1907 the office was, in the official word, \"reconstructed\", and Shackleton and Bennett-Goldney \"resigned office\". Kane's confidential report is said to have named a name. The government never prosecuted anyone, and when Laurence Ginnell, the Member for Westmeath, used the floor of the Commons in 1912 to accuse the Castle of shielding the thieves to hide what else had gone on in the Office of Arms after hours, the House was counted out for want of forty members to listen.\nBirrell's own position, repeated for six years, never changed. \"The story that anyone is being shielded from prosecution is simply a lie.\" And in December 1912, asked whether the jewels were within reach of the government, waiting only for a plausible way of returning them: \"I assure the hon. Member I have no knowledge whatever where these jewels are. I only wish I knew; I would place them in their proper position.\"\nThen the company dispersed. Shackleton went bankrupt in 1910 owing nearly £85,000, was arrested in Portuguese West Africa in 1912, and in 1913 was convicted at the Old Bailey of defrauding a Miss Mary Browne of her savings: fifteen months' hard labour. He came out, changed his name to Mellor, and kept an antique shop in Chichester until his death in 1941. Gorges shot a detective constable dead in his Hampstead flat in July 1915 and served ten years for manslaughter; a London Underground train killed him in January 1944. Bennett-Goldney became the Member for Canterbury and died in France in 1918, after which his house was found to be full of other people's property, including a painting belonging to the Duke of Bedford. Mahony drowned in a lake in Waterford in 1914.\nVicars won £5,000 in libel damages in 1913 from a newspaper that had invented a mistress who fled to Paris with the jewels, and retired to Kilmorna House near Listowel, County Kerry. On 14 April 1921 men of the Kerry IRA took him out of the house, shot him in his own garden and burned the house down. His will, written the year before, speaks of the affair \"when I was made a scapegoat to save other departments responsible and when they shielded the real culprit and thief, Francis R. Shackleton\".\nThe jewels went on not turning up. In 1927 a memorandum to the Executive Council of the new Irish Free State recorded that the Castle jewels were believed to be for sale and could be had for £2,000 or £3,000; nothing came of it. In 1928, by the account in the Dictionary of Irish Biography, a brass-bound box came back to the Office of Arms through the post without a letter of explanation. It was empty. In 1983 the Chief Herald, leaving the Bedford Tower for the last time, had the floorboards and wall panels lifted. There was nothing under them.\nOnly one thing in the story is certain. Nobody was ever charged, and a safe that could not be got into a strongroom stood for four years in a library where seven people had a key to the door.",
+     "text": "The King arrived on Wednesday 10 July. The Dublin Metropolitan Police printed a description of the missing pieces, and on 12 July Chief Inspector John Kane of Scotland Yard arrived from London. His report, dated 16 July 1907, has never been published. By August a Member of Parliament was asking whether the jewels had been \"traced, recovered, or redeemed\". \"The reply is in the negative,\" said Augustine Birrell, the Chief Secretary for Ireland. Patrick O'Brien, the Member for Kilkenny, wanted to know whether the police had searched \"the haunts of the aristocratic loyal and patriotic Unionist criminals, the Kildare Street Club, for instance\". Birrell replied that as nobody knew who the thieves were, \"any speculation as to their politics would be out of place\".\nWhat followed was not a trial. At the request of the Knights of St Patrick a Viceregal Commission was appointed under the Recorder of Belfast, to investigate the circumstances of the loss and to inquire whether Sir Arthur Vicars had \"exercised due vigilance and proper care as the custodian\" of the regalia. It sat from 10 January 1908. Vicars, who wanted a public inquiry under oath, refused to appear, and his counsel walked out. On 25 January the Commission found that he had not exercised due vigilance or proper care. Within the week he was out of office. In July a Unionist member asked the House: \"Is it a fact that Sir Arthur Vicars was dismissed first and tried afterwards?\" \"I dare say that may be so,\" said Birrell.\nThe men around Vicars were a small and vivid company. Francis Shackleton, Dublin Herald, was the younger brother of the Antarctic explorer, shared a house with Vicars in Clonskeagh, and lived well beyond his means. Captain Richard Gorges, a Boer War veteran, was a friend of Shackleton's with a reputation. Pierce Gun Mahony, Cork Herald, was Vicars's half-nephew. Francis Bennett-Goldney, Athlone Pursuivant, was also the Mayor of Canterbury. In October 1907 the office was, in the official word, \"reconstructed\", and Shackleton and Bennett-Goldney \"resigned office\". Kane's confidential report is said to have named a name. The government never prosecuted anyone. When Laurence Ginnell, the Member for Westmeath, used the floor of the Commons in 1912 to accuse the Castle of shielding the thieves to hide what else had gone on there, the House was counted out for want of forty members to listen.\nBirrell's own position, repeated for six years, never changed. \"The story … that anyone is being shielded from prosecution is simply a lie.\" And in December 1912, asked whether the jewels were within reach of the government, waiting only for a plausible way of returning them: \"I assure the hon. Member I have no knowledge whatever where these jewels are. I only wish I knew; I would place them in their proper position.\"\nThen the company dispersed. Shackleton went bankrupt in 1910 owing nearly £85,000, was arrested in Portuguese West Africa in 1912, and in 1913 was convicted at the Old Bailey of defrauding a Miss Mary Browne of her savings: fifteen months' hard labour. He came out, changed his name to Mellor, and kept an antique shop in Chichester until his death in 1941. Gorges shot a detective constable dead in his Hampstead flat in July 1915 and served ten years for manslaughter; a London Underground train killed him in January 1944. Bennett-Goldney became the Member for Canterbury and died in France in 1918, after which his house was found to be full of other people's property, including a painting belonging to the Duke of Bedford. Mahony died in an accident in County Waterford in 1914.\nVicars, who had retired in 1912 to Kilmorna House near Listowel, County Kerry, won £5,000 in libel damages in 1913 from a newspaper that had invented a mistress who fled to Paris with the jewels. On 14 April 1921 men of the Kerry IRA took him out of the house, shot him in his own garden and burned the house down. His will, written the year before, speaks of the affair \"when I was made a scapegoat to save other departments responsible and when they shielded the real culprit and thief, Francis R. Shackleton\".\nThe jewels went on not turning up. In 1927 a memorandum to the Executive Council of the new Irish Free State recorded that the Castle jewels were believed to be for sale and could be had for £2,000 or £3,000; nothing came of it. In 1928, by the account in the Dictionary of Irish Biography, the brass-bound box the jewels had been kept in came back to the Office of Arms without any letter of explanation. It was empty. In 1983 the Chief Herald, leaving the Bedford Tower for the last time, had the floorboards and wall panels lifted. There was nothing under them.\nOnly one thing in the story is certain. Nobody was ever charged, and a safe that could not be got into a strongroom stood for four years in a library where seven people had a key to the door.",
      "size": 9.5,
      "leading": 1.3,
      "columns": 4,
@@ -445,7 +445,7 @@
      "color": "ink"
     },
     {
-     "id": "gt7cy8vb833",
+     "id": "g6ptttgbsbe",
      "type": "pullquote",
      "x": 221.3,
      "y": 222,
@@ -461,22 +461,22 @@
      "align": "center"
     },
     {
-     "id": "gd57jyrq833",
+     "id": "srper8w7sbe",
      "type": "stat",
      "x": 221.3,
      "y": 285,
      "w": 100.7,
      "h": 40,
      "locked": false,
-     "number": "£1,000",
-     "unit": "reward",
-     "label": "offered by the Dublin Metropolitan Police in July 1907. It has never been claimed, and the jewels have never been seen again.",
+     "number": "£30,000",
+     "unit": "",
+     "label": "was what the Dublin police notice of July 1907 put on the star and the badge alone. Neither has been seen since.",
      "size": 44,
      "color": "accent",
      "align": "left"
     },
     {
-     "id": "jbmosxhq833",
+     "id": "ohfj92m0sbe",
      "type": "image",
      "x": 221.3,
      "y": 332,
@@ -487,7 +487,7 @@
      "fit": "cover",
      "posX": 50,
      "posY": 50,
-     "caption": "Sir Arthur Vicars, Ulster King of Arms from 1893 to 1908, in the tabard of his office. He was dismissed for want of \"due vigilance and proper care\", won a libel action, and was shot by the IRA at his house in Kerry in 1921.",
+     "caption": "Sir Arthur Vicars, Ulster King of Arms from 1893 to 1908. He was dismissed for want of \"due vigilance and proper care\", won a libel action, and was shot by the IRA at his house in Kerry in 1921.",
      "credit": "PHOTOGRAPH: UNKNOWN, BEFORE 1908 · PUBLIC DOMAIN",
      "border": 0,
      "treatment": "none",
@@ -500,10 +500,10 @@
    ]
   },
   {
-   "id": "b65mfpgc832",
+   "id": "t8dswls9sbd",
    "blocks": [
     {
-     "id": "9l5yftn7833",
+     "id": "23d5xhyrsbe",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -519,7 +519,7 @@
      "color": "ink"
     },
     {
-     "id": "dtz79whr833",
+     "id": "kgdjq6glsbe",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -535,7 +535,7 @@
      "font": "label"
     },
     {
-     "id": "mkar1elu833",
+     "id": "bhawb3e1sbe",
      "type": "dateline",
      "x": 10,
      "y": 41,
@@ -550,7 +550,7 @@
      "align": "left"
     },
     {
-     "id": "5tv2b4ct833",
+     "id": "wua3bxsesbe",
      "type": "headline",
      "x": 10,
      "y": 50,
@@ -568,7 +568,7 @@
      "color": "ink"
     },
     {
-     "id": "vqo1r229833",
+     "id": "qf6lpkn2sbe",
      "type": "body",
      "x": 10,
      "y": 70,
@@ -590,7 +590,7 @@
      "color": "ink"
     },
     {
-     "id": "twmxhggi833",
+     "id": "hthrdn4nsbe",
      "type": "dateline",
      "x": 168.5,
      "y": 41,
@@ -605,7 +605,7 @@
      "align": "left"
     },
     {
-     "id": "cyl5rqu0833",
+     "id": "2p9j4lubsbe",
      "type": "headline",
      "x": 168.5,
      "y": 50,
@@ -623,14 +623,14 @@
      "color": "ink"
     },
     {
-     "id": "p7s2vvlb833",
+     "id": "1cjqmhy2sbe",
      "type": "body",
      "x": 168.5,
      "y": 70,
      "w": 153.5,
      "h": 71,
      "locked": false,
-     "text": "On 10 November 1951 Sir Hugh Beaver, managing director of Guinness, was shooting on the North Slob, by the estuary of the Slaney in County Wexford, and missed a golden plover. That evening at Castlebridge House an argument began about whether the plover or the red grouse was the fastest game bird in Europe, and no book in the house could settle it.\nBeaver reasoned that the same argument was going on in pubs all over Ireland and Britain, and that a book which settled such things would sell. A Guinness employee, the runner Christopher Chataway, knew two sporting journalists, the twins Norris and Ross McWhirter, who ran a fact-finding agency in London. They were commissioned on 14 September 1954. The first Guinness Book of Records, 198 pages, was bound on 27 August 1955, a thousand copies were given away to pubs, and it was the Christmas bestseller.\nThe book that grew out of a missed shot has never actually crowned the golden plover. Neither it nor the grouse is Europe's fastest game bird.",
+     "text": "On 10 November 1951 Sir Hugh Beaver, managing director of Guinness, was shooting on the North Slob, by the estuary of the Slaney in County Wexford, and missed a golden plover. That evening at Castlebridge House an argument began about whether the plover or the red grouse was the fastest game bird in Europe, and no book in the house could settle it.\nBeaver reasoned that the same argument was going on in pubs all over Ireland and Britain, and that a book which settled such things would sell. A Guinness employee, the runner Christopher Chataway, knew two sporting journalists, the twins Norris and Ross McWhirter, who ran a fact-finding agency in London. They were commissioned on 14 September 1954. The first Guinness Book of Records, 198 pages, was bound on 27 August 1955, a thousand copies were given away to pubs, and it was the Christmas bestseller.\nWhich of the two birds is the faster is still argued about.",
      "size": 9.5,
      "leading": 1.3,
      "columns": 2,
@@ -645,7 +645,7 @@
      "color": "ink"
     },
     {
-     "id": "3ocea0jf833",
+     "id": "72v3ut5osbe",
      "type": "dateline",
      "x": 10,
      "y": 147,
@@ -660,14 +660,14 @@
      "align": "left"
     },
     {
-     "id": "owuzo8fm833",
+     "id": "hadxchl8sbe",
      "type": "headline",
      "x": 10,
      "y": 156,
      "w": 153.5,
      "h": 18,
      "locked": false,
-     "text": "The last wolf in Ireland was run down by the Tullow Hunt",
+     "text": "Ireland’s last recorded wolf fell to the Tullow Hunt, or so Carlow says",
      "size": 20,
      "align": "left",
      "font": "headline",
@@ -678,14 +678,14 @@
      "color": "ink"
     },
     {
-     "id": "q1da4uex833",
+     "id": "q1piglltsbe",
      "type": "body",
      "x": 10,
      "y": 176,
      "w": 153.5,
      "h": 71,
      "locked": false,
-     "text": "Wolves were common enough in seventeenth-century Ireland for the Cromwellian administration to put a price on them in 1652: six pounds for a she-wolf, five for a dog wolf. Between 1649 and 1656 the bounties paid came to £3,847, and at the start of that period there were perhaps 400 to 1,000 wolves in the country.\nThe last reliable record is from 1786. A wolf had been killing sheep on the slopes of Mount Leinster, County Carlow, and John Watson of Ballydarton, master of the Tullow Hunt, ran it down with his hounds. The historian Kieran Hickey, who has spent a career on Irish wolves, treats that as the end of the species on the island, while noting that a kill recorded is not the same as the last animal alive. Older claims survive for Joyce Country, Wicklow and Kerry.\nIreland's wolves had lived on the island for at least 30,000 years, through the last ice age and the arrival of people. They were gone within a century and a half of the bounty.",
+     "text": "Wolves were common enough in seventeenth-century Ireland for the Cromwellian administration to put a price on them in 1652: six pounds for a she-wolf. Between 1649 and 1656 the bounties paid came to £3,847, and at the start of that period there were perhaps 400 to 1,000 wolves in the country.\nThe last reliable record is from 1786. A wolf had been killing sheep on the slopes of Mount Leinster, County Carlow, and, by county tradition, John Watson of Ballydarton, master of the Tullow Hunt, ran it down with his hounds. The historians Kieran Hickey and James Fairley call it the last reliable record, though a kill recorded is not the same as the last animal alive. Rival claims survive for Joyce Country, Wicklow and Kerry.\nThey were gone within a century and a half of the bounty.",
      "size": 9.5,
      "leading": 1.3,
      "columns": 2,
@@ -700,7 +700,7 @@
      "color": "ink"
     },
     {
-     "id": "kaz64173833",
+     "id": "asnm0fqnsbe",
      "type": "dateline",
      "x": 168.5,
      "y": 147,
@@ -715,14 +715,14 @@
      "align": "left"
     },
     {
-     "id": "6p9ko511833",
+     "id": "hmnxtlevsbe",
      "type": "headline",
      "x": 168.5,
      "y": 156,
      "w": 153.5,
      "h": 18,
      "locked": false,
-     "text": "A ferryman built a bridge and charged the ferry fare for 103 years",
+     "text": "A ferryman built a bridge, and it charged a toll for 103 years",
      "size": 20,
      "align": "left",
      "font": "headline",
@@ -733,14 +733,14 @@
      "color": "ink"
     },
     {
-     "id": "rj8vo5v8833",
+     "id": "n4jtjobvsbe",
      "type": "body",
      "x": 168.5,
      "y": 176,
      "w": 153.5,
      "h": 71,
      "locked": false,
-     "text": "Until 1816 the way across the Liffey in the middle of Dublin, for anyone without a carriage, was one of William Walsh's seven ferries, and they were in a poor state. The city told Walsh to repair them or build a bridge. He chose the bridge, cast in iron at Coalbrookdale in Shropshire and opened in May 1816 as the Wellington Bridge, and in return he was granted the right to charge a toll for a hundred years.\nThe toll was a halfpenny, the price of the ferry it replaced, collected at turnstiles at either end. It later rose to a penny-halfpenny, and it was abolished in 1919, three years short of the century. By then nobody called the bridge anything but the Ha'penny Bridge, and the city has long since given up trying to make the official name, the Liffey Bridge, stick.\nAbout 27,000 people a day were crossing it when it closed for repair in 2001. It reopened that December, repainted in its original off-white, and still carries no traffic but feet.",
+     "text": "Until 1816 the way across the Liffey at that point was one of William Walsh's seven ferries, and they were in a poor state. The city told Walsh to repair them or build a bridge. He chose the bridge, cast in iron at Coalbrookdale in Shropshire and opened in May 1816 as the Wellington Bridge, and in return he was granted the right to charge a toll for a hundred years.\nThe toll was a halfpenny, the price of the ferry it replaced, collected at turnstiles at either end. It later rose to a penny-halfpenny, and it was abolished in 1919, three years after the hundred years were up. By then nobody called the bridge anything but the Ha'penny Bridge, and the city has long since given up trying to make the official name, the Liffey Bridge, stick.\nAbout 27,000 people a day were crossing it when it closed for repair in 2001. It reopened that December and still carries no traffic but feet.",
      "size": 9.5,
      "leading": 1.3,
      "columns": 2,
@@ -755,7 +755,7 @@
      "color": "ink"
     },
     {
-     "id": "jy8mienq833",
+     "id": "qmqzlveosbe",
      "type": "dateline",
      "x": 10,
      "y": 253,
@@ -770,7 +770,7 @@
      "align": "left"
     },
     {
-     "id": "z5adokbl833",
+     "id": "n3rbrg2asbe",
      "type": "headline",
      "x": 10,
      "y": 262,
@@ -788,14 +788,14 @@
      "color": "ink"
     },
     {
-     "id": "8k37r3b0833",
+     "id": "rvgpbwpjsbe",
      "type": "body",
      "x": 10,
      "y": 282,
      "w": 153.5,
      "h": 71,
      "locked": false,
-     "text": "John Philip Holland was born on 24 February 1841 in a coastguard cottage at Liscannor, County Clare, and taught school for the Christian Brothers before his eyesight and his politics took him to America in 1873. In Paterson, New Jersey, he taught again, and drew submarines.\nThe Fenian Brotherhood paid for the second one. Built at the DeLamater Iron Works in New York and launched in 1881, it was 9.4 metres long and was meant, in time, to sink British warships; the New York Sun christened it the Fenian Ram. In November 1883 a party of Fenians who had fallen out with Holland stole it from its mooring and towed it to New Haven, where none of them could work it. It never fired a shot in anger and is now in the Paterson Museum.\nHolland kept going. His sixth boat was bought by the United States Navy on 11 April 1900 and commissioned that October as USS Holland, the navy's first submarine, and the Royal Navy's first, HMS Holland 1, was built to his design. He was not the inventor of the submarine, but his was the first that worked.",
+     "text": "John Philip Holland was born on 24 February 1841 in a coastguard cottage at Liscannor, County Clare, and taught school for the Christian Brothers before he emigrated to America in 1873. In Paterson, New Jersey, he taught again, and drew submarines.\nThe Fenians' Skirmishing Fund paid for the second one. Built at the DeLamater Iron Works in New York and launched in 1881, it was 9.4 metres long and was meant, in time, to sink British warships; the New York Sun christened it the Fenian Ram. In November 1883 a party of Fenians who had fallen out with Holland stole it from its mooring and towed it to New Haven, where none of them could work it. It never fired a shot in anger and is now in the Paterson Museum.\nHolland kept going. His sixth boat was bought by the United States Navy on 11 April 1900 and commissioned that October as USS Holland, the navy's first submarine, and the Royal Navy's first, HMS Holland 1, was built to his design. He was not the inventor of the submarine, but his was the first practical design, and the one the navies bought.",
      "size": 9.5,
      "leading": 1.3,
      "columns": 2,
@@ -810,7 +810,7 @@
      "color": "ink"
     },
     {
-     "id": "y1pi24hy833",
+     "id": "wy2cj8k8sbe",
      "type": "dateline",
      "x": 168.5,
      "y": 253,
@@ -825,7 +825,7 @@
      "align": "left"
     },
     {
-     "id": "ns4i8dhv833",
+     "id": "pjzr5od1sbe",
      "type": "headline",
      "x": 168.5,
      "y": 262,
@@ -843,14 +843,14 @@
      "color": "ink"
     },
     {
-     "id": "qvslzql4833",
+     "id": "6zdr0i69sbe",
      "type": "body",
      "x": 168.5,
      "y": 282,
      "w": 153.5,
      "h": 71,
      "locked": false,
-     "text": "Dublin Zoo opened in the Phoenix Park on 1 September 1831, bought its first lions in 1855 and from 1857 bred them with such success that the zoo became known for it; during the Easter Rising of 1916, with the city closed, the keepers killed other animals to keep the lions fed.\nOne of the cubs born there, on 20 March 1919, was called Slats. Sold on, he became the first lion to appear in the roaring-lion trademark of the Goldwyn Pictures company and then of Metro-Goldwyn-Mayer, and he held the job from 1924 to 1928. Films were silent, so Slats never roared on screen; he looked around.\nThe roar that everyone knows came later and came from elsewhere. Jackie, who followed Slats and made the first sound recording, was born in the Sudan, and Leo, the lion in the logo since 1957, was born in the zoo at Arnhem in the Netherlands. The first MGM lion was a Dubliner. The famous roar is Dutch.",
+     "text": "Dublin Zoo opened in the Phoenix Park on 1 September 1831, bought its first lions in 1855 and from 1857 bred them with such success that the zoo became known for it. During the Easter Rising of 1916, with the city closed, the keepers killed other animals to keep the lions fed.\nOne of the cubs born there, on 20 March 1919, was called Slats. Sold on, he became the first lion in the trademark of Metro-Goldwyn-Mayer, and he held the job from 1924 to 1928. Films were silent, so Slats never roared on screen; he looked around.\nThe roar that everyone knows came later and came from elsewhere. Jackie, who followed Slats in 1928, was born in the Sudan, and Leo, the lion in the logo from 1957, was born in the zoo at Arnhem in the Netherlands. The first MGM lion was a Dubliner. The famous roar is Dutch.",
      "size": 9.5,
      "leading": 1.3,
      "columns": 2,
@@ -865,7 +865,7 @@
      "color": "ink"
     },
     {
-     "id": "1k0lj19n833",
+     "id": "mix0tt4ksbe",
      "type": "dateline",
      "x": 10,
      "y": 359,
@@ -880,7 +880,7 @@
      "align": "left"
     },
     {
-     "id": "hvizk040833",
+     "id": "m5vrv2bqsbe",
      "type": "headline",
      "x": 10,
      "y": 368,
@@ -898,14 +898,14 @@
      "color": "ink"
     },
     {
-     "id": "80n2xuxa833",
+     "id": "syzcmee0sbe",
      "type": "body",
      "x": 10,
      "y": 388,
      "w": 153.5,
      "h": 71,
      "locked": false,
-     "text": "In April 1842 William Parsons, third Earl of Rosse, melted two parts of copper to one of tin over turf fires in the moat of his castle at Birr, King's County, and poured the metal into a mould six feet across. The mirror weighed about three tons and took six weeks to cool; an earlier one had cracked because an oven wall was a single brick thick. He cast five before he was satisfied.\nBy 1845 the mirror sat at the bottom of a tube sixty feet long, slung between two stone walls, through which a tall man could walk upright. It was the largest telescope in the world and would remain so until 1917. That April Rosse pointed it at a smudge in Canes Venatici and drew what he saw: a whirlpool. It was the first spiral galaxy anyone had seen, and other astronomers, unable to see it in their smaller instruments, took some persuading.\nThe Famine stopped the work for two years, and the Irish sky allowed about sixty useful nights a year. The telescope was dismantled after 1908, rebuilt from the ruins in 1997, and shares its park today with a radio telescope.",
+     "text": "In April 1842 William Parsons, third Earl of Rosse, melted two parts of copper to one of tin over turf fires in the moat of his castle at Birr, King's County, and poured the metal into a mould six feet across. The mirror weighed about three tons and took six weeks to cool; one had cracked because an oven wall was a single brick thick. He cast five six-foot mirrors in all and kept two, because the metal tarnished and one was always being repolished.\nBy 1845 the mirror sat at the bottom of a tube sixty feet long, slung between two stone walls, through which a tall man could walk upright. It was the largest telescope in the world and would remain so until 1917. That April Rosse pointed it at a smudge in Canes Venatici and drew what he saw: a whirlpool. It was the first spiral galaxy anyone had seen, and other astronomers, unable to see it in their smaller instruments, took some persuading.\nThe Famine stopped the work for two years, and the Irish sky allowed about sixty useful nights a year. The telescope was dismantled after 1908, rebuilt from the ruins in 1997, and has shared its park since 2017 with a radio telescope.",
      "size": 9.5,
      "leading": 1.3,
      "columns": 2,
@@ -920,7 +920,7 @@
      "color": "ink"
     },
     {
-     "id": "c04n5yt9833",
+     "id": "29my4s8asbe",
      "type": "dateline",
      "x": 168.5,
      "y": 359,
@@ -935,7 +935,7 @@
      "align": "left"
     },
     {
-     "id": "8hpcmgll833",
+     "id": "1xuqkegisbe",
      "type": "headline",
      "x": 168.5,
      "y": 368,
@@ -953,14 +953,14 @@
      "color": "ink"
     },
     {
-     "id": "q897i63o833",
+     "id": "zl8uhrrksbe",
      "type": "body",
      "x": 168.5,
      "y": 388,
      "w": 153.5,
      "h": 71,
      "locked": false,
-     "text": "The Great Blasket, five kilometres long and three off the coast of Kerry, was left by its last twenty-one inhabitants in November 1953. Five of its houses have since been patched up as a hostel and café, open from April to September, and each year the owners, who live on the mainland, advertise for a couple to run them.\nThe terms are plain. No electricity, no hot water, no shop, weather that can cut the island off for days, and bed and board in exchange for looking after guests and the hens. When the job was first advertised in January 2020 more than 23,000 people applied within days, from all over the world, and the owners spent weeks reading letters. By 2024 they were capping applications at 300 and doing their best, one of them told the Irish Examiner, to put people off.\nThose chosen have reported the same things: seals on the white strand below the village, the ruined houses of the people who wrote the island's three famous books, and nights so dark and quiet that the first week is hard and the last week harder, because it ends.",
+     "text": "The Great Blasket, five kilometres long and three miles by boat from Dunquin, was officially abandoned on 17 November 1953, when twenty-one people still lived there; the last family left the next year. Five of its houses have since been patched up as a hostel and café, open from April to September, and since 2020 the owners, who live on the mainland, have advertised each year for a couple to run them.\nThe terms are plain. No electricity, no hot water, and the work is looking after the guests. When the job was first advertised in January 2020 more than 23,000 people applied within days, from all over the world. By 2024 the owners were capping applications at 300 and doing their best, one of them told the Irish Examiner, to put people off.\nThose chosen get the seals on the white strand below the village, the houses of the people who wrote the island's three famous books, one of them now restored, and nights darker and quieter than most people have ever known.",
      "size": 9.5,
      "leading": 1.3,
      "columns": 2,
@@ -975,7 +975,7 @@
      "color": "ink"
     },
     {
-     "id": "kxey45af833",
+     "id": "myojc3lmsbe",
      "type": "rule",
      "x": 166,
      "y": 41,
@@ -990,10 +990,10 @@
    ]
   },
   {
-   "id": "lx7mzkm6832",
+   "id": "hzmkuab2sbd",
    "blocks": [
     {
-     "id": "ncjknn5d833",
+     "id": "tbc14b9rsbe",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1009,7 +1009,7 @@
      "color": "ink"
     },
     {
-     "id": "6lwd0yld833",
+     "id": "eytgt5vzsbe",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -1017,7 +1017,7 @@
      "h": 15,
      "locked": false,
      "text": "THE LETTER",
-     "sub": "A real document, printed in full, and the story around it",
+     "sub": "A real document, and the story around it",
      "size": 20,
      "style": "tab",
      "align": "center",
@@ -1025,7 +1025,7 @@
      "font": "label"
     },
     {
-     "id": "l3bs7kca833",
+     "id": "52muifoqsbe",
      "type": "headline",
      "x": 10,
      "y": 40,
@@ -1043,7 +1043,7 @@
      "color": "ink"
     },
     {
-     "id": "yz006p8b833",
+     "id": "qkktpnnwsbe",
      "type": "deck",
      "x": 10,
      "y": 74,
@@ -1059,14 +1059,14 @@
      "color": "ink"
     },
     {
-     "id": "wtifdt6l833",
+     "id": "ulzp8y50sbe",
      "type": "dateline",
      "x": 221.3,
      "y": 74,
      "w": 100.7,
      "h": 8,
      "locked": false,
-     "place": "ENNIS · SKIBBEREEN · SKULLYVILLE",
+     "place": "CLARE · SKIBBEREEN · SKULLYVILLE",
      "date": "1846–1847",
      "size": 9.5,
      "style": "bar",
@@ -1074,7 +1074,7 @@
      "align": "right"
     },
     {
-     "id": "sawypuv4833",
+     "id": "egqsfuy6sbe",
      "type": "byline",
      "x": 10,
      "y": 90,
@@ -1088,7 +1088,7 @@
      "font": "body"
     },
     {
-     "id": "ahtnum5c833",
+     "id": "cuhpi6nzsbe",
      "type": "image",
      "x": 168.5,
      "y": 99,
@@ -1099,7 +1099,7 @@
      "fit": "cover",
      "posX": 50,
      "posY": 50,
-     "caption": "A funeral at Skibbereen, County Cork, as the Illustrated London News showed it to its readers in January 1847. The paper sent the Cork artist James Mahony to the town the following month, and his sketches of Cahera and Clonakilty made the Famine visible in England for the first time.",
+     "caption": "A funeral at Skibbereen, County Cork, as the Illustrated London News showed it to its readers in January 1847. The paper sent the Cork artist James Mahony to the town the following month, and his sketches of Cahera and Clonakilty appeared that February.",
      "credit": "ENGRAVING: ILLUSTRATED LONDON NEWS, 1847 · PUBLIC DOMAIN",
      "border": 0,
      "treatment": "none",
@@ -1110,14 +1110,14 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p04-skibbereen. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "yfbdca6s833",
+     "id": "eunvdajjsbe",
      "type": "body",
      "x": 10,
      "y": 99,
      "w": 153.5,
      "h": 118,
      "locked": false,
-     "text": "Captain Wynne was not a sentimental man, and his letter says so. He was an inspecting officer of the Board of Works in County Clare in the second winter of the Famine, when the government's answer to hunger was wages, paid for breaking stones and building roads that went nowhere in particular. The men who turned up to the works were paid by the task, in arrears, and in December 1846 the money was late, the weather had turned to snow, and the potatoes on which three million people had lived were a black slime in the ground.\nThe works at Clare Abbey, just south of Ennis, had been stopped altogether. On 5 December the overseer there, a man named Hennessy, had been shot, and the Board suspended the scheme as a punishment on the parish. Wynne rode out on Christmas Eve to see what the suspension had done. He wrote that night to his chairman in Dublin, and the letter is printed in full on this page, because 118 words of a tired engineer's prose say more than any history. What he saw in the turnip fields he could describe only as a flock of crows. What he asked for, in the last line, was permission to start paying people again.\nThe blight had come the year before. In August 1846 the temperance priest Father Theobald Mathew wrote to the Treasury that on 27 July he had travelled from Cork to Dublin and seen the crop \"bloomed in all the luxuriance of an abundant harvest\", and that coming back a week later he \"beheld with sorrow one wide waste of putrefying vegetation\", the people sitting on the fences of their gardens \"wringing their hands and wailing bitterly\".",
+     "text": "Captain Wynne was not a sentimental man, and his letter says so. He was an inspecting officer of the Board of Works in County Clare in the second winter of the Famine, when the government's answer to hunger was wages, paid for breaking stones and building roads that went nowhere in particular. The men who turned up to the works were paid by the task, and in December 1846 the weather had turned to snow, and the potatoes on which most of the poor had lived were a black slime in the ground.\nThe works at Clare Abbey, just south of Ennis, had been stopped altogether. On 5 December the overseer there, a man named Hennessy, had been shot, and the Board suspended the scheme as a punishment on the parish. Wynne went out on Christmas Eve to see what the suspension had done. He wrote that night to his chairman in Dublin, and the letter is printed on this page, because 127 words of a tired officer's prose say more than any history. What he saw in the turnip fields he could describe only as a flock of crows. What he asked for, in the last line, was permission to start paying people again.\nThe blight had come the year before. In August 1846 the temperance priest Father Theobald Mathew wrote to the Treasury that on 27 July he had travelled from Cork to Dublin and seen the crop \"bloomed in all the luxuriance of an abundant harvest\". Coming back a week later, he \"beheld with sorrow one wide waste of putrefying vegetation\", the people sitting on the fences of their gardens \"wringing their hands and wailing bitterly\".",
      "size": 9.5,
      "leading": 1.3,
      "columns": 3,
@@ -1132,14 +1132,14 @@
      "color": "ink"
     },
     {
-     "id": "195pjg82833",
+     "id": "gf3t84a2sbe",
      "type": "body",
      "x": 10,
      "y": 222,
      "w": 206.3,
      "h": 243,
      "locked": false,
-     "text": "Wynne's was not the only letter written that Christmas Eve. In Skibbereen, County Cork, the dispensary doctor Daniel Donovan recorded in his diary that the workhouse board had met that day and, since there was little food to give, ordered that everyone who came be admitted, at least for shelter. He wrote of mothers trying to keep their children alive with the heat of their own bodies, and of women \"stretching out their fleshless arms, imploring for food and shelter\". When he came back in the morning, eleven of the people he had seen were dead.\nTwo months later an American visitor, the pacifist blacksmith Elihu Burritt, spent three days in the same district and published his journal in London. At Castlehaven on 22 February 1847 he went into a cabin and found a child of about three lying on a shelf, its face on the edge of the board, looking steadily out of the door for its mother. \"Never have I seen such bright, blue, clear eyes,\" he wrote, \"looking so steadfastly at nothing.\" Outside he met a young woman following a cart that carried her father's body, begging, \"for the honour of God\", for a coffin, because she could not bear to put him in the ground like a beast. The same month the Cork artist James Mahony sent the Illustrated London News his sketch of a boy and a girl at Cahera \"turning up the ground to seek for a potato to appease their hunger\", and noted that less than fifty perches from the road six bodies had lain twelve days unburied.\nThe census of June 1841 had counted 8,175,124 people in Ireland. The census of March 1851 counted 6,552,385. Something over a million had died, most of them of the fevers that follow hunger, and at least two million more left the country in the ten years from 1845. Those are the figures. The letters are what the figures looked like from a horse.\nOn 23 March 1847, three months after Wynne wrote, a meeting was held at the Choctaw Agency at Skullyville, in what was then Indian Territory and is now Oklahoma. The United States agent, Major William Armstrong, read out a circular from the Irish relief committee at Memphis, and the people in the room, Choctaw families, missionaries and traders, put money on the table for the starving poor of Ireland.\nSixteen years earlier these people had been walked west. Under the Treaty of Dancing Rabbit Creek of 1830 the Choctaw had given up their lands in Mississippi, and in three winters from 1831 some fifteen thousand of them were moved to the new territory on foot and by wagon and river boat, in cold that killed by the thousand; estimates of the dead run from 2,500 to 6,000. A chief, probably Nitakechi, told a newspaper at Little Rock that it had been \"a trail of tears and death\", and the phrase outlived him. \"We were hedged in by two evils,\" wrote George W. Harkins in his farewell letter to the American people in February 1832, \"and we chose that which we thought the least.\"\nWhat the Choctaw gave is recorded twice. The frontier paper at Van Buren, the Arkansas Intelligencer, reported $710 subscribed, and marvelled at the \"poor Indian\" sending his mite to the poor Irish. The General Irish Relief Committee of New York, which received the money through Memphis, entered $170 in its printed accounts of 1848 as \"contributed by the children of the forest, our red brethren of the Choctaw nation\". Either sum was a few thousand of today's dollars, from people who had almost nothing, for people they would never see.\nIreland took a long time to notice and has not stopped since. In 1990 Choctaw guests led the Famine Walk at Doolough in Mayo; in 1995 President Mary Robinson visited the Choctaw Nation and was made an honorary chief. In Bailick Park at Midleton, County Cork, nine stainless-steel eagle feathers, each about the height of three men, stand in a ring, a sculpture by Alex Pentek called Kindred Spirits, dedicated on 18 June 2017 by the Choctaw chief Gary Batton. Since 2018 a scholarship has sent a Choctaw student each year to University College Cork. And in the spring of 2020, when a fund was opened for Navajo and Hopi families in the pandemic, Irish donors gave at least $3 million of the $18 million it raised, many of them writing the word Choctaw on their donations, and one of them: \"A famine doesn't end in a day. Ireland will be here for you as long as you need the support.\"\nCaptain Wynne got his answer. The works at Clare Abbey were reopened, and in July 1847 a select committee of the House of Commons sat to consider his letters, because somebody had leaked them. His forename is uncertain and nobody has found his grave. The crows are in every history of the Famine, and the readers of this page now know where they came from.",
+     "text": "Wynne was not the only witness that Christmas Eve. In Skibbereen, County Cork, the dispensary doctor Daniel Donovan recorded in his diary that the workhouse board had met that day and, since there was little food to give, ordered that everyone who came be admitted, at least for shelter. He wrote of mothers trying to keep their children alive with the heat of their own bodies, and of women \"stretching out their fleshless arms, imploring for food and shelter\". When he came back in the morning, eleven of the people he had seen were dead.\nTwo months later an American visitor, the pacifist blacksmith Elihu Burritt, spent three days in the same district and published his journal in London. At Castlehaven on 22 February 1847 he went into a cabin and found a child of about three lying on a shelf, its face on the edge of the board, looking steadily out of the door, as if for its mother. \"Never have I seen such bright, blue, clear eyes,\" he wrote, \"looking so steadfastly at nothing.\" Outside he met a young woman following a cart that carried her father's body, begging, \"for the honour of God\", for a coffin, because she could not bear to put him in the ground like a beast.\nThe same month the Cork artist James Mahony sent the Illustrated London News his sketch of a boy and a girl at Cahera \"turning up the ground to seek for a potato to appease their hunger\". He noted that less than fifty perches from the road six bodies had lain twelve days unburied.\nThe census of June 1841 had counted 8,175,124 people in Ireland. The census of March 1851 counted 6,552,385. Something over a million had died, most of them of the fevers that follow hunger, and at least two million more left the country in the ten years from 1845. Those are the figures. The letters are what the figures looked like from the road.\nOn 23 March 1847, three months after Wynne wrote, a meeting was held at the Choctaw Agency at Skullyville, in what was then Indian Territory and is now Oklahoma. The United States agent, Major William Armstrong, read out a circular from the Irish relief committee at Memphis, and the people in the room, Choctaw families, missionaries and traders, put money on the table for the starving poor of Ireland.\nSixteen years earlier these people had been walked west. Under the Treaty of Dancing Rabbit Creek of 1830 the Choctaw had given up their lands in Mississippi. In three winters from 1831 some fifteen thousand of them were moved to the new territory on foot and by wagon and river boat, in cold that killed by the thousand. Estimates of the dead run from 2,500 to 6,000. A chief, probably Nitakechi, told a newspaper at Little Rock that it had been \"a trail of tears and death\", and the phrase outlived him. \"We were hedged in by two evils,\" wrote George W. Harkins in his farewell letter to the American people in February 1832, \"and we chose that which we thought the least.\"\nWhat the Choctaw gave is recorded twice. The frontier paper at Van Buren, the Arkansas Intelligencer, reported $710 subscribed, and marvelled at the \"poor Indian\" sending his mite to the poor Irish. The General Irish Relief Committee of New York, which received the money through Memphis, entered $170 in its printed accounts of 1848 as \"contributed by the children of the forest, our red brethren of the Choctaw nation\". Either sum was a great deal of money, from people who had almost nothing, for people they would never see.\nIreland took a long time to notice and has not stopped since. In 1990 Choctaw guests led the Famine Walk at Doolough in Mayo; in 1995 President Mary Robinson visited the Choctaw Nation and was made an honorary chief. In Bailick Park at Midleton, County Cork, nine stainless-steel eagle feathers, each more than six metres high, stand in a ring, a sculpture by Alex Pentek called Kindred Spirits, dedicated on 18 June 2017 by the Choctaw chief Gary Batton. Since 2018 a scholarship has sent a Choctaw student each year to University College Cork. And in the spring of 2020, when a fund was opened for Navajo and Hopi families in the pandemic, Irish donors gave at least $3 million of the $18 million it raised, many of them citing the Choctaw gift of 1847, and one of them: \"A famine doesn't end in a day. Ireland will be here for you as long as you need the support.\"\nWhether Captain Wynne got his answer, the record does not say. In March 1847 the House of Commons appointed a select committee on his letters, which reported in July, because the Clare members objected to what his printed letters said about the county's gentry. His forename is uncertain. The crows are in many histories of the Famine, and the readers of this page now know where they came from.",
      "size": 9.5,
      "leading": 1.3,
      "columns": 4,
@@ -1154,7 +1154,7 @@
      "color": "ink"
     },
     {
-     "id": "3g4agzuz833",
+     "id": "q4jepyk1sbe",
      "type": "pullquote",
      "x": 221.3,
      "y": 222,
@@ -1170,7 +1170,7 @@
      "align": "center"
     },
     {
-     "id": "c171qucs833",
+     "id": "1iy05xz9sbe",
      "type": "image",
      "x": 221.3,
      "y": 262,
@@ -1181,7 +1181,7 @@
      "fit": "cover",
      "posX": 50,
      "posY": 50,
-     "caption": "Kindred Spirits, by Alex Pentek, in Bailick Park, Midleton, County Cork: nine steel eagle feathers set in the shape of an empty bowl. It was dedicated by the Choctaw chief Gary Batton in June 2017.",
+     "caption": "Kindred Spirits, by Alex Pentek, in Bailick Park, Midleton, County Cork: nine steel eagle feathers set in the shape of a bowl. It was dedicated by the Choctaw chief Gary Batton in June 2017.",
      "credit": "PHOTOGRAPH: MIKE SEARLE, 2017 · CC BY-SA 2.0",
      "border": 0,
      "treatment": "none",
@@ -1192,7 +1192,7 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p04-kindred. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "b2m9v39j833",
+     "id": "9mm3qyx5sbe",
      "type": "box",
      "x": 220.67,
      "y": 324,
@@ -1208,14 +1208,14 @@
      "frame": "none"
     },
     {
-     "id": "6vo1nhc1833",
+     "id": "gwntym69sbe",
      "type": "kicker",
      "x": 224.67,
      "y": 327.5,
      "w": 93.33,
      "h": 7,
      "locked": false,
-     "text": "THE LETTER · ENNIS, CHRISTMAS EVE 1846",
+     "text": "THE LETTER · CLARE, CHRISTMAS EVE 1846",
      "size": 10,
      "align": "left",
      "color": "ink",
@@ -1223,14 +1223,14 @@
      "font": "label"
     },
     {
-     "id": "xndqif55833",
+     "id": "xdosroebsbe",
      "type": "body",
      "x": 224.67,
      "y": 336,
      "w": 93.33,
      "h": 116,
      "locked": false,
-     "text": "Ennis, 24 December 1846. To Lieutenant-Colonel Harry Jones, Chairman of the Board of Works, Dublin.\nI must again call your attention to the appalling state in which Clare Abbey is at present. I ventured through that parish this day, to ascertain the condition of the inhabitants, and although a man not easily moved, I confess myself unmanned by the extent and intensity of suffering I witnessed, more especially among the women and little children, crowds of whom were to be seen scattered over the turnip fields, like a flock of famishing crows, devouring the raw turnips, and mostly half naked, shivering in the snow and sleet, uttering exclamations of despair, whilst their children were screaming with hunger. I am a match for anything else I may meet with here, but this I cannot stand. When may we expect to resume the works?\nCaptain Wynne, Inspecting Officer, Board of Works, County Clare.",
+     "text": "Captain Wynne to Lieutenant-Colonel Harry Jones, Chairman of the Board of Works, from Clare, Christmas Eve 1846:\nI must again call your attention to the appalling state in which Clare Abbey is at present. I ventured through that parish this day, to ascertain the condition of the inhabitants, and although a man not easily moved, I confess myself unmanned by the extent and intensity of suffering I witnessed, more especially among the women and little children, crowds of whom were to be seen scattered over the turnip fields, like a flock of famishing crows, devouring the raw turnips, and mostly half naked, shivering in the snow and sleet, uttering exclamations of despair, whilst their children were screaming with hunger. I am a match for anything else I may meet with here, but this I cannot stand. When may we expect to resume the works?",
      "size": 9.5,
      "leading": 1.5,
      "columns": 1,
@@ -1247,10 +1247,10 @@
    ]
   },
   {
-   "id": "43cijinx832",
+   "id": "brj26oxvsbd",
    "blocks": [
     {
-     "id": "rhmt4yam833",
+     "id": "naq9ou7psbe",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1266,7 +1266,7 @@
      "color": "ink"
     },
     {
-     "id": "tyk6q37a833",
+     "id": "uktvl5nlsbe",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -1282,14 +1282,14 @@
      "font": "label"
     },
     {
-     "id": "ia6uo7ba833",
+     "id": "sv5y2iorsbe",
      "type": "kicker",
      "x": 10,
      "y": 41,
      "w": 206.3,
      "h": 7,
      "locked": false,
-     "text": "THE NATURAL WORLD · THE LARGEST",
+     "text": "THE NATURAL WORLD · THE LARGEST ANTLERS",
      "size": 10,
      "align": "left",
      "color": "accent",
@@ -1297,14 +1297,14 @@
      "font": "label"
     },
     {
-     "id": "qoz29brw833",
+     "id": "i7hqs64qsbe",
      "type": "headline",
      "x": 10,
      "y": 49,
      "w": 206.3,
      "h": 28,
      "locked": false,
-     "text": "The largest deer that ever lived was not an elk, and not Irish",
+     "text": "The deer with the largest antlers ever known was not an elk, and not Irish",
      "size": 34,
      "align": "left",
      "font": "headline",
@@ -1315,14 +1315,14 @@
      "color": "ink"
     },
     {
-     "id": "u40jop4a833",
+     "id": "9cst4b28sbe",
      "type": "dateline",
      "x": 10,
      "y": 79,
      "w": 100.7,
      "h": 8,
      "locked": false,
-     "place": "BALLYBETAGH BOG, DUBLIN",
+     "place": "DUBLIN AND LONDON",
      "date": "1697",
      "size": 9.5,
      "style": "smallcaps",
@@ -1330,7 +1330,7 @@
      "align": "left"
     },
     {
-     "id": "g5blp9cz833",
+     "id": "mf13a0l7sbe",
      "type": "image",
      "x": 221.3,
      "y": 41,
@@ -1351,14 +1351,14 @@
      "naturalH": 1181
     },
     {
-     "id": "veg8q05b833",
+     "id": "cj9rxewesbe",
      "type": "body",
      "x": 10,
      "y": 90,
      "w": 206.3,
      "h": 148,
      "locked": false,
-     "text": "In the spring of 1697 Thomas Molyneux, a Dublin physician, read a paper to the Royal Society in London about the enormous horns that kept turning up under the bogs of Ireland. Farmers cutting turf found them in the pale marl beneath the peat, sometimes still on the skull, sometimes with the whole animal beneath them, and nobody had seen a living creature that could carry such a thing. Molyneux thought it was the American moose, once common in Ireland and since departed. The alternative, that a species could simply stop existing, he could not accept. \"That no real Species of Living Creatures is so utterly extinct, as to be lost entirely out of the World,\" he began, \"is the Opinion of many Naturalists,\" and he was one of them. It was the first scientific description of an extinct animal from Ireland, written by a man who was sure it was not extinct.\nHe was wrong about that and wrong about the moose, and the name that stuck, the Irish elk, is wrong twice more. Megaloceros giganteus was a deer, not an elk; its nearest living relative, by the DNA work of the last twenty years, is the fallow deer. And it was not Irish, except in the sense that more of its skeletons have come out of Irish bogs than anywhere else: its range ran from here to Lake Baikal. It was simply the largest deer that has ever lived. A stag stood about two metres at the shoulder and weighed 450 to 700 kilograms, as much as a small horse, and the antlers alone weighed up to 40 kilograms and usually spanned up to 3.6 metres, wider than a family car is long. Like all deer it grew them fresh every year, which meant putting on tens of kilograms of bone in a few summer months and shedding it in winter.\nThe old name has stuck anyway: museum labels, sale catalogues and most books still say Irish elk, and the Irish have largely given up arguing. The widest antlers ever measured, on a skull from Barmeath Castle in County Louth, span 4.26 metres, wider than most rooms are high. They were less weapons than advertisements. A buck that could grow them in a summer and carry them through a winter had, by definition, found enough to eat, and the does could see it from a long way off.\nIn Ireland they flourished in the warm spell about 13,000 years ago, when the ice had gone and the island was open grassland, and they died when the cold came back. The best-studied site is Ballybetagh Bog near Glencullen, in the hills south of Dublin, where more than a hundred animals have been found in what was once a lake, nearly all of them bucks, nearly all young or old, and nearly all small-antlered, which is to say the ones that did not make it through a bad winter. The last Irish bones date to about 10,600 radiocarbon years ago, around twelve and a half thousand calendar years, as the final cold snap of the ice age began. People did not reach Ireland for another two or three thousand years. For once, we did not do it.",
+     "text": "In the spring of 1697 Thomas Molyneux, a Dublin physician, read a paper to the Royal Society in London about the enormous horns that kept turning up under the bogs of Ireland. Farmers cutting turf found them in the pale marl beneath the peat, sometimes still on the skull, sometimes with the whole animal beneath them, and nobody had seen a living creature that could carry such a thing. Molyneux thought it was the American moose, once common in Ireland and since departed. The alternative, that a species could simply stop existing, he could not accept. \"That no real Species of Living Creatures is so utterly extinct, as to be lost entirely out of the World, since it was first Created,\" he began, \"is the Opinion of many Naturalists,\" and he was one of them. It was the first scientific description of an extinct animal from Ireland, written by a man who was sure it was not extinct.\nHe was wrong about that and wrong about the moose, and the name that stuck, the Irish elk, is wrong twice more. Megaloceros giganteus was not an elk, or a moose, at all; its nearest living relative, by the DNA work done since 2005, is the fallow deer. And it was not Irish, except in the sense that more of its skeletons have come out of Irish bogs than anywhere else: its range ran from here to Lake Baikal. It carried the largest antlers of any deer known. A stag stood about two metres at the shoulder and weighed 450 to 700 kilograms, as much as a big horse, and the antlers alone weighed up to 40 kilograms and usually spanned up to 3.6 metres, about as wide as a small car is long. Like other deer, the stags grew them fresh every year, which meant putting on tens of kilograms of bone in a few summer months and shedding it in winter.\nThe old name has stuck anyway, and Irish elk is still the name most people know. The widest antlers ever measured, on a skull from Barmeath Castle in County Louth, span 4.26 metres, wider than most rooms are high. Many biologists see them as less weapons than advertisements. A buck that could grow them in a summer and carry them through a winter had, by definition, found enough to eat, and the does could see it from a long way off.\nIn Ireland they flourished in the warm spell about 13,000 years ago, when the ice had gone and the island was open grassland, and they died when the cold came back. One famous site is Ballybetagh Bog near Glencullen, in the hills south of Dublin. More than a hundred animals have been found there, in what was once a lake: nearly all of them bucks, nearly all young or old, and nearly all small-antlered, which is to say the ones that did not make it through a bad winter. The last Irish bones date to about 10,600 radiocarbon years ago, around twelve and a half thousand calendar years, as the final cold snap of the ice age began. Barnosky, who dated the bones, concluded that the cold, not hunters, finished them in Ireland.",
      "size": 9.5,
      "leading": 1.3,
      "columns": 4,
@@ -1373,14 +1373,14 @@
      "color": "ink"
     },
     {
-     "id": "bhep5y91833",
+     "id": "g686crd6sbe",
      "type": "body",
      "x": 221.3,
      "y": 144,
      "w": 100.7,
      "h": 94,
      "locked": false,
-     "text": "The species outlived Ireland. A population survived on the Isle of Man for a thousand years after the Irish ones were gone, and the youngest bones of all, from the Urals in western Russia, are about 7,700 years old, which means there were giant deer alive when there were farmers in Turkey.\nWhat the bogs gave up, the country houses took. From the 1800s an Irish big house was hardly furnished without a skull and antlers over the hall fire, and a dealer's trade grew up in them. In 1847 a Dublin dealer named Glennon sold a full skeleton from Lough Gur in Limerick to the Leeds Philosophical and Literary Society for £38; by 1865 a good head with antlers fetched £15, more than thirty weeks of a labourer's wages. Westport House in Mayo still has its skull over the fireplace. Dublin's Natural History Museum on Merrion Street, the one Dubliners call the Dead Zoo, has several whole skeletons, and the stag on the arms of Northern Ireland is one of them, holding up the shield.",
+     "text": "The species outlived Ireland. A population survived on the Isle of Man for some fourteen hundred years after the Irish ones were gone, and the youngest bones of all, from western Russia, are about 7,700 years old, which means there were giant deer alive when there were farmers in Turkey.\nWhat the bogs gave up, the country houses took. From the 1800s a skull and antlers over the hall fire became the fashion in Irish big houses, and a dealer's trade grew up in them. In 1847 a Dublin dealer named Glennon sold a full skeleton from Lough Gur in Limerick to the Leeds Philosophical and Literary Society for £38; by 1865 a good head with antlers fetched £15, more than thirty weeks of a labourer's wages. Westport House in Mayo has long kept its skull over the fireplace. The National Museum of Ireland, whose natural history building on Merrion Street Dubliners call the Dead Zoo, owns several whole skeletons, and a giant deer stag holds up the shield on the arms of Northern Ireland.",
      "size": 9.5,
      "leading": 1.3,
      "columns": 2,
@@ -1395,7 +1395,7 @@
      "color": "ink"
     },
     {
-     "id": "8u0f0m6l833",
+     "id": "i2bmtasasbe",
      "type": "rule",
      "x": 10,
      "y": 244,
@@ -1408,7 +1408,7 @@
      "color": "ink"
     },
     {
-     "id": "k705pnnh833",
+     "id": "kiini2qksbe",
      "type": "image",
      "x": 10,
      "y": 250,
@@ -1419,7 +1419,7 @@
      "fit": "cover",
      "posX": 50,
      "posY": 50,
-     "caption": "A spring gentian, Gentiana verna, on the limestone at Fahee North near Carron, County Clare, on 24 April 2025. It flowers in late April and May, and in these islands grows nowhere else but the Burren and Teesdale.",
+     "caption": "A spring gentian, Gentiana verna, on the limestone at Fahee North near Carron, County Clare, on 24 April 2025. It flowers in spring, and in these islands grows only in the west of Ireland and in Teesdale.",
      "credit": "PHOTOGRAPH: \"MUNSTER MAD\", iNATURALIST, 24 APRIL 2025 · CC0",
      "border": 0,
      "treatment": "none",
@@ -1429,7 +1429,7 @@
      "naturalH": 1348
     },
     {
-     "id": "7liyut2j833",
+     "id": "py5u91pvsbe",
      "type": "kicker",
      "x": 115.7,
      "y": 250,
@@ -1444,7 +1444,7 @@
      "font": "label"
     },
     {
-     "id": "0mko0ysm833",
+     "id": "3127wg78sbe",
      "type": "headline",
      "x": 115.7,
      "y": 258,
@@ -1462,7 +1462,7 @@
      "color": "ink"
     },
     {
-     "id": "pgvc9d52833",
+     "id": "6itlneitsbe",
      "type": "dateline",
      "x": 115.7,
      "y": 288,
@@ -1477,14 +1477,14 @@
      "align": "left"
     },
     {
-     "id": "bm6b08ai833",
+     "id": "iukdngdcsbe",
      "type": "body",
      "x": 115.7,
      "y": 299,
      "w": 206.3,
      "h": 166,
      "locked": false,
-     "text": "In November 1651 Edmund Ludlow, commanding Cromwell's horse in Ireland, rode into the north of County Clare and found a country he could only describe by what it lacked. It had, he wrote, \"not water enough to drown a man, wood enough to hang one, nor earth enough to bury him; which last is so scarce, that the inhabitants steal it from one another, and yet their cattle are very fat.\" He had noticed the two strangest things about the Burren in one sentence, and the second one puzzled him.\nThe Burren, from the Irish boireann, a rocky place, is some 250 square kilometres of bare grey limestone, 500 or so counting the hills around it, laid down as the floor of a tropical sea about 325 million years ago and scraped clean by the ice. The rain, about a metre and a half a year, goes straight through it: the surface is a pavement of slabs, called clints, split by deep cracks, called grikes, and there are more than 50 kilometres of mapped caves underneath. From the road it looks like the moon.\nThen you look down. In the open, on the slab, grow plants of the Arctic and the Alps: mountain avens, with its eight white petals, and in late April and May the spring gentian, a blue so deep that first-time visitors assume it is a dropped sweet wrapper, a flower otherwise found, in these islands, only in Teesdale. A hand's breadth away, down in the shelter of the grike, grows the maidenhair fern of the Mediterranean, and nearby the dense-flowered orchid, whose home is Asia Minor and North Africa. Twenty-three of Ireland's twenty-eight orchids grow here, and some seven in ten of all the island's flowering plants.\nThree things allow it. The Atlantic keeps the winters mild and the summers cool, so that nothing is ever killed off. The grikes are a different climate from the slabs, damp and still a few feet below the wind. And the cattle, Ludlow's fat ones, are sent up on to the limestone in October and brought down in April, the reverse of every other hill country in Europe, because the rock stores the summer's heat and lets it out slowly through the winter. Their grazing keeps the hazel scrub and the coarse grass down, so that in spring the small flowers get the light. Where the cattle stopped coming, the scrub came back and the gentians went, which is why farmers here are paid to keep the old winterage going. The puzzle that Ludlow left is answered: the grass in the cracks, he noted himself, \"is very sweet and nourishing\".",
+     "text": "In November 1651 Edmund Ludlow, commanding Cromwell's horse in Ireland, rode into the north of County Clare and found a country he could only describe by what it lacked. It had, he wrote, \"not water enough to drown a man, wood enough to hang one, nor earth enough to bury him; which last is so scarce, that the inhabitants steal it from one another, and yet their cattle are very fat.\" He had noticed the two strangest things about the Burren in one sentence, and explained the second himself.\nThe Burren, from the Irish boireann, a rocky place, is some 250 square kilometres of bare grey limestone, 500 or so counting the hills around it, laid down as the floor of a tropical sea about 325 million years ago and scraped clean by the ice. The rain, about a metre and a half a year, goes straight through it: the surface is a pavement of slabs, called clints, split by deep cracks, called grikes, and there are more than 50 kilometres of mapped caves underneath. From the road it looks like the moon.\nThen you look down. In the open, on the slab, grow plants of the Arctic and the Alps: mountain avens, with its eight white petals, and in spring the spring gentian, a blue so deep it hardly looks real. Elsewhere in these islands it grows only in a handful of places in the west of Ireland and in Teesdale. A hand's breadth away, down in the shelter of the grike, grows the maidenhair fern of the Mediterranean, and nearby the dense-flowered orchid, whose home is Asia Minor, southern Europe and North Africa. Twenty-three of Ireland's twenty-eight orchids grow here, and some seven in ten of all the island's flowering plants.\nThree things allow it. The Atlantic keeps the winters mild and the summers cool, so that neither the northern plants nor the southern ones are killed off. The grikes are a different climate from the slabs, damp and still a few feet below the wind. And the cattle, Ludlow's fat ones, are sent up on to the limestone in October and brought down in April, the reverse of the usual way with hill grazing, because the rock stores the summer's heat and lets it out slowly through the winter. Their grazing keeps the hazel scrub and the coarse grass down, so that in spring the small flowers get the light. Where the cattle stopped coming, the scrub came back and the gentians went, which is why, from 2010, a state programme paid farmers here to keep the old winterage going. Ludlow had the answer in the same sentence: the grass between the rocks, he wrote, \"is very sweet and nourishing\".",
      "size": 9.5,
      "leading": 1.3,
      "columns": 4,
@@ -1499,7 +1499,7 @@
      "color": "ink"
     },
     {
-     "id": "3hm0q6qq833",
+     "id": "dby6z4mtsbe",
      "type": "stat",
      "x": 10,
      "y": 366,
@@ -1514,7 +1514,7 @@
      "align": "left"
     },
     {
-     "id": "o0yuemi7833",
+     "id": "fjeudbm7sbe",
      "type": "image",
      "x": 10,
      "y": 400,
@@ -1525,7 +1525,7 @@
      "fit": "cover",
      "posX": 50,
      "posY": 0,
-     "caption": "The proof: the skull and antlers of a giant deer in the National Museum of Ireland, Dublin, which has more of these skeletons than any museum in the world.",
+     "caption": "The proof: the skull and antlers of a giant deer in the National Museum of Ireland, Dublin, which owns several whole skeletons.",
      "credit": "PHOTOGRAPH: ILLUSTRATEDJC, 2015 · CC BY-SA 4.0",
      "border": 0,
      "treatment": "none",
@@ -1538,10 +1538,10 @@
    ]
   },
   {
-   "id": "lfya6fg3832",
+   "id": "tb27oiw8sbd",
    "blocks": [
     {
-     "id": "oc65pwi9833",
+     "id": "vtsba8s6sbe",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1557,7 +1557,7 @@
      "color": "ink"
     },
     {
-     "id": "umt9x84r833",
+     "id": "vmpjqly4sbe",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -1573,7 +1573,7 @@
      "font": "label"
     },
     {
-     "id": "4xtqcjlu833",
+     "id": "7hi6bac1sbe",
      "type": "headline",
      "x": 10,
      "y": 40,
@@ -1591,7 +1591,7 @@
      "color": "ink"
     },
     {
-     "id": "yqprdfez833",
+     "id": "lq8wu3ymsbe",
      "type": "deck",
      "x": 10,
      "y": 74,
@@ -1607,7 +1607,7 @@
      "color": "ink"
     },
     {
-     "id": "tc01cbar833",
+     "id": "b3gvk3azsbe",
      "type": "dateline",
      "x": 221.3,
      "y": 74,
@@ -1622,7 +1622,7 @@
      "align": "right"
     },
     {
-     "id": "e3ers76x833",
+     "id": "olr5qko5sbe",
      "type": "byline",
      "x": 10,
      "y": 90,
@@ -1636,7 +1636,7 @@
      "font": "body"
     },
     {
-     "id": "ssbxgaxd833",
+     "id": "5gpbh555sbe",
      "type": "image",
      "x": 168.5,
      "y": 99,
@@ -1658,14 +1658,14 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p06-ram. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "ufjosq68833",
+     "id": "meda32lysbe",
      "type": "body",
      "x": 10,
      "y": 99,
      "w": 153.5,
      "h": 118,
      "locked": false,
-     "text": "The Vandeleurs had held the land around Kilrush, in the far west of Clare, since the 1650s. They had laid out the town, built the big house in 1808 and, by the 1850s, owned some 20,000 acres of it. In the Famine the landlord, Colonel Crofton Moore Vandeleur, and the Poor Law inspector, Captain Arthur Kennedy, had quarrelled over the clearances; Kennedy was shocked by what he saw. Forty years later the tenants of Captain Hector Vandeleur, about five hundred of them, had joined the Plan of Campaign, launched by the nationalist leaders in 1886: they offered the landlord a reduced rent, and when he refused it they paid him nothing and lodged the money in a fund for whoever was evicted first. The Plan had been running on the estate since December 1886. In July 1888 the sheriff came.\nHe did not come alone. The Chief Secretary for Ireland, Arthur Balfour, was asked in the Commons on 17 July whether the government had \"retained an army of 500 military and police\" for the Vandeleur evictions. Whatever the exact number, there were soldiers, ranks of constables of the Royal Irish Constabulary, a divisional magistrate named Colonel Alfred Turner to command them, a resident magistrate named Cecil Roche to try anyone who resisted, the sub-sheriff Captain Croker, and the \"Emergency men\", the bailiffs of the landlords' Property Defence Association, who did the work. And there was a new piece of equipment: a beam of timber about thirty feet long, shod with iron, slung from a tripod on chains, so that a team of men could swing it at a wall.",
+     "text": "The Vandeleurs had held the land around Kilrush, in the far west of Clare, since the 1650s. They had laid out the town, built the big house in 1808 and, by the 1850s, owned some 20,000 acres of it. In the Famine the landlord, Colonel Crofton Moore Vandeleur, and the Poor Law inspector, Captain Arthur Kennedy, had quarrelled over the clearances; Kennedy was shocked by what he saw. Forty years later the tenants of Captain Hector Vandeleur, about five hundred of them, had joined the Plan of Campaign, launched by the nationalist leaders in 1886. They offered the landlord a reduced rent, and when he refused it they paid him nothing and lodged the money in a fund for whoever was evicted first. The Plan had been running on the estate since December 1886. In July 1888 the sheriff came.\nHe did not come alone. The Chief Secretary for Ireland, Arthur Balfour, was asked in the Commons on 17 July whether the government had \"retained an army of 500 military and police\" for the Vandeleur evictions. Whatever the exact number, there were soldiers, ranks of constables of the Royal Irish Constabulary, a divisional magistrate named Colonel Alfred Turner to command them, a resident magistrate named Cecil Roche to try anyone who resisted, the sub-sheriff Captain Croker, and the \"Emergency men\", the bailiffs of the landlords' Property Defence Association, who did the work. And there was a new piece of equipment: a beam of timber about thirty feet long, shod with iron, slung from a tripod on chains, so that a team of men could swing it at a wall.",
      "size": 9.5,
      "leading": 1.3,
      "columns": 3,
@@ -1680,14 +1680,14 @@
      "color": "ink"
     },
     {
-     "id": "nf7wwluh833",
+     "id": "ptp0h4o4sbe",
      "type": "body",
      "x": 10,
      "y": 222,
      "w": 206.3,
      "h": 243,
      "locked": false,
-     "text": "It was first used on Wednesday 18 July, at the house of Michael Cleary at Carrowdoty. The family had barricaded the door and, when the bailiffs came, threw boiling water. The Emergency men brought up the ram and knocked down the back wall of the house, thirty to forty feet of it. Four Clearys, Patrick, Thomas, Ellen and Mary, were brought before Mr Roche, who sat on a stone wall to hear the case. The parish priest of Kilrush and fifteen other priests who had come to witness the eviction were kept outside the police cordon, and the chapel bell was tolled, in defiance of a proclamation against assembly.\nThe next day the Spellassys and the Madigans were put out at Carnaculla, and the bailiffs, the local member of Parliament said, \"tore down their furniture, threw it into the yard, and broke it into pieces\". On Friday at Moyasta the Connells threw hot gruel from a gable window, and two soldiers were posted with their rifles pointed at it. On Tuesday 24 July the men defending the house of a widow, Margaret Madigan, at Ladmore, refused to come down from a loft, and an officer was heard to ask, \"If they do not come down shall we fire?\" and to be told, \"Certainly\". Balfour afterwards assured the House that the men had batons, not rifles, and that the rifles pointed at the Connells' window had not been loaded. \"There is no law,\" he observed, \"regarding the pointing of unloaded rifles.\"\nOn 30 July a child of six, \"afflicted with spinal complaint\", was carried out of Joanna O'Dea's house. On 31 July the ram was brought to the house of Thomas Bermingham at Moyasta, where the family had barricaded themselves in, and there was a photographer. Robert French of the Lawrence studio in Dublin, who had been photographing Ireland for the studio for more than twenty years, for prints and stereoscopic views, set up his camera in front of the house and caught the moment the beam went in, the bailiffs leaning on the chains, the constables in a line behind, the family somewhere inside. The Freeman's Journal reported the Emergency captain shouting \"Back, away with them\". By the end of the month about twenty families had been put on the road.\nAll of this reached the floor of the House of Commons within days, because Jeremiah Jordan, the Protestant Nationalist member for West Clare, had stood in the fields and watched it. On 26 July Balfour read out the official account: \"The Divisional Magistrate reports that access was obtained by a battering-ram because the tenants resisted with violence and threw boiling water, the house being strongly barricaded. The wall was battered down, as, owing to strong barricading and violent resistance, it had to be largely breached.\" Jordan said he had seen the furniture \"with his own eyes thrown out on the road\". Four days later Balfour was asked whose word the House should take. \"I have no desire to draw a comparison between the veracity of the hon. Gentleman and the officials,\" he said. \"I may say that I believe the officials.\" Jordan called it \"a most ungentlemanly reply\". A Scottish magistrate who had been there telegraphed an Irish member at the House of Commons, and The Star printed it: \"The tenants' furniture ruthlessly destroyed, the furniture, bedroom ware, clothes, contents of sleeping room, without any consideration whatever. This happened at Kilrush.\" The Solicitor General for Ireland, asked whether knocking down a house with the family inside was lawful, replied that the statute only forbade demolition beyond what was needed to get in, and that \"any subsequent demolition would not be in contravention of the statute\".\nThe reports went round the world, as far as New Zealand, and French's plates outlasted them all: every known photograph of a battering ram at a Victorian Irish eviction shows this one. By the autumn of 1889 Vandeleur had been forced into arbitration, and the tenants went back to their holdings. By 1921, under a series of Land Acts, more than 316,000 Irish tenants had bought their farms from their landlords. Kilrush House burned at the end of the century and was demolished in the 1970s. Its walled garden is a public garden now, and the stable block is a museum.\nThe twenty-odd families of July 1888 were a very small part of a very large thing. The constabulary did not begin counting evictions until 1849; from the police and court records that survive, the historians of the Great Famine reckon that at least 100,000 families, about half a million people, were put out on the road between 1846 and 1852, and Clare bore seven per cent of it. Balfour himself, asked about the government's own eviction returns in March 1888, said he knew of no statistics \"more utterly deceptive\".",
+     "text": "It was first used on Wednesday 18 July, at the house of Michael Cleary at Carrowdoty. The family had barricaded the door and, when the bailiffs came, threw boiling water. The Emergency men brought up the ram and knocked down the back wall of the house, thirty to forty feet of it. Four Clearys, Patrick, Thomas, Ellen and Mary, were brought before Mr Roche, who sat on a stone wall to hear the case. The parish priest of Kilrush and fifteen other priests who had come to witness the eviction were kept outside the police cordon, and the chapel bell was tolled, in defiance of a proclamation against assembly.\nThe next day the Spellassys and the Madigans were put out at Carnaculla, and the bailiffs, the local member of Parliament said, \"tore down their furniture, threw it into the yard, and broke it into pieces\". On Friday at Moyasta the Connells threw hot gruel from a gable window, and two soldiers were posted with their rifles pointed at it. On Tuesday 24 July the men defending the house of a widow, Margaret Madigan, at Ladmore, refused to come down from a loft, and an officer was heard to ask, \"If they do not come down shall we fire?\" and to be told, \"Certainly\". Balfour afterwards assured the House that the men had batons, not rifles, and that the rifles pointed at the Connells' window had not been loaded. \"There is no law,\" he observed, \"regarding the pointing of unloaded rifles.\"\nOn 30 July a child of six, \"afflicted with spinal complaint\", was carried out of Joanna O'Dea's house. On 31 July the ram was brought to the house of Thomas Bermingham at Moyasta, where the family had barricaded themselves in, and there was a photographer. Robert French of the Lawrence studio in Dublin, who had been photographing Ireland for the studio for more than twenty years, for prints and stereoscopic views, set up his camera in front of the house. He caught the moment the beam went in, the bailiffs leaning on the chains, the constables in a line behind, the family somewhere inside. The Freeman's Journal reported the Emergency captain shouting \"Back, away with them\". By the end of the month about twenty families had been put on the road.\nAll of this reached the floor of the House of Commons within days, because Jeremiah Jordan, the Protestant Nationalist member for West Clare, had stood in the fields and watched it. On 26 July Balfour read out the official account: \"The Divisional Magistrate reports that access was obtained by a battering-ram because the tenants resisted with violence and threw boiling water, the house being strongly barricaded. The wall was battered down, as, owing to strong barricading and violent resistance, it had to be largely breached.\" Jordan said he had seen the furniture \"with his own eyes thrown out on the road\".\nFour days later Balfour was asked whose word the House should take. \"I have no desire to draw a comparison between the veracity of the hon. Gentleman and the officials,\" he said. \"I may say that I believe the officials.\" Jordan called it \"a most ungentlemanly reply\". A Scottish magistrate who had been there telegraphed an Irish member at the House of Commons, and The Star printed it: \"The tenants' furniture ruthlessly destroyed, the furniture, bedroom ware, clothes, contents of sleeping room, without any consideration whatever. This happened at Kilrush.\"\nThe Solicitor General for Ireland, asked whether knocking down a house with the family inside was lawful, replied that the statute only forbade demolition beyond what was needed to get in, and that \"any subsequent demolition would not be in contravention of the statute\".\nThe reports went round the world, as far as New Zealand, and French's plates outlasted them all: every known photograph of a battering ram at a Victorian Irish eviction shows this one. By the autumn of 1889 Vandeleur had been forced into arbitration, and the tenants went back to their holdings. By 1921, under a series of Land Acts, more than 316,000 Irish tenants had bought their farms from their landlords. Kilrush House burned at the end of the century and was demolished in the 1970s. Its walled garden is a public garden now, and the stable block is a museum.\nThe twenty-odd families of July 1888 were a very small part of a very large thing. The constabulary did not begin counting evictions until 1849. From the police and court records that survive, the historians of the Great Famine reckon that at least 100,000 families, about half a million people, were put out on the road between 1846 and 1852, and Clare bore seven per cent of it. Balfour himself, asked about the government's own eviction returns in March 1888, said he knew of no statistics \"more utterly deceptive\".",
      "size": 9.5,
      "leading": 1.3,
      "columns": 4,
@@ -1702,7 +1702,7 @@
      "color": "ink"
     },
     {
-     "id": "u13ka2ar833",
+     "id": "6ojqnxchsbe",
      "type": "pullquote",
      "x": 221.3,
      "y": 222,
@@ -1718,7 +1718,7 @@
      "align": "center"
     },
     {
-     "id": "fdpuoiw7833",
+     "id": "0bkcybgisbe",
      "type": "stat",
      "x": 221.3,
      "y": 285,
@@ -1733,7 +1733,7 @@
      "align": "left"
     },
     {
-     "id": "j5mr1j7w833",
+     "id": "b5tj5r0fsbe",
      "type": "box",
      "x": 220.67,
      "y": 322,
@@ -1749,7 +1749,7 @@
      "frame": "none"
     },
     {
-     "id": "g43qse00833",
+     "id": "4c3zs8jssbe",
      "type": "kicker",
      "x": 224.67,
      "y": 326,
@@ -1764,7 +1764,7 @@
      "font": "label"
     },
     {
-     "id": "usj2uaql833",
+     "id": "19y41bd5sbe",
      "type": "body",
      "x": 224.67,
      "y": 335,
@@ -1788,10 +1788,10 @@
    ]
   },
   {
-   "id": "l8eoqrmp833",
+   "id": "iclve7xdsbd",
    "blocks": [
     {
-     "id": "2mx24kqo833",
+     "id": "w0y3a0assbe",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1807,7 +1807,7 @@
      "color": "ink"
     },
     {
-     "id": "n12ukxp2833",
+     "id": "7csel6r6sbe",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -1823,7 +1823,7 @@
      "font": "label"
     },
     {
-     "id": "ekpfrc5i833",
+     "id": "h8jijaywsbe",
      "type": "headline",
      "x": 10,
      "y": 40,
@@ -1841,7 +1841,7 @@
      "color": "ink"
     },
     {
-     "id": "8tzy3eoa833",
+     "id": "kqzaikbnsbe",
      "type": "deck",
      "x": 10,
      "y": 74,
@@ -1857,7 +1857,7 @@
      "color": "ink"
     },
     {
-     "id": "yesjs933833",
+     "id": "gfowirt3sbe",
      "type": "dateline",
      "x": 221.3,
      "y": 74,
@@ -1872,7 +1872,7 @@
      "align": "right"
     },
     {
-     "id": "3czroy1s833",
+     "id": "k3lzvr40sbe",
      "type": "byline",
      "x": 10,
      "y": 90,
@@ -1886,7 +1886,7 @@
      "font": "body"
     },
     {
-     "id": "66wu2fca833",
+     "id": "b3lif7dbsbe",
      "type": "image",
      "x": 168.5,
      "y": 99,
@@ -1908,7 +1908,7 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p07-entrance. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "bhrvxy42833",
+     "id": "jnnsri25sbe",
      "type": "body",
      "x": 10,
      "y": 99,
@@ -1930,14 +1930,14 @@
      "color": "ink"
     },
     {
-     "id": "41bzgpte833",
+     "id": "uwikxtzwsbe",
      "type": "body",
      "x": 10,
      "y": 222,
      "w": 206.3,
      "h": 243,
      "locked": false,
-     "text": "The people who lived beside it knew first. The Hickeys, Bob and Annie, who were the caretakers of the monument for most of the first half of the twentieth century, used to tell visitors that at midwinter a shaft of sunlight came in and struck a particular stone. Nobody with letters after their name had checked. In 1962 Michael J. O'Kelly, professor of archaeology at University College Cork, began what would be thirteen years of excavation at Newgrange, and in 1963, taking apart the slumped stones over the entrance, he found a thing no one had recorded: a small rectangular opening, like a letterbox in stone, set above and behind the door, with its own carved lintel. He called it the roof-box. He noticed which way it faced. By September 1966 it had been rebuilt in its original position, and he had a theory he could test only once a year.\nOn the morning of 21 December 1967 O'Kelly went into the chamber alone and waited in the dark. What he saw that morning, and again two years later, he described in the book he published fifteen years later. The sun came up over the ridge across the river, and a few minutes afterwards a thin pencil of light entered, not through the doorway, which the rising mound of the passage floor cuts off, but through the slit under the roof-box lintel. It ran the length of the passage, widened to a band about seventeen centimetres across, lay on the floor of the chamber as far as the stone basin in the end recess, and then, as the sun climbed, narrowed and went out. In 1969 he timed it: first light through the box at 8.58, the band of light narrowing from 9.09, cut off at 9.15. For seventeen minutes on the shortest day of the year, and for a few mornings either side, the dead at Newgrange are lit.\nIt had been happening every December since the mound was built, through the Danes, Campbell's quarrymen, the Hickeys and the tourists. The Office of Public Works made the discovery public in 1971 in a short report that attracted no notice, and a survey in 1974 confirmed what O'Kelly had suspected, that the alignment was built, not lucky: the box is set precisely to the midwinter sunrise. The builders knew the year as well as we do. One thing has changed since they set the stones. The Earth's tilt has eased by about half a degree in five thousand years, which has moved the midwinter sunrise along the ridge, and the beam that once reached the back wall of the chamber now stops a little short of it.\nBy the mid-1970s a couple of hundred people were gathering outside on the morning, and in 1975 a crowd broke through the fence and had to be put out by the gardaí. The chamber holds about twenty. Since 2000 the places have been drawn by lot, the names drawn each autumn by children from three local national schools, and tens of thousands of people from around the world apply each year for a few dozen places. Many of the winners see cloud. In 2020 and 2021, when nobody could come, the Office of Public Works pointed a camera up the passage and the sunrise was watched online around the world.\nThe rest of what O'Kelly did is argued about. He found a thick spread of white quartz and grey cobbles lying in front of the kerb and concluded, after building a trial wall and collapsing it, that it had been a near-vertical facing up to three metres high; he rebuilt it on a concrete wall, and the gleaming white drum that visitors photograph today is his. A Danish colleague doubted that Stone Age builders could have raised a wall at that angle; a French one compared it to a cheesecake with currants; the broadcaster Neil Oliver called it \"Stalin does the Stone Age\". At Knowth, the neighbouring mound, the same quartz was found laid flat on the ground as an apron. Nobody knows. In 1993 the three great mounds of the bend of the Boyne, Newgrange, Knowth and Dowth, were inscribed on the World Heritage list as the largest and richest concentration of megalithic art in Europe.\nIn 2020 the mound gave up one more thing. Geneticists at Trinity College Dublin sequenced forty-four ancient Irish genomes, most of them from Neolithic tombs, and the man whose skull fragment had lain in the most elaborate recess of the Newgrange chamber turned out to be the adult son of a brother and sister, or a parent and child. Among the people of the world who have practised that, the geneticists noted, are the ruling dynasties of Egypt, Peru and Hawaii, who did it to keep the royal blood royal; and distant relatives of the Newgrange man were found in tombs at Carrowmore and Carrowkeel in Sligo, 150 kilometres away. Other archaeologists have urged caution: one disturbed bone, in a chamber visited for three centuries, is a thin basis for a dynasty. The debate is unresolved and, like the sunrise, likely to run.\nTwo corrections, for anyone who has read otherwise. The art at Newgrange is not Celtic: it is more than two thousand years older than any Celt. And the light in the chamber was not discovered in 1967. It was noticed, finally, by someone the books would listen to.",
+     "text": "The people who lived beside it knew first. The Hickeys, Bob and Annie, who were the caretakers of the monument for most of the first half of the twentieth century, used to tell visitors that at midwinter a shaft of sunlight came in and struck a particular stone. Nobody with letters after their name had checked. In 1962 Michael J. O'Kelly, professor of archaeology at University College Cork, began what would be thirteen years of excavation at Newgrange. In 1963, taking apart the slumped stones over the entrance, he found a thing no one had recorded: a small rectangular opening, like a letterbox in stone, set above and behind the door, with its own carved lintel. He called it the roof-box. He noticed which way it faced. By September 1966 it had been rebuilt in its original position, and he had a theory he could test only once a year.\nOn the morning of 21 December 1967 O'Kelly went into the chamber alone and waited in the dark. What he saw that morning, and again two years later, he described in the book he published fifteen years later. The sun came up over the ridge across the river, and a few minutes afterwards a thin pencil of light entered, not through the doorway, which the rising mound of the passage floor cuts off, but through the slit under the roof-box lintel. It ran the length of the passage, widened to a band about seventeen centimetres across, lay on the floor of the chamber as far as the stone basin in the end recess, and then, as the sun climbed, narrowed and went out.\nIn 1969 he timed it: first light through the box at 8.58, the band of light narrowing from 9.09, cut off at 9.15. For seventeen minutes on the shortest day of the year, and for a few mornings either side, the dead at Newgrange are lit.\nIt had been happening every December since the mound was built, through the Danes, Campbell's quarrymen, the Hickeys and the tourists. The Office of Public Works made the discovery public in 1971 in a short report that attracted no notice. A survey in 1974 confirmed what O'Kelly had suspected, that the alignment was built, not lucky: the box is set precisely to the midwinter sunrise. The builders knew the year as well as we do. One thing has changed since they set the stones. The Earth's tilt has eased by about half a degree in five thousand years, which has moved the midwinter sunrise along the ridge, and the beam that once reached the back wall of the chamber now stops a little short of it.\nBy the mid-1970s a couple of hundred people were gathering outside on the morning, and in 1975 a crowd broke through the fence and had to be put out by the gardaí. The chamber holds about twenty. Since 2000 the places have been drawn by lot, the names drawn each autumn by children from three local national schools, and tens of thousands of people from around the world apply each year for a few dozen places. Many of the winners see cloud. In 2020 and 2021, when nobody could come, the Office of Public Works pointed a camera up the passage and the sunrise was watched online around the world.\nThe rest of what O'Kelly did is argued about. He found a thick spread of white quartz and grey cobbles lying in front of the kerb and concluded, after building a trial wall and collapsing it, that it had been a near-vertical facing up to three metres high. He rebuilt it on a concrete wall, and the gleaming white drum that visitors photograph today is his. A Danish colleague doubted that Stone Age builders could have raised a wall at that angle; a French one compared it to a cheesecake with currants; the broadcaster Neil Oliver called it \"Stalin does the Stone Age\". At Knowth, the neighbouring mound, the same quartz was found laid flat on the ground as an apron. Nobody knows. In 1993 the three great mounds of the bend of the Boyne, Newgrange, Knowth and Dowth, were inscribed on the World Heritage list as the largest and richest concentration of megalithic art in Europe.\nIn 2020 the mound gave up one more thing. Geneticists at Trinity College Dublin sequenced forty-four ancient Irish genomes, most of them from Neolithic tombs. The man whose skull fragment had lain in the most elaborate recess of the Newgrange chamber turned out to be the adult son of a brother and sister, or a parent and child. Among the people of the world who have practised that, the geneticists noted, are the ruling dynasties of Egypt, Peru and Hawaii, who did it to keep the royal blood royal. Distant relatives of the Newgrange man were found in tombs at Carrowmore and Carrowkeel in Sligo, 150 kilometres away. Other archaeologists have urged caution: one disturbed bone, in a chamber visited for three centuries, is a thin basis for a dynasty. The debate is unresolved and, like the sunrise, likely to run.\nTwo corrections, for anyone who has read otherwise. The art at Newgrange is not Celtic: it is more than two thousand years older than any Celt. And the light in the chamber was not discovered in 1967. It was noticed, finally, by someone the books would listen to.",
      "size": 9.5,
      "leading": 1.3,
      "columns": 4,
@@ -1952,7 +1952,7 @@
      "color": "ink"
     },
     {
-     "id": "4bu36o9q833",
+     "id": "j5tws3dfsbe",
      "type": "pullquote",
      "x": 221.3,
      "y": 222,
@@ -1968,7 +1968,7 @@
      "align": "center"
     },
     {
-     "id": "qj5hvfnm833",
+     "id": "ole2qblosbe",
      "type": "image",
      "x": 221.3,
      "y": 332,
@@ -1990,7 +1990,7 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p07-solstice. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "ojsh2r84833",
+     "id": "ojpl4m8usbe",
      "type": "image",
      "x": 220.67,
      "y": 266,
@@ -2013,10 +2013,10 @@
    ]
   },
   {
-   "id": "szedm2ci833",
+   "id": "ldi1n050sbe",
    "blocks": [
     {
-     "id": "g9jr81ev833",
+     "id": "nd1zbg1tsbe",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2032,7 +2032,7 @@
      "color": "ink"
     },
     {
-     "id": "ej0bysu0833",
+     "id": "bjmrcaelsbe",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -2048,7 +2048,7 @@
      "font": "label"
     },
     {
-     "id": "5trsddo7833",
+     "id": "bm3cq0qmsbe",
      "type": "image",
      "x": 10,
      "y": 41,
@@ -2070,7 +2070,7 @@
      "placeholder": "Left half of the map"
     },
     {
-     "id": "8eg18r4m833",
+     "id": "02ea00t5sbe",
      "type": "kicker",
      "x": 10,
      "y": 366,
@@ -2085,7 +2085,7 @@
      "font": "label"
     },
     {
-     "id": "s6c1jkgd833",
+     "id": "r5jvd0qdsbe",
      "type": "body",
      "x": 10,
      "y": 376,
@@ -2107,7 +2107,7 @@
      "color": "ink"
     },
     {
-     "id": "avtunyxy833",
+     "id": "8p3533hwsbe",
      "type": "stat",
      "x": 221.3,
      "y": 366,
@@ -2122,7 +2122,7 @@
      "align": "left"
     },
     {
-     "id": "uzozn5rq833",
+     "id": "qpj2s0k3sbe",
      "type": "body",
      "x": 221.3,
      "y": 414,
@@ -2146,10 +2146,10 @@
    ]
   },
   {
-   "id": "6yj896br833",
+   "id": "487bljxmsbe",
    "blocks": [
     {
-     "id": "zzwn3x7d833",
+     "id": "t9gl48yfsbe",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2165,7 +2165,7 @@
      "color": "ink"
     },
     {
-     "id": "4qab27q3833",
+     "id": "j6lbe0lisbe",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -2181,7 +2181,7 @@
      "font": "label"
     },
     {
-     "id": "f4za41x4833",
+     "id": "fnv7gf13sbe",
      "type": "image",
      "x": 10,
      "y": 41,
@@ -2203,7 +2203,7 @@
      "placeholder": "Right half of the map"
     },
     {
-     "id": "igroorh1833",
+     "id": "dcvph0vssbe",
      "type": "kicker",
      "x": 10,
      "y": 366,
@@ -2218,7 +2218,7 @@
      "font": "label"
     },
     {
-     "id": "lag2j85w833",
+     "id": "08svucrrsbe",
      "type": "body",
      "x": 10,
      "y": 376,
@@ -2240,7 +2240,7 @@
      "color": "ink"
     },
     {
-     "id": "08lxuneh833",
+     "id": "skucxaf4sbe",
      "type": "kicker",
      "x": 115.7,
      "y": 366,
@@ -2255,14 +2255,14 @@
      "font": "label"
     },
     {
-     "id": "fd4zzeh7833",
+     "id": "qd7unhutsbe",
      "type": "body",
      "x": 115.7,
      "y": 376,
      "w": 206.3,
      "h": 89,
      "locked": false,
-     "text": "How far. The island of Ireland covers about 84,400 square kilometres, some 465 kilometres from Malin Head in the north to Mizen Head in the south and 275 across at the widest; about seven million people lived on it at the censuses of 2021 and 2022, five million in the Republic and nearly two million in Northern Ireland. The border between them, drawn in 1921, runs 499 kilometres from Carlingford Lough to Lough Foyle. The Shannon, at about 360 kilometres, is the longest river in Ireland or Britain, and Lough Neagh, at some 390 square kilometres, is the largest lake. Skellig Michael is 12 kilometres out from Kerry (page 11), the Great Blasket about five by boat from Dunquin, and the telegraph cable laid in 1866 from Valentia to Heart's Content in Newfoundland, the first to work for good, crossed some 3,000 kilometres of ocean (lower panel, facing page).\nHow high. The highest point is Carrauntoohil in the MacGillycuddy's Reeks of Kerry, 1,038 metres. Skellig Michael's south peak is 218 metres and its monastery about 180 above the sea (page 11); the mound at Newgrange is 12 metres high and 85 across (page 7). Croghan Hill, at whose foot Old Croghan Man was found, is 234 metres (page 1). The Burren's limestone is about 325 million years old (page 5).\nHow old. The giant deer died out in Ireland about twelve and a half thousand years ago (page 5). Newgrange was built about 3200 BC (page 7). The ogham stones of Cork and Kerry were cut between the fourth and sixth centuries (page 15); the monks reached Skellig Michael some time after, and the Vikings in 823 (page 11). The Ardagh Chalice was made in the eighth century and buried about 900 (page 12). The weather has been written down at Armagh every day since 14 July 1795 (page 13), and the first telegraphed weather observation left Valentia on 8 October 1860.",
+     "text": "How far. The island of Ireland covers about 84,400 square kilometres, some 465 kilometres from Malin Head in the north to Mizen Head in the south and 275 across at the widest. About seven million people lived on it at the censuses of 2021 and 2022, five million in the Republic and nearly two million in Northern Ireland. The border between them, drawn in 1921, runs 499 kilometres from Carlingford Lough to Lough Foyle. The Shannon, at about 360 kilometres, is the longest river in Ireland or Britain, and Lough Neagh, at some 390 square kilometres, is the largest lake. Skellig Michael is 12 kilometres out from Kerry (page 11), the Great Blasket about five by boat from Dunquin, and the telegraph cable laid in 1866 from Valentia to Heart's Content in Newfoundland, the first to work for good, crossed some 3,000 kilometres of ocean (lower panel, facing page).\nHow high. The highest point is Carrauntoohil in the MacGillycuddy's Reeks of Kerry, 1,038 metres. Skellig Michael's south peak is 218 metres and its monastery about 180 above the sea (page 11); the mound at Newgrange is 12 metres high and 85 across (page 7). Croghan Hill, at whose foot Old Croghan Man was found, is 234 metres (page 1). The Burren's limestone is about 325 million years old (page 5).\nHow old. The giant deer died out in Ireland about twelve and a half thousand years ago (page 5). Newgrange was built about 3200 BC (page 7). The ogham stones of Cork and Kerry were cut between the fourth and sixth centuries (page 15); the monks reached Skellig Michael some time after, and the Vikings in 823 (page 11). The Ardagh Chalice was made in the eighth century and buried about 900 (page 12). The weather has been written down at Armagh every day since 14 July 1795 (page 13), and the first telegraphed weather observation left Valentia on 8 October 1860.",
      "size": 9.5,
      "leading": 1.3,
      "columns": 3,
@@ -2279,10 +2279,10 @@
    ]
   },
   {
-   "id": "kzpbxxkd833",
+   "id": "arewmwsksbe",
    "blocks": [
     {
-     "id": "8uoanotx833",
+     "id": "8louhpbisbe",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2298,7 +2298,7 @@
      "color": "ink"
     },
     {
-     "id": "3q8c92on833",
+     "id": "7s1qypn4sbe",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -2314,7 +2314,7 @@
      "font": "label"
     },
     {
-     "id": "fupdw2dc833",
+     "id": "w9742eiesbe",
      "type": "image",
      "x": 10,
      "y": 41,
@@ -2336,7 +2336,7 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p10-crean. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "934nf3aa833",
+     "id": "q5cog8f4sbe",
      "type": "kicker",
      "x": 115.7,
      "y": 41,
@@ -2351,7 +2351,7 @@
      "font": "label"
     },
     {
-     "id": "fp0rhftp833",
+     "id": "9vq4v240sbe",
      "type": "headline",
      "x": 115.7,
      "y": 49,
@@ -2369,7 +2369,7 @@
      "color": "ink"
     },
     {
-     "id": "gfhhxi8w833",
+     "id": "sneyp0wcsbe",
      "type": "deck",
      "x": 115.7,
      "y": 99,
@@ -2385,7 +2385,7 @@
      "color": "ink"
     },
     {
-     "id": "yyb7g2sm833",
+     "id": "2y1g07l0sbe",
      "type": "dateline",
      "x": 115.7,
      "y": 123,
@@ -2400,7 +2400,7 @@
      "align": "left"
     },
     {
-     "id": "96q24t3l833",
+     "id": "2o558h5ksbe",
      "type": "byline",
      "x": 221.3,
      "y": 123,
@@ -2414,7 +2414,7 @@
      "font": "body"
     },
     {
-     "id": "3iairol1833",
+     "id": "382l260jsbe",
      "type": "pullquote",
      "x": 115.7,
      "y": 135,
@@ -2430,14 +2430,14 @@
      "align": "center"
     },
     {
-     "id": "bnylfu10833",
+     "id": "kfhhkvkysbe",
      "type": "body",
      "x": 10,
      "y": 176,
      "w": 206.3,
      "h": 289,
      "locked": false,
-     "text": "In February 1912, on the Great Ice Barrier of Antarctica, a petty officer of the Royal Navy named Thomas Crean left a tent in which a lieutenant was dying of scurvy and walked, alone, thirty-five miles to the nearest hut, through soft snow, with no food but a few biscuits and a stick of chocolate. It took him eighteen hours. He found two men at the hut, told them where the tent was, and the lieutenant lived. Crean had been in the navy since he was sixteen. He made little of it afterwards, and when he went home to Kerry he never spoke of any of it again.\nHe was born in 1877 at Gortacurraun, a farm above the village of Annascaul on the Dingle peninsula, and enlisted as a boy seaman in July 1893. In December 1901 his ship was at Lyttelton in New Zealand when Robert Falcon Scott's Discovery called there on the way south and needed a man. Crean volunteered, spent two seasons in the ice and 149 days in sledge harness, and when Scott went back in 1910 in the Terra Nova he asked for him by name.\nScott's journal is full of him. In March 1911 Crean, with two companions and four ponies, was camped on sea ice that broke up under them in the night. \"The sea was like a cauldron at the time of the break up,\" Scott wrote, \"and killer whales were putting their heads up on all sides.\" Crean jumped from floe to floe to reach the shore and bring help. That October Scott noted that he was \"perfectly happy, ready to do anything and go anywhere, the harder the work, the better.\"\nHe very nearly went to the Pole. On 3 January 1912, about 150 miles short of it, Scott chose the four men who would go on with him and sent the rest back. \"Poor old Crean wept,\" Scott wrote the next day, \"and even Lashly was affected.\" The three who turned for home, Lieutenant Edward Evans, the stoker William Lashly and Crean, had 750 miles to walk. Evans collapsed with scurvy. The other two hauled him on the sledge until they could haul no further, and then Crean set out on the walk described above. Evans wrote later that when he came round from a faint he found Crean's \"hot tears\" falling on his face. In November, when the search party went out to look for Scott, Crean was in it, and helped find the tent.\nKing George V gave Lashly and Crean the Albert Medal at Buckingham Palace in July 1913. Ten months later Crean was at sea again, as second officer of Ernest Shackleton's Endurance. The ship was crushed in the Weddell Sea ice and sank in November 1915; the twenty-eight men lived on the floes until April 1916 and then rowed to Elephant Island; and on 23 April Shackleton named the six who would sail an open boat 800 miles to South Georgia for help. \"Worsley, Crean, McNeish, McCarthy, Vincent, and myself.\" They landed after sixteen days on the wrong side of the island, and Shackleton, Worsley and Crean crossed its unmapped mountains on foot in thirty-six hours, without a tent, to reach the whaling station at Stromness. At one point, on a snow slope that seemed to end in a precipice, Shackleton asked the other two whether they should try it. \"They both replied at once, 'Try the slope.'\" At another they lowered Crean, the heaviest, through a waterfall. Shackleton wrote afterwards that on that march it often seemed to him that they were four, not three, and that Crean and Worsley had each privately felt the same. At Stromness Shackleton and Crean shared a room with electric light and two beds, and were so comfortable they could not sleep. Every man from the Endurance was brought home alive.\nCrean married Eileen Herlihy of Annascaul in September 1917, retired from the navy in 1920 after a fall affected his sight, and opened a public house in the village which he called the South Pole Inn. He put his medals away. There is no reliable record of his ever giving an interview. Kerry in the 1920s was not a place in which a man advertised twenty-seven years in the Royal Navy; his brother Cornelius, a sergeant of the Royal Irish Constabulary, was shot dead in an ambush in April 1920, and the pub was once ransacked by men who stopped when they found his photograph in naval uniform. He kept the bar, and in July 1938, aged sixty-one, fell ill with appendicitis. He was taken to Tralee, where there was no surgeon that day, and on to Cork, where the appendix was removed too late. He died on 27 July 1938 and is buried in the family tomb at Ballynacourty, outside the village. The Wellington Evening Post in New Zealand ran an obituary. The Irish papers hardly noticed.\nIt took sixty years. A biography in 2000, a one-man play, a bronze statue opposite the South Pole Inn in 2003, and in 2022 the Irish state's new marine research ship, built at Vigo for some €25 million, went into service as RV Tom Crean. Mount Crean in Victoria Land is 2,630 metres high, and on South Georgia the glacier the three men crossed carries his name. The pub still carries the name he gave it.",
+     "text": "In February 1912, on the Great Ice Barrier of Antarctica, a petty officer of the Royal Navy named Thomas Crean left a tent in which a lieutenant was dying of scurvy and walked, alone, thirty-five miles to the nearest hut, through soft snow, with no food but a few biscuits and a stick of chocolate. It took him eighteen hours. He found two men at the hut, told them where the tent was, and the lieutenant lived. Crean had been in the navy since he was sixteen. He made little of it afterwards, and when he went home to Kerry he never spoke of any of it again.\nHe was born in 1877 at Gortacurraun, a farm above the village of Annascaul on the Dingle peninsula, and enlisted as a boy seaman in July 1893. In December 1901 his ship was at Lyttelton in New Zealand when Robert Falcon Scott's Discovery called there on the way south and needed a man. Crean volunteered, spent two seasons in the ice and 149 days in sledge harness, and when Scott went back in 1910 in the Terra Nova he asked for him by name.\nScott's journal is full of him. In March 1911 Crean, with two companions and four ponies, was camped on sea ice that broke up under them in the night. \"The sea was like a cauldron at the time of the break up,\" Scott wrote, \"and killer whales were putting their heads up on all sides.\" Crean jumped from floe to floe to reach the shore and bring help. That October Scott noted that he was \"perfectly happy, ready to do anything and go anywhere, the harder the work, the better.\"\nHe very nearly went to the Pole. On 3 January 1912, about 150 miles short of it, Scott chose the four men who would go on with him and sent the rest back. \"Poor old Crean wept,\" Scott wrote the next day, \"and even Lashly was affected.\" The three who turned for home, Lieutenant Edward Evans, the stoker William Lashly and Crean, had 750 miles to walk. Evans collapsed with scurvy. The other two hauled him on the sledge until they could haul no further, and then Crean set out on the walk described above. Evans wrote later that when he came round from a faint he found Crean's \"hot tears\" falling on his face. In November, when the search party went out to look for Scott, Crean was in it, and helped find the tent.\nKing George V gave Lashly and Crean the Albert Medal at Buckingham Palace in July 1913. Ten months later Crean was at sea again, as second officer of Ernest Shackleton's Endurance. The ship was crushed in the Weddell Sea ice and sank in November 1915. The twenty-eight men lived on the floes until April 1916 and then rowed to Elephant Island, and on 23 April Shackleton named the six who would sail an open boat 800 miles to South Georgia for help. \"Worsley, Crean, McNeish, McCarthy, Vincent, and myself.\"\nThey landed after sixteen days on the wrong side of the island, and Shackleton, Worsley and Crean crossed its unmapped mountains on foot in thirty-six hours, without a tent, to reach the whaling station at Stromness. At one point, on a snow slope that seemed to end in a precipice, Shackleton asked the other two whether they should try it. \"They both replied at once, 'Try the slope.'\" At another they lowered Crean, the heaviest, through a waterfall. Shackleton wrote afterwards that on that march it often seemed to him that they were four, not three, and that Crean and Worsley had each privately felt the same. At Stromness Shackleton and Crean shared a room with electric light and two beds, and were so comfortable they could not sleep. Every man from the Endurance was brought home alive.\nCrean married Eileen Herlihy of Annascaul in September 1917, retired from the navy in 1920 after a fall affected his sight, and opened a public house in the village which he called the South Pole Inn. He put his medals away. There is no reliable record of his ever giving an interview. Kerry in the 1920s was not a place in which a man advertised twenty-seven years in the Royal Navy. His brother Cornelius, a sergeant of the Royal Irish Constabulary, was shot dead in an ambush in April 1920, and the pub was once ransacked by men who stopped when they found his photograph in naval uniform.\nHe kept the bar, and in July 1938, aged sixty-one, fell ill with appendicitis. He was taken to Tralee, where there was no surgeon that day, and on to Cork, where the appendix was removed too late. He died on 27 July 1938 and is buried in the family tomb at Ballynacourty, outside the village. The Wellington Evening Post in New Zealand ran an obituary. The Irish papers hardly noticed.\nIt took sixty years. A biography in 2000, a one-man play, a bronze statue opposite the South Pole Inn in 2003, and in 2022 the Irish state's new marine research ship, built at Vigo for some €25 million, went into service as RV Tom Crean. Mount Crean in Victoria Land is 2,630 metres high, and on South Georgia the glacier the three men crossed carries his name. The pub still carries the name he gave it.",
      "size": 9.5,
      "leading": 1.3,
      "columns": 4,
@@ -2452,7 +2452,7 @@
      "color": "ink"
     },
     {
-     "id": "f6b8sudr833",
+     "id": "h8ksjxfpsbe",
      "type": "image",
      "x": 220.67,
      "y": 166,
@@ -2473,7 +2473,7 @@
      "naturalH": 879
     },
     {
-     "id": "7lh4w7pw833",
+     "id": "es5nt8zasbe",
      "type": "box",
      "x": 220.67,
      "y": 242,
@@ -2489,7 +2489,7 @@
      "frame": "none"
     },
     {
-     "id": "07pxrhzf833",
+     "id": "m9ay0ailsbe",
      "type": "kicker",
      "x": 224.67,
      "y": 246,
@@ -2504,14 +2504,14 @@
      "font": "label"
     },
     {
-     "id": "1of6l2nk833",
+     "id": "z3dfoncdsbe",
      "type": "body",
      "x": 224.67,
      "y": 255,
      "w": 93.33,
      "h": 197,
      "locked": false,
-     "text": "The first of the twelve million was a girl from Cork. On the morning of 1 January 1892 the new immigration station on Ellis Island, in New York harbour, opened its doors, and the first person to be registered there, out of some 700 that day, was Annie Moore, off the Guion Line steamer Nevada from Queenstown, with her brothers Anthony, who was fifteen, and Philip, who was twelve. Their parents had gone ahead four years earlier and were waiting at 32 Monroe Street on the Lower East Side. A former Treasury official, Charles Hendley, had asked for the honour of writing the first entry in the register; the superintendent of immigration, Colonel Weber, gave her a ten-dollar gold piece; and the New York Times reported \"a little rosy-cheeked Irish girl\" of fifteen. Her baptismal record says she was seventeen. A younger child probably travelled cheaper.\nThen she disappeared into New York, and when Ireland and America came to look for her, a century later, they found the wrong woman. The Annie Moore honoured in the 1990s, with a bronze statue at Cobh unveiled by President Mary Robinson in 1993 and another on Ellis Island, was an Annie Moore who had gone west and died in a streetcar accident near Fort Worth, Texas, in 1924. In 2002 a genealogist named Megan Smolenyak, hired to check the story for a documentary, found that the Texas woman had been born in Illinois. Four years of searching later, in September 2006, she and the New York City Commissioner of Records announced the real one.\nThe real Annie Moore had never left Manhattan. She married Joseph Schayer, the son of German immigrants, who sold fish at the Fulton Market; she had eleven children, of whom five lived to grow up; and she died of heart failure on 6 December 1924, aged fifty, a few blocks from Monroe Street, where her parents had waited for her, so large by then, the family story goes, that the coffin went out through the window. She was buried in Calvary Cemetery in Queens, in a grave with no stone. In October 2008 her great-grandchildren put a Celtic cross of Irish limestone on it. The station she walked into burned down in 1897 with every record back to 1855. The register with her name in it was presumably lost with them, but the Nevada's passenger list, dated 2 January 1892, is in the National Archives in Washington, and there she is.",
+     "text": "The first of the twelve million was a girl from Cork. On the morning of 1 January 1892 the new immigration station on Ellis Island, in New York harbour, opened its doors. The first person to be registered there, out of some 700 that day, was Annie Moore, off the Guion Line steamer Nevada from Queenstown, with her brothers Anthony, who was fifteen, and Philip, who was twelve. Their parents had gone ahead four years earlier and were waiting at 32 Monroe Street on the Lower East Side. A former Treasury official, Charles Hendley, had asked for the honour of writing the first entry in the register. The superintendent of immigration, Colonel Weber, gave her a ten-dollar gold piece, and the New York Times reported \"a little rosy-cheeked Irish girl\" of fifteen. Her baptismal record says she was seventeen. A younger child probably travelled cheaper.\nThen she disappeared into New York, and when Ireland and America came to look for her, a century later, they found the wrong woman. The Annie Moore honoured in the 1990s, with a bronze statue at Cobh unveiled by President Mary Robinson in 1993 and another on Ellis Island, was an Annie Moore who had gone west and died in a streetcar accident near Fort Worth, Texas, in 1924. In 2002 a genealogist named Megan Smolenyak, hired to check the story for a documentary, found that the Texas woman had been born in Illinois. Four years of searching later, in September 2006, she and the New York City Commissioner of Records announced the real one.\nThe real Annie Moore had never left Manhattan. She married Joseph Schayer, the son of German immigrants, who sold fish at the Fulton Market. She had eleven children, of whom five lived to grow up. She died of heart failure on 6 December 1924, aged fifty, a few blocks from Monroe Street, where her parents had waited for her, so large by then, the family story goes, that the coffin went out through the window. She was buried in Calvary Cemetery in Queens, in a grave with no stone. In October 2008 her great-grandchildren put a Celtic cross of Irish limestone on it. The station she walked into burned down in 1897 with every record back to 1855. The register with her name in it was presumably lost with them, but the Nevada's passenger list, dated 2 January 1892, is in the National Archives in Washington, and there she is.",
      "size": 9,
      "leading": 1.4,
      "columns": 1,
@@ -2528,10 +2528,10 @@
    ]
   },
   {
-   "id": "58xwl48i833",
+   "id": "hm4klfy9sbe",
    "blocks": [
     {
-     "id": "pkbx4eup833",
+     "id": "rd817lffsbe",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2547,7 +2547,7 @@
      "color": "ink"
     },
     {
-     "id": "zrgai208833",
+     "id": "ef9707tqsbe",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -2563,7 +2563,7 @@
      "font": "label"
     },
     {
-     "id": "0waq02sx833",
+     "id": "j8owpzu8sbe",
      "type": "kicker",
      "x": 10,
      "y": 41,
@@ -2578,7 +2578,7 @@
      "font": "label"
     },
     {
-     "id": "2itfv4aj833",
+     "id": "3vz4kbmosbe",
      "type": "headline",
      "x": 10,
      "y": 49,
@@ -2596,7 +2596,7 @@
      "color": "ink"
     },
     {
-     "id": "36ak3p1p834",
+     "id": "jap2neu9sbe",
      "type": "dateline",
      "x": 10,
      "y": 79,
@@ -2611,7 +2611,7 @@
      "align": "left"
     },
     {
-     "id": "l5djrh0t834",
+     "id": "qz3oxuztsbe",
      "type": "image",
      "x": 221.3,
      "y": 41,
@@ -2633,14 +2633,14 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p11-tomas. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "n2lmqkmq834",
+     "id": "8widobsksbe",
      "type": "body",
      "x": 10,
      "y": 90,
      "w": 206.3,
      "h": 148,
      "locked": false,
-     "text": "Three miles off the end of the Dingle peninsula, across a sound that is often too rough to cross, lies an island five kilometres long and one wide, with a village at its eastern end looking back at the mainland and a white strand below the village where grey seals haul out. The Great Blasket was officially abandoned on 17 November 1953. On that day, by the count of the Blasket Centre on the shore opposite, there were twenty-one people left, four elderly women and seventeen men, and the state took them off to new houses at Dunquin. In 1911 there had been 160.\nThey had no shop, no doctor and no priest. They fished from naomhóga, canoes of tarred canvas on a lath frame, and grew potatoes in fields that were more stone than earth, and the earliest printed account of them, in 1756, reported five or six families and that nobody had died on the island for forty-five years. They spoke Irish, and that is why the world came to them. In 1905 the playwright J. M. Synge stayed in the King's house and wrote of the island rising \"like a mountain straight out of the sea\". In 1907 a Norwegian, Carl Marstrander, a pole-vaulter and a philologist, came for the language and stayed months; the islanders called him the Viking. On his advice an Englishman from the British Museum, Robin Flower, came in 1910 and kept coming for thirty years; they called him Bláithín, little flower. In 1923 a Cambridge classicist, George Thomson, arrived and wrote that it was as though Homer had come alive.\nMarstrander's teacher had been a fisherman named Tomás Ó Criomhthain, who had learned to write his own language in his forties. In 1917 another visitor, Brian Ó Ceallaigh, gave him books by Loti and Gorky to show him that the lives of fishermen could be written, and on New Year's Eve gave him his fountain pen. The result, An tOileánach, The Islandman, published in 1929, is one of the plainest and strangest books in any language: an old man setting down, without self-pity, every drowning, every seal hunt, every wake and every bad year of a life on a rock, because, as he wrote at the end, in Flower's translation, \"the like of us will never be again\". Within seven years two more islanders had written books that are still read, Muiris Ó Súilleabháin's Twenty Years A-Growing and Peig Sayers's Peig, which generations of Irish schoolchildren were made to study and have mostly forgiven. A village of 150 people with no electricity produced three classics in a decade.\nIt could not produce a future. The young went to Springfield, Massachusetts, where a corner of the city is called Hungry Hill and where West Kerry Irish was spoken for generations. By 1946 fewer than a third of the islanders were women. The school had closed in 1941 with six on the roll. Then, in January 1947, a young man named Seáinín Ó Cearna fell ill with meningitis. The radio telephone to the mainland was broken, a storm was blowing, and no doctor or priest could cross. He died on the island, and three of his cousins rowed the sound in the storm to fetch a coffin.",
+     "text": "Three miles off the end of the Dingle peninsula, across a sound that is often too rough to cross, lies an island five kilometres long and one wide, with a village at its eastern end looking back at the mainland and a white strand below the village where grey seals haul out. The Great Blasket was officially abandoned on 17 November 1953. On that day, by the count of the Blasket Centre on the shore opposite, there were twenty-one people left, four elderly women and seventeen men, and the state took them off to new houses at Dunquin. In 1911 there had been 160.\nThey had no shop, no doctor and no priest. They fished from naomhóga, canoes of tarred canvas on a lath frame, and grew potatoes in fields that were more stone than earth. The earliest printed account of them, in 1756, reported five or six families and that nobody had died on the island for forty-five years. They spoke Irish, and that is why the world came to them. In 1905 the playwright J. M. Synge stayed in the King's house and wrote of the island rising \"like a mountain straight out of the sea\". In 1907 a Norwegian, Carl Marstrander, a pole-vaulter and a philologist, came for the language and stayed months; the islanders called him the Viking. On his advice an Englishman from the British Museum, Robin Flower, came in 1910 and kept coming for thirty years; they called him Bláithín, little flower. In 1923 a Cambridge classicist, George Thomson, arrived and wrote that it was as though Homer had come alive.\nMarstrander's teacher had been a fisherman named Tomás Ó Criomhthain, who had learned to write his own language in his forties. In 1917 another visitor, Brian Ó Ceallaigh, gave him books by Loti and Gorky to show him that the lives of fishermen could be written, and on New Year's Eve gave him his fountain pen. The result, An tOileánach, The Islandman, published in 1929, is one of the plainest and strangest books in any language: an old man setting down, without self-pity, every drowning, every seal hunt, every wake and every bad year of a life on a rock, because, as he wrote at the end, in Flower's translation, \"the like of us will never be again\".\nWithin seven years two more islanders had written books that are still read, Muiris Ó Súilleabháin's Twenty Years A-Growing and Peig Sayers's Peig, which generations of Irish schoolchildren were made to study and have mostly forgiven. A village of 150 people with no electricity produced three classics in a decade.\nIt could not produce a future. The young went to Springfield, Massachusetts, where a corner of the city is called Hungry Hill and where West Kerry Irish was spoken for generations. By 1946 fewer than a third of the islanders were women. The school had closed in 1941 with six on the roll. Then, in January 1947, a young man named Seáinín Ó Cearna fell ill with meningitis. The radio telephone to the mainland was broken, a storm was blowing, and no doctor or priest could cross. He died on the island, and three of his cousins rowed the sound in the storm to fetch a coffin.",
      "size": 9.5,
      "leading": 1.3,
      "columns": 4,
@@ -2655,7 +2655,7 @@
      "color": "ink"
     },
     {
-     "id": "45pqx3n3834",
+     "id": "q8jlh09tsbe",
      "type": "body",
      "x": 221.3,
      "y": 144,
@@ -2677,7 +2677,7 @@
      "color": "ink"
     },
     {
-     "id": "lp4f3zj5834",
+     "id": "4ayfymjlsbe",
      "type": "rule",
      "x": 10,
      "y": 244,
@@ -2690,7 +2690,7 @@
      "color": "ink"
     },
     {
-     "id": "da7yjzfy834",
+     "id": "cqp50akhsbe",
      "type": "image",
      "x": 10,
      "y": 250,
@@ -2712,7 +2712,7 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p11-skellig. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "dibrzbrd834",
+     "id": "0emr0xpnsbe",
      "type": "kicker",
      "x": 115.7,
      "y": 250,
@@ -2727,7 +2727,7 @@
      "font": "label"
     },
     {
-     "id": "ml6ki27u834",
+     "id": "3y4l46e7sbe",
      "type": "headline",
      "x": 115.7,
      "y": 258,
@@ -2745,7 +2745,7 @@
      "color": "ink"
     },
     {
-     "id": "rn8sje3n834",
+     "id": "se12imz3sbe",
      "type": "dateline",
      "x": 115.7,
      "y": 288,
@@ -2760,14 +2760,14 @@
      "align": "left"
     },
     {
-     "id": "e33spddp834",
+     "id": "ddpwyjxnsbe",
      "type": "body",
      "x": 115.7,
      "y": 299,
      "w": 206.3,
      "h": 166,
      "locked": false,
-     "text": "Twelve kilometres out from the Kerry coast, beyond the end of the Iveragh peninsula, a pyramid of sandstone rises 218 metres out of the Atlantic. Some time between the sixth century and the eighth, nobody knows when, monks landed on it, cut six hundred steps up the rock, and built on a shelf near the top six beehive huts of dry stone, two oratories and a graveyard, with terraced gardens and cisterns to catch the rain. About twelve of them and an abbot lived there, on fish and seabirds and whatever the gardens gave, in what is called one of the most dramatic examples of the extremes of Christian monasticism. Most of it still stands, because nobody had a reason to take it down, and since 1978 the state has put back what the weather took.\nThe Vikings found it. The Annals of Ulster record under the year we count as 823 that \"Étgal of Scelec was carried off by the heathens, and died shortly afterwards of hunger and thirst.\" The monks stayed on for nearly four centuries more; by about 1200 they had moved to the mainland at Ballinskelligs, and the rock became a place of pilgrimage, dedicated by then to St Michael, who is given high places.\nThen it became a place of work. In 1821 the Ballast Board bought the rock from the Butlers of Waterville for £780 to build two lighthouses, the blasting of the road killed a workman named Peter Cane in 1825, and in the early months of 1826 forty men were stranded on the island for a month \"without victuals or fuel\". The lights were first shown on 4 December 1826; finished the next year at a cost of £41,651, they were the dearest lighthouses in nineteenth-century Ireland, and for most of the century keepers' families lived on the rock; there is a gravestone of 1871 for one family in the ruined church. George Bernard Shaw, who went out by boat in September 1910, wrote to a friend of \"an incredible, impossible, mad place\" that was \"part of our dream world\". The lower light became automatic on 22 April 1987, and the last keepers left.\nThe visitors did not. The state, which owns the island and had it inscribed on the World Heritage list in 1996, lets fifteen licensed boats land 180 people a day between mid-May and the end of September, weather permitting; the weather usually keeps a season's visitors below seventy per cent of that. There is no handrail on the 618 steps. Two visitors fell to their deaths in 2009, and the safety review that followed recommended plainer warnings and no fences. Puffins nest beside the steps from May into July. On Little Skellig, little more than a kilometre away, some thirty-five thousand pairs of gannets make one of the four or five largest colonies in the world, and the rock is white with them. Two Star Wars films were shot on the big island in 2014 and 2015, and the boats are often booked well ahead. The monks would have understood the queue, if not the reason.",
+     "text": "Twelve kilometres out from the Kerry coast, beyond the end of the Iveragh peninsula, a pyramid of sandstone rises 218 metres out of the Atlantic. Some time between the sixth century and the eighth, nobody knows when, monks landed on it, cut six hundred steps up the rock, and built on a shelf near the top six beehive huts of dry stone, two oratories and a graveyard, with terraced gardens and cisterns to catch the rain. About twelve of them and an abbot lived there, on fish and seabirds and whatever the gardens gave, in what is called one of the most dramatic examples of the extremes of Christian monasticism. Most of it still stands, because nobody had a reason to take it down, and since 1978 the state has put back what the weather took.\nThe Vikings found it. The Annals of Ulster record under the year we count as 823 that \"Étgal of Scelec was carried off by the heathens, and died shortly afterwards of hunger and thirst.\" The monks stayed on for nearly four centuries more. By about 1200 they had moved to the mainland at Ballinskelligs, and the rock became a place of pilgrimage, dedicated by then to St Michael, who is given high places.\nThen it became a place of work. In 1821 the Ballast Board bought the rock from the Butlers of Waterville for £780 to build two lighthouses. The blasting of the road killed a workman named Peter Cane in 1825, and in the early months of 1826 forty men were stranded on the island for a month \"without victuals or fuel\". The lights were first shown on 4 December 1826; finished the next year at a cost of £41,651, they were the dearest lighthouses in nineteenth-century Ireland, and for most of the century keepers' families lived on the rock. There is a gravestone of 1871 for one family in the ruined church. George Bernard Shaw, who went out by boat in September 1910, wrote to a friend of \"an incredible, impossible, mad place\" that was \"part of our dream world\". The lower light became automatic on 22 April 1987, and the last keepers left.\nThe visitors did not. The state, which owns the island and had it inscribed on the World Heritage list in 1996, lets fifteen licensed boats land 180 people a day between mid-May and the end of September, weather permitting. The weather usually keeps a season's visitors below seventy per cent of that. There is no handrail on the 618 steps. Two visitors fell to their deaths in 2009, and the safety review that followed recommended plainer warnings and no fences. Puffins nest beside the steps from May into July. On Little Skellig, little more than a kilometre away, some thirty-five thousand pairs of gannets make one of the four or five largest colonies in the world, and the rock is white with them. Two Star Wars films were shot on the big island in 2014 and 2015, and the boats are often booked well ahead. The monks would have understood the queue, if not the reason.",
      "size": 9.5,
      "leading": 1.3,
      "columns": 4,
@@ -2782,7 +2782,7 @@
      "color": "ink"
     },
     {
-     "id": "s3s1qw3j834",
+     "id": "w5zxbem4sbe",
      "type": "stat",
      "x": 10,
      "y": 366,
@@ -2797,7 +2797,7 @@
      "align": "left"
     },
     {
-     "id": "eio3bdii834",
+     "id": "a84ax95csbe",
      "type": "image",
      "x": 10,
      "y": 400,
@@ -2821,10 +2821,10 @@
    ]
   },
   {
-   "id": "enabtf7k833",
+   "id": "3hgvq3zdsbe",
    "blocks": [
     {
-     "id": "934iwr8s834",
+     "id": "trua4ressbe",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2840,7 +2840,7 @@
      "color": "ink"
     },
     {
-     "id": "rqd7ddh2834",
+     "id": "qmurkkegsbe",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -2856,7 +2856,7 @@
      "font": "label"
     },
     {
-     "id": "a5h9ptd2834",
+     "id": "huu5315nsbe",
      "type": "kicker",
      "x": 10,
      "y": 41,
@@ -2871,7 +2871,7 @@
      "font": "label"
     },
     {
-     "id": "ap34aaei834",
+     "id": "udn9cj1rsbe",
      "type": "headline",
      "x": 10,
      "y": 49,
@@ -2889,7 +2889,7 @@
      "color": "ink"
     },
     {
-     "id": "ztc3f6po834",
+     "id": "i8iccyflsbe",
      "type": "dateline",
      "x": 10,
      "y": 79,
@@ -2904,7 +2904,7 @@
      "align": "left"
     },
     {
-     "id": "q8x3j7xl834",
+     "id": "zq4behtosbe",
      "type": "image",
      "x": 221.3,
      "y": 41,
@@ -2926,7 +2926,7 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p12-chalice. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "jv7wre3r834",
+     "id": "typn1i88sbe",
      "type": "body",
      "x": 10,
      "y": 90,
@@ -2948,7 +2948,7 @@
      "color": "ink"
     },
     {
-     "id": "afe2rxyg834",
+     "id": "mimuwoe9sbf",
      "type": "body",
      "x": 221.3,
      "y": 144,
@@ -2970,7 +2970,7 @@
      "color": "ink"
     },
     {
-     "id": "9jllo4yf834",
+     "id": "087yn46csbf",
      "type": "rule",
      "x": 10,
      "y": 244,
@@ -2983,7 +2983,7 @@
      "color": "ink"
     },
     {
-     "id": "99r4183e834",
+     "id": "ha528azqsbf",
      "type": "image",
      "x": 10,
      "y": 250,
@@ -3005,7 +3005,7 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p12-semple. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "guonlmrs834",
+     "id": "cju4ivdosbf",
      "type": "kicker",
      "x": 115.7,
      "y": 250,
@@ -3020,7 +3020,7 @@
      "font": "label"
     },
     {
-     "id": "2n5vf730834",
+     "id": "xawif236sbf",
      "type": "headline",
      "x": 115.7,
      "y": 258,
@@ -3038,7 +3038,7 @@
      "color": "ink"
     },
     {
-     "id": "mo0nm5q2834",
+     "id": "dlzz4ytvsbf",
      "type": "dateline",
      "x": 115.7,
      "y": 288,
@@ -3053,7 +3053,7 @@
      "align": "left"
     },
     {
-     "id": "7s2maf4a834",
+     "id": "808bp7tnsbf",
      "type": "body",
      "x": 115.7,
      "y": 299,
@@ -3075,7 +3075,7 @@
      "color": "ink"
     },
     {
-     "id": "fh9im18o834",
+     "id": "c4b8rir2sbf",
      "type": "stat",
      "x": 10,
      "y": 366,
@@ -3090,7 +3090,7 @@
      "align": "left"
     },
     {
-     "id": "mwm6waq7834",
+     "id": "ysecz29vsbf",
      "type": "image",
      "x": 10,
      "y": 400,
@@ -3113,10 +3113,10 @@
    ]
   },
   {
-   "id": "vcj8iph9833",
+   "id": "oa80pu25sbe",
    "blocks": [
     {
-     "id": "aa18kwb3834",
+     "id": "u528nvo1sbf",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3132,7 +3132,7 @@
      "color": "ink"
     },
     {
-     "id": "fnfre5di834",
+     "id": "j3i4ua63sbf",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -3148,7 +3148,7 @@
      "font": "label"
     },
     {
-     "id": "p47qowvq834",
+     "id": "phjx839tsbf",
      "type": "headline",
      "x": 10,
      "y": 40,
@@ -3166,7 +3166,7 @@
      "color": "ink"
     },
     {
-     "id": "9grs68tj834",
+     "id": "ndfarifssbf",
      "type": "deck",
      "x": 10,
      "y": 74,
@@ -3182,7 +3182,7 @@
      "color": "ink"
     },
     {
-     "id": "718wwojb834",
+     "id": "5gh0ny5ksbf",
      "type": "dateline",
      "x": 221.3,
      "y": 74,
@@ -3197,7 +3197,7 @@
      "align": "right"
     },
     {
-     "id": "93stdlgb834",
+     "id": "oellkscosbf",
      "type": "byline",
      "x": 10,
      "y": 90,
@@ -3211,7 +3211,7 @@
      "font": "body"
     },
     {
-     "id": "wzrrn6sr834",
+     "id": "ehvxpk35sbf",
      "type": "image",
      "x": 168.5,
      "y": 99,
@@ -3233,7 +3233,7 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p13-wrecks. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "rv2lhquo834",
+     "id": "8f1vmqp2sbf",
      "type": "body",
      "x": 10,
      "y": 99,
@@ -3255,7 +3255,7 @@
      "color": "ink"
     },
     {
-     "id": "486hu67t834",
+     "id": "3k33ub72sbf",
      "type": "body",
      "x": 10,
      "y": 222,
@@ -3277,7 +3277,7 @@
      "color": "ink"
     },
     {
-     "id": "pj5naubo834",
+     "id": "4fu7oefbsbf",
      "type": "pullquote",
      "x": 221.3,
      "y": 222,
@@ -3293,7 +3293,7 @@
      "align": "center"
     },
     {
-     "id": "9bki22le834",
+     "id": "y6krpi5rsbf",
      "type": "stat",
      "x": 221.3,
      "y": 285,
@@ -3308,7 +3308,7 @@
      "align": "left"
     },
     {
-     "id": "w45oa9rb834",
+     "id": "qp3k026esbf",
      "type": "image",
      "x": 221.3,
      "y": 332,
@@ -3331,10 +3331,10 @@
    ]
   },
   {
-   "id": "o617pmzo833",
+   "id": "g2otijmrsbe",
    "blocks": [
     {
-     "id": "v37frczc834",
+     "id": "3z596el4sbf",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3350,7 +3350,7 @@
      "color": "ink"
     },
     {
-     "id": "get7he4w834",
+     "id": "wr0b9665sbf",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -3366,7 +3366,7 @@
      "font": "label"
     },
     {
-     "id": "mxgnoo4p834",
+     "id": "8jel8e7isbf",
      "type": "dateline",
      "x": 10,
      "y": 41,
@@ -3381,7 +3381,7 @@
      "align": "left"
     },
     {
-     "id": "bf9ot5wj834",
+     "id": "j4ci7c5dsbf",
      "type": "headline",
      "x": 10,
      "y": 50,
@@ -3399,7 +3399,7 @@
      "color": "ink"
     },
     {
-     "id": "gxv0y8zi834",
+     "id": "ucbngl9nsbf",
      "type": "body",
      "x": 10,
      "y": 70,
@@ -3421,7 +3421,7 @@
      "color": "ink"
     },
     {
-     "id": "vs3cv8zs834",
+     "id": "fczl0fi0sbf",
      "type": "dateline",
      "x": 168.5,
      "y": 41,
@@ -3436,7 +3436,7 @@
      "align": "left"
     },
     {
-     "id": "wghhewde834",
+     "id": "jpcx8j0asbf",
      "type": "headline",
      "x": 168.5,
      "y": 50,
@@ -3454,7 +3454,7 @@
      "color": "ink"
     },
     {
-     "id": "fijziafa834",
+     "id": "nmjwvuqusbf",
      "type": "body",
      "x": 168.5,
      "y": 70,
@@ -3476,7 +3476,7 @@
      "color": "ink"
     },
     {
-     "id": "j2tqawtn834",
+     "id": "66qkd09ssbf",
      "type": "rule",
      "x": 166,
      "y": 41,
@@ -3489,7 +3489,7 @@
      "color": "ink"
     },
     {
-     "id": "884q27c0834",
+     "id": "9ac514tvsbf",
      "type": "box",
      "x": 10,
      "y": 243,
@@ -3505,7 +3505,7 @@
      "frame": "none"
     },
     {
-     "id": "g8r0dp73834",
+     "id": "6wm3dq2msbf",
      "type": "kicker",
      "x": 14,
      "y": 247,
@@ -3520,7 +3520,7 @@
      "font": "label"
     },
     {
-     "id": "75868gq9834",
+     "id": "ts2putctsbf",
      "type": "body",
      "x": 14,
      "y": 255.5,
@@ -3542,7 +3542,7 @@
      "color": "ink"
     },
     {
-     "id": "x2rqbb0n834",
+     "id": "lb6pyi4dsbf",
      "type": "image",
      "x": 168,
      "y": 243,
@@ -3563,7 +3563,7 @@
      "naturalH": 1181
     },
     {
-     "id": "zrw1bj7a834",
+     "id": "5af0vz7isbf",
      "type": "box",
      "x": 10,
      "y": 349,
@@ -3579,7 +3579,7 @@
      "frame": "none"
     },
     {
-     "id": "f2tq2n5m834",
+     "id": "4ngcgb33sbf",
      "type": "kicker",
      "x": 14,
      "y": 353,
@@ -3594,7 +3594,7 @@
      "font": "label"
     },
     {
-     "id": "ssg6ppe3834",
+     "id": "8es1gloesbf",
      "type": "body",
      "x": 14,
      "y": 361.5,
@@ -3616,7 +3616,7 @@
      "color": "ink"
     },
     {
-     "id": "b3sq86ww834",
+     "id": "rk3csxn2sbf",
      "type": "box",
      "x": 168,
      "y": 349,
@@ -3632,7 +3632,7 @@
      "frame": "none"
     },
     {
-     "id": "3olxbzbe834",
+     "id": "4mpjxgsosbf",
      "type": "kicker",
      "x": 172,
      "y": 353,
@@ -3647,14 +3647,14 @@
      "font": "label"
     },
     {
-     "id": "vuifx8vh834",
+     "id": "6jvopwd1sbf",
      "type": "body",
      "x": 172,
      "y": 361.5,
      "w": 146,
      "h": 91,
      "locked": false,
-     "text": "All figures as published in late 2026; they will have moved by the time you read this, which is why they are dated.\nA pint of stout in a pub, €6.33 (lager €6.75); a litre of petrol, €1.96 (diesel €2.16); two litres of milk, €2.37: the Central Statistics Office's national average prices for November 2026, published 10 December 2026.\nA 90-minute adult fare on Dublin's buses, trams and trains with a Leap card, €2.00 in December 2026, capped at €6 a day.\nThe minimum wage, €14.15 an hour, from 1 January 2026. The full contributory state pension, €299.30 a week in 2026, €309.30 at eighty. A television licence, €160 a year in 2026, unchanged since 2008.\nThe median price of a home bought in the twelve months to September 2026, €400,000 across the state: €680,000 in Dún Laoghaire-Rathdown, the dearest county, and €200,000 in Longford, the cheapest (CSO, 18 November 2026).\nConsumer prices rose 4.2 per cent in the year to November 2026.\nMeasured in work at that minimum wage, before tax: a pint is 27 minutes, two litres of milk ten, a bus fare eight and a half, and the median home about 28,300 hours, which is nearly fourteen years of 39-hour weeks without a holiday.\nAnd some prices from the stories in this issue: a walk across the Ha'penny Bridge, a halfpenny in 1816 (page 3); the Choctaw gift, $170 in New York's accounts (page 4); a whole skeleton of the giant deer, £38 in 1847 (page 5); the Skellig lighthouses, £41,651 when finished in 1827 (page 11); and the Crown Jewels, a reward of £1,000 in 1907, never claimed (page 2).",
+     "text": "All figures as published in late 2026; they will have moved by the time you read this, which is why they are dated.\nA pint of stout in a pub, €6.33 (lager €6.75); a litre of petrol, €1.96 (diesel €2.16); two litres of milk, €2.37: the Central Statistics Office's national average prices for November 2026, published 10 December 2026.\nA 90-minute adult fare on Dublin's buses, trams and trains with a Leap card, €2.00 in December 2026, capped at €6 a day.\nThe minimum wage, €14.15 an hour, from 1 January 2026. The full contributory state pension, €299.30 a week in 2026, €309.30 at eighty. A television licence, €160 a year in 2026, unchanged since 2008.\nThe median price of a home bought in the twelve months to September 2026, €400,000 across the state: €680,000 in Dún Laoghaire-Rathdown, the dearest county, and €200,000 in Longford, the cheapest (CSO, 18 November 2026).\nConsumer prices rose 4.2 per cent in the year to November 2026.\nMeasured in work at that minimum wage, before tax: a pint is 27 minutes, two litres of milk ten, a bus fare eight and a half, and the median home about 28,300 hours, which is nearly fourteen years of 39-hour weeks without a holiday.\nAnd some prices from the stories in this issue: a walk across the Ha'penny Bridge, a halfpenny in 1816 (page 3); the Choctaw gift, $170 in New York's accounts (page 4); a whole skeleton of the giant deer, £38 in 1847 (page 5); the Skellig lighthouses, £41,651 when finished in 1827 (page 11); and the star and badge of the Crown Jewels, some £30,000 by the police notice of 1907, never seen again (page 2).",
      "size": 8.6,
      "leading": 1.38,
      "columns": 2,
@@ -3671,10 +3671,10 @@
    ]
   },
   {
-   "id": "l39ghxx8833",
+   "id": "i0srkexvsbe",
    "blocks": [
     {
-     "id": "97edptt3834",
+     "id": "tlcfav3bsbf",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3690,7 +3690,7 @@
      "color": "ink"
     },
     {
-     "id": "p3fcikq0834",
+     "id": "h49ujwvusbf",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -3706,7 +3706,7 @@
      "font": "label"
     },
     {
-     "id": "y6j8h5vn834",
+     "id": "fdtot8cysbf",
      "type": "wordsearch",
      "x": 10,
      "y": 41,
@@ -3723,7 +3723,7 @@
      "color": "accent"
     },
     {
-     "id": "iiiilnbd834",
+     "id": "c3wv0sndsbf",
      "type": "box",
      "x": 168.5,
      "y": 41,
@@ -3739,7 +3739,7 @@
      "frame": "none"
     },
     {
-     "id": "q6ilmmha834",
+     "id": "qw8l4u0hsbf",
      "type": "kicker",
      "x": 173.5,
      "y": 47,
@@ -3754,7 +3754,7 @@
      "font": "label"
     },
     {
-     "id": "nvyitl8o834",
+     "id": "8bdp8b32sbf",
      "type": "body",
      "x": 173.5,
      "y": 59,
@@ -3776,7 +3776,7 @@
      "color": "ink"
     },
     {
-     "id": "k7741b9p834",
+     "id": "aotpr3a3sbf",
      "type": "sectionhead",
      "x": 10,
      "y": 248,
@@ -3792,7 +3792,7 @@
      "font": "label"
     },
     {
-     "id": "wzajwv2r834",
+     "id": "5y0v0jc5sbf",
      "type": "image",
      "x": 10,
      "y": 266,
@@ -3813,7 +3813,7 @@
      "naturalH": 1016
     },
     {
-     "id": "ppldfoj8834",
+     "id": "3gory33wsbf",
      "type": "body",
      "x": 115.7,
      "y": 266,
@@ -3835,7 +3835,7 @@
      "color": "ink"
     },
     {
-     "id": "5z4xxfge834",
+     "id": "5izhowsgsbf",
      "type": "body",
      "x": 115.7,
      "y": 372,
@@ -3857,7 +3857,7 @@
      "color": "ink"
     },
     {
-     "id": "5qqwrz7j834",
+     "id": "i0jaf5hmsbf",
      "type": "image",
      "x": 10,
      "y": 358,
@@ -3880,10 +3880,10 @@
    ]
   },
   {
-   "id": "ls0enygr833",
+   "id": "7zavjkvosbe",
    "blocks": [
     {
-     "id": "rw0k8huj834",
+     "id": "7chumqkisbf",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3899,7 +3899,7 @@
      "color": "ink"
     },
     {
-     "id": "rnc4ljfx834",
+     "id": "e1mj91fssbf",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -3915,7 +3915,7 @@
      "font": "label"
     },
     {
-     "id": "brvs5e0f834",
+     "id": "5xjnq9i2sbf",
      "type": "headline",
      "x": 10,
      "y": 42,
@@ -3933,7 +3933,7 @@
      "color": "ink"
     },
     {
-     "id": "01x20rg3834",
+     "id": "kzvx8mb2sbf",
      "type": "deck",
      "x": 10,
      "y": 88,
@@ -3949,7 +3949,7 @@
      "color": "ink"
     },
     {
-     "id": "xihd3n6a834",
+     "id": "8nhugnd3sbf",
      "type": "image",
      "x": 10,
      "y": 108,
@@ -3971,7 +3971,7 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p16-popocatepetl. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "uzg87b1i834",
+     "id": "xxfjxgtksbf",
      "type": "box",
      "x": 10,
      "y": 310,
@@ -3987,7 +3987,7 @@
      "frame": "none"
     },
     {
-     "id": "67xolrjm834",
+     "id": "3e0xkuamsbf",
      "type": "kicker",
      "x": 15,
      "y": 316,
@@ -4002,7 +4002,7 @@
      "font": "label"
     },
     {
-     "id": "rgkcp94d834",
+     "id": "totqbysasbf",
      "type": "body",
      "x": 15,
      "y": 327,
@@ -4024,7 +4024,7 @@
      "color": "ink"
     },
     {
-     "id": "rx4av7jv834",
+     "id": "j5ngg8vssbf",
      "type": "kicker",
      "x": 115.33,
      "y": 310,
@@ -4039,7 +4039,7 @@
      "font": "label"
     },
     {
-     "id": "kp2k6rfp834",
+     "id": "plkm4d40sbf",
      "type": "body",
      "x": 115.33,
      "y": 321,
@@ -4061,7 +4061,7 @@
      "color": "ink"
     },
     {
-     "id": "ilzkpnpu834",
+     "id": "0xf8bh3bsbf",
      "type": "kicker",
      "x": 10,
      "y": 224,
@@ -4076,7 +4076,7 @@
      "font": "label"
     },
     {
-     "id": "ohy9x28z834",
+     "id": "71mwkzrxsbf",
      "type": "body",
      "x": 10,
      "y": 233,
@@ -4098,7 +4098,7 @@
      "color": "ink"
     },
     {
-     "id": "xi1xedyt834",
+     "id": "hsbahcehsbf",
      "type": "kicker",
      "x": 220.67,
      "y": 224,
@@ -4113,7 +4113,7 @@
      "font": "label"
     },
     {
-     "id": "ekyeksms834",
+     "id": "3q5j0trbsbf",
      "type": "body",
      "x": 220.67,
      "y": 233,
@@ -4135,7 +4135,7 @@
      "color": "ink"
     },
     {
-     "id": "ud9zs4tk834",
+     "id": "tjeqf4ndsbf",
      "type": "kicker",
      "x": 220.67,
      "y": 310,
@@ -4150,7 +4150,7 @@
      "font": "label"
     },
     {
-     "id": "7bhc2ja7834",
+     "id": "m3lcgplgsbf",
      "type": "body",
      "x": 220.67,
      "y": 321,
@@ -4176,6 +4176,6 @@
  ],
  "library": {
   "key": "003-ireland",
-  "revision": "2026-12-15T03:11:13Z"
+  "revision": "2026-12-15T03:17:55Z"
  }
 }
