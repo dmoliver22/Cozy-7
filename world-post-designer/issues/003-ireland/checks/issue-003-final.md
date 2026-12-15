@@ -112,3 +112,7 @@ When they arrive:
 ## Published
 
 The designer artifact is republished with Issue 003 in the issue library: the four issue files, the maps, the drawings and the credits. The pictures are added when they arrive.
+
+Checked in a local copy of the designer: Issue 003 appears under Written issues, opens in Society, Expedition and Headline without console errors, and Issue 002 still opens as before.
+
+The notice shown when a written issue opens used to say that every picture frame carried a picture. It now counts the empty frames instead; for Issue 003 it reads "17 of its 28 picture frames are still waiting for their pictures". The Issue 003 library note says the same.
