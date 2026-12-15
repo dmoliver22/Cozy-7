@@ -33,6 +33,6 @@ export default {
     { remove: { type: 'body', nth: 3 } },
     { add: { type: 'image', x: 10, y: 400, w: 100.7, h: 55, img: 'p11-village', posY: 60,
       caption: 'The village on the Great Blasket in 1960, seven years after it was left, with Dunquin and the mainland across the sound. Most of the houses have no roofs now.',
-      credit: 'PHOTOGRAPH: GEOGRAPH · CC BY-SA 2.0' } }
+      credit: 'PHOTOGRAPH: M J RICHARDSON, JULY 1960 · CC BY-SA 2.0' } }
   ]
 };

@@ -1,6 +1,6 @@
 # Fact-check C — Issue 003 (Ireland), pages 12–16
 
-Checked 15 December 2026 against `research_notes/` (file:line), the Dictionary of Irish Biography text of the Behan entry (`dib/behan-dib.txt`, line numbers), the raw files the researchers downloaded (Shields & Fitzgerald 1989 text, Hansard 1872 and 1909 texts, CELT's Statute of Kilkenny, Dunn's *Táin*, the Parting Glass wikitext, Mrs Beeton, the CSO and Met Éireann pages; all under the scratchpad's `issue003/a4`, `a6`, `a7`), and the copy of pages 1–11 for the quiz. Rainfall averages recomputed from the IIP file with a short Python script (both from the derived CSV and from the raw monthly station files in the Met Éireann zip): Armagh 818.34 mm and Valentia 1,447.59 mm a year over 1850–2010 (161 years), so the chart's "818" and "1,448" are right; Valentia/Armagh = 1.77. Weekdays and day counts computed in Python. Sunrise, sunset and the equinox were already checked and are not repeated. Web checks: FETCHCOUNT fetches in all, every one to en.wikipedia.org (`action=raw` wikitext); no host answered 429; api.parliament.uk, www.loc.gov and www.gutenberg.org were not needed because the researchers' downloads of Hansard and Gutenberg texts were on disk. Verdicts: SUPPORTED · SUPPORTED (Low confidence) (the note itself flags the source as secondary, "via search", enthusiast or OPEN) · NOT IN NOTES (with the web or general-knowledge result where one was obtained) · CONTRADICTED (by the notes, a source, arithmetic or another page). Abbreviations: found = found-chalice-leviathan-bogbodies.md; warm = warm-hurling-song-shorts-almanac.md; ledger = ledger-armagh-bigwind.md; front = front-jewels-newgrange.md; letter = letter-odonovan-bmh-famine.md; people = people-crean-moore-nature.md; place = place-blaskets-skellig.md; wrong = wrong-evictions-choctaw.md; DIB = dib/behan-dib.txt; S&F = a7/shields_fitzgerald_1989_text.txt; WP = Wikipedia (article named).
+Checked 15 December 2026 against `research_notes/` (file:line), the Dictionary of Irish Biography text of the Behan entry (`dib/behan-dib.txt`, line numbers), the raw files the researchers downloaded (Shields & Fitzgerald 1989 text, Hansard 1872 and 1909 texts, CELT's Statute of Kilkenny, Dunn's *Táin*, the Parting Glass wikitext, Mrs Beeton, the CSO and Met Éireann pages; all under the scratchpad's `issue003/a4`, `a6`, `a7`), and the copy of pages 1–11 for the quiz. Rainfall averages recomputed from the IIP file with a short Python script (both from the derived CSV and from the raw monthly station files in the Met Éireann zip): Armagh 818.34 mm and Valentia 1,447.59 mm a year over 1850–2010 (161 years), so the chart's "818" and "1,448" are right; Valentia/Armagh = 1.77. Weekdays and day counts computed in Python. Sunrise, sunset and the equinox were already checked and are not repeated. Web checks: 6 fetches in all. en.wikipedia.org, 4 (`action=raw` wikitext of Ardagh Hoard, Sam Maguire Cup and Gaelic Athletic Association; the fourth, Anemometer, answered HTTP 429, after which no further request went to that host, so the planned Wikipedia checks of the anemometer, Parícutin and the Mexico teaser fell back on general knowledge and are marked so); api.parliament.uk, 2 (historic Hansard people pages for James O'Mara and his 1903 contributions). www.loc.gov and www.gutenberg.org were not needed: the researchers' downloads of Hansard, Dunn's *Táin* and Mrs Beeton were on disk. Verdicts: SUPPORTED · SUPPORTED (Low confidence) (the note itself flags the source as secondary, "via search", enthusiast or OPEN) · NOT IN NOTES (with the web or general-knowledge result where one was obtained) · CONTRADICTED (by the notes, a source, arithmetic or another page). Abbreviations: found = found-chalice-leviathan-bogbodies.md; warm = warm-hurling-song-shorts-almanac.md; ledger = ledger-armagh-bigwind.md; front = front-jewels-newgrange.md; letter = letter-odonovan-bmh-famine.md; people = people-crean-moore-nature.md; place = place-blaskets-skellig.md; wrong = wrong-evictions-choctaw.md; DIB = dib/behan-dib.txt; S&F = a7/shields_fitzgerald_1989_text.txt; WP = Wikipedia (article named).
 
 ---
 
@@ -151,3 +151,228 @@ Checked 15 December 2026 against `research_notes/` (file:line), the Dictionary o
 | Credit "SAMUEL WALTERS AND THOMAS FAIRLAND, 1839 · NATIONAL MARITIME MUSEUM, GREENWICH · PUBLIC DOMAIN" | SUPPORTED | ledger:244 | none |
 | Chart caption "Rain, year by year, 1850 to 2010, at Armagh ... and at Valentia Observatory ... from the homogenised Island of Ireland series. The thick line is the ten-year average"; chart labels "average 818 mm" and "average 1,448 mm" | SUPPORTED (one caveat) | ledger:108, 112; drawings/rainfall.py computes the means from the same CSV; recomputed 818.34 and 1,447.59. Caveat: the IIP station metadata (in the zip) starts Valentia's own gauge at Knightstown in 1861, so the series' Valentia values for 1850–60 are not from Valentia, while the body says its record "began on 8 October 1860". | Add to the caption: "(Valentia's line before 1861 is filled in from other records)" |
 | Credit "DATA: MET ÉIREANN / MAYNOOTH UNIVERSITY (NOONE AND OTHERS, 2016)" | SUPPORTED (licence to confirm) | ledger:108 ("confirm before print") | Confirm the licence |
+
+---
+
+## Page 14 · THE TABLE: "The Parting Glass"
+
+| Claim (short quote) | Verdict | Evidence | Suggested fix |
+|---|---|---|---|
+| Headline "Good night and joy be with you all"; dateline "1650s · 1820 · 1959" | SUPPORTED | warm:78, 80, 83 | none |
+| "It is sung at the end of weddings and at the end of funerals" | NOT IN NOTES (colour) | — | none |
+| "The earliest text that resembles it is a Scottish broadside of the 1650s, 'Neighbours farewel to his friends'" | SUPPORTED (Low confidence on "Scottish" and "1650s") | warm:78: "1654 or c.1670"; a6/parting_glass.wikitext line 89 gives the same two datings and does not call the broadside Scottish | "a broadside of 1654 (or about 1670, by another dating)" |
+| "a fragment of the first verse was printed in David Herd's collection of Scottish songs in 1776" | SUPPORTED (loosely) | warm:78 (Herd vol. 2, p. 225); the wikitext prints Herd's fragment: it shares the "for want of wit" lines with today's first verse, but is not "the first verse" | "a fragment of it was printed ..." |
+| "Sir Walter Scott printed a scrap of it as the last words of a Border reiver hanged about 1600, which is a good story with no evidence behind it" | SUPPORTED | warm:79 | none |
+| "The tune, in a minor key, is first found in a Glasgow fiddler's collection of 1782 under the name 'The Peacock'" | SUPPORTED / NOT IN NOTES ("Glasgow fiddler") | warm:81 (James Aird, *Selection of Scots, English, Irish and Foreign Airs*, vol. 2, 1782, p. 6); nothing in the notes makes Aird a fiddler or places him in Glasgow | "in James Aird's collection of airs of 1782" |
+| "and Robert Burns knew it as 'Good night, and joy be wi' ye a''; Haydn arranged it in 1805" | CONTRADICTED | warm:81: Burns "names the older air", which Haydn arranged; wikitext line 188: Burns's name "appears to refer to the 17th century melody", and Haydn arranged "the older melody" — not "The Peacock" | "Robert Burns and Haydn (in 1805) knew an older air of the same name, 'Good night, and joy be wi' ye a''." |
+| "Until Auld Lang Syne took over, it was the song Scots sang last" | SUPPORTED | warm:80 ("Scotland's parting song before 'Auld Lang Syne'") | none |
+| "the verses we sing now were printed together for the first time in a Glasgow chapbook of about 1820, then on a Cork broadside of the 1830s, and then in Dublin, where a printer in the 1840s sold it as 'A New Song caled the Parting Glass', spelling and all" | SUPPORTED | warm:80 (Duncan c.1815–22; Baird, Cork, 1830s; Birmingham, Dublin, "1840s–50s"); wikitext line 122, 152 | none (or "in the 1840s or 1850s") |
+| "P. W. Joyce collected the air ... and printed it in 1909 as 'Sweet Cootehill Town'" | SUPPORTED | warm:81 | none |
+| "in 1959 the Clancy Brothers and Tommy Makem, in their Aran sweaters, recorded it in New York and sang it at Carnegie Hall" | SUPPORTED / NOT IN NOTES (the sweaters) | warm:83 (1959 LP; Carnegie Hall). The Aran sweaters became their uniform about 1961 (general knowledge), after the 1959 record. | Drop "in their Aran sweaters" or move it to the Carnegie Hall clause |
+| "Bob Dylan, who went to hear them in Greenwich Village, took the tune for 'Restless Farewell' in 1964" | SUPPORTED | warm:83; wikitext line 205 ("Dylan had learned the tune from the singing of the Clancys and Makem") | none |
+| "sung since by Sinéad O'Connor, at the end of the film Waking Ned, by a pirate in a video game" | SUPPORTED | warm:83 (Waking Ned uses Shaun Davey's new melody, sung by Liam Ó Maonlaí) | none |
+| "The fourth verse that many singers add, 'A man may drink and not be drunk', is on none of the old sheets and arrived later, so we have left it out" | CONTRADICTED (internal) | The claim is right (warm:87; wikitext line 152), but the lyrics box on this page prints that verse as its third verse | Replace the box's third verse (see next rows); keep this sentence |
+| "the Dublin printer gave the chorus as 'Be with you all, be with you all, good night and joy be with you all'" | SUPPORTED | warm:87; wikitext (Birmingham text) | none |
+| "Karine Polwart sang it for Margaret Atwood on the radio in 2020; boygenius sang it with Ye Vagabonds in 2023" | SUPPORTED | warm:83 | none |
+| "The words are printed in the box below as they appear on the old broadsides" | CONTRADICTED | The box is the modern text that warm:85–86 takes from Wikipedia's box (Mudcat), not the broadside text: the Birmingham sheet reads "All the money that e'er I had", "And all the harm ever I done", "since it came unto me lot", "I gently rise and with a smile", and has the "Be with you all" chorus (wikitext lines 152–186) | "The words in the box are the ones most often sung, which follow the old broadsides closely; nobody owns them." |
+| Lyrics box, verse 3 "A man may drink and not be drunk ... Good night and joy be with you all" | CONTRADICTED | Not on any old sheet (warm:87); the body says it was left out. The third broadside verse is "If I had money enough to spend / And leisure time to sit awhile / There is a fair maid in this town / That sorely has my heart beguiled. / Her rosy cheeks and ruby lips / I own she has my heart in thrall / Then fill to me the parting glass / Good night and joy be with you all." (warm:86) | Print that verse in its place |
+| Lyrics box footer "the three verses most often sung, as printed together in a Glasgow chapbook of about 1820 and on Cork and Dublin broadsides of the 1830s and 1840s" | CONTRADICTED | The Duncan chapbook has the money, fair-maid and comrades verses and not "A man may drink" (wikitext line 122); as printed, the box's third verse is in none of these | With the fair-maid verse substituted, change to "Traditional; the three verses printed together on Dublin broadsides of the 1840s, in the words most often sung today." |
+| Lyrics box verses 1–2 (text) | SUPPORTED | Match warm:86 word for word ("joy be to you all" in both) | none |
+
+## Page 14 · THE TABLE: soda bread
+
+| Claim (short quote) | Verdict | Evidence | Suggested fix |
+|---|---|---|---|
+| Dateline "NEWRY · NOVEMBER 1836 · EVERY MORNING"; headline "why it never saw yeast" | SUPPORTED | warm:92 | none |
+| "The wheat that would grow in a wet, mild climate was soft and low in gluten, and a yeast dough made from it would not hold its air" | SUPPORTED (Low confidence) | warm:92 [WP only] | none |
+| "for centuries the bread of the country was a flat cake of oats or wheat cooked on a griddle" | SUPPORTED | warm:92 ("griddle flatbread") | none |
+| "in the 1830s, bicarbonate of soda arrived from the chemists" | SUPPORTED | warm:92 ("the 1830s–40s") | none |
+| "The first recorded recipe for soda bread is in the Newry Telegraph of November 1836" | SUPPORTED (Low confidence) | warm:92 [WP only, via *The Farmer's Magazine* vol. 5 p. 328; not seen] | none |
+| "by 1838 a Belfast grocer was advertising 'baking soda' in the News Letter" | SUPPORTED / NOT IN NOTES ("grocer") | warm:92: the OED's first "baking soda" is "a Belfast News Letter advertisement of 1838"; the advertiser is not identified | "by 1838 an advertisement in the Belfast News Letter was offering 'baking soda'" |
+| "Mixed with buttermilk, whose lactic acid sets it fizzing" | SUPPORTED | warm:92 | none |
+| Recipe "Four hundred and fifty grams of flour, a teaspoonful of bicarbonate, a teaspoonful of salt, and about 350 to 400 millilitres of buttermilk ... Forty minutes ... 200 to 220 degrees ... hollow" | SUPPORTED (Low confidence) | warm:96 ("common practice [enthusiast/unverified]"; 35–45 minutes) | none |
+| "it breaks into four farls, the old word for a quarter" | SUPPORTED | warm:95 ("farl = fourth") | none |
+| "The cross ... to let the fairies out, or the devil, or to bless the bread" | SUPPORTED | warm:94 | none |
+| "It is best within the hour ... stale by the next day, which is why every house baked every morning" | NOT IN NOTES (colour) | — | none |
+| "a bastible, a three-legged iron pot with a lid, set in the embers of the hearth with more embers heaped on the lid" (also drawing caption) | SUPPORTED | warm:93 (the hearth method is enthusiast/unverified) | none |
+| "The pot hung in Irish kitchens into the 1950s and can still be bought" | NOT IN NOTES | — | Cut, or "The pot was still in Irish kitchens within living memory" |
+| "Mrs Beeton, in 1861, gave an English version with tartaric acid in place of buttermilk and the instruction to 'work the whole quickly into a light dough'" | SUPPORTED | warm:96; verbatim in a6/beeton.txt line 51117 (No. 1722 "Soda Bread") | none |
+| "The towns went over to the baker's yeasted loaf when cheap, strong imported flour arrived ... in the 1960s brown soda bread appeared on hotel menus" | SUPPORTED | warm:92 | none |
+| "In Ulster the brown loaf is 'wheaten' and usually a little sweet ... soda farls ... fry ... in the south it is 'brown bread'" | SUPPORTED | warm:95 | none |
+| "Fermanagh calls its potato version fadge. A loaf with raisins in it is a spotted dog." | SUPPORTED | warm:95 | none |
+| "A website calling itself the Society for the Preservation of Irish Soda Bread, which appears to be one person, holds that anything with raisins, eggs or sugar in it is not soda bread at all, and the society is right" | SUPPORTED / NOT IN NOTES (its rule) | warm:97 (real website, apparently one person). The raisins-eggs-sugar rule is not in the notes. Also, the paper endorsing it contradicts its own sentence that Ulster wheaten is "usually a little sweet". | Verify the society's wording on sodabread.info; consider "and on the raisins, at least, the society is right" |
+
+## Page 14 · THE MONTH AHEAD · IRELAND IN MARCH 2027 (dated panel)
+
+| Claim (short quote) | Verdict | Evidence | Suggested fix |
+|---|---|---|---|
+| "St Patrick's Day falls on Wednesday 17 March" | SUPPORTED | computed: 17 March 2027 is a Wednesday | none |
+| "a public holiday since an Act of 1903" | SUPPORTED (Low confidence) | warm:152 (Bank Holiday (Ireland) Act 1903; WP only) | none |
+| "pushed through Parliament by a Limerick member, James O'Mara" | CONTRADICTED ("Limerick member") | warm:152 ("introduced by James O'Mara MP"). Hansard (api.parliament.uk, people/mr-james-omara): O'Mara sat for **Kilkenny South**, 1900–07 and 1918–22; his 1903 contributions include "BANK HOLIDAYS (IRELAND) BILL, (In Committee.)", 2 March 1903, so the Act and his part in it are confirmed. He was a Limerick man by birth (general knowledge), but "a Limerick member" reads as MP for Limerick. | "pushed through Parliament by James O'Mara, a Limerick man who sat for South Kilkenny" |
+| "Waterford held Ireland's first parade that year, two days early, on the Sunday" | SUPPORTED (Low confidence) | warm:152 (Sunday 15 March 1903; WP only); computed: 17 March 1903 was a Tuesday, so two days early is right | none |
+| "For thirty-four years, from 1927 to 1961, the pubs were shut by law on the day" | SUPPORTED | warm:152 (1927–1961); 1927 to 1960 inclusive = 34 St Patrick's Days | none |
+| "Dublin's St Patrick's Festival, founded in 1995 and first held in 1996, now runs for several days around the 17th" | SUPPORTED | warm:152 | none |
+| "The spring equinox is on Saturday 20 March, at 20:24 Universal Time" | SUPPORTED (already checked) | warm:150 | none |
+| "The clocks go forward an hour at 1 a.m. on Sunday 28 March, which in 2027 is also Easter Sunday" | SUPPORTED | warm:149, 153; computed: last Sunday of March 2027 = 28th; Gregorian Easter 2027 = 28 March | none |
+| "Mothering Sunday ... three weeks earlier, on 7 March" | NOT IN NOTES (correct) | computed: Laetare Sunday = Easter − 21 days = 7 March 2027 | none |
+| "Easter Monday, 29 March, is a public holiday north and south of the border; Good Friday, 26 March, is one only in Northern Ireland" | NOT IN NOTES (correct) | dates computed; holiday status general knowledge | none |
+| "pubs in the Republic have been allowed to open on it only since 2018" | NOT IN NOTES (correct) | general knowledge (Intoxicating Liquor (Amendment) Act 2018) | none |
+| Sun times; "The day lengthens by more than two hours in the month" | SUPPORTED | already checked; 10 h 49 m → 12 h 56 m = 2 h 07 m | none |
+| "The moon is new on 8 March and full on 22 March" | NOT IN NOTES (correct) | computed (Meeus ch. 49): new moon 8 March 2027 09:29 UT, full moon 22 March 10:43 UT | none |
+| "March at Dublin Airport ... 1991 to 2020: 6.6 degrees, with 51 millimetres of rain on about sixteen days" | SUPPORTED | warm:151; a6/met_dublin_9120.htm: mean 6.6 °C, 51.4 mm, 16.5 days ≥ 0.2 mm | none ("sixteen or seventeen days" is closer) |
+| "three and three-quarter hours of sun a day" | SUPPORTED (rounded up) | met_dublin_9120.htm: mean daily sunshine 3.7 h (3 h 42 m) | "about three and three-quarter hours" or "three hours and forty minutes" |
+| "five or six nights of air frost" | SUPPORTED | met_dublin_9120.htm: 5.5 days of air frost | none |
+| "In season: purple-sprouting broccoli ... first spring lamb for Easter" | SUPPORTED (Low confidence) | warm:153 (enthusiast; Bord Bia unreachable) | none |
+| Kicker "THE MONTH AHEAD · IRELAND IN MARCH 2027" | SUPPORTED | dated by design | none |
+
+## Page 14 · WHAT THINGS COST (dated panel)
+
+| Claim (short quote) | Verdict | Evidence | Suggested fix |
+|---|---|---|---|
+| "All figures as published in late 2026" | SUPPORTED | blanket date | none |
+| "A pint of stout in a pub, €6.33 (lager €6.75); a litre of petrol, €1.96 (diesel €2.16); two litres of milk, €2.37: ... November 2026, published 10 December 2026" | SUPPORTED | warm:158–160; a6/cso_cpi_nov2026.html (all five figures and the release date verbatim) | none |
+| "A 90-minute adult fare ... Leap card, €2.00, capped at €6 a day" | SUPPORTED; NO DATE in the line | warm:162 (TFI pages, December 2026; NTA determination not read) | "... €2.00 in December 2026, capped at €6 a day" |
+| "The minimum wage, €14.15 an hour, from 1 January 2026" | SUPPORTED (dated; will be superseded before the issue is sold) | warm:163 (S.I. 472/2025); warm:163 also reports €14.94 from 1 January 2027 (one payroll site, unconfirmed) | Confirm the 2027 rate and print "€14.94 an hour from 1 January 2027" if S.I. 533/2026 is confirmed; then redo the "measured in work" line |
+| "The full contributory state pension, €299.30 a week, €309.30 at eighty" | SUPPORTED; NO DATE | warm:164 ("from Jan 2026"; 2027 rate not verifiable) | "... €299.30 a week in 2026" (or the January 2027 rate if confirmed) |
+| "A television licence, €160 a year, unchanged since 2008" | SUPPORTED (Low confidence); NO "as of" date | warm:166 ("from memory — confirm") | Confirm; "€160 a year in 2026, unchanged since 2008" |
+| "The median price of a house sold in the twelve months to September 2026, €400,000 ... €680,000 in Dún Laoghaire-Rathdown ... €200,000 in Longford (CSO, 18 November 2026)" | SUPPORTED (one word) | warm:165; a6/cso_rppi_september2026.html: "The median price of a dwelling purchased ... was €400,000", release 18 November 2026 | "The median price of a home bought ..." (the CSO figure covers all dwellings, not houses); likewise "the median home" in the next paragraph |
+| "Consumer prices rose 4.2 per cent in the year to November 2026" | SUPPORTED | warm:169; cso_cpi_nov2026.html | none |
+| "a pint is 27 minutes, two litres of milk ten, a bus fare eight and a half, and the median house about 28,300 hours ... nearly fourteen years of 39-hour weeks" | SUPPORTED (arithmetic) | 6.33/14.15 h = 26.8 min; 2.37 → 10.0 min; 2.00 → 8.5 min; 400,000/14.15 = 28,269 h; ÷ 39 = 725 weeks = 13.9 years of 52 weeks | none (recompute if the wage changes) |
+| "a walk across the Ha'penny Bridge, a halfpenny (page 3)" | SUPPORTED; NO DATE | p03 ("The toll was a halfpenny ... abolished in 1919") | "a halfpenny from 1816 (page 3)" |
+| "a whole skeleton of the giant deer, £38 in 1847 (page 5)" | SUPPORTED | p05 ("In 1847 ... for £38") | none |
+| "the Skellig lighthouses, £41,651 in 1826 (page 11)" | SUPPORTED | p11 ("first shown on 4 December 1826, at a cost of £41,651") | none |
+| "the Ardagh hoard, £50 to a bishop (page 12)" | SUPPORTED (Low confidence, see page 12); NO DATE | p12; found:33 (£50 unverified) | "£50 to a bishop, soon after its finding in 1868 (page 12)" |
+| "the Crown Jewels, a reward of £1,000 in 1907, never claimed (page 2)" | SUPPORTED | p02 ("a reward of £1,000"; the jewels never recovered) | none |
+
+---
+
+## Page 15 · WORD SEARCH: "Fourteen words English owes to Irish"
+
+| Claim (short quote) | Verdict | Evidence | Suggested fix |
+|---|---|---|---|
+| Title "FOURTEEN WORDS"; word list GALORE, WHISKEY, BROGUE, BOG, BANSHEE, SHAMROCK, SLEW, BOYCOTT, LEPRECHAUN, COLLEEN, POTEEN, KEEN, TORY, SMITHEREENS | SUPPORTED (count) | 14 words in the list = 14 in the title; plan.md:172 | none |
+| GALORE, WHISKEY, BROGUE, BOG, BANSHEE, SHAMROCK, SLEW, LEPRECHAUN, COLLEEN, POTEEN, KEEN, TORY are borrowings from Irish | SUPPORTED | warm:124–132, 136 (all "secure"; whiskey shared with Scottish Gaelic, slew via the US) | none |
+| BOYCOTT as a word "English owes to Irish" | CONTRADICTED (it is not from the Irish language) | warm:131: an eponym; page 3 calls Captain Boycott "an Englishman" — the word comes from his English surname, coined in Mayo in 1880. It is owed to Ireland, not to Irish. The intro's "Boycott is a Mayo land agent (page 3)" half-admits it. | Retitle "FOURTEEN WORDS ENGLISH OWES TO IRELAND" and write "Boycott is not Irish at all but an English land agent in Mayo (page 3)"; or replace BOYCOTT with PHONEY ("probably" from fáinne, warm:139) and hedge it |
+| SMITHEREENS, "the doubtful one: Irish smidirín and the English word are so alike that the dictionaries cannot say which borrowed from which" | SUPPORTED | warm:137 ("unclear" which language lent to which) | none |
+| "Galore is go leor, enough; whiskey is uisce beatha, the water of life; banshee is bean sí, the woman of the fairy mound" | SUPPORTED | warm:124, 125, 128 | none |
+| "tory is tóraidhe, an outlaw, an insult thrown at the court party in 1681 that stuck" | SUPPORTED | warm:136 ("pursuer, outlaw"; "Whig insult from 1681"); "court party" is general knowledge | none |
+
+## Page 15 · THE IRELAND QUIZ (questions and answers checked against the pages they cite)
+
+| Claim (short quote) | Verdict | Evidence | Suggested fix |
+|---|---|---|---|
+| "Every answer is somewhere in this issue. Five easy, six harder, four for the experts" | SUPPORTED | 5 + 6 + 4 = 15 questions | none |
+| Q1/A1 safe found open "Saturday 6 July 1907; four days later, on 10 July (pages 1 and 2)" | SUPPORTED | p01 ("Saturday 6 July 1907 ... found to be unlocked"; "Four days later King Edward VII ... arrived"); p02 ("The King arrived on Wednesday 10 July"); computed weekdays agree | none |
+| Q2/A2 Clonycavan Man's hair: "A dressing of plant oil and pine resin, from trees of south-western France or northern Spain (page 1)" | SUPPORTED | p01 | none |
+| Q3/A3 "A golden plover, on the North Slob in Wexford; the Guinness Book of Records (page 3)"; question date 10 November 1951 | SUPPORTED | p03 | none |
+| Q4/A4 "A halfpenny; 1919 (page 3)" | SUPPORTED | p03 | none |
+| Q5/A5 "'A flock of famishing crows' (page 4)" | SUPPORTED | p04 (Wynne's letter) | none |
+| Q6/A6 "$170; a frontier newspaper reported $710 subscribed (page 4)"; question "record receiving in 1847" | SUPPORTED (wording) | p04: the committee "entered $170 in its printed accounts of 1848"; p04 stat: reached New York "in 1847" | Q6: "How much Choctaw money did the New York relief committee record in its accounts?" |
+| Q7/A7 "Up to about 3.6 metres (page 5)" | CONTRADICTED (cross-page) | p05 says the antlers "spanned up to 3.6 metres" but also "The widest antlers ever measured, on a skull from Barmeath Castle ... span 4.26 metres"; so "how wide could they span" has two answers on the page | A7: "Usually up to about 3.6 metres; the widest pair measured spans 4.26 (page 5)" — and page 5 should say "usually spanned up to 3.6 metres" |
+| Q8/A8 "The fallow deer (page 5)" | SUPPORTED | p05 | none |
+| Q9/A9 "18 July 1888, at Michael Cleary's house at Carrowdoty (page 6)" | SUPPORTED | p06 ("Wednesday 18 July, at the house of Michael Cleary at Carrowdoty"; stat "18 July 1888"); 18 July 1888 was a Wednesday | none |
+| Q10/A10 "About seventeen (page 7)" | SUPPORTED | p07 (8.58 to 9.15; "For seventeen minutes") | none |
+| Q11/A11 "Thirty-five miles; a few biscuits and a stick of chocolate (page 10)" | SUPPORTED | p10 | none |
+| Q12/A12 "Twenty-one; four of them women (page 11)" | SUPPORTED | p11 ("twenty-one people left, four elderly women and seventeen men") | none |
+| Q13/A13 "354 (page 12)" | SUPPORTED | p12 (354 is Low confidence; see page 12) | none |
+| Q14/A14 "Twenty-three; the green flag (page 12)" | SUPPORTED | p12 | none |
+| Q15/A15 "'Tremendous gale in the night' (page 13)" | SUPPORTED | p13 (wording to be confirmed with AOP; see page 13) | none |
+
+## Page 15 · HOW TO PLAY: road bowling, and the ogham panel
+
+| Claim (short quote) | Verdict | Evidence | Suggested fix |
+|---|---|---|---|
+| "On the back roads of County Cork and County Armagh, and almost nowhere else on earth" | SUPPORTED (Low confidence; overstated) | warm:145 also lists Mayo, Limerick, Waterford, Louth, Tyrone, Wexford, and emigrant play in America and Canada | "mainly on the back roads of County Cork and County Armagh" |
+| "The ball, called the bowl in Cork and the bullet in Armagh, is solid iron, 28 ounces, about 18 centimetres round" | SUPPORTED (regional names not in notes) | warm:145 ("The bowl, or 'bullet' ... 28 ounces (794 g), about 18 cm round") | none |
+| "usually two or three kilometres with bends ... fewest throws ... farthest past it wins" | SUPPORTED | warm:145 | none |
+| Butt, tuft of grass in Armagh, "broken butt", "the throw counts for nothing" | SUPPORTED (penalty not in notes) | warm:145 | none |
+| Road shower, sop, "splits the sop"; loft over the bend, lost and retaken | SUPPORTED | warm:145 | none |
+| "Cork players run up and whirl the arm over ... Armagh players throw underarm off a run"; "Fág an bealach!" | SUPPORTED | warm:145 (spelt "Fág a' bealach") | none |
+| "A match is a score, from the twenty throws it once allowed ... a bowl of odds" | SUPPORTED | warm:145 | none |
+| "at least three hundred years old; one theory brings it in with Dutch soldiers in the 1690s" | SUPPORTED | warm:145 (17th century; Williamite Dutch troops, press) | none |
+| "Ból Chumann na hÉireann ... founded at Enniskeane in West Cork in 1954; Cork and Armagh first met for the All-Ireland in 1963 ... King and Queen of the Roads" | SUPPORTED | warm:145 | none |
+| "Mick Barry of Cork, who died in 2014, won eight All-Irelands" | SUPPORTED | warm:145 (1919–2014) | none |
+| "and once lofted a bowl clean over the Chetwynd viaduct outside the city" | NOT IN NOTES | widely told (general knowledge), not sourced in the notes | Source it (e.g. the *Irish Examiner* obituary of 2014) or "and is remembered for lofting a bowl over the Chetwynd viaduct" |
+| Stat "28 ounces ... two or three kilometres" | SUPPORTED (and removed by `_layout`, so not printed) | warm:145 | none |
+| "the twenty letters of the oldest Irish alphabet, cut into the edges of standing stones in the fourth to sixth centuries" | SUPPORTED | warm:117, 119 | none |
+| "mostly in Cork and Kerry, where about 400 of them survive" | CONTRADICTED | warm:119: "About 400 orthodox inscriptions" in all (Ireland, Wales, Scotland, Man, Devon and Cornwall), "most in Munster (Cork and Kerry c.60 per cent)" — about 240 in Cork and Kerry, not 400 | "about 400 of them survive, most in Cork and Kerry" |
+| "a group of one to five strokes set to the right of a line, to the left of it, across it, or notched on it. Start at the bottom and read upwards ... continues over the top and down" | SUPPORTED | warm:117 | none |
+| "Nearly every stone says the same thing, the name of a man and of his father" | SUPPORTED | warm:118 ("X MAQI Y") | none |
+| "There is no P in the old alphabet, and no J, V, W, X or Y: use ... B for P, I for J or Y, F for V or W. A C does for K, and Q is a letter of its own" | SUPPORTED (B for P differs) | warm:118: no original P ("use pín", a later letter), J (I), V (fearn), X, Y (I); K = coll, Q = ceirt; warm:117 gives fearn as "F/W" | none (B for P is a fair choice within the twenty letters) |
+| "A name of six letters takes about a span of stone, which is why the kings of Munster kept theirs short" | NOT IN NOTES (invented as fact) | Nothing supports either half; reads as a joke stated as history | Cut "which is why the kings of Munster kept theirs short" |
+| Ogham caption "four groups of five letters, read from the bottom up, after McManus (1991)" | SUPPORTED | warm:116 | none |
+| Bowling drawing caption (butt, road shower, sop, lofted bowl) | SUPPORTED | warm:145 | none |
+
+---
+
+## Page 16 · Next month: Mexico (teaser, deck and picture)
+
+No research notes exist for Issue 004 (plan.md:181, 185 say the four facts are to be confirmed before Issue 004 is planned). Checked against general knowledge only; the Wikipedia checks planned for Parícutin were blocked when en.wikipedia.org answered 429.
+
+| Claim (short quote) | Verdict | Evidence | Suggested fix |
+|---|---|---|---|
+| "On the afternoon of 20 February 1943 a farmer named Dionisio Pulido was working his cornfield near the village of Parícutin in Michoacán when the ground opened and began to smoke" | NOT IN NOTES (correct) | general knowledge | none |
+| "By the next morning there was a cone ten metres high" | NOT IN NOTES (uncertain) | Published figures for the first day vary (accounts give anything from about 10 to 50 metres within 24 hours) | Confirm in Issue 004's research, or "By the next morning there was a cone taller than a house" |
+| "It erupted for nine years, buried two villages in lava, leaving one church tower standing out of the black rock" | NOT IN NOTES (broadly correct) | general knowledge: 1943–1952; Parícutin and San Juan Parangaricutiro; the San Juan church front and towers stand out of the lava | "leaving a church front standing out of the black rock" (it is the façade with its towers, not one tower) |
+| "is the only volcano whose whole life, from birth to extinction, has been watched by scientists" | NOT IN NOTES (unattributed superlative; doubtful) | Surtsey, Iceland (1963–67), was watched by scientists from first eruption to its end; Parícutin is usually called "one of the few" or "the first" | "one of the very few volcanoes whose whole life, from birth to the end of its eruption, has been watched by scientists" |
+| "When the tunnels for Mexico City's underground railway were dug in the 1960s, the workers at Pino Suárez station struck a small round Aztec temple to the wind god. The station was built around it. Passengers change trains beside it every day." | NOT IN NOTES (correct) | general knowledge: the Ehécatl temple, found 1967, in the Line 1–2 interchange | none |
+| "monarch butterflies that have never been there fly thousands of kilometres south from Canada and the United States to the same few hillsides of fir forest in the mountains of Michoacán ... Scientists did not find the place until 1975" | NOT IN NOTES (correct) | general knowledge (oyamel fir forests; the 1975 finding by Brugger and Aguado, published 1976). The reserve straddles Michoacán and the State of Mexico. | "in the mountains of Michoacán and the State of Mexico" |
+| "The capital stands on the bed of a lake the Aztecs built their city in ... parts of it sink by tens of centimetres a year. The cathedral leans; the opera house has gone down by the height of a room" | NOT IN NOTES (correct in substance) | general knowledge (Lake Texcoco; up to about 35–50 cm a year in the worst areas; the Palacio de Bellas Artes has sunk several metres) | "the Palacio de Bellas Artes, its opera house, ..." if precision is wanted |
+| "Also in Issue 004: ... a game played with a rubber ball three thousand years ago" | NOT IN NOTES (correct) | general knowledge (Mesoamerican ballgame, rubber balls from c. 1600 BC) | none |
+| Deck "Issue 004 crosses the Atlantic on 1 April"; kicker "IN ISSUE 004 · MEXICO · APRIL 2027" | SUPPORTED | plan.md:181 | none (see Evergreen) |
+| Caption "Popocatépetl, 5,400 metres, the smoking mountain of the Aztecs, seventy kilometres south-east of Mexico City. It has been erupting on and off since 1994." | NOT IN NOTES (correct; present perfect) | general knowledge (about 5,400 m; Nahuatl "smoking mountain"; active since December 1994) | "It has erupted on and off since 1994" is fine; the picture itself is not yet chosen (CREDITS.md:52 "to confirm") |
+| Credit "PHOTOGRAPH: SEE CREDITS" | CONTRADICTED (placeholder) | CREDITS.md:52: no photograph chosen; every picture in the issue names its author and licence | Choose the photograph and print "PHOTOGRAPH: <AUTHOR>, <YEAR> · <LICENCE>" |
+
+## Page 16 · AT THE ANNIVERSARY · Brendan Behan, 1923–1964
+
+| Claim (short quote) | Verdict | Evidence | Suggested fix |
+|---|---|---|---|
+| Kicker "BRENDAN BEHAN, 1923–1964" | SUPPORTED | DIB:3, 17 | none |
+| "died in the Meath Hospital, Dublin, on 20 March 1964. He was forty-one" | SUPPORTED | DIB:17; 9 February 1923 to 20 March 1964 = 41 years | none |
+| "His funeral to Glasnevin, with full IRA honours, was one of the largest the city had seen" | SUPPORTED | DIB:17 | none |
+| "born on 9 February 1923 in Holles Street hospital, the eldest of the five children of a house painter then in prison as a republican" | SUPPORTED | DIB:3 | none |
+| "a nephew of Peadar Kearney, who wrote the words of the national anthem" | SUPPORTED | DIB:3 | none |
+| "He joined the Fianna, the IRA's junior wing, at eight and the IRA itself at sixteen" | SUPPORTED | DIB:7 | none |
+| "in November 1939, without anyone's orders, took himself to Liverpool with explosives, where he was arrested within days" | SUPPORTED | DIB:7 ("without the sanction of his superiors ... quickly arrested") | none |
+| "Being too young for prison, he was sent for three years to Borstal" | SUPPORTED (Low confidence; wording) | DIB:7: "held for some months in Walton gaol and then, because of his age, sentenced to three years' Borstal detention" — he was in prison, on remand, first | "After some months in Walton gaol he was sentenced, because of his age, to three years in Borstal" |
+| "most of it at Hollesley Bay in Suffolk, and most of it, by his own account, he enjoyed" | SUPPORTED | DIB:7 ("most of which he enjoyed"); Suffolk is general knowledge | none |
+| "Deported home in 1941, he fired shots at policemen in Dublin within six months and was sentenced to fourteen years, of which he served under five" | SUPPORTED | DIB:7 | none |
+| "He came out with poems in Irish, three fine short stories and the makings of two books" | SUPPORTED (Low confidence; timing) | DIB:9: wrote "a good deal while confined"; "some dozen poems in Irish"; three short stories published 1950–53; the two projects (the Borstal novel and the execution play) | "After prison came poems in Irish, three fine short stories and the makings of two books" |
+| "The Quare Fellow, a play about the night before a hanging, opened at the tiny Pike Theatre in Dublin in 1954" | SUPPORTED | DIB:11 | none |
+| "the year he married the painter Beatrice Salkeld" | SUPPORTED / NOT IN NOTES ("painter") | DIB:11: Beatrice Salkeld, "daughter of the artist Cecil Salkeld"; the DIB text here does not call her a painter (she was one, general knowledge) | none, or "Beatrice Salkeld, a painter's daughter and a painter" |
+| "in Joan Littlewood's London production of 1956 made him famous" | SUPPORTED | DIB:11 | none |
+| "a drunken television interview that year made him more so, and taught him, the Dictionary of Irish Biography observes, 'the promotional value of alcoholic outrage'" | SUPPORTED | DIB:11 (verbatim; the DIB does not give the year, 1956 is general knowledge) | none |
+| "An Giall, written in Irish in 1958, became The Hostage in London" | SUPPORTED | DIB:13 | none |
+| "Borstal Boy, published the same year, is his masterpiece, and his last completed book" | SUPPORTED | DIB:15, 17 | none |
+| "He drank as a diabetic knowing what it would do, signed himself out of hospitals, and was avoided in the pubs where he had once been applauded" | SUPPORTED | DIB:17 | none |
+| "The books are still in print and still funny" | NOT IN NOTES (present tense) | — | none (before-press.md accepts it) |
+
+## Page 16 · Subscribe, Corrections & Letters, How this paper is made
+
+| Claim (short quote) | Verdict | Evidence | Suggested fix |
+|---|---|---|---|
+| "The first year, one country a month: Japan, Egypt, Ireland, Mexico, Iceland, ..." | SUPPORTED (internal) | Issues 001 Japan, 002 Egypt, 003 Ireland in `issues/`; 004 Mexico per plan.md:181 | none |
+| "the address is printed inside the front cover of every issue"; "write to the address inside the front cover" | CONTRADICTED (internal) | No address appears anywhere in pages 1–16 of this issue's copy, and a newspaper has no front cover | Print the address on page 2 (or here) and say "on page 2", or give the address in this box |
+| "No corrections to Issue 002, Egypt, have reached us" | SUPPORTED (as of press) | before-press.md | none |
+| "sixteen pages of 332 by 475 millimetres" | SUPPORTED | js/core.js broadsheet 332 × 475 | none |
+| "chiefly the National Library of Ireland, the Library of Congress and the photographers of Wikimedia Commons" | SUPPORTED | images/CREDITS.md (LOC p10; NLI pp. 6, 11; Commons) | none |
+| "We print rumour as rumour and superlatives with their owner's name attached" | CONTRADICTED (internal) | Unattributed superlatives on these pages: p12 "the finest thing ever made in Ireland", "the finest piece of metalwork to survive from early Christian Europe", "The finest thing made in Ireland"; p13 "the best-remembered in Irish history", "the first weather observation ever telegraphed"; p16 "the only volcano whose whole life ... has been watched" | Fix those sentences (see Open items) so this one stays true |
+| "Nothing in this issue depends on the month it was printed except the two dated panels on page 14" | CONTRADICTED (internal) | See Evergreen below: p13 "as this issue went to press"; p12 "Kilkenny have won it thirty-six times" and "a Gaelic football final in September"; p16 Popocatépetl caption, the corrections line | Fix the sentences listed below, or add "and the records and counts that carry their own year" |
+| "Issue 003 was researched and written in December 2026 and January 2027" | SUPPORTED | research notes dated 14 December 2026 | none |
+
+---
+
+## Evergreen: sentences outside the two dated panels that depend on when they are read
+
+| Page | Sentence | Risk | Suggested fix |
+|---|---|---|---|
+| 12 | "anyone who has watched a Gaelic football final in September" | Already out of date: the final has not been in September since 2018 (WP Sam Maguire Cup) | "anyone who has watched an All-Ireland football final" |
+| 12 | "Kilkenny have won it thirty-six times" | Wrong as soon as Kilkenny win again (the 2027 final is in July, four months after this issue) | "Kilkenny had won it thirty-six times by 2026, more than any other county" |
+| 12 | "the man who lifts the cup in July"; "The All-Ireland final is played at Croke Park in Dublin in July" | The July date is the GAA's calendar since 2022 (warm:34) and has changed twice since 2018 | "in high summer", or "has been played in July since 2022" |
+| 12 | "now has some 2,200 clubs in Ireland and 400 more abroad"; "in front of 82,300" | Slow-moving counts (before-press.md accepts); the press already reports 500 abroad (warm:56) | "some 2,200 clubs in Ireland and hundreds more abroad" |
+| 12 | "It is there now, in the Treasury room of the National Museum of Ireland" | Displays move | none, or "It is in the National Museum of Ireland" |
+| 13 | "the warmest year, as this issue went to press, was 2023" | Explicitly time-bound; contradicts the colophon | "the warmest year in the record up to 2025 was 2023" |
+| 13 | "The hottest day since the readings began was 21 July 2021"; "The wettest month ... was October 2023"; "The coldest month in the whole run is still January 1814" | Records that a later reading supersedes | "Up to 2025 the hottest day ... was ..." (one clause covers all three) |
+| 13 | "but the person still goes out" and the opening's present tense | AOP has said automation is a "long term plan" (ledger:65) | none for now; re-check at any reprint |
+| 16 | "It has been erupting on and off since 1994" (Popocatépetl) | Present perfect about an active volcano | "It reawoke in 1994" |
+| 16 | "No corrections to Issue 002, Egypt, have reached us" | True only at press time (before-press.md handles it) | none |

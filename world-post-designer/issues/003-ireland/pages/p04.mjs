@@ -32,7 +32,7 @@ export default {
       credit: 'ENGRAVING: ILLUSTRATED LONDON NEWS, 1847 · PUBLIC DOMAIN' },
     { img: 'p04-kindred',
       caption: 'Kindred Spirits, by Alex Pentek, in Bailick Park, Midleton, County Cork: nine steel eagle feathers set in the shape of an empty bowl. It was dedicated by the Choctaw chief Gary Batton in June 2017.',
-      credit: 'PHOTOGRAPH: WILLIAM MURPHY · CC BY-SA 2.0' }
+      credit: 'PHOTOGRAPH: MIKE SEARLE, 2017 · CC BY-SA 2.0' }
   ],
   body: [opening, main],
   pullquote: [{ text: 'Never have I seen such bright, blue, clear eyes looking so steadfastly at nothing.', attribution: 'Elihu Burritt, Castlehaven, County Cork, 22 February 1847' }],

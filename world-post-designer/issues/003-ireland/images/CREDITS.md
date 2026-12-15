@@ -21,7 +21,7 @@ Every picture in this folder is in the public domain, under a Creative Commons l
 
 | Page · frame | File | Picture | Author / holder | Licence | Source |
 |---|---|---|---|---|---|
-| 5 · lower left | p05-gentian.jpg | Spring gentian, Gentiana verna, in flower on the limestone at Fahee North, Carron, County Clare, 24 April 2025; iNaturalist observation 491054277, cropped a little at top and bottom | "Munster Mad" (iNaturalist user), via the iNaturalist open data archive | CC0 1.0 (public domain dedication) | https://www.inaturalist.org/observations/491054277 |
+| 5 · lower left | p05-gentian.jpg | Spring gentian, Gentiana verna, in flower on the limestone at Fahee North, Carron, County Clare, 24 April 2025; iNaturalist observation 272959445 (photo 491054277), cropped a little at top and bottom | "Munster Mad" (iNaturalist user), via the iNaturalist open data archive | CC0 1.0 (public domain dedication) | https://www.inaturalist.org/observations/491054277 |
 | 10 · right, upper | p10-queenstown.jpg | "Queenstown Harbor. County Cork, Ireland": photochrom print, Detroit Publishing Co., between about 1890 and 1900, print no. 12024; LC-DIG-ppmsc-09860, cropped a little at top and bottom | Library of Congress, Prints and Photographs Division, Photochrom Print Collection | No known restrictions on publication | https://www.loc.gov/pictures/resource/ppmsc.09860/ |
 
 ## Chosen, awaiting download from Wikimedia Commons (PENDING)
@@ -35,7 +35,7 @@ The licence named is the one the research notes read on the file page; each is t
 | 2 · lower | p02-vicars.jpg | File:Arthur_Vicars.jpg | public domain |
 | 3 · panel | (Leviathan telescope, if used) | File:Telescoop_van_William_Parsons_in_Ierland,_RP-P-1904-1608.jpg (Rijksmuseum) | public domain / CC0 |
 | 4 · upper | p04-skibbereen.jpg | File:The_Famine_in_Ireland,_Funeral_at_Skibbereen_-_ILN_1847.jpg | public domain (1847) |
-| 4 · lower | p04-kindred.jpg | File:Kindred_Spirits'_sculpture,_Bailic_Park,_Midleton_(1).jpg | CC BY-SA 4.0 (to confirm) |
+| 4 · lower | p04-kindred.jpg | File:Kindred_Spirits'_sculpture,_Bailic_Park,_Midleton_(1)_-_geograph.org.uk_-_5448194.jpg (Mike Searle, 19 June 2017, 4,752 × 3,168) | CC BY-SA 2.0 |
 | 5 · lower left, panel | p05-skeleton.jpg | File:Megaloceros_giganteus_-_Giant_Irish_Dear_-_NHMI.jpg | CC BY-SA 4.0, Illustratedjc, 2015 |
 | 6 · lead | p06-ram.jpg | File:Battering_Ram_"Back_with_them,_away_with_them"_(22713809624).jpg (National Library of Ireland, Lawrence Collection) | no known copyright restrictions |
 | 7 · upper | p07-entrance.jpg | File:Entrance_stone,_Newgrange.JPG | CC BY-SA (to confirm) |
@@ -44,9 +44,9 @@ The licence named is the one the research notes read on the file page; each is t
 | 10 · (alternative) | — | File:Annie_Moore_Arrival.jpg | to confirm |
 | 11 · upper | p11-tomas.jpg | File:Thomas_O'Criothan,_Author,_Great_Blasket_(24801371188).jpg (National Library of Ireland) | no known copyright restrictions |
 | 11 · lower | p11-skellig.jpg | File:A_priest_sitting_at_the_entrance_to_a_cell_on_Skellig_Michael_(25908113581).jpg (National Library of Ireland) | no known copyright restrictions |
-| 11 · panel | p11-village.jpg | File:Great_Blasket_Island_-_1960_-_geograph.org.uk_-_2749148.jpg | CC BY-SA 2.0 (geograph; photographer to be named) |
-| 12 · upper | p12-chalice.jpg | File:Calice_d'argento,_da_reerasta,_co._limerick,_700-750_dc_ca._04.jpg (Sailko) | CC BY 3.0 |
+| 11 · panel | p11-village.jpg | File:Great_Blasket_Island_-_1960_-_geograph.org.uk_-_2749148.jpg (M J Richardson, July 1960, 1,749 × 1,274) | CC BY-SA 2.0 |
+| 12 · upper | p12-chalice.jpg | File:Calice_d'argento,_da_reerasta,_ardagh,_contea_di_limerick,_viii_secolo_04.jpg (Sailko, 29 January 2020, 3,228 × 3,083) | CC BY 3.0 |
 | 12 · lower | p12-semple.jpg | File:Semple_Stadium_hurling.jpg | CC BY-SA 4.0 (to confirm) |
-| 13 · lead | p13-wrecks.jpg | File:The_Loss_of_the_Pennsylvania_New_York_Packet_Ship…RMG_PY8504.jpg (Royal Museums Greenwich) | public domain (1839) |
+| 13 · lead | p13-wrecks.jpg | File:The_Loss_of_the_Pennsylvania_New_York_Packet_Ship-_the_Lockwoods_Emigrant_Ship;_the_Saint_Andrew_Packet_Ship,_and_the_Victoria_from_Charleston,_near_Liverpool_during_the_Hurricane_on_Monday_and_Tuesday_Jany_7th_and_8th_1839_RMG_PY8504.jpg (Royal Museums Greenwich; the ledger also gives the number PAH8504: copy the museum number from the file page) | public domain (1839) |
 | 13 · (alternative) | — | File:Wea00920.jpg; File:John_Thomas_Romney_Robinson_by_James_Simonton_c1850s.png | public domain |
 | 16 · back | p16-popocatepetl.jpg | any photograph of Popocatépetl of 3,000 px or more under CC BY, CC BY-SA or public domain | to confirm |
