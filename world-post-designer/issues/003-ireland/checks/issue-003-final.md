@@ -52,10 +52,12 @@ The sentences still over 45 words are quotations, lists, or openings written to 
 
 ## Before press
 
-`before-press.md` in this folder lists every dated or priced fact on pages 14 and 16 and how to re-check each one in the week before the pages lock. Two items need an answer before press:
+`before-press.md` in this folder lists every dated or priced fact on pages 14 and 16 and how to re-check each one in the week before the pages lock.
 
-- The 2018 date for pubs opening on Good Friday is from memory and must be confirmed.
-- The minimum wage for 2027 must be confirmed. €14.94 has been reported. If it is right, the "measured in work" line on page 14 must be recomputed; the figures are worked out in that file.
+Two items were confirmed on 15 December 2026:
+
+- **Good Friday.** The Intoxicating Liquor (Amendment) Act 2018 is Number 1 of 2018, dated 31 January 2018 on the Irish Statute Book. Pubs opened on Good Friday, 30 March 2018. Page 14's "only since 2018" stands.
+- **Minimum wage.** The National Minimum Wage Order 2026 (S.I. No. 533 of 2026, made 15 October 2026) sets €14.94 an hour from 1 January 2027. Page 14 now prints that rate. The "measured in work" line is recomputed from it: a pint 25 minutes, two litres of milk nine and a half, a bus fare eight, and the median home about 26,800 hours, more than thirteen years of 39-hour weeks. Rebuilt CLEAN in all four designs, and the panel was looked at in the proof.
 
 ## Fact-check
 
