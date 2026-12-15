@@ -6,7 +6,7 @@ Written 14 December 2026 for an issue dated March 2027, under the issue's rule t
 
 | Printed | Check against | What to do if it has changed |
 |---|---|---|
-| St Patrick's Day on Wednesday 17 March 2027; public holiday since the Bank Holiday (Ireland) Act 1903, James O'Mara; Waterford's parade of 1903 on the Sunday before; pubs shut by law on the day 1927–1961; Dublin's St Patrick's Festival founded 1995, first held 1996, runs for several days around the 17th | fixed history, plus the festival's own announcement for 2027 | If the festival's dates for 2027 are known, nothing changes; the sentence deliberately avoids them |
+| St Patrick's Day on Wednesday 17 March 2027; public holiday since the Bank Holiday (Ireland) Act 1903, taken through Parliament by James O'Mara, a Limerick man who sat for South Kilkenny; Waterford's parade of 1903 on the Sunday before; pubs shut by law on the day 1927–1961; Dublin's St Patrick's Festival founded 1995, first held 1996, runs for several days around the 17th | fixed history, plus the festival's own announcement for 2027 | If the festival's dates for 2027 are known, nothing changes; the sentence deliberately avoids them |
 | Spring equinox Saturday 20 March 2027 at 20:24 UT | an almanac (the figure was computed from the standard solar ephemeris; a published table may give 20:24 or 20:25) | Correct the minute if a published table differs |
 | Clocks forward at 1 a.m. on Sunday 28 March 2027, which is also Easter Sunday | European summer-time rule (last Sunday in March); the Western Easter date for 2027 | None expected; if the EU or Ireland abolishes the clock change before March 2027, cut the clause |
 | Mothering Sunday 7 March 2027 (three weeks before Easter); Easter Monday 29 March a public holiday north and south; Good Friday 26 March a public holiday only in Northern Ireland; pubs in the Republic allowed to open on Good Friday only since 2018 | Dates computed from Easter; the 2018 change (Intoxicating Liquor (Amendment) Act 2018) is from memory: confirm against the Act or a newspaper report of Good Friday 2018 before press, because Wikipedia refused requests on 15 December 2026 | If 2018 is wrong, correct the year or cut the clause |
@@ -28,7 +28,7 @@ Every figure in the panel carries its date in print, and the panel opens by sayi
 | Television licence €160 a year, unchanged since 2008 | the Department of Culture; the licence fee has been under review since 2023 |
 | Median house price €400,000 across the state in the twelve months to September 2026; €680,000 in Dún Laoghaire-Rathdown; €200,000 in Longford (CSO, 18 November 2026) | the CSO Residential Property Price Index for December 2026 or January 2027 |
 | "Measured in work at that minimum wage, before tax": pint 27 minutes, two litres of milk ten, bus fare eight and a half, median house about 28,300 hours, nearly fourteen years of 39-hour weeks | computed from the printed figures at €14.15 an hour | **Recompute if any of the pint, milk, fare, house price or minimum wage figures is changed.** At €14.94 (the 2027 rate one payroll site reports): pint 25 min, milk 9.5, fare 8, house about 26,800 hours, about 13¼ years |
-| "Prices from the stories in this issue": Ha'penny Bridge toll, £38 deer skeleton 1847, Skellig lighthouses £41,651 in 1826, Ardagh hoard £50, Crown Jewels reward £1,000 in 1907 | the stories on pages 2, 3, 5, 11 and 12 | Keep in step if any of those stories is edited |
+| "Prices from the stories in this issue": Ha'penny Bridge toll a halfpenny in 1816, the Choctaw gift of $170, £38 deer skeleton 1847, Skellig lighthouses £41,651 in 1826, Crown Jewels reward £1,000 in 1907 | the stories on pages 2, 3, 4, 5 and 11 | Keep in step if any of those stories is edited |
 | Consumer prices up 4.2 per cent in the year to November 2026 | the CSO CPI release for December 2026 |
 
 ## Page 16 · Back page
@@ -47,7 +47,7 @@ Every figure in the panel carries its date in print, and the panel opens by sayi
 - Page 5: the Burren's visitor and orchid figures are stated as counts, not "this year's".
 - Page 7: Newgrange's solstice lottery figures are given with their years (2019, 2023); "since 2000", "in 2020 and 2021 … closed" are past facts.
 - Page 11: Skellig Michael's visitor limit (180 a day, mid-May to September) is the Office of Public Works' standing rule; check it still is if the page is ever reset, otherwise leave.
-- Page 12: hurling's 2,200 clubs and Croke Park's 82,300 are figures with "now"; they move slowly and are stated as round numbers. UNESCO listing 2018 is a dated fact.
-- Page 13: Armagh's records of 21 July 2021 (30.5 degrees) and October 2023 (195.4 mm) are "since the readings began" records; a later record would supersede them. The sentence "the hottest day since the readings began was …" should be checked against the observatory's own list once before each reprint, not each month.
+- Page 12: the GAA's 2,200 clubs and Kilkenny's thirty-six titles are printed "by 2026"; Croke Park's 82,300 is its capacity; the Sam Maguire Cup "lifted now" is the 1988 copy. UNESCO listing 2018 is a dated fact.
+- Page 13: Armagh's records (hottest day 21 July 2021, 30.5 degrees; wettest month October 2023, 195.4 mm; warmest year 2023) are printed "up to 2025", so they stay true whatever happens later. If a reprint wants them current, check the observatory's own list.
 - Page 14: the Parting Glass performances of 2020 and 2023 are dated facts.
 - Page 16: "The books are still in print" (Behan) is a present-tense fact unlikely to change.
