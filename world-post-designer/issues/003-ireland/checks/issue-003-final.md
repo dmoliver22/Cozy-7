@@ -13,7 +13,7 @@ Date: 15 December 2026. Build: `node issues/003-ireland/build.mjs`, all four des
 
 Result line: `CLEAN`, with no console errors. Body text across the sixteen pages comes to about 18,000 words, by `merge.mjs`'s count.
 
-**Seventeen picture frames are still placeholders.** Each frame shows the designer's grey "PICTURE CHOSEN, NOT YET DOWNLOADED" panel, giving the planned file name and the pixel size it needs. The files are listed under Pictures below. The issue must not go to press until every frame is filled.
+**Sixteen picture frames are still placeholders.** Each frame shows the designer's grey "PICTURE CHOSEN, NOT YET DOWNLOADED" panel, giving the planned file name and the pixel size it needs. The files are listed under Pictures below. The issue must not go to press until every frame is filled.
 
 ## Proofs looked at
 
@@ -85,13 +85,14 @@ These items are left hedged in the copy because they could not be read in full: 
 
 Sources and licences are in `images/CREDITS.md`.
 
-**In hand (15 files):**
+**In hand (16 files):**
 
 - Thirteen files drawn for the issue: the giant deer, the Newgrange section, the wall map (four files: two halves in each of its two layouts), the hurling pitch, the rainfall chart, the soda loaf, road bowling and the ogham chart.
 - The CC0 iNaturalist gentian.
 - The Library of Congress photochrom of Queenstown.
+- NASA's photograph of Popocatépetl from the International Space Station, 7 February 2009 (ISS018-E-028898, public domain), for page 16. It was found in NASA's image library on 16 December 2026 in place of a Commons photograph, and cropped to the frame.
 
-**Still to come (17 frames).** Wikimedia Commons rate-limits this session, so the publisher is to download these from Commons. They are listed in `images/CREDITS.md` under PENDING, one row per frame:
+**Still to come (16 frames).** Wikimedia Commons rate-limits this session, so the publisher is to download these from Commons. They are listed in `images/CREDITS.md` under PENDING, one row per frame:
 
 - p01-castle, p02-jewels, p02-vicars
 - p04-skibbereen, p04-kindred
@@ -101,14 +102,12 @@ Sources and licences are in `images/CREDITS.md`.
 - p11-tomas, p11-skellig, p11-village
 - p12-chalice, p12-semple
 - p13-wrecks
-- p16-popocatepetl
 
 When they arrive:
 
 - Re-read each licence on its file page.
 - Copy the author's name into the credit line.
 - Prep each file to its frame.
-- Fill page 16's "SEE CREDITS" credit.
 - Rebuild, look at the pages with pictures in all four designs, and export the PDF again.
 
 ## Published
@@ -117,4 +116,4 @@ The designer artifact is republished with Issue 003 in the issue library: the fo
 
 Checked in a local copy of the designer: Issue 003 appears under Written issues, opens in Society, Expedition and Headline without console errors, and Issue 002 still opens as before.
 
-The notice shown when a written issue opens used to say that every picture frame carried a picture. It now counts the empty frames instead; for Issue 003 it reads "17 of its 28 picture frames are still waiting for their pictures". The Issue 003 library note says the same.
+The notice shown when a written issue opens used to say that every picture frame carried a picture. It now counts the empty frames instead; for Issue 003 it now reads "16 of its 28 picture frames are still waiting for their pictures". The Issue 003 library note says the same.

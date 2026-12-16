@@ -23,6 +23,7 @@ Every picture in this folder is in the public domain, under a Creative Commons l
 |---|---|---|---|---|---|
 | 5 · lower left | p05-gentian.jpg | Spring gentian, Gentiana verna, in flower on the limestone at Fahee North, Carron, County Clare, 24 April 2025; iNaturalist observation 272959445 (photo 491054277), cropped a little at top and bottom | "Munster Mad" (iNaturalist user), via the iNaturalist open data archive | CC0 1.0 (public domain dedication) | https://www.inaturalist.org/observations/491054277 |
 | 10 · right, upper | p10-queenstown.jpg | "Queenstown Harbor. County Cork, Ireland": photochrom print, Detroit Publishing Co., between about 1890 and 1900, print no. 12024; LC-DIG-ppmsc-09860, cropped a little at top and bottom | Library of Congress, Prints and Photographs Division, Photochrom Print Collection | No known restrictions on publication | https://www.loc.gov/pictures/resource/ppmsc.09860/ |
+| 16 · upper | p16-popocatepetl.jpg | Popocatépetl from the International Space Station, 7 February 2009, looking down on the summit crater; photograph ISS018-E-028898 (Nikon D2Xs, 800 mm lens), cropped to the frame's width | NASA Johnson Space Center, ISS Expedition 18 crew | Public domain (work of NASA, a US government agency) | https://images.nasa.gov/details/iss018e028898 |
 
 ## Chosen, awaiting download from Wikimedia Commons (PENDING)
 
@@ -49,4 +50,3 @@ The licence named is the one the research notes read on the file page; each is t
 | 12 · lower | p12-semple.jpg | File:Semple_Stadium_hurling.jpg | CC BY-SA 4.0 (to confirm) |
 | 13 · lead | p13-wrecks.jpg | File:The_Loss_of_the_Pennsylvania_New_York_Packet_Ship-_the_Lockwoods_Emigrant_Ship;_the_Saint_Andrew_Packet_Ship,_and_the_Victoria_from_Charleston,_near_Liverpool_during_the_Hurricane_on_Monday_and_Tuesday_Jany_7th_and_8th_1839_RMG_PY8504.jpg (Royal Museums Greenwich; the ledger also gives the number PAH8504: copy the museum number from the file page) | public domain (1839) |
 | 13 · (alternative) | — | File:Wea00920.jpg; File:John_Thomas_Romney_Robinson_by_James_Simonton_c1850s.png | public domain |
-| 16 · back | p16-popocatepetl.jpg | any photograph of Popocatépetl of 3,000 px or more under CC BY, CC BY-SA or public domain | to confirm |

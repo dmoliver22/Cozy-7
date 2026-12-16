@@ -30,8 +30,8 @@ export default {
   headline: ['Next month: Mexico, and a volcano born in a cornfield'],
   deck: ['Issue 004 crosses the Atlantic on 1 April. A volcano that grew out of a farmer’s field in 1943, a temple inside a Metro station, the butterflies that fly thousands of kilometres to the same few forests every winter, and a capital city sinking into the lake it was built on.'],
   image: [{ img: 'p16-popocatepetl',
-    caption: 'Popocatépetl, 5,400 metres, the smoking mountain of the Aztecs, seventy kilometres south-east of Mexico City. It has been erupting on and off since 1994.',
-    credit: 'PHOTOGRAPH: SEE CREDITS' }],
+    caption: 'Popocatépetl, 5,400 metres, the smoking mountain of the Aztecs, seventy kilometres south-east of Mexico City, photographed from the International Space Station in February 2009 with steam rising from its crater. It has been erupting on and off since 1994.',
+    credit: 'PHOTOGRAPH: NASA, ISS EXPEDITION 18 CREW (ISS018-E-028898) · PUBLIC DOMAIN' }],
   kicker: ['SUBSCRIBE, AND COLLECT EVERY EDITION', 'AT THE ANNIVERSARY · BRENDAN BEHAN, 1923–1964'],
   body: [subscribe, obituary],
   _layout: [

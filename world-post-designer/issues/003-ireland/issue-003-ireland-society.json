@@ -14,10 +14,10 @@
  "accent": "#0F6A3A",
  "pages": [
   {
-   "id": "u2fzkjdcgnl",
+   "id": "19vllpybygb",
    "blocks": [
     {
-     "id": "40vnzw3sgnl",
+     "id": "k9x9s3syygb",
      "type": "masthead",
      "x": 10,
      "y": 10,
@@ -35,7 +35,7 @@
      "color": "ink"
     },
     {
-     "id": "fl54iuo6gnl",
+     "id": "tbcohz70ygb",
      "type": "edition",
      "x": 10,
      "y": 60,
@@ -51,7 +51,7 @@
      "align": "left"
     },
     {
-     "id": "7o6x5xz9gnl",
+     "id": "h1rjntq3ygb",
      "type": "dateline",
      "x": 168.5,
      "y": 62,
@@ -66,7 +66,7 @@
      "align": "right"
     },
     {
-     "id": "7jzzqn5zgnl",
+     "id": "7w608qnuygb",
      "type": "deck",
      "x": 168.5,
      "y": 73,
@@ -82,7 +82,7 @@
      "color": "ink"
     },
     {
-     "id": "78tfq1bkgnl",
+     "id": "ad15x1asygb",
      "type": "headline",
      "x": 10,
      "y": 94,
@@ -100,7 +100,7 @@
      "color": "ink"
     },
     {
-     "id": "qn2zo4gagnl",
+     "id": "9z9xfuncygb",
      "type": "image",
      "x": 10,
      "y": 154,
@@ -122,7 +122,7 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p01-castle. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "mkplmbuagnl",
+     "id": "bx8fdxkjygb",
      "type": "body",
      "x": 10,
      "y": 404,
@@ -144,7 +144,7 @@
      "color": "ink"
     },
     {
-     "id": "mm7wiludgnl",
+     "id": "g9mc8trvygb",
      "type": "box",
      "x": 221.3,
      "y": 404,
@@ -160,7 +160,7 @@
      "frame": "none"
     },
     {
-     "id": "7ii14b0xgnl",
+     "id": "5mbe53alygb",
      "type": "kicker",
      "x": 225.3,
      "y": 408,
@@ -175,7 +175,7 @@
      "font": "label"
     },
     {
-     "id": "c3d9nzsvgnl",
+     "id": "2i5vak8uygb",
      "type": "body",
      "x": 225.3,
      "y": 417,
@@ -199,10 +199,10 @@
    ]
   },
   {
-   "id": "qpfbuxh2gnl",
+   "id": "ujh0xdj7ygb",
    "blocks": [
     {
-     "id": "o3asds7bgnm",
+     "id": "sa3uvfs0ygd",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -218,7 +218,7 @@
      "color": "ink"
     },
     {
-     "id": "u9cwxc3sgnm",
+     "id": "io92s3fcygd",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -234,7 +234,7 @@
      "font": "label"
     },
     {
-     "id": "a7ddq73fgnm",
+     "id": "cpt6t6dfygd",
      "type": "headline",
      "x": 10,
      "y": 40,
@@ -252,7 +252,7 @@
      "color": "ink"
     },
     {
-     "id": "38d15dhwgnm",
+     "id": "o9w74qggygd",
      "type": "deck",
      "x": 10,
      "y": 74,
@@ -268,7 +268,7 @@
      "color": "ink"
     },
     {
-     "id": "5mfz08m2gnm",
+     "id": "dmtue85rygd",
      "type": "dateline",
      "x": 221.3,
      "y": 74,
@@ -283,7 +283,7 @@
      "align": "right"
     },
     {
-     "id": "bwk81phbgnm",
+     "id": "aafupvcwygd",
      "type": "byline",
      "x": 10,
      "y": 90,
@@ -297,7 +297,7 @@
      "font": "label"
     },
     {
-     "id": "mut4jfr0gnm",
+     "id": "lsamyw01ygd",
      "type": "image",
      "x": 168.5,
      "y": 99,
@@ -319,7 +319,7 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p02-jewels. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "9x8gsnv6gnm",
+     "id": "ee7l68ggygd",
      "type": "body",
      "x": 10,
      "y": 99,
@@ -341,7 +341,7 @@
      "color": "ink"
     },
     {
-     "id": "jdb9ht72gnm",
+     "id": "bfanodgmygd",
      "type": "body",
      "x": 10,
      "y": 222,
@@ -363,7 +363,7 @@
      "color": "ink"
     },
     {
-     "id": "4cv6yraagnm",
+     "id": "cdcaca2yygd",
      "type": "pullquote",
      "x": 221.3,
      "y": 222,
@@ -379,7 +379,7 @@
      "align": "center"
     },
     {
-     "id": "ipcdpc3fgnm",
+     "id": "en7jvrxbygd",
      "type": "stat",
      "x": 221.3,
      "y": 285,
@@ -394,7 +394,7 @@
      "align": "left"
     },
     {
-     "id": "qwk6rf1ognm",
+     "id": "vvcwei6zygd",
      "type": "image",
      "x": 221.3,
      "y": 332,
@@ -418,10 +418,10 @@
    ]
   },
   {
-   "id": "nykniw30gnl",
+   "id": "mfl0t4xxygb",
    "blocks": [
     {
-     "id": "ff0yqe26gnn",
+     "id": "ounhrs42ygd",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -437,7 +437,7 @@
      "color": "ink"
     },
     {
-     "id": "ml7rvvh6gnn",
+     "id": "bbayr7hbygd",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -453,7 +453,7 @@
      "font": "label"
     },
     {
-     "id": "145frwu6gnn",
+     "id": "eway53neygd",
      "type": "dateline",
      "x": 10,
      "y": 41,
@@ -468,7 +468,7 @@
      "align": "left"
     },
     {
-     "id": "cv8rx3qagnn",
+     "id": "0tudempbygd",
      "type": "headline",
      "x": 10,
      "y": 50,
@@ -486,7 +486,7 @@
      "color": "ink"
     },
     {
-     "id": "voihytpxgnn",
+     "id": "hqqorlv0ygd",
      "type": "body",
      "x": 10,
      "y": 70,
@@ -508,7 +508,7 @@
      "color": "ink"
     },
     {
-     "id": "cxqcw24egnn",
+     "id": "k1e8hhphygd",
      "type": "dateline",
      "x": 168.5,
      "y": 41,
@@ -523,7 +523,7 @@
      "align": "left"
     },
     {
-     "id": "14egzqlvgnn",
+     "id": "js28gxosygd",
      "type": "headline",
      "x": 168.5,
      "y": 50,
@@ -541,7 +541,7 @@
      "color": "ink"
     },
     {
-     "id": "9y4hba70gnn",
+     "id": "zyz416ssygd",
      "type": "body",
      "x": 168.5,
      "y": 70,
@@ -563,7 +563,7 @@
      "color": "ink"
     },
     {
-     "id": "js25hcm6gnn",
+     "id": "b1vqltbwygd",
      "type": "dateline",
      "x": 10,
      "y": 147,
@@ -578,7 +578,7 @@
      "align": "left"
     },
     {
-     "id": "2tg4bvzdgnn",
+     "id": "35tsm85fygd",
      "type": "headline",
      "x": 10,
      "y": 156,
@@ -596,7 +596,7 @@
      "color": "ink"
     },
     {
-     "id": "t4o0377ignn",
+     "id": "liuttfh2ygd",
      "type": "body",
      "x": 10,
      "y": 176,
@@ -618,7 +618,7 @@
      "color": "ink"
     },
     {
-     "id": "j89v8syqgnn",
+     "id": "cjndphbwygd",
      "type": "dateline",
      "x": 168.5,
      "y": 147,
@@ -633,7 +633,7 @@
      "align": "left"
     },
     {
-     "id": "lv4eo5x9gnn",
+     "id": "teb4tzohygd",
      "type": "headline",
      "x": 168.5,
      "y": 156,
@@ -651,7 +651,7 @@
      "color": "ink"
     },
     {
-     "id": "fo148lahgnn",
+     "id": "8xym67f8ygd",
      "type": "body",
      "x": 168.5,
      "y": 176,
@@ -673,7 +673,7 @@
      "color": "ink"
     },
     {
-     "id": "g80xmtbtgnn",
+     "id": "2p613lpwygd",
      "type": "dateline",
      "x": 10,
      "y": 253,
@@ -688,7 +688,7 @@
      "align": "left"
     },
     {
-     "id": "vjv59g91gnn",
+     "id": "2f6m694rygd",
      "type": "headline",
      "x": 10,
      "y": 262,
@@ -706,7 +706,7 @@
      "color": "ink"
     },
     {
-     "id": "p3aaxwj6gnn",
+     "id": "tqvycsfdygd",
      "type": "body",
      "x": 10,
      "y": 282,
@@ -728,7 +728,7 @@
      "color": "ink"
     },
     {
-     "id": "91sjzw0tgnn",
+     "id": "hubqoo0xygd",
      "type": "dateline",
      "x": 168.5,
      "y": 253,
@@ -743,7 +743,7 @@
      "align": "left"
     },
     {
-     "id": "55xv5ce8gnn",
+     "id": "gfbc5nx6ygd",
      "type": "headline",
      "x": 168.5,
      "y": 262,
@@ -761,7 +761,7 @@
      "color": "ink"
     },
     {
-     "id": "rgwpd5orgnn",
+     "id": "3s7l9zj5ygd",
      "type": "body",
      "x": 168.5,
      "y": 282,
@@ -783,7 +783,7 @@
      "color": "ink"
     },
     {
-     "id": "e2kjdv74gnn",
+     "id": "lnaa1afoygd",
      "type": "dateline",
      "x": 10,
      "y": 359,
@@ -798,7 +798,7 @@
      "align": "left"
     },
     {
-     "id": "vmtjts7xgnn",
+     "id": "vitcnaowygd",
      "type": "headline",
      "x": 10,
      "y": 368,
@@ -816,7 +816,7 @@
      "color": "ink"
     },
     {
-     "id": "5vjjtoimgnn",
+     "id": "v44ksfmpygd",
      "type": "body",
      "x": 10,
      "y": 388,
@@ -838,7 +838,7 @@
      "color": "ink"
     },
     {
-     "id": "c1statsrgnn",
+     "id": "8tj74q9cygd",
      "type": "dateline",
      "x": 168.5,
      "y": 359,
@@ -853,7 +853,7 @@
      "align": "left"
     },
     {
-     "id": "igm200wwgnn",
+     "id": "2cnzadhdygd",
      "type": "headline",
      "x": 168.5,
      "y": 368,
@@ -871,7 +871,7 @@
      "color": "ink"
     },
     {
-     "id": "74u91ht0gnn",
+     "id": "w9p4fvgrygd",
      "type": "body",
      "x": 168.5,
      "y": 388,
@@ -893,7 +893,7 @@
      "color": "ink"
     },
     {
-     "id": "9rum1rv0gnn",
+     "id": "h73clquvygd",
      "type": "rule",
      "x": 166,
      "y": 41,
@@ -908,10 +908,10 @@
    ]
   },
   {
-   "id": "f4do4rj8gnl",
+   "id": "3qkrpxrlygb",
    "blocks": [
     {
-     "id": "1ot7elr5gnn",
+     "id": "sedxe7v2ygd",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -927,7 +927,7 @@
      "color": "ink"
     },
     {
-     "id": "3wiq38fcgnn",
+     "id": "1bc1k4ngygd",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -943,7 +943,7 @@
      "font": "label"
     },
     {
-     "id": "o2av4zejgnn",
+     "id": "yn2u5m0hygd",
      "type": "headline",
      "x": 10,
      "y": 40,
@@ -961,7 +961,7 @@
      "color": "ink"
     },
     {
-     "id": "vfvdrcptgnn",
+     "id": "yjynpiw6ygd",
      "type": "deck",
      "x": 10,
      "y": 74,
@@ -977,7 +977,7 @@
      "color": "ink"
     },
     {
-     "id": "s26ljwsagnn",
+     "id": "kp38ctusygd",
      "type": "dateline",
      "x": 221.3,
      "y": 74,
@@ -992,7 +992,7 @@
      "align": "right"
     },
     {
-     "id": "rc923n0egnn",
+     "id": "hwrcxy8dygd",
      "type": "byline",
      "x": 10,
      "y": 90,
@@ -1006,7 +1006,7 @@
      "font": "label"
     },
     {
-     "id": "avsy1647gnn",
+     "id": "qgma6by1ygd",
      "type": "image",
      "x": 168.5,
      "y": 99,
@@ -1028,7 +1028,7 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p04-skibbereen. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "i7n5yiqlgnn",
+     "id": "d8723r0vygd",
      "type": "body",
      "x": 10,
      "y": 99,
@@ -1050,7 +1050,7 @@
      "color": "ink"
     },
     {
-     "id": "lc1d4j7ygnn",
+     "id": "3j2lti46ygd",
      "type": "body",
      "x": 10,
      "y": 222,
@@ -1072,7 +1072,7 @@
      "color": "ink"
     },
     {
-     "id": "wp7rn9l1gnn",
+     "id": "scyozja2ygd",
      "type": "pullquote",
      "x": 221.3,
      "y": 222,
@@ -1088,7 +1088,7 @@
      "align": "center"
     },
     {
-     "id": "l16jo6tfgnn",
+     "id": "bou108adygd",
      "type": "image",
      "x": 221.3,
      "y": 262,
@@ -1110,7 +1110,7 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p04-kindred. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "nfq6d5i4gnn",
+     "id": "aq0n5sy1ygd",
      "type": "box",
      "x": 220.67,
      "y": 324,
@@ -1126,7 +1126,7 @@
      "frame": "none"
     },
     {
-     "id": "hiiqhdr4gnn",
+     "id": "anhryj68ygd",
      "type": "kicker",
      "x": 224.67,
      "y": 327.5,
@@ -1141,7 +1141,7 @@
      "font": "label"
     },
     {
-     "id": "nx739vv8gnn",
+     "id": "1sz7pd1lygd",
      "type": "body",
      "x": 224.67,
      "y": 336,
@@ -1165,10 +1165,10 @@
    ]
   },
   {
-   "id": "7gh4kvlzgnm",
+   "id": "8tnc1nuiygc",
    "blocks": [
     {
-     "id": "8v06d24ggnn",
+     "id": "q6pbf44tygd",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1184,7 +1184,7 @@
      "color": "ink"
     },
     {
-     "id": "e9oo0uedgnn",
+     "id": "1p40m4hvygd",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -1200,7 +1200,7 @@
      "font": "label"
     },
     {
-     "id": "z1vabubvgnn",
+     "id": "z4tq9kcbygd",
      "type": "kicker",
      "x": 10,
      "y": 41,
@@ -1215,7 +1215,7 @@
      "font": "label"
     },
     {
-     "id": "qlfbxrgvgnn",
+     "id": "hckn4sj4ygd",
      "type": "headline",
      "x": 10,
      "y": 49,
@@ -1233,7 +1233,7 @@
      "color": "ink"
     },
     {
-     "id": "lyn1o173gnn",
+     "id": "apmxala3ygd",
      "type": "dateline",
      "x": 10,
      "y": 79,
@@ -1248,7 +1248,7 @@
      "align": "left"
     },
     {
-     "id": "3r7dod11gnn",
+     "id": "xtx31mzyygd",
      "type": "image",
      "x": 221.3,
      "y": 41,
@@ -1269,7 +1269,7 @@
      "naturalH": 1181
     },
     {
-     "id": "c0yf4tlegnn",
+     "id": "nlao71itygd",
      "type": "body",
      "x": 10,
      "y": 90,
@@ -1291,7 +1291,7 @@
      "color": "ink"
     },
     {
-     "id": "y55l58b1gnn",
+     "id": "2sxoxbbxygd",
      "type": "body",
      "x": 221.3,
      "y": 144,
@@ -1313,7 +1313,7 @@
      "color": "ink"
     },
     {
-     "id": "7o4f9khfgnn",
+     "id": "pkz62n55ygd",
      "type": "rule",
      "x": 10,
      "y": 244,
@@ -1326,7 +1326,7 @@
      "color": "ink"
     },
     {
-     "id": "i7e7lr68gnn",
+     "id": "khnms6hwygd",
      "type": "image",
      "x": 10,
      "y": 250,
@@ -1347,7 +1347,7 @@
      "naturalH": 1348
     },
     {
-     "id": "1xpzdnxlgnn",
+     "id": "745j3yb3ygd",
      "type": "kicker",
      "x": 115.7,
      "y": 250,
@@ -1362,7 +1362,7 @@
      "font": "label"
     },
     {
-     "id": "g3imhcrcgnn",
+     "id": "c8ipibjcygd",
      "type": "headline",
      "x": 115.7,
      "y": 258,
@@ -1380,7 +1380,7 @@
      "color": "ink"
     },
     {
-     "id": "3iwhjhvzgnn",
+     "id": "jgk8th4rygd",
      "type": "dateline",
      "x": 115.7,
      "y": 288,
@@ -1395,7 +1395,7 @@
      "align": "left"
     },
     {
-     "id": "g89elduugnn",
+     "id": "4mwpin6qygd",
      "type": "body",
      "x": 115.7,
      "y": 299,
@@ -1417,7 +1417,7 @@
      "color": "ink"
     },
     {
-     "id": "2ecfpnjsgnn",
+     "id": "irvflc0gygd",
      "type": "stat",
      "x": 10,
      "y": 366,
@@ -1432,7 +1432,7 @@
      "align": "left"
     },
     {
-     "id": "uojk36lygnn",
+     "id": "u22iwtkyygd",
      "type": "image",
      "x": 10,
      "y": 400,
@@ -1456,10 +1456,10 @@
    ]
   },
   {
-   "id": "b7a362a2gnm",
+   "id": "anm4dqlhygc",
    "blocks": [
     {
-     "id": "b71sppzngnn",
+     "id": "ifisqqtmygd",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1475,7 +1475,7 @@
      "color": "ink"
     },
     {
-     "id": "88kijxz8gnn",
+     "id": "kwpsf2gwygd",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -1491,7 +1491,7 @@
      "font": "label"
     },
     {
-     "id": "qqhvzsq3gnn",
+     "id": "c58fk901ygd",
      "type": "headline",
      "x": 10,
      "y": 40,
@@ -1509,7 +1509,7 @@
      "color": "ink"
     },
     {
-     "id": "rn3es53bgnn",
+     "id": "0je281x7ygd",
      "type": "deck",
      "x": 10,
      "y": 74,
@@ -1525,7 +1525,7 @@
      "color": "ink"
     },
     {
-     "id": "xz2y5fmggnn",
+     "id": "gdu9f03xygd",
      "type": "dateline",
      "x": 221.3,
      "y": 74,
@@ -1540,7 +1540,7 @@
      "align": "right"
     },
     {
-     "id": "xm7cqzxhgnn",
+     "id": "tl4xrunhygd",
      "type": "byline",
      "x": 10,
      "y": 90,
@@ -1554,7 +1554,7 @@
      "font": "label"
     },
     {
-     "id": "6edjr7w6gnn",
+     "id": "rn3qlansygd",
      "type": "image",
      "x": 168.5,
      "y": 99,
@@ -1576,7 +1576,7 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p06-ram. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "axa0zzvignn",
+     "id": "acfgktp5ygd",
      "type": "body",
      "x": 10,
      "y": 99,
@@ -1598,7 +1598,7 @@
      "color": "ink"
     },
     {
-     "id": "2y6egegtgnn",
+     "id": "lqa0dnotygd",
      "type": "body",
      "x": 10,
      "y": 222,
@@ -1620,7 +1620,7 @@
      "color": "ink"
     },
     {
-     "id": "g3cvxs93gnn",
+     "id": "mr78erptygd",
      "type": "pullquote",
      "x": 221.3,
      "y": 222,
@@ -1636,7 +1636,7 @@
      "align": "center"
     },
     {
-     "id": "lr26u2jcgnn",
+     "id": "er7k2w2sygd",
      "type": "stat",
      "x": 221.3,
      "y": 285,
@@ -1651,7 +1651,7 @@
      "align": "left"
     },
     {
-     "id": "o5ugm02lgnn",
+     "id": "i73rsdy0ygd",
      "type": "box",
      "x": 220.67,
      "y": 322,
@@ -1667,7 +1667,7 @@
      "frame": "none"
     },
     {
-     "id": "ioufj4edgnn",
+     "id": "27d26ebuygd",
      "type": "kicker",
      "x": 224.67,
      "y": 326,
@@ -1682,7 +1682,7 @@
      "font": "label"
     },
     {
-     "id": "7134lvvsgnn",
+     "id": "jgqd701aygd",
      "type": "body",
      "x": 224.67,
      "y": 335,
@@ -1706,10 +1706,10 @@
    ]
   },
   {
-   "id": "ptcns7v2gnm",
+   "id": "xqzglozeygc",
    "blocks": [
     {
-     "id": "qvfbq5r4gnn",
+     "id": "txuhuopnygd",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1725,7 +1725,7 @@
      "color": "ink"
     },
     {
-     "id": "qnquqwsugnn",
+     "id": "ufmgjvpsygd",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -1741,7 +1741,7 @@
      "font": "label"
     },
     {
-     "id": "xkdn1g97gnn",
+     "id": "nuentju1ygd",
      "type": "headline",
      "x": 10,
      "y": 40,
@@ -1759,7 +1759,7 @@
      "color": "ink"
     },
     {
-     "id": "w5qq0620gnn",
+     "id": "48xyvw1wygd",
      "type": "deck",
      "x": 10,
      "y": 74,
@@ -1775,7 +1775,7 @@
      "color": "ink"
     },
     {
-     "id": "axeqkq4mgnn",
+     "id": "n4sc3ulnygd",
      "type": "dateline",
      "x": 221.3,
      "y": 74,
@@ -1790,7 +1790,7 @@
      "align": "right"
     },
     {
-     "id": "wqa334pygnn",
+     "id": "4lx26jpmygd",
      "type": "byline",
      "x": 10,
      "y": 90,
@@ -1804,7 +1804,7 @@
      "font": "label"
     },
     {
-     "id": "70xjc3lbgnn",
+     "id": "hrpppc4gygd",
      "type": "image",
      "x": 168.5,
      "y": 99,
@@ -1826,7 +1826,7 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p07-entrance. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "lqcoubosgnn",
+     "id": "3tbdmrr9ygd",
      "type": "body",
      "x": 10,
      "y": 99,
@@ -1848,7 +1848,7 @@
      "color": "ink"
     },
     {
-     "id": "mlpyi56mgnn",
+     "id": "bf4gsrniygd",
      "type": "body",
      "x": 10,
      "y": 222,
@@ -1870,7 +1870,7 @@
      "color": "ink"
     },
     {
-     "id": "qvnt9pvjgnn",
+     "id": "02o1ylqgygd",
      "type": "pullquote",
      "x": 221.3,
      "y": 222,
@@ -1886,7 +1886,7 @@
      "align": "center"
     },
     {
-     "id": "ltoxjn23gnn",
+     "id": "8w2zzvo8ygd",
      "type": "image",
      "x": 221.3,
      "y": 332,
@@ -1908,7 +1908,7 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p07-solstice. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "gq89vwe1gnn",
+     "id": "esucfgsiygd",
      "type": "image",
      "x": 220.67,
      "y": 266,
@@ -1931,10 +1931,10 @@
    ]
   },
   {
-   "id": "go33btrbgnm",
+   "id": "9dyqhr2sygc",
    "blocks": [
     {
-     "id": "h506c8fygnn",
+     "id": "szphe8rdygd",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1950,7 +1950,7 @@
      "color": "ink"
     },
     {
-     "id": "1w26dzwjgnn",
+     "id": "6k9kjzn7ygd",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -1966,7 +1966,7 @@
      "font": "label"
     },
     {
-     "id": "8x9ax17agnn",
+     "id": "9nfq51njygd",
      "type": "image",
      "x": 10,
      "y": 41,
@@ -1988,7 +1988,7 @@
      "placeholder": "Left half of the map"
     },
     {
-     "id": "oj3n59zygnn",
+     "id": "3hnz7s2iygd",
      "type": "kicker",
      "x": 10,
      "y": 366,
@@ -2003,7 +2003,7 @@
      "font": "label"
     },
     {
-     "id": "b3mg8qfhgnn",
+     "id": "8ankzbppygd",
      "type": "body",
      "x": 10,
      "y": 376,
@@ -2025,7 +2025,7 @@
      "color": "ink"
     },
     {
-     "id": "0ykkqdjngnn",
+     "id": "01kezajvygd",
      "type": "stat",
      "x": 221.3,
      "y": 366,
@@ -2040,7 +2040,7 @@
      "align": "left"
     },
     {
-     "id": "6zg3e3f7gnn",
+     "id": "nwqhsf2fygd",
      "type": "body",
      "x": 221.3,
      "y": 414,
@@ -2064,10 +2064,10 @@
    ]
   },
   {
-   "id": "b0382fa0gnm",
+   "id": "le8cwwzbygc",
    "blocks": [
     {
-     "id": "5qgize2ygnn",
+     "id": "1ja6mt5kygd",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2083,7 +2083,7 @@
      "color": "ink"
     },
     {
-     "id": "4b6fwxx8gnn",
+     "id": "72gkg9ioygd",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -2099,7 +2099,7 @@
      "font": "label"
     },
     {
-     "id": "zd07tdongnn",
+     "id": "j15eoaicygd",
      "type": "image",
      "x": 10,
      "y": 41,
@@ -2121,7 +2121,7 @@
      "placeholder": "Right half of the map"
     },
     {
-     "id": "en1kp6ltgnn",
+     "id": "tq62niwdygd",
      "type": "kicker",
      "x": 10,
      "y": 366,
@@ -2136,7 +2136,7 @@
      "font": "label"
     },
     {
-     "id": "lp165jb2gnn",
+     "id": "5j6mryp1ygd",
      "type": "body",
      "x": 10,
      "y": 376,
@@ -2158,7 +2158,7 @@
      "color": "ink"
     },
     {
-     "id": "ue5fyt62gnn",
+     "id": "jch26eesygd",
      "type": "kicker",
      "x": 115.7,
      "y": 366,
@@ -2173,7 +2173,7 @@
      "font": "label"
     },
     {
-     "id": "p2eqabsfgnn",
+     "id": "91y568ufygd",
      "type": "body",
      "x": 115.7,
      "y": 376,
@@ -2197,10 +2197,10 @@
    ]
   },
   {
-   "id": "962ibgglgnm",
+   "id": "s6ncf0x0ygc",
    "blocks": [
     {
-     "id": "sy3wmtz2gnn",
+     "id": "lnonip82ygd",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2216,7 +2216,7 @@
      "color": "ink"
     },
     {
-     "id": "24fidcupgnn",
+     "id": "h0srx3r3ygd",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -2232,7 +2232,7 @@
      "font": "label"
     },
     {
-     "id": "zcmkrwxrgnn",
+     "id": "plk4ov42ygd",
      "type": "image",
      "x": 10,
      "y": 41,
@@ -2254,7 +2254,7 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p10-crean. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "o5mh8x15gnn",
+     "id": "xlix3jb7ygd",
      "type": "kicker",
      "x": 115.7,
      "y": 41,
@@ -2269,7 +2269,7 @@
      "font": "label"
     },
     {
-     "id": "ty37hv96gnn",
+     "id": "8cgsrhtpygd",
      "type": "headline",
      "x": 115.7,
      "y": 49,
@@ -2287,7 +2287,7 @@
      "color": "ink"
     },
     {
-     "id": "r66uwccygnn",
+     "id": "snwdue7rygd",
      "type": "deck",
      "x": 115.7,
      "y": 99,
@@ -2303,7 +2303,7 @@
      "color": "ink"
     },
     {
-     "id": "awnx6sadgnn",
+     "id": "4ny1j1kkygd",
      "type": "dateline",
      "x": 115.7,
      "y": 123,
@@ -2318,7 +2318,7 @@
      "align": "left"
     },
     {
-     "id": "ssivjtpegnn",
+     "id": "w2vqqbkkygd",
      "type": "byline",
      "x": 221.3,
      "y": 123,
@@ -2332,7 +2332,7 @@
      "font": "label"
     },
     {
-     "id": "gvmfgaqcgnn",
+     "id": "kmkfr40hygd",
      "type": "pullquote",
      "x": 115.7,
      "y": 135,
@@ -2348,7 +2348,7 @@
      "align": "center"
     },
     {
-     "id": "difmq1yjgnn",
+     "id": "o8vgvg5cygd",
      "type": "body",
      "x": 10,
      "y": 176,
@@ -2370,7 +2370,7 @@
      "color": "ink"
     },
     {
-     "id": "agvhg01mgnn",
+     "id": "pcop203uygd",
      "type": "image",
      "x": 220.67,
      "y": 166,
@@ -2391,7 +2391,7 @@
      "naturalH": 879
     },
     {
-     "id": "buzp6oa7gnn",
+     "id": "b6ddn5b0yge",
      "type": "box",
      "x": 220.67,
      "y": 242,
@@ -2407,7 +2407,7 @@
      "frame": "none"
     },
     {
-     "id": "6zkpm8qdgnn",
+     "id": "bhxdavadyge",
      "type": "kicker",
      "x": 224.67,
      "y": 246,
@@ -2422,7 +2422,7 @@
      "font": "label"
     },
     {
-     "id": "2k19qbjegnn",
+     "id": "xc9ioracyge",
      "type": "body",
      "x": 224.67,
      "y": 255,
@@ -2446,10 +2446,10 @@
    ]
   },
   {
-   "id": "ci35xf8wgnm",
+   "id": "nmckj2njygc",
    "blocks": [
     {
-     "id": "f1xf9ov1gnn",
+     "id": "c94s2ja5yge",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2465,7 +2465,7 @@
      "color": "ink"
     },
     {
-     "id": "cdrc7ibwgnn",
+     "id": "iod48628yge",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -2481,7 +2481,7 @@
      "font": "label"
     },
     {
-     "id": "grs5davbgnn",
+     "id": "y3oqvraeyge",
      "type": "kicker",
      "x": 10,
      "y": 41,
@@ -2496,7 +2496,7 @@
      "font": "label"
     },
     {
-     "id": "8b0xk0a6gnn",
+     "id": "hm6r98ymyge",
      "type": "headline",
      "x": 10,
      "y": 49,
@@ -2514,7 +2514,7 @@
      "color": "ink"
     },
     {
-     "id": "s5v5d8l7gnn",
+     "id": "vex06xdiyge",
      "type": "dateline",
      "x": 10,
      "y": 79,
@@ -2529,7 +2529,7 @@
      "align": "left"
     },
     {
-     "id": "t183wiecgnn",
+     "id": "na60abb1yge",
      "type": "image",
      "x": 221.3,
      "y": 41,
@@ -2551,7 +2551,7 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p11-tomas. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "sizjapiwgnn",
+     "id": "a0fzcncqyge",
      "type": "body",
      "x": 10,
      "y": 90,
@@ -2573,7 +2573,7 @@
      "color": "ink"
     },
     {
-     "id": "9uang9ccgnn",
+     "id": "kpit1n8vyge",
      "type": "body",
      "x": 221.3,
      "y": 144,
@@ -2595,7 +2595,7 @@
      "color": "ink"
     },
     {
-     "id": "2spf6usagnn",
+     "id": "x16rlhdgyge",
      "type": "rule",
      "x": 10,
      "y": 244,
@@ -2608,7 +2608,7 @@
      "color": "ink"
     },
     {
-     "id": "5lir5ibzgnn",
+     "id": "tcvt5eguyge",
      "type": "image",
      "x": 10,
      "y": 250,
@@ -2630,7 +2630,7 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p11-skellig. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "10bkhv7agnn",
+     "id": "rgup1w4zyge",
      "type": "kicker",
      "x": 115.7,
      "y": 250,
@@ -2645,7 +2645,7 @@
      "font": "label"
     },
     {
-     "id": "x6cplk8ognn",
+     "id": "kufd6ctgyge",
      "type": "headline",
      "x": 115.7,
      "y": 258,
@@ -2663,7 +2663,7 @@
      "color": "ink"
     },
     {
-     "id": "2kjzxn0xgnn",
+     "id": "gysaycb3yge",
      "type": "dateline",
      "x": 115.7,
      "y": 288,
@@ -2678,7 +2678,7 @@
      "align": "left"
     },
     {
-     "id": "57ocr3begnn",
+     "id": "f9hf3webyge",
      "type": "body",
      "x": 115.7,
      "y": 299,
@@ -2700,7 +2700,7 @@
      "color": "ink"
     },
     {
-     "id": "utqwkpilgnn",
+     "id": "78msec8dyge",
      "type": "stat",
      "x": 10,
      "y": 366,
@@ -2715,7 +2715,7 @@
      "align": "left"
     },
     {
-     "id": "3eczxqskgnn",
+     "id": "dqrtlqjayge",
      "type": "image",
      "x": 10,
      "y": 400,
@@ -2739,10 +2739,10 @@
    ]
   },
   {
-   "id": "itfxph4lgnm",
+   "id": "ehrbz3s9ygc",
    "blocks": [
     {
-     "id": "n19q6i32gnn",
+     "id": "3rjcad9vyge",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2758,7 +2758,7 @@
      "color": "ink"
     },
     {
-     "id": "fnvdtckcgnn",
+     "id": "mh3xm68zyge",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -2774,7 +2774,7 @@
      "font": "label"
     },
     {
-     "id": "uyno3s32gnn",
+     "id": "ffplzcjvyge",
      "type": "kicker",
      "x": 10,
      "y": 41,
@@ -2789,7 +2789,7 @@
      "font": "label"
     },
     {
-     "id": "lzg4m09cgnn",
+     "id": "dmzwu2kcyge",
      "type": "headline",
      "x": 10,
      "y": 49,
@@ -2807,7 +2807,7 @@
      "color": "ink"
     },
     {
-     "id": "w0fqj7u0gnn",
+     "id": "ab4bx3z1yge",
      "type": "dateline",
      "x": 10,
      "y": 79,
@@ -2822,7 +2822,7 @@
      "align": "left"
     },
     {
-     "id": "4w9f88tignn",
+     "id": "t44n4vhvyge",
      "type": "image",
      "x": 221.3,
      "y": 41,
@@ -2844,7 +2844,7 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p12-chalice. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "bl23lzoegnn",
+     "id": "xmeldpufyge",
      "type": "body",
      "x": 10,
      "y": 90,
@@ -2866,7 +2866,7 @@
      "color": "ink"
     },
     {
-     "id": "a8od2o99gnn",
+     "id": "c98djg5dyge",
      "type": "body",
      "x": 221.3,
      "y": 144,
@@ -2888,7 +2888,7 @@
      "color": "ink"
     },
     {
-     "id": "3u5opdm5gnn",
+     "id": "zhl7fmiuyge",
      "type": "rule",
      "x": 10,
      "y": 244,
@@ -2901,7 +2901,7 @@
      "color": "ink"
     },
     {
-     "id": "q9jpw40tgnn",
+     "id": "r8vvo683yge",
      "type": "image",
      "x": 10,
      "y": 250,
@@ -2923,7 +2923,7 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p12-semple. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "c673adb9gnn",
+     "id": "i172gwdiyge",
      "type": "kicker",
      "x": 115.7,
      "y": 250,
@@ -2938,7 +2938,7 @@
      "font": "label"
     },
     {
-     "id": "v66iack2gnn",
+     "id": "bta3b5chyge",
      "type": "headline",
      "x": 115.7,
      "y": 258,
@@ -2956,7 +2956,7 @@
      "color": "ink"
     },
     {
-     "id": "gs7o3f3zgnn",
+     "id": "q1zkrew7yge",
      "type": "dateline",
      "x": 115.7,
      "y": 288,
@@ -2971,7 +2971,7 @@
      "align": "left"
     },
     {
-     "id": "ek8xd4yrgnn",
+     "id": "8b1ovqo4yge",
      "type": "body",
      "x": 115.7,
      "y": 299,
@@ -2993,7 +2993,7 @@
      "color": "ink"
     },
     {
-     "id": "fp8dxg99gnn",
+     "id": "e5ntp83qyge",
      "type": "stat",
      "x": 10,
      "y": 366,
@@ -3008,7 +3008,7 @@
      "align": "left"
     },
     {
-     "id": "v5x8d8r1gnn",
+     "id": "fjk3dhdgyge",
      "type": "image",
      "x": 10,
      "y": 400,
@@ -3031,10 +3031,10 @@
    ]
   },
   {
-   "id": "ygmm4uzagnm",
+   "id": "vz9amncaygc",
    "blocks": [
     {
-     "id": "tdivbgy1gnn",
+     "id": "urqfxrp7yge",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3050,7 +3050,7 @@
      "color": "ink"
     },
     {
-     "id": "33y25cyognn",
+     "id": "njyh0ipxyge",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -3066,7 +3066,7 @@
      "font": "label"
     },
     {
-     "id": "svmx1gtqgnn",
+     "id": "pg46wj9oyge",
      "type": "headline",
      "x": 10,
      "y": 40,
@@ -3084,7 +3084,7 @@
      "color": "ink"
     },
     {
-     "id": "99rr6l2jgnn",
+     "id": "txa3as1lyge",
      "type": "deck",
      "x": 10,
      "y": 74,
@@ -3100,7 +3100,7 @@
      "color": "ink"
     },
     {
-     "id": "bzxdaed9gnn",
+     "id": "x5cgqv25yge",
      "type": "dateline",
      "x": 221.3,
      "y": 74,
@@ -3115,7 +3115,7 @@
      "align": "right"
     },
     {
-     "id": "kdc97hipgnn",
+     "id": "1lox9uiwyge",
      "type": "byline",
      "x": 10,
      "y": 90,
@@ -3129,7 +3129,7 @@
      "font": "label"
     },
     {
-     "id": "l6xeq25ognn",
+     "id": "3jtqy1bhyge",
      "type": "image",
      "x": 168.5,
      "y": 99,
@@ -3151,7 +3151,7 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p13-wrecks. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "uk0swlqegnn",
+     "id": "u7csteqoyge",
      "type": "body",
      "x": 10,
      "y": 99,
@@ -3173,7 +3173,7 @@
      "color": "ink"
     },
     {
-     "id": "nv0xquiygnn",
+     "id": "85qlerl1yge",
      "type": "body",
      "x": 10,
      "y": 222,
@@ -3195,7 +3195,7 @@
      "color": "ink"
     },
     {
-     "id": "rlxedfdtgnn",
+     "id": "dorrw92fyge",
      "type": "pullquote",
      "x": 221.3,
      "y": 222,
@@ -3211,7 +3211,7 @@
      "align": "center"
     },
     {
-     "id": "9orkktghgnn",
+     "id": "ftn3v5cnyge",
      "type": "stat",
      "x": 221.3,
      "y": 285,
@@ -3226,7 +3226,7 @@
      "align": "left"
     },
     {
-     "id": "z7io3pd9gnn",
+     "id": "2eekpcwdyge",
      "type": "image",
      "x": 221.3,
      "y": 332,
@@ -3249,10 +3249,10 @@
    ]
   },
   {
-   "id": "ewep6u7ygnm",
+   "id": "ui3kgz5dygc",
    "blocks": [
     {
-     "id": "u213d3wcgnn",
+     "id": "lodyd81syge",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3268,7 +3268,7 @@
      "color": "ink"
     },
     {
-     "id": "izv1cgoegnn",
+     "id": "k93dihkpyge",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -3284,7 +3284,7 @@
      "font": "label"
     },
     {
-     "id": "ctvgpjt3gnn",
+     "id": "p43x2uwiyge",
      "type": "dateline",
      "x": 10,
      "y": 41,
@@ -3299,7 +3299,7 @@
      "align": "left"
     },
     {
-     "id": "h0l8rqdagnn",
+     "id": "zj2ljoouyge",
      "type": "headline",
      "x": 10,
      "y": 50,
@@ -3317,7 +3317,7 @@
      "color": "ink"
     },
     {
-     "id": "yrx0qmtsgnn",
+     "id": "ros8b4afyge",
      "type": "body",
      "x": 10,
      "y": 70,
@@ -3339,7 +3339,7 @@
      "color": "ink"
     },
     {
-     "id": "5o7ic4w0gnn",
+     "id": "cx8km2hbyge",
      "type": "dateline",
      "x": 168.5,
      "y": 41,
@@ -3354,7 +3354,7 @@
      "align": "left"
     },
     {
-     "id": "mcktg8s8gnn",
+     "id": "zunusg84yge",
      "type": "headline",
      "x": 168.5,
      "y": 50,
@@ -3372,7 +3372,7 @@
      "color": "ink"
     },
     {
-     "id": "nvjx0qp8gnn",
+     "id": "u621tasqyge",
      "type": "body",
      "x": 168.5,
      "y": 70,
@@ -3394,7 +3394,7 @@
      "color": "ink"
     },
     {
-     "id": "16vmnazggnn",
+     "id": "nxubwomoyge",
      "type": "rule",
      "x": 166,
      "y": 41,
@@ -3407,7 +3407,7 @@
      "color": "ink"
     },
     {
-     "id": "20ygkjimgnn",
+     "id": "as3graojyge",
      "type": "box",
      "x": 10,
      "y": 243,
@@ -3423,7 +3423,7 @@
      "frame": "none"
     },
     {
-     "id": "4gcf4amsgnn",
+     "id": "7li3vtefyge",
      "type": "kicker",
      "x": 14,
      "y": 247,
@@ -3438,7 +3438,7 @@
      "font": "label"
     },
     {
-     "id": "okux82zggnn",
+     "id": "4gsqfv0byge",
      "type": "body",
      "x": 14,
      "y": 255.5,
@@ -3460,7 +3460,7 @@
      "color": "ink"
     },
     {
-     "id": "06wlz8whgnn",
+     "id": "6jhfg0euyge",
      "type": "image",
      "x": 168,
      "y": 243,
@@ -3481,7 +3481,7 @@
      "naturalH": 1181
     },
     {
-     "id": "b77q63j2gnn",
+     "id": "owgg1weqyge",
      "type": "box",
      "x": 10,
      "y": 349,
@@ -3497,7 +3497,7 @@
      "frame": "none"
     },
     {
-     "id": "r8qnkazdgnn",
+     "id": "f2y1uymryge",
      "type": "kicker",
      "x": 14,
      "y": 353,
@@ -3512,7 +3512,7 @@
      "font": "label"
     },
     {
-     "id": "167ywbcngnn",
+     "id": "li3365e9yge",
      "type": "body",
      "x": 14,
      "y": 361.5,
@@ -3534,7 +3534,7 @@
      "color": "ink"
     },
     {
-     "id": "7gi7q1vognn",
+     "id": "09po1ufoyge",
      "type": "box",
      "x": 168,
      "y": 349,
@@ -3550,7 +3550,7 @@
      "frame": "none"
     },
     {
-     "id": "pdo6ksnggnn",
+     "id": "2127m9udyge",
      "type": "kicker",
      "x": 172,
      "y": 353,
@@ -3565,7 +3565,7 @@
      "font": "label"
     },
     {
-     "id": "p6vgb3dlgnn",
+     "id": "ersf5n9dyge",
      "type": "body",
      "x": 172,
      "y": 361.5,
@@ -3589,10 +3589,10 @@
    ]
   },
   {
-   "id": "gw3mgh6rgnm",
+   "id": "gfr01g7nygc",
    "blocks": [
     {
-     "id": "b3dnvuw1gnn",
+     "id": "ysp9ufllyge",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3608,7 +3608,7 @@
      "color": "ink"
     },
     {
-     "id": "3i8izpa9gnn",
+     "id": "6jbp1zciyge",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -3624,7 +3624,7 @@
      "font": "label"
     },
     {
-     "id": "aas7om2lgnn",
+     "id": "wwo5upk1yge",
      "type": "wordsearch",
      "x": 10,
      "y": 41,
@@ -3641,7 +3641,7 @@
      "color": "accent"
     },
     {
-     "id": "efp5kp30gnn",
+     "id": "3hm9jcskyge",
      "type": "box",
      "x": 168.5,
      "y": 41,
@@ -3657,7 +3657,7 @@
      "frame": "none"
     },
     {
-     "id": "mervs08wgnn",
+     "id": "8hbf7f5fyge",
      "type": "kicker",
      "x": 173.5,
      "y": 47,
@@ -3672,7 +3672,7 @@
      "font": "label"
     },
     {
-     "id": "vq999fiygnn",
+     "id": "kycz80toyge",
      "type": "body",
      "x": 173.5,
      "y": 59,
@@ -3694,7 +3694,7 @@
      "color": "ink"
     },
     {
-     "id": "s8o9hp8ignn",
+     "id": "o30gpsmmyge",
      "type": "sectionhead",
      "x": 10,
      "y": 248,
@@ -3710,7 +3710,7 @@
      "font": "label"
     },
     {
-     "id": "vc35f893gnn",
+     "id": "uwp0mw62yge",
      "type": "image",
      "x": 10,
      "y": 266,
@@ -3731,7 +3731,7 @@
      "naturalH": 1016
     },
     {
-     "id": "4r22uf8wgnn",
+     "id": "2p1aihpsyge",
      "type": "body",
      "x": 115.7,
      "y": 266,
@@ -3753,7 +3753,7 @@
      "color": "ink"
     },
     {
-     "id": "3xyk3cpmgnn",
+     "id": "eee8mdrnyge",
      "type": "body",
      "x": 115.7,
      "y": 372,
@@ -3775,7 +3775,7 @@
      "color": "ink"
     },
     {
-     "id": "ztu3z6ekgnn",
+     "id": "9bveemeuyge",
      "type": "image",
      "x": 10,
      "y": 358,
@@ -3798,10 +3798,10 @@
    ]
   },
   {
-   "id": "y9y20npdgnm",
+   "id": "7tj5u080ygc",
    "blocks": [
     {
-     "id": "ym42osbcgnn",
+     "id": "yi0v50enyge",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3817,7 +3817,7 @@
      "color": "ink"
     },
     {
-     "id": "689q9f0ygnn",
+     "id": "fvh41elmyge",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -3833,7 +3833,7 @@
      "font": "label"
     },
     {
-     "id": "4tbiy9pvgnn",
+     "id": "b5zjqh72yge",
      "type": "headline",
      "x": 10,
      "y": 42,
@@ -3851,7 +3851,7 @@
      "color": "ink"
     },
     {
-     "id": "r2p3xyqggnn",
+     "id": "99wv14r3yge",
      "type": "deck",
      "x": 10,
      "y": 88,
@@ -3867,29 +3867,28 @@
      "color": "ink"
     },
     {
-     "id": "3dvn04n0gno",
+     "id": "n61heepxyge",
      "type": "image",
      "x": 10,
      "y": 108,
      "w": 312,
      "h": 114,
      "locked": false,
-     "src": null,
+     "src": "issues/003-ireland/images/p16-popocatepetl.jpg",
      "fit": "cover",
      "posX": 50,
      "posY": 50,
-     "caption": "Popocatépetl, 5,400 metres, the smoking mountain of the Aztecs, seventy kilometres south-east of Mexico City. It has been erupting on and off since 1994.",
-     "credit": "PHOTOGRAPH: SEE CREDITS",
+     "caption": "Popocatépetl, 5,400 metres, the smoking mountain of the Aztecs, seventy kilometres south-east of Mexico City, photographed from the International Space Station in February 2009 with steam rising from its crater. It has been erupting on and off since 1994.",
+     "credit": "PHOTOGRAPH: NASA, ISS EXPEDITION 18 CREW (ISS018-E-028898) · PUBLIC DOMAIN",
      "border": 0,
      "treatment": "engraving",
      "captionSize": 8,
      "showCaption": true,
-     "naturalW": 0,
-     "naturalH": 0,
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p16-popocatepetl. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     "naturalW": 3796,
+     "naturalH": 1387
     },
     {
-     "id": "c8uoje1egno",
+     "id": "29d8v9nmyge",
      "type": "box",
      "x": 10,
      "y": 310,
@@ -3905,7 +3904,7 @@
      "frame": "none"
     },
     {
-     "id": "hwz7zyesgno",
+     "id": "mjamkt9wyge",
      "type": "kicker",
      "x": 15,
      "y": 316,
@@ -3920,7 +3919,7 @@
      "font": "label"
     },
     {
-     "id": "i3s72qavgno",
+     "id": "5qwjboi8yge",
      "type": "body",
      "x": 15,
      "y": 327,
@@ -3942,7 +3941,7 @@
      "color": "ink"
     },
     {
-     "id": "xe2phrs1gno",
+     "id": "zcweh1d7yge",
      "type": "kicker",
      "x": 115.33,
      "y": 310,
@@ -3957,7 +3956,7 @@
      "font": "label"
     },
     {
-     "id": "kf49blm6gno",
+     "id": "dysh5pibyge",
      "type": "body",
      "x": 115.33,
      "y": 321,
@@ -3979,7 +3978,7 @@
      "color": "ink"
     },
     {
-     "id": "p1fl97msgno",
+     "id": "q58gqu37yge",
      "type": "kicker",
      "x": 10,
      "y": 224,
@@ -3994,7 +3993,7 @@
      "font": "label"
     },
     {
-     "id": "51agkpf8gno",
+     "id": "gaer0bl1yge",
      "type": "body",
      "x": 10,
      "y": 233,
@@ -4016,7 +4015,7 @@
      "color": "ink"
     },
     {
-     "id": "yebvh561gno",
+     "id": "d8jz5pe1yge",
      "type": "kicker",
      "x": 220.67,
      "y": 224,
@@ -4031,7 +4030,7 @@
      "font": "label"
     },
     {
-     "id": "xi4pzsfzgno",
+     "id": "85fin5e1yge",
      "type": "body",
      "x": 220.67,
      "y": 233,
@@ -4053,7 +4052,7 @@
      "color": "ink"
     },
     {
-     "id": "8sh49yz2gno",
+     "id": "2efdrgbkyge",
      "type": "kicker",
      "x": 220.67,
      "y": 310,
@@ -4068,7 +4067,7 @@
      "font": "label"
     },
     {
-     "id": "0zez8dj3gno",
+     "id": "7gyr2htyyge",
      "type": "body",
      "x": 220.67,
      "y": 321,
@@ -4094,6 +4093,6 @@
  ],
  "library": {
   "key": "003-ireland",
-  "revision": "2026-12-15T04:54:51Z"
+  "revision": "2026-12-16T01:34:44Z"
  }
 }
