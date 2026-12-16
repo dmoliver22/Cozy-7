@@ -1477,6 +1477,140 @@
      }
     }
    ]
+  },
+  null,
+  null,
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "THE ONES WHO COME BACK · I",
+      "sub": "The butterflies"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 38,
+      "w": 101.33,
+      "h": 34,
+      "size": 30,
+      "leading": 1,
+      "text": "The branch that broke under the weight of butterflies"
+     }
+    },
+    {
+     "add": {
+      "type": "deck",
+      "x": 10,
+      "y": 73,
+      "w": 101.33,
+      "h": 27,
+      "size": 12,
+      "text": "For a quarter of a century two scientists in Toronto tagged monarchs to learn where they spent the winter. The answer was a few mountaintops west of Mexico City, which the people who lived there had always known."
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 101,
+      "w": 101.33,
+      "h": 364,
+      "columns": 2,
+      "size": 9.5,
+      "dropcap": true,
+      "text": "In autumn the monarch butterflies of Canada and the eastern United States fly south, and for most of the twentieth century no scientist could say where they went. Fred and Norah Urquhart of the University of Toronto spent twenty-five years trying to find out. With the help of thousands of volunteers they tagged the wings of more than 300,000 monarchs, and drove more than 100,000 miles looking. Their question, as they wrote it, was simple: where is the final destination of the migrating monarchs?\nAmong the volunteers was an American working in Mexico City named Kenneth Brugger. In November 1973, driving through the mountains west of the city, he saw monarchs being beaten out of the sky by hail. He and Catalina Aguado, his Mexican wife, kept searching, and early in January 1975 they found it. High on a mountain called Cerro Pelón, about 120 kilometres west of the capital, the fir trees were covered in butterflies. That month a magazine photographer climbed up with them. He found a grove so thick with monarchs that he shouted for Catalina to come and pose among them, and soon, he wrote, she was as thickly covered in orange as the tree trunks around her.\nIt was a discovery only for the people who had been looking. Those who lived on the mountains knew the butterflies well. They told the Urquharts that their cattle ate the monarchs that fell, and grew fat on them. The poet Homero Aridjis had written in 1971 of monarchs flying out of a mountain in northern Michoacán. As the biologist Lincoln Brower later put it, it took scientists more than a hundred years to find a place less than 125 kilometres from Mexico City. When his colleagues went looking at the end of 1976, it was a guide from the town of Angangueo who took them up.\nThe Urquharts saw it for themselves in January 1976, nearly forty years after their first experiments. On a mountain in northern Michoacán, over 3,000 metres up, more than a thousand oyamel firs, 26 metres tall on average, were covered so thickly that not a scrap of bark showed. On the branches the butterflies hung from one another up to ten centimetres deep. One branch, two metres long and four centimetres thick at its base, broke under their weight and spilled countless thousands of them onto the ground. In places they lay ten centimetres deep there too. Nobody could walk without crushing them, so the party kept to one small clearing.\nThey wanted to know how much one branch could carry, and found out with a bag of stones, as the drawing on this page shows. The answer was about 6,230 butterflies, on one branch a metre and a half long.\nThe nights were cold, just below freezing, and snow fell. Butterflies shaken loose lay fluttering on it. Birds picked them off the trees and tore off their wings, which fluttered to the ground, the Urquharts wrote, “like so many dead leaves”. Then on 24 January the afternoon warmed to 22 degrees, the air filled with wings, and thousands upon thousands set off on a compass bearing of true north. By 9 February three-quarters of them had gone.\nNo butterfly that arrives has been there before. The ones that leave Mexico in spring lay their eggs in the southern United States. Their children fly on north, and over the summer two or three more generations are born. It is the last of these, the great-grandchildren or great-great-grandchildren, that fly south in the autumn, to mountains none of them has seen. Part of how they find the way is known. They steer by the sun, and since the sun moves, they must keep track of the time. In 2009 scientists found the clock they use for it in their antennae: monarchs with antennae painted black got lost, and those painted with clear paint did not.\nThey arrive at the start of November, in time for the Day of the Dead. Some of the Mazahua and Otomí people who live beside the forests have told researchers that the butterflies are the souls of the dead, come home for the day.\nNobody can count them, so each winter the forest they cover is measured instead. WWF Mexico gives the most as just over 18 hectares, in the winter of 1996–97, and the least as two-thirds of a single hectare, in 2013–14.\nAmong the thousands the Urquharts handled in January 1976 was one with a tag on its wing. Someone had put it there in Chaska, Minnesota, on 6 September 1975. In four months it had flown at least 2,800 kilometres, to a mountain it had never seen, and found it."
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 112.83,
+      "y": 38,
+      "w": 1,
+      "h": 427,
+      "orientation": "v",
+      "thickness": 0.3
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 115.33,
+      "y": 38,
+      "w": 206.67,
+      "h": 212.7,
+      "caption": "Monarchs in the air above the fir forest at Ocampo, Michoacán, on a December afternoon.",
+      "credit": "PHOTOGRAPH: CARLOS DOMÍNGUEZ-RODRÍGUEZ · iNATURALIST (CC BY)",
+      "src": "issues/004-mexico/images/p10-sky.jpg",
+      "naturalW": 2048,
+      "naturalH": 2048
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 115.33,
+      "y": 254.5,
+      "w": 101.33,
+      "h": 110,
+      "caption": "Monarchs clustered on the firs at El Rosario, Michoacán, their wings closed against the cold.",
+      "credit": "PHOTOGRAPH: JAMES ADNEY ZEHR · iNATURALIST (CC0)",
+      "src": "issues/004-mexico/images/p10-clusters.jpg",
+      "naturalW": 1233,
+      "naturalH": 1233
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 115.33,
+      "y": 368.5,
+      "w": 101.33,
+      "h": 96.5,
+      "fit": "contain",
+      "caption": "From the Urquharts’ report of 1976. The lines are drawn straight; the butterflies’ real routes are not known.",
+      "credit": "DRAWING: THE WORLD POST",
+      "src": "issues/004-mexico/images/p10-tags.jpg",
+      "naturalW": 1197,
+      "naturalH": 1037
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 218.17,
+      "y": 254.5,
+      "w": 1,
+      "h": 210.5,
+      "orientation": "v",
+      "thickness": 0.3
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 220.67,
+      "y": 254.5,
+      "w": 101.33,
+      "h": 210.5,
+      "fit": "contain",
+      "caption": "Drawn from the Urquharts’ report of 1976.",
+      "credit": "DRAWING: THE WORLD POST",
+      "src": "issues/004-mexico/images/p10-branch.jpg",
+      "naturalW": 1197,
+      "naturalH": 2380
+     }
+    }
+   ]
   }
  ]
 }

@@ -51,7 +51,7 @@ const result = await page.evaluate(async ([copy, designsWanted]) => {
     Object.assign(issue, copy.issue || {});
     const front = WP.designOf(issue).front || 'classic';
     copy.pages.forEach((spec, pi) => {
-      if (!issue.pages[pi]) return;
+      if (!issue.pages[pi] || !spec) return;   // a page not written yet keeps the default page
       if (spec.template) WP.applyTemplate(issue, pi, spec.template, WP.templateOptions(spec.template, spec.section, pi, issue));
       const s = spec.front ? spec.front[front] || spec.front.classic : spec;
       // full-tone photographs: template frames start without the design's engraving; a slot entry may set its own treatment
