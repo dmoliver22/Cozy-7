@@ -26,8 +26,8 @@
  "p03-crater": {
   "file": "p03-crater.jpg",
   "naturalW": 1233,
-  "naturalH": 714,
-  "bytes": 268241
+  "naturalH": 633,
+  "bytes": 245337
  },
  "p03-cholula": {
   "file": "p03-cholula.jpg",
@@ -46,5 +46,11 @@
   "naturalW": 1233,
   "naturalH": 898,
   "bytes": 245247
+ },
+ "p03-cholula-giza": {
+  "file": "p03-cholula-giza.jpg",
+  "naturalW": 1197,
+  "naturalH": 354,
+  "bytes": 49201
  }
 }
