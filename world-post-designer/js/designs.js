@@ -20,7 +20,7 @@ window.WP = window.WP || {};
 
   WP.DESIGNS = {
     expedition: {
-      key: 'expedition', order: 1,
+      key: 'expedition', order: 2,
       name: 'Expedition', line: 'An explorer’s field newspaper: vintage discovery meets modern editorial design',
       desc: 'A 1920s broadsheet reimagined. A Didone nameplate between double rules, tall dramatic condensed headlines, small ornaments, letterspaced capitals for every date and place, and pictures treated as black-and-white engravings with a fine plate line. Black ink on lightly textured newsprint with one signature colour per country.',
       fonts: { masthead: PLAYFAIR, headline: XCOND, deck: PLAYFAIR, body: PTSERIF, label: OSWALD, blackletter: BLACKLETTER },
@@ -46,7 +46,7 @@ window.WP = window.WP || {};
       }
     },
     fieldnotes: {
-      key: 'fieldnotes', order: 2,
+      key: 'fieldnotes', order: 3,
       name: 'Field Notes', line: 'A classic broadsheet with one bold colour per country, illustrated like an explorer’s field notes',
       desc: 'A strict column grid under a traditional Caslon nameplate with an edition line. Big, bold condensed headlines, small-caps date and place lines, and the country’s colour used as solid mid-century poster shapes: section tabs, labels and duotone pictures. Plain newsprint, black ink, no printed tint.',
       fonts: { masthead: CASLON, headline: FRANK, deck: NOTICIA, body: NOTICIA, label: OSWALD, blackletter: BLACKLETTER },
@@ -73,8 +73,8 @@ window.WP = window.WP || {};
       }
     },
     society: {
-      key: 'society', order: 3,
-      name: 'Society', line: 'A modern explorer\u2019s newspaper: historic in spirit, iconic in execution',
+      key: 'society', order: 1,
+      name: 'Society', line: 'The house design. A modern explorer\u2019s newspaper: historic in spirit, iconic in execution',
       desc: 'The newspaper of an imaginary exploration society, designed by a contemporary editorial studio. An oversized soft-serif wordmark, monumental headlines with generous white space, and a big edition number (01 \u2014 JAPAN) on every front page. The colour is used in large graphic elements, pictures are black-ink engravings, and the paper is lightly textured on screen. Half classic authority, a third explorer\u2019s wonder, a fifth bold contemporary design.',
       fonts: { masthead: FRAUNCES, headline: FRAUNCES, deck: NEWSREADER, body: NEWSREADER, label: OSWALD, blackletter: BLACKLETTER },
       fontNames: { masthead: 'Fraunces', headline: 'Fraunces', deck: 'Newsreader', body: 'Newsreader', label: 'Oswald', blackletter: 'UnifrakturCook' },
@@ -128,7 +128,7 @@ window.WP = window.WP || {};
     }
   };
   WP.DESIGN_LIST = Object.values(WP.DESIGNS).sort((a, b) => a.order - b.order);
-  WP.DEFAULT_DESIGN = 'expedition';
+  WP.DEFAULT_DESIGN = 'society'; // the house design since Issue 004; the other three are kept for later
 
   WP.designOf = (issue) => WP.DESIGNS[issue && issue.design] || WP.DESIGNS[WP.DEFAULT_DESIGN];
 

@@ -141,12 +141,26 @@ window.WP = window.WP || {};
   }
 
   T.front = {
-    name: 'Front page', desc: 'The front page of the current design: Expedition and Field Notes lead with the most astonishing story and a big picture; Society with a monumental headline, an oversized illustration and the edition number; Headline with one giant sentence.',
+    name: 'Front page', desc: 'The front page of the current design: Society (the house design) with a monumental headline, an oversized picture and the edition number; Expedition and Field Notes with the lead story and a second story; Headline with one giant sentence. Each of the three layouts is also offered on its own below, for any design.',
     build(issue) { return buildFront(issue, false); }
   };
   T.frontband = {
     name: 'Front page with accent band', desc: 'The same front page with a solid band of the accent colour across the top and white lettering on it. Use it only if a test copy from the printer shows the colour prints cleanly.',
     build(issue) { return bandify(issue, buildFront(issue, true)); }
+  };
+  /* The three front-page layouts, offered on their own so any design (Society, the house design, above all) can use the one
+     that suits the issue's best picture or best sentence. */
+  T.frontmonumental = {
+    name: 'Front page · monumental', desc: 'A monumental headline, the edition number and one oversized picture across the page: for an issue whose best picture can carry the front.',
+    build(issue) { return frontMonumental(issue); }
+  };
+  T.frontstory = {
+    name: 'Front page · lead story and second story', desc: 'The lead story with a big picture and its opening beside it, then a second story across the foot of the page: for an issue with two front-page stories.',
+    build(issue) { return frontClassic(issue); }
+  };
+  T.frontsentence = {
+    name: 'Front page · one giant sentence', desc: 'One “wait, that happened?” sentence filling half the page in huge type, a short opening and one small picture: for an issue whose best story is best told in a single sentence.',
+    build(issue) { return frontSentence(issue, false); }
   };
 
   T.lead = {
@@ -339,6 +353,11 @@ window.WP = window.WP || {};
     }
   };
 
+  T.wallmap = {
+    name: 'Wall map (one half)', desc: 'The centre spread as a pull-out wall map in any design: a title strip, the map to the margins and a small key over one corner, with no page furniture. Apply it to the two middle pages, left half then right half.',
+    build(issue, o) { return wallMap(issue, o); }
+  };
+
   T.blank = { name: 'Blank page', desc: 'Just a page header. Build your own layout.', build(issue) { const L = layout(issue); return [folio(L)]; } };
 
   WP.TEMPLATES = T;
@@ -347,7 +366,7 @@ window.WP = window.WP || {};
     issue.pages[pageIndex].blocks = t.build(issue, opts || {});
   };
   WP.templateOptions = function (key, section, pageIndex, issue) {
-    if (key !== 'map') return { section };
+    if (key !== 'map' && key !== 'wallmap') return { section };
     const n = issue ? issue.pages.length : 0;
     return { half: n && pageIndex === Math.floor(n / 2) ? 'right' : 'left' };
   };
