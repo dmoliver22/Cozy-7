@@ -22,7 +22,7 @@ export default {
   image: [
     { img: 'p02-oura-inside',
       caption: "Inside Ōura Church, Nagasaki, built in 1864–65 by French missionaries for the port's foreign residents. It is now part of a World Heritage site.",
-      credit: 'PHOTOGRAPH: MASOUD AKBARI · WIKIMEDIA COMMONS · CC BY-SA 3.0' },
+      credit: 'PHOTOGRAPH: MASOUD AKBARI, "INSIDE OF OURA CHURCH" · WIKIMEDIA COMMONS · CC BY-SA 3.0' },
     { img: 'p02-oura-1864',
       caption: 'Ōura Church in its first years, photographed by an unknown hand. The church was enlarged between 1875 and 1879, when its walls were rebuilt in brick.',
       credit: 'PHOTOGRAPHER UNKNOWN, BEFORE 1875 · PUBLIC DOMAIN · VIA WIKIMEDIA COMMONS' }

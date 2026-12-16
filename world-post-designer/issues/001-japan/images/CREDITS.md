@@ -36,3 +36,13 @@ ESO's schematic of Itokawa's two densities (eso1405a, CC BY 4.0) stood in for th
 Nothing remains to commission: the wall map (pp. 8–9), the wallet-route strip (p. 12) and the blossom chart (p. 13) were drawn for the issue from the public-domain data named above; the generators are kept with the issue notes.
 
 Licence texts: CC0 https://creativecommons.org/publicdomain/zero/1.0/ · CC BY 2.0 https://creativecommons.org/licenses/by/2.0/ · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0/ · CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/ · CC BY-SA 3.0 IGO https://creativecommons.org/licenses/by-sa/3.0/igo/ · CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+
+## Titles in the credit lines
+
+The CC BY 2.0, CC BY-SA 2.0 and CC BY-SA 3.0 licences ask for the title of the work, where one is supplied, alongside the author and the licence. On 16 December 2026 the title was added to the printed credit line of every picture under those licences, taken from the file name with the suffix Commons adds (a Flickr number, "panoramio (2)") left off:
+
+- Page 2: Masoud Akbari, "Inside of Oura Church", CC BY-SA 3.0.
+- Page 5: Julie Edgley, "Pre-dawn (Otowa-bashi bridge, Tsurui)", CC BY-SA 2.0.
+- Page 13: Takeshi Kuboki, "Cherry blossom 2011", CC BY 2.0.
+
+Rebuilt CLEAN in all four designs; nothing else changed.

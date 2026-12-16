@@ -34,7 +34,7 @@ export default {
   image: [
     { img: 'p12-dress',
       caption: 'The dress itself, in its case at the Petrie Museum in London in 2008, pleats and all. The hem is gone, so nobody knows how long it was.',
-      credit: 'PHOTOGRAPH: NIC McPHEE, 2008 · CC BY-SA 2.0' },
+      credit: 'PHOTOGRAPH: NIC McPHEE, "2008-04-05 (LONDON, PETRIE AND BRITISH LIBRARY) - 078", 2008 · CC BY-SA 2.0' },
     { img: 'p12-baker',
       caption: 'A baker at work in Alexandria in about 1905, photographed for a stereograph card. The round loaf has changed less than the price.',
       credit: 'STEREOGRAPH: KEYSTONE VIEW COMPANY, 1905 · LIBRARY OF CONGRESS' }

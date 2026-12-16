@@ -23,7 +23,7 @@ export default {
       credit: 'UTAGAWA HIROSHIGE, c. 1834 · THE METROPOLITAN MUSEUM OF ART, NEW YORK, ROGERS FUND, 1914 · OPEN ACCESS (CC0)' },
     { img: 'p13-kamo', posY: 100,
       caption: 'Cherry trees along the Kamo river, Kyoto, in spring 2011. The Japan Meteorological Agency\'s own Kyoto record, kept since 1953, has 24 March 2023 as its earliest full bloom, with 26 March 2021 second.',
-      credit: 'PHOTOGRAPH: TAKESHI KUBOKI · WIKIMEDIA COMMONS · CC BY 2.0' }
+      credit: 'PHOTOGRAPH: TAKESHI KUBOKI, "CHERRY BLOSSOM 2011" · WIKIMEDIA COMMONS · CC BY 2.0' }
   ],
   body: [intro, main],
   pullquote: [{ text: '“The winter in January this year was very cold, and the springtime after the latter half of February was very warm.”', attribution: '— Yasuyuki Aono, Osaka Prefecture University, to Reuters, 1 April 2021' }],

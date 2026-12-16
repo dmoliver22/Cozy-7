@@ -71,3 +71,11 @@ The same subscription sentence is corrected in Issue 001. A bracketed note to th
 `merge.mjs` now reads the page files and the picture manifest (`images/images.json`, added) from this folder instead of a temporary working copy.
 
 Checked: Issues 001 and 002 merged and built CLEAN in all four designs; page 16 proofs of both looked at.
+
+## Page 12, the dress credit (16 December)
+
+The CC BY 2.0, CC BY-SA 2.0 and CC BY-SA 3.0 licences ask for the title of the work, where one is supplied, alongside the author and the licence. On 16 December 2026 the title was added to the printed credit line of the one picture in this issue under them, taken from the file name with the suffix Commons adds (a Flickr number, "panoramio (2)") left off:
+
+- Page 12: Nic McPhee, "2008-04-05 (London, Petrie and British Library) - 078", 2008, CC BY-SA 2.0. The credit now wraps to three lines in its 60 mm column and still fits.
+
+Rebuilt CLEAN in all four designs; nothing else changed.
