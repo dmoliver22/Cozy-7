@@ -14,10 +14,10 @@
  "accent": "#0F6A3A",
  "pages": [
   {
-   "id": "rkszytxvyos",
+   "id": "otgw7wm46vx",
    "blocks": [
     {
-     "id": "dxsnxwskyos",
+     "id": "qxzkz0466vx",
      "type": "masthead",
      "x": 10,
      "y": 10,
@@ -35,7 +35,7 @@
      "color": "ink"
     },
     {
-     "id": "c32wux2iyos",
+     "id": "zgc4k51v6vx",
      "type": "kicker",
      "x": 10,
      "y": 68,
@@ -50,7 +50,7 @@
      "font": "label"
     },
     {
-     "id": "5myav2ntyos",
+     "id": "o7wrmfne6vx",
      "type": "headline",
      "x": 10,
      "y": 76,
@@ -68,7 +68,7 @@
      "color": "ink"
     },
     {
-     "id": "ba4piy16yos",
+     "id": "742xth3d6vx",
      "type": "deck",
      "x": 10,
      "y": 118,
@@ -84,29 +84,28 @@
      "color": "ink"
     },
     {
-     "id": "5c6qv4a3yos",
+     "id": "et13stgt6vx",
      "type": "image",
      "x": 10,
      "y": 136,
      "w": 206.3,
      "h": 160,
      "locked": false,
-     "src": null,
+     "src": "issues/003-ireland/images/p01-castle.jpg",
      "fit": "cover",
      "posX": 50,
-     "posY": 50,
-     "caption": "The Upper Castle Yard of Dublin Castle at about the time of the theft. The Bedford Tower, with the clock, is the range on the north side of the yard; the Office of Arms, its library and the safe were inside it. Sentries stand at the gate.",
-     "credit": "PHOTOGRAPH: UNKNOWN, c. 1905 · PUBLIC DOMAIN",
+     "posY": 0,
+     "caption": "The guard at Dublin Castle in about 1905, at the Gate of Justice into the Upper Castle Yard. Justice stands on top with her sword and scales and, as Dubliners liked to point out, her back to the city. The Bedford Tower, where the jewels were kept, stands beside this gate.",
+     "credit": "PHOTOGRAPH: LAWRENCE STUDIO, DUBLIN (PLATE 6809), c. 1905 · PUBLIC DOMAIN",
      "border": 0,
      "treatment": "none",
      "captionSize": 8,
      "showCaption": true,
-     "naturalW": 0,
-     "naturalH": 0,
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p01-castle. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     "naturalW": 1940,
+     "naturalH": 1520
     },
     {
-     "id": "7ahc62rsyos",
+     "id": "jhxpojxf6vx",
      "type": "dateline",
      "x": 221.3,
      "y": 136,
@@ -121,7 +120,7 @@
      "align": "left"
     },
     {
-     "id": "rlujr9ugyos",
+     "id": "vcuzl6yz6vx",
      "type": "body",
      "x": 221.3,
      "y": 146,
@@ -143,7 +142,7 @@
      "color": "ink"
     },
     {
-     "id": "3otybdjnyos",
+     "id": "628etclp6vx",
      "type": "rule",
      "x": 10,
      "y": 302,
@@ -156,7 +155,7 @@
      "color": "ink"
     },
     {
-     "id": "youupuztyos",
+     "id": "t2ro3bqp6vx",
      "type": "kicker",
      "x": 10,
      "y": 306,
@@ -171,7 +170,7 @@
      "font": "label"
     },
     {
-     "id": "1gyhjaskyos",
+     "id": "h2dubjwo6vx",
      "type": "headline",
      "x": 10,
      "y": 314,
@@ -189,7 +188,7 @@
      "color": "ink"
     },
     {
-     "id": "7wmcyfrbyos",
+     "id": "o9fcgr6h6vx",
      "type": "dateline",
      "x": 10,
      "y": 340,
@@ -204,7 +203,7 @@
      "align": "left"
     },
     {
-     "id": "jp36luugyos",
+     "id": "fyd78mnx6vx",
      "type": "body",
      "x": 10,
      "y": 350,
@@ -226,7 +225,7 @@
      "color": "ink"
     },
     {
-     "id": "m26sigbhyos",
+     "id": "zrdxjhfh6vx",
      "type": "box",
      "x": 221.3,
      "y": 306,
@@ -242,7 +241,7 @@
      "frame": "none"
     },
     {
-     "id": "r4hyeha3yos",
+     "id": "5v8p7kgq6vx",
      "type": "kicker",
      "x": 225.3,
      "y": 312,
@@ -257,7 +256,7 @@
      "font": "label"
     },
     {
-     "id": "0cdnvlheyos",
+     "id": "bpebbe6t6vx",
      "type": "body",
      "x": 225.3,
      "y": 324,
@@ -281,10 +280,10 @@
    ]
   },
   {
-   "id": "38vbnxodyos",
+   "id": "gowyy98a6vx",
    "blocks": [
     {
-     "id": "fyphksityot",
+     "id": "1pr7w81j6vy",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -300,7 +299,7 @@
      "color": "ink"
     },
     {
-     "id": "bliyl731yot",
+     "id": "mear97p16vy",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -316,7 +315,7 @@
      "font": "label"
     },
     {
-     "id": "gdkkuo3uyot",
+     "id": "pmn5ewsz6vy",
      "type": "headline",
      "x": 10,
      "y": 40,
@@ -334,7 +333,7 @@
      "color": "ink"
     },
     {
-     "id": "ruk1tk3hyot",
+     "id": "alq0shos6vy",
      "type": "deck",
      "x": 10,
      "y": 74,
@@ -350,7 +349,7 @@
      "color": "ink"
     },
     {
-     "id": "l827kmu6yot",
+     "id": "crawq1hp6vy",
      "type": "dateline",
      "x": 221.3,
      "y": 74,
@@ -365,7 +364,7 @@
      "align": "right"
     },
     {
-     "id": "3ad4mk9eyot",
+     "id": "zpor3huu6vy",
      "type": "byline",
      "x": 10,
      "y": 90,
@@ -379,29 +378,28 @@
      "font": "body"
     },
     {
-     "id": "wbgs3z2zyot",
+     "id": "y6adzar46vy",
      "type": "image",
      "x": 168.5,
      "y": 99,
      "w": 153.5,
      "h": 118,
      "locked": false,
-     "src": null,
+     "src": "issues/003-ireland/images/p02-vicars.jpg",
      "fit": "cover",
      "posX": 50,
-     "posY": 50,
-     "caption": "The star and badge of the Order of St Patrick, from the notice the Dublin Metropolitan Police printed in July 1907. The badge has a shamrock of emeralds on a ruby cross inside the motto Quis Separabit, \"who shall separate\", in rose diamonds.",
-     "credit": "PHOTOGRAPH: DUBLIN METROPOLITAN POLICE, 1907 · PUBLIC DOMAIN",
+     "posY": 0,
+     "caption": "Sir Arthur Vicars, Ulster King of Arms from 1893 to 1908, in the herald's tabard with the lions and harps of the royal arms. He was dismissed for want of \"due vigilance and proper care\", won a libel action, and was shot by the IRA at his house in Kerry in 1921.",
+     "credit": "PHOTOGRAPH: BAIN NEWS SERVICE · LIBRARY OF CONGRESS · NO KNOWN RESTRICTIONS",
      "border": 0,
      "treatment": "none",
      "captionSize": 8,
      "showCaption": true,
-     "naturalW": 0,
-     "naturalH": 0,
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p02-jewels. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     "naturalW": 1867,
+     "naturalH": 1355
     },
     {
-     "id": "za5a2oemyot",
+     "id": "7vwb16ia6vy",
      "type": "body",
      "x": 10,
      "y": 99,
@@ -423,7 +421,7 @@
      "color": "ink"
     },
     {
-     "id": "xnut3z4lyot",
+     "id": "624jc4x86vy",
      "type": "body",
      "x": 10,
      "y": 222,
@@ -445,7 +443,7 @@
      "color": "ink"
     },
     {
-     "id": "986b7jleyot",
+     "id": "897gndep6vy",
      "type": "pullquote",
      "x": 221.3,
      "y": 222,
@@ -461,7 +459,7 @@
      "align": "center"
     },
     {
-     "id": "seaoflsmyot",
+     "id": "i3aywkjv6vy",
      "type": "stat",
      "x": 221.3,
      "y": 285,
@@ -476,34 +474,86 @@
      "align": "left"
     },
     {
-     "id": "bvi1j9w7yot",
+     "id": "7np1pnkr6vy",
      "type": "image",
      "x": 221.3,
      "y": 332,
      "w": 100.7,
-     "h": 133,
+     "h": 77,
      "locked": false,
-     "src": null,
+     "src": "issues/003-ireland/images/p02-jewels.jpg",
      "fit": "cover",
      "posX": 50,
      "posY": 50,
-     "caption": "Sir Arthur Vicars, Ulster King of Arms from 1893 to 1908. He was dismissed for want of \"due vigilance and proper care\", won a libel action, and was shot by the IRA at his house in Kerry in 1921.",
-     "credit": "PHOTOGRAPH: UNKNOWN, BEFORE 1908 · PUBLIC DOMAIN",
+     "caption": "The police notice of 8 July 1907, left, with photographs of the stolen regalia: a knight's collar of the Order, the Grand Master's badge and, below, the diamond star.",
+     "credit": "DUBLIN METROPOLITAN POLICE, 1907 · PUBLIC DOMAIN",
      "border": 0,
      "treatment": "none",
      "captionSize": 8,
      "showCaption": true,
-     "naturalW": 0,
-     "naturalH": 0,
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p02-vicars. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     "naturalW": 630,
+     "naturalH": 417
+    },
+    {
+     "id": "u8br4ftj6vy",
+     "type": "box",
+     "x": 221.33,
+     "y": 413,
+     "w": 100.67,
+     "h": 52,
+     "locked": false,
+     "fill": "#ffffff",
+     "fillAccent": false,
+     "shape": "rect",
+     "border": 0.3,
+     "borderColor": "ink",
+     "pattern": "none",
+     "frame": "none"
+    },
+    {
+     "id": "73pq2rw86vy",
+     "type": "kicker",
+     "x": 224.33,
+     "y": 416,
+     "w": 94.67,
+     "h": 6,
+     "locked": false,
+     "text": "WHAT THE NOTICE SAID",
+     "size": 10,
+     "align": "left",
+     "color": "ink",
+     "style": "tab",
+     "font": "label"
+    },
+    {
+     "id": "wqskhw556vy",
+     "type": "body",
+     "x": 224.33,
+     "y": 423.5,
+     "w": 94.67,
+     "h": 39,
+     "locked": false,
+     "text": "\"STOLEN from a Safe in the Office of Arms, Dublin Castle, during the past month, supposed by means of a false key.\" Then, under a picture of the star: \"A Diamond Star of the Grand Master of the Order of St. Patrick composed of brilliants (Brazilian stones) of the purest water, 4 5/8 by 4 1/4 inches, consisting of eight points, four greater and four lesser, issuing from a centre enclosing a cross of rubies and a trefoil of emeralds … Value about £14,000.\"",
+     "size": 9,
+     "leading": 1.4,
+     "columns": 1,
+     "gutter": 5,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": false,
+     "gap": 0.3,
+     "color": "ink"
     }
    ]
   },
   {
-   "id": "emijmgeryot",
+   "id": "nzi7l3p16vx",
    "blocks": [
     {
-     "id": "lkguj5e2yot",
+     "id": "4xa507w06vy",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -519,7 +569,7 @@
      "color": "ink"
     },
     {
-     "id": "h4u0q3aoyot",
+     "id": "cua8j0vl6vy",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -535,7 +585,7 @@
      "font": "label"
     },
     {
-     "id": "6cf82u38yot",
+     "id": "mqc48btg6vy",
      "type": "dateline",
      "x": 10,
      "y": 41,
@@ -550,7 +600,7 @@
      "align": "left"
     },
     {
-     "id": "62ffjnvbyot",
+     "id": "8pxrt77a6vy",
      "type": "headline",
      "x": 10,
      "y": 50,
@@ -568,7 +618,7 @@
      "color": "ink"
     },
     {
-     "id": "1smf3n5yyot",
+     "id": "v8hgs0fc6vy",
      "type": "body",
      "x": 10,
      "y": 70,
@@ -590,7 +640,7 @@
      "color": "ink"
     },
     {
-     "id": "kobbplaiyot",
+     "id": "a36urwbc6vy",
      "type": "dateline",
      "x": 168.5,
      "y": 41,
@@ -605,7 +655,7 @@
      "align": "left"
     },
     {
-     "id": "84nh1sv4yot",
+     "id": "utrluaak6vy",
      "type": "headline",
      "x": 168.5,
      "y": 50,
@@ -623,7 +673,7 @@
      "color": "ink"
     },
     {
-     "id": "0wh0vapuyot",
+     "id": "4qlzxfe86vy",
      "type": "body",
      "x": 168.5,
      "y": 70,
@@ -645,7 +695,7 @@
      "color": "ink"
     },
     {
-     "id": "6whgyxxqyot",
+     "id": "7emegwha6vy",
      "type": "dateline",
      "x": 10,
      "y": 147,
@@ -660,7 +710,7 @@
      "align": "left"
     },
     {
-     "id": "5rs1po7myot",
+     "id": "b9086sso6vy",
      "type": "headline",
      "x": 10,
      "y": 156,
@@ -678,7 +728,7 @@
      "color": "ink"
     },
     {
-     "id": "7paoj5oqyot",
+     "id": "143v1six6vy",
      "type": "body",
      "x": 10,
      "y": 176,
@@ -700,7 +750,7 @@
      "color": "ink"
     },
     {
-     "id": "2kkcdpugyot",
+     "id": "tjr6enrd6vy",
      "type": "dateline",
      "x": 168.5,
      "y": 147,
@@ -715,7 +765,7 @@
      "align": "left"
     },
     {
-     "id": "us5rt0v5yot",
+     "id": "x95itzvh6vy",
      "type": "headline",
      "x": 168.5,
      "y": 156,
@@ -733,7 +783,7 @@
      "color": "ink"
     },
     {
-     "id": "nub9gb41yot",
+     "id": "s8l1rgsd6vy",
      "type": "body",
      "x": 168.5,
      "y": 176,
@@ -755,7 +805,7 @@
      "color": "ink"
     },
     {
-     "id": "gx1r2opyyot",
+     "id": "plaiz40r6vy",
      "type": "dateline",
      "x": 10,
      "y": 253,
@@ -770,7 +820,7 @@
      "align": "left"
     },
     {
-     "id": "n638bftpyot",
+     "id": "y6spz85b6vy",
      "type": "headline",
      "x": 10,
      "y": 262,
@@ -788,7 +838,7 @@
      "color": "ink"
     },
     {
-     "id": "4af8dg8jyot",
+     "id": "qzu7exy66vy",
      "type": "body",
      "x": 10,
      "y": 282,
@@ -810,7 +860,7 @@
      "color": "ink"
     },
     {
-     "id": "0b87yn7lyot",
+     "id": "d9tqhq1q6vy",
      "type": "dateline",
      "x": 168.5,
      "y": 253,
@@ -825,7 +875,7 @@
      "align": "left"
     },
     {
-     "id": "n4ydlr24yot",
+     "id": "dqred2476vy",
      "type": "headline",
      "x": 168.5,
      "y": 262,
@@ -843,7 +893,7 @@
      "color": "ink"
     },
     {
-     "id": "vqp6kuagyot",
+     "id": "k6fn2k606vy",
      "type": "body",
      "x": 168.5,
      "y": 282,
@@ -865,7 +915,7 @@
      "color": "ink"
     },
     {
-     "id": "hjniwjtwyot",
+     "id": "yo4swlnq6vy",
      "type": "dateline",
      "x": 10,
      "y": 359,
@@ -880,7 +930,7 @@
      "align": "left"
     },
     {
-     "id": "agttebxqyot",
+     "id": "7aatihu46vy",
      "type": "headline",
      "x": 10,
      "y": 368,
@@ -898,7 +948,7 @@
      "color": "ink"
     },
     {
-     "id": "s2zlc95vyot",
+     "id": "deur2pew6vy",
      "type": "body",
      "x": 10,
      "y": 388,
@@ -920,7 +970,7 @@
      "color": "ink"
     },
     {
-     "id": "3oc2du9myot",
+     "id": "nuoensgl6vy",
      "type": "dateline",
      "x": 168.5,
      "y": 359,
@@ -935,7 +985,7 @@
      "align": "left"
     },
     {
-     "id": "4d80qpjuyot",
+     "id": "nnp53ams6vy",
      "type": "headline",
      "x": 168.5,
      "y": 368,
@@ -953,7 +1003,7 @@
      "color": "ink"
     },
     {
-     "id": "smfwdtp6yot",
+     "id": "ituh0axe6vy",
      "type": "body",
      "x": 168.5,
      "y": 388,
@@ -975,7 +1025,7 @@
      "color": "ink"
     },
     {
-     "id": "1rxn9bueyot",
+     "id": "6ujgowu86vy",
      "type": "rule",
      "x": 166,
      "y": 41,
@@ -990,10 +1040,10 @@
    ]
   },
   {
-   "id": "e1xqd068yot",
+   "id": "naovvvje6vx",
    "blocks": [
     {
-     "id": "jmmfvedqyou",
+     "id": "9o3322e96vy",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1009,7 +1059,7 @@
      "color": "ink"
     },
     {
-     "id": "i8lqzxaryou",
+     "id": "njhck1uw6vy",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -1025,7 +1075,7 @@
      "font": "label"
     },
     {
-     "id": "22oecc5syou",
+     "id": "mzmfeexu6vy",
      "type": "headline",
      "x": 10,
      "y": 40,
@@ -1043,7 +1093,7 @@
      "color": "ink"
     },
     {
-     "id": "opkf0wb9you",
+     "id": "53o00gag6vy",
      "type": "deck",
      "x": 10,
      "y": 74,
@@ -1059,7 +1109,7 @@
      "color": "ink"
     },
     {
-     "id": "kwr1jefqyou",
+     "id": "kwb3217m6vy",
      "type": "dateline",
      "x": 221.3,
      "y": 74,
@@ -1074,7 +1124,7 @@
      "align": "right"
     },
     {
-     "id": "1z55wbr4you",
+     "id": "4qxm8p2r6vy",
      "type": "byline",
      "x": 10,
      "y": 90,
@@ -1088,29 +1138,28 @@
      "font": "body"
     },
     {
-     "id": "bio95w5ryou",
+     "id": "v9l8mdi96vz",
      "type": "image",
      "x": 168.5,
      "y": 99,
      "w": 153.5,
-     "h": 118,
+     "h": 92,
      "locked": false,
-     "src": null,
+     "src": "issues/003-ireland/images/p04-skibbereen.jpg",
      "fit": "cover",
      "posX": 50,
      "posY": 50,
      "caption": "A funeral at Skibbereen, County Cork, as the Illustrated London News showed it to its readers in January 1847. The paper sent the Cork artist James Mahony to the town the following month, and his sketches of Cahera and Clonakilty appeared that February.",
-     "credit": "ENGRAVING: ILLUSTRATED LONDON NEWS, 1847 · PUBLIC DOMAIN",
+     "credit": "ENGRAVING: F. J. SMYTH AFTER H. SMITH, ILLUSTRATED LONDON NEWS, 30 JANUARY 1847 · PUBLIC DOMAIN",
      "border": 0,
      "treatment": "none",
      "captionSize": 8,
      "showCaption": true,
-     "naturalW": 0,
-     "naturalH": 0,
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p04-skibbereen. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     "naturalW": 2000,
+     "naturalH": 945
     },
     {
-     "id": "4lr98nzfyou",
+     "id": "k1bhc40o6vz",
      "type": "body",
      "x": 10,
      "y": 99,
@@ -1132,7 +1181,7 @@
      "color": "ink"
     },
     {
-     "id": "giup6z1xyou",
+     "id": "81h79hx66vz",
      "type": "body",
      "x": 10,
      "y": 222,
@@ -1154,12 +1203,12 @@
      "color": "ink"
     },
     {
-     "id": "kphczbm7you",
+     "id": "d1blx8a56vz",
      "type": "pullquote",
-     "x": 221.3,
-     "y": 222,
-     "w": 100.7,
-     "h": 46,
+     "x": 168.5,
+     "y": 194,
+     "w": 153.5,
+     "h": 23,
      "locked": false,
      "text": "Never have I seen such bright, blue, clear eyes looking so steadfastly at nothing.",
      "attribution": "Elihu Burritt, Castlehaven, County Cork, 22 February 1847",
@@ -1170,34 +1219,33 @@
      "align": "center"
     },
     {
-     "id": "gi63kwewyou",
+     "id": "ukqxgynx6vz",
      "type": "image",
      "x": 221.3,
-     "y": 262,
+     "y": 222,
      "w": 100.7,
-     "h": 58,
+     "h": 77,
      "locked": false,
-     "src": null,
+     "src": "issues/003-ireland/images/p04-kindred.jpg",
      "fit": "cover",
      "posX": 50,
      "posY": 50,
      "caption": "Kindred Spirits, by Alex Pentek, in Bailick Park, Midleton, County Cork: nine steel eagle feathers set in the shape of a bowl. It was dedicated by the Choctaw chief Gary Batton in June 2017.",
-     "credit": "PHOTOGRAPH: MIKE SEARLE, 2017 · CC BY-SA 2.0",
+     "credit": "PHOTOGRAPH: MIKE SEARLE, \"KINDRED SPIRITS' SCULPTURE, BAILIC PARK, MIDLETON (1)\", 2017 · CC BY-SA 2.0",
      "border": 0,
      "treatment": "none",
      "captionSize": 8,
      "showCaption": true,
-     "naturalW": 0,
-     "naturalH": 0,
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p04-kindred. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     "naturalW": 640,
+     "naturalH": 427
     },
     {
-     "id": "l8fbu8f7you",
+     "id": "nrptplz46vz",
      "type": "box",
      "x": 220.67,
-     "y": 324,
+     "y": 303,
      "w": 101.33,
-     "h": 131,
+     "h": 152,
      "locked": false,
      "fill": "#ffffff",
      "fillAccent": false,
@@ -1208,10 +1256,10 @@
      "frame": "none"
     },
     {
-     "id": "gpp1ttv2you",
+     "id": "fzeoys8o6vz",
      "type": "kicker",
      "x": 224.67,
-     "y": 327.5,
+     "y": 306.5,
      "w": 93.33,
      "h": 7,
      "locked": false,
@@ -1223,15 +1271,15 @@
      "font": "label"
     },
     {
-     "id": "nsoa9xv0you",
+     "id": "e4ll8xlp6vz",
      "type": "body",
      "x": 224.67,
-     "y": 336,
+     "y": 315,
      "w": 93.33,
-     "h": 116,
+     "h": 137,
      "locked": false,
      "text": "Captain Wynne to Lieutenant-Colonel Harry Jones, Chairman of the Board of Works, from Clare, Christmas Eve 1846:\nI must again call your attention to the appalling state in which Clare Abbey is at present. I ventured through that parish this day, to ascertain the condition of the inhabitants, and although a man not easily moved, I confess myself unmanned by the extent and intensity of suffering I witnessed, more especially among the women and little children, crowds of whom were to be seen scattered over the turnip fields, like a flock of famishing crows, devouring the raw turnips, and mostly half naked, shivering in the snow and sleet, uttering exclamations of despair, whilst their children were screaming with hunger. I am a match for anything else I may meet with here, but this I cannot stand. When may we expect to resume the works?",
-     "size": 9.5,
+     "size": 10.5,
      "leading": 1.5,
      "columns": 1,
      "gutter": 5,
@@ -1247,10 +1295,10 @@
    ]
   },
   {
-   "id": "1s2fp6exyot",
+   "id": "rs7jyfri6vx",
    "blocks": [
     {
-     "id": "mv0i0yk4you",
+     "id": "bi0e1bka6vz",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1266,7 +1314,7 @@
      "color": "ink"
     },
     {
-     "id": "83dyevwpyou",
+     "id": "8sohp3ou6vz",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -1282,7 +1330,7 @@
      "font": "label"
     },
     {
-     "id": "lx8wjnc2you",
+     "id": "m9gllhxs6vz",
      "type": "kicker",
      "x": 10,
      "y": 41,
@@ -1297,7 +1345,7 @@
      "font": "label"
     },
     {
-     "id": "olrl5jadyou",
+     "id": "eut5o5ps6vz",
      "type": "headline",
      "x": 10,
      "y": 49,
@@ -1315,7 +1363,7 @@
      "color": "ink"
     },
     {
-     "id": "q54qufzqyou",
+     "id": "5kc6b9z76vz",
      "type": "dateline",
      "x": 10,
      "y": 79,
@@ -1330,7 +1378,7 @@
      "align": "left"
     },
     {
-     "id": "z5pov3yoyou",
+     "id": "d2hk2kjz6vz",
      "type": "image",
      "x": 221.3,
      "y": 41,
@@ -1351,7 +1399,7 @@
      "naturalH": 1181
     },
     {
-     "id": "dd9fmnpqyou",
+     "id": "lwjhq4fp6vz",
      "type": "body",
      "x": 10,
      "y": 90,
@@ -1373,7 +1421,7 @@
      "color": "ink"
     },
     {
-     "id": "ovd9bdbbyou",
+     "id": "ku5jjtmj6vz",
      "type": "body",
      "x": 221.3,
      "y": 144,
@@ -1395,7 +1443,7 @@
      "color": "ink"
     },
     {
-     "id": "1ofqugz8you",
+     "id": "ewos4buv6vz",
      "type": "rule",
      "x": 10,
      "y": 244,
@@ -1408,7 +1456,7 @@
      "color": "ink"
     },
     {
-     "id": "pcam2xqlyou",
+     "id": "zha2do9g6vz",
      "type": "image",
      "x": 10,
      "y": 250,
@@ -1429,7 +1477,7 @@
      "naturalH": 1348
     },
     {
-     "id": "646av2ztyou",
+     "id": "gh5jp98i6vz",
      "type": "kicker",
      "x": 115.7,
      "y": 250,
@@ -1444,7 +1492,7 @@
      "font": "label"
     },
     {
-     "id": "6adnbhuhyou",
+     "id": "r5ods2i96vz",
      "type": "headline",
      "x": 115.7,
      "y": 258,
@@ -1462,7 +1510,7 @@
      "color": "ink"
     },
     {
-     "id": "vitceoksyou",
+     "id": "ymhhvtbc6vz",
      "type": "dateline",
      "x": 115.7,
      "y": 288,
@@ -1477,7 +1525,7 @@
      "align": "left"
     },
     {
-     "id": "msd403rpyou",
+     "id": "m24amrqf6vz",
      "type": "body",
      "x": 115.7,
      "y": 299,
@@ -1499,7 +1547,7 @@
      "color": "ink"
     },
     {
-     "id": "ngjwpl0fyou",
+     "id": "leoduvdp6vz",
      "type": "stat",
      "x": 10,
      "y": 366,
@@ -1514,34 +1562,33 @@
      "align": "left"
     },
     {
-     "id": "n1pf1y66you",
+     "id": "wpofa4146vz",
      "type": "image",
      "x": 10,
      "y": 400,
      "w": 100.7,
      "h": 55,
      "locked": false,
-     "src": null,
+     "src": "issues/003-ireland/images/p05-skeleton.jpg",
      "fit": "cover",
      "posX": 50,
-     "posY": 0,
+     "posY": 65,
      "caption": "The proof: the skull and antlers of a giant deer in the National Museum of Ireland, Dublin, which owns several whole skeletons.",
-     "credit": "PHOTOGRAPH: ILLUSTRATEDJC, 2015 · CC BY-SA 4.0",
+     "credit": "PHOTOGRAPH: ILLUSTRATEDJC, 2015, CROPPED · CC BY-SA 4.0",
      "border": 0,
      "treatment": "none",
      "captionSize": 8,
      "showCaption": true,
-     "naturalW": 0,
-     "naturalH": 0,
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p05-skeleton. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     "naturalW": 1330,
+     "naturalH": 800
     }
    ]
   },
   {
-   "id": "tek3dqwyyot",
+   "id": "3sj6ejal6vx",
    "blocks": [
     {
-     "id": "2ri6wixuyou",
+     "id": "mh7mit066vz",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1557,7 +1604,7 @@
      "color": "ink"
     },
     {
-     "id": "6uqvu5l3you",
+     "id": "1i1jeuez6vz",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -1573,7 +1620,7 @@
      "font": "label"
     },
     {
-     "id": "cmnvgs5ryou",
+     "id": "1zhctxps6vz",
      "type": "headline",
      "x": 10,
      "y": 40,
@@ -1591,7 +1638,7 @@
      "color": "ink"
     },
     {
-     "id": "4b9o94mcyou",
+     "id": "0ujgbyps6vz",
      "type": "deck",
      "x": 10,
      "y": 74,
@@ -1607,7 +1654,7 @@
      "color": "ink"
     },
     {
-     "id": "4nua0w0myou",
+     "id": "fntog4pf6vz",
      "type": "dateline",
      "x": 221.3,
      "y": 74,
@@ -1622,7 +1669,7 @@
      "align": "right"
     },
     {
-     "id": "avnwwsfxyou",
+     "id": "u05l5jmj6vz",
      "type": "byline",
      "x": 10,
      "y": 90,
@@ -1636,14 +1683,14 @@
      "font": "body"
     },
     {
-     "id": "md8m93y6you",
+     "id": "36m24jgk6vz",
      "type": "image",
      "x": 168.5,
      "y": 99,
      "w": 153.5,
      "h": 118,
      "locked": false,
-     "src": null,
+     "src": "issues/003-ireland/images/p06-ram.jpg",
      "fit": "cover",
      "posX": 50,
      "posY": 50,
@@ -1653,12 +1700,11 @@
      "treatment": "none",
      "captionSize": 8,
      "showCaption": true,
-     "naturalW": 0,
-     "naturalH": 0,
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p06-ram. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     "naturalW": 2000,
+     "naturalH": 1511
     },
     {
-     "id": "9ydvc11vyou",
+     "id": "31tpae6v6vz",
      "type": "body",
      "x": 10,
      "y": 99,
@@ -1680,7 +1726,7 @@
      "color": "ink"
     },
     {
-     "id": "l776s3xyyou",
+     "id": "0hpk1efu6vz",
      "type": "body",
      "x": 10,
      "y": 222,
@@ -1702,7 +1748,7 @@
      "color": "ink"
     },
     {
-     "id": "o72e8dhwyou",
+     "id": "6xihlb9d6vz",
      "type": "pullquote",
      "x": 221.3,
      "y": 222,
@@ -1718,7 +1764,7 @@
      "align": "center"
     },
     {
-     "id": "3mcuohf2you",
+     "id": "xnz6ity16vz",
      "type": "stat",
      "x": 221.3,
      "y": 285,
@@ -1733,7 +1779,7 @@
      "align": "left"
     },
     {
-     "id": "vrhwttpbyou",
+     "id": "yxeaca8g6vz",
      "type": "box",
      "x": 220.67,
      "y": 322,
@@ -1749,7 +1795,7 @@
      "frame": "none"
     },
     {
-     "id": "8k5wogejyou",
+     "id": "pro88m6i6vz",
      "type": "kicker",
      "x": 224.67,
      "y": 326,
@@ -1764,7 +1810,7 @@
      "font": "label"
     },
     {
-     "id": "5ab5e0xbyou",
+     "id": "u6prejm06vz",
      "type": "body",
      "x": 224.67,
      "y": 335,
@@ -1788,10 +1834,10 @@
    ]
   },
   {
-   "id": "r38tg22kyot",
+   "id": "avu5grt96vx",
    "blocks": [
     {
-     "id": "1e4xg98jyou",
+     "id": "4vehgspp6vz",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1807,7 +1853,7 @@
      "color": "ink"
     },
     {
-     "id": "xfbjll3tyou",
+     "id": "5j0nwnlf6vz",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -1823,7 +1869,7 @@
      "font": "label"
     },
     {
-     "id": "l8r3c2v5you",
+     "id": "n6uswcwo6vz",
      "type": "headline",
      "x": 10,
      "y": 40,
@@ -1841,7 +1887,7 @@
      "color": "ink"
     },
     {
-     "id": "jwqjqryiyou",
+     "id": "9mpx50w06vz",
      "type": "deck",
      "x": 10,
      "y": 74,
@@ -1857,7 +1903,7 @@
      "color": "ink"
     },
     {
-     "id": "u5vppwwzyou",
+     "id": "bz4e2v4a6vz",
      "type": "dateline",
      "x": 221.3,
      "y": 74,
@@ -1872,7 +1918,7 @@
      "align": "right"
     },
     {
-     "id": "i2k3zc2ayou",
+     "id": "pibj758p6vz",
      "type": "byline",
      "x": 10,
      "y": 90,
@@ -1886,29 +1932,28 @@
      "font": "body"
     },
     {
-     "id": "dyokj290you",
+     "id": "s25pbwqh6vz",
      "type": "image",
      "x": 168.5,
      "y": 99,
      "w": 153.5,
      "h": 118,
      "locked": false,
-     "src": null,
+     "src": "issues/003-ireland/images/p07-entrance.jpg",
      "fit": "cover",
      "posX": 50,
-     "posY": 50,
+     "posY": 10,
      "caption": "The entrance stone at Newgrange, about three metres long and five tonnes, carved where it lies some 5,200 years ago. Above the doorway behind it is the roof-box, the slot through which the midwinter sun enters. The white quartz wall is the 1970s reconstruction.",
-     "credit": "PHOTOGRAPH: CEOIL, 2014 · CC BY-SA 3.0",
+     "credit": "PHOTOGRAPH: CEOIL, \"ENTRANCE STONE, NEWGRANGE\", 2014 · CC BY-SA 3.0",
      "border": 0,
      "treatment": "none",
      "captionSize": 8,
      "showCaption": true,
-     "naturalW": 0,
-     "naturalH": 0,
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p07-entrance. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     "naturalW": 2000,
+     "naturalH": 1500
     },
     {
-     "id": "omchdn8uyou",
+     "id": "dwz9hzta6vz",
      "type": "body",
      "x": 10,
      "y": 99,
@@ -1930,7 +1975,7 @@
      "color": "ink"
     },
     {
-     "id": "2z35ttnpyou",
+     "id": "vmx3gea66vz",
      "type": "body",
      "x": 10,
      "y": 222,
@@ -1952,7 +1997,7 @@
      "color": "ink"
     },
     {
-     "id": "k1uxriywyou",
+     "id": "habx19ce6vz",
      "type": "pullquote",
      "x": 221.3,
      "y": 222,
@@ -1968,29 +2013,28 @@
      "align": "center"
     },
     {
-     "id": "g74q5x5hyou",
+     "id": "p2fey0f96vz",
      "type": "image",
      "x": 221.3,
      "y": 332,
      "w": 100.7,
      "h": 133,
      "locked": false,
-     "src": null,
+     "src": "issues/003-ireland/images/p07-solstice.jpg",
      "fit": "cover",
      "posX": 50,
      "posY": 50,
      "caption": "The beam in the passage a few mornings before the solstice of 2013. The light comes through the roof-box, not the door, and lies along the floor for about seventeen minutes.",
-     "credit": "PHOTOGRAPH: DENTP, 17 DECEMBER 2013 · CC BY-SA 4.0",
+     "credit": "PHOTOGRAPH: DENTP, 17 DECEMBER 2013, LIGHTENED FOR PRINT · CC BY-SA 4.0",
      "border": 0,
      "treatment": "none",
      "captionSize": 8,
      "showCaption": true,
-     "naturalW": 0,
-     "naturalH": 0,
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p07-solstice. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     "naturalW": 1200,
+     "naturalH": 1600
     },
     {
-     "id": "kvet8hdwyou",
+     "id": "mj6gxcv36vz",
      "type": "image",
      "x": 220.67,
      "y": 266,
@@ -2013,10 +2057,10 @@
    ]
   },
   {
-   "id": "jh0onkjeyot",
+   "id": "f0rq01p66vy",
    "blocks": [
     {
-     "id": "2getbl1syou",
+     "id": "hai1nk2d6vz",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2032,7 +2076,7 @@
      "color": "ink"
     },
     {
-     "id": "u4xr3naoyou",
+     "id": "tvpgjm2p6vz",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -2048,7 +2092,7 @@
      "font": "label"
     },
     {
-     "id": "31x70ju1yov",
+     "id": "zxmh95os6vz",
      "type": "image",
      "x": 10,
      "y": 41,
@@ -2070,7 +2114,7 @@
      "placeholder": "Left half of the map"
     },
     {
-     "id": "6drof9gbyov",
+     "id": "egz7r68h6vz",
      "type": "kicker",
      "x": 10,
      "y": 366,
@@ -2085,7 +2129,7 @@
      "font": "label"
     },
     {
-     "id": "isif7bosyov",
+     "id": "0p6yf8v06vz",
      "type": "body",
      "x": 10,
      "y": 376,
@@ -2107,7 +2151,7 @@
      "color": "ink"
     },
     {
-     "id": "ixxccr51yov",
+     "id": "hspz0t0o6vz",
      "type": "stat",
      "x": 221.3,
      "y": 366,
@@ -2122,7 +2166,7 @@
      "align": "left"
     },
     {
-     "id": "e0nwilu7yov",
+     "id": "h7cdp5uh6vz",
      "type": "body",
      "x": 221.3,
      "y": 414,
@@ -2146,10 +2190,10 @@
    ]
   },
   {
-   "id": "ywr5f1uryot",
+   "id": "hd1wkshz6vy",
    "blocks": [
     {
-     "id": "szdxlzazyov",
+     "id": "nylyxaie6vz",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2165,7 +2209,7 @@
      "color": "ink"
     },
     {
-     "id": "u1ifw7f0yov",
+     "id": "dbioksmt6vz",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -2181,7 +2225,7 @@
      "font": "label"
     },
     {
-     "id": "9pfgre39yov",
+     "id": "u1fuw4pr6vz",
      "type": "image",
      "x": 10,
      "y": 41,
@@ -2203,7 +2247,7 @@
      "placeholder": "Right half of the map"
     },
     {
-     "id": "e7o7mkt6yov",
+     "id": "pxjiognx6vz",
      "type": "kicker",
      "x": 10,
      "y": 366,
@@ -2218,7 +2262,7 @@
      "font": "label"
     },
     {
-     "id": "75u278v8yov",
+     "id": "gypch1sr6vz",
      "type": "body",
      "x": 10,
      "y": 376,
@@ -2240,7 +2284,7 @@
      "color": "ink"
     },
     {
-     "id": "bmtxvzj4yov",
+     "id": "7xowjkt76vz",
      "type": "kicker",
      "x": 115.7,
      "y": 366,
@@ -2255,7 +2299,7 @@
      "font": "label"
     },
     {
-     "id": "jafy5vneyov",
+     "id": "qcugi1tq6vz",
      "type": "body",
      "x": 115.7,
      "y": 376,
@@ -2279,10 +2323,10 @@
    ]
   },
   {
-   "id": "7ocgca3lyot",
+   "id": "79cmfd7s6vy",
    "blocks": [
     {
-     "id": "udp3hxkkyov",
+     "id": "7p65g0ed6vz",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2298,7 +2342,7 @@
      "color": "ink"
     },
     {
-     "id": "6ddc2zdayov",
+     "id": "9b96usaa6vz",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -2314,14 +2358,14 @@
      "font": "label"
     },
     {
-     "id": "5wo9c6rryov",
+     "id": "jsy29jli6vz",
      "type": "image",
      "x": 10,
      "y": 41,
      "w": 100.7,
      "h": 128,
      "locked": false,
-     "src": null,
+     "src": "issues/003-ireland/images/p10-crean.jpg",
      "fit": "cover",
      "posX": 50,
      "posY": 50,
@@ -2331,12 +2375,11 @@
      "treatment": "none",
      "captionSize": 8,
      "showCaption": true,
-     "naturalW": 0,
-     "naturalH": 0,
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p10-crean. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     "naturalW": 1225,
+     "naturalH": 1674
     },
     {
-     "id": "u19aq9lryov",
+     "id": "b1lk7vre6vz",
      "type": "kicker",
      "x": 115.7,
      "y": 41,
@@ -2351,7 +2394,7 @@
      "font": "label"
     },
     {
-     "id": "hncsow5gyov",
+     "id": "cpomoch26vz",
      "type": "headline",
      "x": 115.7,
      "y": 49,
@@ -2369,7 +2412,7 @@
      "color": "ink"
     },
     {
-     "id": "id19vs2lyov",
+     "id": "3ye5u4rw6vz",
      "type": "deck",
      "x": 115.7,
      "y": 99,
@@ -2385,7 +2428,7 @@
      "color": "ink"
     },
     {
-     "id": "5fqvp6nkyov",
+     "id": "n66v5v6w6vz",
      "type": "dateline",
      "x": 115.7,
      "y": 123,
@@ -2400,7 +2443,7 @@
      "align": "left"
     },
     {
-     "id": "r38bb2r4yov",
+     "id": "0k951rcp6vz",
      "type": "byline",
      "x": 221.3,
      "y": 123,
@@ -2414,7 +2457,7 @@
      "font": "body"
     },
     {
-     "id": "8urq07z8yov",
+     "id": "e10q7hht6vz",
      "type": "pullquote",
      "x": 115.7,
      "y": 135,
@@ -2430,7 +2473,7 @@
      "align": "center"
     },
     {
-     "id": "kqsjiqquyov",
+     "id": "7xwup7256vz",
      "type": "body",
      "x": 10,
      "y": 176,
@@ -2452,7 +2495,7 @@
      "color": "ink"
     },
     {
-     "id": "2qcrcgbayov",
+     "id": "uwv7zdg46vz",
      "type": "image",
      "x": 220.67,
      "y": 166,
@@ -2473,7 +2516,7 @@
      "naturalH": 879
     },
     {
-     "id": "259flxnzyov",
+     "id": "8no70ulv6vz",
      "type": "box",
      "x": 220.67,
      "y": 242,
@@ -2489,7 +2532,7 @@
      "frame": "none"
     },
     {
-     "id": "7nb79uxhyov",
+     "id": "j1j5cjwj6vz",
      "type": "kicker",
      "x": 224.67,
      "y": 246,
@@ -2504,7 +2547,7 @@
      "font": "label"
     },
     {
-     "id": "inno138hyov",
+     "id": "i9ldjo4b6w0",
      "type": "body",
      "x": 224.67,
      "y": 255,
@@ -2528,10 +2571,10 @@
    ]
   },
   {
-   "id": "tdz4kd7hyot",
+   "id": "741rpwck6vy",
    "blocks": [
     {
-     "id": "5evljtaxyov",
+     "id": "j67epw246w0",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2547,7 +2590,7 @@
      "color": "ink"
     },
     {
-     "id": "vp60rwc5yov",
+     "id": "ersd8axf6w0",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -2563,7 +2606,7 @@
      "font": "label"
     },
     {
-     "id": "93uyla4kyov",
+     "id": "08lzwhbm6w0",
      "type": "kicker",
      "x": 10,
      "y": 41,
@@ -2578,7 +2621,7 @@
      "font": "label"
     },
     {
-     "id": "v58psc9dyov",
+     "id": "3cnu4bcc6w0",
      "type": "headline",
      "x": 10,
      "y": 49,
@@ -2596,7 +2639,7 @@
      "color": "ink"
     },
     {
-     "id": "cjql9i9wyov",
+     "id": "9dusw6gm6w0",
      "type": "dateline",
      "x": 10,
      "y": 79,
@@ -2611,29 +2654,28 @@
      "align": "left"
     },
     {
-     "id": "sb8xapslyov",
+     "id": "w0yb6oun6w0",
      "type": "image",
      "x": 221.3,
      "y": 41,
      "w": 100.7,
      "h": 100,
      "locked": false,
-     "src": null,
+     "src": "issues/003-ireland/images/p11-tomas.jpg",
      "fit": "cover",
      "posX": 50,
-     "posY": 50,
+     "posY": 20,
      "caption": "Tomás Ó Criomhthain, fisherman and author of An tOileánach, on the Great Blasket. He learned to write Irish in his forties and wrote the book in old age. He died on the island in March 1937.",
      "credit": "PHOTOGRAPH: NATIONAL LIBRARY OF IRELAND · NO KNOWN COPYRIGHT RESTRICTIONS",
      "border": 0,
      "treatment": "none",
      "captionSize": 8,
      "showCaption": true,
-     "naturalW": 0,
-     "naturalH": 0,
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p11-tomas. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     "naturalW": 1225,
+     "naturalH": 1675
     },
     {
-     "id": "5ul6je4pyov",
+     "id": "bxsp53tw6w0",
      "type": "body",
      "x": 10,
      "y": 90,
@@ -2655,7 +2697,7 @@
      "color": "ink"
     },
     {
-     "id": "jnf0n1gfyov",
+     "id": "yyhsxpc96w0",
      "type": "body",
      "x": 221.3,
      "y": 144,
@@ -2677,7 +2719,7 @@
      "color": "ink"
     },
     {
-     "id": "wd15hmakyov",
+     "id": "3zqvpec26w0",
      "type": "rule",
      "x": 10,
      "y": 244,
@@ -2690,29 +2732,28 @@
      "color": "ink"
     },
     {
-     "id": "abql0unmyov",
+     "id": "alc4zqm86w0",
      "type": "image",
      "x": 10,
      "y": 250,
      "w": 100.7,
      "h": 110,
      "locked": false,
-     "src": null,
+     "src": "issues/003-ireland/images/p11-skellig.jpg",
      "fit": "cover",
      "posX": 50,
-     "posY": 50,
-     "caption": "A priest at the door of one of the beehive cells on Skellig Michael, in a photograph of about 1900. The cells are corbelled: each course of stone overhangs the one below until they meet.",
+     "posY": 65,
+     "caption": "A priest, with his camera on his knee, at the door of one of the beehive cells on Skellig Michael in about 1900. The cells are corbelled: each course of stone overhangs the one below until they meet.",
      "credit": "PHOTOGRAPH: NATIONAL LIBRARY OF IRELAND · NO KNOWN COPYRIGHT RESTRICTIONS",
      "border": 0,
      "treatment": "none",
      "captionSize": 8,
      "showCaption": true,
-     "naturalW": 0,
-     "naturalH": 0,
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p11-skellig. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     "naturalW": 1225,
+     "naturalH": 1373
     },
     {
-     "id": "92fmk8xxyov",
+     "id": "43kbze2v6w0",
      "type": "kicker",
      "x": 115.7,
      "y": 250,
@@ -2727,7 +2768,7 @@
      "font": "label"
     },
     {
-     "id": "8zycbe7pyov",
+     "id": "3nb846wq6w0",
      "type": "headline",
      "x": 115.7,
      "y": 258,
@@ -2745,7 +2786,7 @@
      "color": "ink"
     },
     {
-     "id": "z4g93xn8yov",
+     "id": "tln8xmsz6w0",
      "type": "dateline",
      "x": 115.7,
      "y": 288,
@@ -2760,7 +2801,7 @@
      "align": "left"
     },
     {
-     "id": "vcr5vwz6yov",
+     "id": "llb4ipg56w0",
      "type": "body",
      "x": 115.7,
      "y": 299,
@@ -2782,7 +2823,7 @@
      "color": "ink"
     },
     {
-     "id": "0j4rhvwsyov",
+     "id": "iwu47msx6w0",
      "type": "stat",
      "x": 10,
      "y": 366,
@@ -2797,34 +2838,33 @@
      "align": "left"
     },
     {
-     "id": "0ptyzjf7yov",
+     "id": "0h4lt3b16w0",
      "type": "image",
      "x": 10,
      "y": 400,
      "w": 100.7,
      "h": 55,
      "locked": false,
-     "src": null,
+     "src": "issues/003-ireland/images/p11-village.jpg",
      "fit": "cover",
      "posX": 50,
      "posY": 60,
-     "caption": "The village on the Great Blasket in July 1960, seven years after it was left. Most of the houses are still roofless.",
-     "credit": "PHOTOGRAPH: M J RICHARDSON, JULY 1960 · CC BY-SA 2.0",
+     "caption": "On the Great Blasket in July 1960, seven years after the last islanders left: two walkers on the hill look out over the sea to the mountains of the mainland.",
+     "credit": "PHOTOGRAPH: M J RICHARDSON, \"GREAT BLASKET ISLAND - 1960\" · CC BY-SA 2.0",
      "border": 0,
      "treatment": "none",
      "captionSize": 8,
      "showCaption": true,
-     "naturalW": 0,
-     "naturalH": 0,
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p11-village. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     "naturalW": 1225,
+     "naturalH": 892
     }
    ]
   },
   {
-   "id": "uiw2nz9pyot",
+   "id": "z662xeeh6vy",
    "blocks": [
     {
-     "id": "bf1u0s09yov",
+     "id": "aryf0vtc6w0",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2840,7 +2880,7 @@
      "color": "ink"
     },
     {
-     "id": "5tsp5g9vyov",
+     "id": "6e7edpo96w0",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -2856,7 +2896,7 @@
      "font": "label"
     },
     {
-     "id": "rfakg53vyov",
+     "id": "k8vsrjlc6w0",
      "type": "kicker",
      "x": 10,
      "y": 41,
@@ -2871,7 +2911,7 @@
      "font": "label"
     },
     {
-     "id": "5gxqo23hyov",
+     "id": "uflbhu9p6w0",
      "type": "headline",
      "x": 10,
      "y": 49,
@@ -2889,7 +2929,7 @@
      "color": "ink"
     },
     {
-     "id": "uuk8wnfbyov",
+     "id": "h5q95ixo6w0",
      "type": "dateline",
      "x": 10,
      "y": 79,
@@ -2904,29 +2944,28 @@
      "align": "left"
     },
     {
-     "id": "pgpodc35yov",
+     "id": "bi1715296w0",
      "type": "image",
      "x": 221.3,
      "y": 41,
      "w": 100.7,
      "h": 100,
      "locked": false,
-     "src": null,
+     "src": "issues/003-ireland/images/p12-chalice.jpg",
      "fit": "cover",
      "posX": 50,
      "posY": 50,
      "caption": "The Ardagh Chalice in the National Museum of Ireland, Kildare Street, Dublin: eighth century, 354 pieces, silver, gilt bronze, gold filigree, enamel and glass, 17.8 centimetres high. The names of the apostles are scratched in a band below the girdle.",
-     "credit": "PHOTOGRAPH: SAILKO, 2020 · CC BY 3.0",
+     "credit": "PHOTOGRAPH: SAILKO, \"CALICE D'ARGENTO, DA REERASTA, ARDAGH, CONTEA DI LIMERICK, VIII SECOLO 04\", 2020 · CC BY 3.0",
      "border": 0,
      "treatment": "none",
      "captionSize": 8,
      "showCaption": true,
-     "naturalW": 0,
-     "naturalH": 0,
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p12-chalice. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     "naturalW": 1225,
+     "naturalH": 1170
     },
     {
-     "id": "22bd6hylyov",
+     "id": "uqwvdimw6w0",
      "type": "body",
      "x": 10,
      "y": 90,
@@ -2948,7 +2987,7 @@
      "color": "ink"
     },
     {
-     "id": "9u3z4myzyov",
+     "id": "o6fk5x5e6w0",
      "type": "body",
      "x": 221.3,
      "y": 144,
@@ -2970,7 +3009,7 @@
      "color": "ink"
     },
     {
-     "id": "z5gcr92pyov",
+     "id": "5q7k3y916w0",
      "type": "rule",
      "x": 10,
      "y": 244,
@@ -2983,29 +3022,28 @@
      "color": "ink"
     },
     {
-     "id": "90uz7jesyov",
+     "id": "nl8egh2d6w0",
      "type": "image",
      "x": 10,
      "y": 250,
      "w": 100.7,
      "h": 110,
      "locked": false,
-     "src": null,
+     "src": "issues/003-ireland/images/p12-semple.jpg",
      "fit": "cover",
      "posX": 50,
      "posY": 50,
-     "caption": "A match at Semple Stadium, Thurles, County Tipperary, in July 2012. The ash sticks are hurleys; the helmets have been compulsory since 2010.",
+     "caption": "Semple Stadium, Thurles, County Tipperary, in July 2012, on a Gaelic football afternoon. Hurling, its sister game, is played on the same pitch to the same posts, with a stick and a smaller ball; the GAA, which runs both, was founded in this town in 1884.",
      "credit": "PHOTOGRAPH: SHEILA1988, 2012 · CC BY-SA 4.0",
      "border": 0,
      "treatment": "none",
      "captionSize": 8,
      "showCaption": true,
-     "naturalW": 0,
-     "naturalH": 0,
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p12-semple. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     "naturalW": 1379,
+     "naturalH": 1034
     },
     {
-     "id": "8sd8u8ysyov",
+     "id": "fgeij4y06w0",
      "type": "kicker",
      "x": 115.7,
      "y": 250,
@@ -3020,7 +3058,7 @@
      "font": "label"
     },
     {
-     "id": "r1gb2p0tyov",
+     "id": "89ci416f6w0",
      "type": "headline",
      "x": 115.7,
      "y": 258,
@@ -3038,7 +3076,7 @@
      "color": "ink"
     },
     {
-     "id": "iufd81h1yov",
+     "id": "7bvi5l2v6w0",
      "type": "dateline",
      "x": 115.7,
      "y": 288,
@@ -3053,7 +3091,7 @@
      "align": "left"
     },
     {
-     "id": "16uhrzkmyov",
+     "id": "oja9h5qy6w0",
      "type": "body",
      "x": 115.7,
      "y": 299,
@@ -3075,7 +3113,7 @@
      "color": "ink"
     },
     {
-     "id": "riz34ktpyov",
+     "id": "58ws5mu56w0",
      "type": "stat",
      "x": 10,
      "y": 366,
@@ -3090,7 +3128,7 @@
      "align": "left"
     },
     {
-     "id": "osnq5ohpyov",
+     "id": "n07qe75r6w0",
      "type": "image",
      "x": 10,
      "y": 400,
@@ -3113,10 +3151,10 @@
    ]
   },
   {
-   "id": "55pmfh9cyot",
+   "id": "f2hfafps6vy",
    "blocks": [
     {
-     "id": "233kye78yov",
+     "id": "f5o76fg46w0",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3132,7 +3170,7 @@
      "color": "ink"
     },
     {
-     "id": "j65g36z9yov",
+     "id": "oo21qdfz6w0",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -3148,7 +3186,7 @@
      "font": "label"
     },
     {
-     "id": "e3q74d3pyov",
+     "id": "zmarsp366w0",
      "type": "headline",
      "x": 10,
      "y": 40,
@@ -3166,7 +3204,7 @@
      "color": "ink"
     },
     {
-     "id": "hfo3ktxuyov",
+     "id": "4y52mw0n6w0",
      "type": "deck",
      "x": 10,
      "y": 74,
@@ -3182,7 +3220,7 @@
      "color": "ink"
     },
     {
-     "id": "96upqpobyov",
+     "id": "0t2undwe6w0",
      "type": "dateline",
      "x": 221.3,
      "y": 74,
@@ -3197,7 +3235,7 @@
      "align": "right"
     },
     {
-     "id": "8yyj59nayov",
+     "id": "3gg45iju6w0",
      "type": "byline",
      "x": 10,
      "y": 90,
@@ -3211,14 +3249,14 @@
      "font": "body"
     },
     {
-     "id": "vfy0j7xuyov",
+     "id": "shu3yeag6w0",
      "type": "image",
      "x": 168.5,
      "y": 99,
      "w": 153.5,
      "h": 118,
      "locked": false,
-     "src": null,
+     "src": "issues/003-ireland/images/p13-wrecks.jpg",
      "fit": "cover",
      "posX": 50,
      "posY": 50,
@@ -3228,12 +3266,11 @@
      "treatment": "none",
      "captionSize": 8,
      "showCaption": true,
-     "naturalW": 0,
-     "naturalH": 0,
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p13-wrecks. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     "naturalW": 1229,
+     "naturalH": 733
     },
     {
-     "id": "s6o6zg5fyov",
+     "id": "x1z3sdic6w0",
      "type": "body",
      "x": 10,
      "y": 99,
@@ -3255,7 +3292,7 @@
      "color": "ink"
     },
     {
-     "id": "ljrgpkftyov",
+     "id": "f0shy63o6w0",
      "type": "body",
      "x": 10,
      "y": 222,
@@ -3277,7 +3314,7 @@
      "color": "ink"
     },
     {
-     "id": "qcblmb1syov",
+     "id": "bdmpkl4w6w0",
      "type": "pullquote",
      "x": 221.3,
      "y": 222,
@@ -3293,7 +3330,7 @@
      "align": "center"
     },
     {
-     "id": "ukw3it5ayov",
+     "id": "4mrooofi6w0",
      "type": "stat",
      "x": 221.3,
      "y": 285,
@@ -3308,7 +3345,7 @@
      "align": "left"
     },
     {
-     "id": "9xhpgkslyov",
+     "id": "tvar8ezp6w0",
      "type": "image",
      "x": 221.3,
      "y": 332,
@@ -3331,10 +3368,10 @@
    ]
   },
   {
-   "id": "bl71jy0eyot",
+   "id": "dd0srx1a6vy",
    "blocks": [
     {
-     "id": "ttyw7epdyov",
+     "id": "8zf00i7m6w0",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3350,7 +3387,7 @@
      "color": "ink"
     },
     {
-     "id": "10vnchn7yov",
+     "id": "821ng1vp6w0",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -3366,7 +3403,7 @@
      "font": "label"
     },
     {
-     "id": "hji5njjcyov",
+     "id": "6uvu9odf6w0",
      "type": "dateline",
      "x": 10,
      "y": 41,
@@ -3381,7 +3418,7 @@
      "align": "left"
     },
     {
-     "id": "aab5ohqzyov",
+     "id": "ki7o5ik76w0",
      "type": "headline",
      "x": 10,
      "y": 50,
@@ -3399,7 +3436,7 @@
      "color": "ink"
     },
     {
-     "id": "h3b87155yov",
+     "id": "arv4h4e16w0",
      "type": "body",
      "x": 10,
      "y": 70,
@@ -3421,7 +3458,7 @@
      "color": "ink"
     },
     {
-     "id": "dn99pexlyov",
+     "id": "3icsoy326w0",
      "type": "dateline",
      "x": 168.5,
      "y": 41,
@@ -3436,7 +3473,7 @@
      "align": "left"
     },
     {
-     "id": "acxgc6fbyov",
+     "id": "94tws9416w0",
      "type": "headline",
      "x": 168.5,
      "y": 50,
@@ -3454,7 +3491,7 @@
      "color": "ink"
     },
     {
-     "id": "r80ktotjyov",
+     "id": "6z0xiuo26w0",
      "type": "body",
      "x": 168.5,
      "y": 70,
@@ -3476,7 +3513,7 @@
      "color": "ink"
     },
     {
-     "id": "3y69x6lkyov",
+     "id": "c3fq6jrk6w0",
      "type": "rule",
      "x": 166,
      "y": 41,
@@ -3489,7 +3526,7 @@
      "color": "ink"
     },
     {
-     "id": "tqu6z5p5yov",
+     "id": "z9pqlhln6w0",
      "type": "box",
      "x": 10,
      "y": 243,
@@ -3505,7 +3542,7 @@
      "frame": "none"
     },
     {
-     "id": "zmq6vr3eyov",
+     "id": "3n2upcun6w0",
      "type": "kicker",
      "x": 14,
      "y": 247,
@@ -3520,7 +3557,7 @@
      "font": "label"
     },
     {
-     "id": "lv64t5whyov",
+     "id": "7rq78ymo6w0",
      "type": "body",
      "x": 14,
      "y": 255.5,
@@ -3542,7 +3579,7 @@
      "color": "ink"
     },
     {
-     "id": "67rujw4wyov",
+     "id": "mkt3c4m16w0",
      "type": "image",
      "x": 168,
      "y": 243,
@@ -3563,7 +3600,7 @@
      "naturalH": 1181
     },
     {
-     "id": "enulv2vvyov",
+     "id": "cm84u38k6w0",
      "type": "box",
      "x": 10,
      "y": 349,
@@ -3579,7 +3616,7 @@
      "frame": "none"
     },
     {
-     "id": "0lgbrcbfyov",
+     "id": "dtmps5bj6w0",
      "type": "kicker",
      "x": 14,
      "y": 353,
@@ -3594,7 +3631,7 @@
      "font": "label"
     },
     {
-     "id": "4v9xu2nyyov",
+     "id": "dng2pxvh6w0",
      "type": "body",
      "x": 14,
      "y": 361.5,
@@ -3616,7 +3653,7 @@
      "color": "ink"
     },
     {
-     "id": "46m5512qyov",
+     "id": "u1zj7ar26w0",
      "type": "box",
      "x": 168,
      "y": 349,
@@ -3632,7 +3669,7 @@
      "frame": "none"
     },
     {
-     "id": "4q2tq0tiyov",
+     "id": "r6gse6l76w0",
      "type": "kicker",
      "x": 172,
      "y": 353,
@@ -3647,7 +3684,7 @@
      "font": "label"
     },
     {
-     "id": "cv540fzwyov",
+     "id": "rhj7pfnf6w0",
      "type": "body",
      "x": 172,
      "y": 361.5,
@@ -3671,10 +3708,10 @@
    ]
   },
   {
-   "id": "l1q51ggeyot",
+   "id": "cnnu4b7i6vy",
    "blocks": [
     {
-     "id": "ok0ty73myov",
+     "id": "am21edw26w0",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3690,7 +3727,7 @@
      "color": "ink"
     },
     {
-     "id": "p4puu8b8yov",
+     "id": "f8tsrq6y6w0",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -3706,7 +3743,7 @@
      "font": "label"
     },
     {
-     "id": "qm7o1okgyov",
+     "id": "b99suwpm6w0",
      "type": "wordsearch",
      "x": 10,
      "y": 41,
@@ -3723,7 +3760,7 @@
      "color": "accent"
     },
     {
-     "id": "lrdvd0xryov",
+     "id": "limbv84k6w0",
      "type": "box",
      "x": 168.5,
      "y": 41,
@@ -3739,7 +3776,7 @@
      "frame": "none"
     },
     {
-     "id": "uxql7u5eyov",
+     "id": "44v8d75a6w0",
      "type": "kicker",
      "x": 173.5,
      "y": 47,
@@ -3754,7 +3791,7 @@
      "font": "label"
     },
     {
-     "id": "pjthslslyov",
+     "id": "xjb5mi346w0",
      "type": "body",
      "x": 173.5,
      "y": 59,
@@ -3776,7 +3813,7 @@
      "color": "ink"
     },
     {
-     "id": "ykfans85yov",
+     "id": "i47w9dua6w0",
      "type": "sectionhead",
      "x": 10,
      "y": 248,
@@ -3792,7 +3829,7 @@
      "font": "label"
     },
     {
-     "id": "131lc4p1yov",
+     "id": "8ofaepik6w0",
      "type": "image",
      "x": 10,
      "y": 266,
@@ -3813,7 +3850,7 @@
      "naturalH": 1016
     },
     {
-     "id": "tpblwb9eyov",
+     "id": "9q2jwvx56w0",
      "type": "body",
      "x": 115.7,
      "y": 266,
@@ -3835,7 +3872,7 @@
      "color": "ink"
     },
     {
-     "id": "pf8dv8qgyov",
+     "id": "4khy6md96w0",
      "type": "body",
      "x": 115.7,
      "y": 372,
@@ -3857,7 +3894,7 @@
      "color": "ink"
     },
     {
-     "id": "u04jm8ynyov",
+     "id": "w3chp0s76w0",
      "type": "image",
      "x": 10,
      "y": 358,
@@ -3880,10 +3917,10 @@
    ]
   },
   {
-   "id": "7iftxh24yot",
+   "id": "cgorhob36vy",
    "blocks": [
     {
-     "id": "dwa2el56yov",
+     "id": "3z4c1y326w0",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3899,7 +3936,7 @@
      "color": "ink"
     },
     {
-     "id": "g0s9d0ixyov",
+     "id": "o3jgr0vl6w0",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -3915,7 +3952,7 @@
      "font": "label"
     },
     {
-     "id": "jba6hiztyov",
+     "id": "babkv4m66w0",
      "type": "headline",
      "x": 10,
      "y": 42,
@@ -3933,7 +3970,7 @@
      "color": "ink"
     },
     {
-     "id": "rlpueu8kyov",
+     "id": "xt138qay6w0",
      "type": "deck",
      "x": 10,
      "y": 88,
@@ -3949,7 +3986,7 @@
      "color": "ink"
     },
     {
-     "id": "vzo7w6b3yov",
+     "id": "u4hyef006w0",
      "type": "image",
      "x": 10,
      "y": 108,
@@ -3970,7 +4007,7 @@
      "naturalH": 1387
     },
     {
-     "id": "2j2rs5ksyov",
+     "id": "rs7xs9zy6w0",
      "type": "box",
      "x": 10,
      "y": 310,
@@ -3986,7 +4023,7 @@
      "frame": "none"
     },
     {
-     "id": "x8wlpac9yov",
+     "id": "mp97vznz6w0",
      "type": "kicker",
      "x": 15,
      "y": 316,
@@ -4001,7 +4038,7 @@
      "font": "label"
     },
     {
-     "id": "3bbuxa56yov",
+     "id": "we85auqz6w0",
      "type": "body",
      "x": 15,
      "y": 327,
@@ -4023,7 +4060,7 @@
      "color": "ink"
     },
     {
-     "id": "erpp5bv9yov",
+     "id": "wxpt85f26w0",
      "type": "kicker",
      "x": 115.33,
      "y": 310,
@@ -4038,7 +4075,7 @@
      "font": "label"
     },
     {
-     "id": "zua9y64uyov",
+     "id": "xiidarcc6w0",
      "type": "body",
      "x": 115.33,
      "y": 321,
@@ -4060,7 +4097,7 @@
      "color": "ink"
     },
     {
-     "id": "ybg91h74yov",
+     "id": "usgoe4u66w0",
      "type": "kicker",
      "x": 10,
      "y": 224,
@@ -4075,7 +4112,7 @@
      "font": "label"
     },
     {
-     "id": "g40iwijgyov",
+     "id": "cb5v33m86w0",
      "type": "body",
      "x": 10,
      "y": 233,
@@ -4097,7 +4134,7 @@
      "color": "ink"
     },
     {
-     "id": "5x801i0zyov",
+     "id": "mvl3b2lp6w0",
      "type": "kicker",
      "x": 220.67,
      "y": 224,
@@ -4112,7 +4149,7 @@
      "font": "label"
     },
     {
-     "id": "m8t8lqslyov",
+     "id": "rkvqfa5a6w0",
      "type": "body",
      "x": 220.67,
      "y": 233,
@@ -4134,7 +4171,7 @@
      "color": "ink"
     },
     {
-     "id": "uzwqco8nyov",
+     "id": "dwj5elvb6w0",
      "type": "kicker",
      "x": 220.67,
      "y": 310,
@@ -4149,7 +4186,7 @@
      "font": "label"
     },
     {
-     "id": "cmxp1il2yov",
+     "id": "55p2a93p6w0",
      "type": "body",
      "x": 220.67,
      "y": 321,
@@ -4175,6 +4212,6 @@
  ],
  "library": {
   "key": "003-ireland",
-  "revision": "2026-12-16T01:34:44Z"
+  "revision": "2026-12-16T02:04:28Z"
  }
 }

@@ -21,12 +21,12 @@ export default {
   dateline: [{ place: 'NEWGRANGE, COUNTY MEATH', date: '21 DECEMBER 1967' }],
   byline: ['From our correspondent in the Boyne valley'],
   image: [
-    { img: 'p07-entrance',
+    { img: 'p07-entrance', posY: 10,
       caption: 'The entrance stone at Newgrange, about three metres long and five tonnes, carved where it lies some 5,200 years ago. Above the doorway behind it is the roof-box, the slot through which the midwinter sun enters. The white quartz wall is the 1970s reconstruction.',
-      credit: 'PHOTOGRAPH: CEOIL, 2014 · CC BY-SA 3.0' },
-    { img: 'p07-solstice',
+      credit: 'PHOTOGRAPH: CEOIL, "ENTRANCE STONE, NEWGRANGE", 2014 · CC BY-SA 3.0' },
+    { img: 'p07-solstice', treatment: 'none',
       caption: 'The beam in the passage a few mornings before the solstice of 2013. The light comes through the roof-box, not the door, and lies along the floor for about seventeen minutes.',
-      credit: 'PHOTOGRAPH: DENTP, 17 DECEMBER 2013 · CC BY-SA 4.0' }
+      credit: 'PHOTOGRAPH: DENTP, 17 DECEMBER 2013, LIGHTENED FOR PRINT · CC BY-SA 4.0' }
   ],
   body: [opening, main],
   pullquote: [{ text: 'Direct sunlight can enter Newgrange, not through the doorway, but through the specially contrived slit which lies under the roof-box.', attribution: 'Michael J. O’Kelly, Newgrange: Archaeology, Art and Legend, 1982' }],

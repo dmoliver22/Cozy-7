@@ -47,9 +47,9 @@ Games · 15
 Next month: Mexico · 16`;
 
 const image = {
-  img: 'p01-castle',
-  caption: 'The Upper Castle Yard of Dublin Castle at about the time of the theft. The Bedford Tower, with the clock, is the range on the north side of the yard; the Office of Arms, its library and the safe were inside it. Sentries stand at the gate.',
-  credit: 'PHOTOGRAPH: UNKNOWN, c. 1905 · PUBLIC DOMAIN'
+  img: 'p01-castle', posY: 0,
+  caption: 'The guard at Dublin Castle in about 1905, at the Gate of Justice into the Upper Castle Yard. Justice stands on top with her sword and scales and, as Dubliners liked to point out, her back to the city. The Bedford Tower, where the jewels were kept, stands beside this gate.',
+  credit: 'PHOTOGRAPH: LAWRENCE STUDIO, DUBLIN (PLATE 6809), c. 1905 · PUBLIC DOMAIN'
 };
 const dateline = { place: 'DUBLIN CASTLE', date: '11 JUNE TO 6 JULY 1907' };
 const datelineShort = { place: 'DUBLIN CASTLE', date: '6 JULY 1907' };

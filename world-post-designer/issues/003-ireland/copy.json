@@ -16,9 +16,12 @@
      ],
      "image": [
       {
-       "caption": "The Upper Castle Yard of Dublin Castle at about the time of the theft. The Bedford Tower, with the clock, is the range on the north side of the yard; the Office of Arms, its library and the safe were inside it. Sentries stand at the gate.",
-       "credit": "PHOTOGRAPH: UNKNOWN, c. 1905 · PUBLIC DOMAIN",
-       "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p01-castle. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+       "posY": 0,
+       "caption": "The guard at Dublin Castle in about 1905, at the Gate of Justice into the Upper Castle Yard. Justice stands on top with her sword and scales and, as Dubliners liked to point out, her back to the city. The Bedford Tower, where the jewels were kept, stands beside this gate.",
+       "credit": "PHOTOGRAPH: LAWRENCE STUDIO, DUBLIN (PLATE 6809), c. 1905 · PUBLIC DOMAIN",
+       "src": "issues/003-ireland/images/p01-castle.jpg",
+       "naturalW": 1940,
+       "naturalH": 1520
       }
      ],
      "dateline": [
@@ -52,9 +55,12 @@
      ],
      "image": [
       {
-       "caption": "The Upper Castle Yard of Dublin Castle at about the time of the theft. The Bedford Tower, with the clock, is the range on the north side of the yard; the Office of Arms, its library and the safe were inside it. Sentries stand at the gate.",
-       "credit": "PHOTOGRAPH: UNKNOWN, c. 1905 · PUBLIC DOMAIN",
-       "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p01-castle. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+       "posY": 0,
+       "caption": "The guard at Dublin Castle in about 1905, at the Gate of Justice into the Upper Castle Yard. Justice stands on top with her sword and scales and, as Dubliners liked to point out, her back to the city. The Bedford Tower, where the jewels were kept, stands beside this gate.",
+       "credit": "PHOTOGRAPH: LAWRENCE STUDIO, DUBLIN (PLATE 6809), c. 1905 · PUBLIC DOMAIN",
+       "src": "issues/003-ireland/images/p01-castle.jpg",
+       "naturalW": 1940,
+       "naturalH": 1520
       }
      ],
      "body": [
@@ -99,9 +105,12 @@
      ],
      "image": [
       {
-       "caption": "The Upper Castle Yard of Dublin Castle at about the time of the theft. The Bedford Tower, with the clock, is the range on the north side of the yard; the Office of Arms, its library and the safe were inside it. Sentries stand at the gate.",
-       "credit": "PHOTOGRAPH: UNKNOWN, c. 1905 · PUBLIC DOMAIN",
-       "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p01-castle. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+       "posY": 0,
+       "caption": "The guard at Dublin Castle in about 1905, at the Gate of Justice into the Upper Castle Yard. Justice stands on top with her sword and scales and, as Dubliners liked to point out, her back to the city. The Bedford Tower, where the jewels were kept, stands beside this gate.",
+       "credit": "PHOTOGRAPH: LAWRENCE STUDIO, DUBLIN (PLATE 6809), c. 1905 · PUBLIC DOMAIN",
+       "src": "issues/003-ireland/images/p01-castle.jpg",
+       "naturalW": 1940,
+       "naturalH": 1520
       }
      ]
     }
@@ -133,14 +142,19 @@
    ],
    "image": [
     {
-     "caption": "The star and badge of the Order of St Patrick, from the notice the Dublin Metropolitan Police printed in July 1907. The badge has a shamrock of emeralds on a ruby cross inside the motto Quis Separabit, \"who shall separate\", in rose diamonds.",
-     "credit": "PHOTOGRAPH: DUBLIN METROPOLITAN POLICE, 1907 · PUBLIC DOMAIN",
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p02-jewels. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     "posY": 0,
+     "caption": "Sir Arthur Vicars, Ulster King of Arms from 1893 to 1908, in the herald's tabard with the lions and harps of the royal arms. He was dismissed for want of \"due vigilance and proper care\", won a libel action, and was shot by the IRA at his house in Kerry in 1921.",
+     "credit": "PHOTOGRAPH: BAIN NEWS SERVICE · LIBRARY OF CONGRESS · NO KNOWN RESTRICTIONS",
+     "src": "issues/003-ireland/images/p02-vicars.jpg",
+     "naturalW": 1867,
+     "naturalH": 1355
     },
     {
-     "caption": "Sir Arthur Vicars, Ulster King of Arms from 1893 to 1908. He was dismissed for want of \"due vigilance and proper care\", won a libel action, and was shot by the IRA at his house in Kerry in 1921.",
-     "credit": "PHOTOGRAPH: UNKNOWN, BEFORE 1908 · PUBLIC DOMAIN",
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p02-vicars. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     "caption": "The police notice of 8 July 1907, left, with photographs of the stolen regalia: a knight's collar of the Order, the Grand Master's badge and, below, the diamond star.",
+     "credit": "DUBLIN METROPOLITAN POLICE, 1907 · PUBLIC DOMAIN",
+     "src": "issues/003-ireland/images/p02-jewels.jpg",
+     "naturalW": 630,
+     "naturalH": 417
     }
    ],
    "body": [
@@ -158,6 +172,58 @@
      "number": "£30,000",
      "unit": "",
      "label": "was what the Dublin police notice of July 1907 put on the star and the badge alone. Neither has been seen since."
+    }
+   ],
+   "_layout": [
+    {
+     "find": {
+      "type": "image",
+      "nth": 1
+     },
+     "set": {
+      "y": 332,
+      "h": 77
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 221.33,
+      "y": 413,
+      "w": 100.67,
+      "h": 52,
+      "border": 0.3,
+      "borderColor": "ink",
+      "fill": "#ffffff"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 224.33,
+      "y": 416,
+      "w": 94.67,
+      "h": 6,
+      "text": "WHAT THE NOTICE SAID",
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 224.33,
+      "y": 423.5,
+      "w": 94.67,
+      "h": 39,
+      "columns": 1,
+      "size": 9,
+      "leading": 1.4,
+      "gap": 0.3,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "\"STOLEN from a Safe in the Office of Arms, Dublin Castle, during the past month, supposed by means of a false key.\" Then, under a picture of the star: \"A Diamond Star of the Grand Master of the Order of St. Patrick composed of brilliants (Brazilian stones) of the purest water, 4 5/8 by 4 1/4 inches, consisting of eight points, four greater and four lesser, issuing from a centre enclosing a cross of rubies and a trefoil of emeralds … Value about £14,000.\""
+     }
     }
    ]
   },
@@ -246,13 +312,17 @@
    "image": [
     {
      "caption": "A funeral at Skibbereen, County Cork, as the Illustrated London News showed it to its readers in January 1847. The paper sent the Cork artist James Mahony to the town the following month, and his sketches of Cahera and Clonakilty appeared that February.",
-     "credit": "ENGRAVING: ILLUSTRATED LONDON NEWS, 1847 · PUBLIC DOMAIN",
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p04-skibbereen. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     "credit": "ENGRAVING: F. J. SMYTH AFTER H. SMITH, ILLUSTRATED LONDON NEWS, 30 JANUARY 1847 · PUBLIC DOMAIN",
+     "src": "issues/003-ireland/images/p04-skibbereen.jpg",
+     "naturalW": 2000,
+     "naturalH": 945
     },
     {
      "caption": "Kindred Spirits, by Alex Pentek, in Bailick Park, Midleton, County Cork: nine steel eagle feathers set in the shape of a bowl. It was dedicated by the Choctaw chief Gary Batton in June 2017.",
-     "credit": "PHOTOGRAPH: MIKE SEARLE, 2017 · CC BY-SA 2.0",
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p04-kindred. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     "credit": "PHOTOGRAPH: MIKE SEARLE, \"KINDRED SPIRITS' SCULPTURE, BAILIC PARK, MIDLETON (1)\", 2017 · CC BY-SA 2.0",
+     "src": "issues/003-ireland/images/p04-kindred.jpg",
+     "naturalW": 640,
+     "naturalH": 427
     }
    ],
    "body": [
@@ -281,11 +351,23 @@
     },
     {
      "find": {
+      "type": "image",
+      "nth": 0
+     },
+     "set": {
+      "h": 92
+     }
+    },
+    {
+     "find": {
       "type": "pullquote",
       "nth": 0
      },
      "set": {
-      "h": 46
+      "x": 168.5,
+      "y": 194,
+      "w": 153.5,
+      "h": 23
      }
     },
     {
@@ -294,17 +376,17 @@
       "nth": 1
      },
      "set": {
-      "y": 262,
-      "h": 58
+      "y": 222,
+      "h": 77
      }
     },
     {
      "add": {
       "type": "box",
       "x": 220.67,
-      "y": 324,
+      "y": 303,
       "w": 101.33,
-      "h": 131,
+      "h": 152,
       "pattern": "rules",
       "border": 0.3,
       "borderColor": "ink",
@@ -315,7 +397,7 @@
      "add": {
       "type": "kicker",
       "x": 224.67,
-      "y": 327.5,
+      "y": 306.5,
       "w": 93.33,
       "h": 7,
       "text": "THE LETTER · CLARE, CHRISTMAS EVE 1846",
@@ -326,11 +408,11 @@
      "add": {
       "type": "body",
       "x": 224.67,
-      "y": 336,
+      "y": 315,
       "w": 93.33,
-      "h": 116,
+      "h": 137,
       "columns": 1,
-      "size": 9.5,
+      "size": 10.5,
       "leading": 1.5,
       "gap": 0.3,
       "dropcap": false,
@@ -407,10 +489,12 @@
       "w": 100.7,
       "h": 55,
       "treatment": "none",
-      "posY": 0,
+      "posY": 65,
       "caption": "The proof: the skull and antlers of a giant deer in the National Museum of Ireland, Dublin, which owns several whole skeletons.",
-      "credit": "PHOTOGRAPH: ILLUSTRATEDJC, 2015 · CC BY-SA 4.0",
-      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p05-skeleton. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+      "credit": "PHOTOGRAPH: ILLUSTRATEDJC, 2015, CROPPED · CC BY-SA 4.0",
+      "src": "issues/003-ireland/images/p05-skeleton.jpg",
+      "naturalW": 1330,
+      "naturalH": 800
      }
     }
    ]
@@ -443,7 +527,9 @@
     {
      "caption": "The battering ram at what is probably the house of Thomas Bermingham, Moyasta, near Kilrush, on 31 July 1888, photographed by Robert French of the Lawrence studio, Dublin. The bailiffs of the Property Defence Association hold the chains; the Royal Irish Constabulary stand behind; the family is inside. The National Library of Ireland holds the plate.",
      "credit": "PHOTOGRAPH: ROBERT FRENCH, LAWRENCE COLLECTION, NATIONAL LIBRARY OF IRELAND · NO KNOWN COPYRIGHT RESTRICTIONS",
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p06-ram. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     "src": "issues/003-ireland/images/p06-ram.jpg",
+     "naturalW": 2000,
+     "naturalH": 1511
     }
    ],
    "body": [
@@ -537,14 +623,20 @@
    ],
    "image": [
     {
+     "posY": 10,
      "caption": "The entrance stone at Newgrange, about three metres long and five tonnes, carved where it lies some 5,200 years ago. Above the doorway behind it is the roof-box, the slot through which the midwinter sun enters. The white quartz wall is the 1970s reconstruction.",
-     "credit": "PHOTOGRAPH: CEOIL, 2014 · CC BY-SA 3.0",
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p07-entrance. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     "credit": "PHOTOGRAPH: CEOIL, \"ENTRANCE STONE, NEWGRANGE\", 2014 · CC BY-SA 3.0",
+     "src": "issues/003-ireland/images/p07-entrance.jpg",
+     "naturalW": 2000,
+     "naturalH": 1500
     },
     {
+     "treatment": "none",
      "caption": "The beam in the passage a few mornings before the solstice of 2013. The light comes through the roof-box, not the door, and lies along the floor for about seventeen minutes.",
-     "credit": "PHOTOGRAPH: DENTP, 17 DECEMBER 2013 · CC BY-SA 4.0",
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p07-solstice. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     "credit": "PHOTOGRAPH: DENTP, 17 DECEMBER 2013, LIGHTENED FOR PRINT · CC BY-SA 4.0",
+     "src": "issues/003-ireland/images/p07-solstice.jpg",
+     "naturalW": 1200,
+     "naturalH": 1600
     }
    ],
    "body": [
@@ -749,7 +841,9 @@
     {
      "caption": "Petty Officer Thomas Crean, Royal Navy, photographed in Antarctica by Herbert Ponting in about 1911, during Scott’s last expedition. He was in his middle thirties.",
      "credit": "PHOTOGRAPH: HERBERT PONTING, c. 1911 · PUBLIC DOMAIN",
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p10-crean. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     "src": "issues/003-ireland/images/p10-crean.jpg",
+     "naturalW": 1225,
+     "naturalH": 1674
     }
    ],
    "kicker": [
@@ -868,14 +962,20 @@
    ],
    "image": [
     {
+     "posY": 20,
      "caption": "Tomás Ó Criomhthain, fisherman and author of An tOileánach, on the Great Blasket. He learned to write Irish in his forties and wrote the book in old age. He died on the island in March 1937.",
      "credit": "PHOTOGRAPH: NATIONAL LIBRARY OF IRELAND · NO KNOWN COPYRIGHT RESTRICTIONS",
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p11-tomas. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     "src": "issues/003-ireland/images/p11-tomas.jpg",
+     "naturalW": 1225,
+     "naturalH": 1675
     },
     {
-     "caption": "A priest at the door of one of the beehive cells on Skellig Michael, in a photograph of about 1900. The cells are corbelled: each course of stone overhangs the one below until they meet.",
+     "posY": 65,
+     "caption": "A priest, with his camera on his knee, at the door of one of the beehive cells on Skellig Michael in about 1900. The cells are corbelled: each course of stone overhangs the one below until they meet.",
      "credit": "PHOTOGRAPH: NATIONAL LIBRARY OF IRELAND · NO KNOWN COPYRIGHT RESTRICTIONS",
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p11-skellig. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     "src": "issues/003-ireland/images/p11-skellig.jpg",
+     "naturalW": 1225,
+     "naturalH": 1373
     }
    ],
    "body": [
@@ -905,9 +1005,11 @@
       "w": 100.7,
       "h": 55,
       "posY": 60,
-      "caption": "The village on the Great Blasket in July 1960, seven years after it was left. Most of the houses are still roofless.",
-      "credit": "PHOTOGRAPH: M J RICHARDSON, JULY 1960 · CC BY-SA 2.0",
-      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p11-village. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+      "caption": "On the Great Blasket in July 1960, seven years after the last islanders left: two walkers on the hill look out over the sea to the mountains of the mainland.",
+      "credit": "PHOTOGRAPH: M J RICHARDSON, \"GREAT BLASKET ISLAND - 1960\" · CC BY-SA 2.0",
+      "src": "issues/003-ireland/images/p11-village.jpg",
+      "naturalW": 1225,
+      "naturalH": 892
      }
     }
    ]
@@ -936,13 +1038,17 @@
    "image": [
     {
      "caption": "The Ardagh Chalice in the National Museum of Ireland, Kildare Street, Dublin: eighth century, 354 pieces, silver, gilt bronze, gold filigree, enamel and glass, 17.8 centimetres high. The names of the apostles are scratched in a band below the girdle.",
-     "credit": "PHOTOGRAPH: SAILKO, 2020 · CC BY 3.0",
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p12-chalice. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     "credit": "PHOTOGRAPH: SAILKO, \"CALICE D'ARGENTO, DA REERASTA, ARDAGH, CONTEA DI LIMERICK, VIII SECOLO 04\", 2020 · CC BY 3.0",
+     "src": "issues/003-ireland/images/p12-chalice.jpg",
+     "naturalW": 1225,
+     "naturalH": 1170
     },
     {
-     "caption": "A match at Semple Stadium, Thurles, County Tipperary, in July 2012. The ash sticks are hurleys; the helmets have been compulsory since 2010.",
+     "caption": "Semple Stadium, Thurles, County Tipperary, in July 2012, on a Gaelic football afternoon. Hurling, its sister game, is played on the same pitch to the same posts, with a stick and a smaller ball; the GAA, which runs both, was founded in this town in 1884.",
      "credit": "PHOTOGRAPH: SHEILA1988, 2012 · CC BY-SA 4.0",
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p12-semple. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     "src": "issues/003-ireland/images/p12-semple.jpg",
+     "naturalW": 1379,
+     "naturalH": 1034
     }
    ],
    "body": [
@@ -1009,7 +1115,9 @@
     {
      "caption": "The only contemporary picture of the Big Wind that we could find: four ships, the Pennsylvania, the Lockwoods, the St Andrew and the Victoria, wrecked near Liverpool on 7 and 8 January 1839 as the same storm crossed the Irish Sea. Hand-coloured print after Samuel Walters, published in 1839.",
      "credit": "PRINT: SAMUEL WALTERS AND THOMAS FAIRLAND, 1839 · NATIONAL MARITIME MUSEUM, GREENWICH · PUBLIC DOMAIN",
-     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p13-wrecks. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     "src": "issues/003-ireland/images/p13-wrecks.jpg",
+     "naturalW": 1229,
+     "naturalH": 733
     },
     {
      "treatment": "none",

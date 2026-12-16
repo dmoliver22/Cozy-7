@@ -31,8 +31,8 @@ export default {
   stat: [{ number: '23', unit: 'of 28', label: 'of Ireland’s wild orchids grow on the Burren, with some seven in ten of all the island’s flowering plants, on about 250 square kilometres of bare rock.' }],
   _layout: [
     { remove: { type: 'body', nth: 3 } },
-    { add: { type: 'image', x: 10, y: 400, w: 100.7, h: 55, img: 'p05-skeleton', treatment: 'none', posY: 0,
+    { add: { type: 'image', x: 10, y: 400, w: 100.7, h: 55, img: 'p05-skeleton', treatment: 'none', posY: 65,
       caption: 'The proof: the skull and antlers of a giant deer in the National Museum of Ireland, Dublin, which owns several whole skeletons.',
-      credit: 'PHOTOGRAPH: ILLUSTRATEDJC, 2015 · CC BY-SA 4.0' } }
+      credit: 'PHOTOGRAPH: ILLUSTRATEDJC, 2015, CROPPED · CC BY-SA 4.0' } }
   ]
 };

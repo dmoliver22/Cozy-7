@@ -29,20 +29,21 @@ export default {
   image: [
     { img: 'p04-skibbereen',
       caption: 'A funeral at Skibbereen, County Cork, as the Illustrated London News showed it to its readers in January 1847. The paper sent the Cork artist James Mahony to the town the following month, and his sketches of Cahera and Clonakilty appeared that February.',
-      credit: 'ENGRAVING: ILLUSTRATED LONDON NEWS, 1847 · PUBLIC DOMAIN' },
+      credit: 'ENGRAVING: F. J. SMYTH AFTER H. SMITH, ILLUSTRATED LONDON NEWS, 30 JANUARY 1847 · PUBLIC DOMAIN' },
     { img: 'p04-kindred',
       caption: 'Kindred Spirits, by Alex Pentek, in Bailick Park, Midleton, County Cork: nine steel eagle feathers set in the shape of a bowl. It was dedicated by the Choctaw chief Gary Batton in June 2017.',
-      credit: 'PHOTOGRAPH: MIKE SEARLE, 2017 · CC BY-SA 2.0' }
+      credit: 'PHOTOGRAPH: MIKE SEARLE, "KINDRED SPIRITS\' SCULPTURE, BAILIC PARK, MIDLETON (1)", 2017 · CC BY-SA 2.0' }
   ],
   body: [opening, main],
   pullquote: [{ text: 'Never have I seen such bright, blue, clear eyes looking so steadfastly at nothing.', attribution: 'Elihu Burritt, Castlehaven, County Cork, 22 February 1847' }],
   stat: [{ number: '$170', unit: '', label: 'reached the Irish relief committee in New York from the Choctaw people of Skullyville in 1847; the frontier newspaper reported $710 subscribed. Sixteen years earlier the Choctaw had been marched out of Mississippi.' }],
   _layout: [
     { remove: { type: 'stat', nth: 0 } },
-    { find: { type: 'pullquote', nth: 0 }, set: { h: 46 } },
-    { find: { type: 'image', nth: 1 }, set: { y: 262, h: 58 } },
-    { add: { type: 'box', x: 220.67, y: 324, w: 101.33, h: 131, pattern: 'rules', border: 0.3, borderColor: 'ink', fill: '#ffffff' } },
-    { add: { type: 'kicker', x: 224.67, y: 327.5, w: 93.33, h: 7, text: 'THE LETTER · CLARE, CHRISTMAS EVE 1846', color: 'ink' } },
-    { add: { type: 'body', x: 224.67, y: 336, w: 93.33, h: 116, columns: 1, size: 9.5, leading: 1.5, gap: 0.3, dropcap: false, indent: false, justify: false, text: letter } }
+    { find: { type: 'image', nth: 0 }, set: { h: 92 } },
+    { find: { type: 'pullquote', nth: 0 }, set: { x: 168.5, y: 194, w: 153.5, h: 23 } },
+    { find: { type: 'image', nth: 1 }, set: { y: 222, h: 77 } },
+    { add: { type: 'box', x: 220.67, y: 303, w: 101.33, h: 152, pattern: 'rules', border: 0.3, borderColor: 'ink', fill: '#ffffff' } },
+    { add: { type: 'kicker', x: 224.67, y: 306.5, w: 93.33, h: 7, text: 'THE LETTER · CLARE, CHRISTMAS EVE 1846', color: 'ink' } },
+    { add: { type: 'body', x: 224.67, y: 315, w: 93.33, h: 137, columns: 1, size: 10.5, leading: 1.5, gap: 0.3, dropcap: false, indent: false, justify: false, text: letter } }
   ]
 };

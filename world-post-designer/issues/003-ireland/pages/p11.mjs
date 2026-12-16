@@ -21,11 +21,11 @@ export default {
   headline: ['The island that wrote three classics, and the day it was left', 'Monks built six stone huts on a pyramid in the Atlantic, and they are still there'],
   dateline: [{ place: 'THE GREAT BLASKET, KERRY', date: '17 NOVEMBER 1953' }, { place: 'SKELLIG MICHAEL', date: 'AD 823' }],
   image: [
-    { img: 'p11-tomas',
+    { img: 'p11-tomas', posY: 20,
       caption: 'Tomás Ó Criomhthain, fisherman and author of An tOileánach, on the Great Blasket. He learned to write Irish in his forties and wrote the book in old age. He died on the island in March 1937.',
       credit: 'PHOTOGRAPH: NATIONAL LIBRARY OF IRELAND · NO KNOWN COPYRIGHT RESTRICTIONS' },
-    { img: 'p11-skellig',
-      caption: 'A priest at the door of one of the beehive cells on Skellig Michael, in a photograph of about 1900. The cells are corbelled: each course of stone overhangs the one below until they meet.',
+    { img: 'p11-skellig', posY: 65,
+      caption: 'A priest, with his camera on his knee, at the door of one of the beehive cells on Skellig Michael in about 1900. The cells are corbelled: each course of stone overhangs the one below until they meet.',
       credit: 'PHOTOGRAPH: NATIONAL LIBRARY OF IRELAND · NO KNOWN COPYRIGHT RESTRICTIONS' }
   ],
   body: [blasket, blasketSide, skellig],
@@ -33,7 +33,7 @@ export default {
   _layout: [
     { remove: { type: 'body', nth: 3 } },
     { add: { type: 'image', x: 10, y: 400, w: 100.7, h: 55, img: 'p11-village', posY: 60,
-      caption: 'The village on the Great Blasket in July 1960, seven years after it was left. Most of the houses are still roofless.',
-      credit: 'PHOTOGRAPH: M J RICHARDSON, JULY 1960 · CC BY-SA 2.0' } }
+      caption: 'On the Great Blasket in July 1960, seven years after the last islanders left: two walkers on the hill look out over the sea to the mountains of the mainland.',
+      credit: 'PHOTOGRAPH: M J RICHARDSON, "GREAT BLASKET ISLAND - 1960" · CC BY-SA 2.0' } }
   ]
 };

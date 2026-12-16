@@ -12,6 +12,8 @@ Vicars, who had retired in 1912 to Kilmorna House near Listowel, County Kerry, w
 The jewels went on not turning up. In 1927 a memorandum to the Executive Council of the new Irish Free State recorded that the Castle jewels were believed to be for sale and could be had for £2,000 or £3,000; nothing came of it. In 1928, by the account in the Dictionary of Irish Biography, the brass-bound box the jewels had been kept in came back to the Office of Arms without any letter of explanation. It was empty. In 1983 the Chief Herald, leaving the Bedford Tower for the last time, had the floorboards and wall panels lifted. There was nothing under them.
 Only one thing in the story is certain. Nobody was ever charged, and a safe that could not be got into a strongroom stood for four years in a library where seven people had a key to the door.`;
 
+const notice = `"STOLEN from a Safe in the Office of Arms, Dublin Castle, during the past month, supposed by means of a false key." Then, under a picture of the star: "A Diamond Star of the Grand Master of the Order of St. Patrick composed of brilliants (Brazilian stones) of the purest water, 4 5/8 by 4 1/4 inches, consisting of eight points, four greater and four lesser, issuing from a centre enclosing a cross of rubies and a trefoil of emeralds … Value about £14,000."`;
+
 export default {
   template: 'lead',
   section: 'FROM PAGE ONE',
@@ -21,14 +23,20 @@ export default {
   dateline: [{ place: 'BEDFORD TOWER, DUBLIN CASTLE', date: '1907–1928' }],
   byline: ['From our correspondent at the Castle'],
   image: [
+    { img: 'p02-vicars', posY: 0,
+      caption: 'Sir Arthur Vicars, Ulster King of Arms from 1893 to 1908, in the herald\'s tabard with the lions and harps of the royal arms. He was dismissed for want of "due vigilance and proper care", won a libel action, and was shot by the IRA at his house in Kerry in 1921.',
+      credit: 'PHOTOGRAPH: BAIN NEWS SERVICE · LIBRARY OF CONGRESS · NO KNOWN RESTRICTIONS' },
     { img: 'p02-jewels',
-      caption: 'The star and badge of the Order of St Patrick, from the notice the Dublin Metropolitan Police printed in July 1907. The badge has a shamrock of emeralds on a ruby cross inside the motto Quis Separabit, "who shall separate", in rose diamonds.',
-      credit: 'PHOTOGRAPH: DUBLIN METROPOLITAN POLICE, 1907 · PUBLIC DOMAIN' },
-    { img: 'p02-vicars',
-      caption: 'Sir Arthur Vicars, Ulster King of Arms from 1893 to 1908. He was dismissed for want of "due vigilance and proper care", won a libel action, and was shot by the IRA at his house in Kerry in 1921.',
-      credit: 'PHOTOGRAPH: UNKNOWN, BEFORE 1908 · PUBLIC DOMAIN' }
+      caption: 'The police notice of 8 July 1907, left, with photographs of the stolen regalia: a knight\'s collar of the Order, the Grand Master\'s badge and, below, the diamond star.',
+      credit: 'DUBLIN METROPOLITAN POLICE, 1907 · PUBLIC DOMAIN' }
   ],
   body: [intro, main],
   pullquote: [{ text: 'I assure the hon. Member I have no knowledge whatever where these jewels are. I only wish I knew; I would place them in their proper position.', attribution: 'Augustine Birrell, Chief Secretary for Ireland, House of Commons, 12 December 1912' }],
-  stat: [{ number: '£30,000', unit: '', label: 'was what the Dublin police notice of July 1907 put on the star and the badge alone. Neither has been seen since.' }]
+  stat: [{ number: '£30,000', unit: '', label: 'was what the Dublin police notice of July 1907 put on the star and the badge alone. Neither has been seen since.' }],
+  _layout: [
+    { find: { type: 'image', nth: 1 }, set: { y: 332, h: 77 } },
+    { add: { type: 'box', x: 221.33, y: 413, w: 100.67, h: 52, border: 0.3, borderColor: 'ink', fill: '#ffffff' } },
+    { add: { type: 'kicker', x: 224.33, y: 416, w: 94.67, h: 6, text: 'WHAT THE NOTICE SAID', color: 'ink' } },
+    { add: { type: 'body', x: 224.33, y: 423.5, w: 94.67, h: 39, columns: 1, size: 9, leading: 1.4, gap: 0.3, dropcap: false, indent: false, justify: false, text: notice } }
+  ]
 };

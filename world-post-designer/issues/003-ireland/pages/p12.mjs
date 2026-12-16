@@ -23,9 +23,9 @@ export default {
   image: [
     { img: 'p12-chalice',
       caption: 'The Ardagh Chalice in the National Museum of Ireland, Kildare Street, Dublin: eighth century, 354 pieces, silver, gilt bronze, gold filigree, enamel and glass, 17.8 centimetres high. The names of the apostles are scratched in a band below the girdle.',
-      credit: 'PHOTOGRAPH: SAILKO, 2020 · CC BY 3.0' },
+      credit: 'PHOTOGRAPH: SAILKO, "CALICE D\'ARGENTO, DA REERASTA, ARDAGH, CONTEA DI LIMERICK, VIII SECOLO 04", 2020 · CC BY 3.0' },
     { img: 'p12-semple',
-      caption: 'A match at Semple Stadium, Thurles, County Tipperary, in July 2012. The ash sticks are hurleys; the helmets have been compulsory since 2010.',
+      caption: 'Semple Stadium, Thurles, County Tipperary, in July 2012, on a Gaelic football afternoon. Hurling, its sister game, is played on the same pitch to the same posts, with a stick and a smaller ball; the GAA, which runs both, was founded in this town in 1884.',
       credit: 'PHOTOGRAPH: SHEILA1988, 2012 · CC BY-SA 4.0' }
   ],
   body: [chalice, chaliceSide, hurling],

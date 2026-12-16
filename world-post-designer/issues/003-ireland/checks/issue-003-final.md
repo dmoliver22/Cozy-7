@@ -1,19 +1,21 @@
 # Issue 003 · Ireland: final checks
 
-Date: 15 December 2026. Build: `node issues/003-ireland/build.mjs`, all four designs. Issue dated March 2027, written under the evergreen rule: nothing in it depends on being recent, present-tense lines are in a timeless present, figures that age carry their year, and the only dated copy is the two panels on page 14 ("The month ahead" and "What things cost").
+Date: 15 December 2026; pictures placed 16 December 2026. Build: `node issues/003-ireland/build.mjs`, all four designs. Issue dated March 2027, written under the evergreen rule: nothing in it depends on being recent, present-tense lines are in a timeless present, figures that age carry their year, and the only dated copy is the two panels on page 14 ("The month ahead" and "What things cost").
 
 ## Build
 
 | Design | Overflows | Preflight errors | Warnings |
 |---|---|---|---|
-| Society | 0 | 0 | 0 |
-| Expedition | 0 | 0 | 0 |
-| Field Notes | 0 | 0 | 0 |
-| Headline | 0 | 0 | 0 |
+| Society | 0 | 0 | 4 |
+| Expedition | 0 | 0 | 3 |
+| Field Notes | 0 | 0 | 3 |
+| Headline | 0 | 0 | 3 |
+
+The warnings are all picture resolution, between 158 and 172 DPI, which is enough for newsprint: p01-castle in the Society front only, p02-jewels, p04-kindred and p13-wrecks (see "Low-resolution pictures" in `images/CREDITS.md`).
 
 Result line: `CLEAN`, with no console errors. Body text across the sixteen pages comes to about 18,000 words, by `merge.mjs`'s count.
 
-**Sixteen picture frames are still placeholders.** Each frame shows the designer's grey "PICTURE CHOSEN, NOT YET DOWNLOADED" panel, giving the planned file name and the pixel size it needs. The files are listed under Pictures below. The issue must not go to press until every frame is filled.
+**Every picture frame is filled:** 28 frames, 28 pictures.
 
 ## Proofs looked at
 
@@ -21,6 +23,7 @@ All four designs were proofed after the last round of corrections.
 
 - **Society:** pages 1–16. Pages 1–7 and 10–11 were looked at after the fact-check and readability edits; pages 8, 9 and 12–16 were looked at again from the final build.
 - **Expedition, Field Notes and Headline:** front pages.
+- **After the pictures went in (16 December):** all four designs were rendered in full, and the pages with photographs were looked at: Society and Headline pages 1, 2, 4–7, 10–13 and 16; Expedition 1, 2, 4–7 and 10–13; Field Notes 1, 2, 4–7, 11 and 12. Close-ups of the page 1 gate, the page 5 deer, the page 7 solstice and the Headline front. Pages 3, 8, 9, 14 and 15 did not change.
 - **Close-ups:** the page 2 stat, the page 3 headlines, and both halves of the wall map at full size in each layout. The map was checked for the Choctaw route label beside New York, the "UNITED STATES" label, and the Blasket panel's labels and divider.
 
 Fixed on the way:
@@ -37,9 +40,12 @@ The quiz answers on page 15 were checked against the corrected pages after the e
 - 16 pages, every page box exactly 332.0 × 475.0 mm.
 - Producer "The World Post Designer".
 - All 8 fonts embedded, none missing.
-- 12 raster images, none narrower than 600 px. These are the drawings, the maps, the gentian and the Queenstown photochrom; the placeholder frames are drawn, not raster.
+- 28 raster images, one per frame, none narrower than 1,189 px as embedded.
+- 8 fonts, all embedded. A fallback font (Liberation Serif) appeared once, for the "⅝" in the police-notice quotation on page 2, which the paper's fonts lack; the fractions are now set as "4 5/8 by 4 1/4" and the fallback is gone.
 
-The PDF is not committed: it regenerates from the issue file. It must be exported again once the pictures are in.
+Exported again on 16 December 2026 with every picture in place; checked as above. The other three designs were exported too: 16 pages each, every font embedded. The only fallback is in Expedition: DejaVu Sans for the ✦ ornament in that design's masthead (`css/paper.css`), present since Issue 001, embedded, so it prints.
+
+The PDF is not committed: it regenerates from the issue file.
 
 ## Readability edit
 
@@ -85,35 +91,33 @@ These items are left hedged in the copy because they could not be read in full: 
 
 Sources and licences are in `images/CREDITS.md`.
 
-**In hand (16 files):**
+**All 28 frames are filled:**
 
 - Thirteen files drawn for the issue: the giant deer, the Newgrange section, the wall map (four files: two halves in each of its two layouts), the hurling pitch, the rainfall chart, the soda loaf, road bowling and the ogham chart.
-- The CC0 iNaturalist gentian.
-- The Library of Congress photochrom of Queenstown.
-- NASA's photograph of Popocatépetl from the International Space Station, 7 February 2009 (ISS018-E-028898, public domain), for page 16. It was found in NASA's image library on 16 December 2026 in place of a Commons photograph, and cropped to the frame.
+- The CC0 iNaturalist gentian, the Library of Congress photochrom of Queenstown, and NASA's photograph of Popocatépetl from the International Space Station (ISS018-E-028898, public domain).
+- Fifteen pictures from Wikimedia Commons, downloaded by the publisher on 16 December from the links given in chat (a sixteenth, the Commons copy of Vicars, was superseded): the castle guard, the jewels, Skibbereen, Kindred Spirits, the deer skeleton, the battering ram, the Newgrange entrance stone and the solstice beam, Crean, Tomás Ó Criomhthain, the Skellig priest, the Blasket in 1960, the Ardagh Chalice, Semple Stadium and the 1839 wrecks.
+- Sir Arthur Vicars, page 2: the Library of Congress glass negative (Bain News Service, LC-DIG-ggbain-00685), the same photograph as the Commons file but scanned at 4,222 × 5,772 instead of 670 × 907.
 
-**Still to come (16 frames).** Wikimedia Commons rate-limits this session, so the publisher is to download these from Commons. They are listed in `images/CREDITS.md` under PENDING, one row per frame:
+Each was cropped and sized to its frame with `scripts/prep-picture.py` (the manifest and the crops are recorded in `images/CREDITS.md`).
 
-- p01-castle, p02-jewels, p02-vicars
-- p04-skibbereen, p04-kindred
-- p05-skeleton, p06-ram
-- p07-entrance, p07-solstice
-- p10-crean
-- p11-tomas, p11-skellig, p11-village
-- p12-chalice, p12-semple
-- p13-wrecks
+**What changed when the pictures arrived.** Three files did not show what their names or our captions said, so the captions now describe the photographs:
 
-When they arrive:
+- **Page 1.** The castle photograph shows the guard at the Gate of Justice, with the statue of Justice (sword and scales) on top, not the Bedford Tower and its clock. Caption rewritten, and the frame set to keep the statue in view. Credit: the Lawrence studio, plate 6809, from the inscription on the plate.
+- **Page 11.** The Blasket photograph shows two walkers on the hill looking out to sea, not the village. Caption rewritten. The Skellig caption now mentions what the photograph shows on looking closer: the priest has a camera on his knee.
+- **Page 12.** The file is called "Semple Stadium hurling", but the match is Gaelic football (round ball, no hurleys, no helmets). The caption now says so, and says that hurling is played on the same pitch to the same posts. A hurling photograph would suit the page better; `images/CREDITS.md` names the first choice.
 
-- Re-read each licence on its file page.
-- Copy the author's name into the credit line.
-- Prep each file to its frame.
-- Rebuild, look at the pages with pictures in all four designs, and export the PDF again.
+Layout changes:
+
+- **Page 2.** Vicars, sharp enough at last, takes the large frame under the headline. The police notice, a 630-pixel file, moves to the right-hand column, in a frame cut to its own shape. Under it, a new box, "What the notice said", quotes the notice word for word, from "STOLEN from a Safe in the Office of Arms" to "Value about £14,000", read off the notice itself.
+- **Page 4.** The Skibbereen engraving is twice as wide as it is tall, so its frame was shortened to show all of it, and Elihu Burritt's quotation now runs across the page beneath it. Kindred Spirits (640 pixels) has a frame cut to its own shape. The letter box moved up, and the letter is set larger (10.5 point) to fill it.
+- **Page 7.** The solstice photograph is a phone picture taken in the dark (69 per cent of it near-black). Its shadows were opened up and its grain softened for newsprint, and it prints in colour in every design, since Society's engraving treatment turned it to solid black.
+
+**Credit lines.** The CC 2.0 and 3.0 licences ask for the title of the work where one is supplied, so the four credits under those licences now carry it (Kindred Spirits, the entrance stone, the Blasket, the chalice). The CC 4.0 licences ask us to say when we changed a picture: the deer skeleton's credit says "cropped" and the solstice's "lightened for print". Wikimedia Commons refused automated requests again on 16 December (HTTP 429), so the licences are as the research notes recorded them from each file page, except the castle guard's, whose page was never read: its public-domain status rests on its date and the Lawrence studio's authorship; the three marked "to confirm" in the old ledger (Ceoil, Dentp, Sheila1988) had been read and recorded there.
 
 ## Published
 
-The designer artifact is republished with Issue 003 in the issue library: the four issue files, the maps, the drawings and the credits. The pictures are added when they arrive.
+The designer artifact is republished with Issue 003 in the issue library: the four issue files, the maps, the drawings, every photograph and the credits.
 
-Checked in a local copy of the designer: Issue 003 appears under Written issues, opens in Society, Expedition and Headline without console errors, and Issue 002 still opens as before.
+Checked in a local copy of the designer: Issue 003 and Issue 002 open from the library without console errors, and the notice for each now reads "Every picture frame carries a sourced picture or a drawing made for the issue." The Issue 003 library note says every frame is filled and names the collections.
 
-The notice shown when a written issue opens used to say that every picture frame carried a picture. It now counts the empty frames instead; for Issue 003 it now reads "16 of its 28 picture frames are still waiting for their pictures". The Issue 003 library note says the same.
+On 16 December the designer itself would not load: the Issue 003 library note in `js/core.js` contained a straight apostrophe ("NASA's") inside a single-quoted string. It was fixed (a typographic apostrophe), republished at once, and every script is now syntax-checked with `node --check` before publishing.
