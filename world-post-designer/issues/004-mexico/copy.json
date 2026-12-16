@@ -1122,6 +1122,206 @@
      }
     }
    ]
+  },
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "THE EVIDENCE",
+      "sub": "A painted bill that a town took to court"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 38,
+      "w": 312,
+      "h": 252.2,
+      "fit": "contain",
+      "caption": "One of the eight painted sheets of the Huexotzinco Codex, 1531, on native paper. The red numbers are ours; the key is below, on the right.",
+      "credit": "HUEXOTZINCO CODEX · HARKNESS COLLECTION, MANUSCRIPT DIVISION, LIBRARY OF CONGRESS",
+      "src": "issues/004-mexico/images/p06-codex.jpg",
+      "naturalW": 3685,
+      "naturalH": 2907
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 295,
+      "w": 206.67,
+      "h": 13,
+      "size": 28,
+      "leading": 1,
+      "text": "A town sold twenty people to pay for this banner"
+     }
+    },
+    {
+     "add": {
+      "type": "deck",
+      "x": 10,
+      "y": 309,
+      "w": 206.67,
+      "h": 13,
+      "size": 12,
+      "text": "In 1531 the Nahua town of Huexotzinco painted what the colonial government had taken from it, and took the paintings to court. This is one of them, and every mark on it is a number."
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 324,
+      "w": 206.67,
+      "h": 117,
+      "columns": 4,
+      "size": 9.5,
+      "dropcap": true,
+      "text": "The painters of this sheet needed no words. Every flag, every black tuft and every little figure on the sheet above is a number, and together they make an accusation that a court could add up.\nHuejotzingo, as the town is now called, lies in the state of Puebla. In 1521 it had fought beside Hernán Cortés against the Aztecs. After the conquest the town was granted to him and paid its tribute to him. Then Cortés went back to Spain, and while he was away New Spain was run by the First Audiencia, a panel of royal judges led by Nuño de Guzmán. Guzmán took the town over in the name of the Crown and loaded it with tribute, in goods and in labour, far beyond what it owed.\nHe was raising an army to conquer the north-west, the country that became New Galicia, and Huexotzinco had to help pay for the war: four thousand darts, sixteen hundred pairs of sandals, cloth to buy food on the road. The town’s lord, Don Tomé, was ordered to go too, and would not go until he had a horse. Horses were still rare and dear. A witness named Esteban, who had once been called Tochtli, Rabbit, said this one cost twenty-one small bars of gold. Count the gold discs at the right of the sheet. There are twenty-one.\nGuzmán also wanted a banner to carry into battle: the Virgin and Child, made with gold and rich with feathers. The town had no gold to spare. So it sold twenty people as slaves to native merchants, eight men and twelve women, and got for them, the testimony says, three bars of gold. The painters drew them in two lines beneath the banner, each with a pole at the neck. The sheet does not give their names. But every one of them is there, to be counted.\nWhen Cortés came back, the town joined his lawsuit against the Audiencia, and in 1531 witnesses from the town gave evidence. They spoke in Nahuatl, interpreters put their words into Spanish, and the painted sheets were folded and sewn in with the testimony: eight sheets of native paper among seventy-nine leaves of written Spanish. The Virgin on this one is among the earliest images of her made by Indigenous artists in the Americas. She was painted not as a prayer but as a bill.\nThe town won its case in Mexico. The case was appealed to Spain, and in 1538, the Library of Congress records, King Charles upheld the judgement and ruled that two-thirds of all the tribute taken from the people of Huexotzinco be returned. Whether the town ever saw it is another matter.\nThe sheets stayed in the archive of Cortés’s heirs, the dukes of Monteleone, for almost four hundred years. In 1928 an American philanthropist, Edward S. Harkness, who had bought them through the dealer A. S. W. Rosenbach, gave them to the Library of Congress.\nFive centuries on, anyone can still check the painters’ sums with one finger. Start with the two lines of people at the bottom of the sheet. There are twenty."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 445,
+      "w": 30.52,
+      "h": 20,
+      "showCaption": false,
+      "src": "issues/004-mexico/images/p06-s2.jpg",
+      "naturalW": 371,
+      "naturalH": 243
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 43.52,
+      "y": 445,
+      "w": 20.98,
+      "h": 20,
+      "showCaption": false,
+      "src": "issues/004-mexico/images/p06-s3.jpg",
+      "naturalW": 255,
+      "naturalH": 243
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 67.5,
+      "y": 445,
+      "w": 8.06,
+      "h": 20,
+      "showCaption": false,
+      "src": "issues/004-mexico/images/p06-s4.jpg",
+      "naturalW": 98,
+      "naturalH": 244
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 78.56,
+      "y": 445,
+      "w": 11.52,
+      "h": 20,
+      "showCaption": false,
+      "src": "issues/004-mexico/images/p06-s5.jpg",
+      "naturalW": 140,
+      "naturalH": 243
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 93.08,
+      "y": 445,
+      "w": 29.38,
+      "h": 20,
+      "showCaption": false,
+      "src": "issues/004-mexico/images/p06-s6.jpg",
+      "naturalW": 357,
+      "naturalH": 243
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 125.46,
+      "y": 445,
+      "w": 37.48,
+      "h": 20,
+      "showCaption": false,
+      "src": "issues/004-mexico/images/p06-s7.jpg",
+      "naturalW": 456,
+      "naturalH": 243
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 165.94,
+      "y": 445,
+      "w": 20.34,
+      "h": 20,
+      "showCaption": false,
+      "src": "issues/004-mexico/images/p06-s8.jpg",
+      "naturalW": 247,
+      "naturalH": 243
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 189.4,
+      "y": 446,
+      "w": 27.27,
+      "h": 19,
+      "columns": 1,
+      "size": 8,
+      "italic": true,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "The codex’s other seven painted sheets, shown at one height. Library of Congress."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 220.67,
+      "y": 295,
+      "w": 101.33,
+      "h": 165,
+      "fit": "contain",
+      "caption": "Readings follow the Library of Congress’s 1974 guide to the codex.",
+      "credit": "DRAWING: THE WORLD POST",
+      "src": "issues/004-mexico/images/p06-key.jpg",
+      "naturalW": 1197,
+      "naturalH": 1866
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 218.17,
+      "y": 295,
+      "w": 1,
+      "h": 170,
+      "orientation": "v",
+      "thickness": 0.3
+     }
+    }
+   ]
   }
  ]
 }
