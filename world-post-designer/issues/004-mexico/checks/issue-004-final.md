@@ -61,7 +61,16 @@ The PDF is not committed: it regenerates from the issue file.
   - the area of Mexico: not printed;
   - the year of the first friendly whale (1972 or 1973): "remembered in the lagoon rather than written down";
   - the date gray whales were protected: not printed.
-- **Charles Scammon's 1874 book (page 11)** was not read at source. archive.org was not used for this issue, Gutenberg does not have it and BHL is behind a challenge. So nothing from it is quoted. Page 11 only describes it: what the 1874 book covers (the seals, sea lions, sea otters and whales of the Pacific coast, and the American whale fishery), and that his account of the lagoons "is full of boats smashed and men hurt". Both are attributed to him and come from secondary sources. If the book can be read before press, check that sentence against it.
+- **Charles Scammon's 1874 book (page 11)** was read at source on 20 December 2026, in the archive.org text of the Smithsonian Libraries copy (*The Marine Mammals of the North-western Coast of North America … together with an Account of the American Whale-Fishery*). It confirmed:
+  - the brig *Boston*, with a small schooner, entering a lagoon "heretofore unknown to whalers" in the winter of 1857;
+  - the name Scammon's Lagoon, which the book itself uses;
+  - six more ships finding their way in the next winter;
+  - the boats smashed and men hurt;
+  - the name "devil-fish";
+  - the whale louse *Cyamus scammoni*, named by Dall;
+  - his warning that the gray whale might soon be extinct.
+
+  Two things page 11 had printed from secondary sources are not in the book, and were cut: the twenty whales of the first season, and the whalers reaching Laguna San Ignacio in 1859–60 and sweeping it "clean". The timeline's 1859–60 item was replaced with the book's 1858 season. Page 11 now quotes Scammon's own words. They are public domain: it was published in 1874, and Scammon died in 1911.
 
 ## Before press
 

@@ -1,5 +1,6 @@
 """Page 11: from devilfish to friendly whale. The gray whales of Baja California's lagoons from 1857 to 2000, in two bands:
 the hunt and the return. Facts as in pages/p11.mjs (its header names the sources); the wording is hedged the same way.
+The 1857 and 1858 items are from Scammon's own book (1874), read on the archive.org scan.
 Run: python3 whale_timeline.py out.svg   (render with render.mjs at 206.67 x 112 mm)."""
 import sys
 from common import start, finish, text, INK, RED, SOFT, PALE, SAND
@@ -12,7 +13,7 @@ text(o, W, 6.2, 'The gray whales of Baja California’s lagoons, 1857 to 2000', 
 o.append(f'<line x1="0" y1="9" x2="{W}" y2="9" stroke="{INK}" stroke-width="0.25"/>')
 
 HUNT = [('1857', ['Charles Scammon takes', 'his whaling brig into', 'Ojo de Liebre, among the', 'mothers and calves']),
-        ('1859–60', ['The whalers reach San', 'Ignacio. Within a few', 'seasons, by one account,', 'it is swept clean']),
+        ('1858', ['The next winter six', 'more ships follow him', 'in: nine vessels lower', 'thirty boats']),
         ('1872', ['A naturalist names the', 'louse that lives on gray', 'whales after Scammon:', '<tspan font-style="italic">Cyamus scammoni</tspan>']),
         ('1874', ['Scammon’s book on the', 'whales of the Pacific', 'coast: he fears the gray', 'whale will soon be gone']),
         ('EARLY 1900s', ['By one estimate, only', 'one or two thousand are', 'left in the eastern', 'Pacific'])]
