@@ -29,7 +29,8 @@ const SH = 20, GAP = 3;
 const SHEETS = [['p06-s2', 1.526], ['p06-s3', 1.049], ['p06-s4', 0.403], ['p06-s5', 0.576], ['p06-s6', 1.469], ['p06-s7', 1.874], ['p06-s8', 1.017]];
 const STRIP_Y = 445;
 const strip = [];
-{ let x = 10; for (const [img, a] of SHEETS) { const w = +(a * SH).toFixed(2); strip.push({ add: { type: 'image', x: +x.toFixed(2), y: STRIP_Y, w, h: SH, img, showCaption: false } }); x += w + GAP; } }
+{ let x = 10; for (const [img, a] of SHEETS) { const w = +(a * SH).toFixed(2); strip.push({ add: { type: 'image', x: +x.toFixed(2), y: STRIP_Y, w, h: SH, img, showCaption: false,
+  caption: 'Another sheet of the Huexotzinco Codex, 1531.', credit: 'HUEXOTZINCO CODEX · LIBRARY OF CONGRESS' } }); x += w + GAP; } }
 
 export default {
   template: 'blank',
