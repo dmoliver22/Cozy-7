@@ -1612,7 +1612,291 @@
     }
    ]
   },
-  null,
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "THE ONES WHO COME BACK · II",
+      "sub": "The whales"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 38,
+      "w": 206.67,
+      "h": 157.2,
+      "caption": "A gray whale spy-hops, lifting its head out of the water, beside a boat in Laguna San Ignacio.",
+      "credit": "PHOTOGRAPH: IRENE (APARROT1) · iNATURALIST (CC0)",
+      "src": "issues/004-mexico/images/p11-spyhop.jpg",
+      "naturalW": 1914,
+      "naturalH": 1400
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 199.2,
+      "w": 206.67,
+      "h": 118,
+      "fit": "contain",
+      "caption": "Dates as usually given. The first touch is remembered in the lagoon rather than written down, so its year is not certain.",
+      "credit": "DRAWING: THE WORLD POST",
+      "src": "issues/004-mexico/images/p11-timeline.jpg",
+      "naturalW": 2441,
+      "naturalH": 1323
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 321.2,
+      "w": 101.33,
+      "h": 143.8,
+      "caption": "A visitor reaches down to a gray whale that has come up beside the boat in Laguna San Ignacio.",
+      "credit": "PHOTOGRAPH: CLIFTON LADD · iNATURALIST (CC BY)",
+      "src": "issues/004-mexico/images/p11-touch.jpg",
+      "naturalW": 1233,
+      "naturalH": 1644
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 115.33,
+      "y": 321.2,
+      "w": 101.33,
+      "h": 143.8,
+      "fill": "#f3eee2",
+      "border": 0
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 120.33,
+      "y": 326.2,
+      "w": 91.33,
+      "h": 7,
+      "text": "WHY DO THEY COME TO THE BOATS?",
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 120.33,
+      "y": 335,
+      "w": 91.33,
+      "h": 10,
+      "size": 22,
+      "leading": 1,
+      "text": "Nobody knows"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 120.33,
+      "y": 346,
+      "w": 91.33,
+      "h": 15,
+      "columns": 1,
+      "size": 10,
+      "gap": 0,
+      "dropcap": false,
+      "indent": false,
+      "justify": true,
+      "text": "In the lagoons some gray whales swim right up to the boats and stay beside them to be touched. These are the four guesses most often made."
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 120.33,
+      "y": 363,
+      "w": 91.33,
+      "h": 6,
+      "size": 12.5,
+      "leading": 1,
+      "text": "They are curious"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 120.33,
+      "y": 369,
+      "w": 91.33,
+      "h": 11,
+      "columns": 1,
+      "size": 10,
+      "gap": 0,
+      "dropcap": false,
+      "indent": false,
+      "justify": true,
+      "text": "The simplest guess is curiosity: a boat is something new in the lagoon. In the young ones it may be play."
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 120.33,
+      "y": 382,
+      "w": 91.33,
+      "h": 6,
+      "size": 12.5,
+      "leading": 1,
+      "text": "The sound of the engines"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 120.33,
+      "y": 388,
+      "w": 91.33,
+      "h": 11,
+      "columns": 1,
+      "size": 10,
+      "gap": 0,
+      "dropcap": false,
+      "indent": false,
+      "justify": true,
+      "text": "Some whales seem to be drawn to the hum of an outboard motor idling in the water."
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 120.33,
+      "y": 401,
+      "w": 91.33,
+      "h": 6,
+      "size": 12.5,
+      "leading": 1,
+      "text": "An itch"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 120.33,
+      "y": 407,
+      "w": 91.33,
+      "h": 15,
+      "columns": 1,
+      "size": 10,
+      "gap": 0,
+      "dropcap": false,
+      "indent": false,
+      "justify": true,
+      "text": "Gray whales are crusted with barnacles and whale lice. Rubbing against a hull, or a hand, may help to scrape them off."
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 120.33,
+      "y": 424,
+      "w": 91.33,
+      "h": 6,
+      "size": 12.5,
+      "leading": 1,
+      "text": "Their mothers"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 120.33,
+      "y": 430,
+      "w": 91.33,
+      "h": 15,
+      "columns": 1,
+      "size": 10,
+      "gap": 0,
+      "dropcap": false,
+      "indent": false,
+      "justify": true,
+      "text": "Mothers often bring their calves to the boats. If the young learn it from them, the habit may pass down the generations."
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 120.33,
+      "y": 447,
+      "w": 91.33,
+      "h": 11,
+      "columns": 1,
+      "size": 10,
+      "gap": 0,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "italic": true,
+      "text": "It may be all four, or none of them. The whales are not saying."
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 218.17,
+      "y": 38,
+      "w": 1,
+      "h": 427,
+      "orientation": "v",
+      "thickness": 0.3
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 220.67,
+      "y": 38,
+      "w": 101.33,
+      "h": 23,
+      "size": 30,
+      "leading": 1,
+      "text": "The whales that came back to the boats"
+     }
+    },
+    {
+     "add": {
+      "type": "deck",
+      "x": 220.67,
+      "y": 62,
+      "w": 101.33,
+      "h": 23,
+      "size": 12,
+      "text": "The whalers who found the gray whales’ nurseries in Baja California nearly wiped them out. Now some of the whales swim up to the fishermen’s boats to be touched, and nobody knows why."
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 220.67,
+      "y": 87,
+      "w": 101.33,
+      "h": 378,
+      "columns": 2,
+      "size": 9.5,
+      "dropcap": true,
+      "text": "Every winter the gray whales come south. They spend the summer feeding in the cold seas of the Arctic. They feed on the sea floor, rolling onto one side to scoop up mouthfuls of mud and straining out the tiny animals that live in it, most of them small shrimp-like creatures called amphipods. In the autumn they swim down the Pacific coast of North America to a few warm, shallow lagoons halfway down Baja California. The journey there and back is about 16,000 kilometres. The first whales reach the lagoons in late December, and by the middle of February most of them have arrived. On the way, and in the lagoons, they rarely feed at all. Many of the females give birth there, and for a few weeks the lagoons are nurseries, full of mothers and their newborn calves.\nThe whalers found them there in the winter of 1857. An American captain, Charles Scammon, took his brig, the Boston, into the lagoon now called Ojo de Liebre, and his crews killed twenty whales for their oil. For a long time afterwards it was known in English as Scammon’s Lagoon. When word got out, other whalers followed him in. They reached Laguna San Ignacio, a little further south, in the winter of 1859–60, and within a few seasons, by one account, it had been swept clean.\nIt was dangerous work. A harpooned gray whale could turn on the boat that had struck it, and Scammon’s own account of whaling in the lagoons is full of boats smashed and men hurt. The whalers had a name for the gray whale. They called it the devilfish.\nScammon was more than a hunter. He watched the animals he killed and wrote down what he saw. By 1872 he had given up whaling for the US Revenue Marine, the forerunner of the Coast Guard. That year the naturalist William Dall named a tiny crustacean that lives on the skin of gray whales after him: the whale louse Cyamus scammoni. In 1874 Scammon published his own book, on the seals, sea lions, sea otters and whales of the Pacific coast, with his account of the American whale fishery he had been part of. In it he warned that the gray whale might soon be extinct.\nHe was very nearly right. By the early 1900s, by one estimate, only one or two thousand gray whales were left in the eastern Pacific. Then the whaling nations agreed to stop hunting them, and slowly they came back. On 16 June 1994 the United States took them off its list of endangered species, the first marine mammals ever to come off it.\nMexico protected the lagoons. San Ignacio was made a refuge for whales in 1979, and in 1988 both lagoons became part of the vast El Vizcaíno Biosphere Reserve. In 1993 the whale sanctuary of El Vizcaíno, with both lagoons, was named a World Heritage Site.\nBy then something had happened in the lagoon that nobody expected. As the lagoon tells it, one day in the early 1970s (1972 is the year usually given) a fisherman, Francisco “Pachico” Mayoral, was out in his panga when a gray whale came up beside the boat. It did not swim away. It stayed close, and at last Pachico reached out his hand and touched it. He is said to have been the first person in the lagoon to do it.\nOther whales did the same, and the fishermen began taking visitors out to meet them. People now come from all over the world for it. A whale surfaces beside a panga, sometimes a mother with her calf, and lies there to be stroked. The lice that Dall named after Scammon are still there, clinging to the skin under the visitors’ hands. Some lift their heads straight up out of the water, as one does in the photograph on this page, as if to look at the people in the boat. The whales come of their own accord, and they leave when they choose.\nIn the 1990s the lagoon itself was in danger. A salt company owned by the Mexican government and the Japanese firm Mitsubishi planned to build a salt works beside it, and its opponents said it would be the largest in the world. Campaigners and scientists, Mexican and foreign, fought the plan for years, and on 2 March 2000 President Ernesto Zedillo announced at Los Pinos, his official residence, that it would not be built.\nSo the gray whales came back twice: once to the lagoons the whalers had emptied, and once to the boats. The whalers called them devilfish. A little more than a century later, in the same water, they were swimming up to the fishermen’s boats and waiting for a hand."
+     }
+    }
+   ]
+  },
   {
    "template": "blank",
    "_layout": [
