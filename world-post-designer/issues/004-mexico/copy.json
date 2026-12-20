@@ -1478,8 +1478,146 @@
     }
    ]
   },
-  null,
-  null,
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "THE MAP",
+      "sub": "Every place in this issue, numbered in the order of the pages"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 38,
+      "w": 312,
+      "h": 426,
+      "fit": "contain",
+      "caption": "Mexico, with every place in this issue. The map runs on across the fold.",
+      "credit": "MAP: THE WORLD POST · COASTLINES AND BORDERS: NATURAL EARTH",
+      "src": "issues/004-mexico/images/p08-map.jpg",
+      "naturalW": 3685,
+      "naturalH": 4961
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 14,
+      "y": 264,
+      "w": 114,
+      "h": 190,
+      "fill": "#ffffff",
+      "border": 0.3
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 18,
+      "y": 268,
+      "w": 106,
+      "h": 7,
+      "text": "PLACES IN THIS ISSUE",
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 18,
+      "y": 277,
+      "w": 106,
+      "h": 174,
+      "columns": 1,
+      "size": 8.5,
+      "leading": 1.32,
+      "gap": 0.6,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "Every story in this issue happened somewhere on this map. The red numbers follow the pages; the figures at the end of each line are the pages to turn to.\n1 · Parícutin: the volcano born in a cornfield in 1943 · 1, 2\n2 · Uruapan: where the street lights came on by day, and the poinsettias grew · 2, 3\n3 · Veracruz: where Santa Anna lost his leg in 1838 · 3\n4 · Cerro Gordo: where Illinois soldiers took his spare leg in 1847 · 3\n5 · Popocatépetl: a soldier lowered into the crater for sulphur · 3, 15\n6 · Xochimilco and Chalco: the axolotl’s last wild home · 3\n7 · Cholula: the biggest pyramid on earth · 3\n8 · Mexico City: the leg’s funeral, the Catrina, the city under the city, the sinking, 1985, Sor Juana · 3–5, 12, 14\n9 · Tlaxcala: Cortés’s allies, and a price list of 1545 · 4, 14\n10 · Puebla: the battle of 1862, and a bishop’s letter · 3, 5, 12\n11 · Off Michoacán: where the earthquake of 1985 began · 5\n12 · Huejotzingo: the town that took its tribute to court · 6\n13 · El Manatí: rubber balls offered at a spring, 3,500 years ago · 7\n14 · Paso de la Amada: a ball court 3,400 years old · 7\n15 · Sinaloa: where ulama is still played · 7\n16 · Cerro Pelón and El Rosario: the monarchs’ winter mountains · 10\n17 · Laguna Ojo de Liebre: Scammon’s lagoon, 1857 · 11\n18 · Laguna San Ignacio: the whales that come to the boats · 11\n19 · Nepantla: where Sor Juana was born · 12\n20 · Chicxulub: the buried crater · 13\n21 · Lake Pátzcuaro: an island visited in 1841 · 14\n22 · Aguascalientes: grinding maize, in an old photograph · 14\n23 · Chinameca: where Zapata was killed in 1919 · 14, 16\n24 · Anenecuilco and Cuautla: Zapata’s village, and where his body was shown · 16"
+     }
+    }
+   ]
+  },
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "THE MAP",
+      "sub": "The Valley of Mexico close up, and two long journeys that end in Mexico"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 38,
+      "w": 312,
+      "h": 426,
+      "fit": "contain",
+      "caption": "Top right, the Valley of Mexico enlarged; beside it, the monarchs’ and the gray whales’ journeys.",
+      "credit": "MAP: THE WORLD POST · COASTLINES AND BORDERS: NATURAL EARTH",
+      "src": "issues/004-mexico/images/p09-map.jpg",
+      "naturalW": 3685,
+      "naturalH": 4961
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 90,
+      "y": 178,
+      "w": 120,
+      "h": 79,
+      "fill": "#ffffff",
+      "border": 0.3
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 94,
+      "y": 182,
+      "w": 112,
+      "h": 7,
+      "text": "MEXICO IN NUMBERS",
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 94,
+      "y": 191,
+      "w": 112,
+      "h": 63,
+      "columns": 1,
+      "size": 9.6,
+      "leading": 1.32,
+      "gap": 0.6,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "126,014,024 people lived in Mexico at the census of 2020, 9,209,944 of them in Mexico City.\n31 states, and Mexico City.\n68 Indigenous language groups besides Spanish, with 364 variants among them, in the government’s catalogue of 2008.\n11,122 kilometres of coast, by the count of the national statistics office, INEGI, in 1997.\n5,610 metres: Pico de Orizaba, the highest peak, by INEGI’s figure. Other surveys differ.\n3,237 kilometres from Tijuana to Cancún in a straight line, by our calculation."
+     }
+    }
+   ]
+  },
   {
    "template": "blank",
    "_layout": [
