@@ -1907,6 +1907,310 @@
      }
     }
    ]
+  },
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "THE TABLE",
+      "sub": "Maize, lime, and money that grew on trees"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 38,
+      "w": 206.67,
+      "h": 158.9,
+      "caption": "Grinding maize for tortillas on a metate in Aguascalientes, photographed by William Henry Jackson between 1880 and 1897. The title is scratched into the glass negative.",
+      "credit": "PHOTOGRAPH: W. H. JACKSON · LIBRARY OF CONGRESS",
+      "src": "issues/004-mexico/images/p14-tortilla.jpg",
+      "naturalW": 2686,
+      "naturalH": 1952
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 220.67,
+      "y": 38,
+      "w": 101.33,
+      "h": 26,
+      "size": 30,
+      "leading": 1,
+      "text": "Why Mexico cooks its maize with lime"
+     }
+    },
+    {
+     "add": {
+      "type": "deck",
+      "x": 220.67,
+      "y": 66,
+      "w": 101.33,
+      "h": 22,
+      "size": 12,
+      "text": "A trick of the kitchen unlocks a vitamin the raw grain keeps to itself. Europe took the maize, left the lime behind, and paid for it."
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 220.67,
+      "y": 92,
+      "w": 101.33,
+      "h": 104.9,
+      "fill": "#f3eee2",
+      "border": 0
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 224.67,
+      "y": 96,
+      "w": 93.33,
+      "h": 7,
+      "text": "IN HER OWN WORDS · DECEMBER 1841",
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 224.67,
+      "y": 104,
+      "w": 93.33,
+      "h": 78,
+      "columns": 1,
+      "size": 10.6,
+      "italic": true,
+      "dropcap": false,
+      "indent": false,
+      "text": "We staid some hours on the island, and went into some of the huts, where the women were baking tortillas, one Indian custom, at least, which has descended to these days without variation. They first cook the grain in water with a little lime, and when it is soft peel off the skin; then grind it on a large block of stone, the metate, or, as the Indians (who know best) call it, the metatl. For the purpose of grinding it, they use a sort of stone roller, with which it is crushed, and rolled into a bowl placed below the stone. They then take some of this paste, and clap it between their hands till they form it into light round cakes, which are afterwards toasted on a smooth plate, called the comalli (comal they call it in Mexico), and which ought to be eaten as hot as possible."
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 224.67,
+      "y": 179,
+      "w": 93.33,
+      "h": 11,
+      "columns": 1,
+      "size": 8,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "Fanny Calderón de la Barca, Life in Mexico (1843), on an island in Lake Pátzcuaro, Michoacán."
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 201,
+      "w": 312,
+      "h": 106,
+      "columns": 6,
+      "size": 9.5,
+      "dropcap": true,
+      "text": "Every tortilla begins the night before. The dried maize goes into a pot of water with cal, slaked lime, the white powder builders mix into mortar, not the green fruit. It is heated, then left to stand overnight. In the morning the water is poured off and the grain, swollen and pale, is rinsed two or three times to wash away its tough skins and the last of the lime. It is now called nixtamal, and once ground it becomes masa, the dough of tortillas and tamales. For most of history the grinding was done by hand, on a sloping stone called a metate, like the one in the photograph.\nMaize itself was made in Mexico. Its wild ancestor is a grass called teosinte, which still grows in the valley of the Balsas river in the south, and it was there, about nine thousand years ago, that people began turning it into a crop. A teosinte ear is a thin spike of a few hard seeds, each sealed in a stony case. By choosing and sowing, generation after generation, farmers made it into the fat cob that now feeds much of the world.\nIn December 1841 Fanny Calderón de la Barca, the wife of the first Spanish envoy to the young republic, watched it done on an island in Lake Pátzcuaro and wrote down every step, in the box on the right. She was less sure about the result. In Mexico City she had found tortillas “rather good when very hot and fresh-baked, but insipid by themselves”, and the chile that went with them so fierce that to eat it in Mexican quantities “it seems to me necessary to have a throat lined with tin”.\nWhat she could not have known was what the lime was doing. Maize contains niacin, one of the B vitamins, which the body needs to turn food into energy, but in the raw grain it is bound up in a form the body cannot use. Cooking with lime sets it free. The lime also loosens the skins, and the grain soaks up so much of it that the dough is far richer in calcium than the maize was. Scientists have argued over how much of the good comes from the freed niacin and how much from changes in the grain’s proteins, but both point the same way: cooked with lime, maize loses its power to cause a dreadful illness.\nMaize crossed the Atlantic soon after Columbus, entering Europe through Spain and spreading round the warm lands of the Mediterranean. The lime stayed behind. In 1735 Gaspar Casal, a doctor in Oviedo, described a sickness he found among the peasants of Asturias, where maize had become the food of the poor. The skin on the backs of their hands and feet turned red and rough, and he called it the mal de la rosa, the rose sickness. The Italians, who knew it too, called it pellagra, rough skin, and that is the name it kept. It began with the skin and went on to the stomach and the mind, and it could kill.\nFor almost two centuries, doctors blamed the maize itself: a poison in it, or something carried by spoiled grain. It reached the United States too: in the South, where poor families lived on cornmeal, it killed several thousand people a year at its worst. Not until the twentieth century was pellagra shown to be a disease of something missing from the diet, and the missing thing was niacin. As late as 1992, a United Nations report still described pellagra as common wherever people ate a great deal of maize.\nToday most tortillas are made by machine and sold by the kilo, wrapped hot in paper, from the tortillería on the corner. Much of the dough now starts as masa harina, maize cooked with lime and then dried and ground into flour. The lime is in that too, which is why the recipe at the foot of this page works anywhere in the world.\nWhen the women of ancient Mexico first steeped their maize in lime, or why, nobody knows exactly. They had found a way of cooking that made the grain easier to grind and the tortilla better to eat. It took the chemists until the twentieth century to find out what else it did."
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 10,
+      "y": 312,
+      "w": 101.33,
+      "h": 153,
+      "fill": "#ffffff",
+      "border": 0.3,
+      "borderColor": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 14,
+      "y": 316,
+      "w": 93.33,
+      "h": 7,
+      "text": "MONEY THAT GREW ON TREES",
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 14,
+      "y": 323,
+      "w": 93.33,
+      "h": 9,
+      "size": 17,
+      "leading": 1,
+      "text": "A turkey for a hundred beans"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 14,
+      "y": 332,
+      "w": 93.33,
+      "h": 91,
+      "columns": 2,
+      "size": 8.6,
+      "leading": 1.38,
+      "gap": 0.2,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "In the markets of Aztec Mexico, small things were bought with cacao beans, the seeds that chocolate is made from. Bernal Díaz del Castillo, who came with Cortés, saw the cacao dealers in the great market, and gold dust, sold in tubes of goose bone so thin that the gold shone through, traded for so many cloaks, or so many xiquipiles of cacao. A xiquipil, his translator noted, was 8,000.\nA list of prices from Tlaxcala in 1545 shows what they would buy, as drawn below.\nMoney that grows on trees invites forgery, and Bernardino de Sahagún, the friar who recorded Aztec life in the 1500s, set down how it was done. The bad dealer, he wrote, “roasts them in hot ashes and then coats them with clay or wet earth, so that the small ones look plump and new. Another way they cheat: into the empty shells of the beans he puts a black dough, or black wax, that looks like the kernel; and sometimes they break avocado stones into pieces, round them off, and put them inside the empty shells.” (Our translation.)\nThe beans outlived the Aztecs. A note to the 1844 English translation of Bernal Díaz says that, according to Humboldt, they were still the smallest coin in New Spain."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 14,
+      "y": 424,
+      "w": 93.33,
+      "h": 37,
+      "fit": "contain",
+      "caption": "One red bean for every cacao bean in the list.",
+      "credit": "DRAWING: THE WORLD POST",
+      "src": "issues/004-mexico/images/p14-beans.jpg",
+      "naturalW": 1102,
+      "naturalH": 366
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 115.33,
+      "y": 312,
+      "w": 101.33,
+      "h": 103,
+      "fill": "#efe8d8",
+      "border": 0
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 119.33,
+      "y": 316,
+      "w": 93.33,
+      "h": 7,
+      "text": "THE MONTH AHEAD · MEXICO IN APRIL 2027",
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 119.33,
+      "y": 324.5,
+      "w": 93.33,
+      "h": 87.5,
+      "columns": 2,
+      "size": 8.6,
+      "leading": 1.38,
+      "gap": 0.2,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "Easter Sunday falls on 28 March, so April begins in Easter week.\nThe moon is new on 6 April and full on 20 April. In Mexico City the sun rises at 6.30 on 1 April and sets at 6.51 in the evening; on 30 April it rises at 6.09 and sets at 6.59.\nOn 10 April 1919 Emiliano Zapata was shot dead at the hacienda of Chinameca, in Morelos.\nThe monarchs have gone. By April the fir forests of Michoacán where they spent the winter are empty, and the butterflies that left are laying their eggs in the southern United States (page 10).\nIn Mexico City the jacaranda trees flower from late winter, and in early April many streets are still purple.\nThe noon sun passes straight overhead at Tapachula, near the border with Guatemala, around 30 April, and reaches Mexico City around 17 May. On those days, at midday, a person standing upright casts no shadow.\nFriday 30 April is the Día del Niño, Children’s Day, made official in 1924 and kept in schools all over the country."
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 220.67,
+      "y": 312,
+      "w": 101.33,
+      "h": 103,
+      "fill": "#ffffff",
+      "border": 0.3,
+      "borderColor": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 224.67,
+      "y": 316,
+      "w": 93.33,
+      "h": 7,
+      "text": "WHAT THINGS COST",
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 224.67,
+      "y": 324.5,
+      "w": 93.33,
+      "h": 87.5,
+      "columns": 2,
+      "size": 8.6,
+      "leading": 1.38,
+      "gap": 0.2,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "These were the prices in December 2026. They will have moved by the time you read this, which is why they are dated.\nThe minimum wage from 1 January 2027: 348.12 pesos a day, 10.5 per cent more than in 2026, and 462.91 pesos a day in the free zone along the northern border, as agreed by the National Minimum Wages Commission in December 2026.\nA ride on the Mexico City Metro, 5 pesos; on the Metrobús, 6 pesos. The city’s budget for 2027 proposed keeping both.\nA kilo of tortillas from a tortillería, 24.27 pesos on average across the country in April 2026, by the consumer agency Profeco’s count; about 14 pesos in a supermarket.\nOne US dollar, 20.09 pesos: the Bank of Mexico’s FIX rate for 18 December 2026. A day’s minimum wage is about 17 dollars.\nMeasured in work at the minimum wage, 43.52 pesos an hour for an eight-hour day: a Metro ride is 7 minutes, a kilo of tortillas 33 minutes, and a dollar 28 minutes.\nAnd in Tlaxcala in 1545: a good turkey hen, 100 cacao beans; a tomato, one."
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 115.33,
+      "y": 419,
+      "w": 206.67,
+      "h": 46,
+      "fill": "#ffffff",
+      "border": 0.3,
+      "borderColor": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 119.33,
+      "y": 423,
+      "w": 198.67,
+      "h": 7,
+      "text": "AT HOME · TORTILLAS FROM MASA HARINA",
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 119.33,
+      "y": 431.5,
+      "w": 198.67,
+      "h": 30.5,
+      "columns": 4,
+      "size": 8.6,
+      "leading": 1.38,
+      "gap": 0.2,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "Masa harina is maize already cooked with lime, then dried and ground. It is sold in Latin American shops; cornmeal and polenta will not do. This makes about 15 tortillas.\nMix 250 g of masa harina, a pinch of salt and about 300 ml of warm water. Knead to a soft dough like modelling clay, adding water if it cracks and flour if it sticks. Cover and leave for half an hour.\nRoll it into balls the size of a walnut. Press each flat between two sheets of plastic, with a tortilla press or a heavy pan, to about 2 mm.\nCook on a hot, dry, heavy pan. After about half a minute, when it lifts away easily, turn it; give it a minute, then turn it back for a few seconds. A good one puffs up. Keep them in a cloth, and eat them as hot as possible."
+     }
+    }
+   ]
   }
  ]
 }
