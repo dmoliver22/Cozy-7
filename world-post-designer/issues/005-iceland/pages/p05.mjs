@@ -38,7 +38,7 @@ export default {
   _layout: [
     { add: { type: 'sectionhead', x: 10, y: 19, w: 312, h: 15, text: 'NEW GROUND', sub: 'Surtsey, 1963: the island that rose from the sea and was left alone' } },
     { add: { type: 'headline', x: 10, y: 38, w: 312, h: 30, size: 42, text: 'The new island: born in fire, then left for life to find' } },
-    { add: { type: 'deck', x: 10, y: 70, w: 300, h: 15, text: 'One November morning in 1963 a fishing crew saw smoke rising from the sea. By the next morning there was an island. Iceland decided to keep people off it, and so for more than sixty years scientists have watched life arrive on bare rock, and the sea take the rock back.' } },
+    { add: { type: 'deck', x: 10, y: 70, w: 300, h: 15, text: 'One November morning in 1963 a fishing crew saw smoke rising from the sea. By the next morning there was an island. Iceland kept people off it, and for more than sixty years scientists have watched life arrive on bare rock, and the sea take the rock back.' } },
     { add: { type: 'image', x: 10, y: 90, w: 101.33, h: 150, img: 'p05-surtsey-map', fit: 'contain',
       caption: 'Surtsey’s coast in 1967, when the eruption ended, and in 2019, measured from the air. Red circles mark where its two sisters stood.',
       credit: 'DRAWING: THE WORLD POST, AFTER ÓSKARSSON ET AL. (2020) · LOCATOR COAST © OPENSTREETMAP CONTRIBUTORS (ODBL)' } },
