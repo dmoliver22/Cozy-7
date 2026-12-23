@@ -1460,6 +1460,146 @@
      }
     }
    ]
+  },
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "THE MAP",
+      "sub": "Every place in this issue, numbered in the order of the pages"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 38,
+      "w": 312,
+      "h": 426,
+      "fit": "contain",
+      "caption": "Iceland at one millimetre to the kilometre, with every place in this issue. The map runs on across the fold.",
+      "credit": "MAP: THE WORLD POST · COAST © OPENSTREETMAP CONTRIBUTORS (ODBL) · ICE TRACED FROM NASA MODIS · LOCATOR: NATURAL EARTH",
+      "src": "issues/005-iceland/images/p08-map.jpg",
+      "naturalW": 3685,
+      "naturalH": 4961
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 12,
+      "y": 270,
+      "w": 98,
+      "h": 186,
+      "fill": "#ffffff",
+      "border": 0.3
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 16,
+      "y": 274,
+      "w": 90,
+      "h": 7,
+      "text": "PLACES IN THIS ISSUE",
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 16,
+      "y": 283,
+      "w": 90,
+      "h": 170,
+      "columns": 1,
+      "size": 8.5,
+      "leading": 1.3,
+      "gap": 0.3,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "The red numbers follow the pages. The figures at the end of each line are the pages to turn to.\n1 · Heimaey: the eruption of 1973 and the raid of 1627 · 1, 2, 10, 13\n2 · Þorlákshöfn: where the boats landed the islanders in 1973 · 1\n3 · Grindavík: the first place the corsairs raided in 1627 · 2\n4 · Keflavík: where the American pumps were flown in · 2, 16\n5 · Geysir: the spring that gave every geyser its name · 3\n6 · Askja: where astronauts came to learn about lava · 3\n7 · Reyðarfjörður: the fjord of the crystal that sees double · 3\n8 · Reykjavík: the dog ban, the Althing of 1845, the books’ return, the summit, the day off, 1940 · 3, 6, 7, 10–12, 16\n9 · Hekla: climbed by two young men in 1750 · 3, 4\n10 · Laki’s craters: the eruption of 1783 · 4\n11 · Kirkjubæjarklaustur: the fire mass of 20 July 1783 · 4\n12 · Reykjanes: the new island of 1783, gone within a year · 4, 5\n13 · Surtsey: the island born in 1963 and left to nature · 5\n14 · Þingvellir: the assembly in the open air, and 17 June 1944 · 6\n15 · Flatey: where a farmer kept the Flatey Book · 7\n16 · Skálholt: the bishop who collected old books · 7\n17 · Reykholt: Snorri Sturluson’s pool, and his death in 1241 · 7\n18 · Papey: the island of the Irish hermits · 10\n19 · Brjánslækur: Raven-Flóki and the fjord full of ice · 10\n20 · Ingólfshöfði: Ingólfur’s first winter · 10\n21 · Hjörleifshöfði: where Hjörleifur was killed · 10\n22 · Hellnar: near Guðríður’s birthplace · 10\n23 · Glaumbær: Guðríður’s last home · 10\n24 · Bessastaðir: the president’s house · 11\n25 · Eldey: the last great auks, 1844 · 13\n26 · Grímsey: where the Arctic Circle crosses Iceland · 14"
+     }
+    }
+   ]
+  },
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "THE MAP",
+      "sub": "Iceland sits on the ridge where two of the earth’s plates pull apart"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 38,
+      "w": 312,
+      "h": 426,
+      "fit": "contain",
+      "caption": "The red band marks where the plates pull apart, drawn roughly through the volcanic zones the Met Office describes.",
+      "credit": "MAP: THE WORLD POST · VOLCANOES: ICELANDIC MET OFFICE · RIVER: NATURAL EARTH",
+      "src": "issues/005-iceland/images/p09-map.jpg",
+      "naturalW": 3685,
+      "naturalH": 4961
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 220,
+      "y": 40,
+      "w": 98,
+      "h": 71,
+      "fill": "#ffffff",
+      "border": 0.3
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 224,
+      "y": 44,
+      "w": 90,
+      "h": 7,
+      "text": "ICELAND IN NUMBERS",
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 224,
+      "y": 53,
+      "w": 90,
+      "h": 55,
+      "columns": 1,
+      "size": 9.5,
+      "leading": 1.3,
+      "gap": 0.6,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "103,000 square kilometres, about a tenth of it under ice.\n394,324 people on 1 January 2026, 139,804 of them in Reykjavík. Nearly two in three live in and around the capital.\n2,110 metres: Hvannadalshnúkur, the highest point.\n230 kilometres: the Þjórsá, the longest river.\n6,087 kilometres of coast, by the National Land Survey’s measure.\n33 volcanic systems on the Icelandic Met Office’s list."
+     }
+    }
+   ]
   }
  ]
 }
