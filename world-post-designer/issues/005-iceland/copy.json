@@ -306,7 +306,427 @@
     }
    ]
   },
-  null,
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "STRANGE BUT TRUE",
+      "sub": "Seven true things about Iceland that sound made up, and four that are not quite true"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 38,
+      "w": 206.67,
+      "h": 127,
+      "caption": "Astronauts at geology training in Iceland in 1967, below a cliff of basalt columns. NASA did not record who is in the picture or exactly where it was taken.",
+      "credit": "NASA",
+      "src": "issues/005-iceland/images/p03-apollo.jpg",
+      "naturalW": 2514,
+      "naturalH": 1670
+     }
+    },
+    {
+     "add": {
+      "type": "dateline",
+      "x": 220.67,
+      "y": 38,
+      "w": 101.33,
+      "h": 7,
+      "place": "ASKJA, NORTH-EAST ICELAND",
+      "date": "1965 AND 1967"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 220.67,
+      "y": 46,
+      "w": 101.33,
+      "h": 20,
+      "size": 26,
+      "leading": 0.98,
+      "text": "Before the Moon, they came to Iceland"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 220.67,
+      "y": 68,
+      "w": 101.33,
+      "h": 99,
+      "columns": 2,
+      "size": 9.5,
+      "dropcap": true,
+      "text": "Before men walked on the Moon, NASA sent them to Iceland to learn about lava. Ten astronauts came in July 1965 and more than twenty in July 1967, Neil Armstrong among them. They walked the rim of Askja, a great volcanic crater in the empty highlands of the north-east, with two Icelandic geologists, Sigurður Þórar­ins­son and Guðmundur Sig­val­da­son, as their teachers. In 1965 they spent one night in pup tents at Drekagil, the gorge of the dragons. Bert King, a NASA geologist, spent most of that trip on the rim with Dave Scott and Gene Cernan, who both later walked on the Moon.\n“Iceland was probably the most Moon-like of all the field areas that were visited,” wrote William Phinney, a NASA geologist, in his history of the training. There was “practically no vegetation cover”.\nThe astronauts gave something back. NASA says that what they noticed around the edge of Askja led Icelandic geologists to rethink how some of its rocks had formed.\nOf the twelve men who walked on the Moon, eight had trained in Iceland. NASA still comes: in 2024 the crew of Artemis II trained here for their own flight around the Moon."
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 10,
+      "y": 169,
+      "w": 312,
+      "h": 1,
+      "thickness": 0.6
+     }
+    },
+    {
+     "add": {
+      "type": "dateline",
+      "x": 10,
+      "y": 173,
+      "w": 101.33,
+      "h": 7,
+      "place": "HAUKADALUR, SOUTH ICELAND",
+      "date": "1772 AND 1856"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 181,
+      "w": 101.33,
+      "h": 8,
+      "size": 19,
+      "leading": 1.02,
+      "text": "The spring that named them all"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 191,
+      "w": 101.33,
+      "h": 68,
+      "caption": "“Geiser” (circled) on the map in Uno von Troil’s Letters on Iceland, 1780, between Thingvalla and Hekla.",
+      "credit": "WELLCOME COLLECTION · PUBLIC DOMAIN",
+      "src": "issues/005-iceland/images/p03-geiser.jpg",
+      "naturalW": 1046,
+      "naturalH": 647
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 262,
+      "w": 101.33,
+      "h": 92,
+      "columns": 1,
+      "size": 9.5,
+      "dropcap": false,
+      "text": "Every geyser in the world is named after one hot spring in a valley in south Iceland: Geysir, ‘the gusher’, from the Icelandic verb geysa, to gush.\nOn 21 September 1772 a Swedish visitor, Uno von Troil, watched it all day. Before it spouted came a noise “like the discharge of a cannon”. He measured the column with a quadrant at 92 feet. Stones his party threw into the pipe were thrown back out.\nIn 1856 the British traveller Lord Dufferin waited beside it for four days. On the first night, over chess and “coffee brewed in Geysir water”, the ground rumbled. His Icelandic companion, Sigurdr, leapt up and upset the board (“I was just beginning to get the best of the game”), but it was a false alarm. In revenge they fed turf to a smaller spring called Strokkur, ‘the churn’, until it threw up “a column of water forty feet high, which carries with it all the sods”. On the fourth day, just at lunchtime, Geysir finally went off: “a sheaf of columns wreathed in robes of vapour”.\nIt has been a protected monument since 17 June 2020."
+     }
+    },
+    {
+     "add": {
+      "type": "dateline",
+      "x": 10,
+      "y": 357,
+      "w": 101.33,
+      "h": 7,
+      "place": "ALL OF ICELAND",
+      "date": "SINCE 1991"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 365,
+      "w": 101.33,
+      "h": 8,
+      "size": 19,
+      "leading": 1.02,
+      "text": "A committee for babies’ names"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 374,
+      "w": 101.33,
+      "h": 51,
+      "columns": 1,
+      "size": 9.5,
+      "dropcap": false,
+      "text": "Most Icelanders have no family name. If Jón and Guðrún have a daughter called Anna, she is Anna Jónsdóttir, Jón’s daughter, and her brother Ólafur is Ólafur Jónsson. Some take their mother’s name instead. No one may take up a new family name.\nFirst names have rules too. A child must be named before it is six months old, and the name must not be one that could embarrass whoever bears it. Since 1991 a names committee has kept a register of approved first names. Parents who want one that is not on it must apply, pay a fee and wait up to four weeks for a ruling. If the committee says no, the name cannot be registered, and the child needs another."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 427,
+      "w": 101.33,
+      "h": 38,
+      "fit": "contain",
+      "caption": "How an Icelandic surname is made.",
+      "credit": "DRAWING: THE WORLD POST",
+      "src": "issues/005-iceland/images/p03-names.jpg",
+      "naturalW": 1197,
+      "naturalH": 402
+     }
+    },
+    {
+     "add": {
+      "type": "dateline",
+      "x": 115.33,
+      "y": 173,
+      "w": 101.33,
+      "h": 7,
+      "place": "ALL OF ICELAND",
+      "date": "1915–1989"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 115.33,
+      "y": 181,
+      "w": 101.33,
+      "h": 8,
+      "size": 19,
+      "leading": 1.02,
+      "text": "Seventy-four years without beer"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 115.33,
+      "y": 190,
+      "w": 101.33,
+      "h": 56,
+      "columns": 1,
+      "size": 9.5,
+      "dropcap": false,
+      "text": "In 1908 Icelanders voted to ban imports of alcohol, and from 1915 the country was dry. It did not stay that way. Spain refused to buy Iceland’s main export, fish, unless Iceland bought Spanish wine, so wine came back in 1922. A second vote, in 1933, ended prohibition, and spirits were on sale again from 1935. But parliament kept strong beer banned. Bartenders invented bjórlíki, ‘beer-substitute’: alcohol-free beer with a shot of Brennivín, the local schnapps. Beer was finally allowed on 1 March 1989, after seventy-four years. Icelanders call the anniversary Beer Day."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 115.33,
+      "y": 247,
+      "w": 101.33,
+      "h": 60,
+      "fit": "contain",
+      "caption": "Sources: Statistics Iceland; Associated Press; Drug and Alcohol Review (2026).",
+      "credit": "DRAWING: THE WORLD POST",
+      "src": "issues/005-iceland/images/p03-bans.jpg",
+      "naturalW": 1197,
+      "naturalH": 591
+     }
+    },
+    {
+     "add": {
+      "type": "dateline",
+      "x": 115.33,
+      "y": 313,
+      "w": 101.33,
+      "h": 7,
+      "place": "ALL OF ICELAND",
+      "date": "1966–1987"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 115.33,
+      "y": 321,
+      "w": 101.33,
+      "h": 8,
+      "size": 19,
+      "leading": 1.02,
+      "text": "No television on Thursdays"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 115.33,
+      "y": 330,
+      "w": 101.33,
+      "h": 34,
+      "columns": 1,
+      "size": 9.5,
+      "dropcap": false,
+      "text": "Icelandic state television began in 1966, and for most of its first twenty years it went dark every Thursday. It took the whole of July off, too. The usual explanation is that Thursday evenings were left free so that people would go out and see each other, and that July was the holiday month. The first July with television came in 1983. Thursday programmes followed in 1987."
+     }
+    },
+    {
+     "add": {
+      "type": "dateline",
+      "x": 115.33,
+      "y": 367,
+      "w": 101.33,
+      "h": 7,
+      "place": "REYKJAVÍK",
+      "date": "FROM 1924"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 115.33,
+      "y": 375,
+      "w": 101.33,
+      "h": 8,
+      "size": 19,
+      "leading": 1.02,
+      "text": "The city that banned dogs"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 115.33,
+      "y": 384,
+      "w": 101.33,
+      "h": 52,
+      "columns": 1,
+      "size": 9.5,
+      "dropcap": false,
+      "text": "In 1924 Reykjavík banned dogs as pets. The reason was a tapeworm that passes from dogs to people and causes hydatid disease, which grows cysts inside the body. In the 19th century Iceland had the highest rate of the disease ever recorded anywhere, and in 1863 more than a quarter of its dogs carried the worm. A campaign against it, begun in the 1860s, kept dogs away from raw offal and dosed them against worms, and by 1979 the disease was gone. The last person known to have died of it was a woman of 23, in 1960. The ban went too, in time: dogs in Reykjavík now simply have to be registered."
+     }
+    },
+    {
+     "add": {
+      "type": "stat",
+      "x": 115.33,
+      "y": 438,
+      "w": 101.33,
+      "h": 27,
+      "number": "1 in 5",
+      "unit": "",
+      "label": "Icelanders infected with hydatid disease before the campaign against it began in the 1860s"
+     }
+    },
+    {
+     "add": {
+      "type": "dateline",
+      "x": 220.67,
+      "y": 173,
+      "w": 101.33,
+      "h": 7,
+      "place": "REYÐARFJÖRÐUR, EAST ICELAND",
+      "date": "1669"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 220.67,
+      "y": 181,
+      "w": 101.33,
+      "h": 8,
+      "size": 19,
+      "leading": 1.02,
+      "text": "The stone that sees double"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 220.67,
+      "y": 191,
+      "w": 101.33,
+      "h": 46,
+      "fit": "contain",
+      "caption": "What Bartholin saw: one word, seen twice through the crystal.",
+      "credit": "DRAWING: THE WORLD POST",
+      "src": "issues/005-iceland/images/p03-spar.jpg",
+      "naturalW": 1197,
+      "naturalH": 472
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 220.67,
+      "y": 240,
+      "w": 101.33,
+      "h": 58,
+      "columns": 1,
+      "size": 9.5,
+      "dropcap": false,
+      "text": "Some time before 1669 a sailor brought clear crystals from Reyðarfjörður, a fjord in east Iceland, to Copenhagen. The mathematician Erasmus Bartholin noticed something odd: anything seen through one appeared twice. In 1669 he published a book on this ‘Icelandic crystal’ and its “wonderful and unusual refraction”. The stone, a clear form of calcite, became known as Iceland spar.\nAn old theory says Vikings used such crystals as ‘sunstones’ to find the sun on cloudy days. It is still unproven. But in 2013 researchers described a crystal of Iceland spar found close to a pair of navigation dividers in the wreck of the Alderney, an English warship that sank near the Channel Islands in 1592."
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 220.67,
+      "y": 302,
+      "w": 101.33,
+      "h": 163,
+      "border": 0.4,
+      "borderColor": "ink",
+      "fill": "#f3eee2"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 223.67,
+      "y": 305,
+      "w": 95.33,
+      "h": 7,
+      "color": "red",
+      "text": "FOUR THINGS THAT ARE NOT QUITE TRUE"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 223.67,
+      "y": 313,
+      "w": 95.33,
+      "h": 150,
+      "columns": 1,
+      "size": 9.5,
+      "dropcap": false,
+      "text": "“Iceland got a cold name to keep people away.” Not according to the Book of Settlements. An earlier visitor had called it Snowland. Then Flóki sailed from Norway with three ravens to find it. The first flew back, the second flew up and came back to the ship, “but the third flew forth straightway over the stem in the direction in which they found the land.” Flóki spent his first winter there fishing and forgot to make hay, and all his animals died. In spring he climbed a mountain, saw a fjord “full of drift ice”, and named the land for it. One of his men went home saying that “butter dropped from every blade of grass”, and was called Thorolf Butter ever after. It was Greenland that got a nice name on purpose: Eirik the Red said “many men would desire to visit it if he gave the land a good name.”\n“Most Icelanders believe in elves.” In a 2007 University of Iceland survey, 8 per cent said elves certainly exist and 17 per cent probably; 37 per cent more thought it possible. Elves still made the news in 2013, when a group called Friends of Lava fought a new road across a lava field near Álftanes. Some of them said elves lived among its rocks, and that it held an elf church. Work stopped while the case went to Iceland’s Supreme Court.\n“Vikings wore horned helmets.” There is no sign they did. The idea seems to come from Scandinavian artists of the 1800s. The famous horned helmets found at Viksø in Denmark date from about 900 BC, some 1,700 years before the first Vikings.\n“Iceland has no mosquitoes.” True until October 2025, when a man spotted “a strange fly on a red wine ribbon” at his home and caught three. An entomologist from the Natural Science Institute of Iceland identified them as Culiseta annulata, the first found in the wild in Iceland."
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 112.83,
+      "y": 173,
+      "w": 1,
+      "h": 292,
+      "orientation": "v",
+      "thickness": 0.3
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 218.17,
+      "y": 173,
+      "w": 1,
+      "h": 292,
+      "orientation": "v",
+      "thickness": 0.3
+     }
+    }
+   ]
+  },
   {
    "template": "blank",
    "_layout": [
