@@ -23,14 +23,16 @@
 //     UNESCO nomination, CSM); the women's day off, 24 October 1975, about 90 per cent, a crowd put at 25,000, the equal-rights law
 //     the next year; the Althing from about 930 at Þingvellir until 1798, abolished 1800, meeting again in Reykjavík in 1845;
 //     Laki, June 1783 to February 1784, followed by the loss of about a fifth of the population.
+// Corrected Dec 2026, from Issue 005 as written (pp. 1, 12), and noted in Issue 005's Corrections: the evacuation ("by
+// morning all but two or three hundred", not "within six hours"), the organisers' own estimate, and the act of 1976.
 const X = [10, 62.67, 115.33, 168, 220.67, 273.33];
 const W2 = 101.33, W4 = 206.67;
 const small = { size: 9.5, leading: 1.4, gap: 0.3, dropcap: false, indent: false, justify: false };
 
 const items = [
-  ['The town that fought a volcano', `In the early hours of 23 January 1973 the ground split open on Heimaey, an island off Iceland’s south coast, at the edge of its only town. Within six hours nearly all of its 5,300 people had been taken to the mainland, helped by the fishing fleet, which was in port. Then the island fought back. For five months men sprayed seawater onto the advancing lava, and the tongue of it that had nearly closed the harbour mouth ended up, the US Geological Survey reported, as a breakwater sheltering the harbour from storms.`],
+  ['The town that fought a volcano', `In the early hours of 23 January 1973 the ground split open on Heimaey, an island off Iceland’s south coast, at the edge of its only town. By morning all but two or three hundred of its 5,300 people had left for the mainland, most of them in the fishing fleet, which was in port. Then the island fought back. For five months men sprayed seawater onto the advancing lava, and the tongue of it that had nearly closed the harbour mouth ended up, the US Geological Survey reported, as a breakwater sheltering the harbour from storms.`],
   ['An island born from the sea', `On 14 November 1963 the sea off the south coast began to smoke, and by the next day there was a new island. Surtsey went on erupting until June 1967. It was made a nature reserve while it was still growing, and no one but a few scientists may land on it, to watch how plants, insects and birds arrive on new ground.`],
-  ['The day the women stopped', `On 24 October 1975 the women of Iceland took the day off: from their jobs, and from the cooking, the cleaning and the children. By the usual count nine in ten of them joined in, and a crowd put at 25,000 filled the centre of Reykjavík. Within a year the Althing had passed a law guaranteeing women equal rights.`],
+  ['The day the women stopped', `On 24 October 1975 the women of Iceland took the day off: from their jobs, and from the cooking, the cleaning and the children. The organisers reckoned that nine in ten joined in, and a crowd put at 25,000 filled the centre of Reykjavík. The next year the Althing passed an act on the equality of women and men.`],
   ['The parliament in the open air', `From about 930 the chieftains of Iceland travelled each summer to Þingvellir, a plain of lava and cliffs north-east of where Reykjavík now stands, to make the laws and settle the feuds. The Althing met there until 1798. Abolished two years later, it met again, in Reykjavík, in 1845.`]
 ];
 const also = `Also in Issue 005: the summer of 1783, when the Laki fissure poisoned the grass and a famine followed in which about one Icelander in five died; what things cost in krónur; and the map.`;
