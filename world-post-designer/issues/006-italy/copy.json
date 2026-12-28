@@ -917,6 +917,88 @@
      }
     }
    ]
+  },
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "THE RIVER OF FIRE",
+      "sub": "Etna, 1669, from three accounts written at the time"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 38,
+      "w": 312,
+      "h": 14,
+      "size": 38,
+      "leading": 1,
+      "text": "It came so slowly that they took the roofs off their houses"
+     }
+    },
+    {
+     "add": {
+      "type": "deck",
+      "x": 10,
+      "y": 52.5,
+      "w": 312,
+      "h": 13.5,
+      "text": "In 1669 a river of lava crept down Etna for four months, burying towns on its way to Catania. “’Twas somewhat a strange sight,” an English merchant wrote, “to see so great a River come so tamely forward.”"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 67,
+      "w": 312,
+      "h": 196.94,
+      "fit": "contain",
+      "treatment": "none",
+      "caption": "Etna in 1669, in a Dutch print. Lava pours from new mouths on the mountain’s flank, past burning villages, towards Catania on the shore; on the hill west of the city a procession climbs to a church. The lettering dates the fire from 2 March, perhaps by the old calendar, then ten days behind; the witnesses all say 11 March.",
+      "credit": "ETCHING WITH DUTCH LETTERING, MAKER UNKNOWN · WELLCOME COLLECTION · PUBLIC DOMAIN",
+      "src": "issues/006-italy/images/p04-etching.jpg",
+      "naturalW": 3416,
+      "naturalH": 2061
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 268,
+      "w": 206.67,
+      "h": 197,
+      "columns": 4,
+      "text": "For three days in March 1669 the ground on the southern slopes of Etna would not keep still. On 11 March the earthquakes threw the village of Nicolosi flat. Its people spent a night or two in the fields, watching the ruins of their homes, then fled down to Catania, on the coast.\nThe same day, half a mile above the village and twenty miles below the summit, the mountain split open. It threw out fire, and stones as heavy as 300 pounds, and over the new mouth grew two hills, the Monti Rossi, which still stand above Nicolosi. Then the lava began to run.\nAt first, an English merchant living at Messina heard, it moved three miles a day. On 12 March it reached the town of Malpasso. Within twenty hours, wrote Gio­vanni Al­fonso Borelli, professor of mathematics at Messina, the whole town was filled and buried. By the merchant’s count it overwhelmed fourteen towns and villages, some of three or four thousand people, and “now there is not so much as any sign, where such Towns have stood”.\nIt was not a river like water. Its front was a heap of crust and boulders, glowing in the cracks, which the people called sciarri. To the merchant it looked like the Thames in a great frost, the ice piled up in flakes, except that it was “a dark dusky blew”. By day the fire could hardly be seen. On 4 April it ran round a chalk hill planted with the Jesuits’ vines, rammed it, and carried it off, vineyard and all. The vines rode away on the lava, Borelli wrote, as if they were swimming.\nNear the city it slowed. When the merchant came within a short mile of Catania on 5 April, it “scarce mov’d after the rate of a furlong a day”, an eighth of a mile. As it reached each house, the owners carried out their goods at leisure, and then “the very tiles, and beams, and what else was moveable”.\nSome tried to fight it. Borelli names three men who thought that machines and barriers might turn it from the city, among them a painter, Giacinto Platania, and Diego Pappalardo, a priest of the knightly Order of St John. Pappalardo went first. Near Malpasso he set men to break into the hard western side of the flow with great hammers and iron hooks. Covered in hides against the heat, they took turns, because no one could stand it for long. When they broke through, the liquid lava inside poured out sideways and ran off a good distance, and could have been led further, Borelli wrote, had the workmen not been stopped.\nLater accounts say who stopped them. The stream they had let out was heading for the town of Pa­ter­nò, and its people took up arms and put an end to the work. It was the first recorded attempt to steer a lava flow; the first real one, Italy’s civil protection department says, came in 1983.\nThe Earl of Winchilsea, Charles II’s ambassador to the Ottoman sultan, spent one night in Catania on his way home. He saw the country “covered with Fire, ascending with great Flames, in many places, smoaking like to a violent furnace of Iron melted”. Of the city’s 20,000 people, he told the King, only 3,000 remained; the brass cannon had been taken out of the castle, and the gates on the side of the fire walled up. “I assure Your Majesty, no Pen can express how terrible it is, nor can all the Art and Industry of the world quench, or divert that which is burning in the Country.”\nAn account printed with his letter says that while the people carried the relics of St Agatha in procession, some whipping themselves, thieves preyed on the refugees and murdered several for their goods. Three pairs of gallows went up, for robbers caught in the act, to be hanged without trial.\nAt the end of April the lava rose level with the walls and came over. “Its chief fury fell upon a very stately Convent”, the Benedictines’, filled its gardens, and piled up against it “almost as high as the higher Shops in the Old London Exchange”. It pushed part of the wall in, whole, almost a foot, as the merchant could tell by “the rising of the tyles in the midst of the floor”. There, on 4 May, it stopped.\nIn mid-May he found three quarters of the city ringed with lava as high as the walls. One night a stream of “meer Fire” three feet wide poured over into the town, and people pulled down old houses to pile the stones across the ends of streets. In the end, Borelli says, banks of rubble turned the flow into the sea. It closed round the castle, which had stood on the shore, and filled its moats. On 11 July the eruption stopped.\nThe witnesses of 1669 record no one killed by the lava. Winchilsea reckoned it had destroyed the homes of 27,000 people. In 1830 the geologist Charles Lyell wrote that part of the wall had been dug out, so that a visitor could see “the solid lava curling over the top of the rampart as if still in the very act of falling.”"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 220.67,
+      "y": 268,
+      "w": 101.33,
+      "h": 197,
+      "fit": "contain",
+      "showCaption": false,
+      "treatment": "none",
+      "caption": "The road of the lava, 11 March to 11 July 1669.",
+      "credit": "DRAWING: THE WORLD POST",
+      "src": "issues/006-italy/images/p04-flow.jpg",
+      "naturalW": 1197,
+      "naturalH": 2327
+     }
+    }
+   ]
   }
  ]
 }
