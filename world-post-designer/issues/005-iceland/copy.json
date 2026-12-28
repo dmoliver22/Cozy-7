@@ -3001,6 +3001,470 @@
      }
     }
    ]
+  },
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "THE TABLE",
+      "sub": "A shark older than the Laki fires, skyr in the sagas, school dinners by law, and kleinur from an 1858 cookbook"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 38,
+      "w": 206.67,
+      "h": 18,
+      "size": 40,
+      "leading": 0.95,
+      "text": "Older than the Laki fires"
+     }
+    },
+    {
+     "add": {
+      "type": "deck",
+      "x": 10,
+      "y": 57,
+      "w": 206.67,
+      "h": 13,
+      "text": "A shark caught off Greenland was at least 272 years old, and perhaps 512. In Iceland the same fish, poisonous when fresh, is cured for months and eaten as hákarl."
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 72,
+      "w": 206.67,
+      "h": 92,
+      "columns": 4,
+      "size": 9.5,
+      "text": "Somewhere in the cold, dark water off Greenland and Iceland swims a shark that may be older than any other animal with a backbone. The Greenland shark grows to five metres and more, less than a centimetre a year, and does everything slowly. For a long time nobody could tell its age, because it keeps no record of its years. Other sharks lay down rings in their fin spines and backbones, like a tree. This one has no fin spines, and its backbone is too soft.\nThe answer was in its eyes. The core of the lens of the eye is made of proteins laid down before birth and never renewed, so it holds carbon from the year the shark was born. In 2016 a team led by Julius Niel­sen of the Uni­ver­sity of Co­pen­ha­gen dated the lenses of 28 females caught during scientific surveys off Greenland between 2010 and 2013. Only the smallest, up to 2.2 metres long, carried the trace of the nuclear-bomb tests of the early 1960s: they alone were younger than that. The largest, a female 5.02 metres long, was 392 years old, give or take 120. The scientists’ conclusion was careful: a life span of “at least 272 years”, enough to make the Greenland shark “the longest-lived vertebrate known”. The females, they found, do not mature until they are at least 156, give or take 22.\nSo even at the lowest estimate, that shark was alive when Laki erupted in 1783. At the best estimate it was born around 1620, a few years before the corsairs came to Heimaey. The drawing below sets its life against the dates in this issue.\nIts flesh is another matter. Eaten fresh it is “toxic to both dog and man”, as a study of 1991 put it, because it is full of a substance that the gut turns into tri­meth­yl­amine, the chem­i­cal behind the smell of stale fish. Icelanders learned long ago that time was the cure. “Shark’s flesh requires to be buried for six months before it loses its rankness and becomes fit for table,” an English visitor wrote in 1863. Today it is left to ferment and then hung to dry: in one recent study, for about two months, then five weeks.\nThe result is hákarl, cut into small cubes and eaten above all at the midwinter feasts of Þorri. It smells powerfully of ammonia. Those who like it say the taste is milder than the smell."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 166,
+      "w": 206.67,
+      "h": 61,
+      "fit": "contain",
+      "caption": "",
+      "credit": "DRAWING: THE WORLD POST · AGES FROM J. NIELSEN AND OTHERS, SCIENCE, 2016",
+      "src": "issues/005-iceland/images/p14-lifetime.jpg",
+      "naturalW": 2441,
+      "naturalH": 661
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 220.67,
+      "y": 38,
+      "w": 101.33,
+      "h": 66,
+      "fit": "contain",
+      "caption": "A Greenland shark on the deck of a research ship in Baffin Bay, west of Greenland, in October 2024. Its age is written in the lens of its eye.",
+      "credit": "PHOTO: JULIEN SAVOIE / INATURALIST, CC BY",
+      "src": "issues/005-iceland/images/p14-shark.jpg",
+      "naturalW": 1233,
+      "naturalH": 692
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 220.67,
+      "y": 108,
+      "w": 101.33,
+      "h": 121,
+      "fill": "#f3eee2",
+      "border": 0
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 223.67,
+      "y": 111,
+      "w": 95.33,
+      "h": 6,
+      "color": "red",
+      "text": "SKYR FIRST, ALE LATER"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 223.67,
+      "y": 117.5,
+      "w": 95.33,
+      "h": 40,
+      "columns": 1,
+      "size": 8.5,
+      "leading": 1.32,
+      "gap": 0.3,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "Egil’s saga, written down in the 1200s about men of the 900s, has skyr in it twice, and both times it is a trick.\nAt the first house, the king’s steward, Bard, serves Egil’s party “bread and butter and large bowls of curds”: “Right sorry am I that there is no ale in the house.” That same evening the king feasted there.\nAt the second, Armod Beard serves “large bowls full of curds”, sorry he has no beer, and Egil drinks “far the most”. Then the host’s daughter, aged ten or eleven, brings him a verse from her mother:"
+     }
+    },
+    {
+     "add": {
+      "type": "deck",
+      "x": 240.67,
+      "y": 157.5,
+      "w": 61.33,
+      "h": 18,
+      "size": 10,
+      "leading": 1.2,
+      "text": "So temper thy stomach,\nThus sayeth our lady,\nWith fare far more worthy\nSoon feed we our guests."
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 223.67,
+      "y": 176,
+      "w": 95.33,
+      "h": 52.5,
+      "columns": 1,
+      "size": 8.5,
+      "leading": 1.32,
+      "gap": 0.3,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "Egil throws down his bowl. The meat comes, and “beer of the strongest”, and the host makes sure his guests drink hard. Neither host came out of it well: Bard was killed that night, and Egil cut off Armod’s beard “close to his chin, and put out one of his eyes”.\nTo make skyr, says Iceland’s cookbook of 1858, scald the milk and let it cool until it is spenavolg, as warm as milk from the udder. Stir in a spoonful of strained skyr from the last batch and a few drops of rennet. Cover it until it sets, then strain it through canvas. Set with rennet, skyr is closer to a soft cheese than to the yoghurt it is often taken for.\nQuoted from W. C. Green’s translation of 1893, which calls skyr “curds”."
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 10,
+      "y": 232,
+      "w": 101.33,
+      "h": 98,
+      "fill": "#ffffff",
+      "border": 0.4,
+      "borderColor": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 13,
+      "y": 235,
+      "w": 95.33,
+      "h": 6,
+      "color": "red",
+      "text": "SCHOOL DINNERS BY LAW"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 13,
+      "y": 241.5,
+      "w": 95.33,
+      "h": 86,
+      "columns": 1,
+      "size": 8.5,
+      "leading": 1.32,
+      "gap": 0.3,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "The boys of the Latin School in Reykjavík were to be fed by law, Sabine Baring-Gould reported in 1863, as follows. Every meal began with stock-fish and butter: cod dried in the wind “to the consistency of leather”. Then:\nSunday · Meat broth, or pease with meat. Evening: barley-water grout, with milk and butter.\nMonday · Meal grout, with milk. Evening: curd with cold milk.\nTuesday · Pease and meat. Evening: cold cods-sound.\nWednesday · Meat soup. Evening: warm fish.\nThursday · Pease and meat. Evening: cold or warm sausages.\nFriday · Meal grout, or buckwheat porridge. Evening: haddock and flounder.\nSaturday · Warm sausages. Evening: curd with milk.\n“They are also to have with each meal some bread or kager (a flat rye and bran cake), or ship’s biscuit ... At Christmas and Easter, they are to be specially indulged in sausages, sheep’s head, and tripe.”\nBy then the boys no longer ate at the school, but the list, he thought, “represents pretty fairly the diet of a well-to-do Icelander”. Grout is porridge; a cod’s sound is its swim bladder."
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 115.33,
+      "y": 232,
+      "w": 101.33,
+      "h": 98,
+      "fill": "#f3eee2",
+      "border": 0
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 118.33,
+      "y": 235,
+      "w": 95.33,
+      "h": 6,
+      "color": "red",
+      "text": "DINNER WITH THE GOVERNOR, 1856"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 118.33,
+      "y": 241.5,
+      "w": 95.33,
+      "h": 46,
+      "columns": 1,
+      "size": 8.5,
+      "leading": 1.32,
+      "gap": 0.3,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "In June 1856 Lord Dufferin, a young Irish peer sailing north in the schooner yacht Foam, was given dinner in Reykjavík by Count Trampe, the Governor of Iceland, with the bishop, the chief justice and the other dignitaries of the island. Dufferin had “lived for five-and-twenty years without touching wine”, but he set out to drink his host under the table, skoal for skoal. Of what followed he had “no distinct recollection”. When he asked the doctor, the island’s chief physician, the doctor “tried to feel my pulse—could not find it—and then wrote the following prescription, which I believe to be nothing more than an invoice of the number of bottles he himself disposed of”:"
+     }
+    },
+    {
+     "add": {
+      "type": "deck",
+      "x": 135.32999999999998,
+      "y": 288,
+      "w": 61.33,
+      "h": 24,
+      "size": 10.5,
+      "leading": 1.2,
+      "text": "vin: claret: iii btls.\nvin: champ: iv btls.\nvin: sherr: ½ btl.\nvin: Rheni: ii btls.\naqua vitae viii gls."
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 118.33,
+      "y": 313,
+      "w": 95.33,
+      "h": 14.5,
+      "columns": 1,
+      "size": 8.5,
+      "leading": 1.32,
+      "gap": 0.3,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "“I gather, then,” Dufferin went on, “... that the dinner was excellent, and that we were helped in Benjamite proportions”: like Benjamin in the Bible, five times as much as anyone else."
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 220.67,
+      "y": 232,
+      "w": 101.33,
+      "h": 98,
+      "fill": "#ffffff",
+      "border": 0.4,
+      "borderColor": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 223.67,
+      "y": 235,
+      "w": 95.33,
+      "h": 6,
+      "color": "red",
+      "text": "VISITORS AT TABLE"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 223.67,
+      "y": 241.5,
+      "w": 95.33,
+      "h": 86,
+      "columns": 2,
+      "size": 8.5,
+      "leading": 1.32,
+      "gap": 0.3,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "Ida Pfeiffer, from Vienna, stayed in Reykjavík in 1845. One thing only was good, she decided: the morning coffee. “The cream was so thick, that I at first thought my hostess had misunderstood me, and brought me curds.” The butter was “as white as lard, but the taste was good. The Icelanders, however, find the taste not sufficiently ‘piquant,’ and generally qualify it with train-oil.” Dinner was boiled fish and boiled potatoes, every day. “Unfortunately I am no admirer of fish.”\nLord Dufferin’s cook, sent ahead to Geysir in 1856, “turned an idle babbling little Geysir into a camp-kettle, dug a bake-house in the hot soft clay”, and had dinner ready by “about one o’clock in the morning ... and as light as day”.\nOn 2 August 1873, near Hekla, William Morris ate “a dish of skyr” in a farmer’s house, where children lay asleep in the beds along the walls. “I asked him how many children he had and he told us he had sixteen but eleven were dead. As we sat over our skyr a queer little head with touselled yellow hair and a chubby red face came up and awoke, and I asked him its name which was Margret.” The farmer would take money for nothing but horse-meat and ropes."
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 10,
+      "y": 334,
+      "w": 101.33,
+      "h": 131,
+      "fill": "#f2d7d3",
+      "border": 0
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 13,
+      "y": 337,
+      "w": 95.33,
+      "h": 6,
+      "color": "red",
+      "text": "AT HOME · KLEINUR, AS PRINTED IN 1858"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 13,
+      "y": 343.5,
+      "w": 95.33,
+      "h": 17,
+      "columns": 1,
+      "size": 8.5,
+      "leading": 1.32,
+      "gap": 0.3,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "From Ný matreiðslubók, ‘A New Cookery Book’, printed in 1858 and written by Þóra Andrea Nikólína Jónsdóttir of Akureyri for the many women, she said, who had seen Danish cookery books and longed for one in Icelandic. Our translation:"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 13,
+      "y": 361,
+      "w": 95.33,
+      "h": 30,
+      "columns": 1,
+      "size": 8.5,
+      "leading": 1.32,
+      "gap": 0.3,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "italic": true,
+      "text": "Whisk 4 eggs with ½ pound of pounded sugar, then stir in ¼ pela of sour cream and 1 pound of flour and, if you like, a little grated lemon peel and ground cardamom. When this has been well kneaded and rolled out into thin sheets, cut with a pastry wheel strips a little longer than a finger and two fingers wide. Make a slit in the middle of each, and pull one end through, so that the cake has a twist on both sides of the slit. Fry them until they are light brown. This makes about 40."
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 13,
+      "y": 392.5,
+      "w": 95.33,
+      "h": 36,
+      "columns": 2,
+      "size": 8.8,
+      "leading": 1.34,
+      "gap": 0.35,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "The book adds: fry only a few at a time, in clarified butter, and lay them on grey paper.\nIn today’s measures: 4 eggs, 250 g caster sugar, 60 ml soured cream, 500 g plain flour. Whisk the eggs and sugar until pale, then work in the rest to a firm dough. Roll it 3 mm thick; cut strips about 8 cm by 3.5 cm. Fry in oil at about 175 °C, turning once, until light brown, and drain. Never leave hot fat unattended."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 13,
+      "y": 428,
+      "w": 95.33,
+      "h": 34.5,
+      "fit": "contain",
+      "caption": "",
+      "credit": "DRAWING: THE WORLD POST",
+      "src": "issues/005-iceland/images/p14-twist.jpg",
+      "naturalW": 1102,
+      "naturalH": 354
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 115.33,
+      "y": 334,
+      "w": 101.33,
+      "h": 131,
+      "fill": "#ffffff",
+      "border": 0.4,
+      "borderColor": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 118.33,
+      "y": 337,
+      "w": 95.33,
+      "h": 6,
+      "color": "red",
+      "text": "THE MONTH AHEAD · ICELAND IN MAY 2027"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 118.33,
+      "y": 343.5,
+      "w": 95.33,
+      "h": 119,
+      "columns": 2,
+      "size": 9,
+      "leading": 1.38,
+      "gap": 0.5,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "Iceland keeps Greenwich time all year, so these times need no summer adjustment.\nIn Reykjavík the sun rises at 5.01 on Saturday 1 May and sets at 9.51 in the evening. On 15 May it rises at 4.14 and sets at 10.37; on 31 May it rises at 3.26 and sets at 11.27. From the night of 19 May it no longer gets properly dark: the sun does not sink more than six degrees below the horizon again until the night of 24 July. It is highest at about 1.25 in the afternoon, not at noon, for the clocks run well ahead of the sun.\nThe moon is new on Thursday 6 May, at first quarter on Thursday 13 May, full on Thursday 20 May and at last quarter on Friday 28 May. In the bright nights the full moon rides low and pale.\nSaturday 1 May is Labour Day, Thursday 6 May Ascension Day and Monday 17 May Whit Monday, all public holidays. Sunday 9 May is Mothers’ Day.\nOn Grímsey, the small island on the Arctic Circle off the north coast, the sun will stay above the horizon all night from about 6 June to about 6 July.\nThe golden plover, the lóa, is back. Its return is greeted every spring as the end of winter, with a song, ‘Lóan er komin’, ‘the plover has come’. The puffins are back on their cliffs.\nComing in June: Seamen’s Day on Sunday 6 June, and the National Day on Thursday 17 June."
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 220.67,
+      "y": 334,
+      "w": 101.33,
+      "h": 131,
+      "fill": "#f3eee2",
+      "border": 0
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 223.67,
+      "y": 337,
+      "w": 95.33,
+      "h": 6,
+      "color": "red",
+      "text": "WHAT THINGS COST"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 223.67,
+      "y": 343.5,
+      "w": 95.33,
+      "h": 119,
+      "columns": 1,
+      "size": 9.5,
+      "leading": 1.4,
+      "gap": 0.7,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "These were the prices at the end of December 2026. They will have moved by the time you read this, which is why they are dated.\nOne US dollar bought 127.18 krónur, one euro 135.80 and one pound sterling 162.30, at the Central Bank of Iceland’s rate.\nA single bus ride in the Reykjavík area, 700 krónur, about $5.50 or £4.30, from early January 2027, up from 690. Children aged 11 and under ride free.\nA swim at a Reykjavík city pool, 2,100 krónur for an adult, about $16.50 or £13; 400 for children aged 10 to 17; free for younger children with an adult. Ten swims, 7,000 krónur; a year’s swimming, 34,000.\nA month’s adult bus pass, 12,400 krónur.\nPrices in general were 5.2 per cent higher than a year before, against the Central Bank’s target of 2½ per cent. Its main interest rate stood at 8 per cent.\nAnd in June 1844 a merchant paid eighty rigsbank-dollars, about £9, for the last two great auks (page 13)."
+     }
+    }
+   ]
   }
  ]
 }
