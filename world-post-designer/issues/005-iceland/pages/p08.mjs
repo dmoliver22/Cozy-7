@@ -5,36 +5,37 @@
 // Geysir, Askja, Reyðarfjörður, the dog ban (p3), Hekla (p3 caption, p4 the climb of 1750), Laki, Kirkjubæjarklaustur and
 // Nýey off Reykjanes (p4), Surtsey (p5), Þingvellir and the Althing of 1845 in Reykjavík (p6), Flatey, Skálholt, Reykholt
 // and the books' return to Reykjavík (p7).
-// RECHECK when pages 10-16 are written: places 18-26, the page numbers after 7 in places 1, 4 and 8, and their wording.
+// Rechecked against pages 10-16 as written (Dec 2026): every page that tells part of a place's story is listed; passing
+// mentions (the quiz, the pronunciation box, the facts panel) are not.
 // The map's PLACES list in wall_map.py must match this one.
 
 const places = `The red numbers follow the pages. The figures at the end of each line are the pages to turn to.
-1 · Heimaey: the eruption of 1973 and the raid of 1627 · 1, 2, 10, 13
-2 · Þorlákshöfn: where the boats landed the islanders in 1973 · 1
-3 · Grindavík: the first place the corsairs raided in 1627 · 2
-4 · Keflavík: where the American pumps were flown in · 2, 16
-5 · Geysir: the spring that gave every geyser its name · 3
-6 · Askja: where astronauts came to learn about lava · 3
-7 · Reyðarfjörður: the fjord of the crystal that sees double · 3
-8 · Reykjavík: the dog ban, the Althing of 1845, the books’ return, the summit, the day off, 1940 · 3, 6, 7, 10–12, 16
-9 · Hekla: climbed by two young men in 1750 · 3, 4
-10 · Laki’s craters: the eruption of 1783 · 4
-11 · Kirkjubæjarklaustur: the fire mass of 20 July 1783 · 4
-12 · Reykjanes: the new island of 1783, gone within a year · 4, 5
-13 · Surtsey: the island born in 1963 and left to nature · 5
-14 · Þingvellir: the assembly in the open air, and 17 June 1944 · 6
-15 · Flatey: where a farmer kept the Flatey Book · 7
-16 · Skálholt: the bishop who collected old books · 7
-17 · Reykholt: Snorri Sturluson’s pool, and his death in 1241 · 7
-18 · Papey: the island of the Irish hermits · 10
-19 · Brjánslækur: Raven-Flóki and the fjord full of ice · 10
-20 · Ingólfshöfði: Ingólfur’s first winter · 10
-21 · Hjörleifshöfði: where Hjörleifur was killed · 10
-22 · Hellnar: near Guðríður’s birthplace · 10
-23 · Glaumbær: Guðríður’s last home · 10
-24 · Bessastaðir: the president’s house · 11
-25 · Eldey: the last great auks, 1844 · 13
-26 · Grímsey: where the Arctic Circle crosses Iceland · 14`;
+1 · Heimaey: the eruption of 1973, the raid of 1627 and the pufflings · 1, 2, 10, 13, 16
+2 · Þorlákshöfn: where the boats landed the islanders in 1973 · 1
+3 · Grindavík: the first place the corsairs raided in 1627 · 2
+4 · Keflavík: the American pumps, Reagan’s arrival, the auk skins · 2, 11, 13
+5 · Geysir: the spring that gave every geyser its name · 3, 14
+6 · Askja: where astronauts came to learn about lava · 3
+7 · Reyðarfjörður: the fjord of the crystal that sees double · 3
+8 · Reykjavík: the dog ban, the Althing of 1845, the books’ return, the first farm, the summit, the day off, the governor’s dinner, 1940 · 3, 6, 7, 10–14, 16
+9 · Hekla: climbed by two young men in 1750 · 3, 4, 14
+10 · Laki’s craters: the eruption of 1783 · 4, 14
+11 · Kirkjubæjarklaustur: the fire mass of 20 July 1783 · 4
+12 · Reykjanes: the new island of 1783, gone within a year · 4, 5
+13 · Surtsey: the island born in 1963 and left to nature · 2, 5
+14 · Þingvellir: the assembly in the open air, and 17 June 1944 · 6
+15 · Flatey: where a farmer kept the Flatey Book · 7, 10
+16 · Skálholt: the bishop who collected old books · 7
+17 · Reykholt: Snorri Sturluson’s pool, and his death in 1241 · 7
+18 · Papey: the island of the Irish hermits · 10
+19 · Brjánslækur: by Vatnsfjörður, where Raven-Flóki wintered · 10
+20 · Ingólfshöfði: Ingólfur’s first winter · 10
+21 · Hjörleifshöfði: where Hjörleifur was killed · 10
+22 · Hellnar: by Laugarbrekka, Guðríður’s first home · 10
+23 · Glaumbær: Guðríður’s last home · 10
+24 · Bessastaðir: the president’s house · 11
+25 · Eldey: the last great auks, 1844 · 13
+26 · Grímsey: where the Arctic Circle crosses Iceland · 14`;
 
 export default {
   template: 'blank',
