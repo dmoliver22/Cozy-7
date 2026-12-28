@@ -163,6 +163,9 @@ window.WP = window.WP || {};
     el.className = `blk blk-${b.type}${b.locked ? ' locked' : ''}`;
     el.dataset.id = b.id;
     el.style.left = b.x + 'mm'; el.style.top = b.y + 'mm'; el.style.width = b.w + 'mm'; el.style.height = b.h + 'mm';
+    // rotate: turn the block about its centre (180 prints a quiz's answers upside down). The overflow check undoes it while measuring.
+    const rot = Number(b.rotate) || 0;
+    if (rot) { el.style.transform = `rotate(${rot}deg)`; el.dataset.rot = String(rot); }
     const fn = R[b.type];
     el.innerHTML = fn ? fn(b, issue, pi, opts) : `<div class="unknown">Unknown block: ${esc(b.type)}</div>`;
     return el;
@@ -192,6 +195,8 @@ window.WP = window.WP || {};
     const sr = sheetEl.getBoundingClientRect();
     const scale = sheetEl.offsetWidth ? sr.width / sheetEl.offsetWidth : 1;
     const tol = 1.5 * scale;
+    const turned = [...sheetEl.querySelectorAll('.blk[data-rot]')];
+    turned.forEach((el) => { el.style.transform = 'none'; });   // measure rotated blocks upright
     sheetEl.querySelectorAll('.blk').forEach((el) => {
       const marker = el.querySelector('.eot');
       if (!marker) return;
@@ -213,6 +218,7 @@ window.WP = window.WP || {};
       const er = el.getBoundingClientRect();
       if ([...dl.children].some((c) => { const r = c.getBoundingClientRect(); return r.left < er.left - tol || r.right > er.right + tol; })) out.push(el.dataset.id);
     });
+    turned.forEach((el) => { el.style.transform = `rotate(${el.dataset.rot}deg)`; });
     return out;
   };
 })(window.WP);

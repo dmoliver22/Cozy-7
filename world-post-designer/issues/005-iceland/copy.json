@@ -3465,6 +3465,319 @@
      }
     }
    ]
+  },
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "GAMES & ACTIVITIES",
+      "sub": "The old Norse board game to play, a riddle from a saga, a quiz on this issue, and fifteen words English took from Old Norse"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 38,
+      "w": 206.67,
+      "h": 215.4,
+      "fit": "contain",
+      "caption": "A board for tablut, the game Linnaeus saw in Lapland, which may be the old Norse hnefatafl. Play on the page with buttons or coins, or copy it onto card. The starting squares follow the usual reading of his drawing.",
+      "credit": "DRAWING: THE WORLD POST · AFTER LINNAEUS, 1732, AND MURRAY, 1913",
+      "src": "issues/005-iceland/images/p15-board.jpg",
+      "naturalW": 2441,
+      "naturalH": 2441
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 220.67,
+      "y": 38,
+      "w": 101.33,
+      "h": 7,
+      "text": "HOW TO PLAY · HNEFATAFL",
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 220.67,
+      "y": 46,
+      "w": 101.33,
+      "h": 19,
+      "size": 22,
+      "leading": 1,
+      "text": "A king, eight guards and sixteen enemies"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 220.67,
+      "y": 66,
+      "w": 101.33,
+      "h": 86,
+      "columns": 2,
+      "size": 9.5,
+      "dropcap": false,
+      "text": "Long before chess reached the North, the Norse played hne­fa­tafl, a war game on a board, with a king at its heart. Icelanders played it too. Then chess came, and the old game was forgotten, probably before 1300, the chess historian H. J. R. Murray thought, and its rules with it. The scholar Willard Fiske spent years trying to work them out, and gave up.\nOne clue is a riddle in a saga (below). It tells of a lord guarded by dark pieces and attacked by fair ones. Murray read the riddles as sixteen fair men against a king and eight dark ones.\nThe other clue came from Lapland. In July 1732 the young Swedish botanist Carl Linnaeus watched the Saami play a game they called tablut, and wrote down its laws: a king, eight Swedes and sixteen Muscovites on a board of 81 squares. Murray thought it “extremely probable” that this tablut was the old hne­fa­tafl. It is the game on this board.\nYou need sixteen buttons or coins of one kind, eight of another, and a bigger one for the king."
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 220.67,
+      "y": 155,
+      "w": 101.33,
+      "h": 46.5,
+      "fill": "#f2d7d3",
+      "border": 0
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 223.67,
+      "y": 158,
+      "w": 95.33,
+      "h": 6,
+      "color": "red",
+      "text": "THE RIDDLE · KING HEIDREK’S SAGA"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 223.67,
+      "y": 164.5,
+      "w": 95.33,
+      "h": 9.5,
+      "columns": 1,
+      "size": 8.6,
+      "leading": 1.34,
+      "gap": 0.1,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "In King Heidrek’s saga the god Odin, disguised as a blind wayfarer, tests the king with riddles at Yule. One is about this game:"
+     }
+    },
+    {
+     "add": {
+      "type": "deck",
+      "x": 228.67,
+      "y": 174.5,
+      "w": 85.33,
+      "h": 14,
+      "size": 10.5,
+      "leading": 1.2,
+      "text": "Who are the maids that fight weaponless around their lord; the brown ever sheltering, the fair ever attacking him? Read my riddle, O King Heidrek!"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 223.67,
+      "y": 190,
+      "w": 95.33,
+      "h": 10,
+      "columns": 1,
+      "size": 8.6,
+      "leading": 1.34,
+      "gap": 0.1,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "The king: “Thy riddle is good, Guest the blind; it is soon read!” The maids are the pieces of hnefatafl. Tr. Vigfusson and Powell, 1883."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 220.67,
+      "y": 204,
+      "w": 101.33,
+      "h": 49.4,
+      "fit": "contain",
+      "caption": "",
+      "credit": "DRAWING: THE WORLD POST · AFTER LINNAEUS’S LAWS",
+      "src": "issues/005-iceland/images/p15-moves.jpg",
+      "naturalW": 1197,
+      "naturalH": 531
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 10,
+      "y": 258,
+      "w": 101.33,
+      "h": 114,
+      "fill": "#f3eee2",
+      "border": 0
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 13,
+      "y": 261,
+      "w": 95.33,
+      "h": 6,
+      "color": "red",
+      "text": "THE LAWS · AS LINNAEUS WROTE THEM DOWN"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 13,
+      "y": 267.5,
+      "w": 95.33,
+      "h": 102,
+      "columns": 1,
+      "size": 9,
+      "leading": 1.34,
+      "gap": 0.35,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "1. Put the king on his castle, the eight Swedes on the shaded squares and the sixteen Muscovites on the stitched squares. One player takes the king and the Swedes; the other, the Muscovites.\n2. The two sides take turns. Linnaeus does not say who starts; we let the Muscovites go first.\n3. Every piece, the king too, moves like a rook in chess: as far as you like along a row or a column, but never corner-wise, and never over another piece.\n4. No piece but the king may ever stand on the castle.\n5. A man caught between two enemies in a straight line is killed and taken off. The king cannot be taken that way. (We play that it counts only when the enemy moves in to close the trap.)\n6. The king’s side wins if he reaches any square on the edge of the board. When he has a clear road to the edge, his player must call “raichi!”, and with two clear roads, “tuichu!”, for then his escape cannot be stopped.\n7. The Muscovites win if they hold all four squares round the king in his castle. When he stands next to the castle, three are enough, with the castle closing the fourth side. Elsewhere Linnaeus does not say; we play four."
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 10,
+      "y": 376,
+      "w": 101.33,
+      "h": 89,
+      "fill": "#ffffff",
+      "border": 0.4,
+      "borderColor": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 13,
+      "y": 379,
+      "w": 95.33,
+      "h": 6,
+      "color": "red",
+      "text": "HOW TO SAY IT · Þ, Ð AND Æ"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 13,
+      "y": 385.5,
+      "w": 95.33,
+      "h": 77,
+      "columns": 1,
+      "size": 9.5,
+      "leading": 1.42,
+      "gap": 0.5,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "Icelandic still writes two letters that English gave up.\nÞ þ, thorn, sounds like the th in thin. Þingvellir is roughly THING-vet-lir.\nÐ ð, eth, sounds like the th in this. It never begins a word: Síða is SEE-tha.\nÆ æ sounds like the word eye. Lækjartorg, the square on page 12, is roughly LIKE-yar-torg.\nTwo more: j sounds like the y in yes, and ll is often said roughly as tl. Always put the weight on the first syllable.\nEnglish once had þ too. Early printers, short of a þ, used a y, which looked like it. That is why an old sign may say “Ye Olde”. It was always read “the”."
+     }
+    },
+    {
+     "add": {
+      "type": "wordsearch",
+      "x": 115.33,
+      "y": 258,
+      "w": 101.33,
+      "h": 207,
+      "size": 13,
+      "seed": 5,
+      "showList": true,
+      "color": "ink",
+      "title": "WORD SEARCH · FROM OLD NORSE",
+      "intro": "Fifteen English words from Old Norse, the language of the Vikings and the mother of Icelandic. Find them forwards, backwards, up, down and diagonally. Most came with the Vikings who settled in England: window was vindauga, the “wind-eye”; husband, húsbóndi, the master of the house; to ransack was to search a house; and sky first meant a cloud. Geyser comes from Geysir (page 3). Saga came much later, with scholars in the 1700s, and berserk, the “bear-shirt”, through Walter Scott.",
+      "words": "EGG, WINDOW, SKY, SKIN, SAGA, GEYSER, EIDER, HUSBAND, RANSACK, TAKE, THEY, UGLY, SKIRT, STEAK, BERSERK"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 220.67,
+      "y": 258,
+      "w": 101.33,
+      "h": 7,
+      "text": "THE ICELAND QUIZ: TWELVE QUESTIONS",
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 220.67,
+      "y": 266.5,
+      "w": 101.33,
+      "h": 128,
+      "columns": 2,
+      "size": 9.5,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "gap": 0.45,
+      "text": "Every answer is somewhere in this issue. They are printed upside down below.\n1. Roughly how much seawater did the people of Heimaey pour onto the lava in 1973?\n2. For how many years was beer banned in Iceland, and on what date did it come back?\n3. On which day of the week did Icelandic television go dark, and in what year did that stop?\n4. How long was the crack that opened in the highlands in 1783, and who wrote it all down?\n5. What was the first flowering plant on Surtsey, and in what year did it flower?\n6. What did the lawspeaker Þorgeirr do before he gave his ruling, in the year 999 or 1000?\n7. How did the first two manuscripts travel home from Copenhagen in April 1971?\n8. What did Ingólfur throw into the sea as he sighted Iceland?\n9. What was the name of the son Guðríður had in Vínland?\n10. At Höfði in 1986, what did Reagan and Gorbachev argue about in the end?\n11. Whom did Iceland elect president in 1980, and why was it a first?\n12. On which rock were the last two great auks caught in June 1844?\nTen or more: you may set next month’s quiz. Six to nine: you read it properly. Fewer: read it again, which was the idea."
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 220.67,
+      "y": 398,
+      "w": 101.33,
+      "h": 67,
+      "fill": "#f3eee2",
+      "border": 0
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 223.67,
+      "y": 400,
+      "w": 95.33,
+      "h": 57,
+      "columns": 2,
+      "size": 8.4,
+      "leading": 1.3,
+      "gap": 0.2,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "rotate": 180,
+      "text": "1. About six million tonnes (page 2). 2. Seventy-four years; 1 March 1989, now Beer Day (page 3). 3. Thursday; 1987 (page 3). 4. 27 kilometres; Jón Stein­gríms­son, the provost of Síða (page 4). 5. Sea rocket, in 1967 (page 5). 6. He lay under his cloak all that day and the night after, and said not a word (page 6). 7. On a Danish warship, the Væd­deren (page 7). 8. His high-seat pillars, the carved posts of his chieftain’s seat (page 10). 9. Snorri (page 10). 10. One word, “laboratory”: whether work on Reagan’s shield in space should be kept in the laboratory (page 11). 11. Vigdís Finn­boga­dóttir, the first woman in the world chosen head of state by a national vote (page 12). 12. Eldey, “Fire Island”, off Iceland’s south-west tip (page 13)."
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 223.67,
+      "y": 457.5,
+      "w": 95.33,
+      "h": 6,
+      "color": "red",
+      "rotate": 180,
+      "text": "ANSWERS"
+     }
+    }
+   ]
   }
  ]
 }

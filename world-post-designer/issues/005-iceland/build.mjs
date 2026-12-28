@@ -79,6 +79,7 @@ const result = await page.evaluate(async ([copy, designsWanted]) => {
       sheet.querySelectorAll('.blk').forEach((el) => {
         const b = p.blocks.find((x) => x.id === el.dataset.id); const marker = el.querySelector('.eot');
         if (!b || !marker || !['body', 'headline', 'deck', 'pullquote'].includes(b.type)) return;
+        if (el.dataset.rot) el.style.transform = 'none';   // measure a rotated block upright
         const er = el.getBoundingClientRect(), mr = marker.getBoundingClientRect();
         const fill = Math.round(100 * (mr.bottom - er.top) / (er.height || 1));
         (out._fills = out._fills || []).push({ design, page: pi + 1, type: b.type, fill, words: String(b.text || '').split(/\s+/).length, text: String(b.text || '').slice(0, 40) });
