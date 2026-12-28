@@ -1561,6 +1561,206 @@
      }
     }
    ]
+  },
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "THE BURNT LIBRARY",
+      "sub": "Herculaneum’s scrolls, read without being opened"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 38,
+      "w": 206.67,
+      "h": 25,
+      "size": 34,
+      "leading": 1,
+      "text": "Inside a roll no one could open, a student saw the word ‘purple’"
+     }
+    },
+    {
+     "add": {
+      "type": "deck",
+      "x": 10,
+      "y": 64,
+      "w": 206.67,
+      "h": 14,
+      "text": "Vesuvius baked a Roman library into charcoal, and for more than 250 years its rolls defeated everyone who tried to open them. Now nobody needs to."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 80,
+      "w": 206.67,
+      "h": 125,
+      "fit": "contain",
+      "showCaption": false,
+      "treatment": "none",
+      "caption": "How to read a scroll without opening it.",
+      "credit": "DRAWING: THE WORLD POST, FROM THE VESUVIUS CHALLENGE AND THE J. PAUL GETTY MUSEUM",
+      "src": "issues/006-italy/images/p07-scroll.jpg",
+      "naturalW": 2441,
+      "naturalH": 1476
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 209,
+      "w": 206.67,
+      "h": 196,
+      "columns": 4,
+      "text": "In the summer of 2023 Luke Farritor, a 21-year-old computer science student from Nebraska who was working as an intern at SpaceX, spent his evenings and late nights training a computer model. It was looking for ink inside a scroll that had not been opened for nearly two thousand years, and never could be. In August it found a whole word. When the picture was shown to a panel of experts in ancient papyri, they gasped: faint as the letters were, they could read it at once. Porphyras: purple.\nThe scroll is one of the burnt books of Herculaneum, the seaside town that Ve­su­vi­us buried in AD 79 (see page 2). Outside the town stood a great villa by the sea with a library, and the eruption buried it under some 20 metres of volcanic debris and baked its rolls of papyrus into charcoal. In the 1750s the Bourbon king of Naples had men tunnel into the villa for treasure, and between 1752 and 1754 they brought out about 1,100 rolls: the only library to survive from the ancient world. At first nobody knew what they were. The diggers took them for logs or burnt fishing nets, and many were thrown away, until one was dropped and broke open, showing writing inside. Some, according to an English report of 1811, had been mistaken “for pieces of charcoal, or burned timber” and carried off “to the usual domestick purposes”.\nOpening them was worse. The first attempts were disastrous: the director of the royal museum, Camillo Paderni, cut rolls lengthwise through their charred bark, copied what he could see, then scraped it away to reach the layer below. The court sent to Rome for a priest from the Vatican library, Father Antonio Piaggio, a man of “great mechanical genius, but of no erudition”, the same report says, and he built a machine that peeled a roll open a sliver at a time (right). It worked, slowly. The scholar Johann Winckelmann saw it in 1758 and reckoned that four or five hours’ work freed a finger’s breadth, and a palm’s width took a month. The first roll opened turned out to be a book on music by Phil­o­de­mus, a Greek philosopher of the school of Epicurus in the time of Cicero, who is thought to have worked in this very library.\nIn 1800 the Prince of Wales, the future George IV, sent his own chaplain, John Hayter, to hurry things along. Hayter found that in more than forty years only eighteen rolls had been opened. He hired the men who knew the work, paid them a bonus for every line copied, and by the time the French invasion drove him from Naples in 1806 his team had opened about two hundred. Others tried again in the nineteenth and twentieth centuries. Each attempt cost papyrus, and hundreds of rolls were left shut, because opening them would destroy them. Most of the surviving rolls are in the National Library in Naples, and a few are in Paris and Oxford.\nThe answer, in the end, was not to open them at all. In 2019 Professor Brent Seales of the University of Kentucky scanned rolls in a particle accelerator, and his student Stephen Parsons taught a computer to recognise ink on loose fragments, where it could be seen and checked. In March 2023 Seales launched the Vesuvius Chal­lenge with two technology investors, Nat Friedman and Daniel Gross. They put the scans online, offered more than a million dollars in prizes, and invited anyone in the world to try. One contestant, Casey Handmer, stared at the scans for hours on end until he found the first trace of ink inside a closed roll: a faint cracked texture the contestants called crackle. Farritor trained his model on it.\nHe won $40,000. Youssef Nader, an Egyptian student in Berlin, found the same word by a different route and came second. Then the two joined Julian Schilliger, a Swiss robotics student, and on 5 February 2024 the three were awarded the $700,000 grand prize for fifteen columns of text, more than 2,000 letters: about a twentieth of the scroll (below). The computer does not read the Greek. Scholars of papyri do, letter by letter, and check each other.\nOn 25 June 2026 the team announced that it had read a roll from end to end without opening it: PHerc. 1667, or what is left of it after earlier attempts to open it by hand. In another roll, PHerc. 139, they read the title: Phil­o­de­mus, On Gods, Book 8. Books were rolled up from the end, so the title sits in the middle, as Hayter had noticed in 1811.\nHundreds of rolls are still sealed: “an entire library of philosophy, poetry and prose,” as the Challenge put it, “waiting to be read for the first time since antiquity”. Nobody knows what is in them. For the first time in two thousand years, somebody can find out."
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 10,
+      "y": 409,
+      "w": 206.67,
+      "h": 56,
+      "fill": "#f3eee2"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 14,
+      "y": 412.5,
+      "w": 198.67,
+      "h": 8.5,
+      "size": 17,
+      "leading": 1,
+      "text": "What the rolls say: food, music and pleasure"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 14,
+      "y": 422,
+      "w": 198.67,
+      "h": 36.5,
+      "columns": 4,
+      "gutter": 4,
+      "size": 9.2,
+      "leading": 1.32,
+      "dropcap": false,
+      "indent": false,
+      "gap": 0.6,
+      "text": "The text read for the grand prize in 2024 is about pleasure, which, properly understood, was for the followers of Epicurus the highest good. Does a thing please us more because it is scarce? The writer thinks not: “as too in the case of food, we do not right away believe things that are scarce to be absolutely more pleasant than those which are abundant.” He mentions a certain Xenophantus, perhaps a musician, and ends with a promise: “Such questions will be considered frequently.” The papyrologist Fe­de­ri­ca Nicolardi summed it up: “Epicureanism says hi, with a text full of music, food, senses, and pleasure!”\nThe roll read whole in 2026 is sterner: a work on ethics, probably by a Stoic, about human nature and how people improve. One line reads: “…we will inquire into something, but we will not grasp it, if in some way we depart from ourselves and from our own nature…”"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 14,
+      "y": 459.5,
+      "w": 198.67,
+      "h": 4.5,
+      "style": "plain",
+      "size": 7,
+      "color": "#6b665c",
+      "text": "TRANSLATIONS BY THE VESUVIUS CHALLENGE’S PAPYROLOGISTS · SCROLLPRIZE.ORG, 2024 AND 2026"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 220.67,
+      "y": 38,
+      "w": 101.33,
+      "h": 186,
+      "fit": "contain",
+      "treatment": "none",
+      "caption": "Columns V and VI of a roll from the villa, engraved for the official edition published in Naples (volume II, 1809). The heading reads ‘Epicurus, On Nature, Book 2’.",
+      "credit": "WELLCOME COLLECTION (PUBLIC DOMAIN)",
+      "src": "issues/006-italy/images/p07-herc1809.jpg",
+      "naturalW": 1233,
+      "naturalH": 2105
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 220.67,
+      "y": 228,
+      "w": 101.33,
+      "h": 160,
+      "fit": "contain",
+      "treatment": "none",
+      "caption": "A charred roll, papyrus No. 1670, engraved for John Hayter’s report of 1811 with Greek letters copied beside it. The note in Italian says it was drawn from the side where the first letters were found.",
+      "credit": "WELLCOME COLLECTION (PUBLIC DOMAIN)",
+      "src": "issues/006-italy/images/p07-hayter.jpg",
+      "naturalW": 1233,
+      "naturalH": 1785
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 220.67,
+      "y": 392,
+      "w": 101.33,
+      "h": 6,
+      "style": "tab",
+      "color": "red",
+      "text": "THE MACHINE"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 220.67,
+      "y": 399.5,
+      "w": 101.33,
+      "h": 8,
+      "size": 15.5,
+      "leading": 1,
+      "text": "Silk threads and gold-beater’s skin"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 220.67,
+      "y": 409,
+      "w": 101.33,
+      "h": 56,
+      "columns": 2,
+      "gutter": 4,
+      "size": 9,
+      "leading": 1.32,
+      "dropcap": false,
+      "text": "To Winckelmann it looked at first glance like a bookbinder’s press. John Hayter, who used it, described it in 1811. The roll hung in a wooden frame, held at each end in a ring of brass. The unroller glued small pieces of gold-beater’s skin, a fine membrane, to its outside, checking with a magnifying glass that none lay over a hole: glued over a hole, a piece would tear up the papyrus beneath “to the whole depth of the chasm”. Silk threads ran from the pieces up to screws on top of the frame. With “an instrument like an awl” he loosened a sliver at the edge; then he turned the screws, and the threads lifted it away. It was, Hayter wrote, “extremely slow”."
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 218.67,
+      "y": 38,
+      "w": 1,
+      "h": 427,
+      "orientation": "v",
+      "thickness": 0.3
+     }
+    }
+   ]
   }
  ]
 }
