@@ -1,0 +1,462 @@
+{
+ "edition": "italy",
+ "issue": {
+  "price": "$14.99"
+ },
+ "pages": [
+  {
+   "template": "frontsentence",
+   "headline": [
+    "‘I’m amazed, wall, that you haven’t fallen down’"
+   ],
+   "dateline": [
+    {
+     "place": "POMPEII",
+     "date": "AD 79"
+    }
+   ],
+   "body": [
+    "Pompeii talked on its walls. In the streets and the shops, in the corridors of the theatre and the amphitheatre, on the plaster of the great hall called the Basilica, its people painted notices and scratched messages with anything sharp they had to hand. When Vesuvius buried the town, it buried what they had written, and kept it.\nBy 1899 more than 6,000 inscriptions had been recorded there, and about 3,000 of them were scratched messages, according to the archaeologist August Mau. About 1,600 more were painted election notices, naming more than a hundred candidates. Not all of them were kind. “The sneak thieves request the election of Vatia as aedile,” says one. Nearby, “all the people who are asleep” and “the whole company of late drinkers” back the same Vatia.\nThe walls were the town’s small ads, too. A shop that had lost a copper pot offered 65 sesterces to whoever brought it back, and something more, now too worn to read, for the thief. In the Arrius Pollio block, shops with rooms over them and “fine upper chambers” were to let from the first of July. Julia Felix offered her baths, “fitted up for the best people”, on a five-year lease. An inn was to let, with a dining room of three couches.\nThe scratches are where the people speak for themselves. “Samius to Cornelius: go hang yourself.” “Health to you, Victoria, and wherever you are may you sneeze sweetly.” A gambler boasted of his winnings. Someone saluted the emperor Nero and left two letters out of his titles. An old man begged a woman called Victoria for help. And a man called Pyrrhus heard that his colleague Chius had died, and said goodbye on a wall.\nSomeone even wrote a verse about all the writing: the couplet across the top of the wall above. It turns up three times, in full in the amphitheatre and in the Basilica, and its first line in the Large Theatre, so it was the kind of joke people copied.\nIn 1841 the Basilica’s plaster was cut away in nineteen panels and taken to the museum in Naples. Thirty years later the scholar Karl Zangemeister published drawings of the scratches, made from the walls themselves. Six of them are above.\nThen, in AD 79, the writing stopped. Page 2 tells how.",
+    "The last day · page 2\nStrange but true · page 3\nThe river of fire · page 4\nThe starry messenger · page 5\nThe tower that did not fall · page 6\nThe burnt library · page 7\nThe map of Italy · pages 8 and 9\nThe man in the ice · page 10\nAll brothers · page 11\nThe vote · page 12\n“I can write!” · page 13\nThe table · page 14\nGames and puzzles · page 15\nNext month · page 16"
+   ],
+   "image": [
+    {
+     "fit": "contain",
+     "caption": "The wall: six messages scratched into the plaster of Pompeii, as they were drawn from the walls themselves for the Corpus of Latin Inscriptions (Berlin, 1871). The translations are ours.",
+     "credit": "FACSIMILES: CIL IV, 1871 · PUBLIC DOMAIN · ARRANGED BY THE WORLD POST",
+     "src": "issues/006-italy/images/p01-wall.jpg",
+     "naturalW": 3685,
+     "naturalH": 2079
+    }
+   ],
+   "_layout": [
+    {
+     "find": {
+      "type": "masthead",
+      "nth": 0
+     },
+     "set": {
+      "h": 46
+     }
+    },
+    {
+     "add": {
+      "type": "edition",
+      "x": 10,
+      "y": 60,
+      "w": 154,
+      "h": 28,
+      "size": 66
+     }
+    },
+    {
+     "find": {
+      "type": "dateline",
+      "nth": 0
+     },
+     "set": {
+      "x": 168,
+      "y": 64,
+      "w": 154,
+      "h": 8,
+      "align": "right"
+     }
+    },
+    {
+     "find": {
+      "type": "headline",
+      "nth": 0
+     },
+     "set": {
+      "y": 93,
+      "h": 22,
+      "w": 312,
+      "size": 44,
+      "leading": 0.95
+     }
+    },
+    {
+     "add": {
+      "type": "deck",
+      "x": 10,
+      "y": 117,
+      "w": 312,
+      "h": 9,
+      "size": 13,
+      "text": "Before Vesuvius buried it, Pompeii wrote on every wall it had. Here is some of what it said."
+     }
+    },
+    {
+     "find": {
+      "type": "image",
+      "nth": 0
+     },
+     "set": {
+      "x": 10,
+      "y": 129,
+      "w": 312,
+      "h": 186
+     }
+    },
+    {
+     "find": {
+      "type": "body",
+      "nth": 0
+     },
+     "set": {
+      "x": 10,
+      "y": 321,
+      "w": 206.67,
+      "h": 101,
+      "columns": 3,
+      "size": 10,
+      "leading": 1.36,
+      "dropcap": true
+     }
+    },
+    {
+     "add": {
+      "type": "stat",
+      "x": 220.67,
+      "y": 321,
+      "w": 101.33,
+      "h": 56,
+      "number": "8,300",
+      "unit": "km of coast",
+      "label": "More than that, islands included, by the count of ISPRA, Italy’s national environment agency, in 2024. The map is on pages 8 and 9."
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 220.67,
+      "y": 382,
+      "w": 101.33,
+      "h": 7,
+      "text": "READING THE WALL",
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 220.67,
+      "y": 390,
+      "w": 101.33,
+      "h": 32,
+      "columns": 1,
+      "size": 9,
+      "leading": 1.4,
+      "dropcap": false,
+      "indent": false,
+      "gap": 1.2,
+      "text": "The scribblers of Pompeii wrote an E as two straight strokes, II, so NIIRONI on the wall is NERONI, “to Nero”.\nThe drawings above are each at their own size, not to one scale."
+     }
+    },
+    {
+     "find": {
+      "type": "rule",
+      "nth": 0
+     },
+     "set": {
+      "y": 426
+     }
+    },
+    {
+     "find": {
+      "type": "kicker",
+      "nth": 0
+     },
+     "set": {
+      "y": 430
+     }
+    },
+    {
+     "find": {
+      "type": "body",
+      "nth": 1
+     },
+     "set": {
+      "y": 439,
+      "h": 26,
+      "columns": 4,
+      "size": 9.5,
+      "leading": 1.55
+     }
+    }
+   ]
+  },
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "THE LAST DAY",
+      "sub": "Vesuvius, AD 79, told by the only eyewitness who wrote it down"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 38,
+      "w": 206.67,
+      "h": 21,
+      "size": 52,
+      "text": "A cloud like a pine tree"
+     }
+    },
+    {
+     "add": {
+      "type": "deck",
+      "x": 10,
+      "y": 61,
+      "w": 206.67,
+      "h": 19,
+      "text": "One afternoon in AD 79 a boy of 17 watched a strange cloud rise across the bay. His uncle, the admiral of the Roman fleet, launched his warships and sailed towards it."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 220.67,
+      "y": 38,
+      "w": 101.33,
+      "h": 196,
+      "fit": "contain",
+      "caption": "The mountain did it again in 1779. On the morning of 9 August Pietro Fabris drew this column of smoke from nature at Posillipo, across the bay: the nearest thing we have to a picture of Pliny’s pine tree.",
+      "credit": "PLATE III, HAND-COLOURED, IN W. HAMILTON, SUPPLEMENT TO THE CAMPI PHLEGRAEI, NAPLES, 1779 · MCGILL UNIVERSITY LIBRARY · PUBLIC DOMAIN",
+      "src": "issues/006-italy/images/p02-fabris.jpg",
+      "naturalW": 1233,
+      "naturalH": 2226
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 83,
+      "w": 206.67,
+      "h": 104.8,
+      "fit": "contain",
+      "caption": "The bay from the International Space Station, turned with north at the top. In 1902 Pompeii lay about two kilometres from the sea; in AD 79, less than half a kilometre, by the archaeologist August Mau’s reckoning.",
+      "credit": "PHOTOGRAPH: NASA, ISS EXPEDITION 67, 12 APRIL 2022 · PUBLIC DOMAIN · LABELS AND COURSE: THE WORLD POST",
+      "src": "issues/006-italy/images/p02-bay.jpg",
+      "naturalW": 2441,
+      "naturalH": 1135
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 192,
+      "w": 206.67,
+      "h": 14,
+      "columns": 2,
+      "dropcap": false,
+      "indent": false,
+      "text": "Nearly thirty years later the historian Tacitus asked Pliny the Younger how his uncle had died. Pliny answered in two letters, the only account of the eruption by someone who lived through it, and neither of them mentions Pompeii. Here they are side by side, quoted from the English translation of 1915."
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 10,
+      "y": 209,
+      "w": 101.33,
+      "h": 7,
+      "color": "red",
+      "text": "THE UNCLE · AT SEA, THEN AT STABIAE"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 115.33,
+      "y": 209,
+      "w": 101.33,
+      "h": 7,
+      "color": "red",
+      "text": "THE NEPHEW · AT MISENUM"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 217,
+      "w": 101.33,
+      "h": 162,
+      "columns": 2,
+      "dropcap": false,
+      "text": "About one in the afternoon, Pliny’s mother pointed out to her brother “a cloud of very unusual size and appearance”. The admiral had sunbathed, taken a cold bath and eaten his lunch, and was at his books. He called for his shoes and climbed to a high point to watch. It rose, his nephew wrote, like a pine tree, “for it shot up a great height in the form of a trunk, which extended itself at the top into several branches”.\nHe ordered a fast ship, to take a closer look. As he left the house, a note came from a woman called Rectina, whose villa lay at the foot of the mountain, with no escape but by sea. He changed his plan, launched the big warships, and steered straight for the danger, dictating notes as he went.\nAsh fell on the ships, hot and thick, then pumice and blackened stones. The sea turned suddenly shallow, and rubble from the mountain blocked the shore. The helmsman urged him to turn back. “Fortune befriends the brave,” he said; “carry me to Pomponianus.”\nAt Stabiae Pomponianus had loaded his boats, but the wind was against him. The same wind carried Pliny in. He bathed, and sat down to supper “with great cheerfulness, or at least (what is equally heroic) with all the appearance of it”. Then he went to bed and slept, and snored.\nIn the night the courtyard filled with ash and pumice until his door was nearly blocked, and they woke him. The house was rocking, so they went outside. “They tied pillows upon their heads with napkins; and this was their whole defence against the showers that fell round them.” “It was now day everywhere else, but there a deeper darkness prevailed than in the most obscure night.”\nOn the shore the sea was still too wild to sail. He lay down on a sail and asked for cold water. Then flames and a smell of sulphur scattered the others. He stood up, leaning on two slaves, and at once fell dead. He was 55. When daylight returned, his body was found “entire and uninjured”, its posture “that of a sleeping, rather than a dead man.”"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 115.33,
+      "y": 217,
+      "w": 101.33,
+      "h": 162,
+      "columns": 2,
+      "dropcap": false,
+      "text": "His nephew, also called Pliny, was 17, and had chosen to stay at Misenum with his books. That night the earth shook so hard “that one might think that the world was not being merely shaken, but turned topsy-turvy”. He and his mother sat out in the forecourt. “I was not quite eighteen,” he wrote, and “I called for a volume of Livy, and began to read”. A Spanish friend of his uncle’s told them both off.\nAt six in the morning the buildings around them were tottering, and they left the town in a frightened crowd. The carriages they had ordered slid to and fro on level ground. “We beheld the sea sucked back,” leaving “many sea animals captive on the dry sand”. Over the land a black and dreadful cloud split open on long flames, like lightning but much larger, then came down over the sea and hid Capri and the headland of Misenum.\nHis mother begged him to run on without her. He was young and could get away, she said; she was old and heavy, and would die content if she had not been the cause of his death. He refused, took her by the hand, and made her walk faster.\nThen the dark came, “not like that of a moonless or cloudy night, but of a room when it is shut up, and the lamp put out.” Women shrieked, children cried, men shouted. Many believed “that there were no gods left anywhere, and that the last and eternal night was come upon the world.” Every now and then they had to stand up and shake off the ash, or be buried under it.\nAt last “the sun appeared, though lurid as when an eclipse is in progress”, on a world “cover’d over with a drift of ashes, as with snow”. They went back to Misenum, and waited for news of the uncle."
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 112.9,
+      "y": 209,
+      "w": 1,
+      "h": 170,
+      "orientation": "v",
+      "thickness": 0.2,
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 220.67,
+      "y": 240,
+      "w": 101.33,
+      "h": 139,
+      "border": 0.4,
+      "borderColor": "ink",
+      "fill": "#f3eee2"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 224.67,
+      "y": 243,
+      "w": 93.33,
+      "h": 7,
+      "color": "red",
+      "text": "WHEN WAS IT?"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 224.67,
+      "y": 251,
+      "w": 93.33,
+      "h": 9,
+      "size": 17,
+      "text": "NONVM KAL. SEPTEMBRES"
+     }
+    },
+    {
+     "add": {
+      "type": "deck",
+      "x": 224.67,
+      "y": 260,
+      "w": 93.33,
+      "h": 5,
+      "size": 8.5,
+      "text": "The oldest manuscripts of the letter: 24 August"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 224.67,
+      "y": 266,
+      "w": 93.33,
+      "h": 9,
+      "size": 17,
+      "text": "XVI K NOV"
+     }
+    },
+    {
+     "add": {
+      "type": "deck",
+      "x": 224.67,
+      "y": 275,
+      "w": 93.33,
+      "h": 5,
+      "size": 8.5,
+      "text": "Charcoal on a Pompeii wall, found 2018: 17 October, no year"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 224.67,
+      "y": 283,
+      "w": 93.33,
+      "h": 93,
+      "columns": 2,
+      "size": 8.8,
+      "leading": 1.36,
+      "dropcap": false,
+      "text": "The oldest manuscripts of Pliny’s letter, the only ancient source to give a day, all say nine days before the Kalends of September: 24 August. For years, though, many scholars argued for the autumn. Pomegranates and walnuts had been found in the ruins, and braziers, and victims in heavy clothes.\nIn 2018 the excavators found a note scribbled in charcoal on a wall that was being redecorated: XVI K NOV, 17 October. It gives no year, but charcoal, they argued, could not last long, so it must have been written a week before the eruption.\nSo on 17 October 2023 the park’s archaeologists wrote their own copy in oak charcoal on the same wall, at the same height, and photographed it every month. Ten months later it was still “perfectly legible” (our translation). In December 2024 they concluded that 24 August cannot be ruled out. The pomegranates may have been stored; braziers were used for cooking too.\nThe question is open. This paper says AD 79, traditionally 24 August."
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 10,
+      "y": 385,
+      "w": 312,
+      "h": 80,
+      "border": 0.4,
+      "borderColor": "ink",
+      "fill": "#f3eee2"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 14,
+      "y": 388,
+      "w": 150,
+      "h": 7,
+      "color": "red",
+      "text": "THE HOLLOWS IN THE ASH"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 14,
+      "y": 396,
+      "w": 154,
+      "h": 66,
+      "columns": 3,
+      "size": 8.8,
+      "leading": 1.36,
+      "dropcap": false,
+      "text": "The ash that buried Pompeii set hard around many of the people it killed. In time their bodies decayed, and left hollows in the shape of their last moments, with the bones lying inside.\nBetween 2 and 5 February 1863, digging out a lane that came to be called the Alley of the Skeletons, the archaeologist Giuseppe Fiorelli found four such hollows, and had liquid plaster poured into them. When it had set and the ash was cleared away, there were four people: a man, two women and a girl. “We have death itself moulded and cast,” a writer in the Quarterly Review said in 1864. He noticed the girl, perhaps fifteen, and “her embroidered sandals”, and a big man who seemed to have lain down “to meet death like a brave man”.\nBy 2020, the park says, just over a hundred casts had been made, and the remains of more than a thousand victims found. The writer Luigi Settembrini told Fiorelli: “You have uncovered human pain, and anyone who is human feels it.”"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 172,
+      "y": 389,
+      "w": 146,
+      "h": 72,
+      "fit": "contain",
+      "showCaption": false,
+      "caption": "How the casts were made.",
+      "credit": "DRAWING: THE WORLD POST",
+      "src": "issues/006-italy/images/p02-hollows.jpg",
+      "naturalW": 1772,
+      "naturalH": 874
+     }
+    }
+   ]
+  }
+ ]
+}
