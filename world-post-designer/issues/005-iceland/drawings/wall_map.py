@@ -191,9 +191,11 @@ label(212.0, 404.0, 'NORTH ATLANTIC OCEAN', 5.0, 'Oswald', 400, PALE, ls=2.2)
 label(37.0, 101.0, 'DENMARK STRAIT', 4.2, 'Oswald', 400, PALE, ls=1.8)
 label(590.0, 117.0, 'NORWEGIAN SEA', 4.2, 'Oswald', 400, PALE, ls=1.8)
 label(229.0, 181.0, 'I  C  E  L  A  N  D', 11.0, 'Fraunces', 600, GRAVEL, ls=3)
-for nm, la, lo, size in (('VATNAJÖKULL', 64.42, -16.9, 4.4), ('LANGJÖKULL', 64.66, -20.1, 2.6), ('HOFSJÖKULL', 64.82, -18.82, 2.6),
-                         ('MÝRDALSJÖKULL', 63.66, -19.1, 2.4)):
+for nm, la, lo, size in (('VATNAJÖKULL', 64.42, -16.9, 4.4), ('LANGJÖKULL', 64.66, -20.1, 2.6)):
     label(*at(la, lo), nm, size, 'Oswald', 400, SOFT, ls=1.2 if size > 3 else 0.7, halo=True)
+# Hofsjökull and Mýrdalsjökull straddle the fold: each name is set wholly on one page, clear of the cut
+_, y = at(64.82, -18.82); label(FOLD + 3.0, y, 'HOFSJÖKULL', 2.6, 'Oswald', 400, SOFT, ls=0.7, anchor='start', halo=True)
+_, y = at(63.66, -19.1); label(FOLD - 2.5, y, 'MÝRDALSJÖKULL', 2.4, 'Oswald', 400, SOFT, ls=0.5, anchor='end', halo=True)
 x, y = at(66.16, -22.25); label(x, y, 'DRANGAJÖKULL', 2.4, 'Oswald', 400, SOFT, ls=0.7, halo=True)
 text(o, x, y + 3.0, 'ice cap, not drawn', 2.0, 'middle', 'Newsreader', 400, SOFT, italic=True)
 x, y = at(63.72, -19.62); text(o, x - 2.0, y + 3.6, 'Eyjafjallajökull', 2.3, 'end', 'Newsreader', 400, INK, italic=True)
@@ -226,7 +228,7 @@ x, y = at(64.17, -19.32); text(o, x, y, 'Þjórsá', 2.3, 'middle', 'Newsreader'
 def vname(nm, dx, dy, anchor='start', s=None, la_lo=None):
     x, y = pr(*(la_lo or V[nm]))
     text(o, x + dx, y + dy, s or nm, 2.3, anchor, 'Newsreader', 400, INK, italic=True)
-vname('Katla', 2.0, 1.0)
+vname('Katla', -2.0, 1.0, 'end')   # west of its triangle, so the name stays on page 8
 vname('Grimsvötn', 2.0, 1.0, s='Grímsvötn')
 vname('Bárðarbunga', -2.0, 1.0, 'end')
 vname('Krafla', 2.0, 1.0)

@@ -1,6 +1,6 @@
 # The World Post · Issue 005 · Iceland · May 2027: the page plan
 
-Status: planned, after the seven fact ledgers in `research_notes/` and before any copy is written. A second round reads the sources that the first round could not reach: the Icelandic newspaper archive (timarit.is), the parliament, Þingvellir, Surtsey, the women's history archive, Statistics Iceland, the Central Bank, the US State Department's Foreign Relations volumes, the Reagan Library, the USGS photograph pages and the archive.org scans of the old picture books. Its notes go in `research_notes/verify-*.md`. Anything still tagged "via search", "Wikipedia-only", "memoir" or CHECK is re-read against a live source, or cut, or printed with its hedge, before it is set.
+Status: made. The issue was finished on 28 December 2026; where it departs from this plan, see "As made" at the end, and `checks/issue-005-final.md`. The plan was written after the seven fact ledgers in `research_notes/` and before any copy is written. A second round reads the sources that the first round could not reach: the Icelandic newspaper archive (timarit.is), the parliament, Þingvellir, Surtsey, the women's history archive, Statistics Iceland, the Central Bank, the US State Department's Foreign Relations volumes, the Reagan Library, the USGS photograph pages and the archive.org scans of the old picture books. Its notes go in `research_notes/verify-*.md`. Anything still tagged "via search", "Wikipedia-only", "memoir" or CHECK is re-read against a live source, or cut, or printed with its hedge, before it is set.
 
 ## What carries over from Issue 004
 
@@ -405,3 +405,24 @@ Commons refused a request this month (429). Old prints that are only on Commons 
 4. Layout, build, proofs at full size.
 5. Checks: facts, readability, headlines; the final check file.
 6. PDF, library entry, artifact update; fix Issue 004's teaser and rebuild 004.
+
+## As made
+
+Where the finished issue departs from the plan above:
+
+- **Page 14 · The Table.**
+  - Bread baked in hot ground was dropped. The Latin School's diet "as prescribed by law" (Baring-Gould, 1863) and the Governor's dinner for Lord Dufferin (1856) came in.
+  - The shark's lifetime is drawn against 1627, 1783, 1844, 1944 and 1973.
+  - Kleinur come from the 1858 cookbook *Ný matreiðslubók*, with today's measures beside them.
+  - What things cost: dated rates, the bus fare, the pool prices, inflation and the key rate. The hot-dog, milk and bread prices were dropped, because they could not be confirmed at source.
+- **Page 15 · Games.** The board is a 9 × 9 tablut, after Linnaeus's notes of 1732, not an 11 × 11 hnefatafl. It is presented as Linnaeus's game, which Murray thought "extremely probable" to be the old hnefatafl; no rules are invented. The answers are printed upside down; the designer gained a `rotate` setting for this.
+- **Page 16 · Next month.**
+  - Italy's four promises: the Pompeii wall writing (two plates from *CIL* IV, 1871), Pliny the Elder sailing towards Vesuvius, the lava at Catania in 1669, and Galileo's finger.
+  - On this day, 10 May 1940: the British envoy who arrived with the troops; the US consul's cable of 29 May; Lord Lothian's note; the US Army's photograph of troops arriving in Reykjavík in January 1942.
+  - Not printed: the papers burnt in the consul's bathtub, and the departure of the last Americans in 2006. Both were found only through search.
+  - Corrections: three sentences of Issue 004's teaser, now corrected in Issue 004 itself.
+- **Pictures.**
+  - No picture came from Wikimedia Commons (the host refused automated requests). Ortelius, Gould's and Keulemans's auks and Raadsig's Ingólfr were not used.
+  - In their place: Sambourne's Gairfowl and Grönvold's egg plate (p13); the Flatey Book plate from Reeves (p10); the Reagan Library contact sheet (p11); the US Army photograph (p16).
+  - Every picture and its licence is listed in `images/CREDITS.md`.
+- **The wall map.** HOFSJÖKULL, MÝRDALSJÖKULL and Katla were moved off the fold in the final check.
