@@ -3778,6 +3778,462 @@
      }
     }
    ]
+  },
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "NEXT MONTH",
+      "sub": "Italy next, the morning the British came, three corrections, and goodbye until June"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 10,
+      "y": 38,
+      "w": 206.67,
+      "h": 7,
+      "text": "NEXT MONTH · ISSUE 006 · ITALY",
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 46,
+      "w": 206.67,
+      "h": 14,
+      "size": 30,
+      "leading": 1,
+      "text": "Italy, and the wall that ought to have fallen down"
+     }
+    },
+    {
+     "add": {
+      "type": "deck",
+      "x": 10,
+      "y": 61,
+      "w": 206.67,
+      "h": 13,
+      "text": "Issue 006 goes south on 1 June: what Pompeii wrote on its walls, an admiral who sailed towards Vesuvius, the lava that came over the walls of Catania, and Galileo’s finger."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 76.5,
+      "w": 206.67,
+      "h": 71,
+      "fit": "contain",
+      "caption": "Scratched on a wall of the Basilica at Pompeii, and drawn at half size in 1871: “Pyrrhus to his colleague Chius, greetings. I am sorry to hear you are dead. So, farewell.”",
+      "credit": "CORPUS INSCRIPTIONUM LATINARUM IV (BERLIN, 1871), PLATE XXII · VIA ARCHIVE.ORG · PUBLIC DOMAIN",
+      "src": "issues/005-iceland/images/p16-pyrrhus.jpg",
+      "naturalW": 1493,
+      "naturalH": 450
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 150.5,
+      "w": 206.67,
+      "h": 45,
+      "fit": "contain",
+      "caption": "“I am amazed, O wall …”: the couplet as scratched in the amphitheatre, drawn at a tenth of its size.",
+      "credit": "CIL IV (1871), PLATE XI",
+      "src": "issues/005-iceland/images/p16-admiror.jpg",
+      "naturalW": 1920,
+      "naturalH": 370
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 220.67,
+      "y": 38,
+      "w": 101.33,
+      "h": 7,
+      "text": "IN ISSUE 006",
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 220.67,
+      "y": 46,
+      "w": 101.33,
+      "h": 6,
+      "size": 12.5,
+      "leading": 1,
+      "text": "What Pompeii wrote on its walls"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 220.67,
+      "y": 52,
+      "w": 101.33,
+      "h": 32,
+      "columns": 1,
+      "size": 9.5,
+      "gap": 0,
+      "dropcap": false,
+      "indent": false,
+      "justify": true,
+      "text": "Before Vesuvius buried it in AD 79, Pompeii scribbled on its walls: greetings, insults, love notes and jokes, about three thousand of them found by 1900. One told a man called Cornelius to go and hang himself. And the same couplet turns up on three different walls: “I am amazed, O wall, that you have not fallen down in ruins, when you bear the tedious scribbles of so many writers.”"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 220.67,
+      "y": 85,
+      "w": 101.33,
+      "h": 6,
+      "size": 12.5,
+      "leading": 1,
+      "text": "The admiral who sailed towards the fire"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 220.67,
+      "y": 91,
+      "w": 101.33,
+      "h": 27,
+      "columns": 1,
+      "size": 9.5,
+      "gap": 0,
+      "dropcap": false,
+      "indent": false,
+      "justify": true,
+      "text": "Pliny the Elder commanded the Roman fleet across the bay. When the great cloud rose he put to sea, telling his pilot that fortune favours the brave. At Stabiae, to calm his friend, he bathed, dined cheerfully and went to sleep, snoring. In the morning they went out with pillows tied on their heads against the falling stones. His nephew wrote down what happened next."
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 220.67,
+      "y": 119,
+      "w": 101.33,
+      "h": 6,
+      "size": 12.5,
+      "leading": 1,
+      "text": "The river of fire at Catania"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 220.67,
+      "y": 125,
+      "w": 101.33,
+      "h": 23,
+      "columns": 1,
+      "size": 9.5,
+      "gap": 0,
+      "dropcap": false,
+      "indent": false,
+      "justify": true,
+      "text": "In the spring of 1669 lava from Etna crept for weeks across the villages on the mountain’s flank, up to the walls of Catania, and over them. It came so slowly, wrote English merchants living in Sicily, that people had time to carry off their goods and even the tiles and beams of their houses."
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 220.67,
+      "y": 149,
+      "w": 101.33,
+      "h": 6,
+      "size": 12.5,
+      "leading": 1,
+      "text": "The finger in the museum"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 220.67,
+      "y": 155,
+      "w": 101.33,
+      "h": 23,
+      "columns": 1,
+      "size": 9.5,
+      "gap": 0,
+      "dropcap": false,
+      "indent": false,
+      "justify": true,
+      "text": "In 1737, when Galileo’s remains were moved to a new tomb inside the church of Santa Croce in Florence, a scholar called Anton Francesco Gori cut off one of his fingers. Since 1841 it has been on show in Florence, set on a marble base carved with an inscription in its honour."
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 220.67,
+      "y": 190.5,
+      "w": 101.33,
+      "h": 5,
+      "columns": 1,
+      "size": 9.5,
+      "gap": 0,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "italic": true,
+      "text": "Also in Issue 006: what things cost in euros, and the map."
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 10,
+      "y": 197.5,
+      "w": 312,
+      "h": 1,
+      "orientation": "horizontal",
+      "thickness": 0.6
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 201,
+      "w": 101.33,
+      "h": 94,
+      "caption": "American soldiers arriving in Reykjavík in January 1942, from the US Army’s own history of 1964. By the summer of 1943 the garrison had grown to about 41,000, in a country of about 120,000 people, of whom some 39,000 lived in Reykjavík.",
+      "credit": "US ARMY PHOTOGRAPH · PUBLIC DOMAIN",
+      "src": "issues/005-iceland/images/p16-troops.jpg",
+      "naturalW": 1233,
+      "naturalH": 936
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 10,
+      "y": 302,
+      "w": 101.33,
+      "h": 33,
+      "fill": "#ffffff",
+      "border": 0.4,
+      "borderColor": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 14,
+      "y": 304,
+      "w": 93.33,
+      "h": 6,
+      "color": "red",
+      "text": "THE US CONSUL’S CABLE · 29 MAY 1940"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 14,
+      "y": 311.5,
+      "w": 93.33,
+      "h": 21,
+      "columns": 1,
+      "size": 8.8,
+      "leading": 1.3,
+      "gap": 0,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "italic": true,
+      "text": "“British occupation of Iceland proceeding without resistance. Prime Minister estimates troops at 4,000. Other officials put figure as high as 7,000 … Radio station, harbor entrance, bridges, piers, and principal public buildings occupied … Feeling generally is that military occupation is necessary evil.”"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 115.33,
+      "y": 201,
+      "w": 206.67,
+      "h": 7,
+      "text": "ON THIS DAY · 10 MAY 1940",
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 115.33,
+      "y": 209,
+      "w": 206.67,
+      "h": 12,
+      "size": 24,
+      "leading": 1,
+      "text": "The envoy who came with an army"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 115.33,
+      "y": 223,
+      "w": 206.67,
+      "h": 78,
+      "columns": 4,
+      "size": 9.5,
+      "dropcap": true,
+      "text": "Ice­land had no army. Its king was the king of Den­mark, and on 9 April 1940 Ger­many seized Den­mark. In London the Brit­ish government decided that if the Ger­mans came, even “on a very small scale”, Ice­land could not stop them, and that Brit­ain would get there first.\nOn the morning of 10 May Brit­ish warships arrived off Reyk­ja­vík, and troops came ashore. With them, on the same voyage, came Howard Smith, Brit­ain’s new minister to Ice­land, who presented his credentials that same day. That, Ice­land’s For­eign Min­istry has remarked, was probably unique. Ice­land’s government protested. The Ger­man consul, Ice­landic accounts say, was taken away by the Brit­ish that same day.\nThe Icelanders, the Brit­ish novelist Eric Link­later wrote in an official booklet in 1941, “were displeased by the occupation of their country and, being unable to prevent it, they decided to ignore it”, with “an attitude of frosty indifference”. A neutral country, he admitted, “can hardly be expected to welcome the appearance of a foreign army at its quays”. The soldiers had their own complaint. Icelandic beer, Link­later reported, was “the depressing sort known as near-beer”. Page 3 explains why.\nIn June 1941 Brit­ain told Ice­land that it needed its troops elsewhere. Pres­ident Roose­velt would send Amer­ican troops instead, but only if he was invited, and Ice­land invited him, with conditions: the Americans must leave “immediately on conclusion of present war”, and must send “only picked troops”, for Icelanders “have been unarmed for centuries and are entirely unaccustomed to military discipline”. On 7 July 1941 Pres­ident Roose­velt told Con­gress that forces of the US Navy “have today arrived in Ice­land”, and promised that when the emergency was over “all Amer­ican forces will be at once withdrawn”."
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 115.33,
+      "y": 302,
+      "w": 206.67,
+      "h": 33,
+      "fill": "#f3eee2",
+      "border": 0
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 119.33,
+      "y": 304,
+      "w": 198.67,
+      "h": 6,
+      "color": "red",
+      "text": "WASHINGTON, 10 MAY 1940 · THE BRITISH AMBASSADOR TO THE US SECRETARY OF STATE"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 119.33,
+      "y": 311.5,
+      "w": 198.67,
+      "h": 21,
+      "columns": 2,
+      "size": 9.8,
+      "leading": 1.3,
+      "gap": 0,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "italic": true,
+      "text": "“His Majesty’s Government accordingly decided to preclude this possibility, which would deprive Iceland of her independence, by themselves landing a force in Iceland; and that was done this morning. They have explicitly assured the Icelandic Government that they are acting solely to ensure the security of Iceland against a German invasion, that the force will be withdrawn at the end of the war and that they will not interfere with the administration of the Island.”"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 10,
+      "y": 341,
+      "w": 101.33,
+      "h": 7,
+      "text": "CORRECTIONS & LETTERS",
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 350,
+      "w": 101.33,
+      "h": 115,
+      "columns": 1,
+      "size": 9.5,
+      "leading": 1.4,
+      "gap": 0.3,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "Corrections. On the back page of Issue 004 we told you three things about Iceland that went further than the record.\nWe wrote that within six hours nearly all of Heimaey’s 5,300 people had been taken to the mainland. The words were the US Geological Survey’s, but the islanders’ own records are more careful: the first boat left at about half past two in the morning, and by morning all but two or three hundred people had left the island (page 1).\nWe wrote that nine Icelandic women in ten joined the day off “by the usual count”. It was the organisers’ own estimate (page 12).\nAnd we wrote that within a year the Althing had passed a law guaranteeing women equal rights. That promised more than the law did. The act of 1976 was on the equality of women and men, and set up an Equal Status Council to promote it (page 12).\nLater printings of Issue 004 carry the corrected sentences.\nLetters. We read everything. If you know a true story about a country we have not yet visited, or have one to add, write to us at the address on our website. If a date, a name or a translation in this issue is wrong, we would rather hear it from you than from nobody. Letters chosen for print may be shortened, and we print a writer’s name and town unless asked not to."
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 115.33,
+      "y": 341,
+      "w": 101.33,
+      "h": 124,
+      "fill": "#f3eee2",
+      "border": 0
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 120.33,
+      "y": 346,
+      "w": 91.33,
+      "h": 7,
+      "text": "SUBSCRIBE, AND COLLECT EVERY EDITION",
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 120.33,
+      "y": 355,
+      "w": 91.33,
+      "h": 105,
+      "columns": 1,
+      "size": 12,
+      "leading": 1.5,
+      "gap": 0.4,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "One country. One newspaper. A month of extraordinary true stories, each printed with the date and the place it happened.\nThe World Post is published once a month on real newsprint, one country to an issue. The simplest way to keep every country is to subscribe. Twelve issues are delivered flat, each year’s map pages ready to pull out and pin up. The first year, one country a month: Japan, Egypt, Ireland, Mexico, Iceland, Italy, Peru, India, Kenya, China, Australia and Ethiopia.\nDetails of how to subscribe, and of gift subscriptions, are on our website."
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 220.67,
+      "y": 341,
+      "w": 101.33,
+      "h": 7,
+      "text": "HOW THIS PAPER IS MADE",
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 220.67,
+      "y": 350,
+      "w": 101.33,
+      "h": 115,
+      "columns": 1,
+      "size": 9.2,
+      "leading": 1.4,
+      "gap": 0.3,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "The World Post is written, checked and laid out once a month, one country at a time, on sixteen pages of 332 by 475 millimetres.\nEvery story is researched from the record: the documents themselves where they survive, the museums and libraries that hold them, the newspapers of the day and the scholars who have studied them. Where the sources disagree, or the evidence is thin, or we could not reach the document itself, the sentence says so. We print rumour as rumour, and legend as legend. Nothing in this issue depends on the month it was printed except the two dated panels on page 14, which carry their dates for that reason. Translations from Icelandic, Danish and Latin are our own unless a translator is named.\nThe pictures come from collections that have placed them in the public domain or released them under open licences, chiefly the US Geological Survey, NASA, the Ronald Reagan Presidential Library, the US Army, the libraries whose old books the Internet Archive has scanned, and the naturalists of iNaturalist, who are named. The maps and diagrams are drawn for the paper, chiefly from Natural Earth and OpenStreetMap: © OpenStreetMap contributors, under the Open Database Licence.\nIssue 005 was researched and written in December 2026. The research notes and a list of sources are kept with the issue; readers who want to see them can ask."
+     }
+    }
+   ]
   }
  ]
 }
