@@ -434,8 +434,8 @@
       "w": 154,
       "h": 66,
       "columns": 3,
-      "size": 8.8,
-      "leading": 1.36,
+      "size": 9.5,
+      "leading": 1.34,
       "dropcap": false,
       "text": "The ash that buried Pompeii set hard around many of the people it killed. In time their bodies decayed, and left hollows in the shape of their last moments, with the bones lying inside.\nBetween 2 and 5 February 1863, digging out a lane that came to be called the Alley of the Skeletons, the archaeologist Giuseppe Fiorelli found four such hollows, and had liquid plaster poured into them. When it had set and the ash was cleared away, there were four people: a man, two women and a girl. “We have death itself moulded and cast,” a writer in the Quarterly Review said in 1864. He noticed the girl, perhaps fifteen, and “her embroidered sandals”, and a big man who seemed to have lain down “to meet death like a brave man”.\nBy 2020, the park says, just over a hundred casts had been made, and the remains of more than a thousand victims found. The writer Luigi Settembrini told Fiorelli: “You have uncovered human pain, and anyone who is human feels it.”"
      }
@@ -454,6 +454,466 @@
       "src": "issues/006-italy/images/p02-hollows.jpg",
       "naturalW": 1772,
       "naturalH": 874
+     }
+    }
+   ]
+  },
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "STRANGE BUT TRUE",
+      "sub": "Nine true stories that sound made up, and five famous ones that are not quite true"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 38,
+      "w": 206.67,
+      "h": 130.3,
+      "treatment": "none",
+      "caption": "The Grand Canal, Venice, about 1875, with the domes of Santa Maria della Salute on the right: a “night view” attributed to Carlo Naya. Pictures like this were often made by day and printed dark. Gondolas wait at their mooring poles in the middle distance (No. 4).",
+      "credit": "ALBUMEN PRINT, ATTRIBUTED TO CARLO NAYA · THE METROPOLITAN MUSEUM OF ART · PUBLIC DOMAIN (CC0)",
+      "src": "issues/006-italy/images/p03-naya.jpg",
+      "naturalW": 2514,
+      "naturalH": 1479
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 220.67,
+      "y": 38,
+      "w": 101.33,
+      "h": 6,
+      "style": "tab",
+      "color": "red",
+      "text": "Nº 1 · SAN MARINO, 1797 AND 1861"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 220.67,
+      "y": 45.5,
+      "w": 101.33,
+      "h": 16,
+      "size": 23,
+      "leading": 0.98,
+      "text": "The tiny republic that insisted on paying for its presents"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 220.67,
+      "y": 63.5,
+      "w": 101.33,
+      "h": 104.5,
+      "columns": 2,
+      "size": 9.5,
+      "dropcap": true,
+      "text": "In February 1797 General Bonaparte, then campaigning in Italy, sent the mathematician Gaspard Monge up the mountain to San Marino, the little republic on Monte Titano. Monge brought the general’s “inviolable friendship”, and an offer: “if any part of your frontier is absolutely necessary to you, I am charged by the General-in-Chief to beg of you to let him know.”\nSan Marino thanked him and said no. It only asked, as an English historian put it in 1879, to be left alone. Had it accepted, he thought, it would have been “swamped in the future ar­range­ment of king­doms”.\nOn 28 February Bonaparte wrote from Modena. He was sending “four field-pieces, of which I make you a present”, and “a thousand measures of corn”. San Marino replied that it would gladly receive the cannons and the corn, but only if it could pay for them.\nIn 1861 the two Captains Regent wrote to Abraham Lincoln, “in our own hand and in English, although we have little knowledge and no practice in the language”: their council had voted to make every President of the United States a citizen for ever. Lincoln, not yet a month into a civil war, replied: “Although your dominion is small, your State is nevertheless one of the most honored, in all history.”"
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 10,
+      "y": 171.5,
+      "w": 312,
+      "h": 1,
+      "thickness": 0.6
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 10,
+      "y": 175,
+      "w": 101.33,
+      "h": 6,
+      "style": "tab",
+      "color": "red",
+      "text": "Nº 2 · NAPLES, 1737"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 182.5,
+      "w": 101.33,
+      "h": 6.5,
+      "size": 17,
+      "leading": 1,
+      "text": "Lava began as a word for rain"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 190.5,
+      "w": 101.33,
+      "h": 54,
+      "columns": 2,
+      "size": 9.5,
+      "dropcap": false,
+      "text": "The word the whole world uses for melted rock began as an Italian word for rain. John Florio’s Italian dictionary of 1598 defines lava as “a running gullet, streame, or gutter sodainly caused by raine”. It comes from lavare, to wash.\nWhen Vesuvius erupted in May 1737, the Neapolitan doctor Francesco Serao wrote a history of the eruption. He described its river of fire as “quel profluvio di materie sciolte e roventi, che i nostri chiamano Lava”: that outpouring of melted, red-hot matter which our people call lava. English borrowed the word, and in 1910 the great etymologist Walter Skeat still called it “a late word”."
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 10,
+      "y": 249.5,
+      "w": 101.33,
+      "h": 6,
+      "style": "tab",
+      "color": "red",
+      "text": "Nº 3 · NAPLES, 1858 AND 1866"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 257,
+      "w": 101.33,
+      "h": 6.5,
+      "size": 17,
+      "leading": 1,
+      "text": "Dreamt of a pizza? Play sixty-three"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 265,
+      "w": 101.33,
+      "h": 67.5,
+      "columns": 2,
+      "size": 9.5,
+      "dropcap": false,
+      "text": "The story everyone knows: in June 1889 Raffaele Esposito, a pizza-maker of Naples, baked for Queen Margherita, named a pizza after her and received the palace’s thanks in a letter. The food historian Zachary Nowak has argued that the letter is a later fake, its handwriting and seal wrong, with no trace of it in the royal records.\nNaples was putting mozzarella and basil on its pizzas long before that. In 1858 Emmanuele Rocco described pizzas topped with grated cheese, lard and “a few leaves of basil”, others with “thin slices of mozzarella”, and some with ham, tomato or clams.\nThe city even dreamt of pizza. A dream-book of 1866 gave the lottery number to play for each dream: pizza with anchovies, 62; with mozzarella, 63; with clams, 73; any pizza, 24. The pizza-maker himself was 77."
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 10,
+      "y": 337.5,
+      "w": 101.33,
+      "h": 6,
+      "style": "tab",
+      "color": "red",
+      "text": "Nº 4 · VENICE"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 345,
+      "w": 101.33,
+      "h": 6.5,
+      "size": 17,
+      "leading": 1,
+      "text": "Why every gondola is black"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 353,
+      "w": 101.33,
+      "h": 55,
+      "columns": 2,
+      "size": 9.5,
+      "dropcap": false,
+      "text": "Venice’s gondolas are black by law. The great families once competed to outshine one another on the water, until a decree of the Senate, usually dated 1562, ordered every gondola painted black.\nAn English traveller at a wedding in Venice around 1800 saw the gondolas make “a fine show, though all of them were painted of a sable hue, in consequence of a sumptuary law, which is very necessary in this place, to prevent an expense which many who could not bear it would incur”. The American consul William Dean Howells quoted him in 1866 and added: “Black is not the color of the gondolas alone, but of all boats in Venetia.”"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 115.33,
+      "y": 175,
+      "w": 101.33,
+      "h": 6,
+      "style": "tab",
+      "color": "red",
+      "text": "Nº 5 · REGGIO EMILIA"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 115.33,
+      "y": 182.5,
+      "w": 101.33,
+      "h": 6.5,
+      "size": 17,
+      "leading": 1,
+      "text": "The bank that lends against cheese"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 115.33,
+      "y": 190.5,
+      "w": 101.33,
+      "h": 50,
+      "columns": 2,
+      "size": 9.5,
+      "dropcap": false,
+      "text": "In Emilia a bank will lend you money against cheese. Credito Emiliano, of Reggio Emilia, takes wheels of Parmigiano Reggiano as security for loans to the dairies that make them, according to many reports over the years, and is said to have done so since 1953.\nThe wheels are pledged, not sold. They sit in the bank’s own warehouses for the life of the loan, ageing all the while, and when the loan is repaid the maker takes them back. A great cheese takes a long time to mature; the loan pays the dairy’s bills while it waits."
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 115.33,
+      "y": 245.5,
+      "w": 101.33,
+      "h": 6,
+      "style": "tab",
+      "color": "red",
+      "text": "Nº 6 · ROME, 44 BC"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 115.33,
+      "y": 253,
+      "w": 101.33,
+      "h": 6.5,
+      "size": 17,
+      "leading": 1,
+      "text": "The cats who live where Caesar died"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 115.33,
+      "y": 261,
+      "w": 101.33,
+      "h": 66,
+      "columns": 2,
+      "size": 9.5,
+      "dropcap": false,
+      "text": "On the Ides of March, 44 BC, Julius Caesar was stabbed to death at a meeting of the Senate, in a hall built by his old rival Pompey. Ar­chae­ol­o­gists believe the back of that hall lies in Largo di Torre Argentina, a sunken square of temple ruins in the middle of Rome, dug out in the late 1920s.\nThe ruins now belong to cats. Strays moved in soon after the excavation, and since the early 1990s volunteers have run a sanctuary among the columns, feeding the cats and caring for them.\nThe Roman biographer Suetonius counted twenty-three wounds. Caesar, he says, gave only a groan at the first. The hall where he fell was ordered shut up, and Augustus later had Pompey’s statue taken out of it."
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 115.33,
+      "y": 332,
+      "w": 101.33,
+      "h": 6,
+      "style": "tab",
+      "color": "red",
+      "text": "Nº 7 · CAMPIONE D’ITALIA"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 115.33,
+      "y": 339.5,
+      "w": 101.33,
+      "h": 12.5,
+      "size": 17,
+      "leading": 1,
+      "text": "An Italian town in the middle of Switzerland"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 115.33,
+      "y": 353.5,
+      "w": 101.33,
+      "h": 50,
+      "columns": 2,
+      "size": 9.5,
+      "dropcap": false,
+      "text": "Campione d’Italia is an Italian town on the shore of Lake Lugano with Switzerland on every side: to drive there from Italy you must go through Switzerland.\nIt stayed Italian, the usual account goes, because in 777 a Lombard landowner left it to the abbey of Sant’Ambrogio in Milan, which held it for nearly a thousand years. When the lands around it became Swiss, Campione stayed with Milan.\nFor decades the town lived like a Swiss one, paying in Swiss francs. Only on 1 January 2020 did a European Union regulation bring it inside the EU’s customs border."
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 220.67,
+      "y": 175,
+      "w": 101.33,
+      "h": 6,
+      "style": "tab",
+      "color": "red",
+      "text": "Nº 8 · FLORENCE, 1630–33"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 220.67,
+      "y": 182.5,
+      "w": 101.33,
+      "h": 6.5,
+      "size": 17,
+      "leading": 1,
+      "text": "Wine through a hole in the wall"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 220.67,
+      "y": 190.5,
+      "w": 101.33,
+      "h": 60,
+      "columns": 2,
+      "size": 9.5,
+      "dropcap": false,
+      "text": "All over old Florence, in the walls of palaces, there are little hatches: buchette del vino, wine windows. Most seem to date from the 1500s, when families with country estates were allowed to sell their own wine from their town houses.\nIn the plague of 1630–33 they came into their own. In 1634 Fran­cesco Ron­di­nelli wrote an account of the epidemic. He describes how the wine-sellers, to avoid handling the flasks of customers who were mostly poor, fitted the little door with a tin pipe. The wine went out through the pipe. The money came in on a copper paddle and went straight into vinegar.\nAbout 180 survive, by the count of the society that records them."
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 220.67,
+      "y": 255.5,
+      "w": 101.33,
+      "h": 6,
+      "style": "tab",
+      "color": "red",
+      "text": "Nº 9 · RAGUSA AND VENICE"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 220.67,
+      "y": 263,
+      "w": 101.33,
+      "h": 6.5,
+      "size": 17,
+      "leading": 1,
+      "text": "Forty days, and tea in the afternoon"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 220.67,
+      "y": 271,
+      "w": 101.33,
+      "h": 99.5,
+      "columns": 2,
+      "size": 9.5,
+      "dropcap": false,
+      "text": "In 1377 the republic of Ra­gusa, now Du­brov­nik, ordered travellers from places with plague to wait thirty days before they entered the city. Venice made the wait forty days: quaranta giorni. Ships from the Ottoman lands, its rules said in the 1700s, were “indispensably subjected to the full quarantine of forty days”. Malta, Howard found, kept ships with foul bills for eighty.\nJohn Howard, the English prison reformer, wanted to try it himself. In the 1780s he sailed from Smyrna on a ship with a “foul bill” of health; it was “sixty days from the time of leaving Smyrna” before he reached Venice. There he was towed in a boat on a ten-foot cord; near the landing the cord was let go, and his boat was “pushed with a pole to the shore”.\nIn the old lazaretto, the city’s plague island, the walls of his room had not been cleaned “probably for half a century”. Against “strong prejudices” he whitewashed them with lime, and made the room “so sweet and fresh, that I was able to drink tea in it in the afternoon”. Over the gateways of two warehouses, carved in stone, stood three saints, Sebastian, Mark and Roch, “reckoned the patrons of this lazaretto”. He stayed forty-two days."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 220.67,
+      "y": 374,
+      "w": 101.33,
+      "h": 91,
+      "fit": "contain",
+      "caption": "Howard’s plan of the old lazaretto, 1789: warehouses (A) and courts (B) for goods, rooms (C) for people, a church, wells and a burying ground.",
+      "credit": "PL. 12, J. HOWARD, AN ACCOUNT OF THE PRINCIPAL LAZARETTOS IN EUROPE, 1789 · WELLCOME COLLECTION · PUBLIC DOMAIN",
+      "src": "issues/006-italy/images/p03-lazaretto.jpg",
+      "naturalW": 1233,
+      "naturalH": 950
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 10,
+      "y": 413,
+      "w": 206.67,
+      "h": 52
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 14,
+      "y": 416,
+      "w": 198.67,
+      "h": 6,
+      "color": "red",
+      "text": "FIVE THINGS THAT ARE NOT QUITE TRUE"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 14,
+      "y": 423.5,
+      "w": 198.67,
+      "h": 40,
+      "columns": 4,
+      "gutter": 4,
+      "size": 8.8,
+      "leading": 1.3,
+      "dropcap": false,
+      "indent": false,
+      "gap": 0.7,
+      "fill": "auto",
+      "text": "“Et tu, Brute?” Caesar’s famous last words are Shakespeare’s. Suetonius says Caesar only groaned, “although some authors relate” that he said to Brutus, in Greek, “You too, my child?”\n“Gondolas are black in mourning for the plague.” Nothing supports it. Every old account gives the reason as a law against extravagance (No. 4).\n“The wine windows were made for the plague.” They are older. The plague of the 1630s found them a new use (No. 8).\n“Venice invented quarantine.” Ragusa’s thirty days of 1377 came first. The forty days, and with them the name, came later (No. 9).\n“San Marino was founded in AD 301.” That is its tradition: a stonecutter called Marinus, hounded by his enemies, became a hermit on the mountain. The Republic’s English historian called the story “shrouded in mystery and legendary accounts”."
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 112.9,
+      "y": 175,
+      "w": 1,
+      "h": 234,
+      "orientation": "v",
+      "thickness": 0.3
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 218.2,
+      "y": 175,
+      "w": 1,
+      "h": 290,
+      "orientation": "v",
+      "thickness": 0.3
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 218.2,
+      "y": 38,
+      "w": 1,
+      "h": 130,
+      "orientation": "v",
+      "thickness": 0.3
      }
     }
    ]
