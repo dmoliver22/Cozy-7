@@ -2026,6 +2026,414 @@
      }
     }
    ]
+  },
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "THE MAN IN THE ICE",
+      "sub": "Ötzi, found in 1991, 92.56 metres inside Italy"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 38,
+      "w": 312,
+      "h": 25,
+      "size": 34,
+      "leading": 1,
+      "text": "They took him for a climber killed in an accident. He had been dead for more than 5,300 years"
+     }
+    },
+    {
+     "add": {
+      "type": "deck",
+      "x": 10,
+      "y": 64,
+      "w": 312,
+      "h": 12,
+      "text": "In 1991 two walkers found a body melting out of the ice high in the Alps. He had his axe, his bow and his fire with him, and ten years later an X-ray showed how he died."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 78,
+      "w": 312,
+      "h": 224,
+      "fit": "contain",
+      "treatment": "none",
+      "caption": "Ötzi and the things he carried, at one-tenth of life size, drawn from the museum’s descriptions and measurements. The shapes are simplified, and the figure stands only for his height. At this scale the border, 92.56 metres from where he lay, would be more than nine metres off the edge of the page.",
+      "credit": "DRAWING: THE WORLD POST · FACTS: SOUTH TYROL MUSEUM OF ARCHAEOLOGY",
+      "src": "issues/006-italy/images/p10-lineup.jpg",
+      "naturalW": 3685,
+      "naturalH": 2528
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 306,
+      "w": 206.67,
+      "h": 159,
+      "columns": 4,
+      "text": "On 19 September 1991 two walkers on holiday from Germany, Erika and Helmut Simon, were 3,210 metres up in the Alps, near a pass on the border between Italy and Austria, when they found a dead man in the ice. Only his upper body stuck out. They told the landlord of the nearest mountain hut, the Similaun refuge, and because the spot was on the border he called both the Austrian police and the Italian carabinieri. Everyone assumed the man was a climber who had had an accident.\nHe was not easy to get out. The next day rescuers failed to free him and gave up in bad weather, taking only his axe down to the valley. The day after, there was no helicopter. The hut’s landlord, Markus Pirpamer, went up to cover the body with a plastic sheet, and two famous moun­tain­eers who came by chance, Rein­hold Messner and Hans Kam­mer­lan­der, studied the leather clothes and the little pots of birch bark. When Pirpamer showed them a sketch of the axe, Messner was the first to suspect that the dead man was very old.\nOn 23 September he was freed with ice picks, in front of a film crew, with no archaeologist there. With him came scraps of leather, string, hide and clumps of hay, a dagger, and a long stick that turned out to be a bow. He was flown by helicopter to Vent, on the Austrian side, and driven in a wooden coffin to the Institute of Fo­ren­sic Med­i­cine in Inns­bruck. The next day a pro­fes­sor of pre­his­to­ry, Konrad Spindler, was called in, and promptly reckoned him “at least 4000 years old”.\nHe was older than that. The man had died more than 5,300 years ago, in the Copper Age, before the pyramids of Egypt were built. He had lain in a gully on the pass, 3 metres by 7, which kept the moving glacier from grinding him up; snow and ice covered him, and in the warm summer of 1991 they melted away from him.\nWhose was he? On 2 October 1991 a survey found that he had lain 92.56 metres from the border, on the Italian side. The border is meant to follow the watershed, but when it was drawn, after South Tyrol became Italian, so much snow lay on the pass that nobody could find exactly where the watershed ran. The border was drawn, the museum says, “incorrectly”, and it still stands. Since 1998 he has been in Bolzano (right).\nFor almost ten years he was thought to have died in an accident. Then, in 2001, a radiologist, Paul Gostner, saw on an X-ray a flint arrowhead in his left shoulder, and the wound where it went in was found in his back. The arrow had cut the artery under his collarbone, and he bled to death within minutes. He had a severe head injury as well, from a fall or a blow. The shaft had been pulled out, by him or by his killer, and the point broke off and stayed in him. A few days before, he had fought someone hand to hand and taken a deep cut between the thumb and forefinger of his right hand.\nHis killer left behind the copper axe, the most valuable thing he had. “Was the motive re­venge, jeal­ousy, hi­er­ar­chy, greed?” the museum asks. “Why on earth did Ötzi flee to the glacier?” Nobody knows.\nWhat he carried shows how he lived. He was right-handed, and short of flint. In a pot of birch bark he carried embers wrapped in fresh maple leaves, which could be kept for hours and fanned into a fire in seconds. His bow was a stave he was still shaping with his axe, and his quiver held two finished arrows and twelve unfinished shafts. He wore goatskin leggings, a bearskin cap, shoes padded with dry grass, and a coat of goat and sheep hide, fur side out, its torn seams mended with grass. There was no wool or woven cloth at all.\nHe died in early summer, when the hop hornbeam was in flower, a tree then found only south of the Alps. Pollen in his gut traces his last 33 hours. His last meal was ibex and deer, with einkorn wheat.\nWhoever followed him up there was never found. The ice kept everything else."
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 218.67,
+      "y": 306,
+      "w": 1,
+      "h": 159,
+      "orientation": "v",
+      "thickness": 0.3
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 220.67,
+      "y": 306,
+      "w": 101.33,
+      "h": 159,
+      "fill": "#f3eee2"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 224.67,
+      "y": 310,
+      "w": 93.33,
+      "h": 5,
+      "style": "tab",
+      "color": "red",
+      "text": "HIS NAME"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 224.67,
+      "y": 317,
+      "w": 93.33,
+      "h": 17,
+      "columns": 1,
+      "size": 9.2,
+      "leading": 1.3,
+      "dropcap": false,
+      "indent": false,
+      "text": "More than 500 nicknames were suggested for him in the first weeks. The one that stuck came from a Viennese journalist, Karl Wendl: Ötzi, after the Ötztal Alps."
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 224.67,
+      "y": 336,
+      "w": 93.33,
+      "h": 5,
+      "style": "tab",
+      "color": "red",
+      "text": "WHERE HE IS NOW"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 224.67,
+      "y": 343,
+      "w": 93.33,
+      "h": 25,
+      "columns": 1,
+      "size": 9.2,
+      "leading": 1.3,
+      "dropcap": false,
+      "indent": false,
+      "text": "Since 1998 Ötzi has lain in the South Tyrol Museum of Archaeology in Bolzano, in a cold cell that copies the glacier: minus 6 °C and 99 per cent humidity. He rests on precision scales, is sprayed with sterile water so that he does not dry out, and visitors see him through a small window."
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 224.67,
+      "y": 371,
+      "w": 93.33,
+      "h": 5,
+      "style": "tab",
+      "color": "red",
+      "text": "HIS RELATIVES"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 224.67,
+      "y": 378,
+      "w": 93.33,
+      "h": 25,
+      "columns": 1,
+      "size": 9.2,
+      "leading": 1.3,
+      "dropcap": false,
+      "indent": false,
+      "text": "His genes have been almost completely read. His ancestors came from Anatolia, in today’s Turkey, about 8,000 years ago. Few people alive share an ancestor with him, and most of them live on Sardinia and Corsica. His mother’s line has died out."
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 224.67,
+      "y": 406,
+      "w": 93.33,
+      "h": 5,
+      "style": "tab",
+      "color": "red",
+      "text": "NOT TRUE"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 224.67,
+      "y": 413,
+      "w": 93.33,
+      "h": 48,
+      "columns": 1,
+      "size": 9.2,
+      "leading": 1.3,
+      "dropcap": false,
+      "indent": false,
+      "gap": 0.5,
+      "text": "“He was found in Austria.” He was carried there. He lay in Italy.\n“He died in an accident.” So everyone thought, until 2001.\n“He was a Stone Age man.” He lived in the Copper Age, though he still used tools of stone.\n“He was a shepherd.” Probably not. Herds were first driven up to these valleys for the summer after his time, the museum says."
+     }
+    }
+   ]
+  },
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "ALL BROTHERS",
+      "sub": "Solferino, 24 June 1859: the women of Castiglione, and the book that began the Red Cross"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 38,
+      "w": 312,
+      "h": 25,
+      "size": 34,
+      "leading": 1,
+      "text": "The women of Castiglione nursed friend and enemy alike. The man who helped them started the Red Cross"
+     }
+    },
+    {
+     "add": {
+      "type": "deck",
+      "x": 10,
+      "y": 64,
+      "w": 312,
+      "h": 12,
+      "text": "After the battle of Solferino, thousands of wounded men were carried into one small town in Lombardy. Its women cared for them all, whichever side they had fought on, and a visitor from Geneva worked beside them and wrote it down."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 78,
+      "w": 206.67,
+      "h": 160,
+      "fit": "contain",
+      "treatment": "none",
+      "caption": "The battlefield and the road of the wounded, drawn from the places Henry Dunant names. The quotations are his, from the English translation of 1911; Montichiari is his Montechiaro.",
+      "credit": "MAP: THE WORLD POST · PLACES: GEONAMES (CC BY 4.0) · LAKE AND RIVER: NATURAL EARTH",
+      "src": "issues/006-italy/images/p11-road.jpg",
+      "naturalW": 2441,
+      "naturalH": 1724
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 220.67,
+      "y": 78,
+      "w": 101.33,
+      "h": 160,
+      "fit": "contain",
+      "treatment": "none",
+      "caption": "Geneva, 1862. Between the rules: “Ne se vend pas”, not for sale.",
+      "credit": "WELLCOME COLLECTION · PUBLIC DOMAIN",
+      "src": "issues/006-italy/images/p11-title.jpg",
+      "naturalW": 1000,
+      "naturalH": 1800
+     }
+    },
+    {
+     "add": {
+      "type": "pullquote",
+      "x": 10,
+      "y": 241,
+      "w": 312,
+      "h": 30,
+      "style": "rules",
+      "size": 40,
+      "color": "#B5121B",
+      "text": "“Tutti fratelli.” All are brothers.",
+      "attribution": "What the women of Castiglione said as they nursed the wounded of both sides"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 275,
+      "w": 206.67,
+      "h": 190,
+      "columns": 4,
+      "text": "On Friday 24 June 1859 three armies fought across the hills and plains south of Lake Garda. The French, under their emperor, Napoleon III, and the Sardinians, under their king, Victor Emmanuel II, were driving the Austrians out of Lombardy. Austria’s emperor, Francis Joseph, was there too. A man who came to help the wounded wrote: “Three hundred thousand men are standing face to face. The line of battle is ten miles long.” They fought for more than fifteen hours, through mulberry trees laced with vines, in fierce heat. By his count about 40,000 men were killed or wounded, and more than 40,000 more fell sick from exhaustion and the heat.\nHe was Henry Dunant, a man of about thirty from Geneva. He had no part in the war; he was, in his own words, a “simple touriste”, just a tourist.\nMost of the wounded were carried to Castiglione delle Stiviere, a small town where the French had set up their field hospital. They came in carts and on mules, and every jolt hurt them afresh. “Every quarter of an hour” another convoy arrived. “Many die during the transportation,” and the dead were laid by the side of the road. From Ca­sti­glio­ne the wounded were meant to go on to the hospitals of Brescia and other cities, but there were too few wagons, so they waited there for days. Hospital, monastery, barracks, churches, courtyards and parks all filled up with men lying on straw.\nDunant chose the church that seemed to have the least help, the Chiesa Maggiore. “Nearly five hundred soldiers are crowded together on the straw,” he wrote, and a hundred more lay in the park outside. By Sunday morning he had found women of the town to help. They went from man to man with jars and pitchers of clear water, for drinking and for bathing wounds. Some, he wrote, were “good-hearted old women”; others were “charming young girls”. The boys of the neighbourhood ran between the church and the springs with buckets, pitchers and jars.\n“There is water; there is food,” he wrote, “and nevertheless the wounded are dying of hunger and thirst. There is much lint, but not enough hands.” Shirts and bandages ran out. He bought new shirts and sent his coachman to Brescia for supplies (right).\nStrangers joined in: an old naval officer, an Italian priest, a Parisian journalist, and a Swiss mer­chant from Neu­châ­tel who stayed for two days, bandaging wounds and writing letters of farewell for the dying. Some Eng­lish tour­ists came in to look and were kept “almost by force”. Two other Eng­lish­men handed out cigars to the Austrians. Some could not bear it and left. One tourist fainted.\nFor Austrian prisoners lay in the same church. Some tore off their bandages, not trusting the care they were given. One, about nineteen years old, had lost an eye and had not eaten for two days. When he was sent on to Brescia he pressed the women’s hands to his lips and begged them not to abandon him. Another, not yet twenty, had perfectly white hair. His comrades said it had turned white during the battle.\nThe women saw that he made no difference between one nation and another, and they did the same. “Tutti fratelli,” they said: all are brothers. “Honor to these compassionate women,” he wrote, “to these young girls of Castiglione!”\nBack in Geneva he wrote it all down. Un Souvenir de Solférino was printed there in 1862, with “Ne se vend pas”, not for sale, on its title page (above). Near the end it asked a question: could not every country, in peacetime, form societies of volunteers to nurse the wounded in war, “without dis­tinc­tion of na­tion­al­ity”?\nGeneva took him at his word. On 9 February 1863 the city’s Society of Public Utility took up his proposal and named a committee to study it. That October, delegates from 14 governments met there for four days. On 22 August 1864, envoys signed the Geneva Convention in the city hall. Field hospitals and the people who worked in them were to be neutral, and their flags and armbands would carry one sign: “a red cross on a white ground”.\nDunant did not prosper. He spent everything he had on the cause, travelling all over Europe, and for years nobody heard of him. He was found at last in the Swiss village of Heiden, living in a home for old men on a small pension. In 1901 he shared the first Nobel Peace Prize with Fré­dé­ric Passy. He died at Heiden on 31 October 1910.\nIn effect, what the women said had become law. The treaty’s sixth article says that wounded or sick soldiers shall be cared for “to whatever nation they may belong”."
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 218.67,
+      "y": 275,
+      "w": 1,
+      "h": 190,
+      "orientation": "v",
+      "thickness": 0.3
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 220.67,
+      "y": 275,
+      "w": 101.33,
+      "h": 190,
+      "fill": "#f3eee2"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 224.67,
+      "y": 279,
+      "w": 93.33,
+      "h": 76,
+      "fit": "contain",
+      "treatment": "none",
+      "caption": "Henry Dunant in old age, from the English translation of his book published in Philadelphia in 1911.",
+      "credit": "PUBLIC DOMAIN",
+      "src": "issues/006-italy/images/p11-dunant.jpg",
+      "naturalW": 721,
+      "naturalH": 754
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 224.67,
+      "y": 359,
+      "w": 93.33,
+      "h": 5,
+      "style": "tab",
+      "color": "red",
+      "text": "THE COACHMAN’S SHOPPING"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 224.67,
+      "y": 366,
+      "w": 93.33,
+      "h": 27,
+      "columns": 1,
+      "size": 9.2,
+      "leading": 1.3,
+      "dropcap": false,
+      "indent": false,
+      "text": "On Monday 27 June Dunant sent his coachman to Brescia. He came back a few hours later, his carriage loaded with sponges, linen, pins, cigars, tobacco, camomile, mallow, sambuca, oranges, sugar and lemons. Now there was lemonade for the thirsty, and mallow-water for washing wounds."
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 224.67,
+      "y": 397,
+      "w": 93.33,
+      "h": 5,
+      "style": "tab",
+      "color": "red",
+      "text": "THE GENTLEMAN IN WHITE"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 224.67,
+      "y": 404,
+      "w": 93.33,
+      "h": 27,
+      "columns": 1,
+      "size": 9.2,
+      "leading": 1.3,
+      "dropcap": false,
+      "indent": false,
+      "text": "Afterwards, some of the men he had nursed met Dunant again, crippled now, and stopped to thank him. “We called you ‘the gentleman in white’,” one told him, “for you were always dressed entirely in white. It is true the weather did not fail to be hot.”"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 224.67,
+      "y": 435,
+      "w": 93.33,
+      "h": 5,
+      "style": "tab",
+      "color": "red",
+      "text": "AND THE TOWNSPEOPLE"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 224.67,
+      "y": 442,
+      "w": 93.33,
+      "h": 22,
+      "columns": 1,
+      "size": 9.2,
+      "leading": 1.3,
+      "dropcap": false,
+      "indent": false,
+      "text": "“Inhabitants of the country who may bring help to the wounded shall be respected and shall remain free.” Article 5 of the Geneva Convention, 1864, in the English that Clara Barton printed in 1898."
+     }
+    }
+   ]
   }
  ]
 }
