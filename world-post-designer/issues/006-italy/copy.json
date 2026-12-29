@@ -3486,6 +3486,421 @@
      }
     }
    ]
+  },
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "NEXT MONTH",
+      "sub": "Peru next, the day Padua’s cathedral filled to hear a woman examined, two clarifications, and goodbye until July"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 10,
+      "y": 38,
+      "w": 312,
+      "h": 7,
+      "text": "NEXT MONTH · ISSUE 007 · PERU",
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 46,
+      "w": 312,
+      "h": 14,
+      "size": 32,
+      "leading": 1,
+      "text": "Peru, and the small boy who showed the explorer round"
+     }
+    },
+    {
+     "add": {
+      "type": "deck",
+      "x": 10,
+      "y": 61,
+      "w": 312,
+      "h": 12,
+      "text": "Issue 007 climbs into the Andes on 1 July: the farmers already living at Machu Picchu, accounts kept in knotted string, runners who shouted the news along the road, and the potato."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 115.33,
+      "y": 76,
+      "w": 206.67,
+      "h": 155,
+      "fit": "cover",
+      "caption": "Machu Picchu after the forest was cleared, photographed by Hiram Bingham: “the rows of windowed houses that had been hidden for centuries beneath the tropical forest”, as his caption put it in 1913.",
+      "credit": "PHOTO: HIRAM BINGHAM · NATIONAL GEOGRAPHIC, APRIL 1913 · PUBLIC DOMAIN",
+      "src": "issues/006-italy/images/p16-machupicchu.jpg",
+      "naturalW": 2515,
+      "naturalH": 1788
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 10,
+      "y": 76,
+      "w": 101.33,
+      "h": 7,
+      "text": "IN ISSUE 007",
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 84,
+      "w": 101.33,
+      "h": 6,
+      "size": 12.5,
+      "leading": 1,
+      "text": "Who got there first"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 90,
+      "w": 101.33,
+      "h": 42,
+      "columns": 1,
+      "size": 9.5,
+      "gap": 0,
+      "dropcap": false,
+      "indent": false,
+      "justify": true,
+      "text": "On a wet 24 July 1911 the American explorer Hiram Bingham paid a farmer, Melchor Arteaga, “three or four times the ordinary daily wage” to show him some ruins. He crossed the river on hands and knees, over logs lashed with vines. Up on the ridge two farmers, Richarte and Alvarez, were already growing crops on the old terraces. They gave him water and sweet potatoes, and sent a small boy to lead him into “a maze of beautiful granite houses”: Machu Picchu. On one of its walls a Peruvian, Lizárraga, had already scrawled his name, in 1902."
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 133.5,
+      "w": 101.33,
+      "h": 6,
+      "size": 12.5,
+      "leading": 1,
+      "text": "Accounts in knotted string"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 139.5,
+      "w": 101.33,
+      "h": 23.5,
+      "columns": 1,
+      "size": 9.5,
+      "gap": 0,
+      "dropcap": false,
+      "indent": false,
+      "justify": true,
+      "text": "The Incas kept accounts in knots on coloured strings. Villagers, wrote the Jesuit José de Acosta in 1590, brought theirs to prove that an officer owed them for “so many egges”, “a henne” and “two burdens of grasse for his horse”. In 1912 Leland Locke showed the knots were numbers, counted in tens like ours."
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 164.5,
+      "w": 101.33,
+      "h": 6,
+      "size": 12.5,
+      "leading": 1,
+      "text": "The runners who shouted the news"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 170.5,
+      "w": 101.33,
+      "h": 23.5,
+      "columns": 1,
+      "size": 9.5,
+      "gap": 0,
+      "dropcap": false,
+      "indent": false,
+      "justify": true,
+      "text": "Every half-league along the Inca road, wrote Cieza de León in 1553, stood a little house with two runners. Each called the news out to the next before he reached him. So, Acosta wrote, there was always sea fish in Cusco two days old, though the sea was over a hundred leagues away."
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 195.5,
+      "w": 101.33,
+      "h": 6,
+      "size": 12.5,
+      "leading": 1,
+      "text": "The potato"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 201.5,
+      "w": 101.33,
+      "h": 23.5,
+      "columns": 1,
+      "size": 9.5,
+      "gap": 0,
+      "dropcap": false,
+      "indent": false,
+      "justify": true,
+      "text": "The potato was first grown in Peru, a genetic study concluded in 2005. In the high Collao, Cieza wrote, people dried theirs in the sun to keep from one harvest to the next, and Spaniards went home rich “by merely taking these chuñus to sell at the mines of Potosi”."
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 226,
+      "w": 101.33,
+      "h": 5,
+      "columns": 1,
+      "size": 9.5,
+      "gap": 0,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "italic": true,
+      "text": "Also in Issue 007: what things cost in soles, and the map."
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 10,
+      "y": 235.5,
+      "w": 312,
+      "h": 1,
+      "orientation": "horizontal",
+      "thickness": 0.6
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 10,
+      "y": 239,
+      "w": 206.67,
+      "h": 7,
+      "text": "ON THIS DAY · 25 JUNE 1678 · PADUA",
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 247,
+      "w": 206.67,
+      "h": 12,
+      "size": 24,
+      "leading": 1,
+      "text": "The crowd that came to watch a woman become a doctor"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 261,
+      "w": 206.67,
+      "h": 73,
+      "columns": 3,
+      "size": 9.5,
+      "dropcap": true,
+      "text": "On 25 June 1678 the University of Padua examined a woman.\nElena Lucrezia Cornaro Piscopia, born in Venice on 5 June 1646, was the daughter of a Procurator of St Mark’s, one of Venice’s highest offices. Tutors came to teach her Spanish, French, Greek old and new, and Hebrew, and then philosophy and theology. It was her father who wanted the degree. Her biographer, Massimiliano Deza, wrote in 1686 that she refused more than once, and gave in only out of obedience to him.\nTo spare her a crowd, her father chose a day after the feast of St Anthony and Padua’s fair. It was the vacation, and messengers had to be sent round the countryside to fetch the professors. The news went with them. The nobility of Padua came, and ladies, gentlemen and clergy from other cities, above all from Venice, so many that the examination was moved from its usual place into the cathedral, where a little pulpit was set up beside the altar of the Virgin.\nShe arrived through packed streets “almost lost, and beside herself”, sure she had forgotten everything she had prepared. She knelt at the altar, and her calm came back. Then she explained a passage of Aristotle in elegant Latin, and “many thousands of people hung on her words”. Applause interrupted her again and again. She was made a Mistress and Doctor of Arts and Philosophy, in a doctor’s gown, with a crown of laurel on her head: the first woman known to have taken a doctorate at a university. “The laurel of a doctorate on a man’s brow is an ornament,” Deza wrote; “on a woman’s brow it is a miracle.”\nShe had studied theology too, and learned men in Italy and France argued over whether a woman could be a doctor of it, some quoting St Paul against it. Then she fell ill, which settled the matter, Deza wrote, in favour of her modesty. She died in 1684, aged 38."
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 220.67,
+      "y": 239,
+      "w": 101.33,
+      "h": 95,
+      "fill": "#ffffff",
+      "border": 0.4,
+      "borderColor": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 224.67,
+      "y": 242,
+      "w": 93.33,
+      "h": 6,
+      "color": "red",
+      "text": "THE DEGREE, AS DEZA PRINTED IT IN 1686"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 224.67,
+      "y": 250,
+      "w": 93.33,
+      "h": 36,
+      "columns": 1,
+      "size": 9.8,
+      "leading": 1.34,
+      "gap": 0,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "italic": true,
+      "text": "… eamdem Illustrissimam Dominam Helenam Lucretiam Cornaram Piscopiam, Virginem quidem doctissimam … Artium Liberalium & Philosophiae Magistram ac Doctricem in Dei Nomine approbamus … Datum & actum Paduae in Ecclesia Cathedrali, in Sacello Beatae Mariae Virginis, loco praeter solitum ob nimiam Populi frequentiam ad examen electo."
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 224.67,
+      "y": 289,
+      "w": 93.33,
+      "h": 42,
+      "columns": 1,
+      "size": 9.8,
+      "leading": 1.32,
+      "gap": 0,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "“… we approve the said most illustrious Lady Elena Lucrezia Cornaro Piscopia, a most learned maiden, as Mistress and Doctor of the Liberal Arts and of Philosophy, in the name of God … Given and done at Padua in the cathedral church, in the chapel of the Blessed Virgin Mary, a place chosen for the examination against custom, because of the very great crowd of people.”"
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 10,
+      "y": 337.5,
+      "w": 312,
+      "h": 1,
+      "orientation": "horizontal",
+      "thickness": 0.6
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 10,
+      "y": 341,
+      "w": 101.33,
+      "h": 7,
+      "text": "CLARIFICATIONS & LETTERS",
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 350,
+      "w": 101.33,
+      "h": 115,
+      "columns": 1,
+      "size": 9.5,
+      "leading": 1.4,
+      "gap": 0.3,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "Clarifications. The back page of Issue 005 promised you two things about Italy that this issue tells more exactly. Neither was wrong; both were less than the whole story.\nWe wrote that the same couplet turns up on three different walls of Pompeii. It does, but in full on only two, in the Basilica and the amphitheatre; on the third, in the Large Theatre, someone wrote just its first line (page 1).\nWe wrote that since 1841 Galileo’s finger has been on show in Florence. So it has, but it was on show in Florence before that too: it had long been kept in the Laurentian Library (page 5).\nThe rest of that page holds: the admiral who sailed towards Vesuvius is on page 2, the lava that came over the walls of Catania on page 4, the map on pages 8 and 9, and what things cost in euros on page 14.\nLetters. We read everything. If you know a true story about a country we have not yet visited, or have one to add, write to us at the address on our website. If a date, a name or a translation in this issue is wrong, we would rather hear it from you than from nobody. Letters chosen for print may be shortened, and we print a writer’s name and town unless asked not to."
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 115.33,
+      "y": 341,
+      "w": 101.33,
+      "h": 124,
+      "fill": "#f3eee2",
+      "border": 0
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 120.33,
+      "y": 346,
+      "w": 91.33,
+      "h": 7,
+      "text": "SUBSCRIBE, AND COLLECT EVERY EDITION",
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 120.33,
+      "y": 355,
+      "w": 91.33,
+      "h": 105,
+      "columns": 1,
+      "size": 12,
+      "leading": 1.5,
+      "gap": 0.4,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "One country. One newspaper. A month of extraordinary true stories, each printed with the date and the place it happened.\nThe World Post is published once a month on real newsprint, one country to an issue. The simplest way to keep every country is to subscribe. Twelve issues are delivered flat, each year’s map pages ready to pull out and pin up. The first year, one country a month: Japan, Egypt, Ireland, Mexico, Iceland, Italy, Peru, India, Kenya, China, Australia and Ethiopia.\nDetails of how to subscribe, and of gift subscriptions, are on our website."
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 220.67,
+      "y": 341,
+      "w": 101.33,
+      "h": 7,
+      "text": "HOW THIS PAPER IS MADE",
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 220.67,
+      "y": 350,
+      "w": 101.33,
+      "h": 115,
+      "columns": 1,
+      "size": 9.2,
+      "leading": 1.4,
+      "gap": 0.3,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "The World Post is written, checked and laid out once a month, one country at a time, on sixteen pages of 332 by 475 millimetres.\nEvery story is researched from the record: the documents themselves where they survive, the museums and libraries that hold them, the newspapers of the day and the scholars who have studied them. Where the sources disagree, or the evidence is thin, or we could not reach the document itself, the sentence says so. We print rumour as rumour, and legend as legend. Nothing in this issue depends on the month it was printed except the two dated panels on page 14. Translations from Italian, Latin and French are our own unless a translator is named.\nThe pictures come from collections that have placed them in the public domain or released them under open licences, chiefly the Wellcome Collection, the Smithsonian Libraries, NASA, the Metropolitan Museum of Art and the libraries whose old books the Internet Archive has scanned. Where photographing an Italian monument might have needed the state’s permission, we drew it. The maps and diagrams are drawn for the paper, chiefly from Natural Earth, GeoNames and OpenStreetMap: © OpenStreetMap contributors, under the Open Database Licence.\nIssue 006 was researched and written in December 2026. The research notes and sources are kept with the issue; readers who want to see them can ask."
+     }
+    }
+   ]
   }
  ]
 }
