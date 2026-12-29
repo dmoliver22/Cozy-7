@@ -1,7 +1,7 @@
 // Issue 006 · page 8 · THE MAP, left half: Italy at 1:3,250,000 across the spread, every place in this issue numbered.
 // The drawing is drawings/wall_map.py, 624 x 420 mm, cut at the fold (13.1 E). Its header gives the source of every layer;
 // research_notes/verify-map.md gives the source of every position (GeoNames, Natural Earth, the Civil Protection list).
-// The one-line descriptions repeat what the pages say. Pages 10 to 16 are as planned and must be rechecked once written:
+// The one-line descriptions repeat what the pages say. Rechecked against pages 10 to 16 as written (29 Dec 2026):
 // every page that tells part of a place's story is listed; passing mentions are not. The map's PLACES list must match.
 // Italy in numbers (sources in research_notes/verify-V3-official-figures.md and verify-map.md):
 //   302,110 km2: ISTAT, the sum of the comuni at 31 Dec 2021 (302,109.6). 58,907,354 people at 31 Dec 2025 (ISTAT,
@@ -12,21 +12,21 @@
 
 const places = `The red numbers follow the pages. The figures at the end of each line are the pages to turn to.
 1\u00a0·\u00a0Pompeii: the walls that talk, and the last day\u00a0·\u00a01,\u00a02
-2\u00a0·\u00a0Naples: the pizzas of 1858, and the king’s scroll unrollers\u00a0·\u00a01,\u00a03,\u00a07
+2\u00a0·\u00a0Naples: the pizzas of 1858, the scroll unrollers, the macaroni-eaters and the dream numbers\u00a0·\u00a01,\u00a03,\u00a07,\u00a014,\u00a015
 3\u00a0·\u00a0Misenum: where the nephew watched the cloud\u00a0·\u00a02
 4\u00a0·\u00a0Stabiae: where the admiral died\u00a0·\u00a02
 5\u00a0·\u00a0San Marino: the republic that paid for its presents\u00a0·\u00a03
-6\u00a0·\u00a0Rome: Caesar’s cats, and Galileo on his knees\u00a0·\u00a03,\u00a05
+6\u00a0·\u00a0Rome: Caesar’s cats, Galileo on his knees, the republic, and the first Children’s House\u00a0·\u00a03,\u00a05,\u00a012,\u00a013
 7\u00a0·\u00a0Venice: black gondolas, forty days, and the high water\u00a0·\u00a03,\u00a05,\u00a09
 8\u00a0·\u00a0Reggio Emilia: the bank that lends against cheese\u00a0·\u00a03
 9\u00a0·\u00a0Campione d’Italia: the Italian town inside Switzerland\u00a0·\u00a03
-10\u00a0·\u00a0Florence: the wine windows, and Galileo’s grave\u00a0·\u00a03,\u00a05
+10\u00a0·\u00a0Florence: the wine windows, Galileo’s grave, and Artusi’s kitchen\u00a0·\u00a03,\u00a05,\u00a014
 11\u00a0·\u00a0Dubrovnik, once Ragusa: the first quarantine, 1377\u00a0·\u00a03
 12\u00a0·\u00a0Catania: the city the lava reached in 1669\u00a0·\u00a04
 13\u00a0·\u00a0Nicolosi: where the eruption of 1669 broke out\u00a0·\u00a04
-14\u00a0·\u00a0Padua: where Galileo turned his telescope on the sky\u00a0·\u00a05
+14\u00a0·\u00a0Padua: Galileo’s telescope, and the first woman doctor\u00a0·\u00a05,\u00a016
 15\u00a0·\u00a0Siena: Galileo’s first stop after the trial\u00a0·\u00a05
-16\u00a0·\u00a0Pisa: the tower they saved by taking earth away\u00a0·\u00a06
+16\u00a0·\u00a0Pisa: the tower they saved by taking earth away, and Fibonacci\u00a0·\u00a06,\u00a015
 17\u00a0·\u00a0Herculaneum: the library burnt to charcoal\u00a0·\u00a07
 18\u00a0·\u00a0Pozzuoli: the ground that rises and falls\u00a0·\u00a09
 19\u00a0·\u00a0Tisenjoch: where the Iceman lay for more than 5,300 years\u00a0·\u00a010
@@ -50,8 +50,8 @@ export default {
     { add: { type: 'box', x: 14, y: 42, w: 98, h: 62, fill: '#ffffff', border: 0.3 } },
     { add: { type: 'kicker', x: 18, y: 46, w: 90, h: 7, text: 'ITALY IN NUMBERS', color: 'ink' } },
     { add: { type: 'body', x: 18, y: 55, w: 90, h: 47, columns: 1, size: 9.2, leading: 1.28, gap: 0.6, dropcap: false, indent: false, justify: false, text: numbers } },
-    { add: { type: 'box', x: 14, y: 122, w: 98, h: 222, fill: '#ffffff', border: 0.3 } },
+    { add: { type: 'box', x: 14, y: 122, w: 98, h: 236, fill: '#ffffff', border: 0.3 } },
     { add: { type: 'kicker', x: 18, y: 126, w: 90, h: 7, text: 'PLACES IN THIS ISSUE', color: 'ink' } },
-    { add: { type: 'body', x: 18, y: 135, w: 90, h: 206, columns: 1, size: 9.4, leading: 1.3, gap: 1.0, dropcap: false, indent: false, justify: false, text: places } }
+    { add: { type: 'body', x: 18, y: 135, w: 90, h: 220, columns: 1, size: 9.4, leading: 1.3, gap: 1.0, dropcap: false, indent: false, justify: false, text: places } }
   ]
 };

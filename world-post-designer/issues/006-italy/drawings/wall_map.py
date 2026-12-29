@@ -276,21 +276,21 @@ def site(num, name, page, x, y, side='e', dx=0, dy=0, tside=None, dot=True, r=2.
 cx, cy = pr(*GN['Rome'])
 o.append(f'<rect x="{cx-1.3:.2f}" y="{cy-1.3:.2f}" width="2.6" height="2.6" fill="{INK}" stroke="#fff" stroke-width="0.3"/>')
 
-# (number, name, pages, place, side, dx, dy, text side). Numbers follow the pages; pages 10 to 16 are as planned and
-# are rechecked when those pages are set. The Bay of Naples (1 to 4, 17, 18) is drawn in the inset.
+# (number, name, pages, place, side, dx, dy, text side). Numbers follow the pages; the page references were rechecked
+# against pages 10 to 16 as written. The Bay of Naples (1 to 4, 17, 18) is drawn in the inset.
 PLACES = [
     (5, 'San Marino', 'page 3', 'San Marino', 'nw', 0, -1, 'w'),
     (6, 'Rome', 'pages 3, 5, 12, 13', 'Rome', 'nw', -1, -1, 'w'),
     (7, 'Venice', 'pages 3, 5, 9', 'Venice', 'n', 2, -3, 'w'),
     (8, 'Reggio Emilia', 'page 3', 'Reggio Emilia', 'sw', -1, 1, 'w'),
     (9, 'Campione d’Italia', 'page 3', "Campione d'Italia", 'w', -1, 0, None),
-    (10, 'Florence', 'pages 3, 5', 'Florence', 's', 0, 0.5, 'w'),
+    (10, 'Florence', 'pages 3, 5, 14', 'Florence', 's', 0, 0.5, 'w'),
     (11, 'Dubrovnik', 'page 3', 'Dubrovnik', 'se', 1, 2, 'e'),
     (12, 'Catania', 'page 4', 'Catania', 'e', 1, 1, None),
     (13, 'Nicolosi', 'page 4', 'Nicolosi', 'ne', 4, -2, 'e'),
     (14, 'Padua', 'pages 5, 16', 'Padua', 'sw', -2, 2, 'w'),
     (15, 'Siena', 'page 5', 'Siena', 'sw', -1, 1, 'w'),
-    (16, 'Pisa', 'page 6', 'Pisa', 'w', -1, 0, None),
+    (16, 'Pisa', 'pages 6, 15', 'Pisa', 'w', -1, 0, None),
     (19, 'Tisenjoch', 'page 10', 'Tisenjoch', 'w', -1, 0, None),
     (20, 'Bolzano', 'page 10', 'Bolzano', 'e', 0, 0, None),
     (21, 'Solferino', 'page 11', 'Solferino', 'ne', 1, -1, 'e'),
