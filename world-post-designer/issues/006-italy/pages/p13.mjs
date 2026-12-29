@@ -22,6 +22,14 @@
 // - pp. 286-289: Signorina Bettini's Children's House; the December day on the roof; "I can write! I can write!"; hand,
 //   chimney, roof; "Give me the chalk. I can write too."; "a carpet of written signs"; the hen; the crust of the loaves; the
 //   child asleep with paper and pencil; "as if we walked in a dream".
+// - Added on a second pass, each read in the same text: the candle lit to count money from a mutual-aid society, the
+//   "underpaid, often unemployed workingman" and the man under surveillance after prison (pp. 49, 51); the cost met from the
+//   savings on repairs, mothers "with a feeling of great relief and freedom" (pp. 60-61); the washstand "so low that it can be
+//   used by even a three-year-old child" and each child's cupboard (p. 81); "how to see objects with their hands" (p. 267) and
+//   "made a great impression upon me" (p. 268); the first-elementary children's "pages of vertical strokes" (p. 268; the book
+//   misprints "the whole mouth of October", quoted here as "month"); Fedeli showing the case "laughing, and excusing herself"
+//   (p. 270); "laboriously working" (p. 270); "In a fury at being thwarted" and the note-book (p. 289); "not gradually,
+//   but in an explosive way" (p. 288).
 // - Plates: frontispiece and the plate facing p. 282 (B), from the Wellcome Collection's copy (b32763815, Public Domain Mark).
 //   The plates of materials marked "Copyright, 1912, by Carl R. Byoir" are not used.
 // Not used: the street of the first house; the number of children in it; the year of the roof-terrace day (not stated); the

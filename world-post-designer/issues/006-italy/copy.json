@@ -2787,6 +2787,382 @@
      }
     }
    ]
+  },
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "THE TABLE",
+      "sub": "Artusi’s cookbook and his two cats, the macaroni-eaters of Naples, three recipes, the month ahead and what things cost"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 38,
+      "w": 312,
+      "h": 25,
+      "size": 34,
+      "text": "Publishers turned his cookbook down. He printed it himself, and dedicated it to his two cats"
+     }
+    },
+    {
+     "add": {
+      "type": "deck",
+      "x": 10,
+      "y": 64,
+      "w": 312,
+      "h": 12,
+      "text": "In 1891 Pellegrino Artusi of Florence paid for a thousand copies of his recipes, sure they would flop. They did not. His story, in his own words, with his cats, his tomato sauce and the macaroni-eaters of Naples."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 79,
+      "w": 101.33,
+      "h": 172,
+      "fit": "cover",
+      "treatment": "none",
+      "caption": "I mangia-maccaroni, “the macaroni-eaters”: drawn by Filippo Palizzi, engraved on copper by Saro Cucinotta and coloured, for De Bourcard’s book on the customs of Naples (1858).",
+      "credit": "INSTITUTE OF LITERARY RESEARCH, POLISH ACADEMY OF SCIENCES · PUBLIC DOMAIN",
+      "src": "issues/006-italy/images/p14-mangia.jpg",
+      "naturalW": 1233,
+      "naturalH": 1843
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 115.33,
+      "y": 79,
+      "w": 206.67,
+      "h": 99,
+      "columns": 4,
+      "size": 9.5,
+      "text": "For years Pellegrino Artusi tried out recipes in his kitchen in Florence and wrote them down. When the book was done he showed it to a learned friend, Francesco Trevisan, a teacher of literature from Verona. Trevisan read it and passed sentence: “This is a book that will have little success.”\nDismayed but not convinced, Artusi took it to a publishing house in Florence where he had spent a good deal on earlier books of his, and gave the owners dinner to help them decide. They enjoyed it. Then, after a great deal of dithering, one of them said that if Doney had written it, it could be taken seriously. Publishers, thought Artusi, cared only that a book bore a famous name. If Doney had written it, he replied, nobody would understand a word.\nA publisher in Milan answered: “We don’t deal in cookery books.” A third offered 200 lire for the book and the author’s rights. Artusi flew into a rage, “which there is no need to repeat”. He paid the printer, Salvadore Landi, himself and, expecting “a solemn fiasco”, had only a thousand copies printed. That first edition, of 1891, had 475 recipes.\nIt began badly. He gave two copies to a charity fair in his home town, Forlimpopoli, and the winners made fun of them and sold them to the tobacconist. A magazine in Rome listed it among books received and got the title wrong.\nThen Professor Paolo Mantegazza took it up. “With this book you have done a good deed,” he told Artusi, “and so I wish you a hundred editions.” “Too many, too many!” Artusi answered. “I would settle for two.” The second edition, again of a thousand copies, sold faster; the third was of two thousand, the fourth and fifth of three thousand each. The poet Lorenzo Stecchetti wrote that a relative had thanked him for it: “At last we have a cookery book and not a book of cannibalism, because all the others say: take your liver, cut it into slices, etc.”\nArtusi wrote as he cooked, plainly. “Cooking is a little rascal,” his preface begins: “it often drives you to despair, but it gives pleasure too.” He warned that most cookery books were “misleading or incomprehensible”, the Italian ones above all. You need not be born “with a saucepan on your head”: all it takes is love of it, a lot of attention and the habit of being exact. The edition of 1922, sold by his heirs, held 790 recipes."
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 115.33,
+      "y": 182,
+      "w": 206.67,
+      "h": 69,
+      "fill": "#f3eee2",
+      "border": 0
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 118.33,
+      "y": 185,
+      "w": 44,
+      "h": 63,
+      "fit": "cover",
+      "treatment": "none",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/006-italy/images/p14-dedica.jpg",
+      "naturalW": 536,
+      "naturalH": 747
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 166.32999999999998,
+      "y": 185,
+      "w": 105,
+      "h": 6,
+      "color": "red",
+      "text": "TO TWO OF MY BEST FRIENDS"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 166.32999999999998,
+      "y": 191.5,
+      "w": 112,
+      "h": 57,
+      "columns": 2,
+      "gutter": 4,
+      "size": 8.4,
+      "leading": 1.3,
+      "gap": 0.3,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "Our translation:\nTo two of my best friends, with snow-white coats, Biancani and Sibillone, I dedicate this book. To you who, free of envy and spite, and never bored, keep me constant company; to you who, when I was in the kitchen trying out these dishes, rubbed against my legs with your little tails in the air, longing to be the first to give me your opinion; to you who, unlike the rest of your kind, cannot be called traitors, and who, if you are guilty of the odd theft, were led astray only by the irresistible pull of a piece of cheese or a quarter of roast chicken; … to you, finally, who often make me laugh with your antics and your nimble, graceful leaps, and have never left on my hands the marks of unkindness.\nIt never says what they were. A later edition does: “my dearest friend Sibillone, when he had indigestion, went a day or two without eating and walked it off on the roofs.” At the foot of the dedication sits a small cat on the moon (right): a black one, though his were white."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 286,
+      "y": 196,
+      "w": 30,
+      "h": 41,
+      "fit": "contain",
+      "treatment": "none",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/006-italy/images/p14-cat.jpg",
+      "naturalW": 364,
+      "naturalH": 499
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 10,
+      "y": 255,
+      "w": 101.33,
+      "h": 6,
+      "style": "rule",
+      "color": "red",
+      "text": "NAPLES, 1858 · THE MACARONI-EATERS"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 262,
+      "w": 101.33,
+      "h": 105,
+      "columns": 2,
+      "size": 9.5,
+      "text": "“Macaroni, as everyone knows, are the mark by which foreigners know the common people of Naples,” Carlo Tito Dalbono wrote in 1858, in a book of the city’s customs edited by Francesco De Bourcard.\nThey were eaten at the tavern. Beside the steaming cauldron stood a great dish of white cheese, “a new pyramid of Egypt”, striped from tip to base with black pepper and topped with a tomato or, failing that, a red flower. The tavern-keeper, often not young, “ruddy and plump, spherical from the navel down”, held the plate in one hand and sprinkled the cheese with the other, and sometimes stained the macaroni purple with tomato juice or ragù. He was perfectly fair. No flirt and no bully could move him, and if he was ever bribed into giving one or two macaroni extra, “it is only for love of a little girl”.\nThe true macaroni-eater wanted nothing else. “He cries death to master cooks, makes war on sauces, curses broths”; offered a bowl of broth, he would think his life in danger. The common man “makes a fork of two fingers, lifts the macaroni or the vermicelli half a span above his mouth, and then with a slight spiral turn sends them in with a skill that betrays practice, and chews without ever getting dirty”. At that line a footnote says: “See the picture.”"
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 10,
+      "y": 370,
+      "w": 101.33,
+      "h": 95,
+      "fill": "#f3eee2",
+      "border": 0
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 13,
+      "y": 373,
+      "w": 95.33,
+      "h": 6,
+      "color": "red",
+      "text": "WHAT THINGS COST"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 13,
+      "y": 379.5,
+      "w": 95.33,
+      "h": 83,
+      "columns": 1,
+      "size": 9,
+      "leading": 1.36,
+      "gap": 0.5,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "These were the prices at the end of December 2026. They will have moved by the time you read this, which is why they are dated.\nOn 24 December 2026 one euro bought $1.0695, or £0.837, at the European Central Bank’s rate.\nA ticket for Rome’s buses, trams and metro, the BIT: €1.50, about $1.60 or £1.26, good for 100 minutes, but for only one ride on the metro. Ten cost €15; a day ticket, €8.50; three days, €22; a month’s pass, €35.\nPrices in November 2026 were 5.4 per cent higher than a year before, by ISTAT’s national index, pushed up by the cost of energy.\nIn Naples in 1858, Emmanuele Rocco wrote, street-sellers offered small pizzas at a grano each, and as the day went on and the pizzas grew colder, the pieces grew bigger.\nAnd a publisher once offered Artusi 200 lire for his book and all his rights. He said no."
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 115.33,
+      "y": 255,
+      "w": 101.33,
+      "h": 210,
+      "fill": "#f2d7d3",
+      "border": 0
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 118.33,
+      "y": 258,
+      "w": 95.33,
+      "h": 6,
+      "color": "red",
+      "text": "AT HOME · FATHER TOMATO’S SAUCE"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 118.33,
+      "y": 264.5,
+      "w": 95.33,
+      "h": 82,
+      "columns": 1,
+      "size": 8.6,
+      "leading": 1.32,
+      "gap": 0.35,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "Artusi’s recipe, the same in 1891 as in 1922. Our translation:\n“There was a priest in a town in Romagna who poked his nose into everything and, worming his way into families, wanted a finger in every household affair. He was an honest man all the same, and since more good than harm came of his zeal, people let him be; but the sharp-tongued townsfolk had christened him Don Pomodoro, Father Tomato, because tomatoes get into everything. So a good sauce of this fruit will be a great help in the kitchen.\n“Finely chop together a quarter of an onion, a clove of garlic, a piece of celery as long as a finger, a few basil leaves and enough parsley. Season with a little oil, salt and pepper, break up seven or eight tomatoes, and put everything on the fire together. Stir now and then, and when you see the juice thickened like a thin cream, push it through a sieve and use it.” It is good, he adds, with boiled meat, and excellent on pasta with cheese and butter.\nToday: about 1 kg of ripe tomatoes, 40 g of onion, a garlic clove, 8 cm of celery, a few basil leaves, a small handful of parsley, 2 tablespoons of olive oil. Simmer for 30 to 40 minutes, stirring, then pass it through a food mill or a sieve."
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 118.33,
+      "y": 347,
+      "w": 95.33,
+      "h": 6,
+      "color": "red",
+      "text": "SPAGHETTI, COUNTRY STYLE"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 118.33,
+      "y": 353.5,
+      "w": 95.33,
+      "h": 69,
+      "columns": 1,
+      "size": 8.6,
+      "leading": 1.32,
+      "gap": 0.35,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "“The ancient Romans left garlic to the lowest of the people,” Artusi begins, “and Alfonso, King of Castile, hated it so much that he punished anyone who came to court with garlic on his breath. The ancient Egyptians, wiser, worshipped it as a god.” Shun it, he says, and you miss dishes like this one, “which often settles my stomach when I have upset it”.\n“Make a little chop of two cloves of garlic and a good pinch of parsley, with basil if you like; put it on the fire with plenty of oil, and as soon as the garlic begins to colour, throw in six or seven tomatoes in pieces, with salt and pepper. When they are well cooked, sieve the juice, which will serve four or five, and with it and grated Parmesan dress the spaghetti. But cook them only a little, in plenty of water, and send them to the table at once, so that they have no time to drink up the sauce, and stay juicy.”\nToday: 4 tablespoons of olive oil, about 700 g of tomatoes, 50 g of Parmesan, 400 g of spaghetti for four."
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 118.33,
+      "y": 425,
+      "w": 95.33,
+      "h": 6,
+      "color": "red",
+      "text": "FOR JUNE · APRICOT ICE"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 118.33,
+      "y": 431.5,
+      "w": 95.33,
+      "h": 32.5,
+      "columns": 1,
+      "size": 8.6,
+      "leading": 1.32,
+      "gap": 0.35,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "“Tasty, very ripe apricots, weighed with their stones, 300 g. Fine white sugar, 200 g. Water, half a litre. A garden lemon. Boil the sugar in the water for 10 minutes; when it is ice-cold, add the apricot pulp pushed through a sieve, and the lemon juice. Sieve it again before putting it in the ice-cream freezer. This is a generous amount for four.” Without a machine, freeze it in a shallow tray and break it up with a fork every half hour until it sets."
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 220.67,
+      "y": 255,
+      "w": 101.33,
+      "h": 118,
+      "fill": "#ffffff",
+      "border": 0.4,
+      "borderColor": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 223.67,
+      "y": 258,
+      "w": 95.33,
+      "h": 6,
+      "color": "red",
+      "text": "THE MONTH AHEAD · ITALY IN JUNE 2027"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 223.67,
+      "y": 264.5,
+      "w": 95.33,
+      "h": 106,
+      "columns": 1,
+      "size": 8.8,
+      "leading": 1.34,
+      "gap": 0.45,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "Times are Italian summer time, two hours ahead of Greenwich.\nWednesday 2 June is the Festa della Repubblica, the national day: 81 years since the vote on page 12. From 1977 it was kept on the first Sunday in June instead. A law of 2000 brought it back to 2 June, as a holiday again, from 2001.\nThe moon is new at 9.40 on the evening of Friday 4 June, at first quarter on Friday 11 June, full at 2.44 on the morning of Saturday 19 June, and at last quarter on Sunday 27 June.\nThe longest day is Monday 21 June, and the solstice falls at 4.10 that afternoon. Rome has 15 hours 17 minutes of daylight, from 5.33 to 8.50; Milan, further north, 15 hours 44 minutes; Palermo, 14 hours 52. Rome’s earliest sunrise of the year comes around 15 June, and its latest sunset around 27 June.\nThursday 24 June is the feast of St John the Baptist, Florence’s patron saint, when by tradition the city plays the final of its calcio storico, a fierce old form of football, in Piazza Santa Croce. Tuesday 29 June is the feast of Saints Peter and Paul, Rome’s patron saints.\nFor June, Artusi’s menus offered pigeons with peas, stuffed courgettes, young cockerels and a sour-cherry ice. And his proverb: “In April, don’t lighten your clothes; in May, go slow; in June, throw off your woolly vest, but don’t pawn it: you might need it.”"
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 220.67,
+      "y": 377,
+      "w": 101.33,
+      "h": 88,
+      "fill": "#f3eee2",
+      "border": 0
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 223.67,
+      "y": 380,
+      "w": 95.33,
+      "h": 6,
+      "color": "red",
+      "text": "ARTUSI ON COFFEE"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 223.67,
+      "y": 386.5,
+      "w": 95.33,
+      "h": 76.5,
+      "columns": 1,
+      "size": 8.6,
+      "leading": 1.32,
+      "gap": 0.35,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "“It is said that a Muslim priest in Yemen, having noticed that the goats which ate the berries of a certain plant were livelier and more playful than the others, roasted the seeds, ground them, made an infusion, and discovered coffee just as we drink it.” Coffee, Artusi wrote, had been called “the intellectual drink, the friend of men of letters, of scientists and of poets”.\nHis blend: 250 g of Puerto Rico, 100 g of San Domingo and 150 g of Mocha, each roasted separately, slowly, over wood rather than charcoal, until chestnut-brown, then spread out in the air to cool, as they did in Florence. Coffee loses a fifth of its weight in the roasting. Fifteen grams make a generous cup; for a crowd, 10 g a head will do. But “for children, coffee should be absolutely forbidden”.\nProfessor Mantegazza held that coffee does nothing for the digestion. Artusi begged to differ: for people whose nerves it stirs, it does, “and the custom of taking a cup of good coffee after a lavish dinner proves it”."
+     }
+    }
+   ]
   }
  ]
 }
