@@ -2434,6 +2434,215 @@
      }
     }
    ]
+  },
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "THE VOTE",
+      "sub": "2 June 1946: Italy chooses between a king and a republic"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 38,
+      "w": 312,
+      "h": 25,
+      "size": 34,
+      "leading": 1,
+      "text": "A king or a republic? In June 1946 Italy chose, and the north and the south chose differently"
+     }
+    },
+    {
+     "add": {
+      "type": "deck",
+      "x": 10,
+      "y": 64,
+      "w": 312,
+      "h": 12,
+      "text": "It was the first national vote in which women could take part. The count took eight days, the republic won by almost two million votes, and the decrees that gave women the vote and called the referendum had both been signed by the prince who became the last king."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 79,
+      "w": 155.33,
+      "h": 212.5,
+      "fit": "contain",
+      "treatment": "none",
+      "caption": "Each constituency by the republic’s share of the votes for either side: the Court of Cassation’s count of 10 June 1946, with the late returns added. Drawn on today’s provinces, so the edges are approximate.",
+      "credit": "MAP: THE WORLD POST · FIGURES: GAZZETTA UFFICIALE, 20 JUNE 1946 · BORDERS: NATURAL EARTH · COAST: © OPENSTREETMAP CONTRIBUTORS (ODbL)",
+      "src": "issues/006-italy/images/p12-vote.jpg",
+      "naturalW": 1835,
+      "naturalH": 2362
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 168,
+      "y": 79,
+      "w": 154,
+      "h": 46,
+      "fit": "contain",
+      "treatment": "none",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/006-italy/images/p12-result.jpg",
+      "naturalW": 1819,
+      "naturalH": 543
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 168,
+      "y": 128,
+      "w": 154,
+      "h": 166,
+      "columns": 3,
+      "text": "On Sunday 2 June 1946 Italians voted on two things at once. They elected an assembly to write a new constitution, and they answered one question: a republic or a monarchy?\nIt was the first national vote open to women. A decree of 1 February 1945 had given them the vote in one line: “Il diritto di voto è esteso alle donne”, the right to vote is extended to women. It was signed in Rome by Umberto of Savoy, Prince of Piedmont, who was governing for his father, King Victor Emmanuel III, as Lieutenant General of the Realm. The decree of 16 March 1946 that called the referendum on the crown carried the same signature.\nOn 9 May, a little over three weeks before polling day, Victor Emmanuel III gave up the throne, and the prince became King Umberto II.\nThe rules were plain. If most voters chose the republic, the new assembly’s first act would be to elect a provisional head of state; until then the prime minister would act in his place.\nNot everyone could vote. The decree left out two places. One was Venezia Giulia, the region around Trieste, because of “the present international situation”. The other was the province of Bolzano, where the electoral rolls could not be finished while the citizenship of those who had opted for Germany was still unsettled.\nAt six in the evening on Monday 10 June the First President of the Court of Cassation, in the parliament building, read out the figures so far: 12,672,767 for the republic and 10,688,905 for the monarchy, with 118 polling places still to report. The final judgment would come once complaints were heard.\nThe prime minister, Alcide De Gasperi, went to the palace to tell the king, then kept his cabinet sitting late into the night. Shortly before midnight he saw the king again. At 2.35 in the morning the government announced that the result “assures a majority to the republic”, and Tuesday 11 June was declared a holiday (below).\nThe republic carried every constituency in the north and in Tuscany, Umbria and the Marches. The king carried Rome’s, Abruzzo’s and every one south of them, islands included (map). In the constituency of Trento the republic took 85 of every hundred valid votes; in Naples and Caserta it took 21.\nThe final judgment came at six in the evening on 18 June. The Court first settled what the law meant by “a majority of the voters”: a majority of those who had cast valid votes. Then it gave the totals: for the republic, 12,717,923; for the monarchy, 10,719,284; void, 1,498,136.\nThe next day came Decree No. 1 of the republic, which set out the new flag, and another that made 11 June a holiday in law. On 20 June the official gazette came out for the first time under its new name: Gazzetta Ufficiale della Repubblica Italiana.\nDe Gasperi acted as head of state until the assembly chose one. On 28 June it elected Enrico De Nicola, and on 1 July De Gasperi handed the powers over."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 297,
+      "w": 155.33,
+      "h": 126,
+      "fit": "contain",
+      "treatment": "none",
+      "caption": "June 1946, day by day, from the official gazette and American diplomatic papers.",
+      "credit": "DRAWING: THE WORLD POST",
+      "src": "issues/006-italy/images/p12-june.jpg",
+      "naturalW": 1835,
+      "naturalH": 1429
+     }
+    },
+    {
+     "add": {
+      "type": "pullquote",
+      "x": 10,
+      "y": 427,
+      "w": 155.33,
+      "h": 38,
+      "style": "rules",
+      "size": 24,
+      "color": "#B5121B",
+      "text": "“…no one can snatch away the victory…”",
+      "attribution": "The government’s statement at 2.35 a.m. on 11 June 1946, in the American embassy’s translation"
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 168,
+      "y": 297,
+      "w": 154,
+      "h": 168,
+      "fill": "#f3eee2"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 172,
+      "y": 301,
+      "w": 146,
+      "h": 5,
+      "style": "tab",
+      "color": "red",
+      "text": "THE QUESTION, AS THE LAW PUT IT"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 172,
+      "y": 308,
+      "w": 146,
+      "h": 25,
+      "columns": 2,
+      "gutter": 5,
+      "size": 9.4,
+      "leading": 1.32,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "“Contemporaneamente alle elezioni per l’Assemblea Costituente il popolo sarà chiamato a decidere mediante referendum sulla forma istituzionale dello Stato (Repubblica o Monarchia).”\nAt the same time as the elections for the Constituent Assembly, the people will be called to decide by referendum on the form of the State (Republic or Monarchy). The decree of 16 March 1946, no. 98, article 1."
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 172,
+      "y": 337,
+      "w": 146,
+      "h": 5,
+      "style": "tab",
+      "color": "red",
+      "text": "BY TELEGRAM, 11 JUNE 1946"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 172,
+      "y": 344,
+      "w": 146,
+      "h": 56,
+      "columns": 2,
+      "gutter": 5,
+      "size": 9.4,
+      "leading": 1.32,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "The American chargé d’affaires in Rome cabled Washington the government’s statement of 2.35 a.m. on 11 June, in his embassy’s English:\n“The Council of Ministers has taken note of the proclamation of results of the referendum made according to the law of the Supreme Court of Cassation and which assures a majority to the republic. … The Council has confidence in the civic sense of all Italians and appeals to the country which has manifested its republican majority in order that, conscious of its force and its right, it does not lend itself to provocations of factious elements in the assurances that no one can snatch away the victory acquired in the legality of the popular consultation of which the government remains the complete guarantor. In conformity with the preceding deliberations, the date of June 11, Tuesday, is considered a holiday in every respect.”"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 172,
+      "y": 404,
+      "w": 146,
+      "h": 5,
+      "style": "tab",
+      "color": "red",
+      "text": "WRITTEN DOWN FOR GOOD"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 172,
+      "y": 411,
+      "w": 146,
+      "h": 51,
+      "columns": 2,
+      "gutter": 5,
+      "size": 9.4,
+      "leading": 1.32,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "The assembly’s Constitution came into force on 1 January 1948. In it:\nArticle 1. “L’Italia è una Repubblica democratica, fondata sul lavoro.” Italy is a democratic republic, founded on work.\nArticle 12. The flag is the tricolour, “verde, bianco e rosso”, in three upright bands of equal size.\nArticle 48. “Sono elettori tutti i cittadini, uomini e donne, che hanno raggiunto la maggiore età.” All citizens, men and women, who have come of age are voters.\nAnd the last, Article 139. “La forma repubblicana non può essere oggetto di revisione costituzionale.” The form of the republic may not be changed by amending the Constitution."
+     }
+    }
+   ]
   }
  ]
 }
