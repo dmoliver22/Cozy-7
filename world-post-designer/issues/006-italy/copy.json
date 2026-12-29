@@ -1761,6 +1761,271 @@
      }
     }
    ]
+  },
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "THE MAP",
+      "sub": "Every place in this issue, numbered in the order of the pages"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 38,
+      "w": 312,
+      "h": 426,
+      "fit": "contain",
+      "treatment": "none",
+      "caption": "Italy at 1:3,250,000, with every place in this issue. The map runs on across the fold.",
+      "credit": "MAP: THE WORLD POST · LAND © OPENSTREETMAP CONTRIBUTORS (ODBL) · BORDERS, RIVERS, LAKES: NATURAL EARTH · PLACES: GEONAMES (CC BY 4.0)",
+      "src": "issues/006-italy/images/p08-map.jpg",
+      "naturalW": 3685,
+      "naturalH": 4961
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 14,
+      "y": 42,
+      "w": 98,
+      "h": 62,
+      "fill": "#ffffff",
+      "border": 0.3
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 18,
+      "y": 46,
+      "w": 90,
+      "h": 7,
+      "text": "ITALY IN NUMBERS",
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 18,
+      "y": 55,
+      "w": 90,
+      "h": 47,
+      "columns": 1,
+      "size": 9.2,
+      "leading": 1.28,
+      "gap": 0.6,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "302,110 square kilometres, divided into 7,896 comuni.\n58,907,354 people at the end of 2025, 2,749,047 of them in Rome. The comune with the fewest, Morterone, had 31.\n20 regions. Sicily is the largest, Valle d’Aosta the smallest.\nMore than 8,300 kilometres of coast, islands included.\n2 active volcanoes, Etna and Stromboli, and 9 dormant.\n2 countries inside its borders: San Marino, 61 square kilometres, and the Vatican City, less than half of one."
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 14,
+      "y": 122,
+      "w": 98,
+      "h": 222,
+      "fill": "#ffffff",
+      "border": 0.3
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 18,
+      "y": 126,
+      "w": 90,
+      "h": 7,
+      "text": "PLACES IN THIS ISSUE",
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 18,
+      "y": 135,
+      "w": 90,
+      "h": 206,
+      "columns": 1,
+      "size": 9.4,
+      "leading": 1.3,
+      "gap": 1,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "The red numbers follow the pages. The figures at the end of each line are the pages to turn to.\n1 · Pompeii: the walls that talk, and the last day · 1, 2\n2 · Naples: the pizzas of 1858, and the king’s scroll unrollers · 1, 3, 7\n3 · Misenum: where the nephew watched the cloud · 2\n4 · Stabiae: where the admiral died · 2\n5 · San Marino: the republic that paid for its presents · 3\n6 · Rome: Caesar’s cats, and Galileo on his knees · 3, 5\n7 · Venice: black gondolas, forty days, and the high water · 3, 5, 9\n8 · Reggio Emilia: the bank that lends against cheese · 3\n9 · Campione d’Italia: the Italian town inside Switzerland · 3\n10 · Florence: the wine windows, and Galileo’s grave · 3, 5\n11 · Dubrovnik, once Ragusa: the first quarantine, 1377 · 3\n12 · Catania: the city the lava reached in 1669 · 4\n13 · Nicolosi: where the eruption of 1669 broke out · 4\n14 · Padua: where Galileo turned his telescope on the sky · 5\n15 · Siena: Galileo’s first stop after the trial · 5\n16 · Pisa: the tower they saved by taking earth away · 6\n17 · Herculaneum: the library burnt to charcoal · 7\n18 · Pozzuoli: the ground that rises and falls · 9\n19 · Tisenjoch: where the Iceman lay for more than 5,300 years · 10\n20 · Bolzano: the museum that keeps him · 10\n21 · Solferino and Castiglione: the battle of 1859 and its wounded · 11"
+     }
+    }
+   ]
+  },
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "THE MAP",
+      "sub": "The south: two active volcanoes, nine dormant ones, and the Bay of Naples enlarged"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 38,
+      "w": 312,
+      "h": 426,
+      "fit": "contain",
+      "treatment": "none",
+      "caption": "Volcanoes as the Civil Protection Department classes them: active ones have erupted in the last few years; those last active more than 10,000 years ago count as extinct and are not shown.",
+      "credit": "MAP: THE WORLD POST · VOLCANOES: DIPARTIMENTO DELLA PROTEZIONE CIVILE · PLACES: GEONAMES (CC BY 4.0)",
+      "src": "issues/006-italy/images/p09-map.jpg",
+      "naturalW": 3685,
+      "naturalH": 4961
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 138,
+      "y": 42,
+      "w": 180,
+      "h": 98,
+      "fill": "#ffffff",
+      "border": 0.3
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 142,
+      "y": 46,
+      "w": 172,
+      "h": 7,
+      "text": "THE HIGH WATER IN VENICE",
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 142,
+      "y": 55,
+      "w": 172,
+      "h": 47,
+      "fit": "contain",
+      "treatment": "none",
+      "showCaption": false,
+      "credit": "SOURCE: COMUNE DI VENEZIA, CENTRO PREVISIONI E SEGNALAZIONI MAREE (WITH ISPRA AND CNR-ISMAR), TIDE CALENDAR 2023",
+      "src": "issues/006-italy/images/p09-tides.jpg",
+      "naturalW": 2031,
+      "naturalH": 555
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 142,
+      "y": 104,
+      "w": 172,
+      "h": 33,
+      "columns": 3,
+      "gutter": 4,
+      "size": 8.5,
+      "leading": 1.3,
+      "gap": 0.3,
+      "dropcap": false,
+      "indent": true,
+      "text": "What has changed in Venice is not that the sea comes in, but how often. The city’s tide office lists every tide of 110 centimetres or more measured in the city since 1872. There were 30 in the 78 years to 1949, and 294 in the 70 years after. The worst month is November, with a third of them.\nThe highest of all, 194 cm, came on 4 November 1966, the day the Arno flooded Florence. The second, 189 cm, came on 12 November 2019, in a year with 28. One reason the numbers climb: the heights are measured from a zero fixed in 1897, and the average sea now stands about 33 cm above it.\nSince October 2020, the tide office notes, the tides that would have reached 110 cm have been held off by MOSE, the movable barriers between the lagoon and the sea. Not all of them: on 8 December 2020 the water in the city reached 139 cm."
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 214,
+      "y": 264,
+      "w": 104,
+      "h": 190,
+      "fill": "#ffffff",
+      "border": 0.3
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 218,
+      "y": 268,
+      "w": 96,
+      "h": 7,
+      "text": "THE GROUND THAT BREATHES",
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 218,
+      "y": 277,
+      "w": 46,
+      "h": 75,
+      "fit": "contain",
+      "treatment": "none",
+      "caption": "Lyell’s frontispiece, 1830. The rough band halfway up each column is the bored marble.",
+      "credit": "WELLCOME COLLECTION (PUBLIC DOMAIN)",
+      "src": "issues/006-italy/images/p09-lyell.jpg",
+      "naturalW": 560,
+      "naturalH": 795
+     }
+    },
+    {
+     "add": {
+      "type": "pullquote",
+      "x": 268,
+      "y": 279,
+      "w": 46,
+      "h": 72,
+      "style": "rules",
+      "size": 12,
+      "text": "The memorials of physical changes, inscribed on the three standing columns in most legible characters by the hand of nature.",
+      "attribution": "Charles Lyell, 1830"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 218,
+      "y": 355,
+      "w": 96,
+      "h": 96,
+      "columns": 2,
+      "gutter": 4,
+      "size": 8.5,
+      "leading": 1.3,
+      "gap": 0.3,
+      "dropcap": false,
+      "indent": true,
+      "text": "In 1830 the geologist Charles Lyell opened his Principles of Geology with this picture: three marble columns at Pozzuoli, on the Bay of Naples. They were, he wrote, “forty-two feet in height; their surface is smooth and uninjured to the height of about twelve feet above their ped­es­tals. Above this, is a zone, twelve feet in height, where the marble has been pierced by a species of marine perforating bivalve”. In the holes there were still shells.\nOnly the sea could have put them there. The columns, Lyell reasoned, must first have sunk under the waves, and then been raised out again. The building was not the Temple of Serapis of its old name but a Roman market, and the ground under it is still on the move.\nBetween 1905 and 1945 it sank about a metre. In the crisis of 1970–72 it rose about 177 cen­ti­me­tres, and for a few months boatmen could pass under an arch in the harbour standing up in their boats. On 3 March 1970, with cracks in many houses, the people of the Rione Terra quarter began to be moved out. From 1982 to 1984 it rose another 179 cen­ti­me­tres, 3.34 metres since 1970, with thousands of small earthquakes. In October 1983 one of magnitude 4 damaged the town, and part of its people were moved, in the end to a new district at Monteruscello. Here the slow rise and fall has its own name: bradisismo."
+     }
+    }
+   ]
   }
  ]
 }

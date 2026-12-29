@@ -40,7 +40,7 @@ window.WP = window.WP || {};
     { key: 'iceland',   no: '005', month: 'May',       year: 2027, name: 'Iceland',   color: 'Lava',         accent: '#C2410C',
       places: ['Reykjavík', 'Þingvellir', 'Heimaey', 'Akureyri', 'Vatnajökull', 'The Westfjords'], stat: { number: '30', unit: 'volcanic systems', label: 'Active across the island; one erupts every few years' } },
     { key: 'italy',     no: '006', month: 'June',      year: 2027, name: 'Italy',     color: 'Terracotta',   accent: '#A3442A',
-      places: ['Rome', 'Venice', 'Florence', 'Naples', 'Sicily', 'Pompeii'], stat: { number: '7,600', unit: 'km of coast', label: 'From the Alps to the toe of the boot and round again' } },
+      places: ['Rome', 'Venice', 'Florence', 'Naples', 'Sicily', 'Pompeii'], stat: { number: '8,300', unit: 'km of coast', label: 'At least: round the boot and all its islands' } },
     { key: 'peru',      no: '007', month: 'July',      year: 2027, name: 'Peru',      color: 'Cochineal',    accent: '#9C1F4B',
       places: ['Lima', 'Cusco', 'Machu Picchu', 'Nazca', 'Iquitos', 'Lake Titicaca'], stat: { number: '3,000+', unit: 'kinds of potato', label: 'Grown in the Andes, where the potato was first domesticated' } },
     { key: 'india',     no: '008', month: 'August',    year: 2027, name: 'India',     color: 'Indigo',       accent: '#2F3A86',
