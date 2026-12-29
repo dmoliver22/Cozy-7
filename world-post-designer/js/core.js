@@ -42,7 +42,7 @@ window.WP = window.WP || {};
     { key: 'italy',     no: '006', month: 'June',      year: 2027, name: 'Italy',     color: 'Terracotta',   accent: '#A3442A',
       places: ['Rome', 'Venice', 'Florence', 'Naples', 'Sicily', 'Pompeii'], stat: { number: '8,300', unit: 'km of coast', label: 'At least: round the boot and all its islands' } },
     { key: 'peru',      no: '007', month: 'July',      year: 2027, name: 'Peru',      color: 'Cochineal',    accent: '#9C1F4B',
-      places: ['Lima', 'Cusco', 'Machu Picchu', 'Nazca', 'Iquitos', 'Lake Titicaca'], stat: { number: '3,000+', unit: 'kinds of potato', label: 'Grown in the Andes, where the potato was first domesticated' } },
+      places: ['Lima', 'Cusco', 'Machu Picchu', 'Nazca', 'Iquitos', 'Lake Titicaca'], stat: { number: '3,000+', unit: 'varieties of potato', label: 'Grown in Peru, by the agriculture ministry’s count in 2023' } },
     { key: 'india',     no: '008', month: 'August',    year: 2027, name: 'India',     color: 'Indigo',       accent: '#2F3A86',
       places: ['Delhi', 'Mumbai', 'Kolkata', 'Varanasi', 'Kerala', 'Jaipur'], stat: { number: '22', unit: 'official languages', label: 'Named in the constitution, among hundreds that are spoken' } },
     { key: 'kenya',     no: '009', month: 'September', year: 2027, name: 'Kenya',     color: 'Turkana',      accent: '#0E7C7B',

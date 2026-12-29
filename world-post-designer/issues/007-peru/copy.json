@@ -1,0 +1,2376 @@
+{
+ "edition": "peru",
+ "issue": {
+  "price": "$14.99"
+ },
+ "pages": [
+  {
+   "template": "frontsentence",
+   "headline": [
+    "The explorer was the last to arrive"
+   ],
+   "dateline": [
+    {
+     "place": "MACHU PICCHU",
+     "date": "24 JULY 1911"
+    }
+   ],
+   "body": [
+    "“The morning of July 24th dawned in a cold drizzle.” So wrote Hiram Bingham, a Yale professor exploring the valley of the Urubamba River in 1911. A farmer, Melchor Arteaga, had told him of ruins on a mountain called Machu Picchu, high above his camp. Now Arteaga “shivered and seemed inclined to stay in his hut”. It was too hard a climb, he said, for such a wet day. “When he found that we were willing to pay him a sol, three or four times the ordinary daily wage in this vicinity, he finally agreed.” Nobody expected much.\nAt ten o’clock they set off: Arteaga, Bingham, and Fabián Carrasco, a police sergeant from Cusco. After three quarters of an hour the guide plunged down through the jungle to the river. A “bridge” of “half a dozen very slender logs”, spliced and “lashed together with vines”, crossed the roaring rapids. Arteaga and Carrasco took off their shoes and crept across. “I am frank to confess,” Bingham wrote, “that I got down on hands and knees and crawled across, six inches at a time.”\nThen came an hour and twenty minutes of climbing, “a good part of the distance” on all fours. Shortly after noon they reached a little grass hut, and found people living there. Two farmers, Richarte and Álvarez, had made the mountain their home. They had found old terraces of rich soil and planted maize, potatoes, sugar cane, beans and peppers, and up there they were “usually free from undesirable visitors”. They welcomed the strangers with “dripping gourds full of cool, delicious water” and a few cooked sweet potatoes, and spread a soft woollen poncho on the bench for the visitor to sit on.\nMore ruins, they said, lay “a little farther along”. Bingham was not excited. “‘He may have been lying’ is a good footnote to affix to all hearsay evidence.” Arteaga had “been here once before”, and stayed in the hut to gossip. The farmers “sent a small boy with me as a guide”.\nThe boy led him round the ridge and into the forest, and Bingham “suddenly found myself in a maze of beautiful granite houses!” Under a carved rock “the little boy showed me a cave beautifully lined with the finest cut stone.” By the reckoning of Peru’s Ministry of Culture, Bingham stayed no more than three hours.\nOn the wall of one of the finest buildings he found a scrawl. It said that a man called Lizárraga had been there in 1902. Agustín Lizárraga rented land by the river below. Bingham called him the “first of modern Peruvians to write his name on the granite walls of Machu Picchu”.\nBingham made the place famous, and called it a discovery. But the people of the valley had known it all along. Down the left of this page are the people who got there before him, as far as anyone wrote them down. Bingham comes last.\nPage 2 has the families, and their faces.",
+    "The families on the ridge · page 2\nStrange but true · page 3\nCounted in string · page 4\nThe news on foot · page 5\nThe potato · page 6\nTwo who went first · page 7\nThe map of Peru · pages 8 and 9\nThe cold sea · page 10\nYungay · page 11\nThe lake in the sky · page 12\nFree and independent · page 13\nThe table · page 14\nGames and puzzles · page 15\nNext month · page 16"
+   ],
+   "image": [
+    {
+     "caption": "Machu Picchu’s ridge, with the peak of Huayna Picchu behind it and the Urubamba River looping far below, photographed by Hiram Bingham during the clearing of 1912. The ruins lie on the saddle in front of the peak.",
+     "credit": "PHOTOGRAPH: HIRAM BINGHAM · NATIONAL GEOGRAPHIC, APRIL 1913 · PUBLIC DOMAIN",
+     "src": "issues/007-peru/images/p01-birdseye.jpg",
+     "naturalW": 3796,
+     "naturalH": 1736
+    }
+   ],
+   "_layout": [
+    {
+     "find": {
+      "type": "masthead",
+      "nth": 0
+     },
+     "set": {
+      "h": 46
+     }
+    },
+    {
+     "add": {
+      "type": "edition",
+      "x": 10,
+      "y": 59,
+      "w": 154,
+      "h": 27,
+      "size": 62
+     }
+    },
+    {
+     "find": {
+      "type": "dateline",
+      "nth": 0
+     },
+     "set": {
+      "x": 168,
+      "y": 63,
+      "w": 154,
+      "h": 8,
+      "align": "right"
+     }
+    },
+    {
+     "find": {
+      "type": "image",
+      "nth": 0
+     },
+     "set": {
+      "x": 10,
+      "y": 89,
+      "w": 312,
+      "h": 152
+     }
+    },
+    {
+     "find": {
+      "type": "headline",
+      "nth": 0
+     },
+     "set": {
+      "y": 245,
+      "h": 21,
+      "w": 312,
+      "size": 50,
+      "leading": 0.95
+     }
+    },
+    {
+     "add": {
+      "type": "deck",
+      "x": 10,
+      "y": 267,
+      "w": 312,
+      "h": 15,
+      "size": 13,
+      "text": "On a wet morning in July 1911 an American professor climbed to a ruined city in the Andes. Farmers were living there, a small boy showed him round, and a man had written his name on the wall nine years before."
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 10,
+      "y": 287,
+      "w": 48.67,
+      "h": 7,
+      "color": "red",
+      "text": "WHO GOT THERE FIRST"
+     }
+    },
+    {
+     "add": {
+      "type": "deck",
+      "x": 10,
+      "y": 294.2,
+      "w": 48.67,
+      "h": 5.5,
+      "size": 9.5,
+      "text": "As far as anyone wrote it down"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 301.5,
+      "w": 48.67,
+      "h": 4.8,
+      "size": 9.5,
+      "color": "ink",
+      "font": "label",
+      "text": "1 · FROM ABOUT 1420"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 306.4,
+      "w": 48.67,
+      "h": 13.508096000000002,
+      "columns": 1,
+      "size": 8.8,
+      "leading": 1.3,
+      "gap": 0,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "The Incas, who built the city. Its burials show it was lived in until the 1530s."
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 321.608096,
+      "w": 48.67,
+      "h": 4.8,
+      "size": 9.5,
+      "color": "ink",
+      "font": "label",
+      "text": "2 · 1588"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 326.50809599999997,
+      "w": 48.67,
+      "h": 13.508096000000002,
+      "columns": 1,
+      "size": 8.8,
+      "leading": 1.3,
+      "gap": 0,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "Local people ask to settle at the place “they call Vayna Piccho”."
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 341.716192,
+      "w": 48.67,
+      "h": 4.8,
+      "size": 9.5,
+      "color": "ink",
+      "font": "label",
+      "text": "3 · 1663"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 346.61619199999996,
+      "w": 48.67,
+      "h": 13.508096000000002,
+      "columns": 1,
+      "size": 8.8,
+      "leading": 1.3,
+      "gap": 0,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "A noble’s land survey, begun on 24 July, finds three thatched huts at “Guainapicho”."
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 361.82428799999997,
+      "w": 48.67,
+      "h": 4.8,
+      "size": 9.5,
+      "color": "ink",
+      "font": "label",
+      "text": "4 · 1902"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 366.72428799999994,
+      "w": 48.67,
+      "h": 9.472064000000001,
+      "columns": 1,
+      "size": 8.8,
+      "leading": 1.3,
+      "gap": 0,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "Agustín Lizárraga writes his name and the year on a wall."
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 377.896352,
+      "w": 48.67,
+      "h": 4.8,
+      "size": 9.5,
+      "color": "ink",
+      "font": "label",
+      "text": "5 · BEFORE 1911"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 382.79635199999996,
+      "w": 48.67,
+      "h": 9.472064000000001,
+      "columns": 1,
+      "size": 8.8,
+      "leading": 1.3,
+      "gap": 0,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "Melchor Arteaga, the guide, who had “been here once before”."
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 393.968416,
+      "w": 48.67,
+      "h": 4.8,
+      "size": 9.5,
+      "color": "ink",
+      "font": "label",
+      "text": "6 · BY 1911"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 398.86841599999997,
+      "w": 48.67,
+      "h": 13.508096000000002,
+      "columns": 1,
+      "size": 8.8,
+      "leading": 1.3,
+      "gap": 0,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "The families of Toribio Richarte and Anacleto Álvarez, farming the old terraces."
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 414.076512,
+      "w": 48.67,
+      "h": 4.8,
+      "size": 9.5,
+      "color": "ink",
+      "font": "label",
+      "text": "7 · 24 JULY 1911"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 418.97651199999996,
+      "w": 48.67,
+      "h": 13.508096000000002,
+      "columns": 1,
+      "size": 8.8,
+      "leading": 1.3,
+      "gap": 0,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "A small boy, Richarte’s son, who led the way in. Nobody wrote down his name."
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 434.18460799999997,
+      "w": 48.67,
+      "h": 4.8,
+      "size": 9.5,
+      "color": "red",
+      "font": "label",
+      "text": "8 · LAST"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 439.08460799999995,
+      "w": 48.67,
+      "h": 9.472064000000001,
+      "columns": 1,
+      "size": 8.8,
+      "leading": 1.3,
+      "gap": 0,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "Professor Hiram Bingham, with Sergeant Fabián Carrasco."
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 454,
+      "w": 48.67,
+      "h": 11,
+      "columns": 1,
+      "size": 8,
+      "leading": 1.25,
+      "gap": 0,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "color": "soft",
+      "text": "Sources: Bingham, Inca Land (1922); Peru’s Ministry of Culture (2020); Burger and others (2021)."
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 60.4,
+      "y": 287,
+      "w": 1,
+      "h": 178,
+      "orientation": "v",
+      "thickness": 0.2,
+      "color": "ink"
+     }
+    },
+    {
+     "find": {
+      "type": "body",
+      "nth": 0
+     },
+     "set": {
+      "x": 62.67,
+      "y": 287,
+      "w": 154,
+      "h": 178,
+      "columns": 3,
+      "size": 10,
+      "leading": 1.36,
+      "dropcap": true
+     }
+    },
+    {
+     "add": {
+      "type": "stat",
+      "x": 220.67,
+      "y": 287,
+      "w": 101.33,
+      "h": 52,
+      "number": "3,000+",
+      "unit": "varieties of potato",
+      "label": "Grown in Peru, by the agriculture ministry’s count in 2023. The potato is on page 6."
+     }
+    },
+    {
+     "find": {
+      "type": "rule",
+      "nth": 0
+     },
+     "set": {
+      "x": 218.2,
+      "y": 287,
+      "w": 1,
+      "h": 178,
+      "orientation": "v",
+      "thickness": 0.2
+     }
+    },
+    {
+     "find": {
+      "type": "kicker",
+      "nth": 0
+     },
+     "set": {
+      "x": 220.67,
+      "y": 337,
+      "w": 101.33
+     }
+    },
+    {
+     "find": {
+      "type": "body",
+      "nth": 1
+     },
+     "set": {
+      "x": 220.67,
+      "y": 346,
+      "w": 101.33,
+      "h": 119,
+      "columns": 1,
+      "size": 10.5,
+      "leading": 1.78
+     }
+    }
+   ]
+  },
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "THE FAMILIES ON THE RIDGE",
+      "sub": "Who was living at Machu Picchu in 1911, and what they did for the men from Yale"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 38,
+      "w": 312,
+      "h": 20,
+      "size": 50,
+      "text": "They were living there already"
+     }
+    },
+    {
+     "add": {
+      "type": "deck",
+      "x": 10,
+      "y": 59,
+      "w": 312,
+      "h": 12,
+      "size": 13,
+      "text": "Two farming families had made their homes in the ruins. They gave the explorers water, showed them the way, and in 1912 helped them find the dead. This is what the record says about them."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 74,
+      "w": 206.67,
+      "h": 140,
+      "fit": "cover",
+      "posY": 0,
+      "caption": "Inside a burial cave at Machu Picchu in 1912, by Bingham’s flashlight. As Peru’s Ministry of Culture names them: 1 Tomás Fuentes, 2 Toribio Richarte, 3 Anacleto Álvarez, 4 George Eaton of Yale, 5 the policeman Jiménez.",
+      "credit": "PHOTOGRAPH: HIRAM BINGHAM, 1912, IN G. F. EATON, 1916 · PUBLIC DOMAIN · KEY: THE WORLD POST",
+      "src": "issues/007-peru/images/p02-cave.jpg",
+      "naturalW": 2441,
+      "naturalH": 1517
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 220.67,
+      "y": 74,
+      "w": 101.33,
+      "h": 78,
+      "fit": "cover",
+      "caption": "The guide, Melchor Arteaga, crossing the log bridge over the Urubamba on 24 July 1911. A few days later the river took it, all but one log.",
+      "credit": "PHOTOGRAPH: HIRAM BINGHAM · HARPER’S MAGAZINE, APRIL 1913 · PUBLIC DOMAIN",
+      "src": "issues/007-peru/images/p02-bridge.jpg",
+      "naturalW": 1233,
+      "naturalH": 718
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 220.67,
+      "y": 156,
+      "w": 101.33,
+      "h": 72,
+      "fit": "cover",
+      "caption": "Toribio Richarte and his dog at the mouth of a burial cave in 1912.",
+      "credit": "PHOTOGRAPH: GEORGE F. EATON, 1916 · PUBLIC DOMAIN",
+      "src": "issues/007-peru/images/p02-dog.jpg",
+      "naturalW": 1234,
+      "naturalH": 730
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 220,
+      "w": 206.67,
+      "h": 176,
+      "columns": 4,
+      "size": 9.5,
+      "leading": 1.36,
+      "dropcap": true,
+      "text": "Bingham called them Richarte and Alvarez, and never gave their first names. Peru’s Ministry of Culture has found them in the expedition’s own papers: Toribio Richarte and Anacleto Álvarez. They spoke Quechua, not Spanish, and when Bingham arrived in July 1911 they had been farming on the ridge for some years. Richarte told him it was four.\nThey had come for the land. The Incas had covered the mountain in terraces of rich soil, and nobody was using them. The families burned off the trees and planted “maize, sweet and white potatoes, sugar cane, beans, peppers, tree tomatoes, and gooseberries”. At first they moved into the old stone houses and gave them new roofs of wood and thatch. But there was no water up among the ruins, so they built huts of their own beside the springs.\nGetting in and out was the hard part. One way was the log bridge that Bingham crawled across. The other was “a perilous path down the face of a rocky precipice”, the only way in the wet season, when the river took the bridge. They went down “about once a month”.\nThey were not alone up there. A scholar from Cusco who climbed up in January 1912 found people farming the terraces, and some living there, most of them farmers from San Miguel, by the river below.\nWithin weeks of Bingham’s climb, two men of his expedition, Tucker and Lanius, came back to map the ruins. First the forest had to come down. From 9 September 1911 the clearing was led by Ángel Lizárraga, younger brother of the man who had written his name on the wall. He was paid two soles a day, and each of his five Quechua-speaking helpers one. “With the hearty aid of Richarte and Alvarez,” Bingham wrote, “the surveyors did better than I expected.”\nIn 1912 Bingham came back with more men and more money, to clear the whole site and dig. One of them was George Eaton, a Yale bone specialist, whose job was to find the dead. He could not have done it without the families. Álvarez, Richarte and a third farmer, Tomás Fuentes, Eaton wrote, knew the land far better than workmen hired from far away, and became “my faithful guides and assistants in the search for the remains of the former inhabitants of the city”.\nThey found dozens of burial caves under the boulders. At one, fresh from a brush with a snake, Eaton let two helpers dig the pit for him. “The first specimens Richarte passed out in his hat were two scorpions.”\nÁlvarez had a gun, an “antique muzzle-loading” one that Eaton thought “more dangerous to friends than to wild game”. After three shots at close range it killed a very small bear cub. Álvarez told the scientist it was “Un animal chico, lo mismo un gato”: a little animal, just like a cat. Eaton “provisionally accepted his classification”, he wrote, “as a means of persuading him to leave the gun at home”.\nThe photograph above was taken by flashlight in one of the caves. The box in front was for the bones. From this cave came the nearly complete skeleton of a woman about fifty years old, from the coast, Eaton judged from her skull.\nThe expedition kept a payroll in 1912. It runs to about ninety names, and it begins with Toribio Richarte, Anacleto Álvarez and Tomás Fuentes. Most of the people on it, the Ministry’s archaeologist writes, “have never been mentioned” (our translation).\nAgustín Lizárraga, who wrote his name on the wall in 1902, had climbed up with two friends, Enrique Palma and Gavino Sánchez. He never saw the place become famous. On 11 February 1912 he drowned in the Vilcanota, trying to cross to an island where he grew maize. When Bingham came back that year he ordered the graffiti on the walls rubbed out, Lizárraga’s among them. That was not to wipe out his memory, the park’s archaeologist says: Bingham named him four times in his book.\nThis paper has found no record of what became of the two families after the Americans left. Their names survive on a payroll, and under a photograph."
+     }
+    },
+    {
+     "add": {
+      "type": "pullquote",
+      "x": 220.67,
+      "y": 234,
+      "w": 101.33,
+      "h": 68,
+      "size": 19,
+      "text": "“With the hearty aid of Richarte and Alvarez, the surveyors did better than I expected.”",
+      "attribution": "Hiram Bingham, Inca Land, 1922"
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 220.67,
+      "y": 308,
+      "w": 101.33,
+      "h": 88,
+      "border": 0.4,
+      "borderColor": "ink",
+      "fill": "#f3eee2"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 224.67,
+      "y": 311,
+      "w": 93.33,
+      "h": 7,
+      "color": "red",
+      "text": "THEY CAME HOME"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 224.67,
+      "y": 319,
+      "w": 93.33,
+      "h": 74,
+      "columns": 1,
+      "size": 9.4,
+      "leading": 1.4,
+      "dropcap": false,
+      "justify": false,
+      "text": "The bones and pots that the families helped dig up went to Yale University in the United States, and stayed there for nearly a century.\nBetween March 2011 and late 2012 Yale sent back more than 46,000 pieces from the 1911 and 1912 digs, in three deliveries. They are kept in Cusco by the city’s San Antonio Abad university, and some are on show in the Machu Picchu Museum in the Casa Concha.\nIn 2019 Peru’s Ministry of Culture declared 4,849 lots of them part of the nation’s heritage: 3,877 of pottery, 635 of stone, 167 of metal, 31 of animal remains, 9 of other organic material, and 130 of human remains."
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 10,
+      "y": 401,
+      "w": 312,
+      "h": 1,
+      "thickness": 0.4
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 10,
+      "y": 405,
+      "w": 150,
+      "h": 7,
+      "color": "red",
+      "text": "WHY THE WALLS STAND"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 413,
+      "w": 154,
+      "h": 52,
+      "columns": 3,
+      "size": 9.2,
+      "leading": 1.4,
+      "dropcap": false,
+      "text": "Machu Picchu stands in earthquake country, and its best walls are still standing after five centuries. The Peruvian civil engineer Jesús Puelles, writing for the Ministry of Culture, gives reasons.\nThe rooms are simple, compact and symmetrical, on average two and a half times as long as they are wide. The walls are thick for their height, so their weight sits low, and granite is heavy: 2,700 kilograms a cubic metre, more than concrete. Doors, windows and niches narrow towards the top.\nThe walls meet at right angles and act, he says, “like earthquake-resisting plates”, and the thousands of joints between the stones let them flex a little. Under it all is the mountain itself, a vast block of granite that works “as a great shock absorber” (our translations).\nMuch of the work is out of sight. Another study in the same volumes reckons that 60 per cent of the Incas’ building effort went into foundations and drains underground."
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 165.7,
+      "y": 405,
+      "w": 1,
+      "h": 60,
+      "orientation": "v",
+      "thickness": 0.2,
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 168,
+      "y": 405,
+      "w": 154,
+      "h": 7,
+      "color": "red",
+      "text": "THE OLD NAME"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 168,
+      "y": 413,
+      "w": 154,
+      "h": 8,
+      "size": 15,
+      "italic": true,
+      "text": "Vayna Piccho · Guainapicho · Guainapiccho"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 168,
+      "y": 423,
+      "w": 154,
+      "h": 42,
+      "columns": 2,
+      "size": 9.4,
+      "leading": 1.38,
+      "dropcap": false,
+      "text": "The name on the tickets is Machu Picchu. The old papers say something else. The historian Donato Amado Gonzales found the place named in documents from 1588, 1663 and 1715.\nOn 15 March 1588 local people asked to settle “at the place they call Vayna Piccho”, far from the city. In 1663 a survey of the lands of a noble, Diego Sanabria Catcorrayo, which began on 24 July, 248 years to the day before Bingham’s climb, reached “Guainapicho”, with three thatched huts. In 1715 a paper named “the ancient town of the Inca called Guainapiccho” (our translations).\nToday Huayna Picchu is the name of the sharp peak behind the ruins. The Incas may well have called the town by it too."
+     }
+    }
+   ]
+  },
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "STRANGE BUT TRUE",
+      "sub": "Nine true things about Peru, hung on a cord the Inca way"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 38,
+      "w": 312,
+      "h": 7,
+      "fit": "fill",
+      "showCaption": false,
+      "caption": "The main cord.",
+      "credit": "DRAWING: THE WORLD POST",
+      "src": "issues/007-peru/images/p03-cord-top.jpg",
+      "naturalW": 3685,
+      "naturalH": 83
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 45,
+      "w": 8,
+      "h": 420,
+      "fit": "fill",
+      "showCaption": false,
+      "caption": "Pendant cords.",
+      "credit": "DRAWING: THE WORLD POST",
+      "src": "issues/007-peru/images/p03-cord-1.jpg",
+      "naturalW": 94,
+      "naturalH": 4961
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 115.33,
+      "y": 45,
+      "w": 8,
+      "h": 420,
+      "fit": "fill",
+      "showCaption": false,
+      "caption": "Pendant cords.",
+      "credit": "DRAWING: THE WORLD POST",
+      "src": "issues/007-peru/images/p03-cord-2.jpg",
+      "naturalW": 94,
+      "naturalH": 4961
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 220.67,
+      "y": 45,
+      "w": 8,
+      "h": 420,
+      "fit": "fill",
+      "showCaption": false,
+      "caption": "Pendant cords.",
+      "credit": "DRAWING: THE WORLD POST",
+      "src": "issues/007-peru/images/p03-cord-3.jpg",
+      "naturalW": 94,
+      "naturalH": 4961
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 19.5,
+      "y": 47,
+      "w": 91.83,
+      "h": 6,
+      "color": "red",
+      "text": "1 · LIMA, 1541 AND 1977"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 19.5,
+      "y": 53.5,
+      "w": 91.83,
+      "h": 15,
+      "size": 19,
+      "leading": 1,
+      "text": "The conqueror in the glass case was someone else"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 19.5,
+      "y": 70,
+      "w": 46,
+      "h": 73,
+      "fit": "cover",
+      "caption": "Pizarro, engraved for Prescott’s history from a painting in the viceroys’ palace in Lima.",
+      "credit": "ENGRAVING: COOK · 1847 · PUBLIC DOMAIN",
+      "src": "issues/007-peru/images/p03-pizarro.jpg",
+      "naturalW": 560,
+      "naturalH": 742
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 68.5,
+      "y": 70,
+      "w": 42.83,
+      "h": 73,
+      "columns": 1,
+      "size": 9.8,
+      "leading": 1.4,
+      "dropcap": false,
+      "justify": false,
+      "text": "Francisco Pizarro, the Spaniard who conquered Peru, was murdered in his house in Lima on 26 June 1541. Wounded in the throat, wrote the historian William Prescott in 1847, he traced a cross on the bloody floor and “bent down his head to kiss it, when a stroke, more friendly than the rest, put an end to his existence.”"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 19.5,
+      "y": 145,
+      "w": 91.83,
+      "h": 42,
+      "columns": 2,
+      "size": 9.8,
+      "leading": 1.4,
+      "dropcap": false,
+      "text": "He was buried at night, in a hurry, and moved more than once. For many years Lima Cathedral showed visitors a body in a glass case as his. Then in 1977, during repairs to a crypt, workers found the bones of a woman, two children and a man. The man, Peru’s state news agency reports, was later proved to be Pizarro, and his wounds bear out the accounts of how he died."
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 19.5,
+      "y": 189,
+      "w": 91.83,
+      "h": 1,
+      "thickness": 0.2,
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 19.5,
+      "y": 193,
+      "w": 91.83,
+      "h": 6,
+      "color": "red",
+      "text": "2 · THE VALLEY OF THE RIMAC"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 19.5,
+      "y": 199.5,
+      "w": 91.83,
+      "h": 15,
+      "size": 19,
+      "leading": 1,
+      "text": "Lima is named after an idol that would not stop talking"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 19.5,
+      "y": 216,
+      "w": 91.83,
+      "h": 76,
+      "columns": 2,
+      "size": 9.8,
+      "leading": 1.4,
+      "dropcap": false,
+      "text": "According to the Inca historian Garcilaso de la Vega, writing in 1609, Lima is the river Rimac’s name, said the Spanish way. Rimac, he wrote, “signifies ‘He who speaks’”. The valley had an idol “in the shape of a man, which spoke and gave answers to questions, like the oracle of the Delphic Apollo”.\nThe great god Pachacamac would talk only to kings and lords, so he ordered Rimac, “who was his slave, to speak to the common people, and to answer all their inquiries”. And so the name stuck: “as he was obliged to answer all, he had to talk a great deal.”\nCusco, Garcilaso adds, had a great ward called Rimac-pampa, “the square that speaks”, where the laws were proclaimed."
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 19.5,
+      "y": 294,
+      "w": 91.83,
+      "h": 1,
+      "thickness": 0.2,
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 19.5,
+      "y": 298,
+      "w": 91.83,
+      "h": 6,
+      "color": "red",
+      "text": "3 · LIMA, 1638, OR NOT"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 19.5,
+      "y": 304.5,
+      "w": 91.83,
+      "h": 15,
+      "size": 19,
+      "leading": 1,
+      "text": "The cure that never was, and a tree spelt wrong"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 19.5,
+      "y": 321,
+      "w": 91.83,
+      "h": 68,
+      "fit": "cover",
+      "caption": "Gathering and drying cinchona bark in a Peruvian forest, about 1867.",
+      "credit": "WOOD ENGRAVING: C. LAPLANTE AFTER FAGUET · WELLCOME COLLECTION · PUBLIC DOMAIN",
+      "src": "issues/007-peru/images/p03-bark.jpg",
+      "naturalW": 841,
+      "naturalH": 539
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 19.5,
+      "y": 391,
+      "w": 91.83,
+      "h": 74,
+      "columns": 2,
+      "size": 9.8,
+      "leading": 1.4,
+      "dropcap": false,
+      "text": "For three hundred years the story went that the Countess of Chinchón, wife of the Spanish viceroy, lay dying of fever in Lima in 1638 until she was given a powder of Peruvian bark, and got better. In 1742 the Swedish botanist Linnaeus named the bark tree Cinchona in her honour.\nThe bark was real: it gives quinine, the old medicine against malaria. But a history published in 1941 showed that the cure of the countess was a fable, first told in a book of 1663, a quarter of a century later. That book spelt her title the Italian way, “Cinchon”, and Linnaeus copied it. So the name, the word historian Walter Skeat noted in 1910, “should have been Chinchona.”"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 124.83,
+      "y": 47,
+      "w": 91.83,
+      "h": 6,
+      "color": "red",
+      "text": "4 · LIMA, JULY 1835"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 124.83,
+      "y": 53.5,
+      "w": 91.83,
+      "h": 15,
+      "size": 19,
+      "leading": 1,
+      "text": "It never rains in Lima. It just drips"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 124.83,
+      "y": 70,
+      "w": 91.83,
+      "h": 67,
+      "columns": 2,
+      "size": 9.8,
+      "leading": 1.4,
+      "dropcap": false,
+      "text": "Charles Darwin reached Lima in July 1835, with the Beagle, and was told that it never rains there. “Yet this can hardly be considered correct,” he wrote, “for during almost every day of our visit there was a thick drizzling mist, which was sufficient to make the streets muddy and one’s clothes damp: this the people are pleased to call Peruvian dew.”\nIn sixteen days a “dull heavy bank of clouds” let him see the mountains once. All the same, he admitted, “much rain does not fall”: the houses had flat roofs “made of hardened mud”, and shiploads of wheat sat piled on the quay “for weeks together without any shelter”."
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 124.83,
+      "y": 139,
+      "w": 91.83,
+      "h": 1,
+      "thickness": 0.2,
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 124.83,
+      "y": 143,
+      "w": 91.83,
+      "h": 6,
+      "color": "red",
+      "text": "5 · LIMA, BEFORE 1866"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 124.83,
+      "y": 149.5,
+      "w": 91.83,
+      "h": 15,
+      "size": 19,
+      "leading": 1,
+      "text": "The ladies who showed the town one eye"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 124.83,
+      "y": 166,
+      "w": 48,
+      "h": 76,
+      "fit": "cover",
+      "caption": "“Veiled lady going to Mass”, from Fuentes’s book of 1866.",
+      "credit": "ENGRAVING · 1866 · PUBLIC DOMAIN",
+      "src": "issues/007-peru/images/p03-tapada.jpg",
+      "naturalW": 585,
+      "naturalH": 746
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 175.82999999999998,
+      "y": 166,
+      "w": 40.83,
+      "h": 76,
+      "columns": 1,
+      "size": 9.8,
+      "leading": 1.4,
+      "dropcap": false,
+      "justify": false,
+      "text": "In old Lima, fashionable women went out in the saya, a tight plaited skirt, and the manto, a hood “drawn up to cover the head” until only one eye showed. “The manto so disguised the wearer that even intimate friends could not recognize each other,” wrote Manuel A. Fuentes in 1866."
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 124.83,
+      "y": 244,
+      "w": 91.83,
+      "h": 62,
+      "columns": 2,
+      "size": 9.8,
+      "leading": 1.4,
+      "dropcap": false,
+      "text": "A man who spoke to one “must have no little self-confidence to endure the sly repartees and biting sarcasms” that came back. On bullfight days the promenade filled with hundreds of these tapadas, and many a dandy “has been obliged to abandon the field ashamed”.\nIt could go wrong for him in other ways. “An elegant figure, a white and well-turned arm, a tiny little foot, the corner of an expressive black eye” might belong, Fuentes warned, “to a toothless old hag whose other eye was wanting.”"
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 124.83,
+      "y": 308,
+      "w": 91.83,
+      "h": 1,
+      "thickness": 0.2,
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 124.83,
+      "y": 312,
+      "w": 91.83,
+      "h": 6,
+      "color": "red",
+      "text": "6 · IN YOUR LUNCHBOX"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 124.83,
+      "y": 318.5,
+      "w": 91.83,
+      "h": 15,
+      "size": 19,
+      "leading": 1,
+      "text": "You have been speaking Quechua without knowing it"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 124.83,
+      "y": 335,
+      "w": 91.83,
+      "h": 65.5,
+      "columns": 2,
+      "size": 9.8,
+      "leading": 1.4,
+      "dropcap": false,
+      "text": "Beef jerky is a word from Quechua, the language of the Incas. Dried meat was ch’arki, the Spanish wrote charqui, and English made it “jerkin beef”, then jerky.\nQuechua gave English a whole shelf of words: condor (cuntur), puma, llama, pampa, coca and guano (huanu, dung). Garcilaso grumbled that the Spaniards said “bamba” for pampa. Alpaca is the Quechua paco with the Arabic al-, “the”, stuck on the front in Spain. But potato is not one of them. It came from batata, a Caribbean word for the sweet potato. The Quechua word is papa, and Peruvians still say it."
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 124.83,
+      "y": 406.5,
+      "w": 91.83,
+      "h": 58.5,
+      "border": 0.4,
+      "borderColor": "ink",
+      "fill": "#f3eee2"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 127.83,
+      "y": 409,
+      "w": 85.83,
+      "h": 6,
+      "color": "red",
+      "text": "HOW TO READ THIS PAGE"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 128.73,
+      "y": 416.5,
+      "w": 84,
+      "h": 17,
+      "fit": "fill",
+      "showCaption": false,
+      "caption": "Knots for one to nine.",
+      "credit": "DRAWING: THE WORLD POST",
+      "src": "issues/007-peru/images/p03-knotkey.jpg",
+      "naturalW": 992,
+      "naturalH": 201
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 127.83,
+      "y": 435.5,
+      "w": 85.83,
+      "h": 28.5,
+      "columns": 2,
+      "size": 9,
+      "leading": 1.34,
+      "dropcap": false,
+      "justify": false,
+      "text": "Each story on this page hangs from the cord at the top by its own string, and its number is tied in red. A single knot is one. A long knot, wound round as many times as the number, is two to nine. That is how the Incas tied the ones on their khipus, as Leland Locke showed in 1912."
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 230.17,
+      "y": 47,
+      "w": 91.83,
+      "h": 6,
+      "color": "red",
+      "text": "7 · THE INCA’S WOOL"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 230.17,
+      "y": 53.5,
+      "w": 91.83,
+      "h": 15,
+      "size": 19,
+      "leading": 1,
+      "text": "Death for wearing the wrong wool"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 230.17,
+      "y": 70,
+      "w": 46,
+      "h": 54,
+      "fit": "cover",
+      "caption": "A vicuña, as an English engraver imagined it, with a dog’s hooked claws. Real vicuñas walk on soft padded toes.",
+      "credit": "ETCHING: P. MAZELL, LATE 1700s · WELLCOME COLLECTION · PUBLIC DOMAIN",
+      "src": "issues/007-peru/images/p03-vicuna.jpg",
+      "naturalW": 565,
+      "naturalH": 518
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 279.16999999999996,
+      "y": 70,
+      "w": 42.83,
+      "h": 54,
+      "columns": 1,
+      "size": 9.8,
+      "leading": 1.4,
+      "dropcap": false,
+      "justify": false,
+      "text": "The wool of the wild vicuña, the finest of all, “was all reserved for the Ynca”, wrote Garcilaso. “No one else was allowed to wear it on pain of death.”"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 230.17,
+      "y": 126,
+      "w": 91.83,
+      "h": 76,
+      "columns": 2,
+      "size": 9.8,
+      "leading": 1.4,
+      "dropcap": false,
+      "text": "Hunting was banned, “for the Ynca said that he wanted the game for the people, and not the people for the game”. Instead, every three years in each district, he “ordered out 20,000 or 30,000 Indians” to make “a great circle of twenty or thirty leagues in circumference” and drive the animals in. The hunt was called chacu. “All the game was taken by hand”; the vicuñas were sheared, counted on knotted cords, and “let go”. Three years was how long the fleece took to grow back. Andean villages still hold chacus, to shear the wild vicuñas and set them free. Around 2009 the United Nations’ food agency reported 140,000 vicuñas in Peru, and their fibre fetched the highest price of any fine animal fibre."
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 230.17,
+      "y": 204,
+      "w": 91.83,
+      "h": 1,
+      "thickness": 0.2,
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 230.17,
+      "y": 208,
+      "w": 91.83,
+      "h": 6,
+      "color": "red",
+      "text": "8 · THE CHINCHA ISLANDS, 1850–1872"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 230.17,
+      "y": 214.5,
+      "w": 91.83,
+      "h": 15,
+      "size": 19,
+      "leading": 1,
+      "text": "A country that ran on bird droppings"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 230.17,
+      "y": 231,
+      "w": 91.83,
+      "h": 68,
+      "fit": "cover",
+      "caption": "Digging guano on the Chincha Islands in the 1860s or 70s. The men at the foot of the cliff give the scale.",
+      "credit": "PHOTOGRAPH: JOSÉ NEGRETTI · THE METROPOLITAN MUSEUM OF ART · CC0",
+      "src": "issues/007-peru/images/p03-guano.jpg",
+      "naturalW": 1118,
+      "naturalH": 700
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 230.17,
+      "y": 301,
+      "w": 91.83,
+      "h": 76,
+      "columns": 2,
+      "size": 9.8,
+      "leading": 1.4,
+      "dropcap": false,
+      "text": "In the middle of the 1800s Peru grew rich on bird droppings. On small islands off the coast, ages of seabird guano had piled up into hills, and farmers abroad wanted it to feed their fields. “Between 1850 and 1872 nearly 11,000,000 tons of guano are said to have been exported” from the Chincha Islands alone, wrote the American scientist Robert Coker in 1919, though all the islands put together were no bigger “than a small-sized farm”.\nIt was dug by hand. The American George Peck, there in 1853, found Chinese labourers, brought “by English ships from the free ports of China”, and wrote that each one, “strong and weak alike”, had to dig and wheel “five tons of guano per day”."
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 230.17,
+      "y": 379,
+      "w": 91.83,
+      "h": 1,
+      "thickness": 0.2,
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 230.17,
+      "y": 383,
+      "w": 91.83,
+      "h": 6,
+      "color": "red",
+      "text": "9 · CUSCO CATHEDRAL"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 230.17,
+      "y": 389.5,
+      "w": 91.83,
+      "h": 20,
+      "size": 27,
+      "leading": 1,
+      "text": "The Last Supper, with guinea pig"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 230.17,
+      "y": 411,
+      "w": 91.83,
+      "h": 54,
+      "columns": 2,
+      "size": 9.8,
+      "leading": 1.4,
+      "dropcap": false,
+      "text": "The most famous painting in Cusco Cathedral, says Peru’s state news agency, is a Last Supper by the Cusco painter Marcos Zapata. Christ and his apostles sit at the table as they do in churches everywhere. But the dish in the middle is a roast cuy, a guinea pig, on a platter, with papayas and rocotos, the hot peppers of the Andes, beside it. Zapata painted the supper he knew."
+     }
+    }
+   ]
+  },
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "COUNTED IN STRING",
+      "sub": "How the Incas kept an empire’s accounts in knots, and how the knots were read again"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 38,
+      "w": 312,
+      "h": 20,
+      "size": 48,
+      "text": "Eggs, a hen, and grass for his horse"
+     }
+    },
+    {
+     "add": {
+      "type": "deck",
+      "x": 10,
+      "y": 59,
+      "w": 312,
+      "h": 12,
+      "size": 13,
+      "text": "The Incas ran their empire without writing. They kept every count in knotted string, and long after they fell, villagers brought their knots to prove what a Spanish officer owed them."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 74,
+      "w": 206.67,
+      "h": 163,
+      "fit": "cover",
+      "caption": "An Inca khipu, made between about 1400 and 1532, of cotton and wool, laid out flat. It is about a metre across. The pendant cords fan out from the curved main cord, and the knots show as small dark lumps.",
+      "credit": "THE CLEVELAND MUSEUM OF ART, GIFT OF JOHN WISE · CC0",
+      "src": "issues/007-peru/images/p04-khipu.jpg",
+      "naturalW": 2514,
+      "naturalH": 1888
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 220.67,
+      "y": 74,
+      "w": 101.33,
+      "h": 156,
+      "fit": "cover",
+      "caption": "“Chief accountant and treasurer”, holding a khipu, drawn by Felipe Guaman Poma de Ayala around 1615. Bottom left, his counting board.",
+      "credit": "DRAWING 143, NUEVA CORÓNICA Y BUEN GOBIERNO · ROYAL DANISH LIBRARY · PUBLIC DOMAIN",
+      "src": "issues/007-peru/images/p04-poma.jpg",
+      "naturalW": 1233,
+      "naturalH": 1789
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 242,
+      "w": 206.67,
+      "h": 116,
+      "columns": 4,
+      "size": 9.4,
+      "leading": 1.36,
+      "dropcap": true,
+      "text": "When an inspector came round to look into a Spanish officer’s conduct, the villagers of Peru did not bring receipts. They brought string. The priest José de Acosta described it in 1590, here in Edward Grimston’s English of 1604: “the Indians come with their small reckonings verified, saying, that in such a village they have given him so many egges which he hath not payed for, in such a house a henne, in another two burdens of grasse for his horse, and that he hath paied but so much mony, and remaineth debtor so much.” And that settled it: “it remaines for a certaine testimony and register.”\nThe string was a khipu, the Quechua word for a knot. The Incas had no writing, and kept their records in cords. A khipu was a thick cord with thinner ones hanging from it “in the manner of a fringe”, wrote Garcilaso de la Vega in 1609. The colour told you what was counted: “a yellow string referred to gold, a white one to silver, and a red one to soldiers.” The knots told you how many.\nThey were numbers in tens, as ours are, the highest place nearest the main cord and the units farthest away, “exactly in the way a good accountant places his figures to make a long addition sum”. There were “never more than nine” knots in a place, as the drawing below shows.\nThe keepers of the knots, the khipukamayuq, recorded the tribute of every household, the men who went to war and those who died in it, and each month’s births and deaths. Even the smallest village had four, all keeping the same count, to check one another. The Incas said “that where there were many all must be in fault or none”.\nGarcilaso learned to read khipus as a boy. Born in Cusco in 1539, the son of a Spanish gentleman and an Inca princess, he was the one the chiefs wanted when they came to pay their tribute. “The strange Curacas asked my mother to order me to verify their accounts, because, being a suspicious people, they would not trust the Spaniards to deal fairly with them.”\nBy 1864, an English scholar wrote, every modern attempt to read the khipus found in tombs had failed. Then, in 1912, an American named Leland Locke studied a khipu from Huando, on the coast north of Lima. Its cords hang in groups of four, and through each group runs one more cord, which holds their total. Locke added up the four and found the fifth. The knots, he wrote, “were used purely for numerical purposes”. A note printed with his article called it “the earliest known decimal notation of the Western World”.\nOne group does not add up. Its four cords come to 1,517, but its top cord says 1,417. Locke found the scrap of an extra cord on the fourth string, and noted only “discrepancy of 100 in count”. Whether an accountant slipped, or the scrap explains it, nobody can now say."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 362,
+      "w": 206.67,
+      "h": 103,
+      "fit": "cover",
+      "caption": "Two readings, drawn after Leland Locke’s diagram of the Huando khipu in 1912. Left, one cord: 3 hundreds, 1 ten and a long knot of 9 turns. Right, his group b.",
+      "credit": "DRAWING: THE WORLD POST, AFTER L. L. LOCKE, AMERICAN ANTHROPOLOGIST, 1912",
+      "src": "issues/007-peru/images/p04-reading.jpg",
+      "naturalW": 2441,
+      "naturalH": 1122
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 220.67,
+      "y": 234,
+      "w": 101.33,
+      "h": 75,
+      "border": 0.4,
+      "borderColor": "ink",
+      "fill": "#f3eee2"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 224.67,
+      "y": 237,
+      "w": 93.33,
+      "h": 7,
+      "color": "red",
+      "text": "NUMBERS, OR WORDS?"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 224.67,
+      "y": 245,
+      "w": 93.33,
+      "h": 61.5,
+      "columns": 1,
+      "size": 9.2,
+      "leading": 1.38,
+      "dropcap": false,
+      "justify": false,
+      "text": "Garcilaso, who read khipus himself, was firm: the knots held “numbers only, and not words”. Speeches and history were learned by heart and handed down “from father to son”.\nAcosta saw something that puzzled him. “I did see a handfull of these strings, wherein an Indian woman carried written a generall confession of all her life, and thereby confessed herselfe as well as I could have done it in written paper.” The cords that differed from the rest, she told him, were “certaine circumstaunces which the sin required to be fully confessed”.\nLocke found only numbers. “It may be that through the irony of fate no historical quipus, if they ever existed, have been preserved,” he wrote in 1912. Scholars are still arguing about it."
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 220.67,
+      "y": 313,
+      "w": 101.33,
+      "h": 75,
+      "border": 0.4,
+      "borderColor": "ink",
+      "fill": "#f3eee2"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 224.67,
+      "y": 316,
+      "w": 93.33,
+      "h": 7,
+      "color": "red",
+      "text": "COUNTING WITH CORN"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 224.67,
+      "y": 324,
+      "w": 93.33,
+      "h": 61.5,
+      "columns": 1,
+      "size": 9.2,
+      "leading": 1.38,
+      "dropcap": false,
+      "justify": false,
+      "text": "The man in the drawing above holds a khipu, and at his feet is a board of twenty boxes with counters in them. Guaman Poma, who drew him around 1615, called him the chief accountant and treasurer. How the board worked is still argued over; one of the first modern explanations was offered in 1931.\nAcosta watched sums done with grains of maize, and could hardly believe it. “It seemes a kinde of witchcraft,” he wrote, to see them “cast vp a hard account, wherein a good Arithmetitian would be troubled with his penne to make a division”. The grains moved from pile to pile, “without erring in any poynt”. His verdict: “for my parte, I think they passe vs in those things wherevnto they do apply themselves.”"
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 220.67,
+      "y": 392,
+      "w": 101.33,
+      "h": 73,
+      "border": 0.4,
+      "borderColor": "ink",
+      "fill": "#f3eee2"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 224.67,
+      "y": 395,
+      "w": 93.33,
+      "h": 7,
+      "color": "red",
+      "text": "WHAT THE CHURCH ORDERED IN 1583"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 224.67,
+      "y": 403,
+      "w": 93.33,
+      "h": 59.5,
+      "columns": 1,
+      "size": 9.2,
+      "leading": 1.38,
+      "dropcap": false,
+      "justify": false,
+      "text": "In 1583 the Third Council of Lima, a gathering of the Church in Peru, turned to the khipus. Its Latin decree says that the Indians, “who knew no letters”, had instead of books “certain signs made of various cords”, which kept the memory of their old “rites, ceremonies and wicked laws”. The bishops were to see that all these “pernicious instruments” were done away with (our translation).\nThe order was aimed at the khipus of the old religion. It said nothing about accounts, and khipus for tribute, and even for confession, went on being used. Acosta, writing seven years later, describes both."
+     }
+    }
+   ]
+  },
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "THE NEWS ON FOOT",
+      "sub": "The runners who shouted the news down the Inca road, and the rope bridges that carried it over the gorges"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 38,
+      "w": 312,
+      "h": 20,
+      "size": 48,
+      "text": "Sea fish in the mountains, two days old"
+     }
+    },
+    {
+     "add": {
+      "type": "deck",
+      "x": 10,
+      "y": 59,
+      "w": 312,
+      "h": 12,
+      "size": 13,
+      "text": "The Incas ran an empire from the Andes with no horses and no writing. Their news went by runners, who shouted it ahead from hut to hut, and over gorges on bridges of twisted rope."
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 74,
+      "w": 101.33,
+      "h": 129,
+      "columns": 2,
+      "size": 9.4,
+      "leading": 1.36,
+      "dropcap": true,
+      "text": "The Inca had no horses and no writing, so his news ran. Along the royal roads stood small huts, and in them waited runners called chasquis. A runner shouted as he came, so that by the time he arrived the next man had the message, and was off.\n“Every half-league along the road there was a small house, where there were always two Indians with their wives,” wrote the Spanish chronicler Pedro de Cieza de León in 1553. “One of these ran with the news that had to be transmitted, and, before reaching the next house, he called it out to the other runner, who at once set off running the other half-league, and this is done with such swiftness that neither mules nor horses could go over such rocky ground in a shorter time.” News went from Quito to Cusco in eight days.\nGarcilaso de la Vega put the huts closer, a quarter of a league apart, “because that was the distance that an Indian was said to be able to run at full speed, without being tired”. The runner “began to cry out as soon as he caught sight of the hut”, “just as the postman blows his horn”, and shouted his message “two, three, or four times until it was understood”.\nThe writers do not agree on the distances, as the drawing on the right shows. They agree on the shouting. And the runners carried more than words. José de Acosta wrote in 1590 that they “served also to carry such things as the Ynca desired to have with speede”."
+     }
+    },
+    {
+     "add": {
+      "type": "pullquote",
+      "x": 10,
+      "y": 206,
+      "w": 101.33,
+      "h": 38,
+      "size": 15,
+      "text": "“Therefore they had always sea-fish in Cusco, of two dayes old or little more, although it were above a hundred leagues off.”",
+      "attribution": "José de Acosta, 1590, in Edward Grimston’s English of 1604"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 115.33,
+      "y": 74,
+      "w": 101.33,
+      "h": 166,
+      "fit": "cover",
+      "caption": "The bridge over the Apurímac, engraved for Squier’s book of 1877. The path to it runs along the cliff on the left. His tape made the drop to the river 118 feet; the engraving makes it look a great deal deeper.",
+      "credit": "ENGRAVING: E. G. SQUIER, PERU, 1877 · WELLCOME COLLECTION · PUBLIC DOMAIN",
+      "src": "issues/007-peru/images/p05-apurimac.jpg",
+      "naturalW": 1237,
+      "naturalH": 1886
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 220.67,
+      "y": 74,
+      "w": 48.67,
+      "h": 96,
+      "fit": "cover",
+      "caption": "A runner blowing a conch-shell trumpet, drawn by Guaman Poma around 1615. The Royal Danish Library translates one rank in his heading as “the courier who carries a trumpet shell”.",
+      "credit": "DRAWING 138 · ROYAL DANISH LIBRARY · PUBLIC DOMAIN",
+      "src": "issues/007-peru/images/p05-chasqui.jpg",
+      "naturalW": 592,
+      "naturalH": 854
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 273.33,
+      "y": 74,
+      "w": 48.67,
+      "h": 7,
+      "color": "red",
+      "text": "THE WORD"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 273.33,
+      "y": 82,
+      "w": 48.67,
+      "h": 88,
+      "columns": 1,
+      "size": 9,
+      "leading": 1.36,
+      "dropcap": false,
+      "justify": false,
+      "text": "Chasqui, says Garcilaso, means “to exchange, give, or take”, because the runners exchanged the messages, one to the next. The messages were spoken, and short: “The words were few, very curt, and to the point.” Numbers went as knots, a khipu giving “the number of men, arms, clothes, provisions”.\nLater the Spanish viceroy set up a post of his own, with stations every four leagues. Its runners, Acosta admitted, “run not so swiftly as the auntients did”."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 220.67,
+      "y": 176,
+      "w": 101.33,
+      "h": 64,
+      "fit": "cover",
+      "caption": "After Garcilaso (1609), Cieza (1553) and Acosta (1590).",
+      "credit": "DRAWING: THE WORLD POST",
+      "src": "issues/007-peru/images/p05-huts.jpg",
+      "naturalW": 1197,
+      "naturalH": 614
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 10,
+      "y": 247,
+      "w": 312,
+      "h": 1,
+      "thickness": 0.4
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 10,
+      "y": 251,
+      "w": 206.67,
+      "h": 7,
+      "color": "red",
+      "text": "THE BRIDGES"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 258.5,
+      "w": 206.67,
+      "h": 14,
+      "size": 28,
+      "text": "How long was the bridge? Nobody agreed"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 276,
+      "w": 101.33,
+      "h": 189,
+      "columns": 2,
+      "size": 9.4,
+      "leading": 1.36,
+      "dropcap": false,
+      "text": "Where the road met a gorge, the Incas hung a bridge of rope. The greatest crossed the Apurímac, on the high road from Cusco to Lima, and everybody who crossed it came away with a story.\nGarcilaso explained how such bridges were made. Osiers, a supple shrub, were laid up in threes: “With three of these strands they lay up a rope formed of nine osiers, and of three of these they make another composed of twenty-seven osiers”, and so on, “until it is as large or larger than a man’s body”. Five such cables were hauled across the river, three for the floor and two for the rails. The Apurímac bridge was “about two hundred paces across”, he wrote, though “I did not measure it myself”.\nCieza came back that way after his side had defeated the rebel Gonzalo Pizarro, and found the bridge destroyed. He and more than fifty others crossed the river “each man in a sack fastened to a rope”. “It is no small terror,” he wrote, “that is caused by seeing what men pass through in these Indies.”\nThree hundred years on, the guesses went wild. A Mr Markham, who crossed in 1855, put the bridge at 90 feet long and 300 feet above the river. Lieutenant Gibbon, in 1857, made it 324 feet long and 150 high. Then the American E. George Squier arrived with measuring tapes and sounding lines. “We carefully measured the length and altitude of the bridge,” he wrote in 1877, “and found it to be, from fastening to fastening, 148 feet long, and at its lowest part 118 feet above the river.” He could not resist adding: “Our measurements, however, are exact.”\nSquier’s artist, whom he calls only H., had refused to cross at all. He swam the river instead, left his clothes on a rock and stayed in for a longer bath, until “a sudden gust of wind tumbled his bundle of clothing, containing also his shoes, into the river”. He came out “naked as our father Adam” and wandered for three days before he found a hut. The people there dreaded the valley’s fever, took the naked stranger for the fever itself, and picked up stones, though in the end they took him in. It was months before he could move about. A friend wrote to Squier: “I venture the prediction that he will never again flinch from the imaginary dangers of the swinging bridges of Peru.”"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 115.33,
+      "y": 276,
+      "w": 101.33,
+      "h": 81,
+      "fit": "cover",
+      "caption": "The three reports, drawn to one scale, from Squier’s book of 1877.",
+      "credit": "DRAWING: THE WORLD POST",
+      "src": "issues/007-peru/images/p05-bridges.jpg",
+      "naturalW": 1197,
+      "naturalH": 874
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 115.33,
+      "y": 361,
+      "w": 101.33,
+      "h": 104,
+      "fit": "cover",
+      "caption": "Looking across the bridge over the Pampas River, which Squier measured at 135 feet long. “Carrying the photographic apparatus across this frail structure swaying in the wind was by no means an easy matter,” he wrote.",
+      "credit": "ENGRAVING: E. G. SQUIER, PERU, 1877 · WELLCOME COLLECTION · PUBLIC DOMAIN",
+      "src": "issues/007-peru/images/p05-pampas.jpg",
+      "naturalW": 1233,
+      "naturalH": 1304
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 220.67,
+      "y": 251,
+      "w": 101.33,
+      "h": 214,
+      "border": 0.4,
+      "borderColor": "ink",
+      "fill": "#f3eee2"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 224.67,
+      "y": 254,
+      "w": 93.33,
+      "h": 7,
+      "color": "red",
+      "text": "STILL REBUILT EVERY YEAR"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 224.67,
+      "y": 261.5,
+      "w": 93.33,
+      "h": 11,
+      "size": 22,
+      "text": "The bridge of Q’eswachaka"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 224.67,
+      "y": 275,
+      "w": 46,
+      "h": 88,
+      "fit": "cover",
+      "caption": "“Governor of the bridges of this kingdom”, drawn by Guaman Poma around 1615.",
+      "credit": "DRAWING 141 · ROYAL DANISH LIBRARY · PUBLIC DOMAIN",
+      "src": "issues/007-peru/images/p05-governor.jpg",
+      "naturalW": 560,
+      "naturalH": 816
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 273.66999999999996,
+      "y": 275,
+      "w": 44.33,
+      "h": 88,
+      "columns": 1,
+      "size": 10.5,
+      "leading": 1.36,
+      "dropcap": false,
+      "justify": false,
+      "color": "ink",
+      "text": "“In the time of the Yncas these bridges were renewed every year by the people of the neighbouring provinces,” wrote Garcilaso in 1609, “among whom the supply of material was divided according to their proximity to the work and their means. The same system is followed at the present day.”"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 224.67,
+      "y": 367,
+      "w": 93.33,
+      "h": 95,
+      "columns": 1,
+      "size": 9.3,
+      "leading": 1.38,
+      "dropcap": false,
+      "justify": false,
+      "text": "In Squier’s day such a bridge needed “renewal every two or three years”, he wrote, and the people nearby were “obliged at stated periods” to bring the materials.\nToday it still happens every year, at one bridge. The Q’eswachaka is a rope suspension bridge over a gorge of the Apurímac in the southern Andes, “renewed every year, using traditional Inca techniques and raw materials”, in UNESCO’s words, by four Quechua-speaking communities: Huinchiri, Chaupibanda, Choccayhua and Ccollana Quehue. In 2013 UNESCO added the knowledge, skills and rituals of its renewal to its list of the world’s intangible cultural heritage.\n“Although the renewal lasts only three days,” UNESCO says, “it structures the life of the participating communities all year round.” Families cut and twist straw into thin ropes about 70 metres long. Two bridge-builders guide the twisting of these into middle-sized ropes, which are braided into six great ropes. The men tie them tightly to ancient stone bases, and the builders weave the new bridge, each starting from opposite ends."
+     }
+    }
+   ]
+  },
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "THE POTATO",
+      "sub": "Peru’s gift to the world’s dinner table: the potato the frost dried, and the long way it went to Europe"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 38,
+      "w": 312,
+      "h": 20,
+      "size": 48,
+      "text": "Home to Spain, rich on dried potatoes"
+     }
+    },
+    {
+     "add": {
+      "type": "deck",
+      "x": 10,
+      "y": 59,
+      "w": 312,
+      "h": 12,
+      "size": 13,
+      "text": "The potato was first grown in Peru. Long before Europe had heard of it, Andean farmers were freeze-drying it with nothing but the mountain frost, and Spaniards were getting rich selling it to silver miners."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 74,
+      "w": 101.33,
+      "h": 164,
+      "fit": "cover",
+      "caption": "“June: time of digging up the potatoes”, drawn by Felipe Guaman Poma de Ayala around 1615. A farmer levers up the plants with a foot plough, another kneels with a short hoe, and the potatoes lie in heaps.",
+      "credit": "DRAWING 391, NUEVA CORÓNICA Y BUEN GOBIERNO · ROYAL DANISH LIBRARY · PUBLIC DOMAIN",
+      "src": "issues/007-peru/images/p06-june.jpg",
+      "naturalW": 1233,
+      "naturalH": 1800
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 115.33,
+      "y": 74,
+      "w": 101.33,
+      "h": 164,
+      "columns": 2,
+      "size": 9.4,
+      "leading": 1.36,
+      "dropcap": true,
+      "text": "In 1553 the Spanish soldier Pedro de Cieza de León had to explain the potato to readers who had never seen one. It was “a kind of earth nut,” he wrote, “which, after it has been boiled, is as tender as a cooked chestnut, but it has no more skin than a truffle.”\nIt was first grown here. A genetic study concluded in 2005 that the potato was domesticated once, in Peru, and in the cold highlands it fed nearly everyone. “Half the Indians of Peru have no other bread,” wrote the Jesuit Bernabé Cobo in 1653 (his words here are our translation). They came white, yellow, purple and red, he said, and most were the size of a hen’s egg.\nBut a fresh potato rots, and the highland farmers had found an answer: chuño, made by the frost. At harvest, in May and June, they spread the potatoes on the ground, where the sun reached them by day and the frost by night. After a fortnight they trod them well to squeeze out the water and left them for weeks more, until they were “as dry and light as a cork”. Kept for many years, Cobo wrote, chuño did not rot. Guaman Poma called June the month of treading chuño.\nOn the Collao, the cold plain around Lake Titicaca, it was everyone’s bread. Cieza saw why. There was no water for irrigating the fields, so if the rains failed the people “would suffer from famine and want if they had not this store of dried potatoes”. And he noticed something else. “Many Spaniards have enriched themselves and returned prosperous to Spain,” he wrote, “by merely taking these chuñus to sell at the mines of Potosi,” the silver mountain in what is now Bolivia.\nIt is still made the same way. Each June, two anthropologists wrote for the UN’s food agency in 2002, the Aymara spread small potatoes out to freeze, and “older women and children walk around on the piles”. The chuño keeps for up to six years, and most families try to keep three years’ supply."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 220.67,
+      "y": 74,
+      "w": 101.33,
+      "h": 108,
+      "fit": "cover",
+      "caption": "Cobo’s words in our translation. The wedges take his longer times: 15 days, then 20.",
+      "credit": "DRAWING: THE WORLD POST",
+      "src": "issues/007-peru/images/p06-ring.jpg",
+      "naturalW": 1197,
+      "naturalH": 1181
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 220.67,
+      "y": 186,
+      "w": 101.33,
+      "h": 52,
+      "border": 0.4,
+      "borderColor": "ink",
+      "fill": "#f3eee2"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 224.67,
+      "y": 189,
+      "w": 93.33,
+      "h": 7,
+      "color": "red",
+      "text": "WHAT ELSE IT WAS GOOD FOR"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 224.67,
+      "y": 197,
+      "w": 93.33,
+      "h": 39,
+      "columns": 1,
+      "size": 9.6,
+      "leading": 1.38,
+      "dropcap": false,
+      "justify": false,
+      "text": "Cobo had other uses for the potato. A fresh raw potato eaten after supper, he wrote, prevents indigestion. Boiled potatoes, mashed and laid on very hot, are good against the bitter pain of gout. And burnt chuño powder heals wounds as well as anything. The World Post does not recommend any of them."
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 10,
+      "y": 242,
+      "w": 312,
+      "h": 1,
+      "thickness": 0.4
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 10,
+      "y": 246,
+      "w": 206.67,
+      "h": 7,
+      "color": "red",
+      "text": "THE JOURNEY"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 253.5,
+      "w": 206.67,
+      "h": 14,
+      "size": 28,
+      "text": "How a potato from Peru became “of Virginia”"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 271,
+      "w": 101.33,
+      "h": 194,
+      "columns": 2,
+      "size": 9.4,
+      "leading": 1.36,
+      "dropcap": false,
+      "text": "Nobody recorded the potato’s voyage to Europe. By the 1560s it was growing on Spain’s Canary Islands, and in the last months of 1573 the Hospital de la Sangre in Seville was buying potatoes for its kitchen, its account books show. They were grown in Spain: the hospital bought them only in autumn, freshly dug.\nIn January 1586 a Spanish official in Peru, Diego Dávila Briceño, saw what they might do at home. If Spain grew them the way the Indians did, he wrote, they would be a great remedy in years of hunger. An editor of 1890 remarked that he had put forward the very idea that made the Frenchman Parmentier famous, two centuries early.\nAt the start of 1588 two tubers reached the great botanist Carolus Clusius in Vienna, sent by Philippe de Sivry, a nobleman of Mons, who had them from a friend of the Pope’s legate in Belgium, under the name taratouffli. Clusius knew what they were: the plant, he wrote, that Pedro Cieza describes in chapter 40 of his chronicle. He once gathered more than fifty from a single plant, and in parts of Italy, he heard, people ate them cooked with mutton, like turnips and parsnips, and even fed them to pigs.\nThen England got it wrong. In 1597 the London herbalist John Gerard printed the woodcut on this page under the heading “Of Potatoes of Virginia”. He had roots from Virginia, he wrote, “which growe and prosper in my garden, as in their owne native countrie”, and he recommended them “rosted in the embers, or boiled and eaten with oile, vineger and pepper”. Through “Gerard’s lack of precision and Bauhin’s blunder”, the potato historian Redcliffe Salaman wrote in 1949, Virginia was honoured as the birthplace of the potato for the next 250 years.\nBy 1815, the UN’s food agency says, the potato was a staple across northern Europe. In Ireland it came to supply 80 per cent of people’s calories, and between 1845 and 1848 a blight destroyed three potato crops, and famine killed a million people.\nIt has travelled further since. In 1995 NASA was growing potatoes in a sealed chamber in Florida, to learn whether plants could keep astronauts alive."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 115.33,
+      "y": 271,
+      "w": 101.33,
+      "h": 141,
+      "fit": "cover",
+      "caption": "“Potatoes of Virginia”, the woodcut in John Gerard’s Herball, London, 1597: the flowers, a berry, and at the bottom right the tubers, hanging by their strings.",
+      "credit": "WOODCUT: J. GERARD, HERBALL, 1597 · WELLCOME COLLECTION · PUBLIC DOMAIN",
+      "src": "issues/007-peru/images/p06-gerard.jpg",
+      "naturalW": 1233,
+      "naturalH": 1546
+     }
+    },
+    {
+     "add": {
+      "type": "pullquote",
+      "x": 115.33,
+      "y": 416,
+      "w": 101.33,
+      "h": 49,
+      "size": 14.5,
+      "text": "“If in our Spain they cultivated them in the manner of this country, they would be a great remedy in years of hunger.”",
+      "attribution": "Diego Dávila Briceño, Peru, 1586, our translation"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 220.67,
+      "y": 246,
+      "w": 101.33,
+      "h": 112,
+      "fit": "cover",
+      "caption": "Gary Stutte, a plant physiologist at NASA’s Kennedy Space Center, with a potato from its sealed growth chamber, 1995. In a 418-day trial the chamber’s potatoes made the oxygen for one astronaut, and 55 per cent of an astronaut’s food.",
+      "credit": "PHOTOGRAPH: NASA, 1995",
+      "src": "issues/007-peru/images/p06-nasa.jpg",
+      "naturalW": 1233,
+      "naturalH": 1158
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 220.67,
+      "y": 362,
+      "w": 101.33,
+      "h": 103,
+      "border": 0.4,
+      "borderColor": "ink",
+      "fill": "#f3eee2"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 224.67,
+      "y": 365,
+      "w": 93.33,
+      "h": 7,
+      "color": "red",
+      "text": "THE PARK THAT KEEPS 1,350 KINDS"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 224.67,
+      "y": 373,
+      "w": 93.33,
+      "h": 89,
+      "columns": 1,
+      "size": 9.3,
+      "leading": 1.38,
+      "dropcap": false,
+      "justify": false,
+      "text": "Near Pisac, above Cusco, four Quechua communities run the Potato Park: 9,280 hectares of fields and wild land that are home to more than 1,350 potato varieties, the UN’s food agency reported in 2025.\nTheir seed bank sent 750 native potato seeds to the Global Seed Vault on Svalbard, in the Arctic, the first deposit made there on behalf of Indigenous groups, and the farmers travelled more than 11,000 kilometres to deliver them themselves. “For others, it may just be a journey,” said Briseida Sicos Palomino, of the Sacaca community, “but for us, it’s a source of pride!”\nThe communities have long celebrated 30 May as the time of the potato harvest, and since 2023 the United Nations has marked it as the International Day of Potato.\nPeru grows more than 3,000 varieties of potato, by its agriculture ministry’s count in 2023, and the International Potato Center counts more than 4,000 native varieties across the Andes."
+     }
+    }
+   ]
+  },
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "TWO WHO WENT FIRST",
+      "sub": "A medical student and a pilot, twenty-five years apart, who each went where nobody had been before"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 38,
+      "w": 312,
+      "h": 20,
+      "size": 48,
+      "text": "Into the fever, over the mountains"
+     }
+    },
+    {
+     "add": {
+      "type": "deck",
+      "x": 10,
+      "y": 59,
+      "w": 312,
+      "h": 12,
+      "size": 13,
+      "text": "In 1885 a medical student in Lima infected himself with a disease to learn its secret. In 1910 a young Peruvian became the first to fly over the Alps. Each did what he set out to do, and neither survived it."
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 164.6,
+      "y": 74,
+      "w": 2.8,
+      "h": 391,
+      "orientation": "v",
+      "style": "double",
+      "thickness": 0.3
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 10,
+      "y": 74,
+      "w": 154,
+      "h": 7,
+      "color": "red",
+      "text": "LIMA, 1885"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 81,
+      "w": 154,
+      "h": 12,
+      "size": 26,
+      "text": "He caught the fever on purpose"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 97,
+      "w": 101.33,
+      "h": 126,
+      "fit": "cover",
+      "caption": "Daniel Alcides Carrión, engraved for a book about him and his experiment published in Lima in 1886, the year after he died.",
+      "credit": "ENGRAVING, LA VERRUGA PERUANA Y DANIEL A. CARRION, LIMA, 1886 · PUBLIC DOMAIN",
+      "src": "issues/007-peru/images/p07-carrion.jpg",
+      "naturalW": 1233,
+      "naturalH": 1375
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 227,
+      "w": 101.33,
+      "h": 108,
+      "fit": "cover",
+      "caption": "Dates from Carrión’s diary and his friends’ record of his illness, printed in 1886. His words on this page are our translations.",
+      "credit": "DRAWING: THE WORLD POST",
+      "src": "issues/007-peru/images/p07-diary.jpg",
+      "naturalW": 1197,
+      "naturalH": 1181
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 115.33,
+      "y": 97,
+      "w": 48.67,
+      "h": 368,
+      "columns": 1,
+      "size": 9.4,
+      "leading": 1.36,
+      "dropcap": true,
+      "text": "Doctors in Lima believed there were two diseases in the valleys of the Andes. One was verruga peruana, the Peruvian wart, which covered its victims in lumps full of blood. The other was Oroya fever, which broke out in 1870 among the men building the railway to La Oroya and, by one estimate, killed about 7,000 of them.\nDaniel Alcides Carrión, a medical student from the mining town of Cerro de Pasco, suspected they were one disease. He was the son of an Ecuadorian doctor who practised there. In 1881, as Chile’s army closed on Lima, he had served in a field ambulance at the battle of Miraflores, and while the city was occupied his classes went on in secret, in his teachers’ houses. Now he was studying the verruga for his thesis. To settle the question, he decided to give himself the wart.\nDr Villar, who ran a ward at the Dos de Mayo hospital, talked him out of it several times. But on the morning of 27 August 1885 Carrión arrived, Villar wrote, “possessed of an unbreakable resolve”. “Whatever happens, it does not matter,” he said. “I want to inoculate myself.”\nIn the ward lay a boy of about 14, ready to go home, with a verruga at the end of his right eyebrow. Carrión bared his arms and began to prick his own forearm with a lancet he had brought. A young doctor, his friend Evaristo Chávez, took it from him so that he would not hurt himself, and made four pricks, two in each arm, with blood from the boy’s wart.\nThen Carrión kept a diary. Until 17 September, he wrote, “I have had absolutely nothing.” That day his left ankle ached. Two days later came a shivering that made his teeth chatter, then fever. On 26 September he gave up the pen. From today, he wrote, my friends will observe me, “for on my part, I confess, it would be very hard”. Though he forbade it, they sat up with him at night.\nHe had not caught the wart. He had caught the fever. On 2 October he told his friends that it was the fever that had killed their friend Orihuela. “Here is the clear proof,” he said, “that Oroya fever and the verruga have the same origin.” Death did not frighten him, he added. He trusted his friends and his doctors to save him."
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 10,
+      "y": 339,
+      "w": 101.33,
+      "h": 126,
+      "border": 0.4,
+      "borderColor": "ink",
+      "fill": "#f3eee2"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 14,
+      "y": 342.5,
+      "w": 93.33,
+      "h": 7,
+      "color": "red",
+      "text": "HIS LAST DAYS, AND AFTER"
+     }
+    },
+    {
+     "add": {
+      "type": "pullquote",
+      "x": 14,
+      "y": 350,
+      "w": 93.33,
+      "h": 30,
+      "size": 15,
+      "text": "“I am not dead yet, my friend. Now it falls to you to finish the work already begun.”",
+      "attribution": "Daniel Carrión to a fellow student, 4 October 1885"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 14,
+      "y": 382,
+      "w": 93.33,
+      "h": 80,
+      "columns": 2,
+      "size": 9.2,
+      "leading": 1.34,
+      "dropcap": false,
+      "text": "He said it on 4 October, as he was carried to the French hospital for a blood transfusion. He hugged his godmother and asked her to hide from his mother how ill he was, and his friends saw “a furtive tear”. He died the next night, at half past eleven.\nA judge then looked into the death, and into Evaristo Chávez, who had held the lancet. Carrión’s act, he ruled, rose “to the height of heroism”. Only a man who acts “with the intention of killing himself” is guilty of suicide, “not he who, doing a fine deed, meets death on the way”. Chávez was no killer, and the case was closed.\nNot everyone believed the proof. A Harvard expedition decided in 1913 that there were two diseases, and not until 1926 was Carrión shown to be right. The disease, spread by an insect that bites at night, now bears his name, and Peru keeps 5 October, the day he died, as the Day of Peruvian Medicine."
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 168,
+      "y": 74,
+      "w": 154,
+      "h": 7,
+      "color": "red",
+      "text": "BRIG, 1910"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 168,
+      "y": 81,
+      "w": 154,
+      "h": 12,
+      "size": 26,
+      "text": "The first man to fly over the Alps"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 168,
+      "y": 97,
+      "w": 48.67,
+      "h": 368,
+      "columns": 1,
+      "size": 9.4,
+      "leading": 1.36,
+      "dropcap": true,
+      "text": "In September 1910 Milan offered prizes of £4,000 for a flight from Brig, in Switzerland, over the Simplon Pass to Milan, 150 kilometres away. No one had ever flown across the Alps. Ten aviators entered. On Monday 19 September, when the contest opened, only two were at the start.\nOne was Geo Chávez, who was 23. He had been born in Paris to a Peruvian family: his father, Manuel Chávez, was a banker from Lima who had moved to France. Geo was registered at the Peruvian consulate and flew as a Peruvian.\nHe had held his pilot’s certificate only since February, but three weeks before he had set the height record, 2,680 metres, at Issy near Paris. The magazine Flight was unmoved. “The simple truth is that the performance was quite uninteresting to watch,” it said. He “rose in a series of erratic spirals until he was almost out of sight”.\nAt Brig they waited days for the weather. The other pilot, Weymann, climbed to 1,000 metres, came down and said any attempt should wait until next year. Chávez flew a Blériot monoplane of wood, wire and cloth, with no seat belt. On Friday 23 September he drove to the top of the pass in his car, came back, and at half past one he took off, while a line of cars with friends and reporters set off after him by road.\nEighteen minutes later he was over the highest point of the Simplon. After about fifty minutes in the air he was over Domodossola in Italy, 35 miles from Brig, and he decided to come down. He made “a splendid and awe-inspiring gliding flight to within a short distance of the ground. Then the machine appears to have capsized and crashed to the ground, burying the aviator beneath it.”\nBoth his legs were broken. He was carried, conscious, to the hospital in Domodossola, and at first he seemed to mend. On Tuesday he died. Flight blamed “the nervous shock”. A later medical inquiry, Peru’s account says, found a massive haemorrhage.\n“What a triumph for the pioneers of flight,” Flight wrote. Chávez “has indeed inscribed his name thereby indelibly upon the tablets of Fame.” It even found “a measure of consolation”. The mountains had not beaten him: misfortune had struck only “at the moment of landing”."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 220.67,
+      "y": 97,
+      "w": 101.33,
+      "h": 88,
+      "fit": "cover",
+      "caption": "The hangars and the starting field at Brig, photographed for Flight before Chávez set off.",
+      "credit": "PHOTOGRAPH: UNDERWOOD AND UNDERWOOD, IN FLIGHT, 1 OCTOBER 1910 · PUBLIC DOMAIN",
+      "src": "issues/007-peru/images/p07-brig.jpg",
+      "naturalW": 1178,
+      "naturalH": 871
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 220.67,
+      "y": 189,
+      "w": 101.33,
+      "h": 146,
+      "fit": "cover",
+      "caption": "Times and distances from Flight’s report of 1 October 1910.",
+      "credit": "DRAWING: THE WORLD POST",
+      "src": "issues/007-peru/images/p07-flight.jpg",
+      "naturalW": 1197,
+      "naturalH": 1606
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 220.67,
+      "y": 339,
+      "w": 101.33,
+      "h": 126,
+      "border": 0.4,
+      "borderColor": "ink",
+      "fill": "#f3eee2"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 224.67,
+      "y": 342.5,
+      "w": 93.33,
+      "h": 7,
+      "color": "red",
+      "text": "WHAT PERU REMEMBERS"
+     }
+    },
+    {
+     "add": {
+      "type": "pullquote",
+      "x": 224.67,
+      "y": 350,
+      "w": 93.33,
+      "h": 30,
+      "size": 15,
+      "text": "“Arriba, siempre, arriba… El motor… Debo bajar… Quiero levantarme.”",
+      "attribution": "Jorge Chávez’s last words, as Peru’s government gives them"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 224.67,
+      "y": 382,
+      "w": 93.33,
+      "h": 80,
+      "columns": 2,
+      "size": 9.2,
+      "leading": 1.34,
+      "dropcap": false,
+      "text": "“Higher, always higher… The engine… I must come down… I want to get up.” Those are his last words as Peru’s government gives them, in an account of 2024. Flight recorded none. Peru’s account tells the crash a little differently, too: the right wing broke away about 20 metres up, it says, and 25,000 people were waiting for him in Milan’s cathedral square. His brother Juan was with him when he died.\nItaly sent the wreck of his Blériot to Peru in 1911, but kept one wing for a museum at Domodossola. Chávez was buried in Paris. In 1957 his remains were flown home to Lima, escorted by eight air force planes, and they lie at the Las Palmas air base, facing the tomb of the air force hero José Quiñones.\nIn Peru he is Jorge Chávez, and the country’s main international airport, in Lima, is named after him. Fly to Peru from abroad and you will very likely land at Jorge Chávez."
+     }
+    }
+   ]
+  }
+ ]
+}

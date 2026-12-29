@@ -48,3 +48,12 @@ Done by the publisher's desk (not an agent), 29 December 2026. Files in the scra
 - I zoomed and rotated the jamb of the central window in a 7811 × 11658 scan. There are faint marks, but no letters or date can be read in the halftone.
 - **So: do not print a picture that claims to show the scrawl.** The Ministry of Culture's statement that Astete found it in a Bingham photograph stays as a fact in the text only.
 - A man in a buttoned uniform stands in that picture; he is not identified, so don't name him.
+
+## Page 3 checks made while writing (December 2026)
+- **The Last Supper with guinea pig** [read at source]: Andina, 11 April 2019, https://andina.pe/agencia/noticia-semana-santa-visite-catedral-y-sacsayhuaman-las-joyas-cusco-748204.aspx
+  > "El lienzo más célebre de la Catedral es el de Cristo y sus apóstoles en la "Ultima Cena" cuyo autor es el cusqueño Marcos Zapata. En la pintura destaca la figura de un cuy que se encuentra asado encima de una bandeja. También se aprecia papayas y rocotos."
+  - [our translation] "The Cathedral's most famous canvas is Christ and his apostles at the Last Supper, by the Cusco painter Marcos Zapata. The figure of a roast guinea pig on a platter stands out. Papayas and rocotos can also be seen."
+  - No date for the painting is given there: print none.
+  - A search summary says Canal IPe places a large Last Supper in the San Francisco convent in Lima: a different canvas. Not used.
+- **Pizarro**: printed from the two Andina articles (V4 Q4b) and Prescott only. The lead box and the 1661 record stay out (search only).
+- **The steamship *Yavari***: still search only. Cut from page 3.

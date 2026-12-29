@@ -405,3 +405,35 @@ Retelling: In the 1850s Peru grew rich on bird droppings, dug from its offshore 
 15. **The *Contamana*:** tonnage, and whether the hull was hauled whole. Look for the Junta de Vías Fluviales report (c. 1902–04), which would be PD.
 16. **The Casa de Fierro:** a source for the Forges d'Aiseau attribution.
 17. **The Guano Islands Act** (18 August 1856 [from memory]) and the Chinese death toll on the Chinchas.
+
+## Page 7 as printed: checks made at source (round two)
+
+**Correction to the entries above.** Carrión's "prueba palpable" statement was made on **2 October 1885**, not 1 October. In the page images of Medina et al. 1886 it falls under the heading "Día 2" at the foot of p. 44 and runs on pp. 45–46. Page 7 and its drawing say 2 October.
+
+**Medina et al. 1886, page images seen** (printed page = PDF page − 6):
+- p. 48, 4 October, 11 a.m.: he asked to be moved to the Hospital Francés because the doctors said "la trasfusion sanguínea" was needed that day. He smoked a cigar. To "el señor Izaguirre, alumno de primer año de medicina" he said: "aún no he muerto, amigo mio, ahora les toca á UU. terminar la obra ya comenzada, siguiendo el camino que les he trazado". He embraced "su respetable madrina", asking her to hide "su verdadero estado á su querida madre"; "se le escapa una lágrima furtiva"; he fainted in his friends' arms. He was then carried to the "Maison de Santé".
+- p. 84 (Villar's report): talked out of it several times; "poseído de una inquebrantable resolución", printed as "possessed of an unbreakable resolve" (our translation).
+
+**MINSA/INS, "Enfermedad de Carrión (Bartonelosis) en el Perú"** (cdn.www.gob.pe, file 391445):
+- His father, Baltasar Carrión, was an Ecuadorian doctor practising in Cerro de Pasco.
+- 1881: he served in "una ambulancia de guerra en la batalla de Miraflores"; classes then went on "clandestinas en casas de los profesores hasta 1884".
+- He was researching the verruga "para sustentar su tesis de bachiller".
+- "verrugas llenas de sangre" (Estete's description).
+- The 1870 Oroya railway epidemic: "Se estima que esta epidemia mató a cerca de 7,000 obreros".
+- Harvard 1913 (Strong) "concluyeron erróneamente" that there were two diseases. Noguchi 1926 and Harvard 1937 vindicated Carrión.
+- Townsend 1913: the night insect "titira", now *Lutzomyia verrucarum*.
+
+**Peru's state bulletin "Jorge Chávez Dartnell, natalicio 13 de junio de 1887" (2024)** (cdn.www.gob.pe, file 6985439):
+- Born in Paris on 13 June 1887. This settles the birth date that was marked "from memory" above.
+- Registered at the Peruvian consulate. His father was the banker Manuel Chávez Moreira.
+- Called "Geo". "primer hombre en cruzar los Alpes".
+- The aircraft were of cloth, metal, wire and wood, "sin cinturón de seguridad". A caravan of cars with friends and journalists followed.
+- The bulletin's account differs from *Flight*: a start at 1:29 pm, a crash at 2:09 pm after 40 minutes, the right wing coming away at about 20 m. Page 7 uses *Flight*'s times and gives the bulletin's version as Peru's.
+- San Biaggio hospital, both legs broken, conscious. 25,000 people waited in Milan's Piazza del Duomo.
+- Cause of death: "según la investigación médica posterior, fue una hemorragia masiva". His brother Juan was with him.
+- Last words as given: "ARRIBA, SIEMPRE, ARRIBA… EL MOTOR… DEBO BAJAR… QUIERO LEVANTARME".
+- 19 March 1911: Italy sent the wreck of the Blériot to Peru "pero se quedó con una de las alas", which is kept in the museum at Domodossola.
+- 19 September 1957: his remains were brought from Père Lachaise to Limatambo, escorted by eight Peruvian Air Force aircraft. They lie at Las Palmas, facing Quiñones's tomb.
+- "El principal aeropuerto internacional del Perú lleva su nombre".
+
+**Flight, 1 October 1910, p. 805** (OCR checked): "a measure of consolation in the fact that after conquering all the trying conditions of the Simplon Pass, Chavez should have been overtaken by misfortune, resulting in ultimate death, at the moment of landing at Domo d'Ossola".
