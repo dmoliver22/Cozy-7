@@ -98,6 +98,7 @@ export default {
     { add: { type: 'kicker', x: X[2] + 51, y: 185, w: 105, h: 6, color: 'red', text: 'TO TWO OF MY BEST FRIENDS' } },
     { add: { type: 'body', x: X[2] + 51, y: 191.5, w: 112, h: 57, columns: 2, gutter: 4, size: 8.4, leading: 1.3, gap: 0.3, dropcap: false, indent: false, justify: false, text: dedica } },
     { add: { type: 'image', x: 286, y: 196, w: 30, h: 41, img: 'p14-cat', fit: 'contain', treatment: 'none', showCaption: false, caption: '', credit: '' } },
+    { add: { type: 'byline', x: 278, y: 239.5, w: 43, h: 5, size: 5.5, align: 'center', color: '#6b665c', font: 'label', text: 'FIRST EDITION, 1891 · PUBLIC DOMAIN' } },
 
     // the lower band
     { add: { type: 'kicker', x: 10, y: 255, w: W2, h: 6, style: 'rule', color: 'red', text: 'NAPLES, 1858 · THE MACARONI-EATERS' } },

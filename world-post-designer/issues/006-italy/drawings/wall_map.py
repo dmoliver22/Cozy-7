@@ -242,7 +242,7 @@ for nm, la, lo, side in (('Marseille', 43.291925, 5.373064, 'e'), ('Nice', 43.71
                          ('Zagreb', 45.800007, 15.999995, 'e'), ('Sarajevo', 43.850022, 18.383002, 'e'), ('Podgorica', 42.465973, 19.266307, 'e'),
                          ('Tirana', 41.327541, 19.818883, 'e'), ('Innsbruck', 47.280407, 11.409991, 'e')):
     town(nm, la, lo, side, 2.4)
-x, y = pr(*GN['Lampedusa']); text(o, x + 2.0, y + 1.0, 'Lampedusa', 2.3, 'start', 'Newsreader', 400, INK, italic=True)
+x, y = pr(*GN['Lampedusa']); text(o, x - 3.6, y + 0.9, 'Lampedusa', 2.3, 'end', 'Newsreader', 400, INK, italic=True)
 
 
 # ---------- the numbered places

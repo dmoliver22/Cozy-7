@@ -63,7 +63,7 @@ export default {
     { add: { type: 'deck', x: X[0], y: 64, w: 312, h: 12, text: deck } },
 
     { add: { type: 'image', x: X[0], y: 79, w: 155.33, h: 212.5, img: 'p12-vote', fit: 'contain', treatment: 'none',
-      caption: 'Each constituency by the republic’s share of the votes for either side: the Court of Cassation’s count of 10 June 1946, with the late returns added. Drawn on today’s provinces, so the edges are approximate.',
+      caption: 'Each constituency by the republic’s share of the votes for either side: the Court of Cassation’s count of 10 June 1946, with the late returns added. Drawn on modern provinces, so the edges are approximate.',
       credit: 'MAP: THE WORLD POST · FIGURES: GAZZETTA UFFICIALE, 20 JUNE 1946 · BORDERS: NATURAL EARTH · COAST: © OPENSTREETMAP CONTRIBUTORS (ODbL)' } },
 
     { add: { type: 'image', x: X[3], y: 79, w: 154, h: 46, img: 'p12-result', fit: 'contain', treatment: 'none', showCaption: false, caption: '', credit: '' } },

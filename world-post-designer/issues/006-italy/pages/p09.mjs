@@ -15,7 +15,7 @@
 //   canvas 8, Public Domain Mark; the brown foxing taken out by printing from the red channel only.
 
 const venice = `What has changed in Venice is not that the sea comes in, but how often. The city’s tide office lists every tide of 110 centimetres or more measured in the city since 1872. There were 30 in the 78 years to 1949, and 294 in the 70 years after. The worst month is November, with a third of them.
-The highest of all, 194 cm, came on 4 November 1966, the day the Arno flooded Florence. The second, 189 cm, came on 12 November 2019, in a year with 28. One reason the numbers climb: the heights are measured from a zero fixed in 1897, and the average sea now stands about 33 cm above it.
+The highest of all, 194 cm, came on 4 November 1966, the day the Arno flooded Florence. The second, 189 cm, came on 12 November 2019, in a year with 28. One reason the numbers climb: heights are measured from a zero fixed in 1897, and by 2023 the average sea was about 33 cm above it.
 Since October 2020, the tide office notes, the tides that would have reached 110 cm have been held off by MOSE, the movable barriers between the lagoon and the sea. Not all of them: on 8 December 2020 the water in the city reached 139 cm.`;
 
 const pozzuoli = `In 1830 the geologist Charles Lyell opened his Principles of Geology with this picture: three marble columns at Pozzuoli, on the Bay of Naples. They were, he wrote, “forty-two feet in height; their surface is smooth and uninjured to the height of about twelve feet above their ped\u00ades\u00adtals. Above this, is a zone, twelve feet in height, where the marble has been pierced by a species of marine perforating bivalve”. In the holes there were still shells.
