@@ -67,9 +67,9 @@
  },
  "p03-bark": {
   "file": "p03-bark.jpg",
-  "naturalW": 841,
-  "naturalH": 539,
-  "bytes": 271532
+  "naturalW": 1117,
+  "naturalH": 718,
+  "bytes": 488936
  },
  "p03-vicuna": {
   "file": "p03-vicuna.jpg",
@@ -184,5 +184,143 @@
   "naturalW": 1197,
   "naturalH": 1606,
   "bytes": 178685
+ },
+ "p08-section": {
+  "file": "p08-section.jpg",
+  "naturalW": 3685,
+  "naturalH": 1228,
+  "bytes": 253294
+ },
+ "p08-people": {
+  "file": "p08-people.jpg",
+  "naturalW": 1197,
+  "naturalH": 1394,
+  "bytes": 136652
+ },
+ "p09-map": {
+  "file": "p09-map.jpg",
+  "naturalW": 3685,
+  "naturalH": 4961,
+  "bytes": 1159023
+ },
+ "p10-lima": {
+  "file": "p10-lima.jpg",
+  "naturalW": 1894,
+  "naturalH": 2944,
+  "bytes": 1247542
+ },
+ "p10-sea": {
+  "file": "p10-sea.jpg",
+  "naturalW": 1819,
+  "naturalH": 1417,
+  "bytes": 164774
+ },
+ "p10-carrillo": {
+  "file": "p10-carrillo.jpg",
+  "naturalW": 1750,
+  "naturalH": 704,
+  "bytes": 251895
+ },
+ "p10-coast": {
+  "file": "p10-coast.jpg",
+  "naturalW": 575,
+  "naturalH": 1843,
+  "bytes": 124329
+ },
+ "p11-peck": {
+  "file": "p11-peck.jpg",
+  "naturalW": 1873,
+  "naturalH": 1349,
+  "bytes": 344772
+ },
+ "p11-plaza": {
+  "file": "p11-plaza.jpg",
+  "naturalW": 3796,
+  "naturalH": 2142,
+  "bytes": 1638588
+ },
+ "p12-window": {
+  "file": "p12-window.jpg",
+  "naturalW": 2441,
+  "naturalH": 2441,
+  "bytes": 1026725
+ },
+ "p12-nazca": {
+  "file": "p12-nazca.jpg",
+  "naturalW": 1000,
+  "naturalH": 1000,
+  "bytes": 313060
+ },
+ "p13-sentence": {
+  "file": "p13-sentence.jpg",
+  "naturalW": 1233,
+  "naturalH": 2008,
+  "bytes": 547007
+ },
+ "p13-medal": {
+  "file": "p13-medal.jpg",
+  "naturalW": 1197,
+  "naturalH": 591,
+  "bytes": 112781
+ },
+ "p14-picantera": {
+  "file": "p14-picantera.jpg",
+  "naturalW": 731,
+  "naturalH": 1046,
+  "bytes": 288890
+ },
+ "p14-chichera": {
+  "file": "p14-chichera.jpg",
+  "naturalW": 747,
+  "naturalH": 1046,
+  "bytes": 252754
+ },
+ "p14-lechera": {
+  "file": "p14-lechera.jpg",
+  "naturalW": 900,
+  "naturalH": 1085,
+  "bytes": 246394
+ },
+ "p14-heladero": {
+  "file": "p14-heladero.jpg",
+  "naturalW": 575,
+  "naturalH": 1046,
+  "bytes": 205260
+ },
+ "p14-biscochero": {
+  "file": "p14-biscochero.jpg",
+  "naturalW": 703,
+  "naturalH": 1046,
+  "bytes": 209676
+ },
+ "p14-causa": {
+  "file": "p14-causa.jpg",
+  "naturalW": 1126,
+  "naturalH": 614,
+  "bytes": 86978
+ },
+ "p15-keepers": {
+  "file": "p15-keepers.jpg",
+  "naturalW": 3685,
+  "naturalH": 1181,
+  "bytes": 256411
+ },
+ "p15-grid": {
+  "file": "p15-grid.jpg",
+  "naturalW": 1126,
+  "naturalH": 709,
+  "bytes": 64837
+ },
+ "p15-poma": {
+  "file": "p15-poma.jpg",
+  "naturalW": 1233,
+  "naturalH": 1017,
+  "bytes": 375144
+ },
+ "p16-delhi": {
+  "file": "p16-delhi.jpg",
+  "naturalW": 3796,
+  "naturalH": 1655,
+  "bytes": 2187704
  }
 }
