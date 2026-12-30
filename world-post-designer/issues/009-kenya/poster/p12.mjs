@@ -2,13 +2,13 @@ import { deck, fol, flood, head, set, text, note, pic, INK, RED, CREAM, WHITE } 
 export default [
   fol('Four minutes. One siege, one practical joke.'),
   head('How to take a fort with rice', 10, 17, 312, 46),
-  deck('Offer to husk it. Be very helpful. Wait for a holiday.', 11, 60, 300, 16, 33),
+  deck('Step one, says the town’s own chronicle: offer to husk it.', 11, 60, 300, 16, 32),
   flood(92, 84, 230, 246),
   pic('n12-rice', 92, 84, 230, 246),
   set('“If they are coming tomorrow, they may as well come today.”', 163, 139, 92, 88, 40, { color: CREAM, leading: 0.96 }),
   note('The last governor, on his last evening, 12 December 1698', 162, 231, 92, 6, { color: CREAM }),
   note('Rice at actual size, laid out on the plan of the fort by The World Post', 96, 323, 150, 5, { color: CREAM }),
-  head(['[red]The first time[/]', 'it was hunger'], 10, 84, 60, 30),
+  set(['[red]In 1698[/]', 'it was hunger'], 10, 84, 78, 26, 31, { leading: 0.98 }),
   text([
     'One midnight in September 1697 a messenger came out of Fort Jesus, in Mombasa, to a Portuguese warship that had just fought its way in to save it. He carried a note from Prince Dau of Faza, a Swahili town up the coast. The governor was dead, it said, and so were nearly all his men. The prince was holding the fort for the King of Portugal, with sixteen other Swahili, four other Africans, a few women and a Portuguese boy of eleven.',
     'The officers thought that it was a trick.',
@@ -19,12 +19,12 @@ export default [
   ], 10, 111, 76, 278, 1, { size: 12.4, leading: 1.3 }),
   pic('p12-map', 10, 398, 76, 49.86),
   note('Mombasa in 1635, with the fort at the lower left. António Bocarro and Pedro Barreto de Resende, for the King of Portugal. Public Library of Évora.', 10, 449.5, 76, 15),
-  head('[red]The second time[/] it was rice', 92, 335, 230, 34),
+  head('[red]In 1729[/] it was rice', 92, 335, 230, 34),
   text([
     'The Portuguese got the fort back in 1728, and before long the town wished that they had not. Mombasa’s own chronicle lists the wrongs. The soldiers made the leading people wait on them. They threw stones at people at prayer. They turned men out of their houses and kept the wives.',
     'So some of the townspeople went to the fort with a friendly warning. An army was coming from Oman again, they said. Would it not be wise to have all the rice ready? The garrison’s store was still in the husk. Share it out, they said, and we will pound it for you.',
     'The Portuguese shared it out. “Every one who had received any paddy to beat out,” says the chronicle, “kept the rice.”',
-    'Then came a Portuguese feast day, and most of the garrison went out to it. The town rose and killed them. By the end of the year the rest had given up the fort and sailed away. The people “seized the keys”, and every tribe put a man of its own inside, “that nothing of what was in it should be lost”.',
+    'Then came a Portuguese feast day, and most of the garrison went out to it. The town rose and killed them. By the end of the year the survivors had given up the fort, and the governor had sailed away. The people “seized the keys”, and every tribe put a man of its own inside, “that nothing of what was in it should be lost”.',
     'Portuguese papers tell of the rising and the surrender. They do not mention the rice.',
   ], 92, 372, 230, 92, 3, { size: 14.2, leading: 1.31, gutter: 7 }),
 ];

@@ -14,9 +14,9 @@ export default [
     'Chemutoi Ketienya led them. The song was about a man called Chemirocha. That was how the district said Jimmie Rodgers, the American country singer, whose records had been the first ever heard there.',
     'They knew the voice and had never seen the man, so the girls filled in the rest. By Tracey’s account they gave him the feet of an antelope. Then they begged him to dance, and to go on dancing until he would “jump clear out of his clothes”. In the archive it is filed under humorous songs.',
     'He never came. He had died in New York in 1933, seventeen years before they sang to him.',
-    'In 2014 people from the archive, in South Africa, brought the songs home. They gave a disc to Cheriyot Arap Kuri, who was 88. He turned it over in his hands and asked how you played it. Could they not send the songs to people’s phones?',
+    'More than sixty years later people from the archive, in South Africa, brought the songs home. They gave a disc to Cheriyot Arap Kuri, who was 88. He turned it over in his hands and asked how you played it. Could they not, the village asked, send the songs to people’s phones?',
     'Elizabeth Betts had been a little girl on the day of the recording. She still knew every song by heart. She had wondered, she said, where they had gone.',
   ], 20, 316, 292, 108, 3, { size: 14.4, leading: 1.31, gutter: 8 }),
-  head('It came home 64 years later on a CD. Nobody there had a CD player.', 20, 427, 292, 26, { color: RED }),
+  head('It came home 60 years later on a CD. Nobody there had a CD player.', 20, 427, 292, 26, { color: RED }),
   note('A ten-inch record at actual size. The groove goes round 108 times: one minute and 23 seconds at 78 turns a minute. Drawn by The World Post.', 20, 456, 292, 5),
 ];

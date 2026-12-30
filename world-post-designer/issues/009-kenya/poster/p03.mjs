@@ -14,9 +14,9 @@ const items = [
     'In 1933 a government commission found that the pay of thousands had been “retained by the British Government for its own use”. London then gave Kenya £50,000 for its land plans. Would the dead men’s families have any of it? a member of Parliament asked in 1935. “No, Sir,” said the minister.']],
   [272, 62, 'The doctor will see you now. He came by zebra.', [
     'Dr Rosendo Ayres Ribeiro came from India in 1899 and began with a surgery in a tent. In 1907, says The Standard of Nairobi, he bought a tame zebra and rode it to see his patients. Later he sold it to a zoo in India, for 800 rupees.',
-    'There was another that followed its owner into the house and jumped on the bed. It showed you, wrote the governor, “what horse-play means”.']],
-  [335, 74, 'Her satellite took off from the sea. It found a black hole.', [
-    'Marjorie Townsend ran a project for NASA. On 12 December 1970 an Italian team launched her satellite from a platform off the coast of Kenya. It was the country’s seventh independence day, so she named it Uhuru, the Swahili for freedom.',
+    'There was another that followed its owner into the house and jumped on the bed. It showed you, wrote the Commissioner, “what horse-play means”.']],
+  [335, 74, 'Her satellite took off from the sea. It helped find a black hole.', [
+    'Marjorie Townsend ran a project for NASA. On 12 December 1970 an Italian team launched her satellite from a platform off the coast of Kenya. It was the country’s seventh independence day, so, NASA says, she named it Uhuru, the Swahili for freedom.',
     'It was the first satellite sent up only to look at the sky in X-rays. It counted 339 sources. One of them, its team said, was “probably the first black hole”.']],
   [410, 56, 'Whenever she went for a walk, so did her tent.', [
     'In Lamu, about 1910, a lady of rank did not go out in a veil. She went out in a tent: two cloths on four sticks, with a slave in front, a slave behind, and the lady walking in the middle, where nobody could see her.',

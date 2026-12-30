@@ -238,7 +238,7 @@ window.WP = window.WP || {};
       const er = el.getBoundingClientRect(), mr = marker.getBoundingClientRect();
       let over = mr.bottom > er.bottom + tol || mr.left >= er.right - tol;
       const first = marker.parentElement.firstElementChild;
-      if (!over && first && first !== marker && first.tagName !== 'BR') {   // a line break's own box says nothing about the fit
+      if (!over && first && first !== marker && first.tagName !== 'BR' && getComputedStyle(first).display !== 'inline') {   // the box of a line break, or of a coloured word, says nothing about the fit
         const fr = first.getBoundingClientRect(); if (fr.top < er.top - tol) over = true; }
       if (over) out.push(el.dataset.id);
     });

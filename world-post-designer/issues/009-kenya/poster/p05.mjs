@@ -5,8 +5,8 @@ export default [
   pic('n05-child', 10, 64, 312, 300),
   head(['Someone tucked this child in', '=78,000 years ago.'], 18, 21, 296, 66, { color: CREAM }),
   text([
-    'In 2017 Emmanuel Ndiema’s team came to a small round patch of earth that was the wrong colour. It was three metres down in Panga ya Saidi, a cave fifteen kilometres from the sea. The Mijikenda, who live there, hold the cave sacred, and the people of the place had said that the team might dig.',
-    'There were bones in the patch, and they were too soft to lift. “We weren’t sure what we had found,” says Ndiema, who is at the National Museums of Kenya. “The bones were just too delicate to study in the field.”',
+    'In 2017 the diggers at last uncovered the whole of a small round patch of earth that was the wrong colour. It was three metres down in Panga ya Saidi, a cave fifteen kilometres from the sea. The Mijikenda, who live there, hold the cave sacred, and the people of the place had said that they might dig.',
+    'There were bones in the patch, and they were too soft to lift. “We weren’t sure what we had found,” says Emmanuel Ndiema, of the National Museums of Kenya. “The bones were just too delicate to study in the field.”',
     'So they lifted the ground. They covered the whole patch in plaster and took it out in one block. It went to Nairobi, and later to a laboratory at Burgos, in Spain. When two teeth came to light, they began to think that this was a person.',
     'It was a child of two and a half or three. Nobody can tell if it was a girl or a boy. They called the child Mtoto, which is the Swahili for child.',
     'Mtoto was buried about 78,000 years ago. When the news came out in 2021 it was the oldest burial that anybody had found in Africa.',

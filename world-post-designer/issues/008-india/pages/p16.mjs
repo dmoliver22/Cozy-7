@@ -22,7 +22,7 @@ const strips = [
   ['One of the dead was alive.', 'p16-hola',
     '“Reduced to ash”: the rules for British officials leaving the colonies.',
     'DRAWING: THE WORLD POST',
-    `In March 1959 a doctor was examining the dead at a prison camp in Kenya, and found that one of them was alive. He had once driven a tractor. Fifty-three years later, at eighty-four, that man went to the High Court in London to give evidence against the British government. Where was the proof, after all that time? It had been packed up and sent to England before Kenya became independent, and there it was, in a secure government store: 294 boxes of it. On page 11 you can read what the Attorney General wrote to the Governor, in one sentence, and what one of the old men said about forgiving.`],
+    `In March 1959 a doctor was examining the dead at a prison camp in Kenya, and found that one of them was alive. He had once driven a tractor. Fifty-three years later, at eighty-four, that man went to the High Court in London to give evidence against the British government. Where was the rest of the proof, after all that time? It had been packed up and sent to England before Kenya became independent, and there it was, in a secure government store: 294 boxes of it. On page 11 you can read what the Attorney General wrote to the Governor, in one sentence, and what one of the old men said about forgiving.`],
   ['The man with the beans', 'p16-beans',
     'Beans and maize, for githeri.',
     'DRAWING: THE WORLD POST',

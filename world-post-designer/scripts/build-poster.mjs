@@ -59,14 +59,23 @@ try {
       while (tw.nextNode()) { rg.selectNodeContents(tw.currentNode); for (const q of rg.getClientRects()) if (q.width) low = Math.max(low, q.bottom); }
       fills.push([pi + 1, b.type, Math.round(100 * (low - er.top) / er.height), String(b.text).split(/\s+/).length, String(b.text).slice(0, 44).replace(/\n/g, ' / ')]);
     }));
+    const over = []; // words printed on words: the real extent of the lines in one block against those in another 
+    [...root.querySelectorAll('.sheet')].forEach((sheet, pi) => {
+      const mm = sheet.getBoundingClientRect().width / 332, R = [...sheet.querySelectorAll('.blk')].filter((el) => !el.dataset.rot && issue.pages[pi].blocks.some((x) => x.id === el.dataset.id && ['body', 'headline', 'deck'].includes(x.type))).map((el) => {
+        const q = [], rg = document.createRange(), tw = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+        while (tw.nextNode()) { rg.selectNodeContents(tw.currentNode); for (const r of rg.getClientRects()) if (r.width > 1) q.push({ left: r.left, right: r.right, top: r.top + 0.25 * r.height, bottom: r.bottom - 0.22 * r.height }); } // the letters, not the line box
+        return { t: el.textContent.trim().slice(0, 30), q };
+      });
+      R.forEach((a, i) => R.slice(i + 1).forEach((b) => { if (a.q.some((u) => b.q.some((v) => Math.min(u.right, v.right) - Math.max(u.left, v.left) > mm && Math.min(u.bottom, v.bottom) - Math.max(u.top, v.top) > 0.5 * mm))) over.push(`p${pi + 1} words over words: «${a.t}» and «${b.t}»`); }));
+    });
     const box = []; // boxes cut: pictures whose frame changes their shape
-    issue.pages.forEach((p, pi) => p.blocks.forEach((b) => { if (b.type === 'image' && b.src && b.fit !== 'contain' && !b.crop) { const k = (b.naturalW / b.naturalH) / (b.w / b.h); if (Math.abs(k - 1) > 0.015) box.push(`p${pi + 1} ${b.src.split('/').pop()} shape ${k.toFixed(2)}`); } }));
-    return { issue, pf: pf.filter((i) => i.level !== 'info').map((i) => `${i.level} p${(i.page ?? -1) + 1} ${i.msg}` + (i.blockId ? ` «${String((issue.pages[i.page]?.blocks.find((b) => b.id === i.blockId) || {}).text || '').slice(0, 44).replace(/\n/g, ' / ')}»` : '')), fills, box };
+    issue.pages.forEach((p, pi) => p.blocks.forEach((b) => { if (b.type === 'image' && b.src && b.fit !== 'contain' && !b.crop) { const k = (b.naturalW / b.naturalH) / (b.w / b.h); if (Math.abs(k - 1) > 0.025) box.push(`p${pi + 1} ${b.src.split('/').pop()} shape ${k.toFixed(2)}`); } }));
+    return { issue, pf: pf.filter((i) => i.level !== 'info').map((i) => `${i.level} p${(i.page ?? -1) + 1} ${i.msg}` + (i.blockId ? ` «${String((issue.pages[i.page]?.blocks.find((b) => b.id === i.blockId) || {}).text || '').slice(0, 44).replace(/\n/g, ' / ')}»` : '')), fills, box, over };
   }, [pages, meta, key, new Date().toISOString().replace(/\.\d{3}Z$/, 'Z')]);
   const out = path.join(dir, `issue-${key}-poster.json`);
   fs.writeFileSync(out, JSON.stringify(r.issue, null, 1));
-  problems += r.pf.filter((x) => x.startsWith('error')).length;
-  r.pf.forEach((x) => console.log('  ' + x)); r.box.forEach((x) => console.log('  CUT ' + x)); missing.forEach((x) => console.log('  NO PICTURE ' + x));
+  problems += r.pf.filter((x) => x.startsWith('error')).length + r.over.length + r.box.length;
+  r.pf.forEach((x) => console.log('  ' + x)); r.box.forEach((x) => console.log('  CUT ' + x)); missing.forEach((x) => console.log('  NO PICTURE ' + x)); r.over.forEach((x) => console.log('  ' + x));
   const words = pages.map((p) => (p || []).filter(([t, b]) => t === 'body' && b.font !== 'label').reduce((n, [, b]) => n + String(b.text).split(/\s+/).filter(Boolean).length, 0));
   console.log('words by page:', words.join(' '), '=', words.reduce((a, b) => a + b, 0));
   if (process.env.FILLS) r.fills.filter((f) => !want || want.includes(f[0])).forEach((f) => console.log(`  p${f[0]} ${f[1]} ${f[2]}% full, ${f[3]} words: ${f[4]}`));

@@ -2,7 +2,7 @@ import { fol, head, text, note, pic, RED } from '../../../scripts/poster-kit.mjs
 export default [
   fol('Five minutes. Stay to the last line.'),
   pic('n02-smoke', 10, 92, 312, 226),
-  head(['Their sons were in prison.', 'So they took off their clothes.'], 10, 17, 312, 78),
+  head(['When the police charged,', 'mothers took off their clothes.'], 10, 17, 312, 78),
   text([
     'Monica Wamwere began to sing. She was standing under a borrowed canopy in Uhuru Park, in the middle of Nairobi, with a dozen or so other women, and when she smiled you could see that most of her front teeth were gone. Round the women sat a ring of young men with their arms locked together. Round the men stood the riot police. It was Tuesday 3 March 1992, and some of the women had not eaten since Friday.',
     'They wanted their sons. The sons had asked for reform in a country where, until three months before, the president’s party had been the only one allowed. Some had been tortured in the basement of a government building across the street. Now there was a rumour that they would be put to death. “What can I be afraid of,” said Milcah Wanjiku Kinuthia, one of the first three mothers, “when my son had been locked up?”',

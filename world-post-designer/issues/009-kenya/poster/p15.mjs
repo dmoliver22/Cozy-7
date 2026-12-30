@@ -1,6 +1,6 @@
 // Sources: research_notes/V6. Riddles 1 to 6: M. W. H. Beech, Aids to the Study of Ki-Swahili (1918), pp. 130-131, Mombasa; 7: A. C. Hollis, The Nandi (1909), p. 138; 8 and 9: Hollis,
 // The Masai (1905), p. 254. "Only asked after dark", Tongoch, Cho: The Nandi, p. 133. The lime: Beech, pp. 126-128. Proverbs: W. E. Taylor, African Aphorisms (1891).
-// Shisima: see V6; the computer check is ours (1,600 positions). The Moon's quarter turn: from the equator, facing east, north is to the left.
+// Shisima: rules as given on Wikipedia, read for the first version of this page; the computer check is ours (1,600 positions). The Moon's quarter turn: from the equator, facing east, north is to the left.
 import { fol, flood, head, set, text, note, pic, rule, INK, RED, CREAM } from '../../../scripts/poster-kit.mjs';
 const list = { indent: false, gap: 0.24, hang: 1.05, hyphens: false };
 const L = 24 * 1.02 * 0.3528, G = 2.9; let y0 = 104;
@@ -11,8 +11,8 @@ export default [
   fol('As long as you like. After sunset.'),
   flood(10, 18, 312, 291),
   pic('n15-moon', 134, 66, 186, 186),
-  head('These riddles are forbidden before dark.', 18, 19, 296, 44, { color: CREAM }),
-  set('The Nandi had a rule: riddles are only for after dark. You call out “Tongoch!” Everybody answers “Cho!” Then you ask.', 18, 68, 108, 32, 21, { color: CREAM, weight: 400, leading: 1.06 }),
+  head('Riddles are forbidden before dark.', 18, 19, 296, 44, { color: CREAM }),
+  set('That was the rule of the Nandi. You call out “Tongoch!” Everybody answers “Cho!” Then you ask. Here are nine, from three peoples.', 18, 68, 108, 32, 21, { color: CREAM, weight: 400, leading: 1.06 }),
   ...RIDDLES.map(([y, h, n, s]) => [set(n, 18, y, 9, 9, 24, { color: CREAM, weight: 400 }), set(s, 26, y, 106, h, 24, { color: CREAM, leading: 1.02 })]).flat(),
   set('9', 134, 261, 12, 26, 34, { color: CREAM, weight: 400 }), set('I have two skins, one to lie on and the other to cover myself with.', 144, 261, 172, 28, 34, { color: CREAM, leading: 1.02 }),
   note('One of the answers is on this page. The Moon as it comes up over Kenya, lying on its side. Picture: NASA Goddard Space Flight Center.', 18, 302.5, 296, 5, { color: CREAM }),
