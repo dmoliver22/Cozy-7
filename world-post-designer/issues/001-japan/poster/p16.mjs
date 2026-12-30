@@ -3,7 +3,7 @@ import { fol, head, set, text, note, pic, rule, RED } from '../../../scripts/pos
 // Not said: what happened next (nobody knows). The three other teasers must be printed in Issue 002: British Museum EA 5634; the ships of 1967; papyrus Leiden I 371.
 export default [
   fol('Next month: Egypt'),
-  head('He said he would never write again. In a letter.', 10, 17, 312, 26, {}),
+  head('He wrote to his father that he would never write again.', 10, 17, 312, 26, {}),
   pic('n16-papyrus', 10, 45, 312, 226),
   set(['“Theon to his father Theon, greeting.', 'It was a fine thing of you not to take me with you to the city! If you won’t take me with you to Alexandria I won’t write you a letter or speak to you or say goodbye to you; and if you go to Alexandria I won’t take your hand nor ever greet you again. That is what will happen if you won’t take me.', 'It was good of you to send me presents … on the 12th, the day you sailed.', 'Send me a lyre, [red]I implore you.[/] If you don’t, [red]I won’t eat, I won’t drink;[/] there now!”'], 22, 54, 198, 212, 36.5, { leading: 1.12, weight: 400 }),
   pic('n16-lyre', 222, 62, 92, 190),

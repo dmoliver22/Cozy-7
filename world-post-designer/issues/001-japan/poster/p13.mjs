@@ -7,7 +7,7 @@ export default [
   pic('n13-tanaka', 10, 18, 312, 447),
   pic('n13-mad', 15, 25, 60, 60), note('Mad. The writer who drafted his petition put this word in. He crossed it out.', 16, 88, 48, 26, F),
   pic('n13-utter', 257, 25, 60, 60), note('Utter. He wrote this over it, so that he begged pardon for his “utter foolishness”.', 266, 88, 50, 26, F),
-  head(['He ran at the Emperor’s carriage to die.', 'They sent him home.'], 18, 296, 296, 66, { color: CREAM, leading: .96 }),
+  head(['He ran at the Emperor’s carriage, ready to die.', 'They sent him home.'], 18, 296, 296, 66, { color: CREAM, leading: .96 }),
   text(['For ten years Tanaka Shōzō had stood up in Japan’s first parliament and said the same thing. The copper mine at Ashio was poisoning the river Watarase, and killing the fields beside it. The government agreed that the mine was one cause. It did not think that a reason to close it.',
     'In October 1901 he gave up his seat. On 10 December he sat in a room near the parliament with a petition to the Emperor. A journalist had written it for him overnight. It said that the whole land was now a waste of yellow reeds.',
     '“You mustn’t tell lies,” said Tanaka, and picked up a brush. Some places were a waste, he wrote. Others were not so bad.',

@@ -44,7 +44,7 @@ export function board(side) {
       text('But only if you land on it exactly. One too many: go back to 23. Two: 22. Three: 21. Four: 20. Five too many: right back to 11. This rule is not ours. Hiroshige printed it on a board in 1855.', X + 74, Y + 14.6, 98, 29, 1, { size: 12.6, leading: 1.24 }));
   });
   if (L) b.push(
-    head(['Twenty-four ghosts', 'haunt this map.', 'Not one is a ghost.'], 18, 20, 220, 98, { color: CREAM, leading: .985 }),
+    head(['Twenty-four ghosts', 'haunt this map.', 'One is a watermelon.'], 18, 20, 220, 98, { color: CREAM, leading: .985 }),
     set('Start', 182 + ox - 8, 396 + oy - 2.7, 16, 6, 11.5, { align: 'center', color: RED }),
     set('How to play', 21, 374, 90, 10, 24, {}),
     text(['Two to six players. One die, and a bean each.', 'Throw, move, and read the ghost aloud. Then do what the red line says. If a red line sent you there, read, but stay where you are.', 'In Japan a board like this comes out at New Year.', 'This is a map of stories, not of frontiers. It draws no borders, and a stop stands as near to its place as there is room. Okinawa lies off the sheet.'], 21, 385, 92, 76, 1, { size: 13, leading: 1.28, gap: .35, indent: false }));

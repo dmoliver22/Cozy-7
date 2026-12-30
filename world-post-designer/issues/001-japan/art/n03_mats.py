@@ -53,7 +53,7 @@ o.append(f'<path d="M0 {Y[3]+h1-9} C30 {Y[3]+h1-13} 60 {Y[3]+h1-7} 104 {Y[3]+h1-
 o.append(f'<rect x="0" y="{Y[3]+h1-.05-B}" width="{w2}" height="{B}" fill="{R}"/>'); n = int(w2/5.2); o += [f'<path d="M{(i+.5)*w2/n-.8:.2f} {Y[3]+h1-B/2-.05:.2f} l.8 -.8 l.8 .8 l-.8 .8 Z" fill="{K}"/>' for i in range(n)]
 open(O + '/n03-room.svg', 'w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 312 447" width="1872" height="2682">{"".join(o)}</svg>')
 # the gate: paper away, line to ink
-g = Image.open(GATE).convert('L').crop((690, 392, 1560, 1052)); g = g.resize((g.width*3, g.height*3), Image.BICUBIC); a = np.asarray(g.filter(ImageFilter.GaussianBlur(1.6)), 'float32'); t = np.clip((a - 104) / 46, 0, 1)[..., None]
+g = Image.open(GATE).convert('L').crop((690, 392, 1560, 1052)); g = g.resize((g.width*3, g.height*3), Image.BICUBIC); a = np.asarray(g.filter(ImageFilter.GaussianBlur(1.3)), 'float32'); t = np.clip((a - 138) / 44, 0, 1)[..., None]
 Image.fromarray((np.array((20, 18, 17))*(1-t) + 255*t).astype('uint8')).quantize(32, dither=Image.Dither.NONE).save(O + '/n03-gate.png', optimize=True); print(g.size)
 # Soseki in the issue's dots
 dpi, Wm, Hm = 300, 97.2, 118.0; x0, y0, pw = 214, 118, 590; ph = pw*Hm/Wm; w, h = round(Wm/25.4*dpi), round(Hm/25.4*dpi); im = Image.open(SO).convert('L'); print('crop to', x0+pw, y0+ph, im.size)

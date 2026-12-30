@@ -14,10 +14,10 @@
  "accent": "#B5121B",
  "pages": [
   {
-   "id": "yoynq8gaiac",
+   "id": "ip6qdlwlmm5",
    "blocks": [
     {
-     "id": "z186v7gzi86",
+     "id": "ss1hd34fmk4",
      "type": "masthead",
      "x": 10,
      "y": 10,
@@ -35,7 +35,7 @@
      "color": "ink"
     },
     {
-     "id": "clk19nbvi86",
+     "id": "icubr5xsmk4",
      "type": "box",
      "x": 10,
      "y": 55.5,
@@ -51,7 +51,7 @@
      "frame": "none"
     },
     {
-     "id": "umlt4mfxi87",
+     "id": "xy4rs6hdmk4",
      "type": "image",
      "x": 10,
      "y": 55.5,
@@ -72,7 +72,7 @@
      "naturalH": 4541
     },
     {
-     "id": "ypubdejdiac",
+     "id": "s6clust8mm5",
      "type": "headline",
      "x": 18,
      "y": 62,
@@ -91,7 +91,7 @@
      "fit": false
     },
     {
-     "id": "yjm3ecnniac",
+     "id": "mh5rq9zymm5",
      "type": "headline",
      "x": 82,
      "y": 322,
@@ -110,7 +110,7 @@
      "fit": true
     },
     {
-     "id": "owcbyz2riac",
+     "id": "32lz18nqmm5",
      "type": "headline",
      "x": 82,
      "y": 384,
@@ -129,7 +129,7 @@
      "fit": true
     },
     {
-     "id": "d7wvugeeiac",
+     "id": "qhelr4ikmm5",
      "type": "deck",
      "x": 212,
      "y": 66,
@@ -145,7 +145,7 @@
      "color": "ink"
     },
     {
-     "id": "v56rm0y7iac",
+     "id": "dqqe45s2mm5",
      "type": "deck",
      "x": 212,
      "y": 158,
@@ -161,14 +161,14 @@
      "color": "ink"
     },
     {
-     "id": "ag70j6duiac",
+     "id": "azu3sx3umm5",
      "type": "headline",
      "x": 10,
      "y": 443,
      "w": 100,
      "h": 22,
      "locked": false,
-     "text": "He let the prisoners run, if they would come back. [red]4[/]",
+     "text": "The gaoler let his prisoners run, if they would come back. [red]4[/]",
      "size": 19.5,
      "align": "left",
      "font": "headline",
@@ -180,14 +180,14 @@
      "fit": false
     },
     {
-     "id": "m6finn0niac",
+     "id": "o7ffk5hdmm5",
      "type": "headline",
      "x": 118,
      "y": 443,
      "w": 104,
      "h": 22,
      "locked": false,
-     "text": "He ran at the Emperor’s carriage to die. They sent him home. [red]13[/]",
+     "text": "He ran at the Emperor’s carriage, ready to die. They sent him home. [red]13[/]",
      "size": 19.5,
      "align": "left",
      "font": "headline",
@@ -199,7 +199,7 @@
      "fit": false
     },
     {
-     "id": "dtqbh7ejiac",
+     "id": "ceuh72ftmm5",
      "type": "headline",
      "x": 230,
      "y": 443,
@@ -220,10 +220,10 @@
    ]
   },
   {
-   "id": "foxgiji5ibd",
+   "id": "cpth2wunmn1",
    "blocks": [
     {
-     "id": "zbgc5sldiac",
+     "id": "3iefdr38mm5",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -239,7 +239,7 @@
      "color": "ink"
     },
     {
-     "id": "fsxb7dl9iac",
+     "id": "mxqfvel8mm5",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -260,7 +260,7 @@
      "naturalH": 4027
     },
     {
-     "id": "952tgxhwiau",
+     "id": "707bqw85mml",
      "type": "body",
      "x": 10,
      "y": 104.5,
@@ -283,29 +283,29 @@
      "hyphens": false
     },
     {
-     "id": "v0pnz80ciau",
+     "id": "6e35er7dmml",
      "type": "headline",
      "x": 10,
-     "y": 109,
+     "y": 107,
      "w": 312,
-     "h": 62,
+     "h": 94,
      "locked": false,
-     "text": "[red]“Finish me first.”[/]",
+     "text": "[red]“Finish me first,”[/]\nthe police chief told the mob.",
      "size": 40,
      "align": "left",
      "font": "headline",
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 0.92,
+     "leading": 1.02,
      "color": "ink",
      "fit": true
     },
     {
-     "id": "udirv6auiau",
+     "id": "enktchskmml",
      "type": "image",
      "x": 91,
-     "y": 172,
+     "y": 199,
      "w": 150,
      "h": 47,
      "locked": false,
@@ -323,10 +323,10 @@
      "naturalH": 2260
     },
     {
-     "id": "8tvy5c3tib3",
+     "id": "vbntk2q4mmq",
      "type": "body",
      "x": 242,
-     "y": 213.5,
+     "y": 240,
      "w": 60,
      "h": 6,
      "locked": false,
@@ -346,14 +346,14 @@
      "hyphens": false
     },
     {
-     "id": "qaovaez6ib3",
+     "id": "m5vsoaftmmq",
      "type": "body",
      "x": 10,
-     "y": 229,
+     "y": 252,
      "w": 288,
-     "h": 234,
+     "h": 211,
      "locked": false,
-     "text": "On 1 September 1923 an earthquake, and the fires that followed it, killed about 105,000 people in and around Tokyo. The next morning a story ran through the ruins. Koreans, it said, were burning houses and poisoning the wells. It was not true. Crowds went out to find them, with swords and bamboo poles.\nAt noon, near the station at Tsurumi, outside Yokohama, four exhausted men were drinking from a well. One of them had two bottles. The crowd marched all four to the police. They have poisoned the well, it said. Here is the poison.\nŌkawa Tsunekichi, the chief, looked at the men and at the bottles. These were not Koreans, he said. They were Chinese, and this was not poison. Nobody believed him.\nSo he climbed up where everybody could see him, and drank from both. One was beer. The other was soy sauce. “The beer must have tasted good,” says the book that tells the story, “but the soy sauce cannot have been easy to get down.” So it is not poison, people said, and they calmed down.\nThe next day was worse. By then people had been dragged to the station from every side, many of them wounded, and Ōkawa had taken them in: 220 Koreans and 70 Chinese. The leading men of Tsurumi told him to turn them out. He refused. Some had children with them, he said, and outside they would be killed.\nA thousand people closed round the station. “Finish me first,” he told them. “As long as my men can lift their arms, I will not hand you a single one.”\nAnd if one of them escapes? He beat his chest with his fist. “Then I will cut open my belly in front of you.”\nHe handed over nobody. On 9 September he put 301 people on a ship. Then, says the book, he let out a long breath.\nElsewhere there was often no such policeman. Some police had spread the story themselves. That week mobs, and some soldiers and constables, murdered Koreans across the region. The courts counted 233. Historians speak of thousands. Nobody ever made a full count.\nThe story of the bottles comes from one book of the next year, which the police were glad to reprint. But in 1953 it was the Koreans of Tsurumi who put up a stone to him.\nIn 1995 people in Seoul wanted to thank his grandson. There was only one thing he could say to them, he answered. He said it in Korean. “Mianhamnida.” I am sorry.",
+     "text": "Noon, 2 September 1923. Four exhausted men are drinking from a well at Tsurumi, outside Yokohama. One of them has two bottles. A crowd marches all four to the police. They have poisoned the well, it says. Here is the poison.\nThe day before, an earthquake had struck. It and the fires that followed killed about 105,000 people in and around Tokyo. Then a story ran through the ruins. Koreans, it said, were burning houses and poisoning the wells. It was not true. Crowds went out to find them, with swords and bamboo poles.\nŌkawa Tsunekichi, the chief, looked at the men and at the bottles. These were not Koreans, he said. They were Chinese, and this was not poison. Nobody believed him.\nSo he climbed up where everybody could see him, and drank from both. One was beer. The other was soy sauce. “The beer must have tasted good,” says the book that tells the story, “but the soy sauce cannot have been easy to get down.” So it is not poison, people said, and they calmed down.\nThe next day was worse. By then people had been dragged to the station from every side, many of them wounded, and Ōkawa had taken them in: 220 Koreans and 70 Chinese. The leading men of Tsurumi told him to turn them out. He refused. Some had children with them, he said, and outside they would be killed.\nA thousand people closed round the station. “Finish me first,” he told them. “As long as my men can lift their arms, I will not hand you a single one.”\nAnd if one of them escapes? He beat his chest with his fist. “Then I will cut open my belly in front of you.”\nHe handed over nobody. On 9 September he put 301 people on a ship. Then, says the book, he let out a long breath.\nElsewhere there was often no such policeman. Some police had spread the story themselves. That week mobs, and some soldiers and constables, murdered Koreans across the region. The courts counted 233. Historians speak of thousands. Nobody ever made a full count.\nThe story of the bottles comes from one book of the next year, which the police were glad to reprint. But in 1953 it was the Koreans of Tsurumi who put up a stone to him.\nIn 1995 people in Seoul wanted to thank his grandson. There was only one thing he could say to them, he answered. He said it in Korean. “Mianhamnida.” I am sorry.",
      "size": 16.3,
      "leading": 1.33,
      "columns": 4,
@@ -368,10 +368,10 @@
      "color": "ink"
     },
     {
-     "id": "13nrxhmhib3",
+     "id": "vqmttdv5mmq",
      "type": "image",
      "x": 308,
-     "y": 230,
+     "y": 253,
      "w": 7.18,
      "h": 126,
      "locked": false,
@@ -389,10 +389,10 @@
      "naturalH": 4175
     },
     {
-     "id": "qkrlr2sbibd",
+     "id": "bkupelrpmn1",
      "type": "body",
      "x": 302,
-     "y": 360,
+     "y": 383,
      "w": 20,
      "h": 80,
      "locked": false,
@@ -414,10 +414,10 @@
    ]
   },
   {
-   "id": "3fk3qapnicr",
+   "id": "j5v2ei18mod",
    "blocks": [
     {
-     "id": "qa3dpfg0ibd",
+     "id": "fj1hdhz5mn1",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -433,7 +433,7 @@
      "color": "ink"
     },
     {
-     "id": "mgddtta5ibd",
+     "id": "pjpre1hvmn1",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -454,7 +454,7 @@
      "naturalH": 21456
     },
     {
-     "id": "rs4d97znibu",
+     "id": "kkf908vymnh",
      "type": "headline",
      "x": 16,
      "y": 21.5,
@@ -473,7 +473,7 @@
      "fit": false
     },
     {
-     "id": "3pxy3lk9ibu",
+     "id": "epd5s4pwmnh",
      "type": "body",
      "x": 16,
      "y": 64.5,
@@ -496,14 +496,14 @@
      "weight": 500
     },
     {
-     "id": "l0ulbyxzibu",
+     "id": "dp7dtg64mnh",
      "type": "headline",
      "x": 119,
      "y": 23,
      "w": 84,
      "h": 44,
      "locked": false,
-     "text": "No entry\nfor people\nwho argue.",
+     "text": "No non-drinkers\nbeyond\nthis gate.",
      "size": 36,
      "align": "left",
      "font": "headline",
@@ -515,14 +515,14 @@
      "fit": false
     },
     {
-     "id": "1ozl79y1ibu",
+     "id": "9rd6zzwmmnh",
      "type": "body",
      "x": 119,
      "y": 66,
      "w": 84,
      "h": 60,
      "locked": false,
-     "text": "“Or for non-drinkers.” The sign hung at the gate of a birthday party near Edo, in the winter of 1815. The comic poet Ōta Nanpo wrote it, and then he wrote down the rest. One man was caught by his wife on the way. He came next day, said how sorry he was, and drank five litres. The host had ordered chairs to carry his guests home. The bearers found a barrel.",
+     "text": "And nobody who argues. The sign hung at the gate of a birthday party near Edo, in the winter of 1815. The comic poet Ōta Nanpo wrote it, and wrote down the rest. One man’s wife caught him on the way. He came next day, said how sorry he was, and drank five litres. The host had ordered chairs to carry his guests home. The bearers found a barrel.",
      "size": 13.2,
      "leading": 1.28,
      "columns": 1,
@@ -537,7 +537,7 @@
      "color": "ink"
     },
     {
-     "id": "dij02lk8ibu",
+     "id": "xs7y7czcmnh",
      "type": "image",
      "x": 206,
      "y": 25,
@@ -558,7 +558,7 @@
      "naturalH": 1980
     },
     {
-     "id": "266qw1jvicg",
+     "id": "or1qwc7pmo3",
      "type": "body",
      "x": 206,
      "y": 115.5,
@@ -581,14 +581,14 @@
      "hyphens": false
     },
     {
-     "id": "6j0dwt35icg",
+     "id": "0vfcu9jrmo3",
      "type": "headline",
      "x": 119,
      "y": 135.4,
      "w": 198,
      "h": 17,
      "locked": false,
-     "text": "Let the full tram go. The next one is empty.",
+     "text": "He timed 38 trams to prove you should miss yours.",
      "size": 40,
      "align": "left",
      "font": "headline",
@@ -600,7 +600,7 @@
      "fit": true
     },
     {
-     "id": "4nv2u1vpicg",
+     "id": "yrm3j029mo3",
      "type": "body",
      "x": 119,
      "y": 153,
@@ -622,7 +622,7 @@
      "color": "ink"
     },
     {
-     "id": "r12bpvvqicg",
+     "id": "da9gt3qemo3",
      "type": "body",
      "x": 131,
      "y": 190.5,
@@ -645,7 +645,7 @@
      "hyphens": false
     },
     {
-     "id": "sv6c5klqicg",
+     "id": "b6pjcdl4mo3",
      "type": "body",
      "x": 145.2,
      "y": 213,
@@ -668,7 +668,7 @@
      "hyphens": false
     },
     {
-     "id": "dap2s7mqicg",
+     "id": "hakiv17emo3",
      "type": "body",
      "x": 212,
      "y": 196,
@@ -691,7 +691,7 @@
      "hyphens": false
     },
     {
-     "id": "qrpg5viwicg",
+     "id": "piom9l5rmo3",
      "type": "body",
      "x": 141.5,
      "y": 230.6,
@@ -714,7 +714,7 @@
      "hyphens": false
     },
     {
-     "id": "jpw9sdg7icg",
+     "id": "0rjisj35mo3",
      "type": "body",
      "x": 197.7,
      "y": 230.6,
@@ -737,7 +737,7 @@
      "hyphens": false
     },
     {
-     "id": "8zxvp5wlicg",
+     "id": "b8xix5fmmo3",
      "type": "body",
      "x": 253.9,
      "y": 230.6,
@@ -760,14 +760,14 @@
      "hyphens": false
     },
     {
-     "id": "51iv1hykicg",
+     "id": "diddv5c9mo3",
      "type": "headline",
      "x": 15,
      "y": 247.6,
      "w": 198,
      "h": 17,
      "locked": false,
-     "text": "He hated his nickname. He only made it worse.",
+     "text": "They called him Bishop Stump. So he dug up the stump.",
      "size": 40,
      "align": "left",
      "font": "headline",
@@ -779,7 +779,7 @@
      "fit": true
     },
     {
-     "id": "on67n5zwicg",
+     "id": "y82bv9ygmo3",
      "type": "body",
      "x": 15,
      "y": 321,
@@ -801,7 +801,7 @@
      "color": "ink"
     },
     {
-     "id": "1087r8gficg",
+     "id": "24zotipxmo3",
      "type": "body",
      "x": 81,
      "y": 321,
@@ -823,7 +823,7 @@
      "color": "ink"
     },
     {
-     "id": "18g9a9tuicg",
+     "id": "8dlanp26mo3",
      "type": "body",
      "x": 148,
      "y": 321,
@@ -845,7 +845,7 @@
      "color": "ink"
     },
     {
-     "id": "0dyglf7ricg",
+     "id": "k26rsfqtmo3",
      "type": "headline",
      "x": 15,
      "y": 340.6,
@@ -864,7 +864,7 @@
      "fit": false
     },
     {
-     "id": "ffjpppdnicg",
+     "id": "dsjkgn6lmo3",
      "type": "headline",
      "x": 81,
      "y": 340.6,
@@ -883,7 +883,7 @@
      "fit": false
     },
     {
-     "id": "dzkt9msjicg",
+     "id": "24s2nn2kmo3",
      "type": "headline",
      "x": 148,
      "y": 340.6,
@@ -902,7 +902,7 @@
      "fit": false
     },
     {
-     "id": "fn5la57cicg",
+     "id": "fgwytgjwmo3",
      "type": "headline",
      "x": 16,
      "y": 361,
@@ -921,7 +921,7 @@
      "fit": false
     },
     {
-     "id": "xhgrg08micg",
+     "id": "hrb4o4xdmo3",
      "type": "body",
      "x": 16,
      "y": 401,
@@ -944,7 +944,7 @@
      "weight": 500
     },
     {
-     "id": "05up2ab8icg",
+     "id": "v0ay1mz9mo3",
      "type": "image",
      "x": 221.8,
      "y": 242.1,
@@ -965,26 +965,26 @@
      "naturalH": 1394
     },
     {
-     "id": "62i66n50icr",
+     "id": "hmm4efbgmod",
      "type": "headline",
      "x": 224,
      "y": 363,
      "w": 94,
      "h": 55,
      "locked": false,
-     "text": "They made him\na doctor. He\nsent it back.\nThey sent\nit back.",
-     "size": 30,
+     "text": "They sent him\na doctorate.\nHe sent it back.\nThey sent it\nagain.",
+     "size": 29.5,
      "align": "left",
      "font": "headline",
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 1,
+     "leading": 1.06,
      "color": "ink",
      "fit": false
     },
     {
-     "id": "bxqmwfukicr",
+     "id": "2an0xqecmod",
      "type": "body",
      "x": 224,
      "y": 419.5,
@@ -1008,10 +1008,10 @@
    ]
   },
   {
-   "id": "tzseqw3bifh",
+   "id": "ooh3hlahmr9",
    "blocks": [
     {
-     "id": "kvp2zubxicr",
+     "id": "lwft4cgwmod",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1027,7 +1027,7 @@
      "color": "ink"
     },
     {
-     "id": "39q0mma5icr",
+     "id": "8pwyrxulmod",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -1049,14 +1049,14 @@
      "fold": true
     },
     {
-     "id": "ljyybtdfif0",
+     "id": "xmanjta8mqu",
      "type": "headline",
      "x": 10,
      "y": 327,
      "w": 312,
      "h": 62,
      "locked": false,
-     "text": "He let the prisoners run,\nif they would come back.",
+     "text": "The gaoler let them run,\nif they would come back.",
      "size": 83,
      "align": "left",
      "font": "headline",
@@ -1068,7 +1068,7 @@
      "fit": false
     },
     {
-     "id": "986j882sif0",
+     "id": "8ot83gkmmqu",
      "type": "image",
      "x": 10,
      "y": 394,
@@ -1089,7 +1089,7 @@
      "naturalH": 1150
     },
     {
-     "id": "t24vu66nifh",
+     "id": "oeimflypmr9",
      "type": "body",
      "x": 84,
      "y": 393,
@@ -1113,10 +1113,10 @@
    ]
   },
   {
-   "id": "z4sibnghihr",
+   "id": "3kr19s8wmt5",
    "blocks": [
     {
-     "id": "9dft65z7ifh",
+     "id": "3w3jil2vmr9",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1132,7 +1132,7 @@
      "color": "ink"
     },
     {
-     "id": "hnoeom8jifh",
+     "id": "b0pern2gmr9",
      "type": "image",
      "x": 0,
      "y": 18,
@@ -1154,7 +1154,7 @@
      "fold": true
     },
     {
-     "id": "lz7myg41ihr",
+     "id": "x5751aaymt4",
      "type": "headline",
      "x": 10,
      "y": 327,
@@ -1173,7 +1173,7 @@
      "fit": false
     },
     {
-     "id": "lgn1acmtihr",
+     "id": "2jih6kitmt4",
      "type": "body",
      "x": 10,
      "y": 393,
@@ -1195,7 +1195,7 @@
      "color": "ink"
     },
     {
-     "id": "2ziwrpquihr",
+     "id": "qnss1i3amt5",
      "type": "body",
      "x": 10,
      "y": 456,
@@ -1220,10 +1220,10 @@
    ]
   },
   {
-   "id": "nvneaxhjiiq",
+   "id": "0eql3kf2mu0",
    "blocks": [
     {
-     "id": "uhwews8pihr",
+     "id": "yz3iypudmt5",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1239,14 +1239,14 @@
      "color": "ink"
     },
     {
-     "id": "1erwn9kcihr",
+     "id": "74bxt33amt5",
      "type": "headline",
      "x": 10,
      "y": 18,
      "w": 312,
      "h": 72,
      "locked": false,
-     "text": "She cut off her hair and sent it to him.\nHe went to court to get her back.",
+     "text": "She cut off her hair and sent it to him.\nHe went to court to make her come home.",
      "size": 40,
      "align": "left",
      "font": "headline",
@@ -1258,7 +1258,7 @@
      "fit": true
     },
     {
-     "id": "kwmv4af2ihr",
+     "id": "r2zykjiqmt5",
      "type": "image",
      "x": 118,
      "y": 90,
@@ -1279,7 +1279,7 @@
      "naturalH": 4488
     },
     {
-     "id": "n5y8gkyziig",
+     "id": "gdkvr1eimtq",
      "type": "headline",
      "x": 10,
      "y": 96,
@@ -1298,7 +1298,7 @@
      "fit": false
     },
     {
-     "id": "vvqvaexpiig",
+     "id": "w8yrxb7bmtq",
      "type": "body",
      "x": 10,
      "y": 114.5,
@@ -1321,7 +1321,7 @@
      "hyphens": false
     },
     {
-     "id": "zas3b4vviig",
+     "id": "zuybhjzxmtq",
      "type": "body",
      "x": 10,
      "y": 129,
@@ -1343,7 +1343,7 @@
      "color": "ink"
     },
     {
-     "id": "45xavvn1iig",
+     "id": "n77z52numtq",
      "type": "headline",
      "x": 212,
      "y": 96,
@@ -1362,7 +1362,7 @@
      "fit": false
     },
     {
-     "id": "169ksyi0iig",
+     "id": "44ssypj2mtq",
      "type": "body",
      "x": 212,
      "y": 114.5,
@@ -1385,7 +1385,7 @@
      "hyphens": false
     },
     {
-     "id": "as2t6w46iig",
+     "id": "3sdds6famtq",
      "type": "body",
      "x": 212,
      "y": 129,
@@ -1407,7 +1407,7 @@
      "color": "ink"
     },
     {
-     "id": "bekwzxr2iig",
+     "id": "t9yy49x8mtq",
      "type": "headline",
      "x": 212,
      "y": 304,
@@ -1426,7 +1426,7 @@
      "fit": false
     },
     {
-     "id": "duzo02dfiig",
+     "id": "zpm6s9t6mtq",
      "type": "body",
      "x": 212,
      "y": 440,
@@ -1449,7 +1449,7 @@
      "hyphens": false
     },
     {
-     "id": "v38qa66wiig",
+     "id": "ogo1nxbkmtq",
      "type": "image",
      "x": 10,
      "y": 372,
@@ -1470,7 +1470,7 @@
      "naturalH": 4416
     },
     {
-     "id": "66sqt37fiiq",
+     "id": "h95ooqx3mu0",
      "type": "body",
      "x": 10,
      "y": 332,
@@ -1495,10 +1495,10 @@
    ]
   },
   {
-   "id": "mgy6kxw0ij6",
+   "id": "peec0p70muf",
    "blocks": [
     {
-     "id": "axd358bwiiq",
+     "id": "ydlh31lrmu0",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1514,7 +1514,7 @@
      "color": "ink"
     },
     {
-     "id": "18zswhu3iiq",
+     "id": "79qoeue9mu0",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -1530,14 +1530,14 @@
      "frame": "none"
     },
     {
-     "id": "0qqglqi0iiq",
+     "id": "i9io5661mu0",
      "type": "headline",
      "x": 18,
      "y": 24,
      "w": 296,
      "h": 84,
      "locked": false,
-     "text": "He read with his tongue\nuntil the page was red.",
+     "text": "A blind man read with his tongue\nuntil the page was red.",
      "size": 40,
      "align": "left",
      "font": "headline",
@@ -1549,7 +1549,7 @@
      "fit": true
     },
     {
-     "id": "eggkhbrniiq",
+     "id": "7r2t3287mu0",
      "type": "image",
      "x": 18,
      "y": 119,
@@ -1570,7 +1570,7 @@
      "naturalH": 4428
     },
     {
-     "id": "0j3tddgjiiu",
+     "id": "40sl9frbmu6",
      "type": "body",
      "x": 18,
      "y": 216.5,
@@ -1593,7 +1593,7 @@
      "hyphens": false
     },
     {
-     "id": "172vs88wiiu",
+     "id": "5c8aj8jhmu6",
      "type": "body",
      "x": 10,
      "y": 240,
@@ -1615,7 +1615,7 @@
      "color": "ink"
     },
     {
-     "id": "qjlkledoiiu",
+     "id": "z2u3odf1mu6",
      "type": "image",
      "x": 186,
      "y": 272,
@@ -1636,7 +1636,7 @@
      "naturalH": 8205
     },
     {
-     "id": "n4a6lau4ij6",
+     "id": "ay64ixzpmuf",
      "type": "body",
      "x": 250,
      "y": 262,
@@ -1659,7 +1659,7 @@
      "hyphens": false
     },
     {
-     "id": "q8mmvha8ij6",
+     "id": "3csgmxrzmuf",
      "type": "body",
      "x": 186,
      "y": 288,
@@ -1682,7 +1682,7 @@
      "hyphens": false
     },
     {
-     "id": "00fri44aij6",
+     "id": "2g04taypmuf",
      "type": "body",
      "x": 186,
      "y": 448,
@@ -1705,7 +1705,7 @@
      "hyphens": false
     },
     {
-     "id": "ugsk7agtij6",
+     "id": "lph1ltvgmuf",
      "type": "body",
      "x": 277,
      "y": 442,
@@ -1728,7 +1728,7 @@
      "hyphens": false
     },
     {
-     "id": "et9m1rw4ij6",
+     "id": "lrrzlqxtmuf",
      "type": "body",
      "x": 186,
      "y": 461,
@@ -1753,10 +1753,10 @@
    ]
   },
   {
-   "id": "1oklel96ijs",
+   "id": "gu1utzpimuz",
    "blocks": [
     {
-     "id": "o9dbgwh6ij6",
+     "id": "9sdufbt1muf",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1772,7 +1772,7 @@
      "color": "ink"
     },
     {
-     "id": "pp8u4w2lij6",
+     "id": "1clotwwemuf",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -1794,7 +1794,7 @@
      "fold": true
     },
     {
-     "id": "q9x8segtijs",
+     "id": "5x9tggbvmuz",
      "type": "headline",
      "x": 189.2,
      "y": 383.75,
@@ -1813,7 +1813,7 @@
      "fit": false
     },
     {
-     "id": "leuw4xgvijs",
+     "id": "xsct9zesmuz",
      "type": "headline",
      "x": 198.2,
      "y": 347.75,
@@ -1832,7 +1832,7 @@
      "fit": false
     },
     {
-     "id": "kvsghm9fijs",
+     "id": "csirckzbmuz",
      "type": "headline",
      "x": 180.2,
      "y": 363.75,
@@ -1851,7 +1851,7 @@
      "fit": false
     },
     {
-     "id": "7ljl0gunijs",
+     "id": "9no5b837muz",
      "type": "headline",
      "x": 168.2,
      "y": 357.25,
@@ -1870,7 +1870,7 @@
      "fit": false
     },
     {
-     "id": "i22xw954ijs",
+     "id": "g48fc33rmuz",
      "type": "headline",
      "x": 180.2,
      "y": 344.75,
@@ -1889,7 +1889,7 @@
      "fit": false
     },
     {
-     "id": "geozzxytijs",
+     "id": "qvmamntsmuz",
      "type": "headline",
      "x": 167.2,
      "y": 344.25,
@@ -1908,7 +1908,7 @@
      "fit": false
     },
     {
-     "id": "s6lbr5pnijs",
+     "id": "dso7vh6amuz",
      "type": "headline",
      "x": 219.2,
      "y": 315.75,
@@ -1927,7 +1927,7 @@
      "fit": false
     },
     {
-     "id": "0r3e3w7tijs",
+     "id": "ql4redpzmuz",
      "type": "headline",
      "x": 225.2,
      "y": 289.75,
@@ -1946,7 +1946,7 @@
      "fit": false
     },
     {
-     "id": "ubp8oe5xijs",
+     "id": "yztpz7jimuz",
      "type": "headline",
      "x": 300.9,
      "y": 297.25,
@@ -1965,7 +1965,7 @@
      "fit": false
     },
     {
-     "id": "cw3r6z7aijs",
+     "id": "io4zc2jkmuz",
      "type": "headline",
      "x": 314.2,
      "y": 294.25,
@@ -1984,7 +1984,7 @@
      "fit": false
     },
     {
-     "id": "2dzpbof1ijs",
+     "id": "bmw0wpn4muz",
      "type": "headline",
      "x": 205.39999999999998,
      "y": 373.95,
@@ -2003,7 +2003,7 @@
      "fit": false
     },
     {
-     "id": "pbn71vydijs",
+     "id": "ybchg5mgmuz",
      "type": "headline",
      "x": 215.4,
      "y": 374.2,
@@ -2022,7 +2022,7 @@
      "fit": false
     },
     {
-     "id": "0yeh8jb1ijs",
+     "id": "jdfurswtmuz",
      "type": "body",
      "x": 204.6,
      "y": 385.6,
@@ -2045,7 +2045,7 @@
      "hyphens": true
     },
     {
-     "id": "xkteqwivijs",
+     "id": "3zd6b5fpmuz",
      "type": "body",
      "x": 204.6,
      "y": 410.2,
@@ -2069,7 +2069,7 @@
      "weight": 700
     },
     {
-     "id": "nj33rs48ijs",
+     "id": "ytl2ftfomuz",
      "type": "headline",
      "x": 264.4,
      "y": 373.95,
@@ -2088,7 +2088,7 @@
      "fit": false
     },
     {
-     "id": "snia7jj6ijs",
+     "id": "49ikciu4muz",
      "type": "headline",
      "x": 274.4,
      "y": 374.2,
@@ -2107,7 +2107,7 @@
      "fit": false
     },
     {
-     "id": "byc4rq3iijs",
+     "id": "yjsrbm98muz",
      "type": "body",
      "x": 263.6,
      "y": 385.6,
@@ -2130,7 +2130,7 @@
      "hyphens": true
     },
     {
-     "id": "wrnovkgjijs",
+     "id": "l7r4vdnjmuz",
      "type": "body",
      "x": 263.6,
      "y": 410.2,
@@ -2154,7 +2154,7 @@
      "weight": 700
     },
     {
-     "id": "a49vaosuijs",
+     "id": "jt5xttlemuz",
      "type": "headline",
      "x": 205.39999999999998,
      "y": 420.95,
@@ -2173,7 +2173,7 @@
      "fit": false
     },
     {
-     "id": "b5c49ne5ijs",
+     "id": "ke5n9lw4muz",
      "type": "headline",
      "x": 215.4,
      "y": 421.2,
@@ -2192,7 +2192,7 @@
      "fit": false
     },
     {
-     "id": "dvmm5yr9ijs",
+     "id": "vto7ttvvmuz",
      "type": "body",
      "x": 204.6,
      "y": 432.6,
@@ -2215,7 +2215,7 @@
      "hyphens": true
     },
     {
-     "id": "74oq2hxwijs",
+     "id": "q7n4vq2imuz",
      "type": "body",
      "x": 204.6,
      "y": 457.2,
@@ -2239,7 +2239,7 @@
      "weight": 700
     },
     {
-     "id": "1mi6ymcyijs",
+     "id": "i3uuw7rjmuz",
      "type": "headline",
      "x": 264.4,
      "y": 420.95,
@@ -2258,7 +2258,7 @@
      "fit": false
     },
     {
-     "id": "5t26wltdijs",
+     "id": "3arkt90lmuz",
      "type": "headline",
      "x": 274.4,
      "y": 421.2,
@@ -2277,7 +2277,7 @@
      "fit": false
     },
     {
-     "id": "a5hwszg4ijs",
+     "id": "ut40mncbmuz",
      "type": "body",
      "x": 263.6,
      "y": 432.6,
@@ -2300,7 +2300,7 @@
      "hyphens": true
     },
     {
-     "id": "o05oaivcijs",
+     "id": "qrtvkxr4muz",
      "type": "body",
      "x": 263.6,
      "y": 457.2,
@@ -2324,7 +2324,7 @@
      "weight": 700
     },
     {
-     "id": "26zqzi2nijs",
+     "id": "u8jtvvwymuz",
      "type": "headline",
      "x": 149.39999999999998,
      "y": 128.95,
@@ -2343,7 +2343,7 @@
      "fit": false
     },
     {
-     "id": "zy3o9fx6ijs",
+     "id": "q52nav37muz",
      "type": "headline",
      "x": 159.4,
      "y": 129.2,
@@ -2362,7 +2362,7 @@
      "fit": false
     },
     {
-     "id": "c5lpgz82ijs",
+     "id": "q1h9g34wmuz",
      "type": "body",
      "x": 148.6,
      "y": 140.6,
@@ -2385,7 +2385,7 @@
      "hyphens": true
     },
     {
-     "id": "jcp4wal4ijs",
+     "id": "etbpdbp8muz",
      "type": "body",
      "x": 148.6,
      "y": 165.2,
@@ -2409,7 +2409,7 @@
      "weight": 700
     },
     {
-     "id": "5e43zv8nijs",
+     "id": "7v1yjnjvmuz",
      "type": "headline",
      "x": 208.39999999999998,
      "y": 128.95,
@@ -2428,7 +2428,7 @@
      "fit": false
     },
     {
-     "id": "u5qj6dw6ijs",
+     "id": "rxunfnsvmuz",
      "type": "headline",
      "x": 218.4,
      "y": 129.2,
@@ -2447,7 +2447,7 @@
      "fit": false
     },
     {
-     "id": "ykpflsu1ijs",
+     "id": "kkmqax6pmuz",
      "type": "body",
      "x": 207.6,
      "y": 140.6,
@@ -2470,7 +2470,7 @@
      "hyphens": true
     },
     {
-     "id": "qw0notavijs",
+     "id": "00szzjp7muz",
      "type": "body",
      "x": 207.6,
      "y": 165.2,
@@ -2494,7 +2494,7 @@
      "weight": 700
     },
     {
-     "id": "veeh205qijs",
+     "id": "x7a87wh1muz",
      "type": "headline",
      "x": 267.4,
      "y": 128.95,
@@ -2513,7 +2513,7 @@
      "fit": false
     },
     {
-     "id": "tvgwb3t1ijs",
+     "id": "12rkoc36muz",
      "type": "headline",
      "x": 277.4,
      "y": 129.2,
@@ -2532,7 +2532,7 @@
      "fit": false
     },
     {
-     "id": "sezf2ytbijs",
+     "id": "x2m8y1thmuz",
      "type": "body",
      "x": 266.6,
      "y": 140.6,
@@ -2555,7 +2555,7 @@
      "hyphens": true
     },
     {
-     "id": "mdfk808sijs",
+     "id": "t85d7ifkmuz",
      "type": "body",
      "x": 266.6,
      "y": 165.2,
@@ -2579,7 +2579,7 @@
      "weight": 700
     },
     {
-     "id": "sk4vqie0ijs",
+     "id": "ubdl42a8muz",
      "type": "headline",
      "x": 149.39999999999998,
      "y": 175.95,
@@ -2598,7 +2598,7 @@
      "fit": false
     },
     {
-     "id": "o1ghjx73ijs",
+     "id": "rnankbvomuz",
      "type": "headline",
      "x": 159.4,
      "y": 176.2,
@@ -2617,7 +2617,7 @@
      "fit": false
     },
     {
-     "id": "7jaucuxdijs",
+     "id": "r4kj7k38muz",
      "type": "body",
      "x": 148.6,
      "y": 187.6,
@@ -2640,7 +2640,7 @@
      "hyphens": true
     },
     {
-     "id": "3zn7qo03ijs",
+     "id": "f9vp7h7rmuz",
      "type": "body",
      "x": 148.6,
      "y": 212.2,
@@ -2664,7 +2664,7 @@
      "weight": 700
     },
     {
-     "id": "ynqu2axnijs",
+     "id": "xcw5ji4lmuz",
      "type": "headline",
      "x": 208.39999999999998,
      "y": 175.95,
@@ -2683,7 +2683,7 @@
      "fit": false
     },
     {
-     "id": "myrw90c1ijs",
+     "id": "86hd2mnimuz",
      "type": "headline",
      "x": 218.4,
      "y": 176.8,
@@ -2702,7 +2702,7 @@
      "fit": false
     },
     {
-     "id": "op6hycmkijs",
+     "id": "znmpb4jnmuz",
      "type": "body",
      "x": 207.6,
      "y": 187.6,
@@ -2725,7 +2725,7 @@
      "hyphens": true
     },
     {
-     "id": "0zhz5ecwijs",
+     "id": "nrx7q1ctmuz",
      "type": "body",
      "x": 207.6,
      "y": 212.2,
@@ -2749,7 +2749,7 @@
      "weight": 700
     },
     {
-     "id": "adcv8wtnijs",
+     "id": "lrq9wehlmuz",
      "type": "headline",
      "x": 267.4,
      "y": 175.95,
@@ -2768,7 +2768,7 @@
      "fit": false
     },
     {
-     "id": "izdqgny4ijs",
+     "id": "xfshvva0muz",
      "type": "headline",
      "x": 277.4,
      "y": 176.2,
@@ -2787,7 +2787,7 @@
      "fit": false
     },
     {
-     "id": "qthwwqq6ijs",
+     "id": "tm2uv58amuz",
      "type": "body",
      "x": 266.6,
      "y": 187.6,
@@ -2810,7 +2810,7 @@
      "hyphens": true
     },
     {
-     "id": "z7mbvqkrijs",
+     "id": "8l5qpy0emuz",
      "type": "body",
      "x": 266.6,
      "y": 212.2,
@@ -2834,14 +2834,14 @@
      "weight": 700
     },
     {
-     "id": "6qhh9mxhijs",
+     "id": "58odc3aomuz",
      "type": "headline",
      "x": 18,
      "y": 20,
      "w": 220,
      "h": 98,
      "locked": false,
-     "text": "Twenty-four ghosts\nhaunt this map.\nNot one is a ghost.",
+     "text": "Twenty-four ghosts\nhaunt this map.\nOne is a watermelon.",
      "size": 40,
      "align": "left",
      "font": "headline",
@@ -2853,7 +2853,7 @@
      "fit": true
     },
     {
-     "id": "091pyqh4ijs",
+     "id": "z2t5arq2muz",
      "type": "headline",
      "x": 184,
      "y": 411.3,
@@ -2872,7 +2872,7 @@
      "fit": false
     },
     {
-     "id": "pbufz6uzijs",
+     "id": "4ntv2lkcmuz",
      "type": "headline",
      "x": 21,
      "y": 374,
@@ -2891,7 +2891,7 @@
      "fit": false
     },
     {
-     "id": "gphnabviijs",
+     "id": "ujmwx1wsmuz",
      "type": "body",
      "x": 21,
      "y": 385,
@@ -2915,10 +2915,10 @@
    ]
   },
   {
-   "id": "rg2bumduim8",
+   "id": "c0bc7rcpmx3",
    "blocks": [
     {
-     "id": "072986o0ijs",
+     "id": "vj17qvzrmuz",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2934,7 +2934,7 @@
      "color": "ink"
     },
     {
-     "id": "mmyp3tdmijs",
+     "id": "eezfv630muz",
      "type": "image",
      "x": 0,
      "y": 18,
@@ -2956,7 +2956,7 @@
      "fold": true
     },
     {
-     "id": "42dti3opiki",
+     "id": "bu7fkxt8mvj",
      "type": "headline",
      "x": 11.2,
      "y": 275.75,
@@ -2975,7 +2975,7 @@
      "fit": false
     },
     {
-     "id": "8eismzj6iki",
+     "id": "77m8rxdamvj",
      "type": "headline",
      "x": 26.7,
      "y": 244.75,
@@ -2994,7 +2994,7 @@
      "fit": false
     },
     {
-     "id": "xxckz6lgiki",
+     "id": "uw0083eymvj",
      "type": "headline",
      "x": 20.2,
      "y": 232.75,
@@ -3013,7 +3013,7 @@
      "fit": false
     },
     {
-     "id": "m985qaqmiki",
+     "id": "bsy5ird4mvj",
      "type": "headline",
      "x": 44.2,
      "y": 199.75,
@@ -3032,7 +3032,7 @@
      "fit": false
     },
     {
-     "id": "ybnulm2fiki",
+     "id": "oji36hcamvj",
      "type": "headline",
      "x": 60.2,
      "y": 145.25,
@@ -3051,7 +3051,7 @@
      "fit": false
     },
     {
-     "id": "j2jacs4ziki",
+     "id": "ob2wd0x2mvj",
      "type": "headline",
      "x": 63.2,
      "y": 261.75,
@@ -3070,7 +3070,7 @@
      "fit": false
     },
     {
-     "id": "lc0nt3hmiki",
+     "id": "oq014ealmvj",
      "type": "headline",
      "x": 28.2,
      "y": 261.75,
@@ -3089,7 +3089,7 @@
      "fit": false
     },
     {
-     "id": "6k7xrrobiki",
+     "id": "83pxjgmqmvj",
      "type": "headline",
      "x": 39.2,
      "y": 266.75,
@@ -3108,7 +3108,7 @@
      "fit": false
     },
     {
-     "id": "cm2mhsqxiki",
+     "id": "zdnsxtbnmvj",
      "type": "headline",
      "x": 33.2,
      "y": 279.75,
@@ -3127,7 +3127,7 @@
      "fit": false
     },
     {
-     "id": "ieshhx2wiki",
+     "id": "dq9qqlxgmvj",
      "type": "headline",
      "x": 26.2,
      "y": 294.75,
@@ -3146,7 +3146,7 @@
      "fit": false
     },
     {
-     "id": "z8d3ofb9iki",
+     "id": "hcg6m5d0mvj",
      "type": "headline",
      "x": 41.2,
      "y": 296.75,
@@ -3165,7 +3165,7 @@
      "fit": false
     },
     {
-     "id": "1b9gvnzviki",
+     "id": "uhy5olj3mvj",
      "type": "headline",
      "x": 62.2,
      "y": 290.75,
@@ -3184,7 +3184,7 @@
      "fit": false
     },
     {
-     "id": "ojrfssaliki",
+     "id": "3hp94j03mvj",
      "type": "headline",
      "x": 45.2,
      "y": 281.75,
@@ -3203,7 +3203,7 @@
      "fit": false
     },
     {
-     "id": "ocibeve6iki",
+     "id": "a20abm24mvj",
      "type": "headline",
      "x": 56.7,
      "y": 275.4,
@@ -3222,7 +3222,7 @@
      "fit": false
     },
     {
-     "id": "05kaqe37iki",
+     "id": "2mold080mvj",
      "type": "headline",
      "x": 14.399999999999988,
      "y": 373.95,
@@ -3241,7 +3241,7 @@
      "fit": false
     },
     {
-     "id": "cnbjujujiki",
+     "id": "qjg2a8iymvj",
      "type": "headline",
      "x": 24.4,
      "y": 374.2,
@@ -3260,7 +3260,7 @@
      "fit": false
     },
     {
-     "id": "cfqi5lmuiki",
+     "id": "txrx8p9dmvj",
      "type": "body",
      "x": 13.6,
      "y": 385.6,
@@ -3283,7 +3283,7 @@
      "hyphens": true
     },
     {
-     "id": "iun4hanhiki",
+     "id": "ia31g45lmvj",
      "type": "body",
      "x": 13.6,
      "y": 410.2,
@@ -3307,7 +3307,7 @@
      "weight": 700
     },
     {
-     "id": "loothxpwiki",
+     "id": "k57av0pomvj",
      "type": "headline",
      "x": 73.39999999999999,
      "y": 373.95,
@@ -3326,7 +3326,7 @@
      "fit": false
     },
     {
-     "id": "ioq7pyckiki",
+     "id": "l2uidtw2mvj",
      "type": "headline",
      "x": 83.4,
      "y": 374.2,
@@ -3345,7 +3345,7 @@
      "fit": false
     },
     {
-     "id": "mjuews6miki",
+     "id": "38yggoh3mvj",
      "type": "body",
      "x": 72.6,
      "y": 385.6,
@@ -3368,7 +3368,7 @@
      "hyphens": true
     },
     {
-     "id": "qbb0j6f7iki",
+     "id": "anrb6ss7mvj",
      "type": "body",
      "x": 72.6,
      "y": 410.2,
@@ -3392,7 +3392,7 @@
      "weight": 700
     },
     {
-     "id": "17i63o6piki",
+     "id": "puyry2c3mvj",
      "type": "headline",
      "x": 14.399999999999988,
      "y": 420.95,
@@ -3411,7 +3411,7 @@
      "fit": false
     },
     {
-     "id": "5dk61wx0iki",
+     "id": "8d11m0bqmvj",
      "type": "headline",
      "x": 24.4,
      "y": 421.2,
@@ -3430,7 +3430,7 @@
      "fit": false
     },
     {
-     "id": "n44qlu5ciki",
+     "id": "sfzdzaznmvj",
      "type": "body",
      "x": 13.6,
      "y": 432.6,
@@ -3453,7 +3453,7 @@
      "hyphens": true
     },
     {
-     "id": "yeguwzsbiki",
+     "id": "jatlcbqrmvj",
      "type": "body",
      "x": 13.6,
      "y": 457.2,
@@ -3477,7 +3477,7 @@
      "weight": 700
     },
     {
-     "id": "2hbdwl5kiki",
+     "id": "rctxlequmvj",
      "type": "headline",
      "x": 73.39999999999999,
      "y": 420.95,
@@ -3496,7 +3496,7 @@
      "fit": false
     },
     {
-     "id": "69j8momliki",
+     "id": "qdcxbzmymvj",
      "type": "headline",
      "x": 83.4,
      "y": 421.2,
@@ -3515,7 +3515,7 @@
      "fit": false
     },
     {
-     "id": "tue2wozoiki",
+     "id": "nzrg67x5mvj",
      "type": "body",
      "x": 72.6,
      "y": 432.6,
@@ -3538,7 +3538,7 @@
      "hyphens": true
     },
     {
-     "id": "bl3rzqu9iki",
+     "id": "3s3u3lk2mvj",
      "type": "body",
      "x": 72.6,
      "y": 457.2,
@@ -3562,7 +3562,7 @@
      "weight": 700
     },
     {
-     "id": "plcwldt3iki",
+     "id": "vdkyz5cnmvj",
      "type": "headline",
      "x": 133.39999999999998,
      "y": 279.95,
@@ -3581,7 +3581,7 @@
      "fit": false
     },
     {
-     "id": "vns2o1zeiki",
+     "id": "iprtqzz0mvj",
      "type": "headline",
      "x": 143.4,
      "y": 280.8,
@@ -3600,7 +3600,7 @@
      "fit": false
     },
     {
-     "id": "2ibv9uhjiki",
+     "id": "crptfqromvj",
      "type": "body",
      "x": 132.6,
      "y": 291.6,
@@ -3623,7 +3623,7 @@
      "hyphens": true
     },
     {
-     "id": "8eraoyz9iki",
+     "id": "c9t239c7mvj",
      "type": "body",
      "x": 132.6,
      "y": 316.2,
@@ -3647,7 +3647,7 @@
      "weight": 700
     },
     {
-     "id": "2tmov54eiki",
+     "id": "dvjt9malmvj",
      "type": "headline",
      "x": 196.8,
      "y": 279.95,
@@ -3666,7 +3666,7 @@
      "fit": false
     },
     {
-     "id": "03nkpb92iki",
+     "id": "hlghwlftmvj",
      "type": "headline",
      "x": 206.79999999999998,
      "y": 280.2,
@@ -3685,7 +3685,7 @@
      "fit": false
     },
     {
-     "id": "djyfm1b0iki",
+     "id": "s2dg041pmvj",
      "type": "body",
      "x": 195.99999999999997,
      "y": 291.6,
@@ -3708,7 +3708,7 @@
      "hyphens": true
     },
     {
-     "id": "bivaq0kmiki",
+     "id": "z0ri4m96mvj",
      "type": "body",
      "x": 195.99999999999997,
      "y": 316.2,
@@ -3732,7 +3732,7 @@
      "weight": 700
     },
     {
-     "id": "nf32ummqiki",
+     "id": "rnovb4wcmvj",
      "type": "headline",
      "x": 260.2,
      "y": 279.95,
@@ -3751,7 +3751,7 @@
      "fit": false
     },
     {
-     "id": "u9lgjcq3iki",
+     "id": "3roarjkamvj",
      "type": "headline",
      "x": 270.19999999999993,
      "y": 280.2,
@@ -3770,7 +3770,7 @@
      "fit": false
     },
     {
-     "id": "qqm3ylefiki",
+     "id": "qgzg18hemvj",
      "type": "body",
      "x": 259.4,
      "y": 291.6,
@@ -3793,7 +3793,7 @@
      "hyphens": true
     },
     {
-     "id": "6nen4plniki",
+     "id": "xmepkdijmvj",
      "type": "body",
      "x": 259.4,
      "y": 316.2,
@@ -3817,7 +3817,7 @@
      "weight": 700
     },
     {
-     "id": "sfi26ic9iki",
+     "id": "1t3auwoamvj",
      "type": "headline",
      "x": 133.39999999999998,
      "y": 326.95,
@@ -3836,7 +3836,7 @@
      "fit": false
     },
     {
-     "id": "qhxjuk0giki",
+     "id": "i3vtzjkpmvj",
      "type": "headline",
      "x": 143.4,
      "y": 327.2,
@@ -3855,7 +3855,7 @@
      "fit": false
     },
     {
-     "id": "g8c9mlx7iki",
+     "id": "vyu35fkkmvj",
      "type": "body",
      "x": 132.6,
      "y": 338.6,
@@ -3878,7 +3878,7 @@
      "hyphens": true
     },
     {
-     "id": "iju1aqgqiki",
+     "id": "svksg9oomvj",
      "type": "body",
      "x": 132.6,
      "y": 363.2,
@@ -3902,7 +3902,7 @@
      "weight": 700
     },
     {
-     "id": "ptexi2igiki",
+     "id": "3c9ejra1mvj",
      "type": "headline",
      "x": 196.8,
      "y": 326.95,
@@ -3921,7 +3921,7 @@
      "fit": false
     },
     {
-     "id": "qbptk96riki",
+     "id": "hr67ar85mvj",
      "type": "headline",
      "x": 206.79999999999998,
      "y": 327.2,
@@ -3940,7 +3940,7 @@
      "fit": false
     },
     {
-     "id": "9kcryfj4iki",
+     "id": "mvyp17o4mvj",
      "type": "body",
      "x": 195.99999999999997,
      "y": 338.6,
@@ -3963,7 +3963,7 @@
      "hyphens": true
     },
     {
-     "id": "8wk8lxqkiki",
+     "id": "4ru36t17mvj",
      "type": "body",
      "x": 195.99999999999997,
      "y": 363.2,
@@ -3987,7 +3987,7 @@
      "weight": 700
     },
     {
-     "id": "gqaugxlhiki",
+     "id": "n1tvki5hmvj",
      "type": "headline",
      "x": 260.2,
      "y": 326.95,
@@ -4006,7 +4006,7 @@
      "fit": false
     },
     {
-     "id": "f5s7ix08ikj",
+     "id": "owiqi87xmvj",
      "type": "headline",
      "x": 270.19999999999993,
      "y": 327.2,
@@ -4025,7 +4025,7 @@
      "fit": false
     },
     {
-     "id": "f9hhxghyikj",
+     "id": "0lbkxcqlmvj",
      "type": "body",
      "x": 259.4,
      "y": 338.6,
@@ -4048,7 +4048,7 @@
      "hyphens": true
     },
     {
-     "id": "t3ymkrxeikj",
+     "id": "49x7b3qomvj",
      "type": "body",
      "x": 259.4,
      "y": 363.2,
@@ -4072,7 +4072,7 @@
      "weight": 700
     },
     {
-     "id": "47ymftpoikj",
+     "id": "214rtax2mvj",
      "type": "headline",
      "x": 133.39999999999998,
      "y": 373.95,
@@ -4091,7 +4091,7 @@
      "fit": false
     },
     {
-     "id": "3n4bx74jikj",
+     "id": "czl4sccbmvj",
      "type": "headline",
      "x": 143.4,
      "y": 374.2,
@@ -4110,7 +4110,7 @@
      "fit": false
     },
     {
-     "id": "jmoydlbcikj",
+     "id": "uxjryuymmvj",
      "type": "body",
      "x": 132.6,
      "y": 385.6,
@@ -4133,7 +4133,7 @@
      "hyphens": true
     },
     {
-     "id": "8ma01z33ikj",
+     "id": "zkw0abejmvj",
      "type": "body",
      "x": 132.6,
      "y": 410.2,
@@ -4157,7 +4157,7 @@
      "weight": 700
     },
     {
-     "id": "m1ogqeg6ikj",
+     "id": "ue9u37g2mvj",
      "type": "headline",
      "x": 196.8,
      "y": 373.95,
@@ -4176,7 +4176,7 @@
      "fit": false
     },
     {
-     "id": "xtp7d33wikj",
+     "id": "8dqn6q51mvj",
      "type": "headline",
      "x": 206.79999999999998,
      "y": 374.2,
@@ -4195,7 +4195,7 @@
      "fit": false
     },
     {
-     "id": "rg4f508vikj",
+     "id": "0yw3ocojmvj",
      "type": "body",
      "x": 195.99999999999997,
      "y": 385.6,
@@ -4218,7 +4218,7 @@
      "hyphens": true
     },
     {
-     "id": "wky3dqviikj",
+     "id": "x4ntlzcemvj",
      "type": "body",
      "x": 195.99999999999997,
      "y": 410.2,
@@ -4242,7 +4242,7 @@
      "weight": 700
     },
     {
-     "id": "ywvxvfe9ikj",
+     "id": "isvc8urtmvj",
      "type": "headline",
      "x": 260.2,
      "y": 373.95,
@@ -4261,7 +4261,7 @@
      "fit": false
     },
     {
-     "id": "sgr9ouzgikj",
+     "id": "aqn7avv9mvj",
      "type": "headline",
      "x": 270.19999999999993,
      "y": 374.2,
@@ -4280,7 +4280,7 @@
      "fit": false
     },
     {
-     "id": "zvuzukbyikj",
+     "id": "m0briog4mvj",
      "type": "body",
      "x": 259.4,
      "y": 385.6,
@@ -4303,7 +4303,7 @@
      "hyphens": true
     },
     {
-     "id": "c7231nu9ikj",
+     "id": "yp9r1ff6mvj",
      "type": "body",
      "x": 259.4,
      "y": 410.2,
@@ -4327,7 +4327,7 @@
      "weight": 700
     },
     {
-     "id": "u6qwsm56ikj",
+     "id": "m4gyqqa6mvj",
      "type": "headline",
      "x": 133.39999999999998,
      "y": 420.95,
@@ -4346,7 +4346,7 @@
      "fit": false
     },
     {
-     "id": "tki4lqkbikj",
+     "id": "xmmc9s5gmvj",
      "type": "headline",
      "x": 143.4,
      "y": 421.2,
@@ -4365,7 +4365,7 @@
      "fit": false
     },
     {
-     "id": "5nw22aboikj",
+     "id": "z1fp7tadmvj",
      "type": "body",
      "x": 132.6,
      "y": 432.6,
@@ -4387,7 +4387,7 @@
      "color": "ink"
     },
     {
-     "id": "bxnpiz8aikj",
+     "id": "f87qvjj3mvj",
      "type": "body",
      "x": 204,
      "y": 422.4,
@@ -4411,7 +4411,7 @@
      "weight": 700
     },
     {
-     "id": "w494a8mkikj",
+     "id": "a19xb114mvj",
      "type": "body",
      "x": 204,
      "y": 432.6,
@@ -4433,7 +4433,7 @@
      "color": "ink"
     },
     {
-     "id": "wban4da2ikj",
+     "id": "omzu2uptmvj",
      "type": "image",
      "x": 199,
      "y": 84,
@@ -4454,7 +4454,7 @@
      "naturalH": 3424
     },
     {
-     "id": "6249ymrjim8",
+     "id": "k2bnqg66mx3",
      "type": "body",
      "x": 134,
      "y": 222,
@@ -4478,10 +4478,10 @@
    ]
   },
   {
-   "id": "9bk7ik1mip6",
+   "id": "pdfeb9iemzz",
    "blocks": [
     {
-     "id": "8xrw8n98im8",
+     "id": "8lutkc16mx3",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -4497,7 +4497,7 @@
      "color": "ink"
     },
     {
-     "id": "5bolwt1sim8",
+     "id": "fwf7jqedmx3",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -4513,7 +4513,7 @@
      "frame": "none"
     },
     {
-     "id": "66e783vcim8",
+     "id": "0v8bmvy9mx3",
      "type": "image",
      "x": 104,
      "y": 100,
@@ -4534,7 +4534,7 @@
      "naturalH": 3770
     },
     {
-     "id": "mt1dcofgip6",
+     "id": "erdd5xjgmzy",
      "type": "headline",
      "x": 18,
      "y": 25,
@@ -4553,7 +4553,7 @@
      "fit": true
     },
     {
-     "id": "i5sjam31ip6",
+     "id": "9yrr1qx7mzy",
      "type": "body",
      "x": 18,
      "y": 104,
@@ -4575,7 +4575,7 @@
      "color": "#faf4e6"
     },
     {
-     "id": "s8uj4tucip6",
+     "id": "390d4yivmzy",
      "type": "headline",
      "x": 18,
      "y": 262,
@@ -4594,7 +4594,7 @@
      "fit": false
     },
     {
-     "id": "ehf88525ip6",
+     "id": "xk89im28mzy",
      "type": "body",
      "x": 18.6,
      "y": 289,
@@ -4617,7 +4617,7 @@
      "hyphens": false
     },
     {
-     "id": "q4j3ury8ip6",
+     "id": "cpzub7otmzy",
      "type": "headline",
      "x": 18,
      "y": 302,
@@ -4636,7 +4636,7 @@
      "fit": false
     },
     {
-     "id": "4egig8w3ip6",
+     "id": "hvxwrpo5mzy",
      "type": "body",
      "x": 18.6,
      "y": 329,
@@ -4659,7 +4659,7 @@
      "hyphens": false
     },
     {
-     "id": "mrjrozlcip6",
+     "id": "viftiwavmzy",
      "type": "body",
      "x": 18.6,
      "y": 346,
@@ -4682,7 +4682,7 @@
      "hyphens": false
     },
     {
-     "id": "ltx4q22vip6",
+     "id": "vcs9ry1nmzy",
      "type": "body",
      "x": 18.6,
      "y": 362,
@@ -4705,7 +4705,7 @@
      "hyphens": false
     },
     {
-     "id": "jlxuylcvip6",
+     "id": "bwft4lgtmzy",
      "type": "body",
      "x": 291,
      "y": 243,
@@ -4728,7 +4728,7 @@
      "hyphens": false
     },
     {
-     "id": "jp1rzb70ip6",
+     "id": "ge38kaiomzz",
      "type": "body",
      "x": 18,
      "y": 392,
@@ -4752,10 +4752,10 @@
    ]
   },
   {
-   "id": "24dyuj2jirb",
+   "id": "tihahm2in1s",
    "blocks": [
     {
-     "id": "xl6yfopbip6",
+     "id": "280zmbhzmzz",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -4771,14 +4771,14 @@
      "color": "ink"
     },
     {
-     "id": "h074qozqip6",
+     "id": "30bdn5eomzz",
      "type": "headline",
      "x": 10,
      "y": 283,
      "w": 312,
      "h": 90,
      "locked": false,
-     "text": "Hold your breath.\nHe is catching snow.",
+     "text": "The lord who hunted the rebel\nhad spent twenty winters catching snow.",
      "size": 40,
      "align": "left",
      "font": "headline",
@@ -4790,7 +4790,7 @@
      "fit": true
     },
     {
-     "id": "uwre2phhip6",
+     "id": "8qp117v7mzz",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -4811,16 +4811,16 @@
      "naturalH": 3610
     },
     {
-     "id": "9jec9ozxirb",
+     "id": "jkhaviapn1s",
      "type": "body",
      "x": 10,
-     "y": 376,
+     "y": 343,
      "w": 312,
-     "h": 82,
+     "h": 116,
      "locked": false,
      "text": "On 4 February 1832, the third day of the New Year, it is snowing, and Doi Toshitsura, lord of Koga, has put something black out in the cold. He leans over it with a lens. He does not breathe.\nThe instructions are in his book. “First lay a black satin out in the air and let it grow cold. As the flakes fall, catch them on it.” Then: “While you look, hold back your breath, keep off the warmth of your hand, and lift them with fine tweezers.”\nHe caught five kinds that day. Between his duties, whenever it snowed, he had been doing this for almost twenty years. Here is every crystal he drew for the book, all eighty-six, in his own order. The last thirty-one, after the note in red, all fell on one day. “The flowers were very clear,” it says.\nIn 1939 a scientist held twenty-two of the drawings against his own photographs of snow. Most were very true to life.\nThose cold years were also the years of the hunger on the page beside this one. By 1837 the lord of Koga was governor of Osaka castle. The maid had talked in a town that was his, and he sent eight of his men with an order: if at all possible, take him alive. They could not.\nThree years later he brought out ninety-seven more snowflakes.\nThe last page of this book has six frames. He filled three, and left three empty.",
-     "size": 14.2,
-     "leading": 1.34,
+     "size": 16.8,
+     "leading": 1.35,
      "columns": 4,
      "gutter": 7,
      "justify": false,
@@ -4833,7 +4833,7 @@
      "color": "ink"
     },
     {
-     "id": "rpju9w0jirb",
+     "id": "z3xaf8isn1s",
      "type": "body",
      "x": 10,
      "y": 460,
@@ -4858,10 +4858,10 @@
    ]
   },
   {
-   "id": "yw66oihsivk",
+   "id": "mcr5u66en66",
    "blocks": [
     {
-     "id": "o19sudy7irb",
+     "id": "i61m3wgrn1s",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -4877,7 +4877,7 @@
      "color": "ink"
     },
     {
-     "id": "jwap792firb",
+     "id": "c5e41iw7n1s",
      "type": "headline",
      "x": 10,
      "y": 18,
@@ -4896,7 +4896,7 @@
      "fit": true
     },
     {
-     "id": "qlsfmfeairb",
+     "id": "neliskimn1s",
      "type": "image",
      "x": 10,
      "y": 82,
@@ -4917,7 +4917,7 @@
      "naturalH": 18393
     },
     {
-     "id": "bkkqo6g5is1",
+     "id": "rn1dqm9wn2k",
      "type": "body",
      "x": 37,
      "y": 90,
@@ -4939,7 +4939,7 @@
      "color": "ink"
     },
     {
-     "id": "jvy5gl2qis1",
+     "id": "u7wzspr3n2k",
      "type": "body",
      "x": 99,
      "y": 436,
@@ -4962,7 +4962,7 @@
      "hyphens": false
     },
     {
-     "id": "l0t5oxf6is1",
+     "id": "8uocjlhdn2k",
      "type": "body",
      "x": 182,
      "y": 426,
@@ -4985,7 +4985,7 @@
      "hyphens": false
     },
     {
-     "id": "9ft36ffjis1",
+     "id": "3oy0gmugn2k",
      "type": "body",
      "x": 285,
      "y": 270,
@@ -5008,7 +5008,7 @@
      "hyphens": false
     },
     {
-     "id": "y1c7p4fsis1",
+     "id": "i24482hvn2k",
      "type": "image",
      "x": 224,
      "y": 334,
@@ -5029,7 +5029,7 @@
      "naturalH": 4649
     },
     {
-     "id": "cuzdych6ivk",
+     "id": "pww977gqn66",
      "type": "body",
      "x": 224,
      "y": 437,
@@ -5052,7 +5052,7 @@
      "hyphens": false
     },
     {
-     "id": "c3fhx0mvivk",
+     "id": "jr0zz6mrn66",
      "type": "body",
      "x": 224,
      "y": 453,
@@ -5077,10 +5077,10 @@
    ]
   },
   {
-   "id": "xb7pvr5aivz",
+   "id": "ky9ej97jn6i",
    "blocks": [
     {
-     "id": "gclx6aeyivk",
+     "id": "bztfxezyn66",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -5096,7 +5096,7 @@
      "color": "ink"
     },
     {
-     "id": "znar31wfivk",
+     "id": "zlpd7byrn66",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -5117,7 +5117,7 @@
      "naturalH": 5280
     },
     {
-     "id": "locl46mnivs",
+     "id": "0cnud5vln6d",
      "type": "image",
      "x": 15,
      "y": 25,
@@ -5138,7 +5138,7 @@
      "naturalH": 2880
     },
     {
-     "id": "d5i06594ivw",
+     "id": "io6s648fn6g",
      "type": "body",
      "x": 16,
      "y": 88,
@@ -5161,7 +5161,7 @@
      "hyphens": false
     },
     {
-     "id": "1m3yj17rivw",
+     "id": "sf5pojlkn6g",
      "type": "image",
      "x": 257,
      "y": 25,
@@ -5182,7 +5182,7 @@
      "naturalH": 2880
     },
     {
-     "id": "ifu40eduivz",
+     "id": "tvzuf152n6i",
      "type": "body",
      "x": 266,
      "y": 88,
@@ -5205,14 +5205,14 @@
      "hyphens": false
     },
     {
-     "id": "j3tzstkrivz",
+     "id": "i1ld7sr5n6i",
      "type": "headline",
      "x": 18,
      "y": 296,
      "w": 296,
      "h": 66,
      "locked": false,
-     "text": "He ran at the Emperor’s carriage to die.\nThey sent him home.",
+     "text": "He ran at the Emperor’s carriage, ready to die.\nThey sent him home.",
      "size": 40,
      "align": "left",
      "font": "headline",
@@ -5224,7 +5224,7 @@
      "fit": true
     },
     {
-     "id": "kwmz5fe1ivz",
+     "id": "na1usd9zn6i",
      "type": "body",
      "x": 18,
      "y": 366,
@@ -5248,10 +5248,10 @@
    ]
   },
   {
-   "id": "2h169x49ix0",
+   "id": "lnysyxtxn7m",
    "blocks": [
     {
-     "id": "bvtcrymvivz",
+     "id": "zdesubz3n6i",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -5267,7 +5267,7 @@
      "color": "ink"
     },
     {
-     "id": "opct7oehivz",
+     "id": "c7ntihrgn6i",
      "type": "image",
      "x": 178,
      "y": 18,
@@ -5288,33 +5288,33 @@
      "naturalH": 1819
     },
     {
-     "id": "7xh0nc2aiwd",
+     "id": "x0lmonyjn6z",
      "type": "headline",
      "x": 10,
-     "y": 17,
+     "y": 34,
      "w": 176,
-     "h": 148,
+     "h": 110,
      "locked": false,
-     "text": "He gave\nhis illness\nnotice.\nThen he\nwoke up.",
-     "size": 81,
+     "text": "The dying\npoet sacked\nhis illness.",
+     "size": 96,
      "align": "left",
      "font": "headline",
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 1.03,
+     "leading": 1.04,
      "color": "ink",
      "fit": false
     },
     {
-     "id": "i92zvgvriwd",
+     "id": "t1nnf3icn70",
      "type": "body",
      "x": 10,
      "y": 170,
      "w": 312,
      "h": 72,
      "locked": false,
-     "text": "Masaoka Shiki was a poet. He was 33, and he had tuberculosis of the spine. He could no longer stand. When his mother wanted to clean the room he had to crawl to the other bed, less than two metres away, “a tenth of an inch at a time”. It felt, he said, like a journey of a thousand leagues.\nSo he wrote about lunch. In October 1900 he had asked the readers of his magazine to describe one ordinary day, and he described his own. The best thing in it came in on a tray.\nFor the New Year he printed a dream. It is the first of January. He sits before the New Year soup in his best clothes and has a second bowl. “Hey, bring me my stick.” Which stick? “You don’t suppose I still use the crutches! Any walking stick will do.” He goes out to call on his friends. What he notices is the cold under his feet.\n“The illness? I was sick and tired of it, so at the end of last year I gave it notice.” Since when can he stand? “Since this morning.”\nHe climbs a hill that turns into Mount Fuji. He sees the sun rise, runs down through the sand, falls, and wakes. His hips hurt, his back hurts, his legs hurt. He cannot move at all. “Ah,” he writes, “another fine day.”",
+     "text": "Masaoka Shiki was a poet. He was 33, and he had tuberculosis of the spine. He could no longer stand. When his mother wanted to clean the room he had to crawl to the other bed, less than two metres away, “a tenth of an inch at a time”. It felt, he said, like a journey of a thousand leagues.\nSo he wrote about lunch. In October 1900 he had asked the readers of his magazine to describe one ordinary day, and he described his own. The best thing in it came in on a tray.\nFor the New Year he printed a dream. It is the first of January. He sits before the New Year soup in his best clothes and has a second bowl. “Hey, bring me my stick.” Which stick? “You don’t suppose I still use the crutches! Any walking stick will do.” He goes out to call on his friends. What he notices is the cold under his feet.\n“The illness? I was sick and tired of it, so at the end of last year I gave it the sack.” Since when can he stand? “Since this morning.”\nHe climbs a hill that turns into Mount Fuji. He sees the sun rise, runs down through the sand, falls, and wakes. His hips hurt, his back hurts, his legs hurt. He cannot move at all. “Ah,” he writes, “another fine day.”",
      "size": 14,
      "leading": 1.33,
      "columns": 4,
@@ -5329,7 +5329,7 @@
      "color": "ink"
     },
     {
-     "id": "glxdoaagiwd",
+     "id": "a3s5ex8kn70",
      "type": "image",
      "x": 10,
      "y": 243,
@@ -5350,7 +5350,7 @@
      "naturalH": 5664
     },
     {
-     "id": "xtg6jmbeix0",
+     "id": "9r1g7cmon7m",
      "type": "body",
      "x": 24,
      "y": 364,
@@ -5373,7 +5373,7 @@
      "hyphens": false
     },
     {
-     "id": "52coxhzaix0",
+     "id": "4f1ruv01n7m",
      "type": "body",
      "x": 124,
      "y": 364,
@@ -5396,7 +5396,7 @@
      "hyphens": false
     },
     {
-     "id": "eqsp4ybsix0",
+     "id": "7dkdj3ksn7m",
      "type": "body",
      "x": 218,
      "y": 364,
@@ -5419,7 +5419,7 @@
      "hyphens": false
     },
     {
-     "id": "64us07orix0",
+     "id": "t3mrfotwn7m",
      "type": "body",
      "x": 10,
      "y": 371,
@@ -5442,7 +5442,7 @@
      "hyphens": false
     },
     {
-     "id": "jjhqg0y9ix0",
+     "id": "8tui411mn7m",
      "type": "rule",
      "x": 10,
      "y": 380,
@@ -5455,7 +5455,7 @@
      "color": "#141211"
     },
     {
-     "id": "i0afg68lix0",
+     "id": "0om5fjcjn7m",
      "type": "headline",
      "x": 10,
      "y": 382,
@@ -5474,7 +5474,7 @@
      "fit": false
     },
     {
-     "id": "b2u6xlkaix0",
+     "id": "aua1vdzbn7m",
      "type": "body",
      "x": 10,
      "y": 394,
@@ -5497,7 +5497,7 @@
      "weight": 600
     },
     {
-     "id": "opsnz6bcix0",
+     "id": "j2nqxnx2n7m",
      "type": "body",
      "x": 10,
      "y": 414,
@@ -5519,7 +5519,7 @@
      "color": "ink"
     },
     {
-     "id": "1w2vukpoix0",
+     "id": "a8degxsqn7m",
      "type": "headline",
      "x": 116,
      "y": 382,
@@ -5538,7 +5538,7 @@
      "fit": false
     },
     {
-     "id": "sitbefaqix0",
+     "id": "4p2l2d62n7m",
      "type": "headline",
      "x": 116,
      "y": 390.5,
@@ -5557,7 +5557,7 @@
      "fit": false
     },
     {
-     "id": "5srn1qgpix0",
+     "id": "jwo9q4evn7m",
      "type": "headline",
      "x": 141,
      "y": 392,
@@ -5576,7 +5576,7 @@
      "fit": false
     },
     {
-     "id": "qzc9pc3tix0",
+     "id": "ta3qk7fcn7m",
      "type": "body",
      "x": 141,
      "y": 400.5,
@@ -5598,7 +5598,7 @@
      "color": "ink"
     },
     {
-     "id": "nszrb5rgix0",
+     "id": "6c642pvrn7m",
      "type": "headline",
      "x": 220,
      "y": 390.5,
@@ -5617,7 +5617,7 @@
      "fit": false
     },
     {
-     "id": "79szjuanix0",
+     "id": "ln7i1pimn7m",
      "type": "headline",
      "x": 245,
      "y": 392,
@@ -5636,7 +5636,7 @@
      "fit": false
     },
     {
-     "id": "vt9pn1snix0",
+     "id": "uh8pfzmvn7m",
      "type": "body",
      "x": 245,
      "y": 400.5,
@@ -5658,7 +5658,7 @@
      "color": "ink"
     },
     {
-     "id": "0b5jl4jbix0",
+     "id": "nhmbno7dn7m",
      "type": "headline",
      "x": 116,
      "y": 428.5,
@@ -5677,7 +5677,7 @@
      "fit": false
     },
     {
-     "id": "7oh51tw3ix0",
+     "id": "565bbk9en7m",
      "type": "headline",
      "x": 141,
      "y": 430,
@@ -5696,7 +5696,7 @@
      "fit": false
     },
     {
-     "id": "pmt28s7gix0",
+     "id": "xzx54wbbn7m",
      "type": "body",
      "x": 141,
      "y": 438.5,
@@ -5718,7 +5718,7 @@
      "color": "ink"
     },
     {
-     "id": "ug3cpjy8ix0",
+     "id": "xj8lgtoun7m",
      "type": "headline",
      "x": 220,
      "y": 428.5,
@@ -5737,7 +5737,7 @@
      "fit": false
     },
     {
-     "id": "dgfo9db6ix0",
+     "id": "gweu1fbcn7m",
      "type": "headline",
      "x": 245,
      "y": 430,
@@ -5756,7 +5756,7 @@
      "fit": false
     },
     {
-     "id": "og4fm4haix0",
+     "id": "llf3axsin7m",
      "type": "body",
      "x": 245,
      "y": 438.5,
@@ -5780,10 +5780,10 @@
    ]
   },
   {
-   "id": "qv3hw0j1iy1",
+   "id": "2wjgcv28n8h",
    "blocks": [
     {
-     "id": "y40t95b7ix0",
+     "id": "kvapoqpun7m",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -5799,7 +5799,7 @@
      "color": "ink"
     },
     {
-     "id": "hiwzki2zix0",
+     "id": "c6k1oearn7m",
      "type": "image",
      "x": 10,
      "y": 17,
@@ -5820,31 +5820,31 @@
      "naturalH": 14016
     },
     {
-     "id": "icbzap38ix9",
+     "id": "8ewo9da4n7s",
      "type": "headline",
-     "x": 66,
-     "y": 60,
-     "w": 200,
-     "h": 84,
+     "x": 71,
+     "y": 83,
+     "w": 190,
+     "h": 58,
      "locked": false,
-     "text": "Every tenth\nchild is out.",
-     "size": 102,
-     "align": "center",
+     "text": "Thirty children, one fortune.\nEvery tenth child is out.",
+     "size": 40,
+     "align": "left",
      "font": "headline",
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 1.12,
+     "leading": 1.02,
      "color": "ink",
-     "fit": false
+     "fit": true
     },
     {
-     "id": "bbcr7zloix9",
+     "id": "q7le5umln7s",
      "type": "body",
      "x": 64,
-     "y": 147,
+     "y": 143,
      "w": 204,
-     "h": 74,
+     "h": 78,
      "locked": false,
      "text": "A woman had thirty children to bring up. Fifteen were her own, in black. Fifteen were the children of her husband’s first wife, in red. Only one of the thirty could inherit.\nSo she stood them round the pond. “I shall count,” she said, “and every tenth child is out. The last one left gets everything.”\nCount for her. The child at the arrow is “one”. Go clockwise, cross out every tenth, and skip whoever is already out.\nFourteen are out, and look: every one is in red. Only one red child is left, with all fifteen of hers. That boy spoke up. “This is too one-sided. From now on, count from me.”\nShe could not refuse. Start again, with him as “one”. Who inherits?",
      "size": 14.6,
@@ -5861,7 +5861,7 @@
      "color": "ink"
     },
     {
-     "id": "y90ti1suix9",
+     "id": "0jawf5awn7s",
      "type": "body",
      "x": 146.6,
      "y": 47.8,
@@ -5885,7 +5885,7 @@
      "align": "center"
     },
     {
-     "id": "3yjf5g78ix9",
+     "id": "u2wsvnrgn7s",
      "type": "body",
      "x": 96,
      "y": 229,
@@ -5909,7 +5909,7 @@
      "align": "center"
     },
     {
-     "id": "feo33a0oix9",
+     "id": "uuh0mncbn7s",
      "type": "rule",
      "x": 10,
      "y": 314,
@@ -5922,7 +5922,7 @@
      "color": "#141211"
     },
     {
-     "id": "cbj211z8ix9",
+     "id": "t3qxqlsyn7s",
      "type": "image",
      "x": 10,
      "y": 318,
@@ -5943,7 +5943,7 @@
      "naturalH": 1608
     },
     {
-     "id": "ncvfx1xsixn",
+     "id": "xhz2qfmun85",
      "type": "image",
      "x": 117,
      "y": 318,
@@ -5964,7 +5964,7 @@
      "naturalH": 1144
     },
     {
-     "id": "z4kygf2gixw",
+     "id": "bprn8lb5n8e",
      "type": "image",
      "x": 224,
      "y": 318,
@@ -5985,14 +5985,14 @@
      "naturalH": 2550
     },
     {
-     "id": "9wn9a3ntiy1",
+     "id": "spr7he79n8h",
      "type": "headline",
      "x": 10,
      "y": 374,
      "w": 98,
      "h": 10,
      "locked": false,
-     "text": "The thieves under the bridge",
+     "text": "How many thieves are there?",
      "size": 21,
      "align": "left",
      "font": "headline",
@@ -6004,14 +6004,14 @@
      "fit": false
     },
     {
-     "id": "g1hl9cymiy1",
+     "id": "uzmnc6kan8h",
      "type": "headline",
      "x": 117,
      "y": 374,
      "w": 98,
      "h": 10,
      "locked": false,
-     "text": "Half the oil each",
+     "text": "Halve the oil with two jugs",
      "size": 21,
      "align": "left",
      "font": "headline",
@@ -6023,14 +6023,14 @@
      "fit": false
     },
     {
-     "id": "i864vlpeiy1",
+     "id": "8tr1p2hpn8h",
      "type": "headline",
      "x": 224,
      "y": 374,
      "w": 98,
      "h": 10,
      "locked": false,
-     "text": "Read a friend’s mind",
+     "text": "Count coins you cannot see",
      "size": 21,
      "align": "left",
      "font": "headline",
@@ -6042,7 +6042,7 @@
      "fit": false
     },
     {
-     "id": "f7d48t4oiy1",
+     "id": "fa95bflin8h",
      "type": "body",
      "x": 10,
      "y": 385,
@@ -6064,7 +6064,7 @@
      "color": "ink"
     },
     {
-     "id": "itlodtsjiy1",
+     "id": "9n3fhrwtn8h",
      "type": "body",
      "x": 117,
      "y": 385,
@@ -6086,7 +6086,7 @@
      "color": "ink"
     },
     {
-     "id": "jvxizrtaiy1",
+     "id": "2efhoc51n8h",
      "type": "body",
      "x": 224,
      "y": 385,
@@ -6108,7 +6108,7 @@
      "color": "ink"
     },
     {
-     "id": "kf37j51viy1",
+     "id": "4m6sy3o2n8h",
      "type": "rule",
      "x": 10,
      "y": 436,
@@ -6121,7 +6121,7 @@
      "color": "#141211"
     },
     {
-     "id": "hwsqda9niy1",
+     "id": "cz1rupspn8h",
      "type": "body",
      "x": 10,
      "y": 439,
@@ -6145,7 +6145,7 @@
      "rotate": 180
     },
     {
-     "id": "rt4461ytiy1",
+     "id": "cz36wkedn8h",
      "type": "body",
      "x": 117,
      "y": 439,
@@ -6169,7 +6169,7 @@
      "rotate": 180
     },
     {
-     "id": "iyab3y3hiy1",
+     "id": "p9o2p7v9n8h",
      "type": "body",
      "x": 224,
      "y": 439,
@@ -6195,10 +6195,10 @@
    ]
   },
   {
-   "id": "3lzq00oqiyh",
+   "id": "bwa5owfjn8u",
    "blocks": [
     {
-     "id": "azpf2vcmiy1",
+     "id": "blqaiiwzn8h",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -6214,14 +6214,14 @@
      "color": "ink"
     },
     {
-     "id": "lc82ut0oiy1",
+     "id": "hklipu0in8h",
      "type": "headline",
      "x": 10,
      "y": 17,
      "w": 312,
      "h": 26,
      "locked": false,
-     "text": "He said he would never write again. In a letter.",
+     "text": "He wrote to his father that he would never write again.",
      "size": 40,
      "align": "left",
      "font": "headline",
@@ -6233,7 +6233,7 @@
      "fit": true
     },
     {
-     "id": "now3kftviy1",
+     "id": "g3nn29tvn8h",
      "type": "image",
      "x": 10,
      "y": 45,
@@ -6254,7 +6254,7 @@
      "naturalH": 10848
     },
     {
-     "id": "gpd81amiiye",
+     "id": "oi6cgf3in8r",
      "type": "headline",
      "x": 22,
      "y": 54,
@@ -6273,7 +6273,7 @@
      "fit": false
     },
     {
-     "id": "extdlvpfiye",
+     "id": "ankjl9ein8r",
      "type": "image",
      "x": 222,
      "y": 62,
@@ -6294,7 +6294,7 @@
      "naturalH": 9120
     },
     {
-     "id": "y95403itiyh",
+     "id": "du7wly25n8u",
      "type": "body",
      "x": 10,
      "y": 274,
@@ -6317,7 +6317,7 @@
      "hyphens": false
     },
     {
-     "id": "w1jaaa2liyh",
+     "id": "i5rpx84rn8u",
      "type": "headline",
      "x": 10,
      "y": 284,
@@ -6336,7 +6336,7 @@
      "fit": true
     },
     {
-     "id": "hhno3dojiyh",
+     "id": "di39gvbkn8u",
      "type": "headline",
      "x": 10,
      "y": 350,
@@ -6355,7 +6355,7 @@
      "fit": false
     },
     {
-     "id": "wy9yxmtniyh",
+     "id": "fd4xke64n8u",
      "type": "body",
      "x": 10,
      "y": 364,
@@ -6377,7 +6377,7 @@
      "color": "ink"
     },
     {
-     "id": "0sz9nqk5iyh",
+     "id": "40b7d96yn8u",
      "type": "body",
      "x": 154,
      "y": 288,
@@ -6400,7 +6400,7 @@
      "hyphens": false
     },
     {
-     "id": "fibuza6ziyh",
+     "id": "uf6aht0cn8u",
      "type": "headline",
      "x": 154,
      "y": 295,
@@ -6419,7 +6419,7 @@
      "fit": false
     },
     {
-     "id": "wdfnrxowiyh",
+     "id": "d28o3gcan8u",
      "type": "headline",
      "x": 154,
      "y": 328,
@@ -6438,7 +6438,7 @@
      "fit": false
     },
     {
-     "id": "9gfnvvebiyh",
+     "id": "bdj67p0dn8u",
      "type": "headline",
      "x": 154,
      "y": 361,
@@ -6457,7 +6457,7 @@
      "fit": false
     },
     {
-     "id": "qaxzcuxbiyh",
+     "id": "oe2wt8x6n8u",
      "type": "rule",
      "x": 10,
      "y": 399,
@@ -6470,7 +6470,7 @@
      "color": "#141211"
     },
     {
-     "id": "rxyk6vbqiyh",
+     "id": "fdhuvywin8u",
      "type": "headline",
      "x": 10,
      "y": 401,
@@ -6489,7 +6489,7 @@
      "fit": false
     },
     {
-     "id": "4m1rxu00iyh",
+     "id": "cte83z1vn8u",
      "type": "body",
      "x": 10,
      "y": 412,
@@ -6515,6 +6515,6 @@
  ],
  "library": {
   "key": "001-japan",
-  "revision": "2026-12-30T21:47:32Z"
+  "revision": "2026-12-30T21:53:04Z"
  }
 }

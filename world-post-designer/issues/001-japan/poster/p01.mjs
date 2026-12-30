@@ -9,7 +9,7 @@ export default [
   head(['So he drank it.'], 82, 384, 176, 46, { color: CREAM }),
   deck('Japan, 1923. A crowd marched four men to the police. Here, they said, are the people who poisoned our wells.', 212, 66, 102, 90, 25, { leading: 1.16 }),
   deck('The story is on page 2.', 212, 158, 102, 12, 19),
-  set('He let the prisoners run, if they would come back. [red]4[/]', 10, 443, 100, 22, 19.5, { leading: 1.07 }),
-  set('He ran at the Emperor’s carriage to die. They sent him home. [red]13[/]', 118, 443, 104, 22, 19.5, { leading: 1.07 }),
+  set('The gaoler let his prisoners run, if they would come back. [red]4[/]', 10, 443, 100, 22, 19.5, { leading: 1.07 }),
+  set('He ran at the Emperor’s carriage, ready to die. They sent him home. [red]13[/]', 118, 443, 104, 22, 19.5, { leading: 1.07 }),
   set('The band’s first drum was made of a sugar sack and pork fat. [red]7[/]', 230, 443, 92, 22, 19.5, { leading: 1.07 }),
 ];

@@ -5,7 +5,7 @@ const L = { font: 'label', size: 10.5, leading: 1.28 };
 export default [
   fol('Three minutes. Then find something to drum on.'),
   flood(10, 18, 312, 214, RED),
-  head(['He read with his tongue', 'until the page was red.'], 18, 24, 296, 84, { color: CREAM, leading: .98 }),
+  head(['A blind man read with his tongue', 'until the page was red.'], 18, 24, 296, 84, { color: CREAM, leading: .98 }),
   pic('n07-braille', 18, 119, 296, 92.2),
   note('“The Takasebune is a small boat that goes up and down the Takase River in Kyoto.” It is the first line of a famous story about a man who is sent away to an island. Set by us in today’s Japanese Braille.', 18, 216.5, 296, 10, { ...L, color: CREAM }),
   text(['Kondō Kōichi was twelve when he was taken to the island. He had leprosy, now called Hansen’s disease, and the law shut people like him away. That was in 1938. In a corner of his trunk his father had hidden a harmonica.',

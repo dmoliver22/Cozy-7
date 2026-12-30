@@ -3,7 +3,7 @@ import { fol, head, set, text, note, pic, rule } from '../../../scripts/poster-k
 // Never print his charge without her denial, nor her charge as proven. His "fourth month" has no year. Hozumi's own prose: paraphrase only. The temple's words and the letter of about 1805 are free.
 export default [
   fol('Three minutes. Make up your own mind.'),
-  head(['She cut off her hair and sent it to him.', 'He went to court to get her back.'], 10, 18, 312, 72, { leading: .98 }),
+  head(['She cut off her hair and sent it to him.', 'He went to court to make her come home.'], 10, 18, 312, 72, { leading: .98 }),
   pic('n06-hair', 118, 90, 100, 374),
   set('She says', 10, 96, 110, 18, 46, {}),
   note('Kane, about 21, to the temple at Kamakura that could end a marriage. 24 November 1850.', 10, 114.5, 106, 11, { size: 11.4 }),

@@ -6,11 +6,11 @@ const S = { size: 13.4, leading: 1.3 }, F = (x, y, d, t, b) => [set(d, x, y - 1.
 export default [
   fol('Three minutes. Then put the pan on.'),
   pic('n14-shiki', 178, 18, 144, 147.8),
-  set(['He gave', 'his illness', 'notice.', 'Then he', 'woke up.'], 10, 17, 176, 148, 81, { leading: 1.03 }),
+  set(['The dying', 'poet sacked', 'his illness.'], 10, 34, 176, 110, 96, { leading: 1.04 }),
   text(['Masaoka Shiki was a poet. He was 33, and he had tuberculosis of the spine. He could no longer stand. When his mother wanted to clean the room he had to crawl to the other bed, less than two metres away, “a tenth of an inch at a time”. It felt, he said, like a journey of a thousand leagues.',
     'So he wrote about lunch. In October 1900 he had asked the readers of his magazine to describe one ordinary day, and he described his own. The best thing in it came in on a tray.',
     'For the New Year he printed a dream. It is the first of January. He sits before the New Year soup in his best clothes and has a second bowl. “Hey, bring me my stick.” Which stick? “You don’t suppose I still use the crutches! Any walking stick will do.” He goes out to call on his friends. What he notices is the cold under his feet.',
-    '“The illness? I was sick and tired of it, so at the end of last year I gave it notice.” Since when can he stand? “Since this morning.”',
+    '“The illness? I was sick and tired of it, so at the end of last year I gave it the sack.” Since when can he stand? “Since this morning.”',
     'He climbs a hill that turns into Mount Fuji. He sees the sun rise, runs down through the sand, falls, and wakes. His hips hurt, his back hurts, his legs hurt. He cannot move at all. “Ah,” he writes, “another fine day.”'], 10, 170, 312, 72, 4, { size: 14, leading: 1.33, gap: 7 }),
   pic('n14-tray', 10, 243, 312, 118),
   note('“Warm soft rice.” Two and a half bowls.', 24, 364, 84, 6, { size: 10.8 }),
