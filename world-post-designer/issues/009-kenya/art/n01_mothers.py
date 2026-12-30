@@ -23,25 +23,26 @@ def police(x, y, s, pose, f=1):
     # the head and the helmet
     shape('M-8,-22 V-9 C-8,-2 -4,1 0,1 C4,1 8,-2 8,-9 V-22 Z', INK, CREAM, .8)
     helmet = 'M-12.4,-17.5 C-13.6,-38 -6,-42.5 0,-42.5 C6,-42.5 13.6,-38 12.4,-17.5 C6,-20.5 -6,-20.5 -12.4,-17.5 Z'
-    if pose != 'turn': shape(helmet, INK, CREAM, 1.1); stroke('M-12.6,-22.5C-6,-25.4 6,-25.4 12.6,-22.5', .8, CREAM); stroke('M-7,-36C-5,-38.6 -2.4,-39.6 .4,-39.6', 1.2, CREAM); stroke('M-11.4,-17C-10,-6 -5,.6 0,.8M11.4,-17C10,-6 5,.6 0,.8', .7, CREAM)
-    else: a('<g transform="rotate(16 0 -14)">'); shape(helmet, INK, CREAM, 1.1); stroke('M-12.6,-22.5C-6,-19.8 6,-19.8 12.6,-22.5', .8, CREAM); stroke('M-7,-36C-5,-38.6 -2.4,-39.6 .4,-39.6', 1.2, CREAM); a('</g>')
-    def arm(p, hand, w=9.6):                                    # a sleeve: its two edges begin at the edge of the coat, so that it grows out of the shoulder
-        B = bez(p); d = np.gradient(B, axis=0); d /= np.linalg.norm(d, axis=1)[:, None]; n = np.stack([-d[:, 1], d[:, 0]], 1) * w / 2; hx, hy, r = hand
-        L, R = B + n, B - n; line = lambda q: 'M' + 'L'.join(f'{u:.2f},{v:.2f}' for u, v in q); shape(line(np.vstack([L, R[::-1]])) + 'Z', INK)
-        for q in (L, R):
-            out = np.nonzero(~inside(q))[0]; k = max(out[0] - 1, 0) if len(out) and out[0] < len(q) * .5 else int(len(q) * .16); stroke(line(q[k:]), 1.1, CREAM)
-        a(f'<g transform="translate({hx} {hy}) rotate({r})">'); shape('M-4.6,-4.2 C-1,-5.6 6,-5 9.4,-3.6 C11,-3 11,-1.4 9.6,-1.2 L11,-.6 C12,.4 11.4,1.8 10,1.8 L10.4,2.4 C11,3.8 9.6,4.6 8.4,4.4 C4,5.4 -1,5.4 -4.6,4.2 Z', INK, CREAM, 1); stroke('M4.6,-1.4H9.6M4.6,1.6H10', .6, CREAM); a('</g>')
+    shape(helmet, INK, CREAM, 1.1); stroke('M-12.6,-22.5C-6,-25.4 6,-25.4 12.6,-22.5', .8, CREAM); stroke('M-7,-36C-5,-38.6 -2.4,-39.6 .4,-39.6', 1.2, CREAM); stroke('M-11.4,-17C-10,-6 -5,.6 0,.8M11.4,-17C10,-6 5,.6 0,.8', .7, CREAM)
+    def arm(p, up, w=9.6):                                      # a sleeve that grows out of the coat: its top edge from the shoulder line, its lower edge from the side of the coat; the hand comes out of the cuff
+        B = bez(p); d = np.gradient(B, axis=0); d /= np.linalg.norm(d, axis=1)[:, None]; n = np.stack([-d[:, 1], d[:, 0]], 1) * w / 2; g = np.sign(B[0][0])
+        line = lambda q: 'M' + 'L'.join(f'{u:.2f},{v:.2f}' for u, v in q); SP, ST = np.array([g * 14.6, 2.55]), np.array([g * .90, .43]); LP, LT = np.array([g * 21.7, 27.]), np.array([g * -.06, -1.]); E = []
+        edges = sorted((B + n, B - n), key=lambda q: np.hypot(*(q[8] - SP)))
+        for q, P0, T0, on in ((edges[0], SP, ST, True), (edges[1], LP, LT, up)):
+            if not on: E.append(q[int(len(q) * .20):]); continue
+            m = int(np.argmax(np.hypot(*(q - P0).T) > (12 if up else 9))); T1 = q[m + 1] - q[m]; T1 = T1 / np.hypot(*T1); c = np.hypot(*(q[m] - P0)) * .42; E.append(np.vstack([bez(' '.join(f'{v:.3f}' for v in np.r_[P0, P0 + T0 * c, q[m] - T1 * c, q[m]])), q[m + 1:]]))
+        hx, hy = B[-1] + d[-1] * 3.7; a(f'<g transform="translate({hx:.2f} {hy:.2f}) rotate({np.degrees(np.arctan2(d[-1][1], d[-1][0])):.1f})">'); shape('M-4.6,-4.2 C-1,-5.6 6,-5 9.4,-3.6 C11,-3 11,-1.4 9.6,-1.2 L11,-.6 C12,.4 11.4,1.8 10,1.8 L10.4,2.4 C11,3.8 9.6,4.6 8.4,4.4 C4,5.4 -1,5.4 -4.6,4.2 Z', INK, CREAM, 1); stroke('M4.6,-1.4H9.6M4.6,1.6H10', .6, CREAM); a('</g>')
+        body = line(np.vstack([E[0], E[1][::-1]])) + 'Z'; shape(body, INK, INK, 1.3 if up else .2)
+        stroke(line(E[0]) + 'L' + f'{E[1][-1][0]:.2f},{E[1][-1][1]:.2f}', 1.1, CREAM); stroke(line(E[1]), 1.1, CREAM)
     baton = lambda x0, y0, x1, y1: (stroke(f'M{x0},{y0}L{x1},{y1}', 5.2, CREAM), stroke(f'M{x0},{y0}L{x1},{y1}', 3.4, INK))
     if pose == 'one':                                          # one arm across the eyes, the club hanging
-        baton(-25, 52, -31, 92); arm('M-17,11C-23,22 -26,34 -25,48', (-25, 50, 96)); arm('M17,11C27,4 31,-8 25,-14C20,-18 8,-17 2,-16', (-2, -16, 184))
+        baton(-25, 50, -29, 96); arm('M-17,11C-23,22 -26,34 -25,48', False); arm('M17,11C27,4 31,-8 25,-14C20,-18 8,-17 2,-16', True)
     elif pose == 'both':                                       # both arms over the face
-        arm('M-17,11C-28,4 -31,-10 -24,-15C-18,-19 -8,-20 -3,-21', (1, -21, 0)); arm('M17,11C28,6 31,-4 25,-9C20,-13 9,-12 3,-11', (-1, -11, 180))
-    elif pose == 'turn':                                       # turned aside, a hand up against the sight
-        baton(-24, 52, -20, 94); arm('M-17,11C-23,22 -25,34 -24,48', (-24, 50, 88)); arm('M17,11C26,14 34,6 33,-4C32,-12 26,-20 20,-25', (18, -28, 236))
+        shape('M-15,3C-26,0 -27,-9 -20,-13L-6,-14L-2,0Z', INK); shape('M-6,-2C-9,-.8 -12,1 -14.6,2.55', 'none', CREAM, 1.1); stroke('M-11.4,-17C-10,-6 -5,.6 0,.8', .7, CREAM); arm('M-17,11C-28,4 -31,-10 -24,-15C-18,-19 -8,-20 -3,-21', True); arm('M17,11C28,6 31,-4 25,-9C20,-13 9,-12 3,-11', True)
     elif pose == 'shield':                                     # the shield lifted before the face
-        arm('M-17,11C-24,14 -28,6 -24,0', (-22, -2, -60)); shape('M-19,-33 C-8,-37 14,-37 25,-33 V12 C14,16 -8,16 -19,12 Z', INK, CREAM, 1.2); stroke('M-15.6,-29.6C-6,-33 12,-33 21.6,-29.6V9C12,12.4 -6,12.4 -15.6,9Z', .7, CREAM); stroke('M-9,-24L-9,-6M-4,-26L-4,-14', 1.1, CREAM)
+        arm('M-17,11C-24,14 -28,6 -24,0', True); shape('M-19,-33 C-8,-37 14,-37 25,-33 V12 C14,16 -8,16 -19,12 Z', INK, CREAM, 1.2); stroke('M-15.6,-29.6C-6,-33 12,-33 21.6,-29.6V9C12,12.4 -6,12.4 -15.6,9Z', .7, CREAM); stroke('M-9,-24L-9,-6M-4,-26L-4,-14', 1.1, CREAM)
     a('</g>')
-for x, y, s, p, f in ((24, 78, 1.02, 'one', 1), (251, 70, 1.0, 'one', -1), (66, 66, .98, 'both', 1), (293, 80, 1.04, 'one', 1), (104, 82, 1.06, 'shield', 1), (210, 82, 1.06, 'both', 1)): police(x, y, s, p, f)
+for x, y, s, p, f in ((32, 78, 1.02, 'one', 1), (251, 70, 1.0, 'one', -1), (66, 66, .98, 'both', 1), (293, 80, 1.04, 'one', 1), (104, 82, 1.06, 'shield', 1), (210, 82, 1.06, 'both', 1)): police(x, y, s, p, f)
 # the mother: skin black, cloth red, a cream line cut round her
 def tube(p, ws):                                                  # a limb whose width follows ws along it
     B = bez(p); d = np.gradient(B, axis=0); d /= np.linalg.norm(d, axis=1)[:, None]; w = np.interp(np.linspace(0, 1, len(B)), np.linspace(0, 1, len(ws)), ws)[:, None] / 2; m = np.stack([-d[:, 1], d[:, 0]], 1) * w; q = np.vstack([B + m, (B - m)[::-1]]); return 'M' + 'L'.join(f'{u:.2f},{v:.2f}' for u, v in q) + 'Z'

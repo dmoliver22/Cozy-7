@@ -8,7 +8,7 @@ export default [
   flood(10, 100, 230, 246),
   pic('n12-rice', 10, 100, 230, 246),
   set(['The rice', 'did not', 'come', 'back.'], 76, 146, 92, 112, 74, { color: CREAM, leading: 1.0 }),
-  note('Rice at actual size, laid out on the plan of the fort by The World Post', 14, 339, 150, 5, { color: CREAM }),
+  set(['This is the plan of the fort', 'at Mombasa, in rice. Every grain', 'is actual size. How many? Page 15.'], 15, 318, 92, 26, 19.5, { color: CREAM, weight: 400, leading: 1.1 }),
   text([
     'Some people of Mombasa went up to the fort with a friendly warning. An army was coming from Oman, in Arabia, they said. Would it not be wise to have all the rice ready? The garrison’s store was still in the husk. Share it out among us, they said, and we will pound it for you.',
     'The Portuguese shared it out.',
@@ -22,9 +22,9 @@ export default [
   pic('n12-map', 10, 354.6, 168, 110.2),
   set(['He tried to give', 'back the keys. They', 'would not take them.'], 186, 353, 136, 38, 33, { leading: 1.04 }),
   text([
-    'The Portuguese had lost the fort once before. In 1696 an army from Oman sat down outside the walls. At one time no Portuguese was left inside to command. A Swahili prince, Dau of Faza, held the place with seventeen Swahili, four other Africans, a few women and a Portuguese boy of eleven.',
+    'The Portuguese had lost the fort before. In 1696 an army from Oman sat down outside the walls. At one time no Portuguese was left inside to command. A Swahili prince, Dau of Faza, held the place with seventeen Swahili, four other Africans, a few women and a Portuguese boy of eleven.',
     'When help came, he held out the keys. The new commander would not take them. The prince had saved the fort, he said, and must keep it.',
     'It held for thirty-three months in all. In December 1698 it fell. By then there were fifteen people inside.',
   ], 186, 392, 136, 63, 2, { size: 12.6, leading: 1.3, gutter: 6 }),
-  note('Mombasa in the 1630s, with the fort and its four corners. Drawn for the King of Portugal by Pedro Barreto de Resende. Public Library of Évora.', 186, 456, 136, 9),
+  note('Mombasa in the 1630s, with the fort and its four corners. Drawn for the King of Portugal by Pedro Barreto de Resende. Public Library of Évora. Rice laid out by The World Post.', 186, 456, 136, 9),
 ];

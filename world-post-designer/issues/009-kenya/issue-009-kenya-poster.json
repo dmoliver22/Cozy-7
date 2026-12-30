@@ -14,10 +14,10 @@
  "accent": "#B5121B",
  "pages": [
   {
-   "id": "yvywg0gt1d0",
+   "id": "q0jk4sul1in",
    "blocks": [
     {
-     "id": "uycnprhu1d0",
+     "id": "b77syck71if",
      "type": "masthead",
      "x": 10,
      "y": 10,
@@ -35,7 +35,7 @@
      "color": "ink"
     },
     {
-     "id": "k2owlxfc1d0",
+     "id": "8higpauf1if",
      "type": "box",
      "x": 10,
      "y": 55.5,
@@ -51,7 +51,7 @@
      "frame": "none"
     },
     {
-     "id": "e100i2ux1d0",
+     "id": "laj00z221if",
      "type": "image",
      "x": 10,
      "y": 158,
@@ -72,12 +72,12 @@
      "naturalH": 13541
     },
     {
-     "id": "wd68dcwz1d0",
+     "id": "zhr9wftg1in",
      "type": "headline",
      "x": 18,
-     "y": 59,
+     "y": 62,
      "w": 296,
-     "h": 76,
+     "h": 72,
      "locked": false,
      "text": "The police had clubs.\nThe mothers had a curse.",
      "size": 40,
@@ -86,12 +86,13 @@
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 0.92,
+     "leading": 1.04,
      "color": "#faf4e6",
-     "fit": true
+     "fit": true,
+     "maxSize": 86
     },
     {
-     "id": "xn4q34xw1d0",
+     "id": "kh8itvmj1in",
      "type": "deck",
      "x": 19,
      "y": 137,
@@ -107,7 +108,7 @@
      "color": "#faf4e6"
     },
     {
-     "id": "0ew1bhoa1d0",
+     "id": "v8tlq5771in",
      "type": "body",
      "x": 262,
      "y": 139.5,
@@ -131,7 +132,7 @@
      "align": "left"
     },
     {
-     "id": "bx9gy21p1d0",
+     "id": "3n4kcytk1in",
      "type": "headline",
      "x": 10,
      "y": 443,
@@ -150,7 +151,7 @@
      "fit": false
     },
     {
-     "id": "4a90djfl1d0",
+     "id": "re3lxale1in",
      "type": "headline",
      "x": 127,
      "y": 443,
@@ -169,14 +170,14 @@
      "fit": false
     },
     {
-     "id": "n3zgekrj1d0",
+     "id": "3lx6os4h1in",
      "type": "headline",
      "x": 226,
      "y": 443,
      "w": 96,
      "h": 22,
      "locked": false,
-     "text": "Two men set out for an island. A hat came back. [red]6[/]",
+     "text": "Two men set out for an island. A hat came back. [red]6[/]",
      "size": 19.5,
      "align": "left",
      "font": "headline",
@@ -190,10 +191,10 @@
    ]
   },
   {
-   "id": "w9yxh6j31d0",
+   "id": "giylcf9q1in",
    "blocks": [
     {
-     "id": "1mkkv9pp1d0",
+     "id": "p939nh731in",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -209,12 +210,12 @@
      "color": "ink"
     },
     {
-     "id": "bb4b1wpj1d0",
+     "id": "5r9v6ao01in",
      "type": "headline",
      "x": 10,
-     "y": 17,
+     "y": 19,
      "w": 312,
-     "h": 86,
+     "h": 80,
      "locked": false,
      "text": "When the police charged,\nmothers took off their clothes.",
      "size": 40,
@@ -223,12 +224,13 @@
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 1.08,
+     "leading": 1.1,
      "color": "ink",
-     "fit": true
+     "fit": true,
+     "maxSize": 73
     },
     {
-     "id": "i1u838wj1d0",
+     "id": "z0ulgkyd1in",
      "type": "headline",
      "x": 10,
      "y": 96,
@@ -247,7 +249,7 @@
      "fit": true
     },
     {
-     "id": "ewa0bgwu1d0",
+     "id": "rn5d55zi1in",
      "type": "image",
      "x": 10,
      "y": 134,
@@ -268,7 +270,7 @@
      "naturalH": 8930
     },
     {
-     "id": "x50tsd011d0",
+     "id": "zwwgu2991in",
      "type": "body",
      "x": 10,
      "y": 320.5,
@@ -291,7 +293,7 @@
      "hyphens": false
     },
     {
-     "id": "dlwjajcz1d0",
+     "id": "p6uxzre61in",
      "type": "body",
      "x": 10,
      "y": 329,
@@ -315,10 +317,10 @@
    ]
   },
   {
-   "id": "9ynkwzcs1d0",
+   "id": "bnvilnri1in",
    "blocks": [
     {
-     "id": "c97oyrrf1d0",
+     "id": "ovtrweed1in",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -334,66 +336,31 @@
      "color": "ink"
     },
     {
-     "id": "ccd2urev1d0",
-     "type": "rule",
+     "id": "ui1chctr1in",
+     "type": "headline",
      "x": 10,
      "y": 18,
      "w": 312,
-     "h": 1,
+     "h": 12,
      "locked": false,
-     "orientation": "h",
-     "thickness": 0.25,
-     "style": "solid",
-     "color": "#141211"
-    },
-    {
-     "id": "5pju4z8q1d0",
-     "type": "headline",
-     "x": 10,
-     "y": 19.5,
-     "w": 198,
-     "h": 76,
-     "locked": false,
-     "text": "A lion was tearing at the roof. The clerk below sent this.",
-     "size": 56,
+     "text": "A lion was tearing at the roof. The telegraph clerk underneath sent this:",
+     "size": 27,
      "align": "left",
      "font": "headline",
-     "weight": 700,
+     "weight": 400,
      "italic": false,
      "upper": false,
-     "leading": 1.06,
+     "leading": 0.92,
      "color": "ink",
      "fit": false
     },
     {
-     "id": "e8wyvahn1d0",
-     "type": "body",
-     "x": 214,
-     "y": 51,
-     "w": 108,
-     "h": 44,
-     "locked": false,
-     "text": "One night on the new railway, a lion that had taken to eating the staff climbed on to the roof of Kimaa station and tried to tear off the corrugated iron. The telegraph clerk was in the room underneath. He sat down at his instrument and sent those seven words to the Traffic Manager.\nThe lion cut its feet badly and gave up.",
-     "size": 12.4,
-     "leading": 1.31,
-     "columns": 1,
-     "gutter": 7,
-     "justify": false,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "body",
-     "indent": true,
-     "gap": 0.9,
-     "color": "ink"
-    },
-    {
-     "id": "l9jzhwjk1d0",
+     "id": "6pmmg1ao1in",
      "type": "box",
-     "x": 214,
-     "y": 21,
-     "w": 108,
-     "h": 26,
+     "x": 10,
+     "y": 31,
+     "w": 312,
+     "h": 59,
      "locked": false,
      "fill": "#B5121B",
      "fillAccent": false,
@@ -404,29 +371,52 @@
      "frame": "none"
     },
     {
-     "id": "tbxtqves1d0",
+     "id": "l9sw7gpk1in",
      "type": "headline",
-     "x": 218,
-     "y": 23,
-     "w": 100,
-     "h": 23,
+     "x": 14,
+     "y": 32,
+     "w": 304,
+     "h": 57,
      "locked": false,
-     "text": "Lion fighting with station. Send urgent succour.",
-     "size": 25,
+     "text": "Lion fighting with station.\nSend urgent succour.",
+     "size": 40,
      "align": "left",
      "font": "headline",
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 1.02,
-     "color": "#ffffff",
-     "fit": false
+     "leading": 1,
+     "color": "#faf4e6",
+     "fit": true,
+     "maxSize": 78
     },
     {
-     "id": "jdcd33rn1d0",
+     "id": "pv5wypr41in",
+     "type": "body",
+     "x": 10,
+     "y": 92.5,
+     "w": 312,
+     "h": 16,
+     "locked": false,
+     "text": "It happened one night on the new railway. A lion that had taken to eating the staff climbed on to the roof of Kimaa station and tried to tear off the corrugated iron. The clerk sat down at his instrument and sent those seven words to the Traffic Manager. The lion cut its feet badly and gave up.",
+     "size": 12.4,
+     "leading": 1.31,
+     "columns": 3,
+     "gutter": 6,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "ink"
+    },
+    {
+     "id": "xxpfprsd1in",
      "type": "rule",
      "x": 10,
-     "y": 97,
+     "y": 109,
      "w": 312,
      "h": 1,
      "locked": false,
@@ -436,12 +426,12 @@
      "color": "#141211"
     },
     {
-     "id": "fd3nr81e1d0",
+     "id": "zwb5p86x1in",
      "type": "headline",
      "x": 10,
-     "y": 98.5,
+     "y": 110.5,
      "w": 198,
-     "h": 60,
+     "h": 61,
      "locked": false,
      "text": "The race started without him. He won it anyway.",
      "size": 56,
@@ -455,14 +445,14 @@
      "fit": false
     },
     {
-     "id": "4ee74wn51d0",
+     "id": "hqtw0er21in",
      "type": "body",
      "x": 214,
-     "y": 100,
+     "y": 112,
      "w": 108,
-     "h": 58,
+     "h": 59,
      "locked": false,
-     "text": "Nyandika Maiyoro, a runner from Kisii, had an interpreter to tell him when his race was called. In Madagascar in 1953 the gun went while the interpreter was in the lavatory. He came back to find the 3,000 metres under way and Maiyoro still standing by the seats. Why aren’t you running? he shouted. This is your race!\nMaiyoro walked to the line. The others had run more than 100 metres. He caught them all. (Accounts differ on the year, the distance and the lavatory. They agree that he started late, and won.)",
+     "text": "Nyandika Maiyoro, a runner from Kisii, had an interpreter to tell him when his race was called. In Madagascar in 1953 the gun went while the interpreter was in the lavatory. He came back to find the 3,000 metres under way and Maiyoro still standing by the seats. Why aren’t you running? he shouted. This is your race!\nMaiyoro walked to the line. The others had run more than 100 metres. He caught them all. (Accounts differ on the year and the distance. They agree that he started late, and won.)",
      "size": 12.4,
      "leading": 1.31,
      "columns": 1,
@@ -477,10 +467,10 @@
      "color": "ink"
     },
     {
-     "id": "u0chym8o1d0",
+     "id": "z2sdc93b1in",
      "type": "rule",
      "x": 10,
-     "y": 162,
+     "y": 173,
      "w": 312,
      "h": 1,
      "locked": false,
@@ -490,10 +480,10 @@
      "color": "#141211"
     },
     {
-     "id": "qi2969781d0",
+     "id": "c3hwmm8t1in",
      "type": "image",
      "x": 10,
-     "y": 164,
+     "y": 175,
      "w": 108,
      "h": 91.87,
      "locked": false,
@@ -511,10 +501,10 @@
      "naturalH": 4409
     },
     {
-     "id": "yqxw5z4t1d0",
+     "id": "ohis3m3c1in",
      "type": "headline",
      "x": 124,
-     "y": 163,
+     "y": 174,
      "w": 198,
      "h": 44,
      "locked": false,
@@ -530,10 +520,10 @@
      "fit": false
     },
     {
-     "id": "6vnfyk9x1d0",
+     "id": "ljdtwhyc1in",
      "type": "body",
      "x": 124,
-     "y": 208.5,
+     "y": 219.5,
      "w": 198,
      "h": 47,
      "locked": false,
@@ -552,10 +542,10 @@
      "color": "ink"
     },
     {
-     "id": "fi8sup3e1d0",
+     "id": "pikqh1u41in",
      "type": "body",
      "x": 10,
-     "y": 256.6,
+     "y": 267.6,
      "w": 200,
      "h": 5,
      "locked": false,
@@ -575,10 +565,10 @@
      "hyphens": false
     },
     {
-     "id": "27z8zvg81d0",
+     "id": "loemf7zg1in",
      "type": "rule",
      "x": 10,
-     "y": 263,
+     "y": 274,
      "w": 312,
      "h": 1,
      "locked": false,
@@ -588,12 +578,12 @@
      "color": "#141211"
     },
     {
-     "id": "dlbqs7401d0",
+     "id": "3ic2i0xt1in",
      "type": "headline",
      "x": 10,
-     "y": 264.5,
+     "y": 275.5,
      "w": 198,
-     "h": 76,
+     "h": 65,
      "locked": false,
      "text": "Thousands died carrying Britain’s war. Britain kept their pay.",
      "size": 56,
@@ -607,12 +597,12 @@
      "fit": false
     },
     {
-     "id": "v9nqhfm61d0",
+     "id": "a07m9n1c1in",
      "type": "body",
      "x": 214,
-     "y": 266,
+     "y": 277,
      "w": 108,
-     "h": 74,
+     "h": 63,
      "locked": false,
      "text": "In the First World War Britain made East Africans carry its army’s loads. More than 400,000 were on the books. Many died under names that their families did not know, so nobody claimed their wages.\nIn 1933 a government commission found that the pay of thousands had been “retained by the British Government for its own use”. London then gave Kenya £50,000 for its land plans. Would the dead men’s families have any of it? a member of Parliament asked in 1935. “No, Sir,” said the minister.",
      "size": 12.4,
@@ -629,7 +619,7 @@
      "color": "ink"
     },
     {
-     "id": "mrfbnl0s1d0",
+     "id": "bs5u95id1in",
      "type": "rule",
      "x": 10,
      "y": 342,
@@ -642,7 +632,7 @@
      "color": "#141211"
     },
     {
-     "id": "35bnd2x91d0",
+     "id": "l9gg4k6r1in",
      "type": "headline",
      "x": 10,
      "y": 343.5,
@@ -661,14 +651,14 @@
      "fit": false
     },
     {
-     "id": "vpsk1rfr1d0",
+     "id": "zbs4w51e1in",
      "type": "body",
      "x": 214,
      "y": 345,
      "w": 108,
      "h": 54,
      "locked": false,
-     "text": "Dr Rosendo Ayres Ribeiro came from India in 1899 and began with a surgery in a tent. In 1907, says The Standard of Nairobi, he bought a tame zebra and rode it to see his patients. Later he sold it to a zoo in India, for 800 rupees.\nA young tame zebra will follow you into the house and jump on your bed, wrote Sir Charles Eliot, who ran the country, and make you “realise what horse-play means”.",
+     "text": "Dr Rosendo Ayres Ribeiro came from India in 1899 and began with a surgery in a tent. In 1907, says The Standard of Nairobi, he bought a tame zebra and rode it to see his patients. Later he sold it to a zoo in India, for 800 rupees.\nA young tame zebra will follow you into the house and jump on your bed, wrote Sir Charles Eliot, who had run the country, and make you “realise what horse-play means”.",
      "size": 12.4,
      "leading": 1.31,
      "columns": 1,
@@ -683,7 +673,7 @@
      "color": "ink"
     },
     {
-     "id": "yngt0z8v1d0",
+     "id": "6zar8qjk1in",
      "type": "rule",
      "x": 10,
      "y": 401,
@@ -696,7 +686,7 @@
      "color": "#141211"
     },
     {
-     "id": "djfguzdd1d0",
+     "id": "mimmu41j1in",
      "type": "headline",
      "x": 10,
      "y": 402.5,
@@ -715,7 +705,7 @@
      "fit": false
     },
     {
-     "id": "bdca40731d0",
+     "id": "4ctqbln71in",
      "type": "image",
      "x": 116,
      "y": 403,
@@ -736,7 +726,7 @@
      "naturalH": 2881
     },
     {
-     "id": "tr8leh1h1d0",
+     "id": "554z1r8v1in",
      "type": "body",
      "x": 214,
      "y": 404,
@@ -760,10 +750,10 @@
    ]
   },
   {
-   "id": "hiu2h1j61hd",
+   "id": "37up58e91pa",
    "blocks": [
     {
-     "id": "oe6dr2js1d0",
+     "id": "t6pvj4y71in",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -779,7 +769,7 @@
      "color": "ink"
     },
     {
-     "id": "gag205as1d0",
+     "id": "tm0ub5cx1in",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -800,7 +790,7 @@
      "naturalH": 5280
     },
     {
-     "id": "9m6f7ru11hd",
+     "id": "eklaowbx1pa",
      "type": "headline",
      "x": 18,
      "y": 19,
@@ -820,15 +810,15 @@
      "maxSize": 82
     },
     {
-     "id": "zan6hg7v1hd",
+     "id": "yta2dc2f1pa",
      "type": "deck",
      "x": 18,
-     "y": 82.5,
+     "y": 80,
      "w": 296,
      "h": 18,
      "locked": false,
      "text": "Jimmie Rodgers died in New York in 1933. In 1950 the girls of a village\nin the west of Kenya were still begging him to come and dance.",
-     "size": 20.5,
+     "size": 19.5,
      "align": "left",
      "font": "deck",
      "italic": true,
@@ -836,7 +826,7 @@
      "color": "#faf4e6"
     },
     {
-     "id": "pdcnr3l41hd",
+     "id": "yuuwvn771pa",
      "type": "headline",
      "x": 121,
      "y": 190,
@@ -855,7 +845,7 @@
      "fit": false
     },
     {
-     "id": "zckk2yyu1hd",
+     "id": "3rm4tu7f1pa",
      "type": "headline",
      "x": 121,
      "y": 204.5,
@@ -874,7 +864,7 @@
      "fit": false
     },
     {
-     "id": "xzdt4fx31hd",
+     "id": "7v918z0i1pa",
      "type": "headline",
      "x": 121,
      "y": 235,
@@ -893,14 +883,14 @@
      "fit": false
     },
     {
-     "id": "aspwbjix1hd",
+     "id": "2fdoey2g1pa",
      "type": "body",
      "x": 20,
      "y": 316,
      "w": 292,
      "h": 136,
      "locked": false,
-     "text": "The young men had finished their song for the man with the recording machine. Then they owned up. It was really their sisters’ song, but their sisters were too shy to sing it.\nIt was 15 September 1950, in a village of the Kipsigis people. Hugh Tracey, whose machine it was, did not pack up. “Eventually,” he noted, “the girls were persuaded to sing.”\nChemutoi Ketienya led them. The song was about a man called Chemirocha. That, Tracey was told, was how the district said Jimmie Rodgers, the American country singer, whose records had been the first ever heard there.\nThey knew the voice and had never seen the man, so the girls filled in the rest. By Tracey’s account they gave him the feet of an antelope. Then they begged him to dance, and to go on dancing until he would “jump clear out of his clothes”.\nHe never came. He had been dead for seventeen years.\nMore than sixty years later people from the archive, in South Africa, brought the song home. They gave a disc to Cheriyot Arap Kuri, who was 88. He turned it over in his hands and asked how you played it. Nobody there had a CD player. Could they not, the village asked, send the songs to people’s phones?\nElizabeth Betts had been a little girl on the day of the recording. She still knew every song by heart. She had wondered, she said, where they had gone.",
+     "text": "The young men had finished their song for the man with the recording machine. Then they owned up. It was really their sisters’ song, but their sisters were too shy to sing it.\nIt was in a village of the Kipsigis people. Hugh Tracey, whose machine it was, did not pack up. “Eventually,” he noted, “the girls were persuaded to sing.”\nChemutoi Ketienya led them. The song was about a man called Chemirocha. That, Tracey was told, was how the district said Jimmie Rodgers, the American country singer, whose records had been the first ever heard there.\nThey knew the voice and had never seen the man, so the girls filled in the rest. By Tracey’s account they gave him the feet of an antelope. Then they begged him to dance, and to go on dancing until he would “jump clear out of his clothes”.\nHe never came. He had been dead for seventeen years.\nMore than sixty years later people from the archive, in South Africa, brought the song home. They gave a disc to Cheriyot Arap Kuri, who was 88. He turned it over in his hands and asked how you played it. Nobody there had a CD player. Could they not, the village asked, send the songs to people’s phones?\nElizabeth Betts had been a little girl on the day of the recording. She still knew every song by heart. She had wondered, she said, where they had gone.",
      "size": 16.9,
      "leading": 1.34,
      "columns": 3,
@@ -915,7 +905,7 @@
      "color": "ink"
     },
     {
-     "id": "nnxiwagv1hd",
+     "id": "wybzppoe1pa",
      "type": "headline",
      "x": 220,
      "y": 430,
@@ -934,7 +924,7 @@
      "fit": false
     },
     {
-     "id": "76u7euss1hd",
+     "id": "cuvv6tlg1pa",
      "type": "body",
      "x": 20,
      "y": 456,
@@ -959,10 +949,10 @@
    ]
   },
   {
-   "id": "vboujvqz1he",
+   "id": "fmfx9n2n1pa",
    "blocks": [
     {
-     "id": "zqiq1ql11hd",
+     "id": "l8fpxwid1pa",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -978,7 +968,7 @@
      "color": "ink"
     },
     {
-     "id": "ombf8cl31hd",
+     "id": "hzpmr3181pa",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -994,7 +984,7 @@
      "frame": "none"
     },
     {
-     "id": "5w5hipwp1hd",
+     "id": "71n5h1pc1pa",
      "type": "image",
      "x": 18,
      "y": 80,
@@ -1015,7 +1005,7 @@
      "naturalH": 13666
     },
     {
-     "id": "40pai5zq1he",
+     "id": "k8cx9v8u1pa",
      "type": "headline",
      "x": 18,
      "y": 21,
@@ -1034,7 +1024,7 @@
      "fit": true
     },
     {
-     "id": "uxpcc2ve1he",
+     "id": "wrqpccn81pa",
      "type": "headline",
      "x": 18,
      "y": 323,
@@ -1053,7 +1043,7 @@
      "fit": false
     },
     {
-     "id": "jz9erfwj1he",
+     "id": "f1lmzyu01pa",
      "type": "body",
      "x": 10,
      "y": 372,
@@ -1075,7 +1065,7 @@
      "color": "ink"
     },
     {
-     "id": "ojqsi5vq1he",
+     "id": "x044urq71pa",
      "type": "headline",
      "x": 10,
      "y": 436,
@@ -1094,7 +1084,7 @@
      "fit": true
     },
     {
-     "id": "4wf6gi311he",
+     "id": "mtjat6tg1pa",
      "type": "body",
      "x": 10,
      "y": 459.5,
@@ -1119,10 +1109,10 @@
    ]
   },
   {
-   "id": "x5quttc01hh",
+   "id": "xl3vr9zu1pb",
    "blocks": [
     {
-     "id": "lc92klwm1he",
+     "id": "1lxsfv6g1pa",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1138,7 +1128,7 @@
      "color": "ink"
     },
     {
-     "id": "lfnjcokw1he",
+     "id": "tkgwakf41pa",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -1159,7 +1149,7 @@
      "naturalH": 3960
     },
     {
-     "id": "0k9419k21hh",
+     "id": "izuupwyx1pb",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -1180,7 +1170,7 @@
      "naturalH": 21454
     },
     {
-     "id": "eeow6x1d1hh",
+     "id": "2kk94elk1pb",
      "type": "headline",
      "x": 18,
      "y": 19,
@@ -1199,7 +1189,7 @@
      "fit": true
     },
     {
-     "id": "hcm3do2s1hh",
+     "id": "vvqjbfd21pb",
      "type": "headline",
      "x": 18,
      "y": 329,
@@ -1218,7 +1208,7 @@
      "fit": true
     },
     {
-     "id": "3ymzpmqc1hh",
+     "id": "z3fmiys81pb",
      "type": "headline",
      "x": 70,
      "y": 66,
@@ -1237,7 +1227,7 @@
      "fit": false
     },
     {
-     "id": "c7fypz8c1hh",
+     "id": "0ycvcdyc1pb",
      "type": "headline",
      "x": 146,
      "y": 205,
@@ -1256,7 +1246,7 @@
      "fit": false
     },
     {
-     "id": "aostfz321hh",
+     "id": "guxk5whq1pb",
      "type": "box",
      "x": 208,
      "y": 150,
@@ -1272,14 +1262,14 @@
      "frame": "none"
     },
     {
-     "id": "l1i298o31hh",
+     "id": "0lhd17691pb",
      "type": "body",
      "x": 213,
      "y": 155,
      "w": 96,
      "h": 298,
      "locked": false,
-     "text": "About midday on 28 July 1934 the wind dropped. Vivian Fuchs, who would one day lead the first overland crossing of Antarctica, started the outboard motor and crossed to the eastern shore. He left one man on South Island: an American surveyor called Martin, nicknamed Snaffle.\nNobody lived there. The El Molo, the people of the lake, told Fuchs that neither they nor their ancestors had ever set foot on it, and that they had no wish to. But he and Martin had found thirteen goats near the top, as wild as antelope. They had also found some human bone.\nNext day the expedition’s doctor, Dyson, set out for the island in the same boat, with a load of supplies. Martin and the doctor had until 13 August. They had agreed on a signal. One fire on the island, or two, might be somebody’s dinner. Three meant: help.\nOn 9, 10 and 11 August Fuchs signalled to the island at night. Nobody answered. The 13th came, and they did not. On the 18th he flew low over their first camp in an aeroplane. “There was nothing to be seen,” he wrote.\nThat day a message came by wireless. A helmet had been found on the west shore of the lake, nearly 70 miles to the north. It was the doctor’s hat. Nobody knows if he ever reached the island.\nTwo fires seen on the shore had been lit by local people.\nFuchs tried once more. He sent for a boat from Lake Victoria and sailed south for eight days. Two miles from the island, half an hour before dark, the waves drowned his engine for the third time. The wind drove him off for five hours in the dark.\nTwo oars came ashore, and two tins. The boat had two drums in it to keep it afloat. It was never found.\nNobody ever reported three fires.",
+     "text": "About midday on 28 July 1934 the wind dropped. Vivian Fuchs, who would one day lead the first overland crossing of Antarctica, started the outboard motor and crossed to the eastern shore. He left one man on South Island: an American surveyor called Martin, nicknamed Snaffle.\nThe island was empty. The El Molo, the people of the lake, told Fuchs that neither they nor their ancestors had ever set foot on it, and that they had no wish to. But he and Martin had found thirteen goats near the top, as wild as antelope. They had also found some human bone.\nNext day the expedition’s doctor, Dyson, set out for the island in the same boat, with a load of supplies. Martin and the doctor had until 13 August. They had agreed on a signal. One fire on the island, or two, might be somebody’s dinner. Three meant: help.\nOn 9, 10 and 11 August Fuchs signalled to the island at night. Nobody answered. The 13th came, and they did not. On the 18th he flew low over their first camp in an aeroplane. “There was nothing to be seen,” he wrote.\nThat day a message came by wireless. A helmet had been found on the west shore of the lake, nearly 70 miles to the north. It was the doctor’s hat. Did he ever reach the island? Nobody knows.\nFuchs tried once more. He sent for a boat from Lake Victoria and sailed south for eight days. Two miles from the island, half an hour before dark, the waves drowned his engine for the third time. The wind drove him off for five hours in the dark.\nTwo oars came ashore, and two tins. The boat had two drums in it to keep it afloat. It was never found.\nNobody ever reported three fires.",
      "size": 14.3,
      "leading": 1.32,
      "columns": 1,
@@ -1294,7 +1284,7 @@
      "color": "ink"
     },
     {
-     "id": "gr153dwo1hh",
+     "id": "n2hl3v1w1pb",
      "type": "body",
      "x": 18,
      "y": 457.5,
@@ -1319,10 +1309,10 @@
    ]
   },
   {
-   "id": "oik0vifl1hh",
+   "id": "bb6snwca1pb",
    "blocks": [
     {
-     "id": "3wsd2p0b1hh",
+     "id": "32wrfgcv1pb",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1338,7 +1328,7 @@
      "color": "ink"
     },
     {
-     "id": "oc64shzo1hh",
+     "id": "4l84tjvo1pb",
      "type": "headline",
      "x": 10,
      "y": 17,
@@ -1357,7 +1347,7 @@
      "fit": true
     },
     {
-     "id": "z23041lv1hh",
+     "id": "ipjqy4h71pb",
      "type": "deck",
      "x": 10,
      "y": 87,
@@ -1373,12 +1363,12 @@
      "color": "ink"
     },
     {
-     "id": "nhc77vfp1hh",
+     "id": "uksbtcgh1pb",
      "type": "image",
-     "x": 222,
-     "y": 100,
-     "w": 100,
-     "h": 150,
+     "x": 234,
+     "y": 101,
+     "w": 82,
+     "h": 123,
      "locked": false,
      "src": "issues/009-kenya/images/n07-hand-black.svg",
      "fit": "cover",
@@ -1390,19 +1380,19 @@
      "treatment": "none",
      "captionSize": 8,
      "showCaption": false,
-     "naturalW": 4800,
-     "naturalH": 7200
+     "naturalW": 3936,
+     "naturalH": 5904
     },
     {
-     "id": "8z4rf8sv1hh",
+     "id": "dgso1aca1pb",
      "type": "headline",
-     "x": 242,
-     "y": 228.5,
-     "w": 44,
-     "h": 15,
+     "x": 250,
+     "y": 206.4,
+     "w": 37,
+     "h": 13,
      "locked": false,
      "text": "1952",
-     "size": 38,
+     "size": 31,
      "align": "left",
      "font": "headline",
      "weight": 700,
@@ -1413,10 +1403,10 @@
      "fit": false
     },
     {
-     "id": "a24etn5r1hh",
+     "id": "79ycewde1pb",
      "type": "rule",
      "x": 10,
-     "y": 100,
+     "y": 101,
      "w": 206,
      "h": 1,
      "locked": false,
@@ -1426,12 +1416,12 @@
      "color": "#141211"
     },
     {
-     "id": "iavsb5zd1hh",
+     "id": "tjlbfpul1pb",
      "type": "headline",
      "x": 10,
-     "y": 102,
+     "y": 103,
      "w": 140,
-     "h": 18,
+     "h": 19.5,
      "locked": false,
      "text": "A passage to Britain",
      "size": 41,
@@ -1445,12 +1435,12 @@
      "fit": false
     },
     {
-     "id": "px9eent71hh",
+     "id": "6qckrp0x1pb",
      "type": "headline",
      "x": 106,
-     "y": 102,
+     "y": 103,
      "w": 110,
-     "h": 18,
+     "h": 19.5,
      "locked": false,
      "text": "£278",
      "size": 39,
@@ -1464,10 +1454,10 @@
      "fit": false
     },
     {
-     "id": "76k464i81hh",
+     "id": "3kygecqb1pb",
      "type": "rule",
      "x": 10,
-     "y": 120,
+     "y": 122.5,
      "w": 206,
      "h": 1,
      "locked": false,
@@ -1477,12 +1467,12 @@
      "color": "#141211"
     },
     {
-     "id": "wen7e0kc1hh",
+     "id": "dzi0qhf21pb",
      "type": "headline",
      "x": 10,
-     "y": 122,
+     "y": 124.5,
      "w": 140,
-     "h": 18,
+     "h": 19.5,
      "locked": false,
      "text": "Two years at university",
      "size": 41,
@@ -1496,12 +1486,12 @@
      "fit": false
     },
     {
-     "id": "t58d5ziv1hh",
+     "id": "ksdzr66f1pb",
      "type": "headline",
      "x": 106,
-     "y": 122,
+     "y": 124.5,
      "w": 110,
-     "h": 18,
+     "h": 19.5,
      "locked": false,
      "text": "£1,000",
      "size": 39,
@@ -1515,10 +1505,10 @@
      "fit": false
     },
     {
-     "id": "jtaoorea1hh",
+     "id": "g2dvx9r21pb",
      "type": "rule",
      "x": 10,
-     "y": 140,
+     "y": 144,
      "w": 206,
      "h": 1,
      "locked": false,
@@ -1528,12 +1518,12 @@
      "color": "#141211"
     },
     {
-     "id": "cwkgqnp51hh",
+     "id": "osl1uwed1pb",
      "type": "headline",
      "x": 10,
-     "y": 142,
+     "y": 146,
      "w": 140,
-     "h": 18,
+     "h": 19.5,
      "locked": false,
      "text": "Money for his family",
      "size": 41,
@@ -1547,12 +1537,12 @@
      "fit": false
     },
     {
-     "id": "2jwiyjwe1hh",
+     "id": "u5rh1o9o1pb",
      "type": "headline",
      "x": 106,
-     "y": 142,
+     "y": 146,
      "w": 110,
-     "h": 18,
+     "h": 19.5,
      "locked": false,
      "text": "£250",
      "size": 39,
@@ -1566,10 +1556,10 @@
      "fit": false
     },
     {
-     "id": "o65dcqlq1hh",
+     "id": "q3yzd94x1pb",
      "type": "rule",
      "x": 10,
-     "y": 160,
+     "y": 165.5,
      "w": 206,
      "h": 1,
      "locked": false,
@@ -1579,12 +1569,12 @@
      "color": "#141211"
     },
     {
-     "id": "pjky3pfu1hh",
+     "id": "mrz0bp221pb",
      "type": "headline",
      "x": 10,
-     "y": 162,
+     "y": 167.5,
      "w": 140,
-     "h": 18,
+     "h": 19.5,
      "locked": false,
      "text": "Afterwards",
      "size": 41,
@@ -1598,12 +1588,12 @@
      "fit": false
     },
     {
-     "id": "6uiuc9uf1hh",
+     "id": "qew23qk91pb",
      "type": "headline",
      "x": 106,
-     "y": 162,
+     "y": 167.5,
      "w": 110,
-     "h": 18,
+     "h": 19.5,
      "locked": false,
      "text": "a government job",
      "size": 39,
@@ -1617,10 +1607,10 @@
      "fit": false
     },
     {
-     "id": "4rg6vlrb1hh",
+     "id": "v0t9magc1pb",
      "type": "rule",
      "x": 10,
-     "y": 180,
+     "y": 187,
      "w": 206,
      "h": 1,
      "locked": false,
@@ -1630,12 +1620,12 @@
      "color": "#141211"
     },
     {
-     "id": "zlg6762s1hh",
+     "id": "2s74h0dj1pb",
      "type": "headline",
      "x": 10,
-     "y": 182,
+     "y": 189,
      "w": 140,
-     "h": 18,
+     "h": 19.5,
      "locked": false,
      "text": "If he is murdered",
      "size": 41,
@@ -1649,12 +1639,12 @@
      "fit": false
     },
     {
-     "id": "k0vdxwkd1hh",
+     "id": "d0upm8oc1pb",
      "type": "headline",
      "x": 106,
-     "y": 182,
+     "y": 189,
      "w": 110,
-     "h": 18,
+     "h": 19.5,
      "locked": false,
      "text": "school for his sons",
      "size": 39,
@@ -1668,10 +1658,10 @@
      "fit": false
     },
     {
-     "id": "85cqay3h1hh",
+     "id": "hhmrpfok1pb",
      "type": "rule",
      "x": 10,
-     "y": 200,
+     "y": 208.5,
      "w": 206,
      "h": 1,
      "locked": false,
@@ -1681,10 +1671,10 @@
      "color": "#141211"
     },
     {
-     "id": "a90oqbmn1hh",
+     "id": "omqpq6eo1pb",
      "type": "body",
      "x": 10,
-     "y": 201.8,
+     "y": 210.3,
      "w": 206,
      "h": 8,
      "locked": false,
@@ -1704,111 +1694,16 @@
      "hyphens": false
     },
     {
-     "id": "jyrm5evc1hh",
-     "type": "headline",
-     "x": 10,
-     "y": 213,
-     "w": 92,
-     "h": 11,
-     "locked": false,
-     "text": "The letter offered",
-     "size": 22,
-     "align": "left",
-     "font": "headline",
-     "weight": 400,
-     "italic": false,
-     "upper": false,
-     "leading": 0.92,
-     "color": "ink",
-     "fit": false
-    },
-    {
-     "id": "w4ze5sge1hh",
-     "type": "headline",
-     "x": 10,
-     "y": 221.5,
-     "w": 92,
-     "h": 24,
-     "locked": false,
-     "text": "£1,528",
-     "size": 56,
-     "align": "left",
-     "font": "headline",
-     "weight": 700,
-     "italic": false,
-     "upper": false,
-     "leading": 0.92,
-     "color": "#B5121B",
-     "fit": false
-    },
-    {
-     "id": "vo529qlb1hh",
-     "type": "headline",
-     "x": 88,
-     "y": 213,
-     "w": 130,
-     "h": 11,
-     "locked": false,
-     "text": "The government admitted spending",
-     "size": 22,
-     "align": "left",
-     "font": "headline",
-     "weight": 400,
-     "italic": false,
-     "upper": false,
-     "leading": 0.92,
-     "color": "ink",
-     "fit": false
-    },
-    {
-     "id": "no0zbrlo1hh",
-     "type": "headline",
-     "x": 88,
-     "y": 221.5,
-     "w": 60,
-     "h": 24,
-     "locked": false,
-     "text": "£2,070",
-     "size": 56,
-     "align": "left",
-     "font": "headline",
-     "weight": 700,
-     "italic": false,
-     "upper": false,
-     "leading": 0.92,
-     "color": "#B5121B",
-     "fit": false
-    },
-    {
-     "id": "8qjuagpd1hh",
-     "type": "headline",
-     "x": 150,
-     "y": 222.5,
-     "w": 68,
-     "h": 28,
-     "locked": false,
-     "text": "He had asked for\nprotection, said\nthe minister.",
-     "size": 20,
-     "align": "left",
-     "font": "headline",
-     "weight": 400,
-     "italic": false,
-     "upper": false,
-     "leading": 1.12,
-     "color": "ink",
-     "fit": false
-    },
-    {
-     "id": "41iogu3e1hh",
+     "id": "yzaxsqeo1pb",
      "type": "body",
      "x": 10,
-     "y": 255,
+     "y": 229,
      "w": 312,
-     "h": 107,
+     "h": 112,
      "locked": false,
-     "text": "The first witness against Jomo Kenyatta was Rawson Macharia. It was 1952. The British said that Kenyatta was running Mau Mau, the secret rising that wanted land and freedom, and Macharia swore in court that he had watched him give men the oath.\nTen people swore that it was not so. The magistrate said that he believed Macharia. Kenyatta got seven years’ hard labour.\nSix years later Macharia swore again. There had been no oath, he said. He had made it up. They had promised him things, and he had the letter to prove it. If he were murdered for his evidence, the government would even keep his family.\nThere was no inquiry. They arrested him, for swearing that he had been bribed.\nIn January 1959 he stood in the dock and owned up to the wrong crime. “I am guilty of perjury in Jomo Kenyatta’s case,” he said, “but not guilty of this offence.”\nIn March the court moved to Kitale, and a prisoner was brought in from the desert to speak. It was Kenyatta. Had this man lied about him? He was “definite about that”, he said. As they drove him away, the people outside clapped. That same month, in a camp near the Tana river, guards beat eleven prisoners to death. Turn to page 11.\nThe lawyer who had defended Kenyatta was now defending the man who had helped to put him in prison.\nThe magistrate gave his answer in April. Yes, Macharia had lied at Kenyatta’s trial. No, he had not been bribed to do it. Two years, less the three months he had served.\nKenyatta was a free man in August 1961, and in December 1964 he became Kenya’s first president. Macharia lived quietly, always in a suit, until the age of 96.",
-     "size": 14.3,
-     "leading": 1.31,
+     "text": "The first witness against Jomo Kenyatta was Rawson Macharia. It was 1952. The British said that Kenyatta was running Mau Mau, the secret rising that wanted land and freedom, and Macharia swore in court that he had watched him give men the oath.\nTen people swore that it was not so. The magistrate said that he believed Macharia. Kenyatta got seven years’ hard labour.\nSix years later Macharia swore again. There had been no oath, he said. He had made it up. They had promised him things, and he had the letter to prove it. If he were murdered for his evidence, the government would even keep his family.\nThere was no inquiry. They arrested him, for swearing that he had been bribed. The government admitted that it had spent £2,070 on him. He had asked for protection, said the minister.\nIn January 1959 he stood in the dock and owned up to the wrong crime. “I am guilty of perjury in Jomo Kenyatta’s case,” he said, “but not guilty of this offence.”\nIn March the court moved to Kitale, and a prisoner was brought in from the desert to speak. It was Kenyatta. Had this man lied about him? He was “definite about that”, he said. As they drove him away, the people outside clapped. That same month, in a camp near the Tana river, guards beat eleven prisoners to death. Turn to page 11.\nThe lawyer who had defended Kenyatta was now defending the man who had helped to put him in prison.\nThe magistrate gave his answer in April. Yes, Macharia had lied at Kenyatta’s trial. No, he had not been bribed to do it. Two years, less the three months he had served.\nKenyatta was a free man in August 1961, and in December 1964 he became Kenya’s first president. Macharia lived quietly, always in a suit, until the age of 96.",
+     "size": 14.6,
+     "leading": 1.32,
      "columns": 4,
      "gutter": 7,
      "justify": false,
@@ -1821,12 +1716,12 @@
      "color": "ink"
     },
     {
-     "id": "cltgi6rh1hh",
+     "id": "ji3fm3ru1pb",
      "type": "image",
-     "x": 10,
-     "y": 362,
-     "w": 68.5,
-     "h": 102.75,
+     "x": 12,
+     "y": 342,
+     "w": 82,
+     "h": 123,
      "locked": false,
      "src": "issues/009-kenya/images/n07-hand-red.svg",
      "fit": "cover",
@@ -1838,19 +1733,19 @@
      "treatment": "none",
      "captionSize": 8,
      "showCaption": false,
-     "naturalW": 3288,
-     "naturalH": 4932
+     "naturalW": 3936,
+     "naturalH": 5904
     },
     {
-     "id": "gktk1nyk1hh",
+     "id": "rcpslwjg1pb",
      "type": "headline",
-     "x": 24.5,
-     "y": 450.6,
-     "w": 30,
-     "h": 11,
+     "x": 28.5,
+     "y": 447.4,
+     "w": 37,
+     "h": 13,
      "locked": false,
      "text": "1958",
-     "size": 26,
+     "size": 31,
      "align": "left",
      "font": "headline",
      "weight": 700,
@@ -1861,12 +1756,12 @@
      "fit": false
     },
     {
-     "id": "fdf61s7q1hh",
+     "id": "xby3879z1pb",
      "type": "headline",
-     "x": 86,
-     "y": 378,
-     "w": 236,
-     "h": 84,
+     "x": 102,
+     "y": 372,
+     "w": 220,
+     "h": 80,
      "locked": false,
      "text": "His second got him\ntwo years in prison.",
      "size": 40,
@@ -1882,10 +1777,10 @@
    ]
   },
   {
-   "id": "68mbpbw71hh",
+   "id": "ww9gp4841pb",
    "blocks": [
     {
-     "id": "rlaz4r381hh",
+     "id": "uvl1pgcq1pb",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1901,7 +1796,7 @@
      "color": "ink"
     },
     {
-     "id": "ytjvbj7c1hh",
+     "id": "4qik3u071pb",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -1923,7 +1818,7 @@
      "fold": true
     },
     {
-     "id": "4v923uda1hh",
+     "id": "o00pbwn51pb",
      "type": "headline",
      "x": 11,
      "y": 65.8,
@@ -1942,7 +1837,7 @@
      "fit": false
     },
     {
-     "id": "4h3gm1xj1hh",
+     "id": "tmgax0b31pb",
      "type": "headline",
      "x": 11,
      "y": 104.8,
@@ -1961,7 +1856,7 @@
      "fit": false
     },
     {
-     "id": "t1mhyrwv1hh",
+     "id": "fqvz3lx01pb",
      "type": "headline",
      "x": 11,
      "y": 157.8,
@@ -1980,7 +1875,7 @@
      "fit": false
     },
     {
-     "id": "eeqb8i5i1hh",
+     "id": "corv5oxg1pb",
      "type": "headline",
      "x": 11,
      "y": 283.8,
@@ -1999,7 +1894,7 @@
      "fit": false
     },
     {
-     "id": "b9qaauwf1hh",
+     "id": "41iodnoo1pb",
      "type": "headline",
      "x": 11,
      "y": 375.8,
@@ -2018,7 +1913,7 @@
      "fit": false
     },
     {
-     "id": "tp8suk9b1hh",
+     "id": "n78f780q1pb",
      "type": "headline",
      "x": 31,
      "y": 401.8,
@@ -2037,7 +1932,7 @@
      "fit": false
     },
     {
-     "id": "onf1vltk1hh",
+     "id": "gbu8wi0q1pb",
      "type": "headline",
      "x": 71,
      "y": 427.8,
@@ -2056,7 +1951,7 @@
      "fit": false
     },
     {
-     "id": "c8gim2s81hh",
+     "id": "dz2t8bab1pb",
      "type": "headline",
      "x": 197,
      "y": 421.8,
@@ -2075,7 +1970,7 @@
      "fit": false
     },
     {
-     "id": "7woq41821hh",
+     "id": "8n5g3d031pb",
      "type": "headline",
      "x": 137,
      "y": 427.8,
@@ -2094,7 +1989,7 @@
      "fit": false
     },
     {
-     "id": "s327ai2p1hh",
+     "id": "j8njidbp1pb",
      "type": "headline",
      "x": 18,
      "y": 24,
@@ -2115,10 +2010,10 @@
    ]
   },
   {
-   "id": "6vp5jtr71hh",
+   "id": "yycgfwcm1pb",
    "blocks": [
     {
-     "id": "fio9idym1hh",
+     "id": "jofxpjy91pb",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2134,7 +2029,7 @@
      "color": "ink"
     },
     {
-     "id": "ekaetqtm1hh",
+     "id": "j0y9wjy41pb",
      "type": "image",
      "x": 0,
      "y": 18,
@@ -2156,7 +2051,7 @@
      "fold": true
     },
     {
-     "id": "92psdws01hh",
+     "id": "4cirefvn1pb",
      "type": "headline",
      "x": 25,
      "y": 112.8,
@@ -2175,7 +2070,7 @@
      "fit": false
     },
     {
-     "id": "23rkqkqg1hh",
+     "id": "52azaf561pb",
      "type": "headline",
      "x": 25,
      "y": 203.8,
@@ -2194,7 +2089,7 @@
      "fit": false
     },
     {
-     "id": "vskiepd61hh",
+     "id": "2c7gyyoj1pb",
      "type": "headline",
      "x": 25,
      "y": 157.8,
@@ -2213,7 +2108,7 @@
      "fit": false
     },
     {
-     "id": "n7pe77nh1hh",
+     "id": "vd37n3zk1pb",
      "type": "headline",
      "x": 157,
      "y": 262.8,
@@ -2232,7 +2127,7 @@
      "fit": false
     },
     {
-     "id": "hqt87waj1hh",
+     "id": "n32lflkw1pb",
      "type": "headline",
      "x": 142,
      "y": 288.8,
@@ -2251,7 +2146,7 @@
      "fit": false
     },
     {
-     "id": "pt8dwg1v1hh",
+     "id": "vvpvr6401pb",
      "type": "headline",
      "x": 71,
      "y": 367.8,
@@ -2270,7 +2165,7 @@
      "fit": false
     },
     {
-     "id": "h3grpriu1hh",
+     "id": "c3m6avrg1pb",
      "type": "headline",
      "x": 71,
      "y": 401.8,
@@ -2289,7 +2184,7 @@
      "fit": false
     },
     {
-     "id": "pj9u4rtr1hh",
+     "id": "yjr050l91pb",
      "type": "deck",
      "x": 71,
      "y": 428,
@@ -2305,7 +2200,7 @@
      "color": "#faf4e6"
     },
     {
-     "id": "fqla52151hh",
+     "id": "vftrv1oo1pb",
      "type": "headline",
      "x": 168,
      "y": 20,
@@ -2324,7 +2219,7 @@
      "fit": false
     },
     {
-     "id": "pd2xnv0m1hh",
+     "id": "35sn18171pb",
      "type": "deck",
      "x": 160,
      "y": 101,
@@ -2340,7 +2235,7 @@
      "color": "#faf4e6"
     },
     {
-     "id": "y4jt5r8t1hh",
+     "id": "kvf9g0hg1pb",
      "type": "body",
      "x": 224,
      "y": 429,
@@ -2365,10 +2260,10 @@
    ]
   },
   {
-   "id": "bkf5vpbk1hh",
+   "id": "j3k4ccs71pb",
    "blocks": [
     {
-     "id": "z6cvwa061hh",
+     "id": "r6cu2rnt1pb",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2384,7 +2279,7 @@
      "color": "ink"
     },
     {
-     "id": "fpxlyo9d1hh",
+     "id": "dm1dz19e1pb",
      "type": "image",
      "x": 10,
      "y": 52,
@@ -2405,7 +2300,7 @@
      "naturalH": 12232
     },
     {
-     "id": "l35357oy1hh",
+     "id": "osvb05961pb",
      "type": "headline",
      "x": 10,
      "y": 17,
@@ -2424,7 +2319,7 @@
      "fit": true
     },
     {
-     "id": "h6kycfm71hh",
+     "id": "pgmzldkk1pb",
      "type": "headline",
      "x": 150,
      "y": 58,
@@ -2443,7 +2338,7 @@
      "fit": false
     },
     {
-     "id": "g0j2ilpg1hh",
+     "id": "dfr6xp0w1pb",
      "type": "box",
      "x": 10,
      "y": 307,
@@ -2459,7 +2354,7 @@
      "frame": "none"
     },
     {
-     "id": "7cixcuiq1hh",
+     "id": "tvyixfph1pb",
      "type": "body",
      "x": 10,
      "y": 309.5,
@@ -2482,7 +2377,7 @@
      "hyphens": false
     },
     {
-     "id": "thcdwfia1hh",
+     "id": "6mrf7idp1pb",
      "type": "body",
      "x": 10,
      "y": 318,
@@ -2504,7 +2399,7 @@
      "color": "ink"
     },
     {
-     "id": "0gsu4u3s1hh",
+     "id": "4uaxdnvj1pb",
      "type": "image",
      "x": 168,
      "y": 407,
@@ -2525,7 +2420,7 @@
      "naturalH": 566
     },
     {
-     "id": "o10w32yw1hh",
+     "id": "y2gzubmm1pb",
      "type": "headline",
      "x": 183,
      "y": 407,
@@ -2544,7 +2439,7 @@
      "fit": false
     },
     {
-     "id": "jrblwk131hh",
+     "id": "ulf1k82l1pb",
      "type": "body",
      "x": 247,
      "y": 318,
@@ -2566,7 +2461,7 @@
      "color": "ink"
     },
     {
-     "id": "nintqcl91hh",
+     "id": "ayox7b7p1pb",
      "type": "headline",
      "x": 10,
      "y": 423,
@@ -2587,10 +2482,10 @@
    ]
   },
   {
-   "id": "2uwj190m1jm",
+   "id": "14wsts491ry",
    "blocks": [
     {
-     "id": "i6sqbqym1hh",
+     "id": "vz6x1zku1pb",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2606,7 +2501,7 @@
      "color": "ink"
     },
     {
-     "id": "95qgo2fs1hh",
+     "id": "0j6pq4qu1pb",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -2627,7 +2522,7 @@
      "naturalH": 5279
     },
     {
-     "id": "swttuznk1jm",
+     "id": "i59oix5v1ry",
      "type": "headline",
      "x": 18,
      "y": 21,
@@ -2646,7 +2541,7 @@
      "fit": true
     },
     {
-     "id": "0luc42k61jm",
+     "id": "548k4bfn1ry",
      "type": "headline",
      "x": 19,
      "y": 98,
@@ -2665,7 +2560,7 @@
      "fit": false
     },
     {
-     "id": "x44tr6g51jm",
+     "id": "8f5w2sdz1ry",
      "type": "body",
      "x": 19.5,
      "y": 137,
@@ -2688,7 +2583,7 @@
      "hyphens": false
     },
     {
-     "id": "tv4wqw081jm",
+     "id": "io92falg1ry",
      "type": "headline",
      "x": 58,
      "y": 194,
@@ -2707,14 +2602,14 @@
      "fit": true
     },
     {
-     "id": "ybo636rq1jm",
+     "id": "oa0a30y31ry",
      "type": "body",
-     "x": 47,
-     "y": 227,
-     "w": 238,
-     "h": 196,
+     "x": 50,
+     "y": 221,
+     "w": 233,
+     "h": 190,
      "locked": false,
-     "text": "In March 1959, at a prison camp in Kenya called Hola, a European doctor was examining the bodies of men whom the guards had beaten to death. There were eleven dead. Among them lay a man who had been taken for dead too, and the doctor found that he was alive.\nHis name was Wambugu wa Nyingi, and he had once driven a tractor in Nyeri. The prisoners on the page opposite were let out early for their sporting effort. This was sixteen years later. Britain still ruled Kenya, and had been fighting the Mau Mau, a secret movement that wanted land and freedom. Nyingi says that he never took its oath. Nobody charged him with anything. He was held for eight years.\nIn July 2012, at 84, he went to the High Court in London, with Paulo Nzili and Jane Muthoni Mara, to give evidence against the British government. The government’s own barrister told him that one thing was not in dispute. He had been tortured, “at the hands of the Colonial Administration”.\nWhere was the rest of the proof, after fifty-three years? On a shelf. A historian had said that some 300 boxes of Kenya’s papers were missing. In 2011 an official went to look, and found 294 of them in a secure government store in Buckinghamshire.\nNew countries were to be handed nothing that “might embarrass Her Majesty’s government”. Some of Kenya’s papers were destroyed. These had been packed, and sent to Britain.\nThe Mau Mau killed more than 2,000 people, most of them Africans. The government’s forces killed at least 11,503 suspects.\nNyingi had asked that the wrongs be “recognised by the British Government so that I can die in peace”. On 6 June 2013 the Foreign Secretary told Parliament that the government “sincerely regrets” them. It paid £19.9 million, for 5,228 people and their lawyers.\nPaulo Nzili spoke in his statement of the man who had tortured him. “The only thing I can do is to forgive,” he said. “You cannot repay a sin with a sin.”",
+     "text": "In March 1959, at a prison camp in Kenya called Hola, a European doctor was examining the bodies of men whom the guards had beaten to death. There were eleven dead. Among them lay a man who had been taken for dead too, and the doctor found that he was alive. The judgment that tells us so gives it one sentence. It does not say how the doctor knew.\nHis name was Wambugu wa Nyingi, and he had once driven a tractor in Nyeri. The prisoners on the page opposite were let out early for their sporting effort. This was sixteen years later. Britain still ruled Kenya, and had been fighting the Mau Mau, a secret movement that wanted land and freedom. Nyingi says that he never took its oath. Nobody charged him with anything. He was held for eight years.\nIn July 2012, at 84, he went to the High Court in London, with Paulo Nzili and Jane Muthoni Mara, to give evidence against the British government. The government’s own barrister told him that one thing was not in dispute. He had been tortured, “at the hands of the Colonial Administration”.\nWhere was the rest of the proof, after fifty-three years? On a shelf. A historian had said that some 300 boxes of Kenya’s papers were missing. In 2011 an official went to look, and found 294 of them in a secure government store in Buckinghamshire.\nNew countries were to be handed nothing that “might embarrass Her Majesty’s government”. Some of Kenya’s papers were destroyed. These had been packed, and sent to Britain.\nThe Mau Mau killed more than 2,000 people, most of them Africans. The government’s forces killed at least 11,503 suspects.\nNyingi had asked that the wrongs be “recognised by the British Government so that I can die in peace”. On 6 June 2013 the Foreign Secretary told Parliament that the government “sincerely regrets” them. It paid £19.9 million, for 5,228 people and their lawyers.\nPaulo Nzili spoke in his statement of the man who had tortured him. “The only thing I can do is to forgive,” he said. “You cannot repay a sin with a sin.”",
      "size": 15.6,
      "leading": 1.32,
      "columns": 3,
@@ -2731,10 +2626,10 @@
    ]
   },
   {
-   "id": "z3sdc5rn1lf",
+   "id": "u5pijwn31tt",
    "blocks": [
     {
-     "id": "h1rjckzm1jm",
+     "id": "qvwddbp41ry",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2750,7 +2645,7 @@
      "color": "ink"
     },
     {
-     "id": "av8a5fu51jm",
+     "id": "3c10qig11ry",
      "type": "headline",
      "x": 10,
      "y": 17,
@@ -2769,7 +2664,7 @@
      "fit": true
     },
     {
-     "id": "q2pt8z5b1jm",
+     "id": "7sn12u5c1ry",
      "type": "deck",
      "x": 10,
      "y": 89,
@@ -2785,7 +2680,7 @@
      "color": "ink"
     },
     {
-     "id": "k55kq3ef1jm",
+     "id": "k8ryonkd1ry",
      "type": "box",
      "x": 10,
      "y": 100,
@@ -2801,7 +2696,7 @@
      "frame": "none"
     },
     {
-     "id": "c2ci6d001jm",
+     "id": "nrrcc6w61ry",
      "type": "image",
      "x": 10,
      "y": 100,
@@ -2822,7 +2717,7 @@
      "naturalH": 2906
     },
     {
-     "id": "0336jsua1kx",
+     "id": "wqrt29co1ta",
      "type": "headline",
      "x": 76,
      "y": 146,
@@ -2841,30 +2736,26 @@
      "fit": false
     },
     {
-     "id": "9vcpkuvg1kx",
-     "type": "body",
-     "x": 14,
-     "y": 339,
-     "w": 150,
-     "h": 5,
+     "id": "xwsptmrq1ta",
+     "type": "headline",
+     "x": 15,
+     "y": 318,
+     "w": 92,
+     "h": 26,
      "locked": false,
-     "text": "Rice at actual size, laid out on the plan of the fort by The World Post",
-     "size": 8.4,
-     "leading": 1.35,
-     "columns": 1,
-     "gutter": 7,
-     "justify": false,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "label",
-     "indent": false,
-     "gap": 0,
+     "text": "This is the plan of the fort\nat Mombasa, in rice. Every grain\nis actual size. How many? Page 15.",
+     "size": 19.5,
+     "align": "left",
+     "font": "headline",
+     "weight": 400,
+     "italic": false,
+     "upper": false,
+     "leading": 1.1,
      "color": "#faf4e6",
-     "hyphens": false
+     "fit": false
     },
     {
-     "id": "67tbv4qr1kx",
+     "id": "zop8cd371ta",
      "type": "body",
      "x": 248,
      "y": 98.5,
@@ -2886,7 +2777,7 @@
      "color": "ink"
     },
     {
-     "id": "nfka80o41kx",
+     "id": "ahyfx6da1ta",
      "type": "rule",
      "x": 10,
      "y": 351,
@@ -2899,7 +2790,7 @@
      "color": "#141211"
     },
     {
-     "id": "51kfzmko1kx",
+     "id": "z1uy37e71ta",
      "type": "image",
      "x": 10,
      "y": 354.6,
@@ -2920,7 +2811,7 @@
      "naturalH": 1236
     },
     {
-     "id": "fupaa2wx1lf",
+     "id": "xudism2s1tt",
      "type": "headline",
      "x": 186,
      "y": 353,
@@ -2939,14 +2830,14 @@
      "fit": false
     },
     {
-     "id": "8pnu90hj1lf",
+     "id": "zs3btnw01tt",
      "type": "body",
      "x": 186,
      "y": 392,
      "w": 136,
      "h": 63,
      "locked": false,
-     "text": "The Portuguese had lost the fort once before. In 1696 an army from Oman sat down outside the walls. At one time no Portuguese was left inside to command. A Swahili prince, Dau of Faza, held the place with seventeen Swahili, four other Africans, a few women and a Portuguese boy of eleven.\nWhen help came, he held out the keys. The new commander would not take them. The prince had saved the fort, he said, and must keep it.\nIt held for thirty-three months in all. In December 1698 it fell. By then there were fifteen people inside.",
+     "text": "The Portuguese had lost the fort before. In 1696 an army from Oman sat down outside the walls. At one time no Portuguese was left inside to command. A Swahili prince, Dau of Faza, held the place with seventeen Swahili, four other Africans, a few women and a Portuguese boy of eleven.\nWhen help came, he held out the keys. The new commander would not take them. The prince had saved the fort, he said, and must keep it.\nIt held for thirty-three months in all. In December 1698 it fell. By then there were fifteen people inside.",
      "size": 12.6,
      "leading": 1.3,
      "columns": 2,
@@ -2961,14 +2852,14 @@
      "color": "ink"
     },
     {
-     "id": "0v326wh41lf",
+     "id": "qbtfnxor1tt",
      "type": "body",
      "x": 186,
      "y": 456,
      "w": 136,
      "h": 9,
      "locked": false,
-     "text": "Mombasa in the 1630s, with the fort and its four corners. Drawn for the King of Portugal by Pedro Barreto de Resende. Public Library of Évora.",
+     "text": "Mombasa in the 1630s, with the fort and its four corners. Drawn for the King of Portugal by Pedro Barreto de Resende. Public Library of Évora. Rice laid out by The World Post.",
      "size": 8.4,
      "leading": 1.35,
      "columns": 1,
@@ -2986,10 +2877,10 @@
    ]
   },
   {
-   "id": "q0vnv2qg1lf",
+   "id": "1xkxurkl1tt",
    "blocks": [
     {
-     "id": "8ew5pv4m1lf",
+     "id": "1mzn76ec1tt",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3005,7 +2896,7 @@
      "color": "ink"
     },
     {
-     "id": "59ff9pk31lf",
+     "id": "eotta9jx1tt",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -3026,7 +2917,7 @@
      "naturalH": 21454
     },
     {
-     "id": "iktsh4p31lf",
+     "id": "hzea29ps1tt",
      "type": "headline",
      "x": 62,
      "y": 270,
@@ -3045,14 +2936,14 @@
      "fit": true
     },
     {
-     "id": "9jsoy36m1lf",
+     "id": "okbupgch1tt",
      "type": "body",
      "x": 62,
      "y": 352,
      "w": 260,
      "h": 84,
      "locked": false,
-     "text": "There was a rule for the last fifty yards. If one man slipped, the next man on the rope had to jump off the other side.\nEarly in 1959 Kisoi Munyao stood on Mount Kenya and listened to this. He had been a cook, and he had never climbed on ice in his life. Nor had Peter Fullerton, beside him. In front of them a wall of ice fell away on both sides. Beyond it was Batian, the highest point in the country. Another man went first and cut the steps. Munyao put his feet in them. It took a quarter of an hour.\nNo African is known to have stood there before him. Nobody had thought of bringing a flag. But somebody had left an old T-shirt on the top, and a piece of bamboo. Up it went. “Tumeshinda!” they shouted. We have won.\nThey had climbed in memory of Arthur Firmin of Nairobi. Munyao had been his cook, and Firmin had taught him to climb. In 1943 Firmin was one of four men who went up and fetched down the Italians’ flag from page 10.\nNearly five years later Kenya became independent, and this time there was a real flag. On that night in December 1963 Munyao took it up the mountain. One of his friends felt in his rucksack and brought out a bottle of Cointreau.\nIn Nairobi a loudspeaker told a crowded arena that he had done it. Fullerton was in the crowd. He never forgot the roar. And Munyao, says The Standard of Nairobi, spoke into his radio.",
+     "text": "There was a rule for the last fifty yards. If one man slipped, the next man on the rope had to jump off the other side.\nEarly in 1959 Kisoi Munyao stood on Mount Kenya and listened to this. He had been a cook, and he had never climbed on ice in his life. Nor had Peter Fullerton, beside him. In front of them a knife-edge of ice fell away on both sides. Beyond it was Batian, the highest point in the country. Another man went first and cut the steps. Munyao put his feet in them. It took a quarter of an hour.\nNo African is known to have stood there before him. Nobody had thought of bringing a flag. But somebody had left an old T-shirt on the top, and a piece of bamboo. Up it went. “Tumeshinda!” they shouted. We have won.\nThey had climbed in memory of Arthur Firmin of Nairobi. Munyao had been his cook, and Firmin had taught him to climb. In 1943 Firmin was one of four men who went up and fetched down the Italians’ flag from page 10.\nNearly five years later Kenya became independent, and this time there was a real flag. On that night in December 1963 Munyao took it up the mountain. One of his friends felt in his rucksack and brought out a bottle of Cointreau.\nIn Nairobi a loudspeaker told a crowded arena that he had done it. Fullerton was in the crowd. He never forgot the roar. And Munyao, says The Standard of Nairobi, spoke into his radio.",
      "size": 13,
      "leading": 1.31,
      "columns": 3,
@@ -3067,7 +2958,7 @@
      "color": "ink"
     },
     {
-     "id": "eiqrgb261lf",
+     "id": "c02aowt21tt",
      "type": "headline",
      "x": 62,
      "y": 440,
@@ -3086,7 +2977,7 @@
      "fit": true
     },
     {
-     "id": "wr025jow1lf",
+     "id": "3hn66m261tt",
      "type": "body",
      "x": 62,
      "y": 459.5,
@@ -3111,10 +3002,10 @@
    ]
   },
   {
-   "id": "0jiew9us1lg",
+   "id": "yzzzw3bx1tt",
    "blocks": [
     {
-     "id": "xfjojq5i1lf",
+     "id": "b24x94te1tt",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3130,7 +3021,7 @@
      "color": "ink"
     },
     {
-     "id": "7dh5825s1lf",
+     "id": "0b1kl4dx1tt",
      "type": "image",
      "x": 200,
      "y": 88,
@@ -3151,7 +3042,7 @@
      "naturalH": 8303
     },
     {
-     "id": "84uxeb651lf",
+     "id": "99elf9pq1tt",
      "type": "headline",
      "x": 10,
      "y": 17,
@@ -3170,7 +3061,7 @@
      "fit": true
     },
     {
-     "id": "cefzstac1lf",
+     "id": "j3sjfikd1tt",
      "type": "body",
      "x": 10,
      "y": 95,
@@ -3192,7 +3083,7 @@
      "color": "ink"
     },
     {
-     "id": "pw9f5h671lf",
+     "id": "w3lnfr8j1tt",
      "type": "rule",
      "x": 10,
      "y": 266,
@@ -3205,7 +3096,7 @@
      "color": "#141211"
     },
     {
-     "id": "ium5ddc21lf",
+     "id": "6ogqab071tt",
      "type": "headline",
      "x": 10,
      "y": 268,
@@ -3224,14 +3115,14 @@
      "fit": false
     },
     {
-     "id": "kacn70vh1lf",
+     "id": "lq8j215k1tt",
      "type": "body",
      "x": 10,
      "y": 288,
      "w": 88,
      "h": 84,
      "locked": false,
-     "text": "2 tins (400 g each) of red kidney beans, or 250 g dried\n400 g white maize, cooked, or frozen sweetcorn\n2 tablespoons of oil\n1 large onion, chopped\n2 cloves of garlic\n3 tomatoes, chopped\n2 potatoes and 2 carrots, in small cubes\n300 ml water\n1 teaspoon of salt\n150 g kale or cabbage, shredded finely",
+     "text": "2 tins (400 g each) of red kidney beans, or 250 g dried\n400 g white maize, cooked, or frozen sweetcorn\n2 tablespoons of oil\n1 large onion, chopped\n2 cloves of garlic, chopped\n3 tomatoes, chopped\n2 potatoes and 2 carrots, in small cubes\n300 ml water\n1 teaspoon of salt\n150 g kale or cabbage, shredded finely",
      "size": 12.6,
      "leading": 1.27,
      "columns": 1,
@@ -3248,14 +3139,14 @@
      "hyphens": false
     },
     {
-     "id": "osr9o1t91lf",
+     "id": "d3acptta1tt",
      "type": "body",
      "x": 106,
      "y": 288,
      "w": 216,
      "h": 83,
      "locked": false,
-     "text": "Dried beans first: soak them overnight, and throw that water away. Boil them hard in fresh water for thirty minutes, then gently until they are soft, about an hour more. Do not skip the hard boil. Half-cooked kidney beans can make you ill. Never put dried beans straight into a slow cooker. Tinned beans need none of this.\nFry the onion in the oil for eight minutes, until it is golden. Add the garlic, and a minute later the tomatoes. Give them five minutes. Add the potatoes, the carrots, the salt and the water. Put on the lid for fifteen minutes. Add the beans and the maize, and cook for ten minutes more. Stir in the greens for the last three. It is better tomorrow.",
+     "text": "Dried beans first: soak them overnight, and throw that water away. Boil them hard in fresh water for thirty minutes, then gently until they are soft, about an hour more. Do not skip the hard boil. Half-cooked kidney beans can make you ill. Never put dried beans straight into a slow cooker. Tinned beans need none of this.\nFry the onion in the oil for eight minutes, until it is golden. Add the garlic, and a minute later the tomatoes. Give them five minutes. Add the potatoes, the carrots, the salt and the water. Bring it to the boil, turn it down, and put on the lid for fifteen minutes. Add the beans and the maize, and cook for ten minutes more. Stir in the greens for the last three. It is better tomorrow.",
      "size": 15.2,
      "leading": 1.31,
      "columns": 2,
@@ -3270,7 +3161,7 @@
      "color": "ink"
     },
     {
-     "id": "ix4fnv8v1lf",
+     "id": "2oxk25pk1tt",
      "type": "rule",
      "x": 10,
      "y": 373,
@@ -3283,7 +3174,7 @@
      "color": "#141211"
     },
     {
-     "id": "c128ab1k1lf",
+     "id": "xjyqfvd01tt",
      "type": "headline",
      "x": 10,
      "y": 375.5,
@@ -3302,7 +3193,7 @@
      "fit": false
     },
     {
-     "id": "zgys7t8v1lf",
+     "id": "mcvxf5if1tt",
      "type": "headline",
      "x": 10,
      "y": 383,
@@ -3321,7 +3212,7 @@
      "fit": true
     },
     {
-     "id": "dhsydxm91lf",
+     "id": "b4vm5jvd1tt",
      "type": "headline",
      "x": 10,
      "y": 406,
@@ -3340,7 +3231,7 @@
      "fit": false
     },
     {
-     "id": "oyabx95z1lg",
+     "id": "7kv36ore1tt",
      "type": "image",
      "x": 56,
      "y": 407,
@@ -3361,7 +3252,7 @@
      "naturalH": 1918
     },
     {
-     "id": "6w9vg56t1lg",
+     "id": "0oyaj48m1tt",
      "type": "body",
      "x": 56,
      "y": 450,
@@ -3384,7 +3275,7 @@
      "hyphens": false
     },
     {
-     "id": "dy98i55v1lg",
+     "id": "88lfq90t1tt",
      "type": "body",
      "x": 236,
      "y": 405,
@@ -3408,10 +3299,10 @@
    ]
   },
   {
-   "id": "nq7499kb1m6",
+   "id": "hq01ro3r1up",
    "blocks": [
     {
-     "id": "ybcy5hak1lg",
+     "id": "opsgwk5k1tt",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3427,7 +3318,7 @@
      "color": "ink"
     },
     {
-     "id": "b2yn9u3u1lg",
+     "id": "a86kp4zj1tt",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -3443,7 +3334,7 @@
      "frame": "none"
     },
     {
-     "id": "11vsa1ip1lg",
+     "id": "xdtthvxx1tt",
      "type": "image",
      "x": 134,
      "y": 66,
@@ -3464,7 +3355,7 @@
      "naturalH": 2197
     },
     {
-     "id": "ezbnk9yf1m5",
+     "id": "81uzhcq21un",
      "type": "headline",
      "x": 18,
      "y": 19,
@@ -3483,15 +3374,15 @@
      "fit": true
     },
     {
-     "id": "w4fmyzmz1m5",
+     "id": "1w6k3xky1un",
      "type": "headline",
      "x": 18,
-     "y": 58,
-     "w": 108,
-     "h": 42,
+     "y": 57,
+     "w": 114,
+     "h": 45,
      "locked": false,
-     "text": "That was the rule of the Nandi. You call out “Tongoch!” Everybody answers “Cho!” Then you ask. Here are nine.",
-     "size": 21,
+     "text": "That was the rule of the Nandi. You call out “Tongoch!” Everybody answers “Cho!” Then you ask. Here are nine, from the Nandi, the Maasai and Mombasa.",
+     "size": 20,
      "align": "left",
      "font": "headline",
      "weight": 400,
@@ -3502,7 +3393,7 @@
      "fit": false
     },
     {
-     "id": "2h1sot6h1m5",
+     "id": "vj6ibope1un",
      "type": "headline",
      "x": 18,
      "y": 104,
@@ -3521,7 +3412,7 @@
      "fit": false
     },
     {
-     "id": "4hvmlvp91m5",
+     "id": "3gvulndv1un",
      "type": "headline",
      "x": 26,
      "y": 104,
@@ -3540,7 +3431,7 @@
      "fit": false
     },
     {
-     "id": "ozsthao41m5",
+     "id": "7towhkr11un",
      "type": "headline",
      "x": 18,
      "y": 124.458496,
@@ -3559,7 +3450,7 @@
      "fit": false
     },
     {
-     "id": "i56avly81m5",
+     "id": "cmpru8m51un",
      "type": "headline",
      "x": 26,
      "y": 124.458496,
@@ -3578,7 +3469,7 @@
      "fit": false
     },
     {
-     "id": "pw6a0hnd1m5",
+     "id": "q4tletrh1un",
      "type": "headline",
      "x": 18,
      "y": 144.916992,
@@ -3597,7 +3488,7 @@
      "fit": false
     },
     {
-     "id": "l186p52h1m5",
+     "id": "14b31tvb1un",
      "type": "headline",
      "x": 26,
      "y": 144.916992,
@@ -3616,7 +3507,7 @@
      "fit": false
     },
     {
-     "id": "2i3bax7k1m5",
+     "id": "fujj93et1un",
      "type": "headline",
      "x": 18,
      "y": 165.375488,
@@ -3635,7 +3526,7 @@
      "fit": false
     },
     {
-     "id": "o85huiyf1m5",
+     "id": "04m6ielc1un",
      "type": "headline",
      "x": 26,
      "y": 165.375488,
@@ -3654,7 +3545,7 @@
      "fit": false
     },
     {
-     "id": "fyho3k241m5",
+     "id": "76yvuwwc1un",
      "type": "headline",
      "x": 18,
      "y": 185.833984,
@@ -3673,7 +3564,7 @@
      "fit": false
     },
     {
-     "id": "rvbu0dhd1m5",
+     "id": "zefj10ns1un",
      "type": "headline",
      "x": 26,
      "y": 185.833984,
@@ -3692,7 +3583,7 @@
      "fit": false
     },
     {
-     "id": "327avdjs1m5",
+     "id": "77hyu1jm1un",
      "type": "headline",
      "x": 18,
      "y": 215.521728,
@@ -3711,7 +3602,7 @@
      "fit": false
     },
     {
-     "id": "5fhmsgao1m5",
+     "id": "03104usl1un",
      "type": "headline",
      "x": 26,
      "y": 215.521728,
@@ -3730,7 +3621,7 @@
      "fit": false
     },
     {
-     "id": "xc8e8kmy1m5",
+     "id": "7sjshpft1un",
      "type": "headline",
      "x": 18,
      "y": 245.209472,
@@ -3749,7 +3640,7 @@
      "fit": false
     },
     {
-     "id": "q00ufnwt1m5",
+     "id": "97nobe2d1un",
      "type": "headline",
      "x": 26,
      "y": 245.209472,
@@ -3768,7 +3659,7 @@
      "fit": false
     },
     {
-     "id": "otlt3byd1m5",
+     "id": "j2ghl6rf1un",
      "type": "headline",
      "x": 18,
      "y": 265.66796800000003,
@@ -3787,7 +3678,7 @@
      "fit": false
     },
     {
-     "id": "43hiwt871m5",
+     "id": "mzr36d9r1un",
      "type": "headline",
      "x": 26,
      "y": 265.66796800000003,
@@ -3806,7 +3697,7 @@
      "fit": false
     },
     {
-     "id": "3vlwselx1m5",
+     "id": "05h1pusb1un",
      "type": "headline",
      "x": 134,
      "y": 261,
@@ -3825,7 +3716,7 @@
      "fit": false
     },
     {
-     "id": "df8jej641m5",
+     "id": "8kgps2hb1un",
      "type": "headline",
      "x": 144,
      "y": 261,
@@ -3844,14 +3735,14 @@
      "fit": false
     },
     {
-     "id": "x85g7qxh1m5",
+     "id": "u1i7quh31un",
      "type": "body",
      "x": 18,
      "y": 302.5,
      "w": 296,
      "h": 5,
      "locked": false,
-     "text": "One of the answers is on this page. The Moon as it comes up over Kenya. Picture: NASA Goddard Space Flight Center.",
+     "text": "One of the answers is in the picture. The Moon as it comes up over Kenya. Picture: NASA Goddard Space Flight Center.",
      "size": 8.4,
      "leading": 1.35,
      "columns": 1,
@@ -3867,7 +3758,7 @@
      "hyphens": false
     },
     {
-     "id": "c7beog101m5",
+     "id": "sow7qq0e1un",
      "type": "headline",
      "x": 10,
      "y": 314,
@@ -3886,7 +3777,7 @@
      "fit": false
     },
     {
-     "id": "9qc474fd1m5",
+     "id": "3rw5zyx11un",
      "type": "body",
      "x": 10,
      "y": 328,
@@ -3908,7 +3799,7 @@
      "color": "ink"
     },
     {
-     "id": "twvjus3i1m5",
+     "id": "33joozv61un",
      "type": "headline",
      "x": 10,
      "y": 396,
@@ -3927,7 +3818,7 @@
      "fit": false
     },
     {
-     "id": "228uk5001m5",
+     "id": "wzpqe7cu1un",
      "type": "image",
      "x": 72,
      "y": 409.5,
@@ -3948,7 +3839,7 @@
      "naturalH": 189
     },
     {
-     "id": "gk7h5pz61m6",
+     "id": "hmf6g2vz1un",
      "type": "image",
      "x": 92,
      "y": 409.5,
@@ -3969,7 +3860,7 @@
      "naturalH": 189
     },
     {
-     "id": "baqdfv1t1m6",
+     "id": "5g1wm2l81uo",
      "type": "body",
      "x": 72,
      "y": 426.3,
@@ -3992,7 +3883,7 @@
      "hyphens": false
     },
     {
-     "id": "5mw2i2sb1m6",
+     "id": "50nw70791uo",
      "type": "body",
      "x": 92,
      "y": 426.3,
@@ -4015,7 +3906,7 @@
      "hyphens": false
     },
     {
-     "id": "8q14lts41m6",
+     "id": "6ehn2y8r1uo",
      "type": "body",
      "x": 10,
      "y": 409,
@@ -4037,7 +3928,7 @@
      "color": "ink"
     },
     {
-     "id": "xiqek4601m6",
+     "id": "cs3k8mty1uo",
      "type": "headline",
      "x": 117,
      "y": 314,
@@ -4056,7 +3947,7 @@
      "fit": false
     },
     {
-     "id": "x6rsibwo1m6",
+     "id": "id46qmcy1uo",
      "type": "image",
      "x": 129,
      "y": 325,
@@ -4077,7 +3968,7 @@
      "naturalH": 3552
     },
     {
-     "id": "6p1blt0r1m6",
+     "id": "noj2wryu1up",
      "type": "body",
      "x": 117,
      "y": 400,
@@ -4101,7 +3992,7 @@
      "hyphens": false
     },
     {
-     "id": "4mrvaaa91m6",
+     "id": "00b2s9ht1up",
      "type": "headline",
      "x": 224,
      "y": 314,
@@ -4120,7 +4011,7 @@
      "fit": false
     },
     {
-     "id": "tiwyk8mb1m6",
+     "id": "mh5721711up",
      "type": "body",
      "x": 224,
      "y": 329,
@@ -4144,7 +4035,7 @@
      "hyphens": false
     },
     {
-     "id": "ccw7dego1m6",
+     "id": "g2zc9fme1up",
      "type": "body",
      "x": 276,
      "y": 329,
@@ -4168,14 +4059,14 @@
      "hyphens": false
     },
     {
-     "id": "xj2ei7iw1m6",
+     "id": "w3fxksx51up",
      "type": "body",
      "x": 224,
      "y": 423,
      "w": 98,
      "h": 18,
      "locked": false,
-     "text": "Eight Swahili proverbs, collected by W. E. Taylor at Mombasa and printed in 1891, cut in half. What does become of the man with two horses?",
+     "text": "Eight Swahili proverbs, collected by W. E. Taylor at Mombasa and printed in 1891, cut in half. So what becomes of the man with two horses?",
      "size": 11.4,
      "leading": 1.28,
      "columns": 1,
@@ -4190,7 +4081,7 @@
      "color": "ink"
     },
     {
-     "id": "t5j4yar01m6",
+     "id": "pctnt3x01up",
      "type": "rule",
      "x": 10,
      "y": 445,
@@ -4203,7 +4094,7 @@
      "color": "#141211"
     },
     {
-     "id": "d4opecvt1m6",
+     "id": "spvqelaj1up",
      "type": "body",
      "x": 10,
      "y": 448,
@@ -4229,10 +4120,10 @@
    ]
   },
   {
-   "id": "iskhxqz91n4",
+   "id": "19i0sqex1vw",
    "blocks": [
     {
-     "id": "md26gx2z1m6",
+     "id": "ybndi9bk1up",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -4248,7 +4139,7 @@
      "color": "ink"
     },
     {
-     "id": "oxyon00j1m6",
+     "id": "muaxdj941up",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -4264,7 +4155,7 @@
      "frame": "none"
     },
     {
-     "id": "gp88yb2v1m6",
+     "id": "aq2mlirh1up",
      "type": "headline",
      "x": 18,
      "y": 19,
@@ -4283,12 +4174,12 @@
      "fit": true
     },
     {
-     "id": "gzg278ng1m6",
+     "id": "mdmg3o5r1up",
      "type": "image",
      "x": 18,
-     "y": 82,
+     "y": 69,
      "w": 296,
-     "h": 128.93,
+     "h": 141.99,
      "locked": false,
      "src": "issues/009-kenya/images/n16-princess.jpg",
      "fit": "cover",
@@ -4300,11 +4191,11 @@
      "treatment": "none",
      "captionSize": 8,
      "showCaption": false,
-     "naturalW": 3608,
-     "naturalH": 1550
+     "naturalW": 3152,
+     "naturalH": 1512
     },
     {
-     "id": "creysv3v1n4",
+     "id": "0fforqtm1vv",
      "type": "body",
      "x": 18,
      "y": 212.5,
@@ -4327,7 +4218,7 @@
      "hyphens": false
     },
     {
-     "id": "w1buidaj1n4",
+     "id": "vot7dru71vw",
      "type": "headline",
      "x": 18,
      "y": 220,
@@ -4346,7 +4237,7 @@
      "fit": false
     },
     {
-     "id": "cu8kszyg1n4",
+     "id": "nny0yb0f1vw",
      "type": "headline",
      "x": 230,
      "y": 220,
@@ -4365,7 +4256,7 @@
      "fit": true
     },
     {
-     "id": "6rdjty4h1n4",
+     "id": "3iexebn41vw",
      "type": "headline",
      "x": 218,
      "y": 263,
@@ -4384,7 +4275,7 @@
      "fit": false
     },
     {
-     "id": "ig6kn9lo1n4",
+     "id": "yfncvbey1vw",
      "type": "headline",
      "x": 10,
      "y": 286,
@@ -4403,7 +4294,7 @@
      "fit": true
     },
     {
-     "id": "wzbk83ee1n4",
+     "id": "sdfe5a8x1vw",
      "type": "headline",
      "x": 10,
      "y": 306,
@@ -4422,7 +4313,7 @@
      "fit": false
     },
     {
-     "id": "gz6lo3om1n4",
+     "id": "00qljk1g1vw",
      "type": "headline",
      "x": 116,
      "y": 306,
@@ -4441,7 +4332,7 @@
      "fit": false
     },
     {
-     "id": "z2tsjntf1n4",
+     "id": "q9xx3c3f1vw",
      "type": "headline",
      "x": 222,
      "y": 306,
@@ -4460,7 +4351,7 @@
      "fit": false
     },
     {
-     "id": "xelw2iwj1n4",
+     "id": "x52iqppg1vw",
      "type": "rule",
      "x": 10,
      "y": 372,
@@ -4473,7 +4364,7 @@
      "color": "#141211"
     },
     {
-     "id": "4mr2knl81n4",
+     "id": "elyt3x841vw",
      "type": "headline",
      "x": 10,
      "y": 377,
@@ -4492,7 +4383,7 @@
      "fit": false
     },
     {
-     "id": "miussecj1n4",
+     "id": "fnlfye4u1vw",
      "type": "headline",
      "x": 117,
      "y": 377,
@@ -4511,7 +4402,7 @@
      "fit": false
     },
     {
-     "id": "lx2ncpxe1n4",
+     "id": "gy5v1ouv1vw",
      "type": "headline",
      "x": 224,
      "y": 377,
@@ -4530,7 +4421,7 @@
      "fit": false
     },
     {
-     "id": "n5rfm75m1n4",
+     "id": "fzx8fgje1vw",
      "type": "body",
      "x": 10,
      "y": 391,
@@ -4552,7 +4443,7 @@
      "color": "ink"
     },
     {
-     "id": "my8jlu4q1n4",
+     "id": "77xn8vd61vw",
      "type": "body",
      "x": 117,
      "y": 391,
@@ -4574,7 +4465,7 @@
      "color": "ink"
     },
     {
-     "id": "sscjivas1n4",
+     "id": "owub2rfu1vw",
      "type": "body",
      "x": 224,
      "y": 390,
@@ -4600,6 +4491,6 @@
  ],
  "library": {
   "key": "009-kenya",
-  "revision": "2026-12-30T18:08:39Z"
+  "revision": "2026-12-30T18:28:52Z"
  }
 }

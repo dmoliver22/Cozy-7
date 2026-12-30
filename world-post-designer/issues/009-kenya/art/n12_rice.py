@@ -35,6 +35,12 @@ spill(150, trail)
 def edge():
     a = rng.uniform(0, 2 * math.pi); r = rng.normal(0, 1); i = rng.integers(0, len(OUT)); (x0, y0), (x1, y1) = OUT[i], OUT[(i + 1) % len(OUT)]; t = rng.uniform(); return x0 + (x1 - x0) * t + rng.normal(0, 3.2), y0 + (y1 - y0) * t + rng.normal(0, 3.2)
 spill(300, edge)
+def clear(p):                                                                  # nothing lies under the words or under the caption: such a grain is pushed aside, never taken away
+    x, y = p
+    if 60 < x < 154 and 46 < y < 152 and court_[int(y * q), int(x * q)]: x = 57.5 if x < 107 else 156.0
+    if x < 98 and y > 212: y = 209.0
+    return x, y
+order = [(clear(p), z) for p, z in order]
 img = np.zeros((ny, nx, 3), np.float32); base = np.array([20, 18, 17], np.float32) / 255; img[:] = base ** 2.2
 L = np.array([-.52, -.62, .59]); L = L / np.linalg.norm(L); HV = (L + np.array([0, 0, 1])); HV = HV / np.linalg.norm(HV)
 def grain(x, y, z):

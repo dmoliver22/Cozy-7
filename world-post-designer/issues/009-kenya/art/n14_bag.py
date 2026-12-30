@@ -15,13 +15,13 @@ D = dense(OUT); near = lambda q: np.sqrt(((D[None] - np.atleast_2d(q)[:, None]) 
 top = lambda x: 82 + 5.5 * math.sin((x - 20) / 19) + 3.0 * math.sin(x / 7.0 + 1)         # how high the beans lie
 # places: three sweeps, the back ones first, so that no hole is left
 items = []
-for sweep, gap in ((0, 8.2), (1, 7.4)):
+for sweep, gap in ((0, 10.6), (1, 10.2)):
     pts = []
     for _ in range(26000):
         p = np.array([rng.uniform(8, 116), rng.uniform(74, 172)])
         if p[1] < top(p[0]) + (3.5 if sweep else 5): continue
         if pts and (((np.array(pts) - p) ** 2).sum(1).min() < gap ** 2): continue
-        if not inside_poly(p, D)[0] or near(p)[0] < 3.7: continue
+        if not inside_poly(p, D)[0] or near(p)[0] < 5: continue
         pts.append(p)
     pts.sort(key=lambda p: p[1] + rng.uniform(-9, 9)); items += [(p, sweep) for p in pts]
 def put(P, x, y, r, s=1.0):
@@ -31,29 +31,23 @@ def bean(x, y, r, s):
     a(f'<path d="{smooth(B)}" fill="{RED}" stroke="{INK}" stroke-width=".62"/>')
     a(f'<path d="{smooth(put([(-5.0, -2.6), (-2.6, -3.0), (0, -3.0)], x, y, r, s), False)}" fill="none" stroke="{WHITE}" stroke-width=".72" stroke-linecap="round"/>')
     a(f'<path d="{smooth(put([(-1.5, 3.05), (0, 2.75), (1.5, 3.05)], x, y, r, s), False)}" fill="none" stroke="{WHITE}" stroke-width="1.1" stroke-linecap="round"/>')
-def maize(x, y, r, s):
-    j = rng.uniform(-.35, .35, 8); K = [(-4.7 + j[0], -4.1), (-2.2, -5.5 + j[1]), (0, -5.1 + j[2] * .6), (2.3, -5.6 + j[3]), (4.8 + j[4], -4.0), (4.6, -.6 + j[5]), (2.9 + j[6] * .5, 3.4), (1.25, 5.9), (0, 6.5), (-1.25, 5.9), (-2.9, 3.3 + j[7]), (-4.6, -.8)]
-    a(f'<path d="{smooth(put(K, x, y, r, s))}" fill="{WHITE}" stroke="{INK}" stroke-width=".62" stroke-linejoin="round"/>')
-    a(f'<path d="{smooth(put([(-2.9, -3.5), (-1.2, -2.6), (1.1, -2.6), (2.8, -3.6)], x, y, r, s), False)}" fill="none" stroke="{INK}" stroke-width=".5" stroke-linecap="round"/>')          # the dent in the crown
-    a(f'<path d="{smooth(put([(-1.5, 4.1), (-1.9, 1.6), (0, -.2), (1.9, 1.6), (1.5, 4.1)], x, y, r, s), False)}" fill="none" stroke="{INK}" stroke-width=".42" stroke-linecap="round"/>')      # the germ
-    a(f'<path d="{smooth(put([(-1.15, 5.7), (0, 5.2), (1.15, 5.7), (0, 6.5)], x, y, r, s))}" fill="{INK}"/>')
-    for k in range(3): u = 3.9 - k * .75; a(f'<path d="{smooth(put([(u, -2.9 + k * .3), (u - .15, -.6), (u - 1.0, 2.0 - k * .5)], x, y, r, s), False)}" fill="none" stroke="{INK}" stroke-width=".3"/>')
+def maize(x, y, r, s):                                        # as wide as it is long, a dent in the crown, a blunt foot, and the pale germ
+    j = rng.uniform(-.3, .3, 8); K = [(-5.0 + j[0], -3.7), (-3.0, -5.1 + j[1]), (0, -4.3 + j[2] * .5), (3.0, -5.1 + j[3]), (5.0 + j[4], -3.7), (5.1, -.6 + j[5]), (3.9 + j[6] * .5, 2.9), (2.5, 4.9), (0, 5.3), (-2.5, 4.9), (-3.9, 2.9 + j[7]), (-5.1, -.6)]
+    a(f'<path d="{smooth(put(K, x, y, r, s))}" fill="{CREAM}" stroke="{INK}" stroke-width=".7" stroke-linejoin="round"/>')
+    a(f'<path d="{smooth(put([(0, .5), (.95, 1.2), (1.1, 2.4), (.7, 3.5), (0, 3.8), (-.7, 3.5), (-1.1, 2.4), (-.95, 1.2)], x, y, r, s))}" fill="{WHITE}" stroke="#8c877d" stroke-width=".34"/>')
 a(f'<defs><clipPath id="b"><path d="{smooth(OUT)}"/></clipPath></defs><path d="{smooth(OUT)}" fill="{WHITE}"/><g clip-path="url(#b)">')
 xs = np.linspace(4, 120, 60); a(f'<path d="M4,176L' + ' '.join(f'{x:.1f},{top(x) + 5:.2f}' for x in xs) + f'L120,176Z" fill="{INK}"/>')
 kind = {}; nb = nm = 0
 for i, (p, sw) in enumerate(items):
-    prev = [k for q, k in kind.values() if ((q - p) ** 2).sum() < 11.5 ** 2]; red = rng.random() < (.80 if prev.count(1) == 0 else .42 if prev.count(1) == 1 else .12); kind[i] = (p, int(red))
-    ang = rng.uniform(0, 2 * math.pi); s = rng.uniform(.93, 1.07)
+    prev = [k for q, k in kind.values() if ((q - p) ** 2).sum() < 15.5 ** 2]; red = rng.random() < (1 if prev.count(1) < 2 else .62 if prev.count(1) == 2 else .22); kind[i] = (p, int(red))
+    ang = rng.uniform(0, 2 * math.pi); s = rng.uniform(1.26, 1.42)
     if red: bean(*p, ang, s); nb += sw
     else: maize(*p, ang, s); nm += sw
 a('</g>')
 # the plastic: light catching it, and the creases that run down from the knot
-def glint(P, w):                                              # a sliver of light: pointed at both ends
-    Q = dense(np.vstack([P, P[::-1]]))[:14 * (len(P) - 1)]; d = np.gradient(Q, axis=0); d /= np.linalg.norm(d, axis=1)[:, None]; n = np.stack([-d[:, 1], d[:, 0]], 1) * (np.sin(np.linspace(0, math.pi, len(Q))) ** .7 * w / 2)[:, None]
-    a('<path d="M' + 'L'.join(f'{x:.2f},{y:.2f}' for x, y in np.vstack([Q + n, (Q - n)[::-1]])) + f'Z" fill="{WHITE}" stroke="{INK}" stroke-width=".5" stroke-linejoin="round"/>')
-for P, w in (([(17.6, 88), (15.4, 108), (15.6, 130), (19.0, 152)], 4.2), ([(23.6, 92), (22.0, 106), (22.4, 120)], 1.7), ([(103.6, 84), (108.8, 102), (109.6, 124)], 2.6), ([(98, 163.6), (84, 167.0), (68, 168.2)], 2.0)): glint(np.array(P, float), w)
-for P, w in (([(59.5, 38), (52, 50), (41, 63), (30, 77)], .55), ([(60.6, 38), (56, 54), (50.5, 68), (46, 80)], .75), ([(61.8, 38), (61.4, 52), (62.5, 66), (61.2, 79)], .5), ([(63.4, 38), (68, 53), (73, 66), (76.4, 78)], .75), ([(64.6, 38), (73, 51), (84, 64), (94, 78)], .55), ([(58.8, 40), (48.6, 51), (35, 62), (24, 75)], .35), ([(65.4, 40), (76, 51), (90, 62.4), (100.6, 74)], .35), ([(61, 38), (58.8, 54), (56, 66)], .35), ([(62.8, 38), (65.4, 52), (67.6, 62)], .35),
-             ([(12.8, 164.8), (17, 160.4), (19.4, 154)], .45), ([(13.4, 165.4), (20, 163.4), (26, 163.8)], .45), ([(112, 165.2), (107.6, 160.4), (105.6, 154)], .45), ([(111.6, 165.8), (104.6, 163.8), (99, 164.4)], .45)):
+for P, w in (([(18.4, 92), (16.4, 110), (16.8, 130), (19.4, 148)], 3.6), ([(107.0, 92), (109.4, 108), (108.8, 126)], 2.6)):      # two broad lights on the plastic, no outline
+    a(f'<path d="{smooth(P, False)}" fill="none" stroke="{WHITE}" stroke-width="{w}" stroke-linecap="round" opacity=".92"/>')
+for P, w in (([(59.5, 38), (52, 50), (41, 63), (30, 77)], .55), ([(60.6, 38), (56, 54), (50.5, 68), (46, 80)], .75), ([(61.8, 38), (61.4, 52), (62.5, 66), (61.2, 79)], .5), ([(63.4, 38), (68, 53), (73, 66), (76.4, 78)], .75), ([(64.6, 38), (73, 51), (84, 64), (94, 78)], .55), ([(58.8, 40), (48.6, 51), (35, 62), (24, 75)], .35), ([(65.4, 40), (76, 51), (90, 62.4), (100.6, 74)], .35), ([(61, 38), (58.8, 54), (56, 66)], .35), ([(62.8, 38), (65.4, 52), (67.6, 62)], .35)):
     a(f'<path d="{smooth(P, False)}" fill="none" stroke="{WHITE}" stroke-width="{w + 1.1}" stroke-linecap="round"/><path d="{smooth(P, False)}" fill="none" stroke="{INK}" stroke-width="{w}" stroke-linecap="round"/>')
 a(f'<path d="{smooth(OUT)}" fill="none" stroke="{INK}" stroke-width="1.15" stroke-linejoin="round"/>')
 # the twist above the beans, the knot, and the loose end

@@ -16,11 +16,11 @@ export default [
   rule(10, 266, 312, { thickness: 1 }),
   set('Now cook what was in the bag. It feeds four.', 10, 268, 312, 18, 40, { color: RED }),
   text([
-    '2 tins (400 g each) of red kidney beans, or 250 g dried', '400 g white maize, cooked, or frozen sweetcorn', '2 tablespoons of oil', '1 large onion, chopped', '2 cloves of garlic', '3 tomatoes, chopped', '2 potatoes and 2 carrots, in small cubes', '300 ml water', '1 teaspoon of salt', '150 g kale or cabbage, shredded finely',
+    '2 tins (400 g each) of red kidney beans, or 250 g dried', '400 g white maize, cooked, or frozen sweetcorn', '2 tablespoons of oil', '1 large onion, chopped', '2 cloves of garlic, chopped', '3 tomatoes, chopped', '2 potatoes and 2 carrots, in small cubes', '300 ml water', '1 teaspoon of salt', '150 g kale or cabbage, shredded finely',
   ], 10, 288, 88, 84, 1, { size: 12.6, leading: 1.27, ...list }),
   text([
     'Dried beans first: soak them overnight, and throw that water away. Boil them hard in fresh water for thirty minutes, then gently until they are soft, about an hour more. Do not skip the hard boil. Half-cooked kidney beans can make you ill. Never put dried beans straight into a slow cooker. Tinned beans need none of this.',
-    'Fry the onion in the oil for eight minutes, until it is golden. Add the garlic, and a minute later the tomatoes. Give them five minutes. Add the potatoes, the carrots, the salt and the water. Put on the lid for fifteen minutes. Add the beans and the maize, and cook for ten minutes more. Stir in the greens for the last three. It is better tomorrow.',
+    'Fry the onion in the oil for eight minutes, until it is golden. Add the garlic, and a minute later the tomatoes. Give them five minutes. Add the potatoes, the carrots, the salt and the water. Bring it to the boil, turn it down, and put on the lid for fifteen minutes. Add the beans and the maize, and cook for ten minutes more. Stir in the greens for the last three. It is better tomorrow.',
   ], 106, 288, 216, 83, 2, { size: 15.2, leading: 1.31, gutter: 8 }),
   rule(10, 373, 312, { thickness: 1 }),
   set('The month ahead: September 2027', 10, 375.5, 200, 9, 17, { color: RED }),

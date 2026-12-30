@@ -34,7 +34,7 @@ for w_, c in ((17, .12), (12.4, .15), (8.4, .18), (5, .21), (2.2, .25)):        
 a(f'</g><path d="{ND}" fill="{LAND}" stroke="{LINE}" stroke-width=".35"/><path d="{KD}" fill="{CREAM}" fill-rule="evenodd"/><g clip-path="url(#ke)">')
 for e, col in ((500, '#efe9dc'), (1000, '#dcd7cb'), (1500, '#c4bfb5'), (2000, '#a8a49b'), (3000, '#7f7c76')): a(f'<path d="{gd(rel[e])}" fill="{col}" fill-rule="evenodd"/>')
 a(f'<path d="{IL}" fill="{CREAM}" fill-opacity=".8"/><path d="{IL}" fill="url(#il)"/></g>')
-a(f'<path d="{LD}" fill="{INK}"/><g clip-path="url(#lk)" fill="none">')
+a(f'<path d="{LD}" fill="{INK}"/><g clip-path="url(#lk)" fill="none" stroke-linejoin="round">')
 for w_, c in ((8.4, .15), (5, .18), (2.2, .22)): a(f'<path d="{LD}" stroke="{SOFT}" stroke-width="{w_}"/><path d="{LD}" stroke="{INK}" stroke-width="{w_ - 2 * c:.2f}"/>')
 a('</g><g fill="none" stroke-linejoin="round">')
 for f in water:
@@ -59,12 +59,12 @@ esc = lambda s: s.replace('&', '&amp;')
 def T(x, y, s, sz, fam='L', wt=400, fill=INK, an='start', it=False, ls=0, rot=0, halo=None):
     a(f'<text x="{x:.2f}" y="{y:.2f}" font-family="{fam}" font-size="{sz}" font-weight="{wt}" fill="{fill}" text-anchor="{an}"' + (' font-style="italic"' if it else '') + (f' letter-spacing="{ls}"' if ls else '')
       + (f' transform="rotate({rot} {x} {y})"' if rot else '') + (f' stroke="{halo}" stroke-width=".9" paint-order="stroke" stroke-linejoin="round"' if halo else '') + f'>{esc(s)}</text>')
-for s, x, y, sz, ls, rot in (('UGANDA', 26, 214, 4.4, 1.6, 0), ('TANZANIA', 44, 384, 4.4, 1.6, 0), ('ETHIOPIA', 282, 14, 4.4, 1.6, 0), ('SOMALIA', 455, 176, 4.4, 1.6, -78), ('SOUTH SUDAN', 107, 37, 4.4, 1.1, 0)): T(x, y, s, sz, wt=700, fill=SOFT, an='middle', ls=ls, rot=rot)
+for s, x, y, sz, ls, rot in (('UGANDA', 26, 214, 4.4, 1.6, 0), ('TANZANIA', 32, 415, 4.4, 1.6, 0), ('ETHIOPIA', 282, 14, 4.4, 1.6, 0), ('SOMALIA', 455, 176, 4.4, 1.6, -78), ('SOUTH SUDAN', 107, 37, 4.4, 1.1, 0)): T(x, y, s, sz, wt=700, fill=SOFT, an='middle', ls=ls, rot=rot)
 for s, x, y, sz, col, rot in (('Lake Victoria', 86, 257, 5.6, CREAM, 0), ('Indian Ocean', 548, 366, 6.4, SOFT, 0), ('Great Rift Valley', 214, 168, 4.2, INK, -82), ('Lake Turkana', 221, 87, 4.6, INK, 62), ('The equator', 640, ey - 1.8, 4.2, CREAM, 0)):
     T(x, y, s, sz, 'R', 400, col, 'end' if s == 'The equator' else 'middle', True, rot=rot)
 J = json.load(open(HERE + '/n08_places.json', encoding='utf-8'))
 for nm, la, lo, side in J['towns']:
-    x, y = pr(la, lo); big = nm == 'Nairobi'; pin = any(abs(s['at'][0] - la) + abs(s['at'][1] - lo) < .12 for s in J['stories']); off = 2.0 if pin else 0; dx, dy, an = {'e': (2.2 + off, 1.2, 'start'), 'w': (-2.2 - off, 1.2, 'end'), 'n': (0, -2.2 - off, 'middle'), 'nn': (0, -5.5, 'middle'), 's': (0, 4.4 + off, 'middle'), 'se': (1.2, 4.6, 'start'), 'sw': (-4.6 - off, 4.6, 'end'), 'ww': (-3.6 - 1.6 * off, 1.2, 'end'), 'nw': (-1 - off, -2.4, 'end')}[side]
+    x, y = pr(la, lo); big = nm == 'Nairobi'; pin = any(abs(s['at'][0] - la) + abs(s['at'][1] - lo) < .12 for s in J['stories']); off = 2.0 if pin else 0; dx, dy, an = {'e': (2.2 + off, 1.2, 'start'), 'w': (-2.2 - off, 1.2, 'end'), 'n': (0, -2.2 - off, 'middle'), 'sk': (3.6, 5.2, 'start'), 's': (0, 4.4 + off, 'middle'), 'se': (1.2, 4.6, 'start'), 'sw': (-4.6 - off, 4.6, 'end'), 'ww': (-3.6 - 1.6 * off, 1.2, 'end'), 'nw': (-1 - off, -2.4, 'end')}[side]
     a(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="{1.5 if big else .9}" fill="{INK}"/>'); T(x + dx, y + dy, nm, 4.4 if big else 3.2, 'L', 700 if big else 400, INK, an)
 x, y = pr(-.15252, 37.30833); T(x + 3.6, y + 1.4, 'Mount Kenya', 3.6, 'L', 700, INK)
 x, y = pr(-3.0758, 37.3533); a(f'<path d="M{x-2.4:.2f},{y+1.7:.2f}L{x:.2f},{y-2.4:.2f}L{x+2.4:.2f},{y+1.7:.2f}Z" fill="{SOFT}"/>'); T(x, y + 5.4, 'Kilimanjaro,', 3.0, 'L', 400, SOFT, 'middle'); T(x, y + 9, 'in Tanzania', 3.0, 'L', 400, SOFT, 'middle')

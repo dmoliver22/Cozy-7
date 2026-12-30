@@ -3,7 +3,7 @@
 import { fol, head, text, note, pic, RED } from '../../../scripts/poster-kit.mjs';
 export default [
   fol('Three minutes. Stay to the last line.'),
-  head(['When the police charged,', 'mothers took off their clothes.'], 10, 17, 312, 86, { leading: 1.08 }),
+  head(['When the police charged,', 'mothers took off their clothes.'], 10, 19, 312, 80, { leading: 1.1, maxSize: 73 }),
   head('“Shoot me so that you are happy.”', 10, 96, 312, 36, { color: RED }),
   pic('n02-candles', 10, 134, 312, 186),
   note('Fifty-two candles, one for each name on the mothers’ list. Drawn by The World Post.', 10, 320.5, 312, 6),

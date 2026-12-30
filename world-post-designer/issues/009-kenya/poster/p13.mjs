@@ -7,7 +7,7 @@ export default [
   head(['Kenya’s highest flag', '=was an old T-shirt.'], 62, 270, 252, 78, { color: WHITE, leading: 1.09 }),
   text([
     'There was a rule for the last fifty yards. If one man slipped, the next man on the rope had to jump off the other side.',
-    'Early in 1959 Kisoi Munyao stood on Mount Kenya and listened to this. He had been a cook, and he had never climbed on ice in his life. Nor had Peter Fullerton, beside him. In front of them a wall of ice fell away on both sides. Beyond it was Batian, the highest point in the country. Another man went first and cut the steps. Munyao put his feet in them. It took a quarter of an hour.',
+    'Early in 1959 Kisoi Munyao stood on Mount Kenya and listened to this. He had been a cook, and he had never climbed on ice in his life. Nor had Peter Fullerton, beside him. In front of them a knife-edge of ice fell away on both sides. Beyond it was Batian, the highest point in the country. Another man went first and cut the steps. Munyao put his feet in them. It took a quarter of an hour.',
     'No African is known to have stood there before him. Nobody had thought of bringing a flag. But somebody had left an old T-shirt on the top, and a piece of bamboo. Up it went. “Tumeshinda!” they shouted. We have won.',
     'They had climbed in memory of Arthur Firmin of Nairobi. Munyao had been his cook, and Firmin had taught him to climb. In 1943 Firmin was one of four men who went up and fetched down the Italians’ flag from page 10.',
     'Nearly five years later Kenya became independent, and this time there was a real flag. On that night in December 1963 Munyao took it up the mountain. One of his friends felt in his rucksack and brought out a bottle of Cointreau.',

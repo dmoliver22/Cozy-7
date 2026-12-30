@@ -8,5 +8,5 @@ export default [
   note(['The story is on page 2.', 'The name reads Hu Ti’an.'], 19, 424, 120, 12, { color: CREAM, align: 'left' }),
   set('Two friends came to supper. It turned out to be the wedding. [red]14[/]', 10, 443, 96, 22, 19.5, { leading: 1.07 }),
   set('An ambulance drove past the wounded, and past the driver’s own front door. [red]10[/]', 114, 443, 112, 22, 19.5, { leading: 1.07 }),
-  set('This is a contract with a cat. Two gods signed it. [red]13[/]', 236, 443, 86, 22, 19.5, { leading: 1.07 }),
+  set('This is a contract with a cat. Two gods are the witnesses. [red]13[/]', 236, 443, 86, 22, 19.5, { leading: 1.07 }),
 ];

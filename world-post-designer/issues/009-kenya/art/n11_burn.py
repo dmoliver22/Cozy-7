@@ -10,9 +10,8 @@ cx,cy,a,b=156,292,137,139
 d=(1-(np.abs((X-cx)/a)**3.4+np.abs((Y-cy)/b)**3.4)**(1/3.4))*138                      # mm inside (+) or outside (-) the hole
 d=d+5.2*noise(15)+2.6*noise(5.5)+1.15*noise(1.8)+.45*noise(.6)
 g=noise(7); fine=noise(.5)
-from scipy.ndimage import label
-for t_ in (.2,.5,.9,1.4):                                                    # no loose crumbs on the paper
-    lb,n_=label(d<=t_); big=np.unique(np.r_[lb[0],lb[-1],lb[:,0],lb[:,-1]]); d=np.where((lb>0)&~np.isin(lb,big),2.6,d)
+from scipy.ndimage import label, distance_transform_edt as edt
+lb,n_=label(d<=0); big=np.unique(np.r_[lb[0],lb[-1],lb[:,0],lb[:,-1]]); hole=~((lb>0)&np.isin(lb,big)); d=np.where(hole,edt(hole)/k,d)            # no loose crumbs on the paper, and an even shadow
 red=np.array([181,18,27.]); ink=np.array([20,18,17.]); col=np.zeros((ny,nx,3)); col[:]=red
 scorch=np.clip(1-(-d)/np.clip(17+6*g,5,40),0,1)**1.7; char=np.clip(1-(-d)/np.clip(5.2+2.2*g,1.6,12),0,1)**.6
 m=np.clip(np.maximum(scorch*.80,char)+.05*fine*(scorch>.02),0,1)[...,None]; col=col*(1-m)+ink*m

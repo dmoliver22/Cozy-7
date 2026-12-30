@@ -6,7 +6,7 @@ export default [
   fol('Next month: China'),
   flood(10, 18, 312, 262, RED),
   head(['Nobody dared to search one thing.', 'Look where her servant is pointing.'], 18, 19, 296, 66, { color: CREAM, leading: 1.02 }),
-  pic('n16-princess', 18, 82, 296, 128.93),
+  pic('n16-princess', 18, 69, 296, 141.99),
   note('A painted board from Dandan-Uiliq, in the desert near Khotan: the servant, a basket of cocoons, the princess. Plate from A. Stein, Ancient Khotan, 1907.', 18, 212.5, 296, 5, { color: CREAM }),
   set('No one was allowed to carry silkworms out of China. So when the king of Khotan was to marry a Chinese princess, he sent her a private message. If she wanted silk robes in her new home, she had better bring the worms with her. At the frontier, says the old tale, there was one thing that the chief of the guards did not dare to examine.', 18, 220, 200, 58, 23, { color: CREAM, weight: 400, leading: 1.09 }),
   head('China', 230, 220, 84, 42, { color: CREAM }),

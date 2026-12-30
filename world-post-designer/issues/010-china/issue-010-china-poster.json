@@ -14,10 +14,10 @@
  "accent": "#B5121B",
  "pages": [
   {
-   "id": "b3er1eal5is",
+   "id": "4osnkx9q44s",
    "blocks": [
     {
-     "id": "c3cohrlj5im",
+     "id": "vjd7w9io44a",
      "type": "masthead",
      "x": 10,
      "y": 10,
@@ -35,7 +35,7 @@
      "color": "ink"
     },
     {
-     "id": "k5urnazl5im",
+     "id": "4i0wtdvg44a",
      "type": "box",
      "x": 10,
      "y": 55.5,
@@ -51,7 +51,7 @@
      "frame": "none"
     },
     {
-     "id": "uvoanv2j5im",
+     "id": "rd5vfdo544a",
      "type": "image",
      "x": 180,
      "y": 65,
@@ -72,7 +72,7 @@
      "naturalH": 17600
     },
     {
-     "id": "0td55fbs5is",
+     "id": "7wal0s2344s",
      "type": "headline",
      "x": 18,
      "y": 58,
@@ -91,7 +91,7 @@
      "fit": false
     },
     {
-     "id": "nt1g918i5is",
+     "id": "ize08wwp44s",
      "type": "deck",
      "x": 19,
      "y": 318,
@@ -107,7 +107,7 @@
      "color": "#faf4e6"
     },
     {
-     "id": "bo2ntt4x5is",
+     "id": "v1a4rj2v44s",
      "type": "body",
      "x": 19,
      "y": 424,
@@ -131,7 +131,7 @@
      "align": "left"
     },
     {
-     "id": "cas2lut55is",
+     "id": "00xldgwf44s",
      "type": "headline",
      "x": 10,
      "y": 443,
@@ -150,7 +150,7 @@
      "fit": false
     },
     {
-     "id": "6cre91oa5is",
+     "id": "4wsf93wd44s",
      "type": "headline",
      "x": 114,
      "y": 443,
@@ -169,14 +169,14 @@
      "fit": false
     },
     {
-     "id": "rpq5n9vt5is",
+     "id": "3bw05lme44s",
      "type": "headline",
      "x": 236,
      "y": 443,
      "w": 86,
      "h": 22,
      "locked": false,
-     "text": "This is a contract with a cat. Two gods signed it. [red]13[/]",
+     "text": "This is a contract with a cat. Two gods are the witnesses. [red]13[/]",
      "size": 19.5,
      "align": "left",
      "font": "headline",
@@ -190,10 +190,10 @@
    ]
   },
   {
-   "id": "8nu8puwr5k1",
+   "id": "5zgq0bv046d",
    "blocks": [
     {
-     "id": "vdfqxlh85is",
+     "id": "hu4ft32w44s",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -209,7 +209,7 @@
      "color": "ink"
     },
     {
-     "id": "m30qddd65is",
+     "id": "4ssp3id544s",
      "type": "headline",
      "x": 10,
      "y": 18,
@@ -228,7 +228,7 @@
      "fit": true
     },
     {
-     "id": "roj0qqqq5is",
+     "id": "mquf95nk44s",
      "type": "image",
      "x": 10,
      "y": 92,
@@ -249,7 +249,7 @@
      "naturalH": 9399
     },
     {
-     "id": "bpuj4dhq5k1",
+     "id": "yfrupchm46d",
      "type": "body",
      "x": 10,
      "y": 289,
@@ -272,7 +272,7 @@
      "hyphens": false
     },
     {
-     "id": "3fwjn9d35k1",
+     "id": "p5sjayod46d",
      "type": "body",
      "x": 10,
      "y": 303,
@@ -296,10 +296,10 @@
    ]
   },
   {
-   "id": "ru33ix9v5k1",
+   "id": "odou462j46d",
    "blocks": [
     {
-     "id": "hqdpqrpb5k1",
+     "id": "mnlj3ac346d",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -317,10 +317,10 @@
    ]
   },
   {
-   "id": "co3asdp35kh",
+   "id": "dlfr0dva46l",
    "blocks": [
     {
-     "id": "9f2s69fw5k1",
+     "id": "h7tq1a7c46d",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -336,7 +336,7 @@
      "color": "ink"
     },
     {
-     "id": "u5uybdku5k1",
+     "id": "y498qneu46d",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -352,7 +352,7 @@
      "frame": "none"
     },
     {
-     "id": "7enyk1es5k1",
+     "id": "dlsrf4fu46d",
      "type": "image",
      "x": 10,
      "y": 70,
@@ -373,7 +373,7 @@
      "naturalH": 14400
     },
     {
-     "id": "i4k2tbd05kh",
+     "id": "m8d7yrek46l",
      "type": "headline",
      "x": 18,
      "y": 22,
@@ -392,7 +392,7 @@
      "fit": true
     },
     {
-     "id": "hqwp4yrf5kh",
+     "id": "f8a4jfzf46l",
      "type": "headline",
      "x": 236,
      "y": 264,
@@ -411,7 +411,7 @@
      "fit": false
     },
     {
-     "id": "7ojvto4j5kh",
+     "id": "rjbv3ck146l",
      "type": "body",
      "x": 237.5,
      "y": 322,
@@ -434,7 +434,7 @@
      "hyphens": false
     },
     {
-     "id": "kg4odny65kh",
+     "id": "u1y9xnyp46l",
      "type": "body",
      "x": 18,
      "y": 362,
@@ -456,7 +456,7 @@
      "color": "#faf4e6"
     },
     {
-     "id": "4mo3fcm55kh",
+     "id": "9fyc1fe746l",
      "type": "body",
      "x": 18,
      "y": 456.5,
@@ -481,10 +481,10 @@
    ]
   },
   {
-   "id": "1zp1u6s65l0",
+   "id": "3uccfs9647i",
    "blocks": [
     {
-     "id": "7waishoy5kh",
+     "id": "qucmoioc46l",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -500,7 +500,7 @@
      "color": "ink"
     },
     {
-     "id": "c5hdwnj65kh",
+     "id": "xrsvb42i46l",
      "type": "headline",
      "x": 10,
      "y": 18,
@@ -519,7 +519,7 @@
      "fit": true
     },
     {
-     "id": "iobrjpm35kh",
+     "id": "mifvexp746l",
      "type": "image",
      "x": 21,
      "y": 172,
@@ -540,7 +540,7 @@
      "naturalH": 13920
     },
     {
-     "id": "26h1l8115l0",
+     "id": "962nybti47i",
      "type": "body",
      "x": 10,
      "y": 86,
@@ -562,7 +562,7 @@
      "color": "ink"
     },
     {
-     "id": "gtikh1y25l0",
+     "id": "8i7se8s247i",
      "type": "body",
      "x": 10,
      "y": 440,
@@ -587,10 +587,10 @@
    ]
   },
   {
-   "id": "ietrzchq5m0",
+   "id": "pq6pxb2p48s",
    "blocks": [
     {
-     "id": "lvg0bxvi5l0",
+     "id": "o0ap1m2i47i",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -606,7 +606,7 @@
      "color": "ink"
     },
     {
-     "id": "d2byj5t95l0",
+     "id": "ejmkkv1247i",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -627,7 +627,7 @@
      "naturalH": 12677
     },
     {
-     "id": "g8ylppp05m0",
+     "id": "61p0p4l948s",
      "type": "body",
      "x": 10,
      "y": 284,
@@ -650,7 +650,7 @@
      "hyphens": false
     },
     {
-     "id": "9d1ct0co5m0",
+     "id": "nof7yccb48s",
      "type": "headline",
      "x": 10,
      "y": 291,
@@ -669,7 +669,7 @@
      "fit": true
     },
     {
-     "id": "he2tv0ux5m0",
+     "id": "xbfpt4xm48s",
      "type": "headline",
      "x": 10,
      "y": 311,
@@ -688,7 +688,7 @@
      "fit": true
     },
     {
-     "id": "gpu4vlyv5m0",
+     "id": "fc0fd55348s",
      "type": "body",
      "x": 10,
      "y": 362,
@@ -712,10 +712,10 @@
    ]
   },
   {
-   "id": "3vlb319c5o1",
+   "id": "tpkvdd3t4ba",
    "blocks": [
     {
-     "id": "9og1n15x5m0",
+     "id": "hykesi5t48s",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -731,7 +731,7 @@
      "color": "ink"
     },
     {
-     "id": "8uikuj185m0",
+     "id": "bq2trd6o48s",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -747,7 +747,7 @@
      "frame": "none"
     },
     {
-     "id": "idis4kkr5m0",
+     "id": "qpirw1t948s",
      "type": "image",
      "x": 10,
      "y": 86,
@@ -768,7 +768,7 @@
      "naturalH": 3496
     },
     {
-     "id": "ylpjot195o1",
+     "id": "ga4i45pi4ba",
      "type": "headline",
      "x": 18,
      "y": 21,
@@ -787,7 +787,7 @@
      "fit": true
     },
     {
-     "id": "rlexwuri5o1",
+     "id": "svxwlkwq4ba",
      "type": "headline",
      "x": 234,
      "y": 378,
@@ -806,7 +806,7 @@
      "fit": false
     },
     {
-     "id": "t05kremv5o1",
+     "id": "iuu9qr844ba",
      "type": "body",
      "x": 18,
      "y": 271,
@@ -828,7 +828,7 @@
      "color": "#faf4e6"
     },
     {
-     "id": "d5uynh925o1",
+     "id": "a9p5s4bg4ba",
      "type": "body",
      "x": 18,
      "y": 457,
@@ -853,10 +853,10 @@
    ]
   },
   {
-   "id": "uun176945o1",
+   "id": "k3fddqhj4ba",
    "blocks": [
     {
-     "id": "saspb11u5o1",
+     "id": "kmncqduz4ba",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -874,10 +874,10 @@
    ]
   },
   {
-   "id": "dgeu9t8d5o1",
+   "id": "us60207f4ba",
    "blocks": [
     {
-     "id": "kumkj5ek5o1",
+     "id": "20b6pwdx4ba",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -895,10 +895,10 @@
    ]
   },
   {
-   "id": "l15tybxh5ph",
+   "id": "5c11jmnm4cx",
    "blocks": [
     {
-     "id": "79ojsxi15o1",
+     "id": "ycvne56d4ba",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -914,7 +914,7 @@
      "color": "ink"
     },
     {
-     "id": "f37f65du5o1",
+     "id": "x2qel6l64ba",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -935,7 +935,7 @@
      "naturalH": 3871
     },
     {
-     "id": "v8gonyia5ph",
+     "id": "rv8ytb7d4cx",
      "type": "headline",
      "x": 18,
      "y": 24,
@@ -954,7 +954,7 @@
      "fit": true
     },
     {
-     "id": "p1fuxb7y5ph",
+     "id": "mdhkjb9d4cx",
      "type": "deck",
      "x": 18,
      "y": 90,
@@ -970,7 +970,7 @@
      "color": "ink"
     },
     {
-     "id": "wrlx4xdg5ph",
+     "id": "exjlqjn24cx",
      "type": "body",
      "x": 32,
      "y": 118,
@@ -992,7 +992,7 @@
      "color": "ink"
     },
     {
-     "id": "nqwwfoi45ph",
+     "id": "w1slaxem4cx",
      "type": "body",
      "x": 69,
      "y": 184,
@@ -1014,7 +1014,7 @@
      "color": "ink"
     },
     {
-     "id": "7u7qhsxq5ph",
+     "id": "g2pq9y3o4cx",
      "type": "body",
      "x": 107,
      "y": 257,
@@ -1036,7 +1036,7 @@
      "color": "ink"
     },
     {
-     "id": "gaczpuly5ph",
+     "id": "tws9t1vr4cx",
      "type": "body",
      "x": 18,
      "y": 445,
@@ -1061,10 +1061,550 @@
    ]
   },
   {
-   "id": "l2ofzpmy5ph",
+   "id": "mw1vzbto4ea",
    "blocks": [
     {
-     "id": "87bzq9lc5ph",
+     "id": "4w8c06gw4cx",
+     "type": "folio",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 7,
+     "locked": false,
+     "left": "The World Post",
+     "center": "Three minutes. For somebody you would dig for.",
+     "right": "{Destination} {page}",
+     "size": 8.4,
+     "style": "poster",
+     "rule": "top",
+     "color": "ink"
+    },
+    {
+     "id": "qm6aybmk4cx",
+     "type": "image",
+     "x": 10,
+     "y": 18,
+     "w": 312,
+     "h": 447,
+     "locked": false,
+     "src": "issues/010-china/images/n11-snow.svg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 14976,
+     "naturalH": 21454
+    },
+    {
+     "id": "mh28ihpm4dj",
+     "type": "headline",
+     "x": 18,
+     "y": 21,
+     "w": 296,
+     "h": 70,
+     "locked": false,
+     "text": "“If you die, I will\nsee to your funeral.”",
+     "size": 40,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 1.03,
+     "color": "#faf4e6",
+     "fit": true,
+     "maxSize": 96
+    },
+    {
+     "id": "tqtk4ri04dj",
+     "type": "headline",
+     "x": 18,
+     "y": 224,
+     "w": 206,
+     "h": 34,
+     "locked": false,
+     "text": "They were joking.",
+     "size": 40,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 0.92,
+     "color": "#B5121B",
+     "fit": true
+    },
+    {
+     "id": "mf0rmh4x4dj",
+     "type": "body",
+     "x": 18,
+     "y": 262,
+     "w": 222,
+     "h": 124,
+     "locked": false,
+     "text": "Two friends were walking round a hero’s tomb beside the lake at Hangzhou. It was 17 March 1907, and nearly dark. “I suppose you would like to be buried in this spot when you die?” said Xu Zihua. That would be too much happiness, said Qiu Jin. “If you die,” said Xu, “I will see to your funeral.” But what if she went first? Would Qiu do it for her?\nQiu Jin laughed. “If I find that it can be done cheaply, I will.”\nXu was a widow who wrote poems. Qiu was planning an armed rising against the emperor’s government. That same day she had drawn a secret map of the roads.\nOne night in late May somebody knocked at Xu’s door. The rising was near, and the money was gone. Xu turned out her jewel box and gave it all to her. Qiu pulled two bracelets off her arms. “As one never knows what may happen,” she said, “I should like you to have these.” Then, at the door: “Of course I can trust you to keep the promise that you gave me?”\nOn 15 July, at daybreak, they cut off Qiu Jin’s head. None of her family dared to come for her. A charity put her in a coffin and buried it on a hill.\nThat autumn Xu’s young daughter died. On 27 November she crossed the river in wind and snow. She climbed the hill by night with Qiu Jin’s elder brother, and by candle and torch they looked for the coffin until they found it. In January she buried her friend beside the lake, as she had said she would.\nBefore the year was out the government had the grave levelled, and wanted Xu under arrest. In 1912, when there was no emperor any more, she fetched the coffin back and did it again.\nQiu Jin had left a daughter of six. In July 1927, when the girl was grown up and had finished her studies, Xu gave her the bracelets.",
+     "size": 13.4,
+     "leading": 1.31,
+     "columns": 3,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "ink"
+    },
+    {
+     "id": "d7li2m004dj",
+     "type": "image",
+     "x": 18,
+     "y": 388,
+     "w": 107,
+     "h": 70.73,
+     "locked": false,
+     "src": "issues/010-china/images/n11-bracelets.svg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 5136,
+     "naturalH": 3397
+    },
+    {
+     "id": "u2n7vh234ea",
+     "type": "headline",
+     "x": 134,
+     "y": 397,
+     "w": 124,
+     "h": 34,
+     "locked": false,
+     "text": "“To see the bracelets\nis to see your mother.”",
+     "size": 38,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 1.08,
+     "color": "#B5121B",
+     "fit": false
+    },
+    {
+     "id": "vfiybh744ea",
+     "type": "body",
+     "x": 134,
+     "y": 432,
+     "w": 116,
+     "h": 16,
+     "locked": false,
+     "text": "Xu Zihua died in 1935. Her grave looks across at Qiu Jin’s.",
+     "size": 15.5,
+     "leading": 1.3,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "ink"
+    },
+    {
+     "id": "b2hf47q34ea",
+     "type": "body",
+     "x": 134,
+     "y": 455,
+     "w": 112,
+     "h": 8,
+     "locked": false,
+     "text": "The bracelets were of green jade, which this paper cannot print. Drawn by The World Post.",
+     "size": 8.4,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "ink",
+     "hyphens": false
+    }
+   ]
+  },
+  {
+   "id": "jii91y3l4go",
+   "blocks": [
+    {
+     "id": "ehj0eukq4ea",
+     "type": "folio",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 7,
+     "locked": false,
+     "left": "The World Post",
+     "center": "Three minutes. Read it aloud, with feeling.",
+     "right": "{Destination} {page}",
+     "size": 8.4,
+     "style": "poster",
+     "rule": "top",
+     "color": "ink"
+    },
+    {
+     "id": "bb7s64hx4ea",
+     "type": "box",
+     "x": 10,
+     "y": 18,
+     "w": 312,
+     "h": 447,
+     "locked": false,
+     "fill": "#B5121B",
+     "fillAccent": false,
+     "shape": "rect",
+     "border": 0,
+     "borderColor": "ink",
+     "pattern": "none",
+     "frame": "none"
+    },
+    {
+     "id": "dwxx4ars4ea",
+     "type": "headline",
+     "x": 18,
+     "y": 21,
+     "w": 296,
+     "h": 121,
+     "locked": false,
+     "text": "“I would rather be\na dog’s or a pig’s\nwife than yours!”",
+     "size": 40,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 1.03,
+     "color": "#faf4e6",
+     "fit": true,
+     "maxSize": 108
+    },
+    {
+     "id": "5vgxx7754ea",
+     "type": "image",
+     "x": 18,
+     "y": 143,
+     "w": 296,
+     "h": 175,
+     "locked": false,
+     "src": "issues/010-china/images/n12-ink.svg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 14208,
+     "naturalH": 8393
+    },
+    {
+     "id": "4v5ur7c54fb",
+     "type": "body",
+     "x": 18,
+     "y": 322,
+     "w": 158,
+     "h": 132,
+     "locked": false,
+     "text": "Miwnay was a Sogdian. Her people were the great traders of Asia, and their home was the country round Samarkand. About the year 313 she was stuck at the other end of the road, in Dunhuang, with no money and hardly any clothes. She was living on a priest’s charity.\nShe had come because her husband, Nanai-dhat, told her to. Her mother and her brothers had told her not to. That was three years ago. “Again and again I send you a letter,” she told him. He did not answer.\nShe asked a councillor for help. He sent her to a relative of her husband’s. The relative sent her to a man called Farnkhund. Farnkhund told her to wait. As many as five times there was a way out, and every time she was refused.\nSo she sent him one more. It begins on bended knee, as good manners required. It ends with the words at the top of this page.\nThen their daughter, Shayn, had her say, in the margin. She hoped that her father was well. She was minding animals, she told him. And Farnkhund had run away, and left his debts to the two of them. “We have become the servants of the Chinese,” she wrote, “I together with (my) mother.”\nThe letter was folded, tied with string and addressed. It got ninety kilometres. In 1907 two men who were digging for the explorer Aurel Stein found it in the rubbish of a ruined watchtower.",
+     "size": 13,
+     "leading": 1.3,
+     "columns": 2,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "#faf4e6"
+    },
+    {
+     "id": "0pyzt1zq4fb",
+     "type": "headline",
+     "x": 186,
+     "y": 324,
+     "w": 128,
+     "h": 26,
+     "locked": false,
+     "text": "He never got it.",
+     "size": 40,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 0.92,
+     "color": "#faf4e6",
+     "fit": true
+    },
+    {
+     "id": "aux6va804fb",
+     "type": "image",
+     "x": 180,
+     "y": 355,
+     "w": 142,
+     "h": 43.85,
+     "locked": false,
+     "src": "issues/010-china/images/n12-packet.png",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 2720,
+     "naturalH": 840
+    },
+    {
+     "id": "k4fwim8t4go",
+     "type": "body",
+     "x": 186,
+     "y": 404,
+     "w": 128,
+     "h": 34,
+     "locked": false,
+     "text": "This is how they found it: still shut, with the string pulled tight. Nobody opened it for nearly sixteen hundred years. Nobody knows why the post stopped there, or what became of the three of them.",
+     "size": 15.5,
+     "leading": 1.3,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "#faf4e6"
+    },
+    {
+     "id": "0h2m90nb4go",
+     "type": "body",
+     "x": 186,
+     "y": 445,
+     "w": 128,
+     "h": 16,
+     "locked": false,
+     "text": "The packet is shown at its real size, the open letter at about two thirds. It is in the British Library. The number on the end was put there by the diggers. From A. Stein, Serindia, 1921. English words by Nicholas Sims-Williams.",
+     "size": 8.4,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "#faf4e6",
+     "hyphens": false
+    }
+   ]
+  },
+  {
+   "id": "qsjjnqiv4hs",
+   "blocks": [
+    {
+     "id": "0udyhzqu4go",
+     "type": "folio",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 7,
+     "locked": false,
+     "left": "The World Post",
+     "center": "Two minutes. For anyone who works for a cat.",
+     "right": "{Destination} {page}",
+     "size": 8.4,
+     "style": "poster",
+     "rule": "top",
+     "color": "ink"
+    },
+    {
+     "id": "kfdb7cu94go",
+     "type": "headline",
+     "x": 18,
+     "y": 20,
+     "w": 296,
+     "h": 56,
+     "locked": false,
+     "text": "This is a contract with a cat.\nTwo gods are the witnesses.",
+     "size": 40,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 1,
+     "color": "#141211",
+     "fit": true
+    },
+    {
+     "id": "vyupr68m4go",
+     "type": "image",
+     "x": 22,
+     "y": 75,
+     "w": 288,
+     "h": 276.92,
+     "locked": false,
+     "src": "issues/010-china/images/n13-cat.svg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 13824,
+     "naturalH": 13296
+    },
+    {
+     "id": "sicsdomi4hh",
+     "type": "image",
+     "x": 12,
+     "y": 360,
+     "w": 12,
+     "h": 98,
+     "locked": false,
+     "src": "issues/010-china/images/n13-west.svg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 576,
+     "naturalH": 4736
+    },
+    {
+     "id": "i46nfqy94hn",
+     "type": "image",
+     "x": 308,
+     "y": 360,
+     "w": 12,
+     "h": 98,
+     "locked": false,
+     "src": "issues/010-china/images/n13-east.svg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 576,
+     "naturalH": 4736
+    },
+    {
+     "id": "z9s7zxpf4hs",
+     "type": "headline",
+     "x": 34,
+     "y": 356,
+     "w": 176,
+     "h": 23,
+     "locked": false,
+     "text": "The cat did not sign.",
+     "size": 40,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 0.92,
+     "color": "#B5121B",
+     "fit": true
+    },
+    {
+     "id": "u2586afw4hs",
+     "type": "body",
+     "x": 34,
+     "y": 381,
+     "w": 264,
+     "h": 74,
+     "locked": false,
+     "text": "“One cat, black and spotted. It used to live in the West, in front of the buddhas. Tripitaka brought it home and raised it, to guard the holy books. It is sold by So-and-so to a neighbour, and the money has been paid.\nFrom now on the cat shall patrol the grain and never tire. It shall catch the thieving rats and never rest. It shall not hurt the hens or the other animals. It shall not steal food of any kind. It shall stay at home day and night and look after things. It shall not wander off to the east side or the west. If it breaks these rules and runs away, it shall be brought into the hall and whipped.”\nThis was printed in a Chinese almanac about seven hundred years ago. There were contracts for buying other animals too. Only the cat’s had a portrait, a list of rules and two gods: the King Father of the East, to see that it did not go south, and the Queen Mother of the West, to see that it did not stray north.\nA later almanac explains how to get the cat home. Carry it in a bucket or a bag, and let nobody see. Have it bow to the hall and to the stove. Plant a chopstick in a heap of earth, so that it will not dirty the house. Then put it to bed.\nA few hundred years later the contract is hardly to be found in the almanacs. Perhaps, says the historian Li Renyuan, people had failed for so long that they gave up, and became the cat’s slaves.",
+     "size": 13,
+     "leading": 1.29,
+     "columns": 4,
+     "gutter": 6,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "ink"
+    },
+    {
+     "id": "g70bk7u44hs",
+     "type": "body",
+     "x": 34,
+     "y": 456,
+     "w": 264,
+     "h": 8.6,
+     "locked": false,
+     "text": "The words begin at the dash to the left of the cat and run round it against the clock, as they do in the almanac. The cat is traced from the old woodcut. The characters were set again by The World Post.",
+     "size": 8.4,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "ink",
+     "hyphens": false
+    }
+   ]
+  },
+  {
+   "id": "jhwh6ghb4hs",
+   "blocks": [
+    {
+     "id": "hn4nmdvc4hs",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1082,10 +1622,10 @@
    ]
   },
   {
-   "id": "sn2gv1sj5ph",
+   "id": "evkekg6j4hs",
    "blocks": [
     {
-     "id": "awgag58t5ph",
+     "id": "vu64an9j4hs",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1103,73 +1643,10 @@
    ]
   },
   {
-   "id": "ypzjndrl5ph",
+   "id": "6v5et5yj4hs",
    "blocks": [
     {
-     "id": "69sesabv5ph",
-     "type": "folio",
-     "x": 10,
-     "y": 10,
-     "w": 312,
-     "h": 7,
-     "locked": false,
-     "left": "The World Post",
-     "center": "",
-     "right": "{Destination} {page}",
-     "size": 8.4,
-     "style": "poster",
-     "rule": "top",
-     "color": "ink"
-    }
-   ]
-  },
-  {
-   "id": "l5c0fjo45ph",
-   "blocks": [
-    {
-     "id": "0drva8ey5ph",
-     "type": "folio",
-     "x": 10,
-     "y": 10,
-     "w": 312,
-     "h": 7,
-     "locked": false,
-     "left": "The World Post",
-     "center": "",
-     "right": "{Destination} {page}",
-     "size": 8.4,
-     "style": "poster",
-     "rule": "top",
-     "color": "ink"
-    }
-   ]
-  },
-  {
-   "id": "8adlnoz25ph",
-   "blocks": [
-    {
-     "id": "szjo5ml15ph",
-     "type": "folio",
-     "x": 10,
-     "y": 10,
-     "w": 312,
-     "h": 7,
-     "locked": false,
-     "left": "The World Post",
-     "center": "",
-     "right": "{Destination} {page}",
-     "size": 8.4,
-     "style": "poster",
-     "rule": "top",
-     "color": "ink"
-    }
-   ]
-  },
-  {
-   "id": "uvw4scsw5ph",
-   "blocks": [
-    {
-     "id": "jrs7u1vc5ph",
+     "id": "26zcwaiq4hs",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1189,6 +1666,6 @@
  ],
  "library": {
   "key": "010-china",
-  "revision": "2026-12-30T17:54:45Z"
+  "revision": "2026-12-30T18:17:16Z"
  }
 }
