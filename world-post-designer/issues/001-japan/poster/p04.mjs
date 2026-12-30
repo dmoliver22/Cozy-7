@@ -4,10 +4,12 @@ import { fol, set, text, note, pic, INK } from '../../../scripts/poster-kit.mjs'
 export default [
   fol('Three minutes. Hold on to the last man.'),
   pic('n04-gate-L', 10, 18, 322, 306.1, { fold: true }),
-  set(['The gaoler let his prisoners', 'run, if they would come back.'], 10, 328, 312, 62, 73, { leading: 1.14 }),
-  pic('n04-governor', 10, 394, 66, 62.6),
-  text(['On 2 March 1657 the fire was coming for the prison of Edo, the city we call Tokyo. No rain had fallen for more than eighty days. The wind was a gale. Several hundred prisoners stood behind the bars.',
+  note('The Asakusa gate, in a book of 1661. These are not the prisoners. They are the people who were shut in.', 10, 325.4, 312, 5.5, { size: 11 }),
+  set(['The gaoler let his prisoners', 'run, if they would come back.'], 10, 329.5, 312, 62, 73, { leading: 1.14 }),
+  pic('n04-governor', 10, 395, 88.43, 66),
+  note('From the same book. The man with the staff is not named. He is probably Ishide.', 106, 459, 216, 5),
+  text(['Several hundred prisoners stood behind the bars and watched the fire come. It was 2 March 1657 in Edo, the city we call Tokyo. No rain had fallen for more than eighty days, and the wind was a gale.',
     '“There is no doubt that you will be burned to death,” said the governor, Ishide Tatewaki. “To let you die here would be cruel. So I will set you free for a while.”',
     'Run, he told them. Save your lives. When the fire is out, come to the temple in Shitaya, every one of you. “Keep faith, and I will plead for your lives, even in exchange for my own.” And if they did not come? He would hunt them “to the plains of the clouds”, and kill their families too.',
-    'He opened the doors. They pressed their palms together, and wept, and ran.'], 84, 393, 238, 69, 3, { size: 14.4, leading: 1.29, gap: 7 }),
+    'He opened the doors. They pressed their palms together, and wept, and ran.'], 106, 394.5, 216, 63, 3, { size: 14, leading: 1.27, gap: 7 }),
 ];

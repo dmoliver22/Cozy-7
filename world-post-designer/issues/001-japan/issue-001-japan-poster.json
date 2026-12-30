@@ -14,10 +14,10 @@
  "accent": "#B5121B",
  "pages": [
   {
-   "id": "9szedw1zeyu",
+   "id": "vzuhusl9hil",
    "blocks": [
     {
-     "id": "v04a69ksex2",
+     "id": "nzgnqkudhgg",
      "type": "masthead",
      "x": 10,
      "y": 10,
@@ -35,7 +35,7 @@
      "color": "ink"
     },
     {
-     "id": "cdyhke1zex2",
+     "id": "syzsg2hwhgg",
      "type": "box",
      "x": 10,
      "y": 55.5,
@@ -51,7 +51,7 @@
      "frame": "none"
     },
     {
-     "id": "xc4rm4m2ex2",
+     "id": "2su44j7rhgg",
      "type": "image",
      "x": 10,
      "y": 55.5,
@@ -72,7 +72,7 @@
      "naturalH": 4541
     },
     {
-     "id": "2e733khxeyu",
+     "id": "06h1pjsphil",
      "type": "headline",
      "x": 18,
      "y": 62,
@@ -91,7 +91,7 @@
      "fit": false
     },
     {
-     "id": "wkpuma5eeyu",
+     "id": "9xenhfa9hil",
      "type": "headline",
      "x": 82,
      "y": 322,
@@ -110,7 +110,7 @@
      "fit": true
     },
     {
-     "id": "9c9veaipeyu",
+     "id": "i9vuef8jhil",
      "type": "headline",
      "x": 82,
      "y": 384,
@@ -129,7 +129,7 @@
      "fit": true
     },
     {
-     "id": "837fpuyceyu",
+     "id": "yvactbdihil",
      "type": "deck",
      "x": 212,
      "y": 66,
@@ -145,23 +145,23 @@
      "color": "ink"
     },
     {
-     "id": "90ttfpw6eyu",
+     "id": "rgwugliohil",
      "type": "deck",
      "x": 212,
-     "y": 158,
+     "y": 120,
      "w": 102,
      "h": 12,
      "locked": false,
      "text": "The story is on page 2.",
-     "size": 19,
+     "size": 25,
      "align": "left",
      "font": "deck",
      "italic": true,
      "leading": 1.2,
-     "color": "ink"
+     "color": "#B5121B"
     },
     {
-     "id": "9a66mac9eyu",
+     "id": "61o231guhil",
      "type": "headline",
      "x": 10,
      "y": 443,
@@ -180,14 +180,14 @@
      "fit": false
     },
     {
-     "id": "vlek4cxveyu",
+     "id": "3ro7sjjchil",
      "type": "headline",
      "x": 118,
      "y": 443,
-     "w": 104,
+     "w": 100,
      "h": 22,
      "locked": false,
-     "text": "He ran at the Emperor’s carriage, ready to die. They sent him home. [red]13[/]",
+     "text": "A blind man read with his tongue until the page was red. [red]7[/]",
      "size": 19.5,
      "align": "left",
      "font": "headline",
@@ -199,14 +199,14 @@
      "fit": false
     },
     {
-     "id": "vfwze9sceyu",
+     "id": "mh9v172bhil",
      "type": "headline",
-     "x": 230,
+     "x": 226,
      "y": 443,
-     "w": 92,
+     "w": 96,
      "h": 22,
      "locked": false,
-     "text": "The band’s first drum was made of a sugar sack and pork fat. [red]7[/]",
+     "text": "Inside: a board game with twenty-four ghosts. One is a watermelon. [red]8[/]",
      "size": 19.5,
      "align": "left",
      "font": "headline",
@@ -220,10 +220,10 @@
    ]
   },
   {
-   "id": "es9rfwq8ezj",
+   "id": "s4y6xhw1hjw",
    "blocks": [
     {
-     "id": "kvhj3i0ueyu",
+     "id": "q8yep8y4hil",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -239,7 +239,7 @@
      "color": "ink"
     },
     {
-     "id": "w289n8p9eyu",
+     "id": "hpb32rrghil",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -260,11 +260,11 @@
      "naturalH": 4027
     },
     {
-     "id": "69eikgh2ez6",
+     "id": "l0w86q3yhj0",
      "type": "body",
      "x": 10,
      "y": 104.5,
-     "w": 120,
+     "w": 200,
      "h": 6,
      "locked": false,
      "text": "Outside, 3 September 1923: a thousand people.",
@@ -283,7 +283,7 @@
      "hyphens": false
     },
     {
-     "id": "wsa2qoymez6",
+     "id": "mdlnn302hj0",
      "type": "headline",
      "x": 10,
      "y": 107,
@@ -302,14 +302,14 @@
      "fit": true
     },
     {
-     "id": "6pfcm2ncez6",
+     "id": "yzpzs176hj0",
      "type": "image",
-     "x": 91,
-     "y": 199,
-     "w": 150,
-     "h": 47,
+     "x": 10,
+     "y": 198,
+     "w": 48,
+     "h": 57.6,
      "locked": false,
-     "src": "issues/001-japan/images/n02-inside.svg",
+     "src": "issues/001-japan/images/n02-bottles.png",
      "fit": "cover",
      "posX": 50,
      "posY": 50,
@@ -319,18 +319,18 @@
      "treatment": "none",
      "captionSize": 8,
      "showCaption": false,
-     "naturalW": 7200,
-     "naturalH": 2260
+     "naturalW": 1181,
+     "naturalH": 1417
     },
     {
-     "id": "sutp7sdrezb",
+     "id": "1oik8mtehjg",
      "type": "body",
-     "x": 242,
-     "y": 240,
-     "w": 60,
+     "x": 17,
+     "y": 257.5,
+     "w": 20,
      "h": 6,
      "locked": false,
-     "text": "Inside: 290.",
+     "text": "Beer.",
      "size": 10.5,
      "leading": 1.35,
      "columns": 1,
@@ -346,34 +346,79 @@
      "hyphens": false
     },
     {
-     "id": "6ij6rolaezb",
+     "id": "1dwp55eahjg",
      "type": "body",
-     "x": 10,
-     "y": 252,
-     "w": 288,
-     "h": 211,
+     "x": 37.5,
+     "y": 257.5,
+     "w": 24,
+     "h": 6,
      "locked": false,
-     "text": "Noon, 2 September 1923. Four exhausted men are drinking from a well at Tsurumi, outside Yokohama. One of them has two bottles. A crowd marches all four to the police. They have poisoned the well, it says. Here is the poison.\nThe day before, an earthquake had struck. It and the fires that followed killed about 105,000 people in and around Tokyo. Then a story ran through the ruins. Koreans, it said, were burning houses and poisoning the wells. It was not true. Crowds went out to find them, with swords and bamboo poles.\nŌkawa Tsunekichi, the chief, looked at the men and at the bottles. These were not Koreans, he said. They were Chinese, and this was not poison. Nobody believed him.\nSo he climbed up where everybody could see him, and drank from both. One was beer. The other was soy sauce. “The beer must have tasted good,” says the book that tells the story, “but the soy sauce cannot have been easy to get down.” So it is not poison, people said, and they calmed down.\nThe next day was worse. By then people had been dragged to the station from every side, many of them wounded, and Ōkawa had taken them in: 220 Koreans and 70 Chinese. The leading men of Tsurumi told him to turn them out. He refused. Some had children with them, he said, and outside they would be killed.\nA thousand people closed round the station. “Finish me first,” he told them. “As long as my men can lift their arms, I will not hand you a single one.”\nAnd if one of them escapes? He beat his chest with his fist. “Then I will cut open my belly in front of you.”\nHe handed over nobody. On 9 September he put 301 people on a ship. Then, says the book, he let out a long breath.\nElsewhere there was often no such policeman. Some police had spread the story themselves. That week mobs, and some soldiers and constables, murdered Koreans across the region. The courts counted 233. Historians speak of thousands. Nobody ever made a full count.\nThe story of the bottles comes from one book of the next year, which the police were glad to reprint. But in 1953 it was the Koreans of Tsurumi who put up a stone to him.\nIn 1995 people in Seoul wanted to thank his grandson. There was only one thing he could say to them, he answered. He said it in Korean. “Mianhamnida.” I am sorry.",
-     "size": 16.3,
-     "leading": 1.33,
-     "columns": 4,
+     "text": "Soy sauce.",
+     "size": 10.5,
+     "leading": 1.35,
+     "columns": 1,
      "gutter": 7,
      "justify": false,
      "dropcap": false,
      "columnRules": false,
      "fill": "balance",
-     "font": "body",
-     "indent": true,
-     "gap": 6.5,
-     "color": "ink"
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "ink",
+     "hyphens": false
     },
     {
-     "id": "2re7kb5mezb",
+     "id": "cfruljhqhjg",
      "type": "image",
-     "x": 308,
-     "y": 253,
-     "w": 7.18,
-     "h": 126,
+     "x": 72,
+     "y": 198,
+     "w": 182,
+     "h": 58,
+     "locked": false,
+     "src": "issues/001-japan/images/n02-inside.svg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 8736,
+     "naturalH": 2781
+    },
+    {
+     "id": "3ja86dpghjm",
+     "type": "body",
+     "x": 126,
+     "y": 257.5,
+     "w": 90,
+     "h": 6,
+     "locked": false,
+     "text": "Inside: 290. Every figure is one person.",
+     "size": 10.5,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "#B5121B",
+     "hyphens": false
+    },
+    {
+     "id": "mlqq99vwhjm",
+     "type": "image",
+     "x": 317.8,
+     "y": 199,
+     "w": 3.592,
+     "h": 63,
      "locked": false,
      "src": "issues/001-japan/images/n02-heading.png",
      "fit": "cover",
@@ -389,15 +434,15 @@
      "naturalH": 4175
     },
     {
-     "id": "4z6f2hn4ezj",
+     "id": "68pc2okphjw",
      "type": "body",
-     "x": 302,
-     "y": 383,
-     "w": 20,
-     "h": 80,
+     "x": 271,
+     "y": 232,
+     "w": 43,
+     "h": 30,
      "locked": false,
-     "text": "“If you mean to lay hands on the Koreans, finish me first.” The heading of the story in the history that the police printed in 1926.",
-     "size": 8.4,
+     "text": "“If you mean to lay hands on the Koreans, finish me first.” The heading of this story in the history that the police printed in 1926.",
+     "size": 9.4,
      "leading": 1.35,
      "columns": 1,
      "gutter": 7,
@@ -410,14 +455,36 @@
      "gap": 0,
      "color": "ink",
      "hyphens": false
+    },
+    {
+     "id": "uy8cqrhvhjw",
+     "type": "body",
+     "x": 10,
+     "y": 268,
+     "w": 312,
+     "h": 195,
+     "locked": false,
+     "text": "Four exhausted men were drinking from a well, and one of them had two bottles. A crowd caught them and marched them to the police. They have poisoned the well, it said. Here is the poison.\nIt was noon on 2 September 1923, in Tsurumi, outside Yokohama. The day before, an earthquake and the fires that followed it had killed about 105,000 people in and around Tokyo. Then a story ran through the ruins. Koreans, it said, were burning houses and poisoning the wells. It was not true. Crowds went out to find them, with swords and bamboo poles.\nŌkawa Tsunekichi, the chief, looked at the men and at the bottles. These were not Koreans, he said. They were Chinese, and this was not poison. Nobody believed him.\nSo he climbed up where everybody could see him, and drank from both. One was beer. The other was soy sauce. “The beer must have tasted good,” says the book that tells the story, “but the soy sauce cannot have been easy to get down.” So it is not poison, people said, and they calmed down.\nThe next day was worse. By then people had been dragged to the station from every side, many of them wounded, and Ōkawa had taken them in: 220 Koreans and 70 Chinese. The leading men of Tsurumi told him to turn them out. He refused. Some had children with them, he said, and outside they would be killed.\nA thousand people closed round the station. “Finish me first,” he told them. “As long as my men can lift their arms, I will not hand you a single one.”\nAnd if one of them escapes? He beat his chest with his fist. “Then I will cut open my belly in front of you.”\nHe handed over nobody. By 9 September there were 301 of them, and he put them all on a ship. Then, says the book, he let out a long breath.\nElsewhere there was often no such policeman. Some police had spread the story themselves. That week mobs, and some soldiers and constables, murdered Koreans across the region. The courts counted 233. Historians speak of thousands. Nobody ever made a full count.\nThe story of the bottles comes from one book of the next year, which the police were glad to reprint. But in 1953 it was the Koreans of Tsurumi who put up a stone to him.\nIn 1995 people in Seoul wanted to thank his grandson. There was only one thing he could say to them, he answered. He said it in Korean. “Mianhamnida.” I am sorry.",
+     "size": 16.3,
+     "leading": 1.33,
+     "columns": 4,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 8,
+     "color": "ink"
     }
    ]
   },
   {
-   "id": "rr8emlscf0p",
+   "id": "cz000x99hlc",
    "blocks": [
     {
-     "id": "llb7xa9zezj",
+     "id": "88ty3x9bhjw",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -425,7 +492,7 @@
      "h": 7,
      "locked": false,
      "left": "The World Post",
-     "center": "Six mats, six true stories",
+     "center": "Rooms in Japan are measured in mats. This is a room of six.",
      "right": "{Destination} {page}",
      "size": 8.4,
      "style": "poster",
@@ -433,7 +500,7 @@
      "color": "ink"
     },
     {
-     "id": "3gnbwjb7ezj",
+     "id": "4ovscv8uhjx",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -454,7 +521,7 @@
      "naturalH": 21456
     },
     {
-     "id": "wj49e7o2ezw",
+     "id": "jey0jis7hkd",
      "type": "headline",
      "x": 16,
      "y": 21.5,
@@ -473,7 +540,7 @@
      "fit": false
     },
     {
-     "id": "ckyvnpwzezw",
+     "id": "v5shv6arhkd",
      "type": "body",
      "x": 16,
      "y": 64.5,
@@ -496,7 +563,7 @@
      "weight": 500
     },
     {
-     "id": "5zl36sp0ezw",
+     "id": "7gzws2qzhkd",
      "type": "headline",
      "x": 119,
      "y": 23,
@@ -515,14 +582,14 @@
      "fit": false
     },
     {
-     "id": "1flpd6mmezw",
+     "id": "s9kpgwplhkd",
      "type": "body",
      "x": 119,
      "y": 66,
      "w": 84,
-     "h": 60,
+     "h": 60.5,
      "locked": false,
-     "text": "“Bad guests (non-drinkers, arguers) are not allowed.” The sign hung at a birthday party near Edo, in the winter of 1815. The poet Ōta Nanpo wrote it, and the story. One man’s wife caught him on the way. He came next day, said how sorry he was, and drank five litres. The host had ordered chairs to carry his guests home. The bearers found a barrel.",
+     "text": "“Bad guests (non-drinkers, arguers) are not allowed.” The sign hung at a birthday party near Edo in 1815. The poet Ōta Nanpo wrote it, and the story. One man’s wife caught him on the way. He came next day, said sorry, and drank five litres. The host had hired chairs to carry everybody home. But the bearers found a barrel, and nobody was left to carry.",
      "size": 13.2,
      "leading": 1.28,
      "columns": 1,
@@ -537,7 +604,7 @@
      "color": "ink"
     },
     {
-     "id": "oz9g1uuzezw",
+     "id": "fnbbf85yhkd",
      "type": "image",
      "x": 206,
      "y": 25,
@@ -558,10 +625,10 @@
      "naturalH": 1980
     },
     {
-     "id": "buzjklj5f0f",
+     "id": "ebftdekihl0",
      "type": "body",
      "x": 206,
-     "y": 115.5,
+     "y": 111.5,
      "w": 112,
      "h": 5,
      "locked": false,
@@ -581,7 +648,7 @@
      "hyphens": false
     },
     {
-     "id": "9ipxdy8qf0f",
+     "id": "xapy3unbhl0",
      "type": "headline",
      "x": 119,
      "y": 135.4,
@@ -600,7 +667,7 @@
      "fit": true
     },
     {
-     "id": "8nntjzlif0f",
+     "id": "ljwak0hehl0",
      "type": "body",
      "x": 119,
      "y": 153,
@@ -622,7 +689,7 @@
      "color": "ink"
     },
     {
-     "id": "cfmdsisnf0f",
+     "id": "852ubd8rhl0",
      "type": "body",
      "x": 131,
      "y": 190.5,
@@ -645,7 +712,7 @@
      "hyphens": false
     },
     {
-     "id": "wfx6xqmkf0f",
+     "id": "ohzjyctzhl0",
      "type": "body",
      "x": 145.2,
      "y": 213,
@@ -668,7 +735,7 @@
      "hyphens": false
     },
     {
-     "id": "8dy9kvy7f0f",
+     "id": "wc7hfg3uhl0",
      "type": "body",
      "x": 212,
      "y": 196,
@@ -691,7 +758,7 @@
      "hyphens": false
     },
     {
-     "id": "3o8h7gqlf0f",
+     "id": "uwyp1vl0hl0",
      "type": "body",
      "x": 141.5,
      "y": 230.6,
@@ -714,7 +781,7 @@
      "hyphens": false
     },
     {
-     "id": "myl87iysf0f",
+     "id": "ce9zelhghl0",
      "type": "body",
      "x": 197.7,
      "y": 230.6,
@@ -737,7 +804,7 @@
      "hyphens": false
     },
     {
-     "id": "7ixnfw9vf0f",
+     "id": "ex24y2nkhl0",
      "type": "body",
      "x": 253.9,
      "y": 230.6,
@@ -760,7 +827,7 @@
      "hyphens": false
     },
     {
-     "id": "ddem88lif0f",
+     "id": "nrm7402thl0",
      "type": "headline",
      "x": 15,
      "y": 247.6,
@@ -779,7 +846,7 @@
      "fit": true
     },
     {
-     "id": "54tusnb9f0f",
+     "id": "0u4s35pnhl0",
      "type": "body",
      "x": 15,
      "y": 321,
@@ -801,7 +868,7 @@
      "color": "ink"
     },
     {
-     "id": "1us4xmvkf0f",
+     "id": "0j2fk5r2hl0",
      "type": "body",
      "x": 81,
      "y": 321,
@@ -823,7 +890,7 @@
      "color": "ink"
     },
     {
-     "id": "sk28gu1sf0f",
+     "id": "px2wr3g0hl0",
      "type": "body",
      "x": 148,
      "y": 321,
@@ -845,7 +912,7 @@
      "color": "ink"
     },
     {
-     "id": "l6j8hgo4f0f",
+     "id": "9igjn2qchl0",
      "type": "headline",
      "x": 15,
      "y": 340.6,
@@ -864,7 +931,7 @@
      "fit": false
     },
     {
-     "id": "w7s3utyrf0f",
+     "id": "tdsr4cv7hl0",
      "type": "headline",
      "x": 81,
      "y": 340.6,
@@ -883,7 +950,7 @@
      "fit": false
     },
     {
-     "id": "4jav0c1qf0f",
+     "id": "w0brlxz2hl0",
      "type": "headline",
      "x": 148,
      "y": 340.6,
@@ -902,7 +969,7 @@
      "fit": false
     },
     {
-     "id": "vczimk3zf0f",
+     "id": "jkj7op3ohl0",
      "type": "headline",
      "x": 16,
      "y": 361,
@@ -921,7 +988,7 @@
      "fit": false
     },
     {
-     "id": "7n6pcyekf0f",
+     "id": "hr6qpn60hl0",
      "type": "body",
      "x": 16,
      "y": 401,
@@ -944,7 +1011,7 @@
      "weight": 500
     },
     {
-     "id": "4nugp8jff0g",
+     "id": "pwn409ifhl0",
      "type": "image",
      "x": 221.8,
      "y": 242.1,
@@ -965,14 +1032,14 @@
      "naturalH": 1394
     },
     {
-     "id": "cq497v1rf0p",
+     "id": "tgihi67rhlc",
      "type": "headline",
      "x": 224,
      "y": 363,
      "w": 94,
      "h": 55,
      "locked": false,
-     "text": "They sent him\na doctorate.\nHe sent it back.\nThey sent it\nagain.",
+     "text": "They sent him\na doctorate.\nHe sent it back.\nThey sent\nit again.",
      "size": 29.5,
      "align": "left",
      "font": "headline",
@@ -984,7 +1051,7 @@
      "fit": false
     },
     {
-     "id": "zxqlovqqf0p",
+     "id": "sel4i0qkhlc",
      "type": "body",
      "x": 224,
      "y": 419.5,
@@ -1008,10 +1075,10 @@
    ]
   },
   {
-   "id": "vzkduutqf3b",
+   "id": "f8sambm5hnn",
    "blocks": [
     {
-     "id": "rf1tl3xcf0p",
+     "id": "cqie8soahlc",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1027,7 +1094,7 @@
      "color": "ink"
     },
     {
-     "id": "wcw9ewqrf0p",
+     "id": "8h39qgr2hlc",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -1049,10 +1116,33 @@
      "fold": true
     },
     {
-     "id": "7bz7bzt6f2w",
+     "id": "i3sjvjv7hne",
+     "type": "body",
+     "x": 10,
+     "y": 325.4,
+     "w": 312,
+     "h": 5.5,
+     "locked": false,
+     "text": "The Asakusa gate, in a book of 1661. These are not the prisoners. They are the people who were shut in.",
+     "size": 11,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "ink",
+     "hyphens": false
+    },
+    {
+     "id": "e5z5o19shne",
      "type": "headline",
      "x": 10,
-     "y": 328,
+     "y": 329.5,
      "w": 312,
      "h": 62,
      "locked": false,
@@ -1068,12 +1158,12 @@
      "fit": false
     },
     {
-     "id": "koj126zbf2w",
+     "id": "ak8uunjohne",
      "type": "image",
      "x": 10,
-     "y": 394,
-     "w": 66,
-     "h": 62.6,
+     "y": 395,
+     "w": 88.43,
+     "h": 66,
      "locked": false,
      "src": "issues/001-japan/images/n04-governor.png",
      "fit": "cover",
@@ -1085,20 +1175,43 @@
      "treatment": "none",
      "captionSize": 8,
      "showCaption": false,
-     "naturalW": 1211,
-     "naturalH": 1150
+     "naturalW": 1100,
+     "naturalH": 821
     },
     {
-     "id": "5f27v2otf3b",
+     "id": "xgmh2bdyhnn",
      "type": "body",
-     "x": 84,
-     "y": 393,
-     "w": 238,
-     "h": 69,
+     "x": 106,
+     "y": 459,
+     "w": 216,
+     "h": 5,
      "locked": false,
-     "text": "On 2 March 1657 the fire was coming for the prison of Edo, the city we call Tokyo. No rain had fallen for more than eighty days. The wind was a gale. Several hundred prisoners stood behind the bars.\n“There is no doubt that you will be burned to death,” said the governor, Ishide Tatewaki. “To let you die here would be cruel. So I will set you free for a while.”\nRun, he told them. Save your lives. When the fire is out, come to the temple in Shitaya, every one of you. “Keep faith, and I will plead for your lives, even in exchange for my own.” And if they did not come? He would hunt them “to the plains of the clouds”, and kill their families too.\nHe opened the doors. They pressed their palms together, and wept, and ran.",
-     "size": 14.4,
-     "leading": 1.29,
+     "text": "From the same book. The man with the staff is not named. He is probably Ishide.",
+     "size": 8.4,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "ink",
+     "hyphens": false
+    },
+    {
+     "id": "gkfe5xrjhnn",
+     "type": "body",
+     "x": 106,
+     "y": 394.5,
+     "w": 216,
+     "h": 63,
+     "locked": false,
+     "text": "Several hundred prisoners stood behind the bars and watched the fire come. It was 2 March 1657 in Edo, the city we call Tokyo. No rain had fallen for more than eighty days, and the wind was a gale.\n“There is no doubt that you will be burned to death,” said the governor, Ishide Tatewaki. “To let you die here would be cruel. So I will set you free for a while.”\nRun, he told them. Save your lives. When the fire is out, come to the temple in Shitaya, every one of you. “Keep faith, and I will plead for your lives, even in exchange for my own.” And if they did not come? He would hunt them “to the plains of the clouds”, and kill their families too.\nHe opened the doors. They pressed their palms together, and wept, and ran.",
+     "size": 14,
+     "leading": 1.27,
      "columns": 3,
      "gutter": 7,
      "justify": false,
@@ -1113,10 +1226,10 @@
    ]
   },
   {
-   "id": "jrb5u0yof5a",
+   "id": "y1xh1c3xhpj",
    "blocks": [
     {
-     "id": "ffdd9djsf3b",
+     "id": "ppirb0o9hnn",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1132,7 +1245,7 @@
      "color": "ink"
     },
     {
-     "id": "dwa2952if3b",
+     "id": "zsqd9aclhnn",
      "type": "image",
      "x": 0,
      "y": 18,
@@ -1154,10 +1267,10 @@
      "fold": true
     },
     {
-     "id": "5lsmqm9yf5a",
+     "id": "1gxtgt08hpj",
      "type": "headline",
      "x": 10,
-     "y": 328,
+     "y": 329.5,
      "w": 312,
      "h": 62,
      "locked": false,
@@ -1173,14 +1286,14 @@
      "fit": false
     },
     {
-     "id": "xclchd6hf5a",
+     "id": "gcph92vchpj",
      "type": "body",
      "x": 10,
-     "y": 393,
+     "y": 394.5,
      "w": 312,
      "h": 62,
      "locked": false,
-     "text": "Crowds were pushing carts and chests to the Asakusa gate. Beyond it lay open ground, and safety.\n“By what devil’s work we cannot tell,” says a book of 1661, there was a cry: “The prisoners have broken out! Do not let them escape!” And the great gate was slammed shut.\nThose in front tried to pull out the bar. But the baggage was heaped against the doors, and behind it the crowd pressed on. So people climbed the wall and jumped, until the moat was “like level ground”. The book says that 23,000 died there. It is the only one that counted.\nAnd the prisoners? When the fire was out, they came to the temple, as they had promised. “You are truly men of honour,” said Ishide. “How could I kill men who keep faith?” He went to the shogun’s councillors, and their lives were spared.\nAll but one. A man with a grave crime behind him had thought it a stroke of luck, and run home. His neighbours wondered why such a man was free. They took him back to Edo, and he was put to death.",
+     "text": "Crowds were pushing carts and chests to the Asakusa gate. Beyond it lay open ground, and safety.\n“By what devil’s work we cannot tell,” says a book of 1661, there was a cry: “The prisoners have broken out! Do not let them escape!” And the great gate was slammed shut.\nThose in front tried to pull out the bar. But the baggage was heaped against the doors, and behind it the crowd pressed on. So people climbed the wall and jumped, until the moat was “like level ground”. The book says that 23,000 people died there. We have only its word for that.\nAnd the prisoners? When the fire was out, they came to the temple, as they had promised. “You are truly men of honour,” said Ishide. “How could I kill men who keep faith?” He went to the shogun’s councillors, and their lives were spared.\nAll but one. A man with a grave crime behind him had thought it a stroke of luck, and run home. His neighbours wondered why such a man was free. They took him back to Edo, and he was put to death.",
      "size": 14,
      "leading": 1.27,
      "columns": 4,
@@ -1195,14 +1308,14 @@
      "color": "ink"
     },
     {
-     "id": "szx29vjdf5a",
+     "id": "zq6fdhr7hpj",
      "type": "body",
      "x": 10,
-     "y": 456,
+     "y": 459,
      "w": 312,
-     "h": 6,
+     "h": 5,
      "locked": false,
-     "text": "Pictures: Asai Ryōi, Musashi abumi, 1661. National Diet Library, Japan. The flames are printed in red by The World Post. The man with the staff is not named; he is probably Ishide.",
+     "text": "Pictures: Asai Ryōi, Musashi abumi, 1661. National Diet Library, Japan. The flames are printed in red by The World Post.",
      "size": 8.4,
      "leading": 1.35,
      "columns": 1,
@@ -1220,10 +1333,10 @@
    ]
   },
   {
-   "id": "jsizxxocf68",
+   "id": "ymexig0nhqb",
    "blocks": [
     {
-     "id": "11inz8ruf5a",
+     "id": "cz34wb4lhpj",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1239,7 +1352,7 @@
      "color": "ink"
     },
     {
-     "id": "0nevxautf5a",
+     "id": "uciw7kddhpj",
      "type": "headline",
      "x": 10,
      "y": 18,
@@ -1258,7 +1371,23 @@
      "fit": true
     },
     {
-     "id": "as8husq5f5a",
+     "id": "7d4g2voqhpj",
+     "type": "deck",
+     "x": 10,
+     "y": 67,
+     "w": 312,
+     "h": 18,
+     "locked": false,
+     "text": "In 1850 only a husband could write the letter that ended a marriage. But there was a temple in Kamakura that could make him write it.",
+     "size": 21,
+     "align": "left",
+     "font": "deck",
+     "italic": true,
+     "leading": 1.14,
+     "color": "ink"
+    },
+    {
+     "id": "k08l76wyhpj",
      "type": "image",
      "x": 118,
      "y": 90,
@@ -1279,7 +1408,7 @@
      "naturalH": 4488
     },
     {
-     "id": "vnouyltjf60",
+     "id": "td2zwswbhq4",
      "type": "headline",
      "x": 10,
      "y": 96,
@@ -1298,14 +1427,14 @@
      "fit": false
     },
     {
-     "id": "9528ws9mf60",
+     "id": "8alccl9khq4",
      "type": "body",
      "x": 10,
      "y": 114.5,
      "w": 106,
      "h": 11,
      "locked": false,
-     "text": "Kane, about 21, to the temple at Kamakura that could end a marriage. 24 November 1850.",
+     "text": "Kane, about 21, to the temple in Kamakura. 24 November 1850.",
      "size": 11.4,
      "leading": 1.35,
      "columns": 1,
@@ -1321,7 +1450,7 @@
      "hyphens": false
     },
     {
-     "id": "nf3nlzc7f60",
+     "id": "8ytc7r5ehq4",
      "type": "body",
      "x": 10,
      "y": 129,
@@ -1343,7 +1472,7 @@
      "color": "ink"
     },
     {
-     "id": "ypv78le6f60",
+     "id": "kw6ntxa4hq4",
      "type": "headline",
      "x": 212,
      "y": 96,
@@ -1362,7 +1491,7 @@
      "fit": false
     },
     {
-     "id": "6t7y9k1wf60",
+     "id": "kivt6c5shq4",
      "type": "body",
      "x": 212,
      "y": 114.5,
@@ -1385,14 +1514,14 @@
      "hyphens": false
     },
     {
-     "id": "lswmcjxwf60",
+     "id": "a3lefrd5hq4",
      "type": "body",
      "x": 212,
      "y": 129,
      "w": 110,
      "h": 160,
      "locked": false,
-     "text": "He saw that his wife was on intimate terms with Kinjirō, the matchmaker’s nephew. Then the two of them ran away.\nSix men settled it. He got her back, with a letter of apology under all their seals. Two of her things were at the pawnbroker’s, and he paid for them himself that same night.\nThe next morning he went out on business. When he came home she was gone. The key to the cupboard was gone too, and his money, and his own lined robe of Yūki silk. So was the letter of apology.\nHe is suing Kinjirō. He wants his wife back.\nHe does not mention the hair.",
+     "text": "He saw that his wife was on intimate terms with the matchmaker’s nephew. Then the two of them ran away.\nSix men settled it. He got her back, with a letter of apology under all their seals. Two of her things were at the pawnbroker’s, and he paid for them himself that same night.\nThe next morning he went out on business. When he came home she was gone. The key to the cupboard was gone too, and his money, and his own lined robe of Yūki silk. So was the letter of apology.\nHe is suing the nephew. He wants his wife back.\nHe does not mention the hair.",
      "size": 15.8,
      "leading": 1.36,
      "columns": 1,
@@ -1407,7 +1536,7 @@
      "color": "ink"
     },
     {
-     "id": "ap9i86xsf60",
+     "id": "i5gtw9jrhq4",
      "type": "headline",
      "x": 212,
      "y": 304,
@@ -1426,7 +1555,7 @@
      "fit": false
     },
     {
-     "id": "lv9phae2f60",
+     "id": "epy7xhwbhq4",
      "type": "body",
      "x": 212,
      "y": 440,
@@ -1449,7 +1578,7 @@
      "hyphens": false
     },
     {
-     "id": "pg1n8026f60",
+     "id": "fwu2ingzhq4",
      "type": "image",
      "x": 10,
      "y": 372,
@@ -1470,14 +1599,14 @@
      "naturalH": 4416
     },
     {
-     "id": "g0eth802f68",
+     "id": "gt8zcvb0hqb",
      "type": "body",
      "x": 10,
-     "y": 332,
+     "y": 324,
      "w": 100,
-     "h": 36,
+     "h": 44,
      "locked": false,
-     "text": "What she needed: three and a half lines from her husband. This is a real one, from about 1805. “For reasons of my own I now part from you. Whomever you marry from now on, I have no objection whatever.”",
+     "text": "What she needed: three and a half lines from her husband. These are the words of a real letter, from about 1805. The lettering is ours, and the half line is in red. “For reasons of my own I now part from you. Whomever you marry from now on, I have no objection whatever.”",
      "size": 11.4,
      "leading": 1.35,
      "columns": 1,
@@ -1495,10 +1624,10 @@
    ]
   },
   {
-   "id": "h542x2z2f6l",
+   "id": "skoxf5zvhqp",
    "blocks": [
     {
-     "id": "n8ynuivlf68",
+     "id": "850iy4dohqc",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1514,7 +1643,7 @@
      "color": "ink"
     },
     {
-     "id": "y6f6pghff68",
+     "id": "6x9yaglahqc",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -1530,7 +1659,7 @@
      "frame": "none"
     },
     {
-     "id": "z6rn6wt1f68",
+     "id": "55b9dxjlhqc",
      "type": "headline",
      "x": 18,
      "y": 24,
@@ -1549,12 +1678,12 @@
      "fit": true
     },
     {
-     "id": "4iryktxvf68",
+     "id": "jm7ckdljhqc",
      "type": "image",
      "x": 18,
-     "y": 119,
+     "y": 112,
      "w": 296,
-     "h": 92.2,
+     "h": 88.4,
      "locked": false,
      "src": "issues/001-japan/images/n07-braille.svg",
      "fit": "cover",
@@ -1567,17 +1696,36 @@
      "captionSize": 8,
      "showCaption": false,
      "naturalW": 14208,
-     "naturalH": 4428
+     "naturalH": 4242
     },
     {
-     "id": "ahzqsi4wf6d",
-     "type": "body",
+     "id": "z5zw0gdxhqg",
+     "type": "headline",
      "x": 18,
-     "y": 216.5,
-     "w": 296,
-     "h": 10,
+     "y": 207,
+     "w": 220,
+     "h": 14,
      "locked": false,
-     "text": "“The Takasebune is a small boat that goes up and down the Takase River in Kyoto.” It is the first line of a famous story about a man who is sent away to an island. Set by us in today’s Japanese Braille.",
+     "text": "“We are victims, but we are not the defeated.”",
+     "size": 32,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 0.92,
+     "color": "#faf4e6",
+     "fit": false
+    },
+    {
+     "id": "vbfe2ddxhqg",
+     "type": "body",
+     "x": 240,
+     "y": 209,
+     "w": 74,
+     "h": 12,
+     "locked": false,
+     "text": "Kondō’s words, set by us in Japanese Braille.",
      "size": 10.5,
      "leading": 1.28,
      "columns": 1,
@@ -1593,14 +1741,14 @@
      "hyphens": false
     },
     {
-     "id": "ds6h7yq5f6d",
+     "id": "8hz9jjjshqg",
      "type": "body",
      "x": 10,
      "y": 240,
      "w": 166,
      "h": 222,
      "locked": false,
-     "text": "Kondō Kōichi was twelve when he was taken to the island. He had leprosy, now called Hansen’s disease, and the law shut people like him away. That was in 1938. In a corner of his trunk his father had hidden a harmonica.\nIn 1952 he went blind. The disease had already killed the feeling in his fingers, so he could not read Braille with them. But the patients of another hospital had found a way. There was still some feeling in his lips and in the tip of his tongue. He read with those. They say that his lips tore, and that the page turned red.\nThe next year twelve patients, nearly all of them blind, started a band. Numb fingers cannot manage strings or keys. “In the end our bodies chose the instrument,” he said. You can hold a harmonica in your teeth. The one man who could see got the guitar, and the one with strong ankles got the drum.\nThe drum was left over from the war and its skin was broken. They made a new one from sugar sacks, and painted it with the fat of their own pork dinners. Cockroaches kept eating it.\nOnly Kondō could read music. He sang them every tune, four bars at a time, until they knew it. They had no room, so each day they walked the island road in single file, white canes tapping, folding chairs in their arms, singing the notes, to any place that was empty. The bath-house. A store. The chapel, after a funeral.\nIn 1967 they gave their first concert outside, for the patients of a mental hospital. In 1975 they played in Tokyo.\nThe law was repealed in 1996. “We are victims,” a pupil remembers him saying, “but we are not the defeated.”",
+     "text": "Kondō Kōichi was twelve when he was taken to the island of Nagashima. He had leprosy, now called Hansen’s disease, and the law shut people like him away. That was in 1938. In a corner of his trunk his father had hidden a harmonica.\nIn 1952 he went blind. The disease had already killed the feeling in his fingers, so he could not read Braille with them. But the patients of another hospital had found a way. There was still some feeling in his lips and in the tip of his tongue. He read with those. They say that his lips tore, and that the page turned red.\nThe next year twelve patients, nearly all of them blind, started a band and called it the Blue Bird. Numb fingers cannot manage strings or keys. “In the end our bodies chose the instrument,” he said. You can hold a harmonica in your teeth. The one man who could see got the guitar, and the one with strong ankles got the drum.\nThe drum was left over from the war and its skin was broken. They made a new skin from sugar sacks, and painted it with the fat of their own pork dinners. Cockroaches kept eating it.\nOnly Kondō could read music. He sang them every tune, four bars at a time, until they knew it. They had no room, so each day they walked the island road in single file, white canes tapping, folding chairs in their arms, singing the notes, to any place that was empty. The bath-house. A store. The chapel, after a funeral.\nIn 1967 they gave their first concert outside, for the patients of a mental hospital. In 1975 they played in Tokyo.\nThe law was repealed in 1996. By then he had been blind for forty-four years. He died in 2009.\nA pupil remembered something he said. It is at the top of this page, in the dots he read with his tongue.",
      "size": 15,
      "leading": 1.36,
      "columns": 2,
@@ -1615,7 +1763,7 @@
      "color": "ink"
     },
     {
-     "id": "zw7mqmqgf6d",
+     "id": "r65tsldxhqg",
      "type": "image",
      "x": 186,
      "y": 272,
@@ -1636,10 +1784,10 @@
      "naturalH": 8205
     },
     {
-     "id": "ww7n0uunf6l",
+     "id": "3dsxd365hqp",
      "type": "body",
-     "x": 250,
-     "y": 262,
+     "x": 279,
+     "y": 264.5,
      "w": 34,
      "h": 6,
      "locked": false,
@@ -1659,10 +1807,10 @@
      "hyphens": false
     },
     {
-     "id": "btrkxbvkf6l",
+     "id": "ep06424vhqp",
      "type": "body",
      "x": 186,
-     "y": 288,
+     "y": 290,
      "w": 26,
      "h": 12,
      "locked": false,
@@ -1682,10 +1830,10 @@
      "hyphens": false
     },
     {
-     "id": "qw5cgtuwf6l",
+     "id": "whdwd481hqp",
      "type": "body",
      "x": 186,
-     "y": 448,
+     "y": 444,
      "w": 42,
      "h": 12,
      "locked": false,
@@ -1705,7 +1853,7 @@
      "hyphens": false
     },
     {
-     "id": "k80e3ur8f6l",
+     "id": "r2yaznnhhqp",
      "type": "body",
      "x": 277,
      "y": 442,
@@ -1728,7 +1876,7 @@
      "hyphens": false
     },
     {
-     "id": "bz0mztkhf6l",
+     "id": "5s78qb5thqp",
      "type": "body",
      "x": 186,
      "y": 461,
@@ -1753,10 +1901,10 @@
    ]
   },
   {
-   "id": "c5xhsr9sf75",
+   "id": "mx5miiemhr9",
    "blocks": [
     {
-     "id": "dceyuvg7f6l",
+     "id": "ndbk1qt1hqp",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1772,7 +1920,7 @@
      "color": "ink"
     },
     {
-     "id": "kgihdq1yf6l",
+     "id": "t76nnv2shqp",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -1794,7 +1942,7 @@
      "fold": true
     },
     {
-     "id": "84p68y7bf75",
+     "id": "u0l9pdlkhr8",
      "type": "headline",
      "x": 189.2,
      "y": 383.75,
@@ -1813,7 +1961,7 @@
      "fit": false
     },
     {
-     "id": "ncw5ie5qf75",
+     "id": "vtoujs2mhr8",
      "type": "headline",
      "x": 198.2,
      "y": 347.75,
@@ -1832,7 +1980,7 @@
      "fit": false
     },
     {
-     "id": "yycd1rzdf75",
+     "id": "xe01ruf3hr8",
      "type": "headline",
      "x": 180.2,
      "y": 363.75,
@@ -1851,7 +1999,7 @@
      "fit": false
     },
     {
-     "id": "haxqlhl4f75",
+     "id": "txwb96n9hr8",
      "type": "headline",
      "x": 168.2,
      "y": 357.25,
@@ -1870,7 +2018,7 @@
      "fit": false
     },
     {
-     "id": "ze8ejxs9f75",
+     "id": "72ew2goxhr8",
      "type": "headline",
      "x": 180.2,
      "y": 344.75,
@@ -1889,7 +2037,7 @@
      "fit": false
     },
     {
-     "id": "b5c7lzb7f75",
+     "id": "fj1pwq51hr8",
      "type": "headline",
      "x": 167.2,
      "y": 344.25,
@@ -1908,7 +2056,7 @@
      "fit": false
     },
     {
-     "id": "ofhp8g06f75",
+     "id": "60fdj1wwhr8",
      "type": "headline",
      "x": 219.2,
      "y": 315.75,
@@ -1927,7 +2075,7 @@
      "fit": false
     },
     {
-     "id": "xnvucuphf75",
+     "id": "l5xmo26mhr8",
      "type": "headline",
      "x": 225.2,
      "y": 289.75,
@@ -1946,7 +2094,7 @@
      "fit": false
     },
     {
-     "id": "z6q9jycgf75",
+     "id": "mdgk82o9hr8",
      "type": "headline",
      "x": 300.9,
      "y": 297.25,
@@ -1965,7 +2113,7 @@
      "fit": false
     },
     {
-     "id": "j8cfaivnf75",
+     "id": "mxxq3hyyhr8",
      "type": "headline",
      "x": 314.2,
      "y": 294.25,
@@ -1984,7 +2132,7 @@
      "fit": false
     },
     {
-     "id": "qc99incrf75",
+     "id": "xu5yiyhhhr8",
      "type": "headline",
      "x": 205.39999999999998,
      "y": 373.95,
@@ -2003,7 +2151,7 @@
      "fit": false
     },
     {
-     "id": "rxm9bfdwf75",
+     "id": "aou9z0yzhr8",
      "type": "headline",
      "x": 215.4,
      "y": 374.2,
@@ -2022,7 +2170,7 @@
      "fit": false
     },
     {
-     "id": "5sgxgi74f75",
+     "id": "uy4mb0b9hr8",
      "type": "body",
      "x": 204.6,
      "y": 385.6,
@@ -2045,7 +2193,7 @@
      "hyphens": true
     },
     {
-     "id": "incjiuidf75",
+     "id": "e7z4ibwfhr8",
      "type": "body",
      "x": 204.6,
      "y": 410.2,
@@ -2069,7 +2217,7 @@
      "weight": 700
     },
     {
-     "id": "p4uundsef75",
+     "id": "swbzek3ehr9",
      "type": "headline",
      "x": 264.4,
      "y": 373.95,
@@ -2088,7 +2236,7 @@
      "fit": false
     },
     {
-     "id": "3tajz4a8f75",
+     "id": "qxawngjthr9",
      "type": "headline",
      "x": 274.4,
      "y": 374.2,
@@ -2107,7 +2255,7 @@
      "fit": false
     },
     {
-     "id": "iqxdpg43f75",
+     "id": "jp0qfhq1hr9",
      "type": "body",
      "x": 263.6,
      "y": 385.6,
@@ -2130,7 +2278,7 @@
      "hyphens": true
     },
     {
-     "id": "zj1jc7quf75",
+     "id": "x7kthadxhr9",
      "type": "body",
      "x": 263.6,
      "y": 410.2,
@@ -2154,7 +2302,7 @@
      "weight": 700
     },
     {
-     "id": "p5ua78ghf75",
+     "id": "g716e8t4hr9",
      "type": "headline",
      "x": 205.39999999999998,
      "y": 420.95,
@@ -2173,7 +2321,7 @@
      "fit": false
     },
     {
-     "id": "cr000wfqf75",
+     "id": "5mtrrih3hr9",
      "type": "headline",
      "x": 215.4,
      "y": 421.2,
@@ -2192,7 +2340,7 @@
      "fit": false
     },
     {
-     "id": "7ejpb7xbf75",
+     "id": "s30tultjhr9",
      "type": "body",
      "x": 204.6,
      "y": 432.6,
@@ -2215,7 +2363,7 @@
      "hyphens": true
     },
     {
-     "id": "00nz9e42f75",
+     "id": "2k7rowwghr9",
      "type": "body",
      "x": 204.6,
      "y": 457.2,
@@ -2239,7 +2387,7 @@
      "weight": 700
     },
     {
-     "id": "bys2vyimf75",
+     "id": "dc987ixkhr9",
      "type": "headline",
      "x": 264.4,
      "y": 420.95,
@@ -2258,7 +2406,7 @@
      "fit": false
     },
     {
-     "id": "56ad91luf75",
+     "id": "selj7b9ahr9",
      "type": "headline",
      "x": 274.4,
      "y": 421.2,
@@ -2277,7 +2425,7 @@
      "fit": false
     },
     {
-     "id": "tjhixdk1f75",
+     "id": "h0y579e2hr9",
      "type": "body",
      "x": 263.6,
      "y": 432.6,
@@ -2300,7 +2448,7 @@
      "hyphens": true
     },
     {
-     "id": "f1i17pvef75",
+     "id": "fau3b7nbhr9",
      "type": "body",
      "x": 263.6,
      "y": 457.2,
@@ -2324,7 +2472,7 @@
      "weight": 700
     },
     {
-     "id": "kyzr248qf75",
+     "id": "riqj7e5ohr9",
      "type": "headline",
      "x": 149.39999999999998,
      "y": 128.95,
@@ -2343,7 +2491,7 @@
      "fit": false
     },
     {
-     "id": "ubuzab4if75",
+     "id": "69l75gmjhr9",
      "type": "headline",
      "x": 159.4,
      "y": 129.2,
@@ -2362,7 +2510,7 @@
      "fit": false
     },
     {
-     "id": "k9z3jzfnf75",
+     "id": "07ez7j0jhr9",
      "type": "body",
      "x": 148.6,
      "y": 140.6,
@@ -2385,14 +2533,14 @@
      "hyphens": true
     },
     {
-     "id": "fj310f92f75",
+     "id": "t4626itvhr9",
      "type": "body",
      "x": 148.6,
      "y": 165.2,
      "w": 52.4,
      "h": 5,
      "locked": false,
-     "text": "Bravely on two.",
+     "text": "Be brave. Forward two.",
      "size": 9.2,
      "leading": 1.35,
      "columns": 1,
@@ -2409,7 +2557,7 @@
      "weight": 700
     },
     {
-     "id": "kxmz1i2hf75",
+     "id": "2zg0r7arhr9",
      "type": "headline",
      "x": 208.39999999999998,
      "y": 128.95,
@@ -2428,7 +2576,7 @@
      "fit": false
     },
     {
-     "id": "bu066vkff75",
+     "id": "d8pi4gbchr9",
      "type": "headline",
      "x": 218.4,
      "y": 129.2,
@@ -2447,14 +2595,14 @@
      "fit": false
     },
     {
-     "id": "n49du2kyf75",
+     "id": "saaryl6yhr9",
      "type": "body",
      "x": 207.6,
      "y": 140.6,
      "w": 52.4,
      "h": 24.5,
      "locked": false,
-     "text": "In the morning the track of a single wheel runs all over the village. It is a cat. The family ties an iron bar to its leg, to keep it in at night.",
+     "text": "Every morning the track of one wheel runs all over the village. People pray. It is a cat, dragging an iron bar, tied on to keep it at home.",
      "size": 10.9,
      "leading": 1.22,
      "columns": 1,
@@ -2470,7 +2618,7 @@
      "hyphens": true
     },
     {
-     "id": "vlh2za60f75",
+     "id": "tiyu1vcphr9",
      "type": "body",
      "x": 207.6,
      "y": 165.2,
@@ -2494,7 +2642,7 @@
      "weight": 700
     },
     {
-     "id": "qvambvd7f75",
+     "id": "hnugh4hehr9",
      "type": "headline",
      "x": 267.4,
      "y": 128.95,
@@ -2513,7 +2661,7 @@
      "fit": false
     },
     {
-     "id": "crg15thdf75",
+     "id": "c6f5xx8xhr9",
      "type": "headline",
      "x": 277.4,
      "y": 129.2,
@@ -2532,7 +2680,7 @@
      "fit": false
     },
     {
-     "id": "lijx3msyf75",
+     "id": "1zejawqjhr9",
      "type": "body",
      "x": 266.6,
      "y": 140.6,
@@ -2555,7 +2703,7 @@
      "hyphens": true
     },
     {
-     "id": "ljwyjms5f75",
+     "id": "aa2rqq04hr9",
      "type": "body",
      "x": 266.6,
      "y": 165.2,
@@ -2579,7 +2727,7 @@
      "weight": 700
     },
     {
-     "id": "p0m2acdvf75",
+     "id": "5p42ykzkhr9",
      "type": "headline",
      "x": 149.39999999999998,
      "y": 175.95,
@@ -2598,7 +2746,7 @@
      "fit": false
     },
     {
-     "id": "ei4xg846f75",
+     "id": "z9xruw69hr9",
      "type": "headline",
      "x": 159.4,
      "y": 176.2,
@@ -2617,7 +2765,7 @@
      "fit": false
     },
     {
-     "id": "0gg76dvkf75",
+     "id": "ivu8x5hqhr9",
      "type": "body",
      "x": 148.6,
      "y": 187.6,
@@ -2640,7 +2788,7 @@
      "hyphens": true
     },
     {
-     "id": "gzps1a1ff75",
+     "id": "u3n6hvfohr9",
      "type": "body",
      "x": 148.6,
      "y": 212.2,
@@ -2664,7 +2812,7 @@
      "weight": 700
     },
     {
-     "id": "mam6eflkf75",
+     "id": "pnp1qadohr9",
      "type": "headline",
      "x": 208.39999999999998,
      "y": 175.95,
@@ -2683,7 +2831,7 @@
      "fit": false
     },
     {
-     "id": "jhna2c2ff75",
+     "id": "ele09k3phr9",
      "type": "headline",
      "x": 218.4,
      "y": 176.8,
@@ -2702,7 +2850,7 @@
      "fit": false
     },
     {
-     "id": "yevotazgf75",
+     "id": "adryfloghr9",
      "type": "body",
      "x": 207.6,
      "y": 187.6,
@@ -2725,14 +2873,14 @@
      "hyphens": true
     },
     {
-     "id": "504t7xp4f75",
+     "id": "gv4pgc8thr9",
      "type": "body",
      "x": 207.6,
      "y": 212.2,
      "w": 52.4,
      "h": 5,
      "locked": false,
-     "text": "It shows you the way. On two.",
+     "text": "It lights your way. Forward two.",
      "size": 9.2,
      "leading": 1.35,
      "columns": 1,
@@ -2749,7 +2897,7 @@
      "weight": 700
     },
     {
-     "id": "pghv2473f75",
+     "id": "t937smgshr9",
      "type": "headline",
      "x": 267.4,
      "y": 175.95,
@@ -2768,7 +2916,7 @@
      "fit": false
     },
     {
-     "id": "51dfjfwrf75",
+     "id": "dj1h3gmrhr9",
      "type": "headline",
      "x": 277.4,
      "y": 176.2,
@@ -2787,7 +2935,7 @@
      "fit": false
     },
     {
-     "id": "g27z4w8df75",
+     "id": "rdzsufdghr9",
      "type": "body",
      "x": 266.6,
      "y": 187.6,
@@ -2810,14 +2958,14 @@
      "hyphens": true
     },
     {
-     "id": "73cgs9jyf75",
+     "id": "i5py0rl3hr9",
      "type": "body",
      "x": 266.6,
      "y": 212.2,
      "w": 52.4,
      "h": 5,
      "locked": false,
-     "text": "Up early. On one.",
+     "text": "Up early. Forward one.",
      "size": 9.2,
      "leading": 1.35,
      "columns": 1,
@@ -2834,7 +2982,7 @@
      "weight": 700
     },
     {
-     "id": "lruoxgpyf75",
+     "id": "s6ay67kvhr9",
      "type": "headline",
      "x": 18,
      "y": 20,
@@ -2853,7 +3001,7 @@
      "fit": true
     },
     {
-     "id": "h26sm1omf75",
+     "id": "hal285kqhr9",
      "type": "headline",
      "x": 184,
      "y": 411.3,
@@ -2872,7 +3020,7 @@
      "fit": false
     },
     {
-     "id": "4afk3cwdf75",
+     "id": "4eyfwi0nhr9",
      "type": "headline",
      "x": 21,
      "y": 374,
@@ -2891,14 +3039,14 @@
      "fit": false
     },
     {
-     "id": "qfmkuyssf75",
+     "id": "ikicvvvphr9",
      "type": "body",
      "x": 21,
      "y": 385,
      "w": 92,
      "h": 76,
      "locked": false,
-     "text": "Two to six players. One die, and a bean each.\nThrow, move, and read the ghost aloud. Then do what the red line says. If a red line sent you there, read, but stay where you are.\nIn Japan a board like this comes out at New Year.\nThis is a map of stories, not of frontiers. It draws no borders, and a stop stands as near to its place as there is room. Okinawa lies off the sheet.",
+     "text": "Two to six players. One die, and a bean each.\nThrow, move, and read the ghost aloud. Then do what the red line says. If a red line sent you there, read, but stay where you are.\nIn Japan a game like this is called a sugoroku. It comes out at New Year.\nThe black islands are the board. It is a map of stories, not of frontiers, and a stop stands as near to its place as there is room. Okinawa lies off the sheet.",
      "size": 13,
      "leading": 1.28,
      "columns": 1,
@@ -2915,10 +3063,10 @@
    ]
   },
   {
-   "id": "s4kx74xwf98",
+   "id": "1jydvhuuhtc",
    "blocks": [
     {
-     "id": "xfxnf60uf75",
+     "id": "nabbhfq8hr9",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2934,7 +3082,7 @@
      "color": "ink"
     },
     {
-     "id": "wozqnja7f75",
+     "id": "s0k76d23hr9",
      "type": "image",
      "x": 0,
      "y": 18,
@@ -2956,7 +3104,7 @@
      "fold": true
     },
     {
-     "id": "yh0ronsvf7m",
+     "id": "lh1v85nwhrq",
      "type": "headline",
      "x": 11.2,
      "y": 275.75,
@@ -2975,7 +3123,7 @@
      "fit": false
     },
     {
-     "id": "3b9a38wxf7m",
+     "id": "59phx36chrq",
      "type": "headline",
      "x": 26.7,
      "y": 244.75,
@@ -2994,7 +3142,7 @@
      "fit": false
     },
     {
-     "id": "dvtaa48tf7m",
+     "id": "ck9wdkwghrq",
      "type": "headline",
      "x": 20.2,
      "y": 232.75,
@@ -3013,7 +3161,7 @@
      "fit": false
     },
     {
-     "id": "5c9njrdbf7m",
+     "id": "jxmpyd73hrq",
      "type": "headline",
      "x": 44.2,
      "y": 199.75,
@@ -3032,7 +3180,7 @@
      "fit": false
     },
     {
-     "id": "7elygf50f7m",
+     "id": "tyy9kryfhrq",
      "type": "headline",
      "x": 60.2,
      "y": 145.25,
@@ -3051,7 +3199,7 @@
      "fit": false
     },
     {
-     "id": "gqwx10cff7m",
+     "id": "5frdfgsshrq",
      "type": "headline",
      "x": 63.2,
      "y": 261.75,
@@ -3070,7 +3218,7 @@
      "fit": false
     },
     {
-     "id": "hc5ma0n4f7m",
+     "id": "j5egoe1khrq",
      "type": "headline",
      "x": 28.2,
      "y": 261.75,
@@ -3089,7 +3237,7 @@
      "fit": false
     },
     {
-     "id": "9tirbvkuf7m",
+     "id": "sbj1rp1chrq",
      "type": "headline",
      "x": 39.2,
      "y": 266.75,
@@ -3108,7 +3256,7 @@
      "fit": false
     },
     {
-     "id": "g184ufszf7m",
+     "id": "2zekj0nehrq",
      "type": "headline",
      "x": 33.2,
      "y": 279.75,
@@ -3127,7 +3275,7 @@
      "fit": false
     },
     {
-     "id": "b9xlncbof7m",
+     "id": "perq0d5qhrq",
      "type": "headline",
      "x": 26.2,
      "y": 294.75,
@@ -3146,7 +3294,7 @@
      "fit": false
     },
     {
-     "id": "92qlhz2ef7m",
+     "id": "yus20yp1hrq",
      "type": "headline",
      "x": 41.2,
      "y": 296.75,
@@ -3165,7 +3313,7 @@
      "fit": false
     },
     {
-     "id": "0irszewaf7m",
+     "id": "02s86flzhrq",
      "type": "headline",
      "x": 62.2,
      "y": 290.75,
@@ -3184,7 +3332,7 @@
      "fit": false
     },
     {
-     "id": "94vb4nihf7m",
+     "id": "mnevaglbhrq",
      "type": "headline",
      "x": 45.2,
      "y": 281.75,
@@ -3203,7 +3351,7 @@
      "fit": false
     },
     {
-     "id": "iqz1cefhf7m",
+     "id": "2wtyafz2hrq",
      "type": "headline",
      "x": 56.7,
      "y": 275.4,
@@ -3222,7 +3370,7 @@
      "fit": false
     },
     {
-     "id": "6ywl26czf7m",
+     "id": "ue1tr3tnhrq",
      "type": "headline",
      "x": 14.399999999999988,
      "y": 373.95,
@@ -3241,7 +3389,7 @@
      "fit": false
     },
     {
-     "id": "lctm028cf7m",
+     "id": "zoxcuzemhrq",
      "type": "headline",
      "x": 24.4,
      "y": 374.2,
@@ -3260,7 +3408,7 @@
      "fit": false
     },
     {
-     "id": "fr1t3vgif7m",
+     "id": "esqzdhwohrq",
      "type": "body",
      "x": 13.6,
      "y": 385.6,
@@ -3283,7 +3431,7 @@
      "hyphens": true
     },
     {
-     "id": "vu4wbof1f7m",
+     "id": "cch7vz6ehrq",
      "type": "body",
      "x": 13.6,
      "y": 410.2,
@@ -3307,7 +3455,7 @@
      "weight": 700
     },
     {
-     "id": "isc2i6fbf7m",
+     "id": "z3cf84mzhrq",
      "type": "headline",
      "x": 73.39999999999999,
      "y": 373.95,
@@ -3326,7 +3474,7 @@
      "fit": false
     },
     {
-     "id": "okayx8f6f7m",
+     "id": "ny7iuvn3hrq",
      "type": "headline",
      "x": 83.4,
      "y": 374.2,
@@ -3345,7 +3493,7 @@
      "fit": false
     },
     {
-     "id": "cqanqafcf7m",
+     "id": "hd4i6t04hrq",
      "type": "body",
      "x": 72.6,
      "y": 385.6,
@@ -3368,14 +3516,14 @@
      "hyphens": true
     },
     {
-     "id": "5nh8ls8df7m",
+     "id": "4ckcziqzhrq",
      "type": "body",
      "x": 72.6,
      "y": 410.2,
      "w": 52.4,
      "h": 5,
      "locked": false,
-     "text": "Row on three.",
+     "text": "Row. Forward three.",
      "size": 9.2,
      "leading": 1.35,
      "columns": 1,
@@ -3392,7 +3540,7 @@
      "weight": 700
     },
     {
-     "id": "xanba9o8f7m",
+     "id": "rn3yazgfhrq",
      "type": "headline",
      "x": 14.399999999999988,
      "y": 420.95,
@@ -3411,7 +3559,7 @@
      "fit": false
     },
     {
-     "id": "nankinqyf7m",
+     "id": "fvp0y7nohrq",
      "type": "headline",
      "x": 24.4,
      "y": 421.2,
@@ -3430,7 +3578,7 @@
      "fit": false
     },
     {
-     "id": "sejbysl1f7m",
+     "id": "apssvz6chrq",
      "type": "body",
      "x": 13.6,
      "y": 432.6,
@@ -3453,7 +3601,7 @@
      "hyphens": true
     },
     {
-     "id": "fhrpqjmvf7m",
+     "id": "jofllgfuhrq",
      "type": "body",
      "x": 13.6,
      "y": 457.2,
@@ -3477,7 +3625,7 @@
      "weight": 700
     },
     {
-     "id": "6gk61lmqf7m",
+     "id": "ik16dptehrq",
      "type": "headline",
      "x": 73.39999999999999,
      "y": 420.95,
@@ -3496,7 +3644,7 @@
      "fit": false
     },
     {
-     "id": "ymgs0czrf7m",
+     "id": "pelmb9rchrq",
      "type": "headline",
      "x": 83.4,
      "y": 421.2,
@@ -3515,7 +3663,7 @@
      "fit": false
     },
     {
-     "id": "b0wgqx77f7m",
+     "id": "ow18qp8lhrq",
      "type": "body",
      "x": 72.6,
      "y": 432.6,
@@ -3538,7 +3686,7 @@
      "hyphens": true
     },
     {
-     "id": "qe2dw8urf7m",
+     "id": "wol2hnwshrq",
      "type": "body",
      "x": 72.6,
      "y": 457.2,
@@ -3562,7 +3710,7 @@
      "weight": 700
     },
     {
-     "id": "i1ktmoa9f7m",
+     "id": "jx0pw3aohrq",
      "type": "headline",
      "x": 133.39999999999998,
      "y": 279.95,
@@ -3581,7 +3729,7 @@
      "fit": false
     },
     {
-     "id": "zchrv7qpf7m",
+     "id": "honocc2fhrq",
      "type": "headline",
      "x": 143.4,
      "y": 280.8,
@@ -3600,7 +3748,7 @@
      "fit": false
     },
     {
-     "id": "udvvnum2f7m",
+     "id": "yaynj0u1hrq",
      "type": "body",
      "x": 132.6,
      "y": 291.6,
@@ -3623,14 +3771,14 @@
      "hyphens": true
     },
     {
-     "id": "62akjld0f7m",
+     "id": "vtth081rhrq",
      "type": "body",
      "x": 132.6,
      "y": 316.2,
      "w": 56.6,
      "h": 5,
      "locked": false,
-     "text": "Say nothing. On one.",
+     "text": "Say nothing. Forward one.",
      "size": 9.2,
      "leading": 1.35,
      "columns": 1,
@@ -3647,7 +3795,7 @@
      "weight": 700
     },
     {
-     "id": "u1h93amqf7m",
+     "id": "qjjssaibhrq",
      "type": "headline",
      "x": 196.8,
      "y": 279.95,
@@ -3666,7 +3814,7 @@
      "fit": false
     },
     {
-     "id": "vxxgx1txf7m",
+     "id": "hf1fe12chrq",
      "type": "headline",
      "x": 206.79999999999998,
      "y": 280.2,
@@ -3685,7 +3833,7 @@
      "fit": false
     },
     {
-     "id": "zofnk58bf7m",
+     "id": "wivl4iixhrq",
      "type": "body",
      "x": 195.99999999999997,
      "y": 291.6,
@@ -3708,7 +3856,7 @@
      "hyphens": true
     },
     {
-     "id": "ybwjnzouf7m",
+     "id": "lbc9aucyhrq",
      "type": "body",
      "x": 195.99999999999997,
      "y": 316.2,
@@ -3732,7 +3880,7 @@
      "weight": 700
     },
     {
-     "id": "9gxtc7rsf7m",
+     "id": "rzcq2oc7hrq",
      "type": "headline",
      "x": 260.2,
      "y": 279.95,
@@ -3751,7 +3899,7 @@
      "fit": false
     },
     {
-     "id": "84fova6ef7m",
+     "id": "h2grjmychrq",
      "type": "headline",
      "x": 270.19999999999993,
      "y": 280.2,
@@ -3770,7 +3918,7 @@
      "fit": false
     },
     {
-     "id": "1ko2s8t1f7m",
+     "id": "pqe6qz29hrq",
      "type": "body",
      "x": 259.4,
      "y": 291.6,
@@ -3793,14 +3941,14 @@
      "hyphens": true
     },
     {
-     "id": "ne6ou93jf7m",
+     "id": "4jkhpf09hrq",
      "type": "body",
      "x": 259.4,
      "y": 316.2,
      "w": 56.6,
      "h": 5,
      "locked": false,
-     "text": "Jump on two.",
+     "text": "Jump. Forward two.",
      "size": 9.2,
      "leading": 1.35,
      "columns": 1,
@@ -3817,7 +3965,7 @@
      "weight": 700
     },
     {
-     "id": "ctw9502bf7m",
+     "id": "lg67q8b8hrq",
      "type": "headline",
      "x": 133.39999999999998,
      "y": 326.95,
@@ -3836,7 +3984,7 @@
      "fit": false
     },
     {
-     "id": "o8csr3ihf7m",
+     "id": "j2rlg1o8hrq",
      "type": "headline",
      "x": 143.4,
      "y": 327.2,
@@ -3855,7 +4003,7 @@
      "fit": false
     },
     {
-     "id": "1duw1evaf7m",
+     "id": "vygjis49hrq",
      "type": "body",
      "x": 132.6,
      "y": 338.6,
@@ -3878,7 +4026,7 @@
      "hyphens": true
     },
     {
-     "id": "ecng2gaef7m",
+     "id": "9qj9t7t4hrq",
      "type": "body",
      "x": 132.6,
      "y": 363.2,
@@ -3902,7 +4050,7 @@
      "weight": 700
     },
     {
-     "id": "aj27b94hf7m",
+     "id": "2hhf7g65hrq",
      "type": "headline",
      "x": 196.8,
      "y": 326.95,
@@ -3921,7 +4069,7 @@
      "fit": false
     },
     {
-     "id": "go6zyn3sf7m",
+     "id": "odm9u8kghrq",
      "type": "headline",
      "x": 206.79999999999998,
      "y": 327.2,
@@ -3940,14 +4088,14 @@
      "fit": false
     },
     {
-     "id": "12mq49pof7m",
+     "id": "mwyisjmphrq",
      "type": "body",
      "x": 195.99999999999997,
      "y": 338.6,
      "w": 56.6,
      "h": 24.5,
      "locked": false,
-     "text": "He is taking fish to his sick mother. He finds a pheasant in a net, takes it, and leaves the fish. A miracle! Build it a shrine, says the medium.",
+     "text": "He takes a pheasant out of a hunter’s net and leaves his fish instead. The hunter finds a fish in the woods. A miracle! Build it a shrine, says the medium.",
      "size": 10.9,
      "leading": 1.22,
      "columns": 1,
@@ -3963,7 +4111,7 @@
      "hyphens": true
     },
     {
-     "id": "8if109mnf7m",
+     "id": "yi6fewsahrq",
      "type": "body",
      "x": 195.99999999999997,
      "y": 363.2,
@@ -3987,7 +4135,7 @@
      "weight": 700
     },
     {
-     "id": "gemxi8atf7m",
+     "id": "ql9rllwkhrq",
      "type": "headline",
      "x": 260.2,
      "y": 326.95,
@@ -4006,7 +4154,7 @@
      "fit": false
     },
     {
-     "id": "rwoxy4uaf7m",
+     "id": "by43vzl2hrq",
      "type": "headline",
      "x": 270.19999999999993,
      "y": 327.2,
@@ -4025,7 +4173,7 @@
      "fit": false
     },
     {
-     "id": "3sckgunyf7m",
+     "id": "8pshqqhqhrq",
      "type": "body",
      "x": 259.4,
      "y": 338.6,
@@ -4048,7 +4196,7 @@
      "hyphens": true
     },
     {
-     "id": "lkjfm564f7m",
+     "id": "0ms5fyxbhrq",
      "type": "body",
      "x": 259.4,
      "y": 363.2,
@@ -4072,7 +4220,7 @@
      "weight": 700
     },
     {
-     "id": "t2bolv3hf7m",
+     "id": "g493g6e3hrq",
      "type": "headline",
      "x": 133.39999999999998,
      "y": 373.95,
@@ -4091,7 +4239,7 @@
      "fit": false
     },
     {
-     "id": "tyn8rpi1f7m",
+     "id": "vqd15znshrq",
      "type": "headline",
      "x": 143.4,
      "y": 374.2,
@@ -4110,7 +4258,7 @@
      "fit": false
     },
     {
-     "id": "oz8g4n1of7m",
+     "id": "bpx9sqy8hrq",
      "type": "body",
      "x": 132.6,
      "y": 385.6,
@@ -4133,7 +4281,7 @@
      "hyphens": true
     },
     {
-     "id": "edgje8m4f7m",
+     "id": "7zwiyg2ahrq",
      "type": "body",
      "x": 132.6,
      "y": 410.2,
@@ -4157,7 +4305,7 @@
      "weight": 700
     },
     {
-     "id": "5y228gg3f7m",
+     "id": "q9izrlaehrq",
      "type": "headline",
      "x": 196.8,
      "y": 373.95,
@@ -4176,7 +4324,7 @@
      "fit": false
     },
     {
-     "id": "kg6p9hhtf7m",
+     "id": "55hlmt2vhrq",
      "type": "headline",
      "x": 206.79999999999998,
      "y": 374.2,
@@ -4195,7 +4343,7 @@
      "fit": false
     },
     {
-     "id": "207gputpf7m",
+     "id": "cr8i9p7nhrq",
      "type": "body",
      "x": 195.99999999999997,
      "y": 385.6,
@@ -4218,7 +4366,7 @@
      "hyphens": true
     },
     {
-     "id": "bdyy7nn8f7m",
+     "id": "tvglpp2chrq",
      "type": "body",
      "x": 195.99999999999997,
      "y": 410.2,
@@ -4242,7 +4390,7 @@
      "weight": 700
     },
     {
-     "id": "5ijoe1wzf7m",
+     "id": "ffpdll7ehrq",
      "type": "headline",
      "x": 260.2,
      "y": 373.95,
@@ -4261,7 +4409,7 @@
      "fit": false
     },
     {
-     "id": "jjed2htgf7m",
+     "id": "57juq49thrq",
      "type": "headline",
      "x": 270.19999999999993,
      "y": 374.2,
@@ -4280,7 +4428,7 @@
      "fit": false
     },
     {
-     "id": "kfexhld2f7m",
+     "id": "ephrzfe9hrq",
      "type": "body",
      "x": 259.4,
      "y": 385.6,
@@ -4303,7 +4451,7 @@
      "hyphens": true
     },
     {
-     "id": "jkxp95clf7m",
+     "id": "6w8b244vhrq",
      "type": "body",
      "x": 259.4,
      "y": 410.2,
@@ -4327,7 +4475,7 @@
      "weight": 700
     },
     {
-     "id": "etzxdyrnf7m",
+     "id": "uz2iailyhrq",
      "type": "headline",
      "x": 133.39999999999998,
      "y": 420.95,
@@ -4346,7 +4494,7 @@
      "fit": false
     },
     {
-     "id": "0gkhl96hf7m",
+     "id": "q9stg26mhrq",
      "type": "headline",
      "x": 143.4,
      "y": 421.2,
@@ -4365,7 +4513,7 @@
      "fit": false
     },
     {
-     "id": "hnj6o3scf7m",
+     "id": "6f05mgwchrq",
      "type": "body",
      "x": 132.6,
      "y": 432.6,
@@ -4387,7 +4535,7 @@
      "color": "ink"
     },
     {
-     "id": "pe6e5wydf7m",
+     "id": "q5ai8n0fhrq",
      "type": "body",
      "x": 204,
      "y": 422.4,
@@ -4411,7 +4559,7 @@
      "weight": 700
     },
     {
-     "id": "m8p9i0plf7m",
+     "id": "rrs6jawmhrq",
      "type": "body",
      "x": 204,
      "y": 432.6,
@@ -4433,7 +4581,7 @@
      "color": "ink"
     },
     {
-     "id": "i1qf07hxf7m",
+     "id": "wcmiizuhhrq",
      "type": "image",
      "x": 199,
      "y": 84,
@@ -4454,7 +4602,7 @@
      "naturalH": 3424
     },
     {
-     "id": "f6gplmfff97",
+     "id": "r11exlvchtc",
      "type": "body",
      "x": 134,
      "y": 222,
@@ -4462,8 +4610,8 @@
      "h": 49,
      "locked": false,
      "text": "Inoue Enryō was a philosopher. They called him Doctor Monster, for he went all over Japan collecting ghosts, to find out what they were. In 1914 he put 130 of them into a book for children who were “lost among ghosts”. A few he had seen himself. Most he was told, or cut out of newspapers.\nThis is the watchman of Yokohama (21), from the book. “The ordinary ghosts of this world,” Inoue wrote, “are mostly, I think, of this kind.”",
-     "size": 14.2,
-     "leading": 1.29,
+     "size": 15.6,
+     "leading": 1.27,
      "columns": 2,
      "gutter": 7,
      "justify": false,
@@ -4478,10 +4626,10 @@
    ]
   },
   {
-   "id": "12x9c521fc1",
+   "id": "8xg1idulhw9",
    "blocks": [
     {
-     "id": "bvu9xd5lf98",
+     "id": "3qep5yunhtc",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -4497,7 +4645,7 @@
      "color": "ink"
     },
     {
-     "id": "ok53wlupf98",
+     "id": "lfgzaovqhtc",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -4513,7 +4661,7 @@
      "frame": "none"
     },
     {
-     "id": "1rk78wabf98",
+     "id": "0ccf0376htc",
      "type": "image",
      "x": 104,
      "y": 100,
@@ -4534,7 +4682,7 @@
      "naturalH": 3770
     },
     {
-     "id": "quiu1bj0fc1",
+     "id": "c87jddpghw9",
      "type": "headline",
      "x": 18,
      "y": 25,
@@ -4553,16 +4701,16 @@
      "fit": true
     },
     {
-     "id": "ii1wk65tfc1",
+     "id": "k2elq8eghw9",
      "type": "body",
      "x": 18,
      "y": 104,
-     "w": 88,
-     "h": 146,
+     "w": 86,
+     "h": 150,
      "locked": false,
-     "text": "Osaka, March 1837. Rice costs more than five times what it used to, and the officials go on shipping it to the shogun in Edo.\nŌshio Heihachirō is a retired police inspector who keeps a school. He sells his whole library and gives the money to ten thousand households. Each gets enough for about four litres of rice. With it comes a message: if there is a fire in Tenma, run to Master Ōshio.\nHe means to light it. His call to arms is so dangerous that he has it cut in strips, five or six characters wide, so that nobody can see what is being carved. Two of his pupils print it at night. Eitarō is 16 and Yasojirō is 18.\nOn 25 March, at four in the morning, the two pupils give him away.",
+     "text": "Ōshio Heihachirō is selling every book he owns. He is a retired police inspector, and he keeps a school in Osaka. It is 1837. Rice costs more than five times what it used to, and the officials go on shipping it to the shogun in Edo.\nHe gives the money to ten thousand households. Each gets enough for about four litres of rice. With it comes a message: if there is a fire in Tenma, run to Master Ōshio.\nHe means to light that fire himself. “If you come late,” he writes to the villages, “all the rich men’s rice and gold will be ash in the fire.” He has the letter cut in strips, five or six characters wide, so that the carver cannot tell what he is carving. Two pupils, 16 and 18, print it by night.\nOn 25 March, at four in the morning, the same two pupils give him away.",
      "size": 14.2,
-     "leading": 1.34,
+     "leading": 1.36,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -4572,13 +4720,14 @@
      "font": "body",
      "indent": true,
      "gap": 0.9,
-     "color": "#faf4e6"
+     "color": "#faf4e6",
+     "weight": 500
     },
     {
-     "id": "htvoah1ifc1",
+     "id": "qxrgblurhw9",
      "type": "headline",
      "x": 18,
-     "y": 262,
+     "y": 266,
      "w": 92,
      "h": 26,
      "locked": false,
@@ -4594,10 +4743,10 @@
      "fit": false
     },
     {
-     "id": "39k16tj3fc1",
+     "id": "wlbh9mhjhw9",
      "type": "body",
      "x": 18.6,
-     "y": 289,
+     "y": 293,
      "w": 80,
      "h": 8,
      "locked": false,
@@ -4617,10 +4766,10 @@
      "hyphens": false
     },
     {
-     "id": "wkr1dlo8fc1",
+     "id": "zw4llr0vhw9",
      "type": "headline",
      "x": 18,
-     "y": 302,
+     "y": 305,
      "w": 92,
      "h": 26,
      "locked": false,
@@ -4636,10 +4785,10 @@
      "fit": false
     },
     {
-     "id": "kzt7w1xtfc1",
+     "id": "285omnc7hw9",
      "type": "body",
      "x": 18.6,
-     "y": 329,
+     "y": 332,
      "w": 80,
      "h": 8,
      "locked": false,
@@ -4659,10 +4808,10 @@
      "hyphens": false
     },
     {
-     "id": "h49s5ysefc1",
+     "id": "hv7fti0bhw9",
      "type": "body",
      "x": 18.6,
-     "y": 346,
+     "y": 348,
      "w": 74,
      "h": 14,
      "locked": false,
@@ -4682,10 +4831,10 @@
      "hyphens": false
     },
     {
-     "id": "dxval8lefc1",
+     "id": "53yb7ma3hw9",
      "type": "body",
      "x": 18.6,
-     "y": 362,
+     "y": 364,
      "w": 74,
      "h": 10,
      "locked": false,
@@ -4705,15 +4854,15 @@
      "hyphens": false
     },
     {
-     "id": "mof501h2fc1",
+     "id": "9n96oppihw9",
      "type": "body",
-     "x": 291,
-     "y": 243,
-     "w": 28,
-     "h": 24,
+     "x": 299.5,
+     "y": 336,
+     "w": 22,
+     "h": 7,
      "locked": false,
-     "text": "The castle. Its governor is the man on the next page.",
-     "size": 9.4,
+     "text": "The castle",
+     "size": 11.5,
      "leading": 1.3,
      "columns": 1,
      "gutter": 7,
@@ -4728,16 +4877,16 @@
      "hyphens": false
     },
     {
-     "id": "9soih2djfc1",
+     "id": "1o46jvc0hw9",
      "type": "body",
      "x": 18,
      "y": 392,
      "w": 296,
      "h": 70,
      "locked": false,
-     "text": "At seven Ōshio has a favourite pupil killed, sets fire to his own house and marches. Some of his cannon are made of wood and were ordered as water pipes. By four in the afternoon he has lost three men and the battle. Nobody on the other side is even wounded.\nBut the fire burns until the next night. On the open ground before the castle, women in childbirth crouch in washtubs.\nHe flees, shaves his head like a monk, and comes back into the city that is hunting him. A cloth-printer and his wife take him in, because otherwise, he says, he will burn the house down with everybody in it.\nTheir maid goes home and talks. Every day they carry off rice for the gods, she says, and not one grain comes back. Her town belongs to the governor of Osaka castle.\nOn 1 May his men stand round the house. “A man called Heihachirō,” one shouts, “and a coward!” “I am coming out now,” says Ōshio. Powder smoke blows through the cracks. They break in. The room is burning, and he is dead by his own blade.\nThe two pupils were paid fifty pieces of silver each.",
+     "text": "He can wait no longer. At seven he sets fire to his own house and marches on the rich merchants. By four in the afternoon it is over. He has lost three men and the battle. Nobody on the other side is even wounded.\nBut the fire burns until the next night. On the open ground before the castle, women in childbirth crouch in washtubs.\nŌshio runs, and then he comes back into the city that is hunting him. A cloth-printer and his wife take him in, because otherwise, he says, he will burn the house down with everybody in it.\nTheir maid goes home and talks. Every day they carry off rice for the gods, she says, and not one grain comes back. Her town belongs to the governor of Osaka castle.\nOn 1 May the governor’s men stand round the house. “A man called Heihachirō,” one shouts, “and a coward!” “I am coming out now,” says Ōshio. Powder smoke blows through the cracks. They break in. The room is burning, and he is dead by his own blade.\nThe two pupils were paid fifty pieces of silver each.",
      "size": 13.8,
-     "leading": 1.32,
+     "leading": 1.34,
      "columns": 3,
      "gutter": 7,
      "justify": false,
@@ -4747,15 +4896,16 @@
      "font": "body",
      "indent": true,
      "gap": 8,
-     "color": "#faf4e6"
+     "color": "#faf4e6",
+     "weight": 500
     }
    ]
   },
   {
-   "id": "397ko17gfdo",
+   "id": "g7owd8frhy0",
    "blocks": [
     {
-     "id": "07gcb1dlfc1",
+     "id": "ta3mqxvehw9",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -4771,7 +4921,7 @@
      "color": "ink"
     },
     {
-     "id": "szptc0e1fc1",
+     "id": "ubwuys0ihw9",
      "type": "headline",
      "x": 10,
      "y": 283,
@@ -4790,7 +4940,7 @@
      "fit": true
     },
     {
-     "id": "uqtqamlbfc1",
+     "id": "h3jen0iwhw9",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -4811,14 +4961,14 @@
      "naturalH": 3610
     },
     {
-     "id": "k8rlfeanfdo",
+     "id": "krjvtbxthxz",
      "type": "body",
      "x": 10,
      "y": 343,
      "w": 312,
      "h": 116,
      "locked": false,
-     "text": "On 4 February 1832, the third day of the New Year, it is snowing, and Doi Toshitsura, lord of Koga, has put something black out in the cold. He leans over it with a lens. He does not breathe.\nThe instructions are in his book. “First lay a black satin out in the air and let it grow cold. As the flakes fall, catch them on it.” Then: “While you look, hold back your breath, keep off the warmth of your hand, and lift them with fine tweezers.”\nHe caught five kinds that day. Between his duties, whenever it snowed, he had been doing this for almost twenty years. Here is every crystal he drew for the book, all eighty-six, in his own order. The last thirty-one, after the note in red, all fell on one day. “The flowers were very clear,” it says.\nIn 1939 a scientist held twenty-two of the drawings against his own photographs of snow. Most were very true to life.\nThose cold years were also the years of the hunger on the page beside this one. By 1837 the lord of Koga was governor of Osaka castle. The maid had talked in a town that was his, and he sent eight of his men with an order: if at all possible, take him alive. They could not.\nThree years later he brought out ninety-seven more snowflakes.\nThe last page of this book has six frames. He filled three, and left three empty.",
+     "text": "He leans over the snow with a lens, and he does not breathe. It is 4 February 1832, the third day of the New Year. Doi Toshitsura is lord of the castle town of Koga, and he has put a piece of black satin out in the cold.\nThe instructions are in his book. “As the flakes fall, catch them on it.” Then: “While you look, hold back your breath, keep off the warmth of your hand, and lift them with fine tweezers.”\nHe caught five kinds that day. Between his duties, whenever it snowed, he had been doing this for almost twenty years. Here is every crystal he drew for the book, all eighty-six, in his own order. The last thirty-one, after the note in red, all fell on one day. “The flowers were very clear,” it says.\nIn 1939 the snow scientist Nakaya Ukichirō held twenty-two of the drawings against his own photographs. Most, he found, were extremely true to life.\nThose cold years were hungry years. In 1837 a rebel called Ōshio set fire to Osaka (page 10), and the governor of Osaka castle was the lord of Koga. He sent eight of his men to the house where Ōshio was hiding, with an order: if at all possible, take him alive. They could not.\nThree years later he brought out ninety-seven more snowflakes.\nThe last page of the first book has six frames. He filled three, and left three empty.",
      "size": 16.8,
      "leading": 1.35,
      "columns": 4,
@@ -4833,7 +4983,7 @@
      "color": "ink"
     },
     {
-     "id": "i1vgg963fdo",
+     "id": "sbp42vrjhy0",
      "type": "body",
      "x": 10,
      "y": 460,
@@ -4858,10 +5008,10 @@
    ]
   },
   {
-   "id": "ysa71poafie",
+   "id": "2z9f7m27i24",
    "blocks": [
     {
-     "id": "9yhlpuy1fdo",
+     "id": "wa9l8g8zhy0",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -4877,7 +5027,7 @@
      "color": "ink"
     },
     {
-     "id": "vh8f0uk3fdo",
+     "id": "cspzoq4uhy0",
      "type": "headline",
      "x": 10,
      "y": 18,
@@ -4896,7 +5046,7 @@
      "fit": true
     },
     {
-     "id": "2nzw767qfdo",
+     "id": "o55uib7uhy0",
      "type": "image",
      "x": 10,
      "y": 82,
@@ -4917,7 +5067,7 @@
      "naturalH": 18393
     },
     {
-     "id": "f3o1g6y4fec",
+     "id": "i777b3n0hyo",
      "type": "body",
      "x": 37,
      "y": 90,
@@ -4939,7 +5089,7 @@
      "color": "ink"
     },
     {
-     "id": "so5krs5qfec",
+     "id": "ltp2b2jehyo",
      "type": "body",
      "x": 99,
      "y": 436,
@@ -4962,7 +5112,7 @@
      "hyphens": false
     },
     {
-     "id": "ozh63l1qfec",
+     "id": "6mkyotqyhyo",
      "type": "body",
      "x": 182,
      "y": 426,
@@ -4985,7 +5135,7 @@
      "hyphens": false
     },
     {
-     "id": "3ijyh0cvfec",
+     "id": "acu2k27rhyo",
      "type": "body",
      "x": 285,
      "y": 270,
@@ -5008,7 +5158,7 @@
      "hyphens": false
     },
     {
-     "id": "tknnqx9afec",
+     "id": "u4qr9dlhhyo",
      "type": "image",
      "x": 224,
      "y": 334,
@@ -5029,7 +5179,7 @@
      "naturalH": 4649
     },
     {
-     "id": "0qvibgupfie",
+     "id": "x0wcdav1i24",
      "type": "body",
      "x": 224,
      "y": 437,
@@ -5052,7 +5202,7 @@
      "hyphens": false
     },
     {
-     "id": "py213nvgfie",
+     "id": "myc7hzj6i24",
      "type": "body",
      "x": 224,
      "y": 453,
@@ -5077,10 +5227,10 @@
    ]
   },
   {
-   "id": "m1r8tg1dfip",
+   "id": "fgdlaefbi2g",
    "blocks": [
     {
-     "id": "f68nkp4wfie",
+     "id": "ir5ygiw5i24",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -5096,7 +5246,7 @@
      "color": "ink"
     },
     {
-     "id": "pgwv0e2bfie",
+     "id": "b459bt1xi24",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -5117,7 +5267,7 @@
      "naturalH": 5280
     },
     {
-     "id": "5acw773cfik",
+     "id": "j9oimytli2a",
      "type": "image",
      "x": 15,
      "y": 25,
@@ -5138,14 +5288,14 @@
      "naturalH": 2880
     },
     {
-     "id": "h90br6iffin",
+     "id": "35jfibv7i2d",
      "type": "body",
      "x": 16,
      "y": 88,
      "w": 48,
      "h": 26,
      "locked": false,
-     "text": "Mad. The writer who drafted his petition put this word in. He crossed it out.",
+     "text": "Mad. The journalist who wrote his petition put this word in. He crossed it out.",
      "size": 10.5,
      "leading": 1.32,
      "columns": 1,
@@ -5161,7 +5311,7 @@
      "hyphens": false
     },
     {
-     "id": "klllvq03fin",
+     "id": "eq5t5ir2i2d",
      "type": "image",
      "x": 257,
      "y": 25,
@@ -5182,7 +5332,7 @@
      "naturalH": 2880
     },
     {
-     "id": "4ilutallfip",
+     "id": "2se2ttkgi2g",
      "type": "body",
      "x": 266,
      "y": 88,
@@ -5205,34 +5355,34 @@
      "hyphens": false
     },
     {
-     "id": "qkbom3k9fip",
+     "id": "i3wk4diei2g",
      "type": "headline",
      "x": 18,
-     "y": 296,
+     "y": 289.5,
      "w": 296,
-     "h": 66,
+     "h": 64,
      "locked": false,
-     "text": "He ran at the Emperor’s carriage, ready to die.\nThey sent him home.",
+     "text": "One night in jail for rushing the Emperor.\nForty days for a yawn.",
      "size": 40,
      "align": "left",
      "font": "headline",
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 0.96,
+     "leading": 0.975,
      "color": "#faf4e6",
      "fit": true
     },
     {
-     "id": "zxekjex8fip",
+     "id": "01mvxgcvi2g",
      "type": "body",
      "x": 18,
-     "y": 366,
+     "y": 355,
      "w": 296,
-     "h": 92,
+     "h": 106,
      "locked": false,
-     "text": "For ten years Tanaka Shōzō had stood up in Japan’s first parliament and said the same thing. The copper mine at Ashio was poisoning the river Watarase, and killing the fields beside it. The government agreed that the mine was one cause. It did not think that a reason to close it.\nIn October 1901 he gave up his seat. On 10 December he sat in a room near the parliament with a petition to the Emperor. A journalist had written it for him overnight. It said that the whole land was now a waste of yellow reeds.\n“You mustn’t tell lies,” said Tanaka, and picked up a brush. Some places were a waste, he wrote. Others were not so bad.\nHe was still correcting when a boy opened the door. The Emperor was coming. Tanaka ran out and into the road, holding up the paper. “I have a request!” A guard turned his lance on him. Tanaka’s bad legs gave way, the horse went down as well, and the carriage drove on.\nThey kept him for one night and let him go. The government had decided that he was mad, and nobody has to listen to a madman.\nEight days later he wrote to his wife, Katsu. “I was to have died on the 10th,” he told her. “That I am alive today is a mistake.” If the horse had not fallen, he said, there would have been no mistake.\nSo he used it. The next summer a court gave him forty days in prison, for yawning while the prosecutor spoke. He went to live in Yanaka, a village that was to be cleared to hold back the floods. When the last houses there were pulled down, somebody asked him to write on a fan. “Hardship enters its finest stretch,” he wrote, and roared with laughter.\nHe died on 4 September 1913, in a farmer’s house. All he had with him was a straw hat and a beggar’s bag. The next night his family sat in a circle and untied the string. A small New Testament. A diary. A few paper handkerchiefs.",
-     "size": 12.8,
+     "text": "“I have a request!” An old man with bad legs ran out in front of the Emperor’s carriage, holding up a sheet of paper. A guard turned his lance on him. The old man fell, the guard’s horse fell too, and the carriage drove on. It was 10 December 1901.\nHis name was Tanaka Shōzō. For ten years he had told Japan’s first parliament that the copper mine at Ashio was poisoning the river Watarase, and killing the fields beside it. The government agreed that the mine was one cause. It did not think that a reason to close it.\nSo he gave up his seat, and turned to the Emperor. A journalist wrote the petition for him overnight. It said that the whole land was now a waste of yellow reeds. “You mustn’t tell lies,” said Tanaka, and picked up a brush. Some places were a waste, he wrote. Others were not so bad. He was still correcting when a boy opened the door. The Emperor was coming.\nThey kept him for one night and let him go. The government had decided that he was mad, and nobody has to listen to a madman. It was a word he had crossed out himself.\nEight days later he wrote to his wife, Katsu. “I was to have died on the 10th. That I am alive today is a mistake.” If the horse had not fallen, he said, there would have been no mistake.\nHe used the life he had left. The next summer a court gave him forty days in prison, for yawning while the prosecutor spoke. He went to live in Yanaka, a village that was to be cleared to hold back the floods. The summer its last houses were pulled down, somebody held out a fan for him to write on. “The hardship is just getting to the good part,” he wrote, and roared with laughter.\nHe died on 4 September 1913, in a farmer’s house. All he had with him was a straw hat and a beggar’s bag. The next night his family sat in a circle and untied the string. A small New Testament. A diary. A few paper handkerchiefs.",
+     "size": 13.7,
      "leading": 1.31,
      "columns": 4,
      "gutter": 7,
@@ -5243,15 +5393,16 @@
      "font": "body",
      "indent": true,
      "gap": 7,
-     "color": "#faf4e6"
+     "color": "#faf4e6",
+     "weight": 500
     }
    ]
   },
   {
-   "id": "unndk29cfjq",
+   "id": "iv1a9o5ji3k",
    "blocks": [
     {
-     "id": "7sawue7nfip",
+     "id": "mavwtjchi2g",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -5267,72 +5418,29 @@
      "color": "ink"
     },
     {
-     "id": "d3llwjtyfip",
-     "type": "image",
-     "x": 178,
-     "y": 18,
-     "w": 144,
-     "h": 147.8,
-     "locked": false,
-     "src": "issues/001-japan/images/n14-shiki.png",
-     "fit": "cover",
-     "posX": 50,
-     "posY": 50,
-     "caption": "",
-     "credit": "",
-     "border": 0,
-     "treatment": "none",
-     "captionSize": 8,
-     "showCaption": false,
-     "naturalW": 1772,
-     "naturalH": 1819
-    },
-    {
-     "id": "l81stpkffj2",
+     "id": "cxrzkh7zi2g",
      "type": "headline",
      "x": 10,
-     "y": 20,
-     "w": 176,
-     "h": 146,
+     "y": 18,
+     "w": 312,
+     "h": 44,
      "locked": false,
-     "text": "The dying\npoet gave\nhis illness\nthe sack.",
-     "size": 98,
+     "text": "Too ill to stand up.",
+     "size": 40,
      "align": "left",
      "font": "headline",
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 1.03,
+     "leading": 0.92,
      "color": "ink",
-     "fit": false
+     "fit": true
     },
     {
-     "id": "hh362xmefj3",
-     "type": "body",
-     "x": 10,
-     "y": 170,
-     "w": 312,
-     "h": 72,
-     "locked": false,
-     "text": "Masaoka Shiki was a poet. He was 33, and he had tuberculosis of the spine. He could no longer stand. When his mother wanted to clean the room he had to crawl to the other bed, less than two metres away, “a tenth of an inch at a time”. It felt, he said, like a journey of a thousand leagues.\nSo he wrote about lunch. In October 1900 he had asked the readers of his magazine to describe one ordinary day, and he described his own. The best thing in it came in on a tray.\nFor the New Year he printed a dream. It is the first of January. He sits before the New Year soup in his best clothes and has a second bowl. “Hey, bring me my stick.” Which stick? “You don’t suppose I still use the crutches! Any walking stick will do.” He goes out to call on his friends. What he notices is the cold under his feet.\n“The illness? I was sick and tired of it, so at the end of last year I gave it the sack.” Since when can he stand? “Since this morning.”\nHe climbs a hill that turns into Mount Fuji. He sees the sun rise, runs down through the sand, falls, and wakes. His hips hurt, his back hurts, his legs hurt. He cannot move at all. “Ah,” he writes, “another fine day.”",
-     "size": 14,
-     "leading": 1.33,
-     "columns": 4,
-     "gutter": 7,
-     "justify": false,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "body",
-     "indent": true,
-     "gap": 7,
-     "color": "ink"
-    },
-    {
-     "id": "uq5j9679fj3",
+     "id": "gjhrw2f2i2g",
      "type": "image",
      "x": 10,
-     "y": 243,
+     "y": 66,
      "w": 312,
      "h": 118,
      "locked": false,
@@ -5350,15 +5458,15 @@
      "naturalH": 5664
     },
     {
-     "id": "zrsqrt06fjq",
+     "id": "6u3eksjli35",
      "type": "body",
      "x": 24,
-     "y": 364,
+     "y": 186.5,
      "w": 84,
      "h": 6,
      "locked": false,
      "text": "“Warm soft rice.” Two and a half bowls.",
-     "size": 10.8,
+     "size": 11.4,
      "leading": 1.35,
      "columns": 1,
      "gutter": 7,
@@ -5373,15 +5481,15 @@
      "hyphens": false
     },
     {
-     "id": "d87e6jqkfjq",
+     "id": "w12xj7fmi35",
      "type": "body",
      "x": 124,
-     "y": 364,
+     "y": 186.5,
      "w": 88,
      "h": 6,
      "locked": false,
      "text": "“Miso soup with sweet potato.” Two bowls.",
-     "size": 10.8,
+     "size": 11.4,
      "leading": 1.35,
      "columns": 1,
      "gutter": 7,
@@ -5396,15 +5504,15 @@
      "hyphens": false
     },
     {
-     "id": "1wnb1404fjq",
+     "id": "hk31db3yi35",
      "type": "body",
      "x": 218,
-     "y": 364,
+     "y": 186.5,
      "w": 104,
      "h": 6,
      "locked": false,
      "text": "“Raw bonito.” All of it. And a mouthful of brandy.",
-     "size": 10.8,
+     "size": 11.4,
      "leading": 1.35,
      "columns": 1,
      "gutter": 7,
@@ -5419,15 +5527,77 @@
      "hyphens": false
     },
     {
-     "id": "6s0gzjrmfjq",
+     "id": "daitdw30i35",
+     "type": "headline",
+     "x": 10,
+     "y": 194.5,
+     "w": 312,
+     "h": 42,
+     "locked": false,
+     "text": "Not too ill for lunch.",
+     "size": 40,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 0.92,
+     "color": "ink",
+     "fit": true
+    },
+    {
+     "id": "yh58602ki35",
      "type": "body",
      "x": 10,
-     "y": 371,
-     "w": 312,
-     "h": 6,
+     "y": 242,
+     "w": 224,
+     "h": 134,
      "locked": false,
-     "text": "“I love them all, and they go so well together that it is tremendously good.” Then he peeled two pears, bit the cores and sucked the skins. Lunch, 15 October 1900.",
-     "size": 10.8,
+     "text": "When his mother wanted to clean the room, Masaoka Shiki had to crawl to the other bed. It was less than two metres away, and he went “a tenth of an inch at a time”. It felt, he said, like a journey of a thousand leagues. He was a poet, he was 33, and tuberculosis had got into his spine.\nSo he wrote about lunch. In October 1900 he had asked the readers of his magazine to describe one ordinary day, and he described his own. The best thing in it came in on a tray. “I love them all,” he wrote, “and they go so well together that it is tremendously good.” Then he peeled two pears, bit the cores and sucked the skins.\nFor the New Year he printed a dream. He sits in his best clothes and has a second bowl of New Year soup. “Hey, bring me my stick.” Which stick? “You don’t suppose I still use the crutches! Any walking stick will do.” He goes out to call on his friends. What he notices is the cold under his feet.\n“The illness? I was sick and tired of it, so at the end of last year I gave it the sack.” Since when can he stand? “Since this morning.”\nHe climbs a hill that turns into Mount Fuji. He sees the sun rise, runs down through the sand, falls, and wakes. His hips hurt, his back hurts, his legs hurt. He cannot move at all. “Ah,” he writes, “another fine day.”",
+     "size": 15.4,
+     "leading": 1.34,
+     "columns": 3,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 7,
+     "color": "ink"
+    },
+    {
+     "id": "0dgid494i35",
+     "type": "image",
+     "x": 242,
+     "y": 244,
+     "w": 80,
+     "h": 82.11,
+     "locked": false,
+     "src": "issues/001-japan/images/n14-shiki.png",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 1772,
+     "naturalH": 1819
+    },
+    {
+     "id": "sod2ur65i3k",
+     "type": "body",
+     "x": 242,
+     "y": 330,
+     "w": 80,
+     "h": 14,
+     "locked": false,
+     "text": "Masaoka Shiki, 1867–1902. He was 34 when he died.",
+     "size": 11.4,
      "leading": 1.35,
      "columns": 1,
      "gutter": 7,
@@ -5442,10 +5612,10 @@
      "hyphens": false
     },
     {
-     "id": "khxnql7jfjq",
+     "id": "66cw087zi3k",
      "type": "rule",
      "x": 10,
-     "y": 380,
+     "y": 379,
      "w": 312,
      "h": 1,
      "locked": false,
@@ -5455,15 +5625,15 @@
      "color": "#141211"
     },
     {
-     "id": "yyvjlcg4fjq",
+     "id": "5hf0ki8fi3k",
      "type": "headline",
      "x": 10,
      "y": 382,
-     "w": 100,
+     "w": 112,
      "h": 11,
      "locked": false,
-     "text": "His soup, for two",
-     "size": 25,
+     "text": "Our version of his soup, for two",
+     "size": 21,
      "align": "left",
      "font": "headline",
      "weight": 700,
@@ -5474,11 +5644,11 @@
      "fit": false
     },
     {
-     "id": "1itkyauzfjq",
+     "id": "lbblb4g6i3k",
      "type": "body",
      "x": 10,
      "y": 394,
-     "w": 96,
+     "w": 100,
      "h": 20,
      "locked": false,
      "text": "200 g of sweet potato, skin on\n450 ml of dashi, or a light stock\n2 tablespoons of miso",
@@ -5497,11 +5667,11 @@
      "weight": 600
     },
     {
-     "id": "uecnocagfjq",
+     "id": "fxh6s97ri3k",
      "type": "body",
      "x": 10,
      "y": 414,
-     "w": 96,
+     "w": 100,
      "h": 50,
      "locked": false,
      "text": "Slice the sweet potato 1 cm thick and leave it in cold water for five minutes. Simmer it in the stock for about ten, until a skewer slides in. Take the pan off the heat. Loosen the miso with a little of the stock, stir it in, and do not let it boil again.\nContains soya, and dashi has fish in it. Some miso has barley or wheat.",
@@ -5519,14 +5689,33 @@
      "color": "ink"
     },
     {
-     "id": "5bjsy7iffjq",
+     "id": "9brjv0uki3k",
      "type": "headline",
-     "x": 116,
-     "y": 382,
-     "w": 100,
+     "x": 124,
+     "y": 384.5,
+     "w": 50,
+     "h": 34,
+     "locked": false,
+     "text": "1",
+     "size": 100,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 0.92,
+     "color": "#B5121B",
+     "fit": false
+    },
+    {
+     "id": "8rdshp8di3k",
+     "type": "headline",
+     "x": 124,
+     "y": 417,
+     "w": 95,
      "h": 9,
      "locked": false,
-     "text": "Every January",
+     "text": "The day December ran out",
      "size": 20,
      "align": "left",
      "font": "headline",
@@ -5538,54 +5727,16 @@
      "fit": false
     },
     {
-     "id": "ykbf3ewrfjq",
-     "type": "headline",
-     "x": 116,
-     "y": 390.5,
-     "w": 26,
-     "h": 20,
-     "locked": false,
-     "text": "1",
-     "size": 56,
-     "align": "left",
-     "font": "headline",
-     "weight": 700,
-     "italic": false,
-     "upper": false,
-     "leading": 0.92,
-     "color": "#B5121B",
-     "fit": false
-    },
-    {
-     "id": "2siysmmzfjq",
-     "type": "headline",
-     "x": 141,
-     "y": 392,
-     "w": 77,
-     "h": 8,
-     "locked": false,
-     "text": "The month that lasted two days",
-     "size": 16.5,
-     "align": "left",
-     "font": "headline",
-     "weight": 700,
-     "italic": false,
-     "upper": false,
-     "leading": 0.92,
-     "color": "ink",
-     "fit": false
-    },
-    {
-     "id": "bm2n4lclfjq",
+     "id": "6gmg5iw5i3k",
      "type": "body",
-     "x": 141,
-     "y": 400.5,
-     "w": 76,
-     "h": 30,
+     "x": 124,
+     "y": 427.5,
+     "w": 95,
+     "h": 37,
      "locked": false,
      "text": "In 1872 the day after 2 December was New Year’s Day. Japan had moved to the calendar of the West. “With this day it ends,” an official wrote of the old one.",
-     "size": 12.8,
-     "leading": 1.27,
+     "size": 13.4,
+     "leading": 1.29,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -5598,75 +5749,15 @@
      "color": "ink"
     },
     {
-     "id": "0jtu5avwfjq",
+     "id": "dh8sysjvi3k",
      "type": "headline",
-     "x": 220,
-     "y": 390.5,
-     "w": 26,
-     "h": 20,
-     "locked": false,
-     "text": "7",
-     "size": 56,
-     "align": "left",
-     "font": "headline",
-     "weight": 700,
-     "italic": false,
-     "upper": false,
-     "leading": 0.92,
-     "color": "#B5121B",
-     "fit": false
-    },
-    {
-     "id": "nzw8pn8efjq",
-     "type": "headline",
-     "x": 245,
-     "y": 392,
-     "w": 77,
-     "h": 8,
-     "locked": false,
-     "text": "Seven herbs in your porridge",
-     "size": 16.5,
-     "align": "left",
-     "font": "headline",
-     "weight": 700,
-     "italic": false,
-     "upper": false,
-     "leading": 0.92,
-     "color": "ink",
-     "fit": false
-    },
-    {
-     "id": "u9tgu252fjq",
-     "type": "body",
-     "x": 245,
-     "y": 400.5,
-     "w": 76,
-     "h": 30,
-     "locked": false,
-     "text": "They keep you well all year. In the snow country nothing green can be had, so in goes something lucky: a dried persimmon, say.",
-     "size": 12.8,
-     "leading": 1.27,
-     "columns": 1,
-     "gutter": 7,
-     "justify": false,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "body",
-     "indent": true,
-     "gap": 0.9,
-     "color": "ink"
-    },
-    {
-     "id": "w2o6qvinfjq",
-     "type": "headline",
-     "x": 116,
-     "y": 428.5,
-     "w": 26,
-     "h": 20,
+     "x": 226,
+     "y": 384.5,
+     "w": 50,
+     "h": 34,
      "locked": false,
      "text": "15",
-     "size": 56,
+     "size": 100,
      "align": "left",
      "font": "headline",
      "weight": 700,
@@ -5677,15 +5768,15 @@
      "fit": false
     },
     {
-     "id": "7ub3vys2fjq",
+     "id": "c7vlo2s5i3k",
      "type": "headline",
-     "x": 141,
-     "y": 430,
-     "w": 77,
-     "h": 8,
+     "x": 226,
+     "y": 417,
+     "w": 95,
+     "h": 9,
      "locked": false,
      "text": "Burn the New Year",
-     "size": 16.5,
+     "size": 20,
      "align": "left",
      "font": "headline",
      "weight": 700,
@@ -5696,16 +5787,16 @@
      "fit": false
     },
     {
-     "id": "hpicn3fpfjq",
+     "id": "ahbm8c3pi3k",
      "type": "body",
-     "x": 141,
-     "y": 438.5,
-     "w": 76,
-     "h": 26,
+     "x": 226,
+     "y": 427.5,
+     "w": 95,
+     "h": 37,
      "locked": false,
      "text": "A tower of bamboo goes up in flames, with everybody’s decorations and the first writing of the year. Toast a rice cake in it.",
-     "size": 12.8,
-     "leading": 1.27,
+     "size": 13.4,
+     "leading": 1.29,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -5718,72 +5809,58 @@
      "color": "ink"
     },
     {
-     "id": "5o6o2631fjq",
-     "type": "headline",
-     "x": 220,
-     "y": 428.5,
-     "w": 26,
-     "h": 20,
-     "locked": false,
-     "text": "26",
-     "size": 56,
-     "align": "left",
-     "font": "headline",
-     "weight": 700,
-     "italic": false,
-     "upper": false,
-     "leading": 0.92,
-     "color": "#B5121B",
-     "fit": false
-    },
-    {
-     "id": "sjs7du1dfjq",
-     "type": "headline",
-     "x": 245,
-     "y": 430,
-     "w": 77,
-     "h": 8,
-     "locked": false,
-     "text": "Turn on the hoses",
-     "size": 16.5,
-     "align": "left",
-     "font": "headline",
-     "weight": 700,
-     "italic": false,
-     "upper": false,
-     "leading": 0.92,
-     "color": "ink",
-     "fit": false
-    },
-    {
-     "id": "mb6krxuyfjq",
+     "id": "e4aj9qpxi3k",
      "type": "body",
-     "x": 245,
-     "y": 438.5,
-     "w": 76,
-     "h": 26,
+     "x": 150,
+     "y": 388,
+     "w": 60,
+     "h": 6,
      "locked": false,
-     "text": "In 1949 a fire took most of the wall paintings in the temple Hōryū-ji. Since 1955 there have been fire drills all over Japan on this day.",
-     "size": 12.8,
-     "leading": 1.27,
+     "text": "Every January",
+     "size": 11.4,
+     "leading": 1.35,
      "columns": 1,
      "gutter": 7,
      "justify": false,
      "dropcap": false,
      "columnRules": false,
      "fill": "balance",
-     "font": "body",
-     "indent": true,
-     "gap": 0.9,
-     "color": "ink"
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "ink",
+     "hyphens": false
+    },
+    {
+     "id": "j9g5isnei3k",
+     "type": "body",
+     "x": 262,
+     "y": 388,
+     "w": 60,
+     "h": 6,
+     "locked": false,
+     "text": "Every January",
+     "size": 11.4,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "ink",
+     "hyphens": false
     }
    ]
   },
   {
-   "id": "7d290r3yfkn",
+   "id": "2d2eoa8di4z",
    "blocks": [
     {
-     "id": "t2637sp3fjq",
+     "id": "fqvuqlzui3k",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -5799,12 +5876,12 @@
      "color": "ink"
     },
     {
-     "id": "lfcgpafafjq",
+     "id": "edppukbji3k",
      "type": "image",
      "x": 10,
      "y": 17,
      "w": 312,
-     "h": 292,
+     "h": 268,
      "locked": false,
      "src": "issues/001-japan/images/n15-ring.svg",
      "fit": "cover",
@@ -5817,15 +5894,15 @@
      "captionSize": 8,
      "showCaption": false,
      "naturalW": 14976,
-     "naturalH": 14016
+     "naturalH": 12864
     },
     {
-     "id": "ri0wbbjxfjv",
+     "id": "divuq3o7i3r",
      "type": "headline",
-     "x": 71,
-     "y": 82,
-     "w": 190,
-     "h": 58,
+     "x": 76,
+     "y": 74,
+     "w": 180,
+     "h": 54,
      "locked": false,
      "text": "One of these thirty children\ngets everything. Which one?",
      "size": 40,
@@ -5839,14 +5916,14 @@
      "fit": true
     },
     {
-     "id": "6htdv8clfjv",
+     "id": "ipz6s0mxi3r",
      "type": "body",
-     "x": 64,
-     "y": 143,
-     "w": 204,
-     "h": 78,
+     "x": 62,
+     "y": 124,
+     "w": 208,
+     "h": 66,
      "locked": false,
-     "text": "A woman had thirty children to bring up. Fifteen were her own, in black. Fifteen were the children of her husband’s first wife, in red. Only one of the thirty could inherit.\nSo she stood them round the pond. “I shall count,” she said, “and every tenth child is out. The last one left gets everything.”\nCount for her. The child at the arrow is “one”. Go clockwise, cross out every tenth, and skip whoever is already out.\nFourteen are out, and look: every one is in red. Only one red child is left, with all fifteen of hers. That boy spoke up. “This is too one-sided. From now on, count from me.”\nShe could not refuse. Start again, with him as “one”. Who inherits?",
+     "text": "A woman had thirty children to bring up. Fifteen were her own, in black. Fifteen were the children of her husband’s first wife, in red. Only one of the thirty could inherit.\nSo she stood them round the pond. “I shall count,” she said, “and every tenth child is out. The last one left gets everything.”\nCount for her. The child at the arrow is “one”. Go clockwise, and skip whoever is already out.\nFourteen are out, and look: every one is in red. Only one red child is left, with all fifteen of hers. That boy spoke up. “This is too one-sided. From now on, count from me.”\nShe could not refuse. Start again, with him as “one”. Who inherits?",
      "size": 14.6,
      "leading": 1.3,
      "columns": 2,
@@ -5861,7 +5938,26 @@
      "color": "ink"
     },
     {
-     "id": "7x9hwaddfjv",
+     "id": "x8ras9u5i3r",
+     "type": "headline",
+     "x": 76,
+     "y": 197,
+     "w": 180,
+     "h": 14,
+     "locked": false,
+     "text": "Cross out every tenth child.",
+     "size": 30,
+     "align": "center",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 0.92,
+     "color": "#B5121B",
+     "fit": false
+    },
+    {
+     "id": "hwjbhkxpi3r",
      "type": "body",
      "x": 146.6,
      "y": 47.8,
@@ -5885,34 +5981,10 @@
      "align": "center"
     },
     {
-     "id": "l0zus6cqfjv",
-     "type": "body",
-     "x": 96,
-     "y": 229,
-     "w": 140,
-     "h": 5,
-     "locked": false,
-     "text": "Four games from the Jinkōki, the arithmetic book of Japan in the 1600s.",
-     "size": 9,
-     "leading": 1.35,
-     "columns": 1,
-     "gutter": 7,
-     "justify": false,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "label",
-     "indent": false,
-     "gap": 0,
-     "color": "ink",
-     "hyphens": false,
-     "align": "center"
-    },
-    {
-     "id": "ghzi02zmfjv",
+     "id": "blnz7txci3r",
      "type": "rule",
      "x": 10,
-     "y": 314,
+     "y": 289,
      "w": 312,
      "h": 1,
      "locked": false,
@@ -5922,12 +5994,12 @@
      "color": "#141211"
     },
     {
-     "id": "jspo8wy9fjv",
+     "id": "1p7ch0pei3r",
      "type": "image",
      "x": 10,
-     "y": 318,
-     "w": 50,
-     "h": 53.17,
+     "y": 293,
+     "w": 98,
+     "h": 76,
      "locked": false,
      "src": "issues/001-japan/images/n15-silk.png",
      "fit": "cover",
@@ -5939,16 +6011,16 @@
      "treatment": "none",
      "captionSize": 8,
      "showCaption": false,
-     "naturalW": 1512,
-     "naturalH": 1608
+     "naturalW": 2436,
+     "naturalH": 1890
     },
     {
-     "id": "sj0d5jfgfka",
+     "id": "8nqw1okvi4e",
      "type": "image",
      "x": 117,
-     "y": 318,
-     "w": 64.7,
-     "h": 53.17,
+     "y": 293,
+     "w": 98,
+     "h": 76,
      "locked": false,
      "src": "issues/001-japan/images/n15-oil.png",
      "fit": "cover",
@@ -5960,16 +6032,16 @@
      "treatment": "none",
      "captionSize": 8,
      "showCaption": false,
-     "naturalW": 1392,
-     "naturalH": 1144
+     "naturalW": 2112,
+     "naturalH": 1638
     },
     {
-     "id": "ydjsyd4cfkj",
+     "id": "57csggbji4u",
      "type": "image",
      "x": 224,
-     "y": 318,
-     "w": 97,
-     "h": 53.12,
+     "y": 293,
+     "w": 98,
+     "h": 76,
      "locked": false,
      "src": "issues/001-japan/images/n15-coins.svg",
      "fit": "cover",
@@ -5981,14 +6053,14 @@
      "treatment": "none",
      "captionSize": 8,
      "showCaption": false,
-     "naturalW": 4656,
-     "naturalH": 2550
+     "naturalW": 4704,
+     "naturalH": 3649
     },
     {
-     "id": "i1xrwrtufkm",
+     "id": "5whit9h0i4y",
      "type": "headline",
      "x": 10,
-     "y": 374,
+     "y": 372,
      "w": 98,
      "h": 10,
      "locked": false,
@@ -6004,10 +6076,10 @@
      "fit": false
     },
     {
-     "id": "kyzdswvafkn",
+     "id": "f75qa164i4z",
      "type": "headline",
      "x": 117,
-     "y": 374,
+     "y": 372,
      "w": 98,
      "h": 10,
      "locked": false,
@@ -6023,10 +6095,10 @@
      "fit": false
     },
     {
-     "id": "en75k79vfkn",
+     "id": "b2fgyl8ci4z",
      "type": "headline",
      "x": 224,
-     "y": 374,
+     "y": 372,
      "w": 98,
      "h": 10,
      "locked": false,
@@ -6042,10 +6114,10 @@
      "fit": false
     },
     {
-     "id": "phmt11vpfkn",
+     "id": "hpp5b7dni4z",
      "type": "body",
      "x": 10,
-     "y": 385,
+     "y": 383,
      "w": 98,
      "h": 40,
      "locked": false,
@@ -6064,10 +6136,10 @@
      "color": "ink"
     },
     {
-     "id": "mj0rjir2fkn",
+     "id": "dk0t3em3i4z",
      "type": "body",
      "x": 117,
-     "y": 385,
+     "y": 383,
      "w": 98,
      "h": 40,
      "locked": false,
@@ -6086,14 +6158,14 @@
      "color": "ink"
     },
     {
-     "id": "6fqo3n0wfkn",
+     "id": "s9ie4wdci4z",
      "type": "body",
      "x": 224,
-     "y": 385,
+     "y": 382.5,
      "w": 98,
-     "h": 48,
+     "h": 46,
      "locked": false,
-     "text": "Turn your back. Your friend makes a hollow square of coins, as many on each side as they like, but five or more. They leave one side where it is and stack the rest beside it in rows of the same length. The last row is short. Ask only how many coins are in it. Now tell them how many coins there are.",
+     "text": "Turn your back. Your friend makes a hollow square of coins, five or more on each side. They leave one side where it is and stack the rest beside it in rows of the same length. The last row is short. Ask only how many coins are in it. Now tell them how many coins there are.",
      "size": 13.4,
      "leading": 1.29,
      "columns": 1,
@@ -6108,10 +6180,33 @@
      "color": "ink"
     },
     {
-     "id": "siku9sr0fkn",
+     "id": "8315pfzki4z",
+     "type": "body",
+     "x": 10,
+     "y": 430,
+     "w": 312,
+     "h": 5,
+     "locked": false,
+     "text": "Four games from the Jinkōki, the arithmetic book of Japan in the 1600s. The pictures of the bridge and the oil are from it. National Diet Library, Japan.",
+     "size": 8.6,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "ink",
+     "hyphens": false
+    },
+    {
+     "id": "ita497psi4z",
      "type": "rule",
      "x": 10,
-     "y": 436,
+     "y": 435.5,
      "w": 312,
      "h": 1,
      "locked": false,
@@ -6121,16 +6216,16 @@
      "color": "#141211"
     },
     {
-     "id": "epi5sc9nfkn",
+     "id": "s43mimgqi4z",
      "type": "body",
      "x": 10,
-     "y": 439,
+     "y": 453,
      "w": 98,
-     "h": 24,
+     "h": 10,
      "locked": false,
-     "text": "The boy in red inherits. He is number 14, counting from the arrow, and all fifteen of hers go out before him. · Fifteen thieves, 113 rolls.",
-     "size": 8.6,
-     "leading": 1.35,
+     "text": "The children: the boy in red inherits. He is number 14, counting from the arrow, and all fifteen of hers go out before him.",
+     "size": 9.4,
+     "leading": 1.36,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -6145,16 +6240,40 @@
      "rotate": 180
     },
     {
-     "id": "0m36882mfkn",
+     "id": "jp1c7p3qi4z",
+     "type": "body",
+     "x": 10,
+     "y": 446,
+     "w": 98,
+     "h": 5,
+     "locked": false,
+     "text": "The thieves: fifteen, and 113 rolls.",
+     "size": 9.4,
+     "leading": 1.36,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "ink",
+     "hyphens": false,
+     "rotate": 180
+    },
+    {
+     "id": "9er2qelxi4z",
      "type": "body",
      "x": 117,
-     "y": 439,
+     "y": 443,
      "w": 98,
-     "h": 24,
+     "h": 20,
      "locked": false,
-     "text": "Tub, seven, three: 10-0-0, 3-7-0, 3-4-3, 6-4-0, 6-1-3, 9-1-0, 9-0-1, 2-7-1, 2-5-3, 5-5-0.",
-     "size": 8.6,
-     "leading": 1.35,
+     "text": "The oil: what is in the tub, the big jug and the small jug after each pouring. (1) 3 7 0  (2) 3 4 3  (3) 6 4 0  (4) 6 1 3  (5) 9 1 0  (6) 9 0 1  (7) 2 7 1  (8) 2 5 3  (9) 5 5 0",
+     "size": 9.4,
+     "leading": 1.36,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -6169,16 +6288,16 @@
      "rotate": 180
     },
     {
-     "id": "jytbka3cfkn",
+     "id": "on09dpddi4z",
      "type": "body",
      "x": 224,
-     "y": 439,
+     "y": 448,
      "w": 98,
-     "h": 24,
+     "h": 15,
      "locked": false,
-     "text": "Four times the last row, plus twelve. Here the last row, in red, has four: 16 and 12 make 28. It works because the last row is always four coins shorter than a side.",
-     "size": 8.6,
-     "leading": 1.35,
+     "text": "The coins: four times the last row, plus twelve. Here the last row, in red, has four: 16 and 12 make 28. It works because the last row is always four coins shorter than a side.",
+     "size": 9.4,
+     "leading": 1.36,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -6195,10 +6314,10 @@
    ]
   },
   {
-   "id": "tlpgy6wrfkz",
+   "id": "cbbvmvj2i5f",
    "blocks": [
     {
-     "id": "w3ml5olhfkn",
+     "id": "j3fm07hii4z",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -6214,14 +6333,14 @@
      "color": "ink"
     },
     {
-     "id": "juv0g816fkn",
+     "id": "r3qc5gaei4z",
      "type": "headline",
      "x": 10,
      "y": 17,
      "w": 312,
-     "h": 26,
+     "h": 34,
      "locked": false,
-     "text": "He wrote to his father that he would never write again.",
+     "text": "“I won’t eat, I won’t drink; there now!”",
      "size": 40,
      "align": "left",
      "font": "headline",
@@ -6233,12 +6352,28 @@
      "fit": true
     },
     {
-     "id": "wa4lw7sqfkn",
-     "type": "image",
+     "id": "w97rxyc1i4z",
+     "type": "deck",
      "x": 10,
      "y": 45,
      "w": 312,
-     "h": 226,
+     "h": 8,
+     "locked": false,
+     "text": "A boy to his father. Egypt, about 1,800 years ago.",
+     "size": 19,
+     "align": "left",
+     "font": "deck",
+     "italic": true,
+     "leading": 1.2,
+     "color": "ink"
+    },
+    {
+     "id": "vl7t84dti4z",
+     "type": "image",
+     "x": 10,
+     "y": 57,
+     "w": 312,
+     "h": 218,
      "locked": false,
      "src": "issues/001-japan/images/n16-papyrus.svg",
      "fit": "cover",
@@ -6251,34 +6386,34 @@
      "captionSize": 8,
      "showCaption": false,
      "naturalW": 14976,
-     "naturalH": 10848
+     "naturalH": 10464
     },
     {
-     "id": "xjkfft33fkv",
+     "id": "oyp018zgi5b",
      "type": "headline",
      "x": 22,
-     "y": 54,
-     "w": 198,
-     "h": 212,
+     "y": 67,
+     "w": 224,
+     "h": 204,
      "locked": false,
-     "text": "“Theon to his father Theon, greeting.\nIt was a fine thing of you not to take me with you to the city! If you won’t take me with you to Alexandria I won’t write you a letter or speak to you or say goodbye to you; and if you go to Alexandria I won’t take your hand nor ever greet you again. That is what will happen if you won’t take me.\nIt was good of you to send me presents … on the 12th, the day you sailed.\nSend me a lyre, [red]I implore you.[/] If you don’t, [red]I won’t eat, I won’t drink;[/] there now!”",
-     "size": 36.5,
+     "text": "“Theon to his father Theon, greeting.\nIt was a fine thing of you not to take me with you to the city! If you won’t take me with you to Alexandria I won’t write you a letter or speak to you or say goodbye to you; and if you go to Alexandria I won’t take your hand nor ever greet you again. That is what will happen if you won’t take me. Mother said to Archelaus, ‘It quite upsets him to be left behind (?).’ It was good of you to send me presents … on the 12th, the day you sailed. Send me a lyre, I implore you. If you don’t, [red]I won’t eat, I won’t drink; there now![/]”",
+     "size": 36,
      "align": "left",
      "font": "headline",
      "weight": 400,
      "italic": false,
      "upper": false,
-     "leading": 1.12,
+     "leading": 1.13,
      "color": "ink",
      "fit": false
     },
     {
-     "id": "we3wjp9lfkv",
+     "id": "c91n1vvni5b",
      "type": "image",
-     "x": 222,
-     "y": 62,
-     "w": 92,
-     "h": 190,
+     "x": 249,
+     "y": 134,
+     "w": 62,
+     "h": 128.04,
      "locked": false,
      "src": "issues/001-japan/images/n16-lyre.svg",
      "fit": "cover",
@@ -6290,18 +6425,18 @@
      "treatment": "none",
      "captionSize": 8,
      "showCaption": false,
-     "naturalW": 4416,
-     "naturalH": 9120
+     "naturalW": 2976,
+     "naturalH": 6146
     },
     {
-     "id": "g5yej47gfkz",
+     "id": "pjf503vgi5e",
      "type": "body",
      "x": 10,
-     "y": 274,
+     "y": 277.5,
      "w": 312,
      "h": 5,
      "locked": false,
-     "text": "A boy’s letter, about 1,800 years old, from the rubbish heaps of Oxyrhynchus. Translated by the two men who dug it up, B. P. Grenfell and A. S. Hunt, 1898. What his father did, nobody knows.",
+     "text": "From the rubbish heaps of Oxyrhynchus. Translated by the two men who dug it up, B. P. Grenfell and A. S. Hunt, 1898. The question mark is theirs. What his father did, nobody knows.",
      "size": 9.4,
      "leading": 1.35,
      "columns": 1,
@@ -6317,10 +6452,10 @@
      "hyphens": false
     },
     {
-     "id": "m6t0r1zkfkz",
+     "id": "k77ztb80i5e",
      "type": "headline",
      "x": 10,
-     "y": 284,
+     "y": 286,
      "w": 132,
      "h": 62,
      "locked": false,
@@ -6336,14 +6471,14 @@
      "fit": true
     },
     {
-     "id": "jvgw741ffkz",
+     "id": "k0yna1yhi5e",
      "type": "headline",
      "x": 10,
      "y": 350,
      "w": 132,
      "h": 12,
      "locked": false,
-     "text": "Issue 2. February 2027.",
+     "text": "Issue 2",
      "size": 27,
      "align": "left",
      "font": "headline",
@@ -6355,7 +6490,7 @@
      "fit": false
     },
     {
-     "id": "830rvb6pfkz",
+     "id": "1efumj4zi5e",
      "type": "body",
      "x": 10,
      "y": 364,
@@ -6377,7 +6512,7 @@
      "color": "ink"
     },
     {
-     "id": "suku71v9fkz",
+     "id": "df6lkpxfi5e",
      "type": "body",
      "x": 154,
      "y": 288,
@@ -6400,7 +6535,7 @@
      "hyphens": false
     },
     {
-     "id": "xbqep6h7fkz",
+     "id": "uvynrs4ki5e",
      "type": "headline",
      "x": 154,
      "y": 295,
@@ -6419,7 +6554,7 @@
      "fit": false
     },
     {
-     "id": "q0cp3d55fkz",
+     "id": "1yr5jq2mi5e",
      "type": "headline",
      "x": 154,
      "y": 328,
@@ -6438,7 +6573,7 @@
      "fit": false
     },
     {
-     "id": "quxbv9c5fkz",
+     "id": "ahokkxk7i5e",
      "type": "headline",
      "x": 154,
      "y": 361,
@@ -6457,7 +6592,7 @@
      "fit": false
     },
     {
-     "id": "0tnhgyvvfkz",
+     "id": "s2ovlgh7i5e",
      "type": "rule",
      "x": 10,
      "y": 399,
@@ -6470,7 +6605,7 @@
      "color": "#141211"
     },
     {
-     "id": "tjkb4g4rfkz",
+     "id": "1rpw8raki5e",
      "type": "headline",
      "x": 10,
      "y": 401,
@@ -6489,14 +6624,14 @@
      "fit": false
     },
     {
-     "id": "6chlofmkfkz",
+     "id": "yxo2ngsoi5e",
      "type": "body",
      "x": 10,
      "y": 412,
      "w": 312,
      "h": 53,
      "locked": false,
-     "text": "Every story here comes from a record that you can look up. Where a record gives only one side, or only a legend, we say so. Translations are ours, except from Porter, Grenfell and Hunt.\nPage 2: Nakajima Tsukasa, 1924, in the Kanagawa police history, 1926; the Kanagawa Shimbun, 2022. 3: Shoku Nihon kōki, 869; Kenkō, translated by W. N. Porter, 1914; Ōta Nanpo; Natsume Sōseki, 1911; Terada Torahiko, 1922. 4: Musashi abumi, 1661. 6: the papers of the temple Tōkeiji, printed by Hozumi Shigetō, 1942. 7: Arizono Masayo, 2007; the National Hansen’s Disease Museum. 8: Inoue Enryō, Obake no shōtai, 1914; Hiroshige’s board, 1855. 10: Kōda Shigetomo, 1910; Mori Ōgai, 1914. 11: Doi Toshitsura, Sekka zusetsu, 1832; Nakaya Ukichirō, 1939. 12: the Ise wonders of 1771; Nishina Kunio, 2013. 13: Kinoshita Naoe. 14: Masaoka Shiki, 1900 and 1901; the diary of Shishido Tamaki. 15: Jinkōki, 1600s. 16: Grenfell and Hunt, The Oxyrhynchus Papyri, 1898.\nOld prints and portraits: National Diet Library, Tokyo. Many of the Japanese texts: Aozora Bunko. Maps: Natural Earth. All other drawings are ours.",
+     "text": "Every story here comes from a record that you can look up. Where a record gives only one side, or only a legend, we say so. Translations are ours, except from Porter, Grenfell and Hunt.\nPage 2: Nakajima Tsukasa, 1924, in the Kanagawa police history, 1926; the Kanagawa Shimbun, 2022. 3: Shoku Nihon kōki, 869; Kenkō, translated by W. N. Porter, 1914; Ōta Nanpo; Natsume Sōseki, 1911; Terada Torahiko, 1922. 4: Musashi abumi, 1661. 6: the papers of the temple Tōkeiji, printed by Hozumi Shigetō, 1942. 7: Arizono Masayo, 2007; leprosyhistory.org. 8: Inoue Enryō, Obake no shōtai, 1914; Hiroshige’s board, 1855. 10: Kōda Shigetomo, 1910; Mori Ōgai, 1914. 11: Doi Toshitsura, Sekka zusetsu, 1832; Nakaya Ukichirō, 1939. 12: the Ise wonders of 1771; Nishina Kunio, 2013. 13: Kinoshita Naoe. 14: Masaoka Shiki, 1900 and 1901; the diary of Shishido Tamaki. 15: Jinkōki, 1600s. 16: Grenfell and Hunt, The Oxyrhynchus Papyri, 1898.\nOld prints and portraits: National Diet Library, Tokyo. Many of the Japanese texts: Aozora Bunko. Maps: Natural Earth. All other drawings are ours.",
      "size": 11.4,
      "leading": 1.3,
      "columns": 4,
@@ -6515,6 +6650,6 @@
  ],
  "library": {
   "key": "001-japan",
-  "revision": "2026-12-30T21:55:14Z"
+  "revision": "2026-12-30T22:14:44Z"
  }
 }

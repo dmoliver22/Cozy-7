@@ -1,6 +1,6 @@
 """Pages 8 and 9: the board. All land in one ink, no borders, no names; the sea as raked lines; 24 stops, 24 cards with a small picture each (things, never animals), and the falling watchman from Inoue's book of 1914.
 PYTHONPATH=art python3 -P art/n08_board.py <ghost2.png> <images>     writes n08-board-L.svg, n08-board-R.svg, n08-watchman.png and n08_board.json (for poster/board.mjs)"""
-import json, math, sys, numpy as np
+import json, math, re, sys, numpy as np
 from PIL import Image, ImageFilter
 from n08_proj import W, H, HERE
 SRC, O = sys.argv[1:3]; K, C, R = '#141211', '#faf4e6', '#B5121B'; D = json.load(open(HERE + '/geo/sea.json'))
@@ -38,10 +38,16 @@ def I(n):                                                                       
     if n == 22: return pa('M7 .4 q-2.4 0 -1.6 1.8', 'none', K, .6) + rc(4.8, 2.2, 4.4, 1.2) + el(7, 7.6, 4.4, 4.6, R, K, .7) + ''.join(pa(f'M{7-a} {y} q{a} .9 {2*a} 0', 'none', C, .35) for y, a in ((5.2, 3.6), (7, 4.2), (8.8, 4), (10.4, 3.2))) + rc(4.8, 11.8, 4.4, 1.2)
     if n == 23: return ln([(7, 9.4), (7, 13.8)], 1) + ci(7, 5.2, 4.4, '#fff', K, .8) + ''.join(pa(f'M7 .8 Q{7+d} 5.2 7 9.6', 'none', K, .9) for d in (-6, -2, 2, 6)) + fire(7, 7.8, .75) + ''.join(ln([(7+5.4*math.cos(a), 5.2+5.4*math.sin(a)), (7+6.8*math.cos(a), 5.2+6.8*math.sin(a))], .5, R) for a in (-2.5, -2, -1.1, -.6, 0, 3.14))
     if n == 24: return ''.join(el(x, y, 3.2, 1.2, f) for x, f, ys in ((4, '#fff', range(5)), (10, R, range(8))) for y in [12.2 - 1.25*i for i in ys])
-x0 = lambda q: ' '.join(f'{v:.2f}' for v in q); path = [START] + STOP; d = f'M{x0(path[0])}'                                                      # the road, a smooth line through the stops
+x0 = lambda q: ' '.join(f'{v:.2f}' for v in q); path = [START] + STOP; path.insert(17, (373, 239.5)); d = f'M{x0(path[0])}'                                                      # the road, a smooth line through the stops
 for i in range(len(path)-1):
-    p0, p1, p2, p3 = path[max(i-1, 0)], path[i], path[i+1], path[min(i+2, len(path)-1)]; t = .15; d += f'C{x0((p1[0]+(p2[0]-p0[0])*t, p1[1]+(p2[1]-p0[1])*t))} {x0((p2[0]-(p3[0]-p1[0])*t, p2[1]-(p3[1]-p1[1])*t))} {x0(p2)}'
-o = [f'<rect width="{W}" height="{H}" fill="#fff"/>'] + [f'<path d="{r}" fill="none" stroke="{K}" stroke-width=".2"/>' for r in D['rings']] + [f'<path d="{D["land"]}" fill="{K}"/>'] + [f'<path d="{q}" fill="#fff"/>' for q in D['lakes']]
+    p0, p1, p2, p3 = path[max(i-1, 0)], path[i], path[i+1], path[min(i+2, len(path)-1)]; t, u = (0 if i == 16 else .15), (0 if i + 1 == 16 else .15); d += f'C{x0((p1[0]+(p2[0]-p0[0])*t, p1[1]+(p2[1]-p0[1])*t))} {x0((p2[0]-(p3[0]-p1[0])*u, p2[1]-(p3[1]-p1[1])*u))} {x0(p2)}'
+def board(s):                                                                              # is this piece of land part of the board? The four big islands and the small ones by them. Every other coast, and every disputed island, stays white
+    q = np.array([float(v) for v in re.findall(r'-?\d+\.?\d*', s)]).reshape(-1, 2); x, y = q.mean(0); a = abs(np.dot(q[:, 0], np.roll(q[:, 1], 1)) - np.dot(q[:, 1], np.roll(q[:, 0], 1))) / 2
+    if a > 1000: return x > 150
+    if x > 470 and y < 60: return False
+    return (y > 320 and x > 110) or (y > 255 and x > 137) or (x > 220 and y > 180) or (355 < x < 398 and 0 < y < 110)
+LAND = re.findall(r'M[^M]+', D['land']); BLACK = ''.join(s for s in LAND if board(s)); WHITE = ''.join(s for s in LAND if not board(s))
+o = [f'<rect width="{W}" height="{H}" fill="#fff"/>'] + [f'<path d="{r}" fill="none" stroke="{K}" stroke-width=".2"/>' for r in D['rings']] + [f'<path d="{WHITE}" fill="#fff" stroke="{K}" stroke-width=".55" stroke-linejoin="round"/><path d="{BLACK}" fill="{K}"/>'] + [f'<path d="{q}" fill="#fff"/>' for q in D['lakes']]
 o += [f'<path d="{d}" fill="none" stroke="#fff" stroke-width="2.4"/><path d="{d}" fill="none" stroke="{R}" stroke-width="1.3"/>'] + [ci(*START, 6.4, '#fff', R, 1.1)] + [ci(x, y, RD if i < 23 else 6.2, R, '#fff', .8) for i, (x, y) in enumerate(STOP)]
 for i, (x, y, w, h) in enumerate(CARD): o.append(rc(x, y, w, h, '#fff', K, .55) + ci(x+7.2, y+7.2, RD, R, 'none', 0) + f'<g transform="translate({x+w-14.6} {y+1.7}) scale(.87)">{I(i+1)}</g>')
 o += [rc(0, 0, 236, 102, R), rc(6, 353, 102, 92, '#fff', K, .55), rc(516, 62, 124, 131, '#fff', K, .55), rc(452, 201, 188, 53, '#fff', K, .55)]

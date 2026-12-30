@@ -11,7 +11,7 @@ def person(x, y, k, s, kind, pole):
     if pole:
         h = random.uniform(13.5, 18.5); t = random.uniform(-.32, .32); a = (2.5 if kind < 2 else 3.2); q = [(a - .17, -2.2), (a + .17, -2.2), (a + .17 + h * math.sin(t), -2.2 - h * math.cos(t)), (a - .17 + h * math.sin(t), -2.2 - h * math.cos(t))]; d += poly(T(q))
     return d
-def svg(n, w, h, d): open(f'{O}/{n}.svg', 'w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}mm" height="{h}mm"><path fill="{INK}" d="{d}"/></svg>')
+def svg(n, w, h, d, c=INK): open(f'{O}/{n}.svg', 'w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}mm" height="{h}mm"><path fill="{c}" d="{d}"/></svg>')
 def scatter(n, inside, box, k):
     """n points, none on top of another: of k random places the one farthest from its neighbours (rows count for less than columns)"""
     pts = []; cell = {}
@@ -34,6 +34,6 @@ W, H = 312, 84; S = .76
 edge = lambda x: 24 + 9 * math.sin(x / 47 + 1) * math.sin(x / 19) + 5 * math.sin(x / 11)                                   # the back of the crowd is ragged, the front is a line
 P = scatter(1000, lambda x, y: y > edge(x) or random.random() < .05, (2.6, 14, W - 2.8, H - .4), 26); assert len(P) == 1000
 svg('n02-crowd', W, H, ''.join(person(x, y, random.uniform(.93, 1.07), S, random.choices((0, 1, 2), (3, 5, 2))[0], random.random() < .34) for x, y in P))
-w, h = 150, 47
-P = scatter(290, lambda x, y: ((x - w / 2) / (w / 2 - 2.8)) ** 2 + ((y - 27) / 20) ** 2 < 1, (2.8, 7, w - 2.8, h - .4), 40); assert len(P) == 290
-svg('n02-inside', w, h, ''.join(person(x, y, .62 if random.random() < .09 else random.uniform(.94, 1.04), S, random.choice((0, 0, 1)), False) for x, y in P))
+w, h = 182, 58; S = .9
+P = scatter(290, lambda x, y: ((x - w / 2) / (w / 2 - 2.8)) ** 2 + ((y - 34) / 23.4) ** 2 < 1, (2.8, 10, w - 2.8, h - .4), 40); assert len(P) == 290
+svg('n02-inside', w, h, ''.join(person(x, y, .62 if random.random() < .09 else random.uniform(.94, 1.04), S, random.choice((0, 0, 1)), False) for x, y in P), '#B5121B')

@@ -50,7 +50,7 @@ Suggestions marked **[source]** add a fact that is not on the page. They come fr
 4. **Page 3: the volcano's cloud is cut off by a dead straight line**, with red above it.
 5. **Page 3: snowflakes land on the words.** One sits right after "in the" like a full stop. Two sit before "fall" like bullets.
 6. **Page 3: text and caption run together.** The last line, "The bearers found a barrel.", is almost level with "The sign, and two guests." and reads as one sentence.
-7. **Page 3: a stray half-height marker** at about 8.17 on the tram chart, jammed into its neighbour. It looks like a misprint.
+7. **Page 3: a stray half-height marker** between 8.16 and 8.17 on the tram chart, jammed into its neighbour. It looks like a misprint.
 8. **Page 11: a scrap of black printed frame** is left under the third dated note, far left, sixth row.
 9. **Page 15: the headline crosses the pond's edge.** The E and the h of "Every tenth" sit on top of the outline.
 10. **Page 15: the oil answer breaks inside a step.** "2-7-1" is split as "2-" and "7-1", so the solution cannot be followed. Use no-break hyphens, or number the steps.
@@ -116,7 +116,7 @@ Suggestions marked **[source]** add a fact that is not on the page. They come fr
 - The link with the cover is broken: no bottle, a new headline, an earthquake first.
 - The figures are lavatory-door people. Mob and refugees are the same shape in the same black, so the idea (a thousand against 290) arrives as texture, not fear.
 - 290 people become 301 six days later with no word of explanation.
-- The bottom sixth of the page is empty, while the note in the far right margin is squeezed into a strip two or three words wide.
+- The bottom tenth of the page is empty, while the note in the far right margin is squeezed into a strip two or three words wide.
 
 **Fix:** print the 290 in red and enlarge the oval by a third into the white around it. If each figure really is one person, say so: "Every figure is one person." Replace the first two paragraphs with: "At noon on 2 September 1923 a crowd marched four exhausted men into the police station at Tsurumi, outside Yokohama. One of them had two bottles. They have poisoned the well, the crowd said. Here is the poison. / The day before, an earthquake and the fires that followed it had killed about 105,000 people in and around Tokyo. By morning a story was running through the ruins: Koreans were burning houses and poisoning wells. It was not true." A real photograph of the ruined city, 1923, would do even more **[source, rights]**.
 
@@ -133,7 +133,7 @@ Suggestions marked **[source]** add a fact that is not on the page. They come fr
 
 ### Pages 4–5 · 8.5/10
 **First look:** the falling bodies on page 5, then the red sky. Magnificent. This is the poster of the issue.
-**Works:** a woodcut from four years after the fire, over a metre of newspaper when opened. The headline carries across the fold as one sentence. The irony is terrible and clean. The last man is a proper sting.
+**Works:** a woodcut from four years after the fire, two-thirds of a metre wide when the paper is opened. The headline carries across the fold as one sentence. The irony is terrible and clean. The last man is a proper sting.
 **Fails:**
 - The picture misleads (top ten, 6).
 - The governor and the praying prisoners, the human heart of page 4, are the size of a matchbox and badly broken up. There is no caption beside them. The explanation is on the next page.
@@ -175,10 +175,10 @@ Suggestions marked **[source]** add a fact that is not on the page. They come fr
 **First look:** the red districts on black. Strong.
 **Works:** 10,000 against 12,578 is the smartest use of numbers in the paper. The women in washtubs and the wooden cannon stay with you. The last line is icy.
 **Fails:**
-- It is the hardest page to follow. There are a dozen events in 330 words, and a reader loses who is whom.
+- It is the hardest page to follow. There are a dozen events in under 350 words, and a reader loses who is whom.
 - "At seven Ōshio has a favourite pupil killed" is dropped in with no reason. The reader stops dead.
 - "On 1 May his men stand round the house": whose men?
-- The label "The castle" sits a hand's breadth above the castle.
+- The label "The castle" sits about seven centimetres above the castle's name on the map, with nothing to join them.
 - It is the second burning city in ten pages.
 - The text is cream on black at normal weight. Page 3 uses a heavier weight for reversed text. Pages 10 and 13 do not, and on newsprint they will fill in.
 
@@ -246,7 +246,7 @@ Yes, it would make someone pick the paper up. The bottle does it from five metre
 
 ### Pace and variety
 - The pages do not look alike. That is a real achievement.
-- They do *sound* alike. The same short sentences, the same hush, the same dry last line, eleven times. One page all in dialogue, one long breathless sentence, or one told by a furious voice would wake the ear.
+- They do *sound* alike. The same short sentences, the same hush, the same dry last line, on nearly every page. One page all in dialogue, one long breathless sentence, or one told by a furious voice would wake the ear.
 - There is not too much text. I count about 6,000 words, roughly 25 minutes. Several "three minutes" labels are generous: pages 4–5 take less than two.
 - Three men's heads are the only photographs. There is no photograph of a place, a crowd or an event.
 

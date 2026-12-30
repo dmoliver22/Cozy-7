@@ -4,18 +4,21 @@ import sys, numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageOps
 src, out = sys.argv[1:3]; dpi = int(sys.argv[3]) if len(sys.argv) > 3 else 300
 W, H = 312.0, 447.0; X0, Y0, PW = 110, 255, 590; k = PW / W; PH = H * k; PITCH, ANG = .78, 45; INK, CREAM, RED = (20, 18, 17), (250, 244, 230), (181, 18, 27)
-OUT = [(385, 297), (392, 290), (402, 284), (415, 286), (423, 298), (440, 306), (455, 318), (470, 335), (486, 348), (501, 362), (511, 378), (516, 388), (531, 389), (546, 399), (551, 412), (546, 428), (553, 440), (563, 460), (569, 485), (571, 510), (573, 540), (568, 565), (560, 582), (545, 586), (533, 584),
-       (532, 594), (538, 602), (542, 610), (560, 614), (580, 628), (650, 660), (690, 685), (715, 706), (730, 730), (745, 755), (760, 805), (775, 880), (790, 930), (834, 960), (834, 1207), (0, 1207), (0, 960), (52, 900), (55, 858), (64, 838), (104, 812), (119, 780), (122, 745), (130, 725), (150, 712), (200, 710), (210, 690), (225, 668), (250, 648), (280, 630), (301, 614),
-       (298, 600), (281, 582), (276, 560), (267, 540), (271, 520), (261, 500), (265, 480), (271, 460), (267, 440), (279, 420), (287, 400), (296, 390), (300, 378), (309, 366), (323, 349), (336, 332), (353, 317), (370, 305)]
-im = Image.open(src).convert('L'); S = 4; m = Image.new('L', (im.width * S, im.height * S), 0); ImageDraw.Draw(m).polygon([(x * S, y * S) for x, y in OUT], fill=255); m = m.filter(ImageFilter.GaussianBlur(3))
-# where the hair is loose the strands themselves decide the edge: pale strands on the dark side, dark strands on the light side
-px = np.asarray(im.resize(m.size, Image.BICUBIC).filter(ImageFilter.GaussianBlur(2.4)), 'float32'); lo = np.asarray(im.resize(m.size, Image.BICUBIC).filter(ImageFilter.GaussianBlur(30)), 'float32')
-soft = np.asarray(m.filter(ImageFilter.GaussianBlur(26)), 'float32') / 255; hard = np.asarray(m, 'float32') / 255; yy, xx = np.mgrid[0:m.height, 0:m.width] / S
-def zone(x0, x1, y0, y1, r=12): return ((xx - x0) / r).clip(0, 1) * ((x1 - xx) / r).clip(0, 1) * ((yy - y0) / r).clip(0, 1) * ((y1 - yy) / r).clip(0, 1)
-def edge(d): return np.maximum(((soft + d.clip(-.45, .45) - .56) * 9 + .5).clip(0, 1), ((soft - .74) * 9).clip(0, 1))      # and no holes inside
-zl, zr = zone(225, 312, 392, 612), zone(520, 600, 380, 596)
-hard = hard * (1 - zl) + edge((px - lo) / 42) * zl; hard = hard * (1 - zr) + edge((lo - px) / 42) * zr
-m = Image.fromarray((hard * 255).astype('uint8')).filter(ImageFilter.GaussianBlur(1.6))
+v4 = lambda P: [(220 + x / 4, 250 + y / 4) for x, y in P]                                # places read off a view four times as large, corner at (220, 250)
+HEAD = v4([(345,1050),(328,960),(316,880),(308,800),(304,720),(312,640),(320,560),(342,496),(375,435),(420,385),(465,350),(510,312),(560,275),(605,230),(640,195),(680,165),(720,146),(760,143),(788,163),(806,195),(850,212),(895,240),(930,275),(975,310),(1020,340),(1060,375),(1100,420),(1135,465),(1163,520),(1184,560),(1196,612),(1192,700),(1178,760),(1180,850),(1185,950),(1191,1050),(1188,1130),(1168,1200),(1165,1262),(1190,1295),(1230,1352),(1285,1440)])
+ROBE = [(560, 614), (580, 628), (650, 660), (690, 685), (715, 706), (730, 730), (745, 755), (760, 805), (775, 880), (790, 930), (834, 960), (834, 1207), (0, 1207), (0, 960), (52, 900), (55, 858), (64, 838), (104, 812), (119, 780), (122, 745), (130, 725), (150, 712), (200, 710), (210, 690), (225, 668), (250, 648), (280, 630), (301, 614)] + v4([(372,1400),(392,1320),(400,1260),(385,1200),(362,1140)])
+HAIR = [v4([(330,590),(285,620),(250,680),(222,745),(238,830),(208,930),(182,1030),(232,1110),(250,1200),(262,1300),(285,1400),(324,1470),(420,1460),(430,1000)]), v4([(1150,535),(1215,545),(1275,575),(1312,640),(1315,700),(1290,745),(1325,815),(1362,885),(1398,965),(1392,1040),(1365,1080),(1405,1160),(1412,1245),(1385,1325),(1310,1350),(1235,1345),(1150,1280)])]
+def smooth(P, n=3):                                                                      # corners rounded off
+    for _ in range(n): P = [q for a, b in zip(P, P[1:] + P[:1]) for q in ((a[0]*.75+b[0]*.25, a[1]*.75+b[1]*.25), (a[0]*.25+b[0]*.75, a[1]*.25+b[1]*.75))]
+    return P
+im = Image.open(src).convert('L'); S = 4
+def mask(P, blur=0): m = Image.new('L', (im.width * S, im.height * S), 0); ImageDraw.Draw(m).polygon([(x * S, y * S) for x, y in smooth(P)], fill=255); return np.asarray(m.filter(ImageFilter.GaussianBlur(blur)) if blur else m, 'float32') / 255
+core = mask(HEAD + ROBE, 2.2)
+# loose hair: thinner and thinner dots of paper outward, and every strand that stands out from what lies behind it
+px = np.asarray(im.resize((im.width * S, im.height * S), Image.BICUBIC).filter(ImageFilter.GaussianBlur(1.6)), 'float32'); lo = np.asarray(Image.fromarray(px.astype('uint8')).filter(ImageFilter.GaussianBlur(22)), 'float32')
+near = np.asarray(Image.fromarray((mask(HEAD + ROBE) * 255).astype('uint8')).filter(ImageFilter.GaussianBlur(60)), 'float32') / 255
+L, Rr = (mask(p, 20) for p in HAIR); hl = ((L - .35) * 1.55).clip(0, 1) * (.28 + 1.0 * near + (px - lo) / 26).clip(0, 1); hr = ((Rr - .35) * 1.55).clip(0, 1) * (.42 + .9 * near + np.abs(px - lo) / 24 - .12).clip(0, 1)
+m = Image.fromarray((np.maximum(core, np.maximum(hl, hr)) * 255).astype('uint8'))
 w, h = round(W / 25.4 * dpi), round(H / 25.4 * dpi); box = (X0, Y0, X0 + PW, Y0 + PH)
 g = np.asarray(im.filter(ImageFilter.GaussianBlur(.6)).resize((w, h), Image.BICUBIC, box=box), 'float32'); mk = np.asarray(m.resize((w, h), Image.BICUBIC, box=tuple(v * S for v in box)), 'float32') / 255
 t = ((g - 62) / (206 - 62)).clip(0, 1) ** .92; y = np.arange(h, dtype='float32')[:, None] / dpi * 25.4; x = np.arange(w, dtype='float32')[None, :] / dpi * 25.4
@@ -23,7 +26,7 @@ f = ((y - 262) / 26).clip(0, 1); t = t * (1 - f)                                
 a = np.deg2rad(ANG); u = (x * np.cos(a) + y * np.sin(a)) / PITCH; v = (y * np.cos(a) - x * np.sin(a)) / PITCH
 s = (np.cos(2 * np.pi * u) + np.cos(2 * np.pi * v)) / 4 + .5                          # 1 in the middle of a dot
 d = 1 - t; ink = ((d * 1.06 - .03 - (1 - s)) * 5 + .5).clip(0, 1); ink[t <= .01] = 1; ink[t >= .985] = 0
-C = np.array(CREAM, 'float32'); K = np.array(INK, 'float32'); R = np.array(RED, 'float32'); mk = ((mk - .5) * 3 + .5).clip(0, 1)
+C = np.array(CREAM, 'float32'); K = np.array(INK, 'float32'); R = np.array(RED, 'float32'); mk = np.where(mk < .03, 0, 1) * np.where(mk > .97, 1, ((mk * 1.12 - .06 - s) * 5 + .5).clip(0, 1))              # paper dots between the ink dots
 o = np.empty((h, w, 3), 'uint8')
 for c in range(3): man = C[c] * (1 - ink) + K[c] * ink; o[..., c] = R[c] * (1 - mk) + man * mk
 Image.fromarray(o).quantize(64, dither=Image.NONE).save(out, dpi=(dpi, dpi), optimize=True); print(w, h)

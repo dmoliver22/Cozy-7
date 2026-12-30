@@ -17,7 +17,7 @@ mat(X[0], Y[0], w1, h2, R, K); mat(X[1], Y[0], w2, h1, W, K); mat(X[1], Y[1], w2
 # the island: smoke, fire, twelve torches on the tide
 o.append(f'<clipPath id="a"><rect x="{B}" y="123" width="{w1-2*B}" height="{h2-123}"/></clipPath><g clip-path="url(#a)">')
 puffs = []
-for i in range(120): t = i/119; s = 5 + 30*t**1.15; puffs.append((51.6 + r.uniform(-1, 1)*s*1.15 + 7*t, 187 - 58*t + r.uniform(-3, 3), 2.6 + 8.6*t**.8*r.uniform(.7, 1.15)))
+for i in range(120): t = i/119; s = 5 + 24*t**1.1; q = 2.6 + 7.6*t**.8*r.uniform(.7, 1.1); x = 51.6 + r.uniform(-1, 1)*s*1.15 + 5*t; puffs.append((min(max(x, 5 + q), 98 - q), max(187 - 50*t + r.uniform(-3, 3), 127 + q + (abs(x - 54)/9.5)**2), q))
 for x, y, q in sorted(puffs, key=lambda p: p[1]):
     o.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{q:.1f}" fill="{C}" stroke="{K}" stroke-width=".55"/><path d="M{x-q*.62:.1f} {y+q*.1:.1f} a{q*.62:.1f} {q*.62:.1f} 0 0 1 {q*.8:.1f} {-q*.66:.1f}" fill="none" stroke="{K}" stroke-width=".3"/>')
 for i in range(150): x, y = r.uniform(4, 99), r.uniform(133, 200); o.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r.uniform(.25, .6):.2f}" fill="{K}"/>')
@@ -29,11 +29,11 @@ for i in range(12):                                                             
 o.append('</g>')
 # the trams
 S = [('6:43', 4), ('8:16', 3), ('8:54', 2), ('9:27', 1), ('12:35', 1), ('15:43', 2), ('16:19', 1), ('16:31', 0), ('17:24', 1), ('18:55', 1), ('22:00', 1), ('23:15', 1), ('24:35', 1), ('29:30', 2), ('30:23', 1), ('32:45', 1), ('34:33', 2), ('36:36', 3), ('37:31', 1), ('38:22', 1)]; assert len(S) == 20
-xt = lambda m: X[1] + 9 + (m - 6) * 5.62; base = Y[1] + 98; HH = (1.6, 6, 14, 24, 34)
+xt = lambda m: X[1] + 9 + (m - 6) * 5.62; base = Y[1] + 98; HH = (3.3, 7, 14, 24, 34)
 o.append(f'<path d="M{X[1]+5} {base} H{X[1]+w2-5}" stroke="{K}" stroke-width=".8"/>')
 for m in range(7, 40): o.append(f'<path d="M{xt(m):.2f} {base} v{2 if m % 5 == 0 else 1}" stroke="{K}" stroke-width=".35"/>')
 for i, (t, f) in enumerate(S):
-    m = int(t.split(':')[0]) + int(t.split(':')[1])/60; c = R if i < 4 else K; o.append(f'<rect x="{xt(m)-.55:.2f}" y="{base-HH[f]:.2f}" width="1.1" height="{HH[f]}" fill="{c}"/><circle cx="{xt(m):.2f}" cy="{base-HH[f]:.2f}" r="1.35" fill="{c if f > 1 else W}" stroke="{c}" stroke-width=".55"/>')
+    m = int(t.split(':')[0]) + int(t.split(':')[1])/60 + {'16:19': -.12, '16:31': .2}.get(t, 0); c = R if i < 4 else K; o.append(f'<rect x="{xt(m)-.55:.2f}" y="{base-HH[f]:.2f}" width="1.1" height="{HH[f]}" fill="{c}"/><circle cx="{xt(m):.2f}" cy="{base-HH[f]:.2f}" r="1.35" fill="{c if f > 1 else W}" stroke="{c}" stroke-width=".55"/>')
 # tree, stump, pond
 gy = Y[2] + 68; ln = lambda d, w=.6, f='none': o.append(f'<path d="{d}" fill="{f}" stroke="{K}" stroke-width="{w}" stroke-linecap="round" stroke-linejoin="round"/>')
 c1, c2, c3 = 37, 104, 171; ln(f'M6 {gy} H156 M186 {gy} H202', .9)
@@ -48,12 +48,12 @@ o.append(f'<path d="M156 {gy} C158 {gy+7} 164 {gy+9} 171 {gy+9} C178 {gy+9} 184 
 for i in range(22): x = c3 + r.choice((-1, 1))*r.uniform(15.4, 24); ln(f'M{x:.1f} {gy} l{r.uniform(-1.4, 1.4):.1f} {-r.uniform(2, 6):.1f}', .45)
 # the snow: thicker towards the ground, kept away from the words by nature
 o.append(f'<clipPath id="s"><rect x="0" y="{Y[3]+B}" width="{w2}" height="{h1-2*B}"/></clipPath><g clip-path="url(#s)">')
-for _ in range(430): x, y = r.uniform(0, w2), Y[3] + B + r.random()*(h1 - 2*B); q = r.choice((.35, .45, .6, .8, 1.1)); o.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{q}" fill="{W}"/>') if not (5 < x < 196 and Y[3]+8 < y < Y[3]+h1-12) or r.random() < .0 else None
+for _ in range(620): x, y = r.uniform(0, w2), Y[3] + B + r.random()*(h1 - 2*B); q = r.choice((.35, .45, .6, .8, 1.1)); o.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{q}" fill="{W}"/>') if not (3 < x < 205 and Y[3]+7 < y < Y[3]+(87 if x < 101 else 76)) else None
 o.append(f'<path d="M0 {Y[3]+h1-9} C30 {Y[3]+h1-13} 60 {Y[3]+h1-7} 104 {Y[3]+h1-9} C150 {Y[3]+h1-12} 180 {Y[3]+h1-7} {w2} {Y[3]+h1-11} V{Y[3]+h1} H0 Z" fill="{W}"/></g>')
 o.append(f'<rect x="0" y="{Y[3]+h1-.05-B}" width="{w2}" height="{B}" fill="{R}"/>'); n = int(w2/5.2); o += [f'<path d="M{(i+.5)*w2/n-.8:.2f} {Y[3]+h1-B/2-.05:.2f} l.8 -.8 l.8 .8 l-.8 .8 Z" fill="{K}"/>' for i in range(n)]
 open(O + '/n03-room.svg', 'w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 312 447" width="1872" height="2682">{"".join(o)}</svg>')
 # the gate: paper away, line to ink
-g = Image.open(GATE).convert('L').crop((690, 392, 1560, 1052)); g = g.resize((g.width*3, g.height*3), Image.BICUBIC); a = np.asarray(g.filter(ImageFilter.GaussianBlur(1.3)), 'float32'); t = np.clip((a - 138) / 44, 0, 1)[..., None]
+g = Image.open(GATE).convert('L').crop((690, 392, 1560, 1052)); g = g.resize((g.width*3, g.height*3), Image.BICUBIC); a = np.asarray(g.filter(ImageFilter.GaussianBlur(1.1)).filter(ImageFilter.MinFilter(3)), 'float32'); a = a / np.asarray(g.filter(ImageFilter.MedianFilter(5)).filter(ImageFilter.MaxFilter(9)).filter(ImageFilter.GaussianBlur(50)), 'float32'); t = (np.clip((a - .60) / (.885 - .60), 0, 1) ** 1.7)[..., None]
 Image.fromarray((np.array((20, 18, 17))*(1-t) + 255*t).astype('uint8')).quantize(32, dither=Image.Dither.NONE).save(O + '/n03-gate.png', optimize=True); print(g.size)
 # Soseki in the issue's dots
 dpi, Wm, Hm = 300, 97.2, 118.0; x0, y0, pw = 214, 118, 590; ph = pw*Hm/Wm; w, h = round(Wm/25.4*dpi), round(Hm/25.4*dpi); im = Image.open(SO).convert('L'); print('crop to', x0+pw, y0+ph, im.size)

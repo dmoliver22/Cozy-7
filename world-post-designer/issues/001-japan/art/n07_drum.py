@@ -1,24 +1,23 @@
-"""Page 7: a line of Japanese Braille (cells from research note C, checked again here from the rule) and the drum, drawn by us from Kondo's own list of parts.
+"""Page 7: his words in Japanese Braille (built from the rule, checked against a row written out by hand) and the drum, drawn by us from Kondo's own list of parts.
 python3 -I n07_drum.py <images>"""
 import sys, math, random
 O = sys.argv[1]; K, C, R = '#141211', '#faf4e6', '#B5121B'
 # --- Braille: 3 lines of 13 cells
 V = dict(a=(1,), i=(1, 2), u=(1, 4), e=(1, 2, 4), o=(2, 4)); A = dict(k=(6,), s=(5, 6), t=(3, 5), n=(3,), h=(3, 6), r=(5,)); k = lambda c, v: tuple(sorted(A[c] + V[v]))
-WA, WO, LONG, STOP, VO, YO, VYO, SP = (3,), (3, 5), (2, 5), (2, 5, 6), (5,), (4,), (4, 5), ()
-L = [[k('t', 'a'), k('k', 'a'), k('s', 'e'), VO, k('h', 'u'), k('n', 'e'), WA, SP, YO, k('k', 'o'), LONG, k('t', 'o'), k('n', 'o')],
-     [k('t', 'a'), k('k', 'a'), k('s', 'e'), VO, k('k', 'a'), WA, WO, SP, VYO, k('s', 'o'), LONG, VO, k('k', 'e')],
-     [k('s', 'u'), k('r', 'u'), SP, k('k', 'o'), VO, k('h', 'u'), k('n', 'e'), VO, k('t', 'e'), SP, V['a'], k('r', 'u'), STOP]]
-NOTE = '⠕⠡⠻⠐⠭⠏⠄⠀⠈⠪⠒⠞⠎⠀⠕⠡⠻⠐⠡⠄⠔⠀⠘⠺⠒⠐⠫⠀⠹⠙⠀⠪⠐⠭⠏⠐⠟⠀⠁⠙⠲'
-u = lambda c: chr(0x2800 + sum(1 << (d - 1) for d in c)); assert '⠀'.join(''.join(map(u, l)) for l in L) == NOTE, 'differs from the note'
-P, DX, DY, LH = 22.8, 8.6, 8.6, 32.5; o = []; n = 0
+WA, VO, YO, COMMA, STOP, SP = (3,), (5,), (4,), (5, 6), (2, 5, 6), ()
+# 「俺たちは被害者だけど、敗北者ではない」, his words as a pupil remembered them (Arizono 2007, p. 56): the particles wa and de wa are written with WA, sha is YO + sa
+L = [[V['o'], k('r', 'e'), k('t', 'a'), k('t', 'i'), WA],
+     [k('h', 'i'), VO, k('k', 'a'), V['i'], YO, k('s', 'a'), VO, k('t', 'a'), k('k', 'e'), VO, k('t', 'o'), COMMA],
+     [k('h', 'a'), V['i'], VO, k('h', 'o'), k('k', 'u'), YO, k('s', 'a'), VO, k('t', 'e'), WA, SP, k('n', 'a'), V['i'], STOP]]
+u = lambda c: chr(0x2800 + sum(1 << (d - 1) for d in c)); assert '⠀'.join(''.join(map(u, l)) for l in L) == '⠊⠛⠕⠗⠄⠀⠧⠐⠡⠃⠈⠱⠐⠕⠫⠐⠞⠰⠀⠥⠃⠐⠮⠩⠈⠱⠐⠟⠄⠀⠅⠃⠲', 'differs from the row of cells written out by hand'
+P, DX, DY, LH = 21.2, 8.2, 8.2, 31; o = []; n = 0
 for r, l in enumerate(L):
-    assert len(l) == 13
     for i, c in enumerate(l):
         for d in range(1, 7):
             x, y = 6.4 + i * P + (DX if d > 3 else 0), 5 + r * LH + ((d - 1) % 3) * DY
-            if d in c: n += 1; o.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="3.25" fill="{C}"/>')
+            if d in c: n += 1; o.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="3.1" fill="{C}"/>')
             elif c: o.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r=".55" fill="{C}" opacity=".5"/>')
-print('dots', n); W, H = 296, 5 * 2 + 2 * LH + 2 * DY
+print('dots', n, [len(l) for l in L]); W, H = 296, 5 * 2 + 2 * LH + 2 * DY
 open(O + '/n07-braille.svg', 'w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H:.1f}" width="{W*8}" height="{H*8:.0f}">{"".join(o)}</svg>')
 # --- the drum: 140 x 200 mm
 rng = random.Random(1953); o = []; CX, CY, RR = 68, 122, 55
@@ -57,4 +56,5 @@ line([(108, 74), (108, 40)], 1.6); o.append(f'<ellipse cx="108" cy="34" rx="29" 
 o.append(f'<path d="M54 189 L88 189 L85 197 L51 197 Z" fill="{C}" stroke="{K}" stroke-width="1"/><path d="M51 197 L85 197 L85 199.4 L51 199.4 Z" fill="{K}"/>')        # the fish-cake board
 for i in range(4): line([(56 + i * 1.0, 190.6 + i * 1.6), (84 - i * .4, 190.8 + i * 1.6)], .25)
 line([(69, 188), (69, CY + 50)], 1.6); line([(69, CY + 50), (69, CY + 43)], 5.4)
+line([(7, 199), (33, 158)], .5); o.append(f'<circle cx="33" cy="158" r="1" fill="{K}"/>')                                   # leader to the sacks
 open(O + '/n07-drum.svg', 'w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 20 144 181" width="1152" height="1448">{"".join(o)}</svg>')
