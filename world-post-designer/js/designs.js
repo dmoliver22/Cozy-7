@@ -160,7 +160,7 @@ window.WP = window.WP || {};
     }
   };
   WP.DESIGN_LIST = Object.values(WP.DESIGNS).sort((a, b) => a.order - b.order);
-  WP.DEFAULT_DESIGN = 'society'; // the house design since Issue 004; the other three are kept for later
+  WP.DEFAULT_DESIGN = 'poster'; // the house design since Issue 009; Society (004 to 008) and the older three are kept
 
   WP.designOf = (issue) => WP.DESIGNS[issue && issue.design] || WP.DESIGNS[WP.DEFAULT_DESIGN];
 

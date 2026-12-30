@@ -861,8 +861,8 @@ window.WP = window.WP || {};
     dom.saveState.textContent = saved ? 'Restored your last session' : inArt ? 'New issue' : 'New issue · autosaves in this browser';
     if (saved) { try { await refreshFromLibrary(); } catch (e) { /* keep the restored copy */ } }
     if (!saved && (WP.LIBRARY || []).length) {
-      // first visit: show the written issue, not an empty template
-      await openLibraryIssue(WP.LIBRARY[0], S.issue.design, S.issue.format);
+      // first visit: show the newest written issue, not an empty template
+      await openLibraryIssue(WP.LIBRARY[WP.LIBRARY.length - 1], S.issue.design, S.issue.format);
       setTimeout(() => toast('Double-click any text to edit it. Written issues is in the top bar; New starts a blank issue.', 6000), 600);
     } else if (!saved) setTimeout(() => toast('Welcome. Double-click any text to edit it. Click an empty part of the page for issue settings.', 5000), 600);
     if (inArt) {

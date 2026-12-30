@@ -30,7 +30,7 @@ export default [
     '3. Three in a straight line, one of them in the pool: you have won.',
     '4. Go fast. If nobody slips, nobody wins.',
   ], 117, 401, 98, 42, 1, { size: 11.4, leading: 1.26, ...list }),
-  set('Mend these broken proverbs.', 224, 314, 98, 13, 27),
+  set('Mend these old proverbs.', 224, 314, 98, 13, 27),
   text(['1. When two elephants jostle,', '2. The rider of two horses', '3. Unless you stop the crack,', '4. When the cat goes away,', '5. When you mention a snake,', '6. A few and a few', '7. The tongue', '8. Haste, haste,'], 224, 329, 50, 84, 1, { size: 12.2, leading: 1.26, ...list, gap: 0.45 }),
   text(['a. you will build a wall.', 'b. get hold of a cudgel.', 'c. has no bone.', 'd. that which is hurt is the grass.', 'e. has no blessing.', 'f. splits asunder.', 'g. fills up the measure.', 'h. the rat holds sway.'], 276, 329, 46, 84, 1, { size: 12.2, leading: 1.26, ...list, gap: 0.45 }),
   text('Eight Swahili proverbs from an old book, cut in half. What does become of the man with two horses?', 224, 423, 98, 18, 1, { size: 11.4, leading: 1.28 }),
