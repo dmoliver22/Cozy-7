@@ -93,4 +93,5 @@ An issue moves through these in order. It does not move on until each is passed,
 - Loose lines: every justified column scanned; reword, never inside a quotation.
 - Layouts unique (`layouts.mjs` across the last five issues).
 - PDF: 16 pages at 332 × 475 mm, only the paper's fonts, every picture at or near 300 DPI.
+- **Look at the PDF's own pages after the very last change**, however small. In Issue 009 a last touch to one label put a slice of running track where the race days belong; the build saw nothing wrong.
 - The designer: `node --check`, and the issue loads with every picture.

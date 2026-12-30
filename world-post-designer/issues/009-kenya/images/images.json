@@ -395,12 +395,6 @@
   "naturalH": 484,
   "bytes": 60289
  },
- "p13-week": {
-  "file": "p13-week.jpg",
-  "naturalW": 3685,
-  "naturalH": 496,
-  "bytes": 73227
- },
  "p14-fares": {
   "file": "p14-fares.jpg",
   "naturalW": 945,
@@ -412,5 +406,11 @@
   "naturalW": 575,
   "naturalH": 106,
   "bytes": 13129
+ },
+ "p13-week": {
+  "file": "p13-week.jpg",
+  "naturalW": 3685,
+  "naturalH": 496,
+  "bytes": 175413
  }
 }
