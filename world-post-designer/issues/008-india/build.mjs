@@ -6,7 +6,7 @@
 // Photographs print at full tone: an image without its own treatment gets 'none' (set treatment: 'engraving' to keep the engraved look).
 // Needs the pre-installed Playwright Chromium; the copy is mapped onto each page's blocks by type and order.
 import { createRequire } from 'module';
-import { spawn } from 'node:child_process';
+import { spawn, spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -104,6 +104,10 @@ for (const [design, r] of Object.entries(result)) {
   r.errors.forEach((e) => console.log('   ERROR ' + e));
   r.warnings.slice(0, 12).forEach((e) => console.log('   warn ' + e));
   problems += r.overflows.length + r.errors.length;
+  // every character must print in the paper's own fonts (scripts/check-glyphs.py; needs fontTools, hence -P not -I)
+  const g = spawnSync('python3', ['-P', path.join(root, 'scripts', 'check-glyphs.py'), path.join(here, `issue-008-india-${design}.json`)], { encoding: 'utf8' });
+  (g.stdout || '').trim().split('\n').filter((l) => l.startsWith('GLYPH')).forEach((l) => console.log('   ' + l));
+  if (g.status !== 0) problems += 1;
 }
 if (result._fills && process.env.FILLS) result._fills.filter((f) => f.fill < Number(process.env.FILLS)).forEach((f) => console.log(`   fill ${f.design} p${f.page} ${f.type} ${f.fill}% (${f.words} words) "${f.text}"`));
 // proof sheets: every page of the first design asked for, fronts of the others

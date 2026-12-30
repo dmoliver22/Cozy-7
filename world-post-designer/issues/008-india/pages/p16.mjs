@@ -62,20 +62,15 @@ const strips = [
 ];
 const also = `Also in Issue 009: the map, and what things cost in Kenyan shillings.`;
 
-const clarif = `The back page of Issue 007 promised you this issue, and it holds: the midnight is on page 1, the clerk’s letter and the taxi on page 4, the zeros in stone on page 6, the map on pages 8 and 9, Peak XV on page 10, and prices in rupees on page 14.
-One sentence ran two moments together. It said that after Sucheta Kripalani sang Vande Mataram, Jawaharlal Nehru rose. In the record of that night the President, Rajendra Prasad, gave his address first, and the Assembly stood in silence for two minutes. Then Nehru rose. Page 1 tells it in that order.`;
+const clarif = `One sentence on the back page of Issue 007 ran two moments together. It said that after Sucheta Kripalani sang Vande Mataram, Jawaharlal Nehru rose. In the record of that night the President, Rajendra Prasad, spoke first, and the Assembly stood in silence for two minutes. Then Nehru rose. Page 1 tells it in that order.`;
 
 const letters = `We read everything. If you know a true story about a country we have not yet visited, or have one to add, write to us at the address on our website. If a date, a name or a translation in this issue is wrong, we would rather hear it from you than from nobody. Letters chosen for print may be shortened, and we print a writer’s name and town unless asked not to.`;
 
-const subscribe = `One country. One newspaper. A month of extraordinary true stories, each printed with the date and the place it happened.
-The World Post is published once a month on real newsprint, one country to an issue. The simplest way to keep every country is to subscribe. Twelve issues are delivered flat, each year’s map pages ready to pull out and pin up. The first year, one country a month: Japan, Egypt, Ireland, Mexico, Iceland, Italy, Peru, India, Kenya, China, Australia and Ethiopia.
-Details of how to subscribe, and of gift subscriptions, are on our website.`;
+const subscribe = `One country a month, on sixteen big pages of true stories. Subscribe, and every issue comes to you flat, with its map pages ready to pin up. The first year: Japan, Egypt, Ireland, Mexico, Iceland, Italy, Peru, India, Kenya, China, Australia and Ethiopia. Details, and gift subscriptions, are on our website.`;
 
-const colophon = `The World Post is written, checked and laid out once a month, one country at a time, on sixteen pages of 332 by 475 millimetres.
-Every story is researched from the record: the documents themselves where they survive, the museums and libraries that hold them, the newspapers of the day and the scholars who have studied them. Where the sources disagree, or the evidence is thin, or we could not reach the document itself, the sentence says so. We print rumour as rumour, and legend as legend. Nothing in this issue depends on the month it was printed except the two dated panels on page 14. Where a translation is not credited to its translator, it is our own.
-The pictures come from collections that have placed them in the public domain or released them under open licences, chiefly the Wellcome Collection and the Internet Archive, whose scans of old books and journals gave us many of them, with a drawing from the Cleveland Museum of Art. India protects photographs for decades, so every photograph here is old: the newest was printed in 1931. Otherwise, we drew. The maps and diagrams are drawn for the paper, chiefly from Natural Earth and from GeoNames, under the Creative Commons Attribution licence.
-Where this issue came from, chiefly: the Constituent Assembly’s own record of 14 August 1947 (pages 1 and 2); Ramanujan’s Collected Papers, Cambridge, 1927 (page 4); Henry Yule in the Journal of the Asiatic Society of Bengal, 1844, and Joseph Hooker’s Himalayan Journals, 1854 (page 5); E. Hultzsch in Epigraphia Indica, 1892 (page 6); Burrard and Hayden’s sketch of the Himalaya, Calcutta, 1907 (page 10); T. G. Montgomerie in the Journal of the Royal Geographical Society, 1868 (page 11); Caroline Dall’s life of Anandibai Joshee, Boston, 1888 (page 12); Hobson-Jobson, 1886 and 1903 (page 13); and the Ain-i-Akbari in H. Blochmann’s translation, Calcutta, 1873 (pages 14 and 15).
-Issue 008 was researched and written in December 2026. The research notes and sources are kept with the issue; readers who want to see them can ask.`;
+const colophon = `Every story here is researched from the record: the documents themselves where they survive, the libraries and museums that hold them, and the newspapers of the day. Where the sources disagree, or the evidence is thin, the sentence says so. We print rumour as rumour and legend as legend. Translations not credited to a translator are our own.
+The pictures are in the public domain or under open licences, chiefly from the Wellcome Collection and the Internet Archive; the newest photograph was printed in 1931. The maps and diagrams are drawn for the paper, from Natural Earth and GeoNames (CC BY).
+The chief sources: the Constituent Assembly’s record of 14 August 1947; Ramanujan’s Collected Papers, 1927; Epigraphia Indica, 1892; Burrard and Hayden, 1907; Montgomerie, 1868; Caroline Dall, 1888; Hobson-Jobson, 1886 and 1903; and the Ain-i-Akbari, in Blochmann’s translation of 1873. Only the two panels on page 14 are dated. Readers who want the full notes can ask.`;
 
 const SY = 214, SG = 4;                 // the four strips
 const strip = ([title, img, caption, credit, text], i) => {
@@ -85,17 +80,20 @@ const strip = ([title, img, caption, credit, text], i) => {
   const tx = picLeft ? 10 + PW + 5 : 10;
   return [
     ...(i ? [{ add: { type: 'rule', x: 10, y: y - SG / 2 - 0.5, w: LW, h: 1, orientation: 'horizontal', thickness: 0.3 } }] : []),
-    { add: { type: 'image', x: px, y, w: PW, h: PH, img, fit: 'cover', treatment: 'none', caption, credit } },
+    { add: { type: 'image', x: px, y, w: PW, h: PH, img, fit: img === 'p16-crossing' ? 'contain' : 'cover', treatment: 'none', caption, credit } },
     { add: { type: 'headline', x: tx, y, w: TW, h: 7, size: 15, leading: 1.0, text: title } },
     { add: { type: 'body', x: tx, y: y + 8, w: TW, h: PH - 8, columns: 1, size: 10.1, leading: 1.42, gap: 0, dropcap: false, indent: false, justify: true, text } }
   ];
 };
 
 const CY = 38;
+const FW = 29.8, FG = (RW - 6 - 3 * 29.8) / 2, FH = +(29.8 * 475 / 332).toFixed(2);
+const FRONTS = [['001', 'JAPAN'], ['002', 'EGYPT'], ['003', 'IRELAND'], ['004', 'MEXICO'], ['005', 'ICELAND'], ['006', 'ITALY'],
+  ['007', 'PERU'], ['008', 'INDIA'], ['009', 'KENYA']];
 export default {
   template: 'blank',
   _layout: [
-    { add: { type: 'sectionhead', x: 10, y: 19, w: 312, h: 15, text: 'NEXT MONTH', sub: 'Kenya next, a clarification to Issue 007’s back page, and goodbye until September' } },
+    { add: { type: 'sectionhead', x: 10, y: 19, w: 312, h: 15, text: 'NEXT MONTH', sub: 'Kenya next, a clarification, the collection so far, and how this paper is made' } },
 
     // A · Kenya, Issue 009, down the left four columns
     { add: { type: 'kicker', x: 10, y: 38, w: LW, h: 7, text: 'NEXT MONTH · ISSUE 009 · KENYA', color: 'ink' } },
@@ -112,14 +110,29 @@ export default {
 
     // B · the house column: clarification, letters, subscribe, how the paper is made
     { add: { type: 'kicker', x: R, y: CY, w: RW, h: 7, text: 'A CLARIFICATION', color: 'red' } },
-    { add: { type: 'body', x: R, y: CY + 8, w: RW, h: 49, ...small, text: clarif } },
-    { add: { type: 'rule', x: R, y: CY + 59, w: RW, h: 1, orientation: 'horizontal', thickness: 0.3 } },
-    { add: { type: 'kicker', x: R, y: CY + 62, w: RW, h: 7, text: 'LETTERS', color: 'ink' } },
-    { add: { type: 'body', x: R, y: CY + 70, w: RW, h: 32, ...small, text: letters } },
-    { add: { type: 'box', x: R, y: CY + 106, w: RW, h: 112, fill: '#f3eee2', border: 0 } },
-    { add: { type: 'kicker', x: R + 5, y: CY + 111, w: RW - 10, h: 7, text: 'SUBSCRIBE, AND COLLECT EVERY EDITION', color: 'ink' } },
-    { add: { type: 'body', x: R + 5, y: CY + 120, w: RW - 10, h: 94, columns: 1, size: 11.5, leading: 1.5, gap: 0.55, dropcap: false, indent: false, justify: false, text: subscribe } },
-    { add: { type: 'kicker', x: R, y: CY + 222, w: RW, h: 7, text: 'HOW THIS PAPER IS MADE', color: 'ink' } },
-    { add: { type: 'body', x: R, y: CY + 230, w: RW, h: 197, ...small, text: colophon } }
+    { add: { type: 'body', x: R, y: CY + 8, w: RW, h: 33, ...small, text: clarif } },
+    { add: { type: 'rule', x: R, y: CY + 43, w: RW, h: 1, orientation: 'horizontal', thickness: 0.3 } },
+    { add: { type: 'kicker', x: R, y: CY + 46, w: RW, h: 7, text: 'LETTERS', color: 'ink' } },
+    { add: { type: 'body', x: R, y: CY + 54, w: RW, h: 32, ...small, text: letters } },
+    // subscribe, with the collection so far: eight front pages and the next
+    { add: { type: 'box', x: R, y: CY + 90, w: RW, h: 226, fill: '#f3eee2', border: 0 } },
+    { add: { type: 'kicker', x: R + 3, y: CY + 94, w: RW - 6, h: 7, text: 'SUBSCRIBE, AND COLLECT EVERY EDITION', color: 'ink' } },
+    { add: { type: 'body', x: R + 3, y: CY + 102, w: RW - 6, h: 38, columns: 1, size: 10.4, leading: 1.42, gap: 0, dropcap: false, indent: false, justify: false, text: subscribe } },
+    ...FRONTS.flatMap(([n, country], i) => {
+      const cx = R + 3 + (i % 3) * (FW + FG), cy = CY + 142 + Math.floor(i / 3) * (FH + 9);
+      const label = { type: 'kicker', x: cx, y: cy + FH + 1.2, w: FW, h: 5, size: 7.5, style: 'plain', align: 'center', color: 'ink', text: `${n} · ${country}` };
+      if (n === '009') return [
+        { add: { type: 'box', x: cx, y: cy, w: FW, h: FH, fill: '#ffffff', border: 0.4, borderColor: 'ink' } },
+        { add: { type: 'kicker', x: cx, y: cy + FH / 2 - 9, w: FW, h: 10, size: 22, style: 'plain', align: 'center', color: 'red', text: '009' } },
+        { add: { type: 'kicker', x: cx, y: cy + FH / 2 + 2, w: FW, h: 5, size: 7.5, style: 'plain', align: 'center', color: 'ink', text: 'NEXT MONTH' } },
+        { add: { ...label, color: 'red' } },
+      ];
+      return [
+        { add: { type: 'image', x: cx, y: cy, w: FW, h: FH, img: `p16-f${n}`, fit: 'cover', treatment: 'none', showCaption: false, caption: '', credit: '' } },
+        { add: label },
+      ];
+    }),
+    { add: { type: 'kicker', x: R, y: CY + 320, w: RW, h: 7, text: 'HOW THIS PAPER IS MADE', color: 'ink' } },
+    { add: { type: 'body', x: R, y: CY + 328, w: RW, h: 99, ...small, text: colophon } }
   ]
 };

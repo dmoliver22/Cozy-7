@@ -3,9 +3,11 @@
 rain (101.33 x 25.5 mm): the months from June, the four monsoon months shaded, and below them a bar for the year's rain split at
   three-quarters. Source: MoSPI, Statistical Year Book India, ch. 34 "Rainfall": "more than 75 % of annual rainfall is received
   during the south-west monsoon season" (research_notes/V4, Question 3). The bar is drawn at 75 per cent.
-clock (101.33 x 38 mm): sunrise on 15 August by Indian Standard Time (UTC + 5.30) at India's eastern tip (27.995 N, 97.362 E)
-  and western tip (23.613 N, 68.143 E), the extreme points of Natural Earth's India point-of-view outline. Our calculation:
-  scripts M_clock.py with V4_almanac.py (NOAA algorithm, sea-level horizon): 04:30 and 06:32; sunset 17:39 and 19:30.
+clock (150 x 38 mm, for the strip on the pages 8-9 map): sunrise on 15 August by Indian Standard Time (UTC + 5.30) at India's
+  eastern tip (27.995 N, 97.362 E), New Delhi (28.621 N, 77.215 E) and the western tip (23.613 N, 68.143 E), the tips being the
+  extreme points of Natural Earth's India point-of-view outline. Our calculation: scripts M_clock.py with V4_almanac.py (NOAA
+  algorithm, sea-level horizon): sunrise 04:30, 05:50 and 06:32; sunset 17:39, 19:00 and 19:30. Times set in Oswald 600 (the
+  review found the display serif's 4 too thin to read).
   The same to the minute in 2027, 2030 and 2035.
 """
 import math, os, sys
@@ -40,7 +42,7 @@ if WHICH == 'rain':
     text(o, W - 0.5, by - 1.4, 'for India as a whole', 2.2, 'end', 'Newsreader', 400, SOFT, italic=True)
     finish(o, OUT, 'p09_rain')
 else:
-    W, H, o = start('101.33x38')
+    W, H, o = start('150x38')
     del o[2]
     text(o, W / 2, 3.2, 'SUNRISE ON 15 AUGUST, BY THE SAME CLOCK', 2.4, 'middle', 'Oswald', 500, INK, ls=0.6)
     def clock(cx, cy, r, hh, mm, head, sub, t1, t2):
@@ -59,9 +61,11 @@ else:
         tx = cx + r + 2.6
         text(o, tx, cy - 6.6, head, 2.5, 'start', 'Oswald', 500, INK, ls=0.4)
         text(o, tx, cy - 3.4, sub, 2.4, 'start', 'Newsreader', 400, SOFT, italic=True)
-        text(o, tx, cy + 2.2, t1, 4.4, 'start', 'Fraunces', 600, RED)
+        text(o, tx, cy + 2.6, t1, 5.2, 'start', 'Oswald', 600, RED, ls=0.2)
         text(o, tx, cy + 6.2, t2, 2.4, 'start', 'Newsreader', 400, INK, italic=True)
-    clock(12.0, 19.5, 11.0, 4, 30, 'THE EASTERN TIP', 'Arunachal Pradesh', '4.30 a.m.', 'sunset 5.39 p.m.')
-    clock(60.0, 19.5, 11.0, 6, 32, 'THE WESTERN TIP', 'Kutch, Gujarat', '6.32 a.m.', 'sunset 7.30 p.m.')
+    step = W / 3
+    clock(11.0, 20.5, 10.5, 4, 30, 'THE EASTERN TIP', 'Arunachal Pradesh', '4.30 a.m.', 'sunset 5.39 p.m.')
+    clock(11.0 + step, 20.5, 10.5, 5, 50, 'NEW DELHI', 'the capital', '5.50 a.m.', 'sunset 7.00 p.m.')
+    clock(11.0 + 2 * step, 20.5, 10.5, 6, 32, 'THE WESTERN TIP', 'Kutch, Gujarat', '6.32 a.m.', 'sunset 7.30 p.m.')
     text(o, W / 2, H - 1.2, 'Our calculation, for a level horizon, Indian Standard Time', 2.0, 'middle', 'Newsreader', 400, SOFT, italic=True)
     finish(o, OUT, 'p09_clock')

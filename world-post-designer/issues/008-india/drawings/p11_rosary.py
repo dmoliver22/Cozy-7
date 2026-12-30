@@ -1,5 +1,5 @@
 """Issue 008 · page 11: the pundit's rosary of 100 beads, laid round the story as a frame (PART=frame),
-and the eighteen months of the 1865-66 journey as a strip of dates (PART=strip).
+and the twenty-one months of the 1865-66 journey (23 Jan 1865 to 27 Oct 1866) as a strip of dates (PART=strip).
 Source for the rosary: T. G. Montgomerie, "Report of a Route-Survey made by Pundit ——, from Nepal to Lhasa",
 Journal of the Royal Geographical Society 38 (1868), p. 140 (page image read in ledger V2 Q3e): "The rosary, which ought
 to have 108 beads, was made of 100 beads, every tenth bead being much larger than the others. The small beads were made of
@@ -61,7 +61,7 @@ if PART == 'frame':
     text(o, 11.5, ky, 'each small bead: 100 paces', 3.0, 'start', 'Newsreader', 400, INK, italic=True)
     o.append(f'<circle cx="58" cy="{ky - 1.05:.2f}" r="3.0" fill="{INK}"/>')
     text(o, 58, ky + 0.05, '1', 2.8, 'middle', 'Oswald', 600, '#fff')
-    text(o, 62.5, ky, 'each large bead: 1,000 more (numbered here; his were not)', 3.0, 'start', 'Newsreader', 400, INK, italic=True)
+    text(o, 62.5, ky, 'a large bead at every 1,000 paces (ours are numbered)', 3.0, 'start', 'Newsreader', 400, INK, italic=True)
     text(o, W - 4, ky, 'once round: 10,000 paces, about five miles', 3.0, 'end', 'Newsreader', 600, RED, italic=True)
     finish(o, os.sys.argv[1], 'p11-frame')
 
@@ -72,8 +72,8 @@ else:
     d0, d1 = dt.date(1865, 1, 1), dt.date(1866, 11, 15)
     XA, XB, LY = 6.0, 232.0, 22.0
     def X(d): return XA + (XB - XA) * (d - d0).days / (d1 - d0).days
-    text(o, 6, 5.0, 'EIGHTEEN MONTHS AWAY', 3.6, 'start', 'Oswald', 600, INK, ls=0.4)
-    text(o, 53, 5.0, 'The journey of 1865–66, dated from Montgomerie’s report of 1868.', 3.0, 'start', 'Newsreader', 400, SOFT, italic=True)
+    text(o, 6, 5.0, 'TWENTY-ONE MONTHS ON THE ROAD', 3.6, 'start', 'Oswald', 600, INK, ls=0.4)
+    text(o, 72, 5.0, 'The journey of 1865–66, dated from Montgomerie’s report of 1868.', 3.0, 'start', 'Newsreader', 400, SOFT, italic=True)
     # months
     o.append(f'<line x1="{XA}" y1="{LY}" x2="{XB}" y2="{LY}" stroke="{INK}" stroke-width="0.45"/>')
     m = dt.date(1865, 1, 1)

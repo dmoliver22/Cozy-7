@@ -2,7 +2,7 @@
 dictionary figures (a bungalow, pyjamas with feet, a teapoy). Every quotation is from Yule and Burnell, Hobson-Jobson
 (London, 1886), as reprinted in W. Crooke's edition (London: John Murray, 1903), read in the archive.org OCR of
 hobsonjobsonbein00yuleuoft; Crooke's own additions, which that edition prints in square brackets, are marked [1903].
-Entry pages (running heads): bangle 49, bungalow 128, chintz 196, chit 203, cot 263, curry 281, dungaree 330, Hobson-Jobson
+Entry pages (running heads): bangle 49, bungalow 128, chintz 196, chit 203, griffin 396, curry 281, dungaree 330, Hobson-Jobson
 419, Juggernaut 466, jungle 470, kedgeree 480, loot 519, punch 737, pundit 739, pyjamas 748, shampoo 821, teapoy 911, thug 915.
 Usage: p13_glossary.py out.svg (SIZE=WxH in mm)."""
 import os
@@ -107,14 +107,14 @@ FIGS = {
 
 ENTRIES = [
     '**BANGLE,** _s._ Hind. _bangri_: properly “a ring of coloured glass worn on the wrist by women”. In 1886: “Indian silver bangles on the wrist have recently come into common use among English girls.” See page 12.',
-    '**BUNGALOW,** _s._ Probably from _bangla_, “of or belonging to Bengal”. A house “on one story, and covered by a pyramidal roof, which in the normal bungalow is of thatch”. The French in the East took it up, and so did Europeans in Ceylon, China, Japan and on the coast of Africa.',
+    '**BUNGALOW,** _s._ Probably from _bangla_, “of or belonging to Bengal”. A house “on one story, and covered by a pyramidal roof, which in the normal bungalow is of thatch”.',
     '@bungalow',
     '**CALICO,** _s._ “Cotton cloth, ordinarily of tolerably fine texture”: the word’s “origin from Calicut”, on the Malabar coast, is plain from the old quotations, which sometimes spell it _Calicut_.',
     '**CHINTZ,** _s._ “A printed or spotted cotton cloth”, from Hind. _chint_, and that apparently from Skt. _chitra_, “variegated, speckled”. “The best chintzes were bought on the Madras coast.”',
     '**CHIT,** _s._ “A letter or note; also a certificate given to a servant … a pass.” Hind. _chitthi_. In 1785 a Calcutta advertisement told ladies and gentlemen wanting drawing lessons from a Mr Hone that they “may know his terms by sending a Chit”.',
-    '**COT,** _s._ “A light bedstead. There is a little difficulty about the true origin of this word.”',
     '**CURRY,** _s._ Tamil _kari_, “sauce”: in India a little of it “gives a flavour to a large mess of rice”. “In England the proportions of rice and ‘kitchen’ are usually reversed.”',
     '**DUNGAREE,** _s._ A coarse cotton cloth; in 1886 “the word is not in any dictionary that we know.” [1903: from cloth sold by the Dongari fort in Bombay; _dongari_, “a little hill”.]',
+    '**GRIFFIN,** _s._ “One newly arrived in India, and unaccustomed to Indian ways and peculiarities: a Johnny Newcome. The origin of the phrase is unknown to us.”',
     '**HOBSON-JOBSON,** _s._ “A native festal excitement … but especially the Moharram ceremonies”: the British soldier’s version of the mourners’ cry “_Ya Hasan! Ya Hosain!_” Hence the name of this dictionary.',
     '**JUGGERNAUT,** _n.p._ Skt. _Jagannatha_, “Lord of the Universe”, the god of the temple at Puri, dragged out in procession “on a monstrous car”. The old belief that pilgrims often threw themselves under its wheels “was greatly exaggerated”.',
     '**JUNGLE,** _s._ Hind. _jangal_: “in strictness only waste, uncultivated ground”. In English, “a forest; a thicket; a tangled wilderness”.',

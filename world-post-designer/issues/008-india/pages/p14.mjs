@@ -40,20 +40,15 @@ const story = `“In the course of twenty-four hours his Majesty eats but once, 
 When the food was taken out, the cooks tucked up their sleeves and the hems of their garments “and hold their hands before their mouths and noses”. The cook tasted it, then the Bakawal, then the Mir Bakawal, who ran the kitchen, and only then did it go into the dishes. Gold and silver dishes were tied up in red cloths, copper and china in white. The dervishes’ share was set apart first, and the emperor began with milk or curds.
 Then come the recipes, thirty of them: ten without meat, ten of meat and rice, and ten of “meats with spices”. The third is the shortest of all: “K’hichri. Rice, split dal, and g’hí 5 s. of each; 1/3 s. salt: this gives seven dishes.” The s. is the sér, about 600 grams, so that is some three kilos each of rice, dal and ghee: as much ghee as rice.
 Khichri was old even then. About 1340 the traveller Ibn Battuta found mung beans “boiled with rice, and then buttered and eaten. This is what they call Kishri, and on this dish they breakfast every day.” A traveller of about 1443, Abdurrazzak, found that “the elephants of the palace are fed upon Kitchri”, and a Russian merchant of about 1475, Athanasius Nikitin, saw horses fed on “Kichiris, boiled with sugar and oil”.
-The British in India took to it at breakfast too. A traveller of the 1750s found it “generally eaten with salt-fish, butter, and pickles”. A Bombay household book of 1852, Indian Domestic Economy, boiled the dal and rice “with a little ginger, mace, and salt”, stirred them until the water was gone, and sent them to table with hard-boiled eggs cut in halves and onions fried in ghee. “To be well dressed,” it warned, “the dhall and rice should not be clammy.”
+The British in India took to it at breakfast too. A traveller of the 1750s found it “generally eaten with salt-fish, butter, and pickles”, and a Bombay household book of 1852 sent it to table with hard-boiled eggs and fried onions. Its recipe is on the right.
 In England the dish became kedgeree, and changed again. In 1886 Hobson-Jobson (page 13) complained that the English applied the word to “a mess of re-cooked fish, served for breakfast; but this is inaccurate. Fish is frequently eaten with kedgeree, but is no part of it.” Its editor of 1903 was gentler. “Fish Kitcherie”, he noted, “is an old Anglo-Indian dish.”`;
-
-const more = `Yellow rice, zard birinj: ten sérs of rice and five of sugarcandy, with ghee, raisins, almonds, pistachios, salt, ginger, saffron and cinnamon. “This will make four ordinary dishes.”
-The samosa, or qutab, “which the people of Hindústán call sanbúsah. This is made several ways.” Ten sérs of meat, four of flour, two of ghee and one of onions, with ginger, salt and six spices, sumac among them. “This can be cooked in twenty different ways, and gives four full dishes.”
-Halwa: “Flour, sugarcandy, g’hí, 10 s. of each, which will give fifteen dishes; it is eaten in various ways.”
-Dal, which he calls pahit: ten sérs of dal, vetches, gram or skinned lentils, with ghee, salt, ginger, cumin and asafoetida, for fifteen dishes. “It is mostly eaten with Khushkah”, which is plain rice.`;
 
 const recipe = `Our own, after the Bombay book of 1852, in today’s measures. Serves four.
 225 g (half a pound) of long-grain rice; 250 g (about half a pint) of split mung dal; a thumb of fresh ginger, finely chopped; a good pinch of ground mace; 1½ teaspoons of salt; 4 eggs; 2 onions; 2 tablespoons of ghee.
 Soak the dal in cold water for an hour, and wash the rice. Hard-boil the eggs, then peel and halve them.
-Put the drained dal and the rice in a heavy pan with the ginger, mace and salt and about 1.2 litres of water. Boil gently, stirring now and then, until both are swollen and tender, 20 to 25 minutes. Then stir over a low heat until the water has gone. The grains should be soft but not clammy.
+Put the drained dal and the rice in a heavy pan with the ginger, mace and salt and about 1.2 litres of water. Boil gently, stirring now and then, until both are swollen and tender, 20 to 25 minutes. Then stir over a low heat until the water has gone.
 Meanwhile slice the onions and fry them slowly in the ghee until brown and sweet.
-Heap the kitcherie on a warm dish, with the eggs and onions on top. The old book allows dry peas instead of dal, and small boiled onions instead of fried ones. To eat as the emperor did, use equal weights of rice, dal and ghee.`;
+Heap the kitcherie on a warm dish, with the eggs and onions on top. The old book allows dry peas instead of dal, and small boiled onions instead of fried ones. “To be well dressed,” the book warns, “the dhall and rice should not be clammy.” To eat as the emperor did, use equal weights of rice, dal and ghee.`;
 
 const month = `Times are Indian Standard Time.
 Monday 2 August. A partial eclipse of the Sun, seen all over India in the late afternoon. In Delhi it lasts from 3.54 to 5.03 p.m.; at Kanyakumari, from 4.02 to 5.52, when three-fifths of the Sun’s width is hidden. In Egypt the eclipse is total: at Luxor the Sun is gone for more than six minutes.
@@ -64,11 +59,15 @@ Wednesday 25 August. Janmashtami, the birthday of Krishna.
 In Delhi the Sun rises at 5.42 and sets at 7.12 on 1 August. By the 31st it is up from 5.58 to 6.44, and the day is 44 minutes shorter.
 Next month: Ganesh Chaturthi on Saturday 4 September, and Onam on Sunday 12 September.`;
 
-const prices = `These were the prices at the end of 2026. They will have moved by the time you read this, which is why they are dated.
-On 29 December 2026 one US dollar was worth ₹93.64, and one euro ₹99.88, by the reference rate shown on the Reserve Bank of India’s website.
-Prices in November 2026 were 6.17 per cent higher than a year before, and food 9.04 per cent higher, by the new all-India consumer price index (provisional).
-The minimum wage for an unskilled worker in Delhi: ₹18,456 a month, or ₹710 a day, from 1 April 2025, by the latest order on the Delhi labour department’s website in December 2026. For a semi-skilled worker it is ₹20,371, and for a skilled one ₹22,411. At those exchange rates the unskilled day’s wage of ₹710 came to about $7.58, or €7.11.
-And in Akbar’s day. Abu’l-Fazl listed average prices too, he wrote, “for the information of future enquirers”, which is us. A man, the large weight of the day, of wheat cost 12 dáms; of Sukhdás rice, the kind the kitchen fetched from Bahraich, 100; of mung dal, 18; of ghee, 105; of milk, 25. A goose was 20 dáms, and a duck a whole rupee, which was 40 dáms: twice the price of the goose. Weight for weight, ghee cost more even than the Sukhdás rice, and nearly six times as much as mung dal.`;
+// Prices: fcainfoweb.nic.in home page (Department of Consumer Affairs, Price Monitoring Division), fetched 30 Dec 2026:
+//   "All India Average Retail Price(₹/Kg) As on 29/12/2026", collected "from 555 market centres". Rice 48.31, Wheat 32.91,
+//   Atta 38.23, Moong Dal 115.52, Tur Dal 137.33, Sugar 60.64, Potato 22.39, Onion 41.72, Tomato 32.02, Tea Loose 275.06,
+//   Mustard Oil (Packed) 224.63. Milk and ghee left out (units not clear). 710/48.31 = 14.7 kg. Mung/wheat 115.52/32.91 = 3.5;
+//   Akbar 18/12 = 1.5. FX: RBI reference rate, 29 Dec 2026 (unchanged from the first build). Delhi wage: as before.
+const prices = `Average shop prices across India on 29 December 2026, from the government’s daily survey of 555 market centres. They will have moved by the time you read this, which is why they are dated.
+A kilo of rice cost ₹48; wheat ₹33; wheat flour (atta) ₹38; mung dal ₹116; tur dal ₹137; sugar ₹61; potatoes ₹22; onions ₹42; tomatoes ₹32; loose tea ₹275; packed mustard oil ₹225.
+The minimum day’s wage for an unskilled worker in Delhi, ₹710 by the latest order (from 1 April 2025), buys nearly fifteen kilos of rice. That day one US dollar was worth ₹93.64.
+And in Akbar’s day. Abu’l-Fazl listed prices too, he wrote, “for the information of future enquirers”, which is us. In dáms for a man, the large weight of the day: wheat 12; mung dal 18; milk 25; Sukhdás rice, the kind the kitchen fetched from Bahraich, 100; ghee 105. A goose was 20 dáms, and a duck a whole rupee, 40 dáms: twice the price of the goose. Mung dal then cost one and a half times as much as wheat. Today it costs three and a half times as much.`;
 
 const inBox = { size: 9.0, leading: 1.34, gap: 0.45, dropcap: false, indent: false, justify: false };
 
@@ -78,22 +77,19 @@ export default {
     { add: { type: 'sectionhead', x: 10, y: 19, w: 312, h: 15, text: 'THE TABLE', sub: 'Akbar’s kitchen, a khichri for seven, a kitcherie of 1852, the month ahead and what things cost' } },
     { add: { type: 'headline', x: 10, y: 38, w: 312, h: 18, size: 40, text: 'Rice, dal and as much ghee again' } },
     { add: { type: 'deck', x: 10, y: 57.5, w: 312, h: 12, size: 13, text: 'Late in the sixteenth century the emperor Akbar’s minister wrote down the recipes of the imperial kitchen. The simplest of them travelled furthest: to Bombay, where it met hard-boiled eggs, and to England, where it met fish.' } },
-    // the story
+    // the story, and Akbar's khichri as a sum
     { add: { type: 'kicker', x: 10, y: 72, w: 154, h: 6, color: 'red', text: 'THE EMPEROR’S KITCHEN' } },
-    { add: { type: 'body', x: 10, y: 79, w: 154, h: 166, columns: 3, gutter: 4, size: 9.5, leading: 1.4, dropcap: true, text: story } },
-    { add: { type: 'pullquote', x: 10, y: 247, w: 154, h: 22, size: 15, text: '“Fish is frequently eaten with kedgeree, but is no part of it.”', attribution: 'Hobson-Jobson, 1886' } },
-    { add: { type: 'box', x: 10, y: 272, w: 154, h: 59, fill: '#f3eee2', border: 0 } },
-    { add: { type: 'kicker', x: 13, y: 275, w: 148, h: 6, color: 'ink', text: 'FOUR MORE FROM THE SAME KITCHEN' } },
-    { add: { type: 'body', x: 13, y: 282, w: 148, h: 47, columns: 2, gutter: 4, ...inBox, text: more } },
+    { add: { type: 'body', x: 10, y: 79, w: 154, h: 184, columns: 3, gutter: 4, size: 10, leading: 1.42, dropcap: true, justify: false, text: story } },
+    { add: { type: 'pullquote', x: 10, y: 266, w: 154, h: 22, size: 15, text: '“Fish is frequently eaten with kedgeree, but is no part of it.”', attribution: 'Hobson-Jobson, 1886' } },
+    { add: { type: 'image', x: 10, y: 292, w: 154, h: 37.5, img: 'p14-khichri', fit: 'contain', showCaption: false, caption: '', credit: '' } },
     // the picture
-    { add: { type: 'image', x: X[3], y: 72, w: 154, h: 143, img: 'p14-cook', fit: 'cover',
+    { add: { type: 'image', x: X[3], y: 72, w: 154, h: 170, img: 'p14-cook', fit: 'cover',
       caption: 'A cook fans the fire under a grill of meat, with a fish on a dish, bowls and a mortar and pestle about him: gouache on mica by an Indian artist, 19th century.',
       credit: 'WELLCOME COLLECTION · PUBLIC DOMAIN' } },
-    // at home
-    { add: { type: 'box', x: X[3], y: 219, w: 154, h: 112, fill: '#f2d7d3', border: 0 } },
-    { add: { type: 'kicker', x: X[3] + 3, y: 222, w: 148, h: 6, color: 'ink', text: 'AT HOME · A KITCHERIE OF 1852' } },
-    { add: { type: 'image', x: X[3] + 3, y: 229, w: 148, h: 36, img: 'p14-khichri', fit: 'contain', showCaption: false, caption: '', credit: '' } },
-    { add: { type: 'body', x: X[3] + 3, y: 268, w: 148, h: 61, columns: 2, gutter: 4, ...inBox, text: recipe } },
+    // make it
+    { add: { type: 'box', x: X[3], y: 246, w: 154, h: 85, fill: '#f2d7d3', border: 0 } },
+    { add: { type: 'kicker', x: X[3] + 3, y: 249, w: 148, h: 6, color: 'ink', text: 'MAKE IT · KITCHERIE, FROM A BOMBAY KITCHEN BOOK OF 1852' } },
+    { add: { type: 'body', x: X[3] + 3, y: 256, w: 148, h: 73, columns: 2, gutter: 4, ...inBox, size: 9.5, leading: 1.36, text: recipe } },
     // the month ahead
     { add: { type: 'box', x: 10, y: 335, w: 206.67, h: 130, fill: '#ffffff', border: 0.4, borderColor: 'ink' } },
     { add: { type: 'kicker', x: 13, y: 338, w: 200, h: 6, color: 'ink', text: 'THE MONTH AHEAD · INDIA IN AUGUST 2027' } },
@@ -102,6 +98,6 @@ export default {
     // what things cost
     { add: { type: 'box', x: X[4], y: 335, w: 101.33, h: 130, fill: '#f3eee2', border: 0 } },
     { add: { type: 'kicker', x: X[4] + 3, y: 338, w: 95.33, h: 6, color: 'ink', text: 'WHAT THINGS COST, IN RUPEES' } },
-    { add: { type: 'body', x: X[4] + 3, y: 345, w: 95.33, h: 118, columns: 1, ...inBox, text: prices } },
+    { add: { type: 'body', x: X[4] + 3, y: 345, w: 95.33, h: 118, columns: 1, ...inBox, size: 9.5, leading: 1.38, text: prices } },
   ],
 };

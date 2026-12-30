@@ -1,0 +1,57 @@
+# The World Post: house rules
+
+These rules hold for every issue from 009 on. They sit above each issue's plan: a plan may add rules for its country, but not loosen these. When a rule and a page disagree, the page changes.
+
+## What we are making
+
+A monthly broadsheet that people buy because reading it is a pleasure, and keep because it holds things they did not know and will repeat to someone else. The owner's words: "I just want people to enjoy it"; "a joy to read and feel like a newspaper"; "people should feel all the emotions". It is made once and sold for years.
+
+The test for every page: **would a stranger who paid for this enjoy the page and remember one thing from it a week later?** Correct is the floor, not the goal.
+
+## The gates
+
+An issue moves through these in order. It does not move on until each is passed, and the check file for the issue records each one.
+
+1. **Plan.** Stories chosen for feeling first and fact second: for every page, name the one moment a reader will remember and the emotion it carries. The emotional arc across 16 pages is written down before any copy.
+2. **Build.** Each page built, proofed and checked (the machine checks below) as it is made, not at the end.
+3. **Independent review.** A separate agent that did not make the issue reads all 16 proofs as a paying reader and a demanding editor, using `REVIEW-BRIEF.md` word for word. It scores each page out of 10.
+4. **Fixes.** Every point of the review is answered in `checks/review-response.md`: done, not done (with the reason), or changed differently. Every error is fixed, and every top-ten change made unless a rule or the record forbids it.
+5. **Second review.** A fresh reviewer, given the first review, reads the changed pages and says whether each fix worked. **The issue passes when no page scores under 7 and the whole issue scores at least 8.**
+6. **Final checks, PDF, the designer.** As before (see "Machine checks").
+7. **A printed proof.** Before the first print run of any issue, one copy printed full size on newsprint by the printer, and looked at by a person. This is the only gate the editor cannot pass alone; it is listed in the issue's "Before press".
+
+## Writing
+
+- **Open on the person and the moment.** Every story's first sentence puts a named person somewhere, doing something, at a moment that matters. Background comes after the reader cares, never before.
+- **One story, one feeling.** Each page knows what it wants the reader to feel (wonder, laughter, grief, anger, awe, warmth) and every paragraph serves it.
+- **The line they will repeat.** Every page has one fact or sentence a reader would tell someone at dinner. Put it where the eye lands: the headline, the deck, the pull quote or the caption of the main picture.
+- **Headlines say the surprising thing**, in plain words, not a label or a pun that needs the story to decode it.
+- **Short beats long.** A story is as long as its best material and no longer. When a page is too full, cut the weakest paragraph rather than squeezing every paragraph.
+- **Scholarship stays behind the scenes.** Sources, dates of editions and the reasons for doubt go in the credits, a source line or the editor's notes; in the story, one plain clause of hedging is enough ("the record does not say").
+- **Make once, sell forever.** Nothing depends on being recent; only p14's month ahead and prices are dated, and they say so.
+- **Every fact read at source.** Anything marked "via search", "from memory" or CHECK is re-read, cut or hedged. In-copyright texts: short quotes or paraphrase.
+- British English.
+
+## Design
+
+- **A spread is the unit.** Every spread (2–3, 4–5, 6–7, 10–11, 12–13, 14–15) has one picture that dominates it, big enough to be seen across a room.
+- **Entry points.** A reader skims before reading. Every page gives the eye several ways in: headline, deck, a big picture with a caption worth reading, a pull quote or a boxed fact, subheads in long stories.
+- **Air.** Body columns are not all filled to the brim; white space is set on purpose: around headlines, between stories, inside boxes.
+- **Every issue's layouts are its own.** No two story pages share a layout, and none repeats one from the last four issues.
+- **The six regulars stay where readers expect them:** front p1, STRANGE BUT TRUE p3, THE MAP pp8–9, THE TABLE p14, GAMES p15, NEXT MONTH p16.
+- **The colour rule** for drawings: INK, RED, SOFT, PALE, SAND, CRUMB, CLAY, GRAVEL, PINK, white. No drawn animals.
+
+## Pictures
+
+- Public domain, CC0, CC BY or CC BY-SA, or drawn for the paper. Never NC or ND. Free in the country and in the US for the month of sale.
+- Commons pictures only by direct links given to the owner in one batch.
+- Every maker credited. Pictures never recoloured.
+
+## Machine checks (every build)
+
+- Overflows 0, preflight errors 0, warnings 0 (`build.mjs`).
+- **Every character prints in the paper's fonts** (`scripts/check-glyphs.py`, run inside the build): no fallback type.
+- Loose lines: every justified column scanned; reword, never inside a quotation.
+- Layouts unique (`layouts.mjs` across the last five issues).
+- PDF: 16 pages at 332 × 475 mm, only the paper's fonts, every picture at or near 300 DPI.
+- The designer: `node --check`, and the issue loads with every picture.

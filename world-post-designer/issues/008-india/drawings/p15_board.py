@@ -22,7 +22,7 @@ import os, math
 from common import *
 from typeset import parse, wrap, emit, width
 
-W, H, o = start('154x154')
+W, H, o = start('206.67x206.67')
 o[2] = ''
 M = 1.0
 N = 19
@@ -103,65 +103,76 @@ arrow(pts[-2], pts[-1])
 sx, sy = pts[0]
 o.append(f'<circle cx="{sx:.2f}" cy="{sy:.2f}" r="1.5" fill="{RED}"/>')
 
-# ---- the four corners --------------------------------------------------------------------------------------------------
-CW = 8 * C - 3.0
-def block(x, y, s, size=2.75, lead=3.45, fill=INK):
-    for ln in wrap(parse(s), size, CW, CW):
+# ---- the four corners: every rule of play is printed on the board ------------------------------------------------------
+# Rules after Herklots (via Culin pp. 852-853), as on the page before the review; the "two together" protection is Akbar's
+# court rule (Ain 29, p. 303), folded in here. Text sizes are absolute (mm), so the larger board holds them at 8.8 pt.
+TS, LD, HS = 3.1, 3.95, 3.7
+CW = 8 * C - 3.5
+def block(x, y, s, size=TS, lead=LD, fill=INK, w=None):
+    for ln in wrap(parse(s), size, w or CW, w or CW):
         emit(o, ln, x, y, size, fill=fill); y += lead
     return y
 
+def head(x, y, s):
+    text(o, x, y, s, HS, 'start', 'Oswald', 600, INK, ls=0.35)
+    return y + 5.4
+
 # top left: the throws
-x0, y0 = M + 0.5, M + 4.0
-text(o, x0, y0, 'THE THROW · SIX COINS', 3.2, 'start', 'Oswald', 600, INK, ls=0.3)
-y = block(x0, y0 + 4.6, 'Throw six coins and count the heads. Then move one piece:', 2.75)
+x0, y0 = M + 0.8, M + 5.0
+y = head(x0, y0, 'THE THROW · SIX COINS')
+y = block(x0, y, 'Take turns to throw six coins and count the heads. Then move any one of your pieces by the whole throw:')
 rows = [(0, 6, True), (1, 10, True), (2, 2, False), (3, 3, False), (4, 4, False), (5, 25, True), (6, 12, True)]
-y += 1.2
+y += 2.2
 for h, mv, again in rows:
     for j in range(6):
-        fx = x0 + 2.0 + j * 4.3
-        o.append(f'<circle cx="{fx:.2f}" cy="{y - 1.0:.2f}" r="1.75" fill="{CLAY if j < h else "#fff"}" stroke="{SOFT}" stroke-width="0.25"/>')
-        if j < h: text(o, fx, y - 0.1, 'H', 2.0, 'middle', 'Oswald', 500, INK)
-    text(o, x0 + 31.5, y, f'{mv}', 3.4, 'end', 'Oswald', 600, RED if again else INK)
-    text(o, x0 + 33.5, y, 'squares, throw again' if again else 'squares', 2.6, 'start', fill=INK if again else SOFT, italic=not again)
-    y += 4.7
+        fx = x0 + 2.4 + j * 5.0
+        o.append(f'<circle cx="{fx:.2f}" cy="{y - 1.2:.2f}" r="2.05" fill="{CLAY if j < h else "#fff"}" stroke="{SOFT}" stroke-width="0.25"/>')
+        if j < h: text(o, fx, y - 0.2, 'H', 2.3, 'middle', 'Oswald', 500, INK)
+    text(o, x0 + 37.0, y, f'{mv}', 4.0, 'end', 'Oswald', 600, RED if again else INK)
+    text(o, x0 + 39.4, y, 'squares, throw again' if again else 'squares, your turn ends', 3.0, 'start', fill=INK if again else SOFT, italic=not again)
+    y += 5.6
+y += 0.6
+block(x0, y, 'The same throw three times running does not count.', fill=SOFT)
 
-# top right: the key
-x1 = M + 11 * C + 3.0
-text(o, x1, y0, 'THE BOARD', 3.2, 'start', 'Oswald', 600, INK, ls=0.3)
-ky = y0 + 5.0
-fx, fy = x1, ky - 3.2
-o.append(f'<rect x="{fx:.2f}" y="{fy:.2f}" width="4.6" height="4.6" fill="{PINK}" stroke="{INK}" stroke-width="0.3"/>')
-o.append(f'<path d="M{fx + 1.1:.2f},{fy + 1.1:.2f} L{fx + 3.5:.2f},{fy + 3.5:.2f} M{fx + 3.5:.2f},{fy + 1.1:.2f} L{fx + 1.1:.2f},{fy + 3.5:.2f}" stroke="{RED}" stroke-width="0.45"/>')
-yy = ky
-for ln in wrap(parse('A **fort**. Nobody can be knocked off it. Twelve in all.'), 2.75, CW - 7, CW - 7):
-    emit(o, ln, x1 + 6.6, yy, 2.75); yy += 3.45
-yy += 1.6
-o.append(f'<path d="M{x1:.2f},{yy - 1.0:.2f} L{x1 + 4.6:.2f},{yy - 1.0:.2f}" stroke="{RED}" stroke-width="0.5" stroke-dasharray="1.6 0.9"/>')
-o.append(f'<circle cx="{x1 + 0.4:.2f}" cy="{yy - 1.0:.2f}" r="1.0" fill="{RED}"/>')
-for ln in wrap(parse('The **road** for the player at the bottom, from the red dot to home. Every player’s road turns the same way.'), 2.75, CW - 7, CW - 7):
-    emit(o, ln, x1 + 6.6, yy, 2.75); yy += 3.45
-yy += 1.6
-block(x1, yy, 'Sit at the end of an arm. Your pieces enter at the square next to home, go out down the middle row, round the whole board, and come back up the middle into home.', 2.75)
+# top right: the key and the road
+x1 = M + 11 * C + 3.2
+ky = head(x1, y0, 'THE BOARD')
+fx, fy = x1, ky - 3.6
+o.append(f'<rect x="{fx:.2f}" y="{fy:.2f}" width="5.2" height="5.2" fill="{PINK}" stroke="{INK}" stroke-width="0.3"/>')
+o.append(f'<path d="M{fx + 1.2:.2f},{fy + 1.2:.2f} L{fx + 4.0:.2f},{fy + 4.0:.2f} M{fx + 4.0:.2f},{fy + 1.2:.2f} L{fx + 1.2:.2f},{fy + 4.0:.2f}" stroke="{RED}" stroke-width="0.5"/>')
+yy = block(x1 + 7.4, ky, 'A **fort**, twelve in all. A piece on a fort is safe: nobody may land on it.', w=CW - 7.4)
+yy += 1.8
+o.append(f'<path d="M{x1:.2f},{yy - 1.1:.2f} L{x1 + 5.2:.2f},{yy - 1.1:.2f}" stroke="{RED}" stroke-width="0.55" stroke-dasharray="1.8 1.0"/>')
+o.append(f'<circle cx="{x1 + 0.5:.2f}" cy="{yy - 1.1:.2f}" r="1.1" fill="{RED}"/>')
+yy = block(x1 + 7.4, yy, 'The **road** for the player at the bottom, from the red dot to home. Every road turns the same way.', w=CW - 7.4)
+yy += 1.8
+yy = block(x1, yy, 'Sit at the end of an arm. A new piece starts on the red dot, the square of your middle row next to home, which counts as the first square of the throw. It goes out down your middle row, round the whole board along the outer rows, and back up your middle row into home.')
+yy += 1.8
+block(x1, yy, 'To go into home you need the exact number.')
 
-# bottom left: Akbar's long dice
-x2, y2 = M + 0.5, M + 11 * C + 4.5
-text(o, x2, y2, 'AKBAR’S DICE', 3.2, 'start', 'Oswald', 600, INK, ls=0.3)
-y = block(x2, y2 + 4.6, 'Long dice, numbered 1, 2, 5 and 6 on their four long sides. Three of them were thrown together. Six, five and one was the throw called **khám**, “raw”.', 2.75)
-def pips(x, y, n, L=34.0, T=6.2):
-    o.append(f'<rect x="{x:.2f}" y="{y:.2f}" width="{L}" height="{T}" rx="0.9" fill="#fff" stroke="{INK}" stroke-width="0.35"/>')
-    o.append(f'<path d="M{x + L:.2f},{y:.2f} l1.6,-1.2 l0,{T:.2f} l-1.6,1.2" fill="{GRAVEL}" stroke="{INK}" stroke-width="0.3"/>')
-    o.append(f'<path d="M{x:.2f},{y:.2f} l1.6,-1.2 l{L:.2f},0" fill="none" stroke="{INK}" stroke-width="0.3"/>')
+# bottom left: knocking off, and Akbar's long dice
+x2, y2 = M + 0.8, M + 11 * C + 5.5
+y = head(x2, y2, 'KNOCKING OFF')
+y = block(x2, y, 'Land on an opponent’s piece and it goes back to the start. At Akbar’s court a player who kept two of his pieces together could not be knocked off them: play that way if you like.')
+y += 2.6
+y = head(x2, y, 'AKBAR’S DICE')
+y = block(x2, y, 'Long dice, numbered 1, 2, 5 and 6 on their four long sides. Three were thrown together. Six, five and one was the throw called **khám**, “raw”.')
+def pips(x, y, n, L=40.0, T=7.0):
+    o.append(f'<rect x="{x:.2f}" y="{y:.2f}" width="{L}" height="{T}" rx="1.0" fill="#fff" stroke="{INK}" stroke-width="0.35"/>')
+    o.append(f'<path d="M{x + L:.2f},{y:.2f} l1.8,-1.4 l0,{T:.2f} l-1.8,1.4" fill="{GRAVEL}" stroke="{INK}" stroke-width="0.3"/>')
+    o.append(f'<path d="M{x:.2f},{y:.2f} l1.8,-1.4 l{L:.2f},0" fill="none" stroke="{INK}" stroke-width="0.3"/>')
     spots = {1: [(0.5, 0.5)], 5: [(0.25, 0.25), (0.25, 0.75), (0.5, 0.5), (0.75, 0.25), (0.75, 0.75)],
              6: [(0.2, 0.25), (0.2, 0.75), (0.5, 0.25), (0.5, 0.75), (0.8, 0.25), (0.8, 0.75)]}[n]
     for u, v in spots:
-        o.append(f'<circle cx="{x + L * 0.5 + (u - 0.5) * 16:.2f}" cy="{y + v * T:.2f}" r="0.72" fill="{RED if n == 1 else INK}"/>')
-dy = y + 1.6
+        o.append(f'<circle cx="{x + L * 0.5 + (u - 0.5) * 18:.2f}" cy="{y + v * T:.2f}" r="0.8" fill="{RED if n == 1 else INK}"/>')
+dy = y + 1.2
 for n in (6, 5, 1):
-    pips(x2 + 6, dy, n); dy += 9.0
+    pips(x2 + 4, dy, n); dy += 9.6
 
-# bottom right: partners
-x3 = M + 11 * C + 3.0
-text(o, x3, y2, 'PARTNERS', 3.2, 'start', 'Oswald', 600, INK, ls=0.3)
-y = block(x3, y2 + 4.6, 'Four play, two against two: sit opposite your partner. Two can play as well, sitting opposite, with eight pieces each. For pieces use anything small, a different kind for each player: dried peas, lentils, peppercorns, buttons.', 2.75)
-y = block(x3, y + 2.0, '“They never play for money.” Herklots, 1832, of the players he knew. Akbar’s court did not: it played for bets.', 2.75, fill=SOFT)
+# bottom right: partners and winning
+x3 = M + 11 * C + 3.2
+y = head(x3, y2, 'PARTNERS, AND WINNING')
+y = block(x3, y, 'Four play, two against two, with four pieces each: sit opposite your partner. Two can play as well, sitting opposite, with eight pieces each. For pieces use anything small, a different kind for each player: dried peas, lentils, peppercorns, buttons.')
+y = block(x3, y + 1.8, 'When all your pieces are home, throw for your partner. The first pair with all eight pieces home wins.')
+block(x3, y + 1.8, '“They never play for money.” Herklots, 1832, of the players he knew. Akbar’s court did not: it played for bets.', fill=SOFT)
 finish(o, os.sys.argv[1], 'p15-board')

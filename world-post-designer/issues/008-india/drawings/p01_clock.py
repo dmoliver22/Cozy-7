@@ -1,14 +1,15 @@
 """Issue 008 · page 1: the clock at half a minute to twelve, and the order of the night of 14–15 August 1947.
 The order is the record's (Constituent Assembly Debates vol. V, 14 August 1947, pp. 1–11; V1 read the 1997 reprint's page images).
-The record gives only three times: 11 p.m., "half a minute to 12" and midnight; the list says so, and the clock shows only the half minute."""
+The record gives only three times: 11 p.m., "half a minute to 12" and midnight; the list says so, and the clock shows only the half minute.
+Second build (review of 008): the fourteen-line order is cut to five, and the President's words move beside the clock."""
 import math, sys
 from common import *
 
-W, H, o = start('206.67x168.5')
+W, H, o = start('206.67x146')
 o[2] = ''  # no outer frame: the page's own rule frames it
 
 # --- the clock -------------------------------------------------------------------------------
-cx, cy, R = 68.5, 84.5, 64.0
+cx, cy, R = 65.0, 68.0, 61.0
 o.append(f'<circle cx="{cx}" cy="{cy}" r="{R + 3.2}" fill="{CLAY}" stroke="{INK}" stroke-width="0.7"/>')
 o.append(f'<circle cx="{cx}" cy="{cy}" r="{R}" fill="{CRUMB}" stroke="{INK}" stroke-width="0.45"/>')
 o.append(f'<circle cx="{cx}" cy="{cy}" r="{R - 9.5}" fill="none" stroke="{PALE}" stroke-width="0.25"/>')
@@ -56,51 +57,38 @@ o.append(f'<line x1="{cx - 14*math.sin(a):.2f}" y1="{cy + 14*math.cos(a):.2f}" x
 o.append(f'<circle cx="{cx - 11*math.sin(a):.2f}" cy="{cy + 11*math.cos(a):.2f}" r="1.9" fill="{RED}"/>')
 o.append(f'<circle cx="{cx}" cy="{cy}" r="2.6" fill="{INK}"/><circle cx="{cx}" cy="{cy}" r="1.1" fill="{RED}"/>')
 
-# label on the shaded half minute
-text(o, cx, 6.2, '“It is just half a minute to 12.', 3.7, 'middle', italic=True)
-text(o, cx, 10.9, 'I am expecting the clock to strike 12.”', 3.7, 'middle', italic=True)
-text(o, cx, cy + R + 8.2, 'The hands at half a minute to midnight. The shaded sliver is the half minute.', 2.7, 'middle', italic=True, fill=SOFT)
+text(o, cx, cy + R + 9.4, 'The hands at half a minute to midnight. The shaded sliver is the half minute.', 2.9, 'middle', italic=True, fill=SOFT)
 
-# --- the order of the night ------------------------------------------------------------------
-lx = 141.5; ly = 6.6; lw = W - lx - 1
-text(o, lx, ly, 'THE ORDER OF THE NIGHT', 3.0, 'start', fam='Oswald', weight=700, fill=RED, ls=0.5)
-text(o, lx, ly + 4.6, 'From the Assembly’s own record', 2.8, 'start', italic=True, fill=SOFT)
-o.append(f'<line x1="{lx}" y1="{ly + 7}" x2="{W - 1}" y2="{ly + 7}" stroke="{INK}" stroke-width="0.3"/>')
-ITEMS = [  # (time or '', lines, is_time)
-    ('11 p.m.', ['The first verse of Vande Mataram,', 'sung by Sucheta Kripalani']),
-    ('', ['The President’s address']),
-    ('', ['Two minutes’ silence for those', 'who died for freedom']),
-    ('', ['Nehru moves the pledge, in', 'Hindustani and then in English']),
-    ('', ['Chaudhari Khaliquzzaman seconds it']),
-    ('', ['Dr S. Radhakrishnan speaks']),
-    ('', ['The vote: “Aye”']),
-    ('½ minute to 12', ['The President waits for the clock']),
-    ('Midnight', ['All stand and take the pledge,', 'sentence by sentence']),
-    ('', ['A message to Lord Mountbatten']),
-    ('', ['The flag, from the women of India']),
-    ('', ['A poem from China’s ambassador']),
-    ('', ['Songs: Sare Jahan Se Achcha', 'and Jana Gana Mana']),
-    ('', ['The House rises until ten']),
+# --- the President's words, and the night in five lines ---------------------------------------
+lx = 139.0; y = 9.6
+for ln in ['“It is just half', 'a minute to 12.', 'I am expecting', 'the clock to', 'strike 12.”']:
+    text(o, lx, y, ln, 7.0, 'start', fam='Fraunces', weight=600); y += 8.1
+y += 0.2
+for ln in ['DR RAJENDRA PRASAD, PRESIDENT', 'OF THE CONSTITUENT ASSEMBLY']:
+    text(o, lx, y, ln, 2.6, 'start', fam='Oswald', weight=500, fill=SOFT, ls=0.35); y += 3.7
+y += 6.0
+o.append(f'<line x1="{lx}" y1="{y - 4.6:.2f}" x2="{W - 1}" y2="{y - 4.6:.2f}" stroke="{INK}" stroke-width="0.7"/>')
+text(o, lx, y, 'THE NIGHT IN FIVE LINES', 3.1, 'start', fam='Oswald', weight=700, fill=RED, ls=0.5)
+y += 7.4
+ITEMS = [  # (time or '', lines, is the hour itself)
+    ('11 p.m.', ['A song, and two minutes’ silence'], 0),
+    ('Next', ['Nehru: “a tryst with destiny”'], 0),
+    ('½ minute to 12', ['The President waits for the clock'], 0),
+    ('Midnight', ['All stand and make the promise'], 1),
+    ('After', ['A flag, from the women of India'], 0),
 ]
-y = ly + 13.2
-line_at = len(o)
-dot_x = lx + 2.2
-first_y = y - 1.1
-for t, lines, in ITEMS:
-    is_t = bool(t)
-    if is_t:
-        text(o, lx + 6, y, t.upper(), 2.75, 'start', fam='Oswald', weight=700, fill=RED, ls=0.35)
-        y += 4.1
-    o.append(f'<circle cx="{dot_x}" cy="{y - 1.05:.2f}" r="{1.25 if is_t else 0.85}" fill="{RED if is_t else INK}"/>')
-    for i, ln in enumerate(lines):
-        text(o, lx + 6, y, ln, 3.2, 'start', fill=INK)
-        y += 4.15
-    y += 2.1
-last_y = y - 2.1 - 4.15 - 1.05
-o.insert(line_at, f'<line x1="{dot_x}" y1="{first_y:.2f}" x2="{dot_x}" y2="{last_y + 1:.2f}" stroke="{PALE}" stroke-width="0.35"/>')
-y += 1.2
-o.append(f'<line x1="{lx}" y1="{y - 3:.2f}" x2="{W - 1}" y2="{y - 3:.2f}" stroke="{INK}" stroke-width="0.2"/>')
-for ln in ['The record gives only three times:', 'eleven at night, half a minute to', 'twelve, and midnight. The rest is', 'shown in order, not to the minute.']:
-    text(o, lx, y + 0.6, ln, 2.75, 'start', italic=True, fill=SOFT); y += 3.6
+dot_x = lx + 1.6; first = y - 1.0; line_at = len(o)
+for t, lines, hour in ITEMS:
+    o.append(f'<circle cx="{dot_x}" cy="{y - 1.0:.2f}" r="{1.7 if hour else 1.1}" fill="{RED if hour else INK}"/>')
+    text(o, lx + 5.6, y, t.upper(), 2.8, 'start', fam='Oswald', weight=700, fill=RED if hour else INK, ls=0.35)
+    y += 4.7
+    for ln in lines:
+        text(o, lx + 5.6, y, ln, 3.7, 'start', fill=INK, weight=600 if hour else 400); y += 4.6
+    y += 3.0
+last = y - 3.0 - 4.6 - 4.7 - 1.0
+o.insert(line_at, f'<line x1="{dot_x}" y1="{first:.2f}" x2="{dot_x}" y2="{last:.2f}" stroke="{PALE}" stroke-width="0.35"/>')
+y += 0.4
+for ln in ['The record gives only three times: eleven', 'at night, half a minute to twelve, midnight.']:
+    text(o, lx, y, ln, 2.9, 'start', italic=True, fill=SOFT); y += 3.9
 print('list ends at', round(y, 1), 'of', H, file=sys.stderr)
 finish(o, sys.argv[1], 'p01_clock')

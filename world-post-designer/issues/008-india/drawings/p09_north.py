@@ -20,7 +20,7 @@ SCR = '/tmp/claude-0/s/504754327388/scratchpad'
 V5 = f'{SCR}/issue008/dl-V5/map'
 GEO = f'{SCR}/issue008/geo'
 NE = f'{SCR}/geo'
-W, H, o = start('206.67x145')
+W, H, o = start('206.67x145')   # drawn at 172 x 124.5 for the strip on the spread map, shown at 150 wide
 del o[2]
 
 
@@ -143,9 +143,9 @@ def town(nm, la, lo, side='e', size=2.9, italic=False):
     text(o, x + dx, y + dy, nm, size, anc, 'Newsreader', 400, INK, italic=italic)
 TOWNS = [  # GeoNames ids: Srinagar 1255634, Leh 1264976, Kargil 1267776, Jammu 1269321 (India extract);
            # Gilgit 1178338, Skardu 1164709, Muzaffarabad 1169607 (Pakistan extract); Islamabad from Natural Earth
-    ('Srinagar', 34.08565, 74.80555, 'e'), ('Leh', 34.16504, 77.58402, 'e'), ('Kargil', 34.55765, 76.12622, 'e'),
+    ('Srinagar', 34.08565, 74.80555, 'e'), ('Leh', 34.16504, 77.58402, 's'), ('Kargil', 34.55765, 76.12622, 'e'),
     ('Jammu', 32.73528, 74.86167, 'e'), ('Gilgit', 35.91869, 74.31245, 'e'), ('Skardu', 35.29787, 75.63372, 'e'),
-    ('Muzaffarabad', 34.37002, 73.47082, 'w')]
+    ('Muzaffarabad', 34.37002, 73.47082, 'n')]
 for nm, la, lo, sd in TOWNS:
     town(nm, la, lo, sd)
 town('Islamabad', 33.69, 73.0551, 'e', 2.7, True)
@@ -186,7 +186,7 @@ lab(34.25, 79.06, 'LINE OF ACTUAL CONTROL', 2.5, rotate=-72, fill=RED, ls=0.5)
 cx, cy = pr(34.82016, 76.94212)
 o.append(f'<circle cx="{cx:.2f}" cy="{cy:.2f}" r="1.0" fill="{RED}" stroke="#fff" stroke-width="0.3"/>')
 text(o, cx + 1.9, cy + 1.0, 'Chalunka', 2.9, 'start', 'Newsreader', 600, RED)
-notes(34.6, 77.05, ['The 1949 agreement', 'names places as far as here,', 'then says “thence north', 'to the glaciers”'], fill=RED, size=2.55)
+notes(34.6, 77.05, ['The 1949 agreement names', 'places to here, then says', '“thence north to the glaciers”'], fill=RED, size=2.55)
 
 # scale and grid numbers
 sx, sy = 4.0, H - 6.0

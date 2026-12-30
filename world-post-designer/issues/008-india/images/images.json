@@ -1,34 +1,4 @@
 {
- "p01-clock": {
-  "file": "p01-clock.jpg",
-  "naturalW": 2441,
-  "naturalH": 1990,
-  "bytes": 457787
- },
- "p02-plan": {
-  "file": "p02-plan.jpg",
-  "naturalW": 1873,
-  "naturalH": 1833,
-  "bytes": 585470
- },
- "p02-tower": {
-  "file": "p02-tower.jpg",
-  "naturalW": 1873,
-  "naturalH": 1339,
-  "bytes": 324174
- },
- "p02-day": {
-  "file": "p02-day.jpg",
-  "naturalW": 520,
-  "naturalH": 1724,
-  "bytes": 102242
- },
- "p02-split": {
-  "file": "p02-split.jpg",
-  "naturalW": 1197,
-  "naturalH": 803,
-  "bytes": 88656
- },
  "p03-hedge": {
   "file": "p03-hedge.jpg",
   "naturalW": 1134,
@@ -77,23 +47,11 @@
   "naturalH": 425,
   "bytes": 49499
  },
- "p03-observatory": {
-  "file": "p03-observatory.jpg",
-  "naturalW": 1168,
-  "naturalH": 725,
-  "bytes": 329028
- },
  "p04-cubes": {
   "file": "p04-cubes.jpg",
   "naturalW": 3685,
   "naturalH": 732,
   "bytes": 366456
- },
- "p04-cells": {
-  "file": "p04-cells.jpg",
-  "naturalW": 1087,
-  "naturalH": 354,
-  "bytes": 39587
  },
  "p04-letter": {
   "file": "p04-letter.jpg",
@@ -116,20 +74,14 @@
  "p05-grow": {
   "file": "p05-grow.jpg",
   "naturalW": 1197,
-  "naturalH": 472,
-  "bytes": 67325
+  "naturalH": 543,
+  "bytes": 85350
  },
  "p05-live": {
   "file": "p05-live.jpg",
-  "naturalW": 2514,
-  "naturalH": 1414,
-  "bytes": 1526942
- },
- "p05-yule": {
-  "file": "p05-yule.jpg",
-  "naturalW": 1235,
-  "naturalH": 852,
-  "bytes": 292509
+  "naturalW": 3342,
+  "naturalH": 1879,
+  "bytes": 2293892
  },
  "p05-churra": {
   "file": "p05-churra.jpg",
@@ -141,7 +93,7 @@
   "file": "p06-glass.jpg",
   "naturalW": 2441,
   "naturalH": 1323,
-  "bytes": 271032
+  "bytes": 262067
  },
  "p06-word": {
   "file": "p06-word.jpg",
@@ -152,20 +104,14 @@
  "p06-plate": {
   "file": "p06-plate.jpg",
   "naturalW": 1233,
-  "naturalH": 1629,
-  "bytes": 932547
- },
- "p06-alg": {
-  "file": "p06-alg.jpg",
-  "naturalW": 1234,
-  "naturalH": 298,
-  "bytes": 70353
+  "naturalH": 1236,
+  "bytes": 722987
  },
  "p06-kaye": {
   "file": "p06-kaye.jpg",
-  "naturalW": 1235,
-  "naturalH": 852,
-  "bytes": 219880
+  "naturalW": 1243,
+  "naturalH": 1496,
+  "bytes": 401789
  },
  "p07-section": {
   "file": "p07-section.jpg",
@@ -181,9 +127,9 @@
  },
  "p07-rani": {
   "file": "p07-rani.jpg",
-  "naturalW": 1233,
-  "naturalH": 1500,
-  "bytes": 539594
+  "naturalW": 771,
+  "naturalH": 1542,
+  "bytes": 361855
  },
  "p07-nava": {
   "file": "p07-nava.jpg",
@@ -197,17 +143,11 @@
   "naturalH": 1016,
   "bytes": 227094
  },
- "p10-answers": {
-  "file": "p10-answers.jpg",
-  "naturalW": 1197,
-  "naturalH": 1512,
-  "bytes": 125466
- },
  "p10-schl": {
   "file": "p10-schl.jpg",
-  "naturalW": 2519,
-  "naturalH": 1217,
-  "bytes": 1037998
+  "naturalW": 3804,
+  "naturalH": 1837,
+  "bytes": 2434119
  },
  "p10-theo": {
   "file": "p10-theo.jpg",
@@ -215,23 +155,17 @@
   "naturalH": 611,
   "bytes": 318347
  },
- "p10-strip": {
-  "file": "p10-strip.jpg",
-  "naturalW": 2514,
-  "naturalH": 537,
-  "bytes": 74987
- },
  "p11-frame": {
   "file": "p11-frame.jpg",
   "naturalW": 2441,
   "naturalH": 2693,
-  "bytes": 243080
+  "bytes": 241919
  },
  "p11-strip": {
   "file": "p11-strip.jpg",
   "naturalW": 3685,
   "naturalH": 614,
-  "bytes": 146436
+  "bytes": 149195
  },
  "p11-paar": {
   "file": "p11-paar.jpg",
@@ -253,39 +187,33 @@
  },
  "p12-questions": {
   "file": "p12-questions.jpg",
-  "naturalW": 2441,
-  "naturalH": 992,
-  "bytes": 309232
+  "naturalW": 1819,
+  "naturalH": 1654,
+  "bytes": 346446
  },
  "p12-joshee": {
   "file": "p12-joshee.jpg",
-  "naturalW": 1233,
-  "naturalH": 1742,
-  "bytes": 507504
+  "naturalW": 1618,
+  "naturalH": 2286,
+  "bytes": 825699
  },
  "p13-glossary": {
   "file": "p13-glossary.jpg",
   "naturalW": 1197,
   "naturalH": 4642,
-  "bytes": 1141655
- },
- "p13-title": {
-  "file": "p13-title.jpg",
-  "naturalW": 1233,
-  "naturalH": 1236,
-  "bytes": 157295
+  "bytes": 1135955
  },
  "p13-mahomed": {
   "file": "p13-mahomed.jpg",
-  "naturalW": 1233,
-  "naturalH": 1621,
-  "bytes": 927756
+  "naturalW": 1508,
+  "naturalH": 1983,
+  "bytes": 1422939
  },
  "p14-cook": {
   "file": "p14-cook.jpg",
-  "naturalW": 1873,
-  "naturalH": 1694,
-  "bytes": 1077086
+  "naturalW": 1958,
+  "naturalH": 1922,
+  "bytes": 1273618
  },
  "p14-khichri": {
   "file": "p14-khichri.jpg",
@@ -301,15 +229,15 @@
  },
  "p15-board": {
   "file": "p15-board.jpg",
-  "naturalW": 1819,
-  "naturalH": 1819,
-  "bytes": 458777
+  "naturalW": 2441,
+  "naturalH": 2441,
+  "bytes": 725723
  },
  "p15-kaprekar": {
   "file": "p15-kaprekar.jpg",
   "naturalW": 1122,
-  "naturalH": 898,
-  "bytes": 115526
+  "naturalH": 1063,
+  "bytes": 115941
  },
  "p15-chaupar": {
   "file": "p15-chaupar.jpg",
@@ -347,28 +275,160 @@
   "naturalH": 591,
   "bytes": 106807
  },
- "p08-map": {
-  "file": "p08-map.jpg",
-  "naturalW": 3685,
-  "naturalH": 4890,
-  "bytes": 1390327
+ "p13-yule": {
+  "file": "p13-yule.jpg",
+  "naturalW": 1233,
+  "naturalH": 1620,
+  "bytes": 387351
+ },
+ "p16-f001": {
+  "file": "p16-f001.jpg",
+  "naturalW": 363,
+  "naturalH": 519,
+  "bytes": 64281
+ },
+ "p16-f002": {
+  "file": "p16-f002.jpg",
+  "naturalW": 363,
+  "naturalH": 519,
+  "bytes": 47768
+ },
+ "p16-f003": {
+  "file": "p16-f003.jpg",
+  "naturalW": 363,
+  "naturalH": 519,
+  "bytes": 54459
+ },
+ "p16-f004": {
+  "file": "p16-f004.jpg",
+  "naturalW": 363,
+  "naturalH": 519,
+  "bytes": 57545
+ },
+ "p16-f005": {
+  "file": "p16-f005.jpg",
+  "naturalW": 363,
+  "naturalH": 519,
+  "bytes": 54988
+ },
+ "p16-f006": {
+  "file": "p16-f006.jpg",
+  "naturalW": 363,
+  "naturalH": 519,
+  "bytes": 51200
+ },
+ "p16-f007": {
+  "file": "p16-f007.jpg",
+  "naturalW": 363,
+  "naturalH": 519,
+  "bytes": 65380
+ },
+ "p03-tagore-portrait": {
+  "file": "p03-tagore-portrait.jpg",
+  "naturalW": 1168,
+  "naturalH": 1407,
+  "bytes": 312124
+ },
+ "p07-patan": {
+  "file": "p07-patan.jpg",
+  "naturalW": 1543,
+  "naturalH": 520,
+  "bytes": 87894
  },
  "p09-north": {
   "file": "p09-north.jpg",
-  "naturalW": 2441,
-  "naturalH": 1713,
-  "bytes": 1043075
+  "naturalW": 1825,
+  "naturalH": 1321,
+  "bytes": 693456
  },
  "p09-rain": {
   "file": "p09-rain.jpg",
-  "naturalW": 1197,
-  "naturalH": 301,
-  "bytes": 56427
+  "naturalW": 1772,
+  "naturalH": 307,
+  "bytes": 65057
  },
  "p09-clock": {
   "file": "p09-clock.jpg",
-  "naturalW": 1197,
+  "naturalW": 1772,
   "naturalH": 449,
-  "bytes": 77353
+  "bytes": 114798
+ },
+ "p08-map": {
+  "file": "p08-map.jpg",
+  "naturalW": 3685,
+  "naturalH": 5031,
+  "bytes": 1294217
+ },
+ "p09-map": {
+  "file": "p09-map.jpg",
+  "naturalW": 3685,
+  "naturalH": 5031,
+  "bytes": 948955
+ },
+ "p01-joshee": {
+  "file": "p01-joshee.jpg",
+  "naturalW": 328,
+  "naturalH": 414,
+  "bytes": 39726
+ },
+ "p01-rosary": {
+  "file": "p01-rosary.jpg",
+  "naturalW": 319,
+  "naturalH": 402,
+  "bytes": 17807
+ },
+ "p01-bridge": {
+  "file": "p01-bridge.jpg",
+  "naturalW": 329,
+  "naturalH": 414,
+  "bytes": 74997
+ },
+ "p01-1729": {
+  "file": "p01-1729.jpg",
+  "naturalW": 319,
+  "naturalH": 402,
+  "bytes": 18118
+ },
+ "p01-tagore": {
+  "file": "p01-tagore.jpg",
+  "naturalW": 329,
+  "naturalH": 389,
+  "bytes": 32760
+ },
+ "p01-clock": {
+  "file": "p01-clock.jpg",
+  "naturalW": 2441,
+  "naturalH": 1724,
+  "bytes": 369109
+ },
+ "p02-crowd": {
+  "file": "p02-crowd.jpg",
+  "naturalW": 2441,
+  "naturalH": 1081,
+  "bytes": 403341
+ },
+ "p02-tower": {
+  "file": "p02-tower.jpg",
+  "naturalW": 1233,
+  "naturalH": 881,
+  "bytes": 166994
+ },
+ "p02-day": {
+  "file": "p02-day.jpg",
+  "naturalW": 520,
+  "naturalH": 1547,
+  "bytes": 97051
+ },
+ "p02-lines": {
+  "file": "p02-lines.jpg",
+  "naturalW": 2441,
+  "naturalH": 1819,
+  "bytes": 341541
+ },
+ "p16-f008": {
+  "file": "p16-f008.jpg",
+  "naturalW": 363,
+  "naturalH": 519,
+  "bytes": 64705
  }
 }

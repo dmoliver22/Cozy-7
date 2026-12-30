@@ -5,28 +5,28 @@ afternoon; Princes Park in the evening); CAD V p. 13 (the Assembly at ten). Calc
 import sys
 from common import *
 
-W, H, o = start('44x146')
+W, H, o = start('44x131')
 o[2] = ''
 mid = 22.0
 text(o, mid - 1.5, 5.2, 'DELHI', 3.0, 'end', fam='Oswald', weight=700, fill=INK, ls=0.4)
 text(o, mid + 1.5, 5.2, 'CALCUTTA', 3.0, 'start', fam='Oswald', weight=700, fill=RED, ls=0.4)
-top, bot = 9.0, 145.0
+top, bot = 9.0, 130.5
 o.append(f'<line x1="{mid}" y1="{top}" x2="{mid}" y2="{bot}" stroke="{INK}" stroke-width="0.5"/>')
 # (y, label, delhi lines, calcutta lines)
 ROWS = [
-    (14, 'MORNING', [], []),
-    (21, '8.30', ['Mountbatten', 'sworn in as', 'Governor-', 'General'], []),
-    (27, 'ALL DAY', [], ['Gandhi fasts,', 'spins and', 'prays']),
-    (44, '10.00', ['The Assembly', 'meets again;', 'a gun, and the', 'flag goes up'], []),
-    (66, 'AFTERNOON', [], []),
-    (73, '', ['Sweets for', '5,000 school-', 'children'], []),
-    (80, '2.00', [], ['To visitors:', '“a sorry', 'affair”']),
-    (94, 'EVENING', [], []),
-    (101, '', ['Princes Park:', 'some 300,000', 'people, and', 'a rainbow'], []),
-    (107, 'LATER', [], ['A prayer', 'meeting:', 'Hindus and', 'Muslims', 'together']),
-    (130, 'NEXT DAY', [], []),
-    (136.5, '', ['Flag at the', 'Red Fort'], []),
-    (141, '', [], ['“Disturbance', 'within”']),
+    (13.5, 'MORNING', [], []),
+    (20, '8.30', ['Mountbatten', 'sworn in as', 'Governor-', 'General'], []),
+    (25.5, 'ALL DAY', [], ['Gandhi fasts,', 'spins and', 'prays']),
+    (41, '10.00', ['The Assembly', 'meets again;', 'a gun, and the', 'flag goes up'], []),
+    (61, 'AFTERNOON', [], []),
+    (67.5, '', ['Sweets for', '5,000 school-', 'children'], []),
+    (72.5, '2.00', [], ['To visitors:', '“a sorry', 'affair”']),
+    (88.5, 'EVENING', [], []),
+    (95, '', ['Princes Park:', 'some 300,000', 'people, and', 'a rainbow'], []),
+    (99.5, 'LATER', [], ['A prayer', 'meeting of', 'both faiths']),
+    (115.5, 'NEXT DAY', [], []),
+    (121.5, '', ['Flag at the', 'Red Fort'], []),
+    (125.5, '', [], ['“Disturbance', 'within”']),
 ]
 for y, lab, dl, cl in ROWS:
     if lab and not dl and not cl:

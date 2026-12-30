@@ -1,15 +1,15 @@
-"""Issue 008 · page 15: Kaprekar's routine worked for 2027, and how many four-digit numbers take how many steps to reach 6174.
+"""Issue 008 · page 15: Kaprekar's routine worked for the year 876 (page 6's garden stone), written 0876, and how many four-digit numbers take how many steps to reach 6174.
 All our own calculation (Python, every number from 0000 to 9999 whose four digits are not all the same: 9,990 numbers; the
 counts by steps are 0: 1, 1: 383, 2: 576, 3: 2,400, 4: 1,272, 5: 1,518, 6: 1,656, 7: 2,184).
 Usage: p15_kaprekar.py out.svg (SIZE=WxH in mm)."""
 import os
 from common import *
 
-W, H, o = start('95x76')
+W, H, o = start('95x90')
 o[2] = ''
-# the chain for 2027
-text(o, 0.5, 4.0, 'THE YEAR 2027 GOES IN', 3.0, 'start', 'Oswald', 600, INK, ls=0.3)
-rows = [('7220', '0227', '6993'), ('9963', '3699', '6264'), ('6642', '2466', '4176'), ('7641', '1467', '6174')]
+# the chain for 876, written 0876 (8760 - 0678 = 8082; 8820 - 0288 = 8532; 8532 - 2358 = 6174)
+text(o, 0.5, 4.0, 'THE YEAR 876 (PAGE 6) GOES IN, AS 0876', 3.0, 'start', 'Oswald', 600, INK, ls=0.3)
+rows = [('8760', '0678', '8082'), ('8820', '0288', '8532'), ('8532', '2358', '6174')]
 y = 11.0
 x0 = 4.0
 for i, (a, b, c) in enumerate(rows):
