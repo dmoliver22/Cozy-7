@@ -87,7 +87,10 @@ window.WP = window.WP || {};
       files: { society: 'issues/008-india/issue-008-india-society.json' } },
     { key: '009-kenya', title: 'Issue 009 · Kenya', edition: 'kenya',
       note: 'The first issue in the Poster design: every page is one story, one picture and one line. The mothers who faced riot police in 1992 with a curse; two men who set out for an empty island, and a hat that came back; a record at actual size; the witness who swore that he had been bribed; a fort lost to a bowl of rice; and a T-shirt for a flag. The pictures are drawn for the issue from the record, or come from NASA, old plates and one free portrait, each credited on its page. Page 14’s day without a shadow is the only dated copy.',
-      files: { poster: 'issues/009-kenya/issue-009-kenya-poster.json' } }
+      files: { poster: 'issues/009-kenya/issue-009-kenya-poster.json' } },
+    { key: '010-china', title: 'Issue 010 · China', edition: 'china',
+      note: 'The second issue in the Poster design. A boy who was to be beheaded under another man’s name; a carter with fifty days to keep two children alive; a blind musician who put his arms round a tape recorder; an ambulance that drove past its driver’s own front door; a joke about a funeral that came true; a contract for a cat; and one map of every journey in the issue, with no borders on it. The pictures are drawn for the issue from the record, or cut again from old plates, each credited on its page. Only page 14’s four Fridays in October 2027 are dated.',
+      files: { poster: 'issues/010-china/issue-010-china-poster.json' } }
   ];
 
   WP.ACCENT_PRESETS = WP.EDITIONS.map((e) => ({ name: `${e.color} (${e.name})`, hex: e.accent }))
