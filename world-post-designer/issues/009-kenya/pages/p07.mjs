@@ -10,7 +10,7 @@
 //   scarecrows and fire no protection; daytime raids. Portrait: WIPO Magazine, 2023, CC BY 4.0.
 // Not printed: that all the men plotted, or that the givers were the plotters; where the bowl was made (the men sent the money to England: the poem); that the railhead photograph is Tsavo;
 // Patterson's names for the men; "no attacks since"; "first in the world".
-const BOWL = `On the morning of 6 September 1898 an engineer called J. H. Patterson was walking to a quarry when his head mason crept out of the bushes and told him to go back. The mason’s name was Heera Singh. He said that it was not safe.
+const BOWL = `On the morning of 6 September 1898 an engineer called J. H. Patterson was walking to a quarry when his head mason crept out of the bushes and told him to go back. The mason’s name was Heera Singh. He said that it was not safe.
 Patterson was building a railway bridge over the river Tsavo. His men had been brought from India, many of them from the Punjab, to lay a line from the sea to Lake Victoria. He had put the masons on piecework and fined them heavily. The night before, some of them had met in secret. He was to be murdered at the quarry and thrown into the bush, and everybody would say that a lion had eaten him.
 Nobody would have doubted it. Two lions had been coming into the camp since the spring. A foreman called Ungan Singh shared a tent with half a dozen other men, and he slept nearest to the door. At about midnight a lion put its head in and took him by the throat. “Choro!” he cried: let go! He threw his arms round the lion’s neck, and the next moment he was gone. The others lay and listened to the fight outside. What chance did he have? “Was he not fighting with a lion?” said one of the workmen.
 Patterson went on to the quarry. More than a hundred men closed in on him with crowbars and hammers. He jumped on a rock and made them a speech. Then he asked everyone who would go back to work to put up a hand, and every hand went up. The leaders of the plot went to prison.
@@ -27,7 +27,7 @@ export default {
   _layout: [
     { add: { type: 'sectionhead', x: 10, y: 19, w: 312, h: 15, text: 'A BOWL FROM TSAVO', sub: 'the railway camp, 1898 and 1899' } },
     { add: { type: 'headline', x: 10, y: 36.5, w: 206.67, h: 45, size: 55, leading: 1, text: 'First the murder plot.\nThen the silver bowl' } },
-    { add: { type: 'body', x: 10, y: 84, w: 206.67, h: 137, columns: 4, gutter: 4, size: 10.9, leading: 1.37, justify: false, dropcap: true, text: BOWL } },
+    { add: { type: 'body', x: 10, y: 84, w: 206.67, h: 137, columns: 4, gutter: 4, size: 11, leading: 1.37, justify: false, dropcap: true, text: BOWL } },
     { add: { type: 'image', x: 220.67, y: 37, w: 101.33, h: 101.33, img: 'p07-bowl', fit: 'cover', showCaption: false, caption: '', credit: '' } },
     { add: { type: 'body', x: 220.67, y: 140, w: 101.33, h: 11, columns: 1, size: 9.4, leading: 1.3, justify: false, dropcap: false, color: '#6b665c', text: 'What the men had written on it. Start at the rim and turn the paper round as you go. The words are theirs; the shape is ours.' } },
     { add: { type: 'image', x: 220.67, y: 153, w: 101.33, h: 68, img: 'p07-stone', fit: 'cover',
@@ -39,7 +39,7 @@ export default {
     { add: { type: 'kicker', x: 10, y: 344, w: 206.67, h: 5, color: '#B5121B', text: 'THE SAME TROUBLE, ABOUT 2011' } },
     { add: { type: 'headline', x: 10, y: 350, w: 206.67, h: 13, size: 28, leading: 1, text: 'The boy who kept lions off in his sleep' } },
     { add: { type: 'image', x: 10, y: 366, w: 48.67, h: 79, img: 'p07-turere', fit: 'cover', caption: 'Richard Turere, grown up.', credit: 'LION LIGHTS · CC BY 4.0' } },
-    { add: { type: 'body', x: 62.67, y: 365, w: 154, h: 81, columns: 3, gutter: 4, size: 9.9, leading: 1.35, justify: false, dropcap: false, text: LIGHTS } },
+    { add: { type: 'body', x: 62.67, y: 365, w: 154, h: 81, columns: 3, gutter: 4, size: 10, leading: 1.35, justify: false, dropcap: false, text: LIGHTS } },
     { add: { type: 'image', x: 220.67, y: 344, w: 101.33, h: 74, img: 'p07-lights', fit: 'cover', showCaption: false, caption: '', credit: '' } },
     { add: { type: 'headline', x: 220.67, y: 421, w: 101.33, h: 18, size: 19, leading: 1.08, color: '#B5121B', text: '“I know electric fences are already invented, but I want to make mine.”' } },
     { add: { type: 'body', x: 220.67, y: 438.5, w: 101.33, h: 6.5, columns: 1, size: 9.4, leading: 1.3, justify: false, dropcap: false, color: '#6b665c', text: 'Richard Turere, in California, 2013' } },

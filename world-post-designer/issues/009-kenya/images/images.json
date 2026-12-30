@@ -89,47 +89,11 @@
   "naturalH": 475,
   "bytes": 43643
  },
- "p01-stone": {
-  "file": "p01-stone.jpg",
-  "naturalW": 353,
-  "naturalH": 487,
-  "bytes": 35579
- },
- "p01-mountain": {
-  "file": "p01-mountain.jpg",
-  "naturalW": 354,
-  "naturalH": 487,
-  "bytes": 62284
- },
- "p01-keepers": {
-  "file": "p01-keepers.jpg",
-  "naturalW": 355,
-  "naturalH": 487,
-  "bytes": 62647
- },
  "p10-face": {
   "file": "p10-face.jpg",
   "naturalW": 1233,
   "naturalH": 1692,
   "bytes": 505213
- },
- "p06-sketch": {
-  "file": "p06-sketch.jpg",
-  "naturalW": 2187,
-  "naturalH": 1551,
-  "bytes": 457967
- },
- "p06-glacier": {
-  "file": "p06-glacier.jpg",
-  "naturalW": 1233,
-  "naturalH": 739,
-  "bytes": 274147
- },
- "p06-ice": {
-  "file": "p06-ice.jpg",
-  "naturalW": 1197,
-  "naturalH": 555,
-  "bytes": 36237
  },
  "p05-lake": {
   "file": "p05-lake.jpg",
@@ -142,12 +106,6 @@
   "naturalW": 378,
   "naturalH": 4819,
   "bytes": 106764
- },
- "p04-keepers": {
-  "file": "p04-keepers.jpg",
-  "naturalW": 1233,
-  "naturalH": 986,
-  "bytes": 396573
  },
  "p03-matatu": {
   "file": "p03-matatu.jpg",
@@ -275,12 +233,6 @@
   "naturalH": 2587,
   "bytes": 1408697
  },
- "p01-candles": {
-  "file": "p01-candles.jpg",
-  "naturalW": 3685,
-  "naturalH": 236,
-  "bytes": 85876
- },
  "p02-list": {
   "file": "p02-list.jpg",
   "naturalW": 1654,
@@ -365,18 +317,6 @@
   "naturalH": 1236,
   "bytes": 610713
  },
- "p08-map": {
-  "file": "p08-map.jpg",
-  "naturalW": 3803,
-  "naturalH": 5031,
-  "bytes": 1545765
- },
- "p09-map": {
-  "file": "p09-map.jpg",
-  "naturalW": 3803,
-  "naturalH": 5031,
-  "bytes": 1314060
- },
  "p10-mountain": {
   "file": "p10-mountain.jpg",
   "naturalW": 3685,
@@ -419,10 +359,40 @@
   "naturalH": 1701,
   "bytes": 136082
  },
+ "p08-map": {
+  "file": "p08-map.jpg",
+  "naturalW": 3803,
+  "naturalH": 5031,
+  "bytes": 1539864
+ },
+ "p09-map": {
+  "file": "p09-map.jpg",
+  "naturalW": 3803,
+  "naturalH": 5031,
+  "bytes": 1314060
+ },
+ "p01-vigil": {
+  "file": "p01-vigil.jpg",
+  "naturalW": 1819,
+  "naturalH": 4028,
+  "bytes": 402132
+ },
+ "p01-lap": {
+  "file": "p01-lap.jpg",
+  "naturalW": 343,
+  "naturalH": 472,
+  "bytes": 38211
+ },
+ "p13-zebra": {
+  "file": "p13-zebra.jpg",
+  "naturalW": 1819,
+  "naturalH": 2102,
+  "bytes": 266345
+ },
  "p16-f009": {
   "file": "p16-f009.jpg",
   "naturalW": 338,
   "naturalH": 484,
-  "bytes": 54420
+  "bytes": 59402
  }
 }

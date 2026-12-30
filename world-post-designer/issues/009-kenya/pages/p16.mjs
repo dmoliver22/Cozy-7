@@ -48,6 +48,6 @@ export default {
     { add: { type: 'kicker', x: 10, y: 415, w: 101.33, h: 5, color: 'ink', text: 'LETTERS' } },
     { add: { type: 'body', x: 10, y: 422, w: 101.33, h: 43, columns: 1, size: 11.6, leading: 1.36, justify: false, dropcap: false, text: LETTERS } },
     { add: { type: 'kicker', x: 115.33, y: 415, w: 206.67, h: 5, color: 'ink', text: 'HOW THIS PAPER IS MADE' } },
-    { add: { type: 'body', x: 115.33, y: 422, w: 206.67, h: 43, columns: 3, gutter: 4, size: 10.2, leading: 1.35, justify: false, dropcap: false, text: MADE } },
+    { add: { type: 'body', x: 115.33, y: 422, w: 206.67, h: 43, columns: 3, gutter: 4, size: 10, leading: 1.35, justify: false, dropcap: false, text: MADE } },
   ],
 };

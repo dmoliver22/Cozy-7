@@ -7,7 +7,7 @@ export default {
   template: 'blank',
   _layout: [
     { add: { type: 'sectionhead', x: 10, y: 19, w: 312, h: 15, text: 'OF KENYA', sub: 'and the places where they happened' } },
-    { add: { type: 'image', x: 0, y: 38, w: 322, h: 426, img: 'p09-map', fit: 'cover', treatment: 'none', fold: true, showCaption: false,
+    { add: { type: 'image', x: 0, y: 38, w: 322, h: 426, img: 'p09-map', fit: 'cover', treatment: 'none', fold: true, showCaption: false, caption: '',
       credit: 'MAP: THE WORLD POST · FRONTIERS, LAKES, RIVERS: NATURAL EARTH · PLACES AND HEIGHTS: GEONAMES (CC BY 4.0)' } },
   ],
 };

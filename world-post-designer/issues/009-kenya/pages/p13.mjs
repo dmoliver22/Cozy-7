@@ -11,6 +11,7 @@
 // - The home and the Laurel: Olympedia; Phyllis: V4 1.6.
 // - The track: today's standard track (84.39 m straights, 36.50 m radius, eight lanes of 1.22 m); 20 metres is our calculation.
 // Not printed: that he finished the 10,000 m; a distance for the run; a doctor; "because of the marathon"; numbers for the home.
+import { have } from '../standby.mjs';
 const FIRST = `Kipchoge Keino lay on the grass beside the track, and two men held an oxygen cylinder to his face. It was Sunday 13 October 1968, the first day of running at the Olympic Games in Mexico City.
 The evening was beautiful. “The setting sun reddened the clouds and the top of the stands,” wrote Bruno Perucca, a reporter from Turin, and the floodlights “gave the track glints of gold”. Thirty-seven men had set off to run 10,000 metres, twenty-five times round, more than two kilometres above the sea, where the air is thin. Keino, a policeman from Kenya, was one of the great favourites. Near the end he lost touch with the leaders and rolled to the ground.
 Then he got up and ran on. The race was already won. The winner was another Kenyan, Naftali Temu, and when Keino came to him he stopped, put his arms round him, and set off again. He still had a lap to run.
@@ -22,6 +23,18 @@ The Standard of Nairobi has reported that his daughter was born that same day. T
 When his racing days were over, he and his wife, Phyllis, gave a home to orphaned children on a farm in western Kenya.
 But look up the 10,000 metres of 1968. The official result still says that he did not finish.
 And he was not the runner in the family, he told reporters in 1972. That was his father, who used to chase zebras across the savannah. Now and then he caught one by the tail.`;
+const PORTRAIT = [
+    { add: { type: 'headline', x: 10, y: 408, w: 154, h: 31, size: 37, leading: 1.02, color: '#B5121B', text: '“He is the fastest man I have ever seen.”' } },
+    { add: { type: 'body', x: 10, y: 438.5, w: 154, h: 7, columns: 1, size: 11, leading: 1.3, justify: false, dropcap: false, text: 'Kipchoge Keino, on his father' } },
+    { add: { type: 'image', x: 168, y: 267, w: 154, h: 178, img: 'p13-keino', fit: 'cover', caption: 'Kipchoge Keino in 2014.', credit: 'RALF ROLETSCHEK · CC BY 3.0' } },
+];
+// until the photograph comes: his father's zebras, and his line about him, large
+const STRIPES = [
+    { add: { type: 'image', x: 168, y: 267, w: 154, h: 178, img: 'p13-zebra', fit: 'cover', showCaption: false, caption: '', credit: '' } },
+    { add: { type: 'box', x: 180, y: 300, w: 130, h: 112, fill: '#faf7ef', border: 1.2, borderColor: 'ink' } },
+    { add: { type: 'headline', x: 188, y: 309, w: 116, h: 82, size: 57, leading: 1.02, color: '#B5121B', text: '“He is the fastest man I have ever seen.”' } },
+    { add: { type: 'body', x: 188, y: 398, w: 114, h: 9, columns: 1, size: 12, leading: 1.3, justify: false, dropcap: false, text: 'Kipchoge Keino, on his father' } },
+];
 export default {
   template: 'blank',
   _layout: [
@@ -32,10 +45,8 @@ export default {
     { add: { type: 'body', x: 10, y: 201.5, w: 312, h: 5, columns: 1, size: 9.4, leading: 1.3, justify: false, dropcap: false, color: '#6b665c', text: 'A running track of today’s standard size, to scale. At the finish: how far Keino was ahead of Jim Ryun on the second Sunday, by our own sum.' } },
     { add: { type: 'kicker', x: 10, y: 211, w: 312, h: 5, color: '#B5121B', text: 'KEINO’S WEEK · EACH RED BAR IS A RACE, DRAWN TO ITS LENGTH; EACH DIVISION IS ONE LAP' } },
     { add: { type: 'image', x: 10, y: 219, w: 312, h: 42, img: 'p13-week', fit: 'cover', showCaption: false, caption: '', credit: '' } },
-    { add: { type: 'body', x: 10, y: 267, w: 154, h: 138, columns: 3, gutter: 4, size: 11.9, leading: 1.38, justify: false, dropcap: false, text: WEEK } },
-    { add: { type: 'headline', x: 10, y: 408, w: 154, h: 31, size: 37, leading: 1.02, color: '#B5121B', text: '“He is the fastest man I have ever seen.”' } },
-    { add: { type: 'body', x: 10, y: 438.5, w: 154, h: 7, columns: 1, size: 11, leading: 1.3, justify: false, dropcap: false, text: 'Kipchoge Keino, on his father' } },
-    { add: { type: 'image', x: 168, y: 267, w: 154, h: 178, img: 'p13-keino', fit: 'cover', caption: 'Kipchoge Keino in 2014.', credit: 'RALF ROLETSCHEK · CC BY 3.0' } },
+    { add: { type: 'body', x: 10, y: 267, w: 154, h: have('p13-keino') ? 138 : 179, columns: 3, gutter: 4, size: have('p13-keino') ? 11.9 : 13, leading: 1.38, justify: false, dropcap: false, text: WEEK } },
+    ...(have('p13-keino') ? PORTRAIT : STRIPES),
     { add: { type: 'image', x: 10, y: 449, w: 312, h: 16, img: 'p13-kanga', fit: 'cover', showCaption: false, caption: '', credit: '' } },
   ],
 };

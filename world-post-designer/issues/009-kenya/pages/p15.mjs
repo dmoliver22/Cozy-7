@@ -11,7 +11,7 @@
 // - Who said it: pages 2, 4, 5, 7, 10 and 12 of this issue, where each line has its source.
 // - Proverbs: W. E. Taylor, African Aphorisms (1891), nos. 412, 304, 557, 448, 527, 70, 532, 86, and 481 across the middle; pages seen.
 // Answers are drawn upside down in p15_cloth.py: if the order changes here, change it there. Not printed: that the riddles are Kipchomber's own.
-const ASK = `Kipchomber, in the turban, was chief medicine man of the Kipsigis. One February he sat down with an Englishman, A. C. Hollis, who was writing a book about their neighbours, the Nandi, and helped him to go through his notes.
+const ASK = `Kipchomber, in the turban, was chief medicine man of the Kipsigis. One February he sat down with an Englishman, A. C. Hollis, who was writing a book about their neighbours, the Nandi, and helped him to go through his notes.
 The Nandi riddles in that book came from children, “who entered whole-heartedly into the fun”. There is one rule. You may only ask them after dark.
 You call out: Tongoch! Everybody answers: Cho! Then you ask.`;
 const MOMBASA = `1. The sultan’s tooth makes the world laugh.
@@ -46,7 +46,7 @@ const BUGS = `1. Two players, three beans or coins each. Set them out on the rin
 4. If you both keep making the same moves, call it a draw.`;
 const FAST = `Go as fast as a water bug. If nobody slips, nobody wins: a computer played it out for us.`;
 const CLOTH = `This whole page is a kanga, the cloth that talks on page 6, and the line across the middle is what it says.
-Its border is sewn from nine pieces, A to I. Each comes from the foot of a story in this issue, and is made from something in it. Which page is each one from?`;
+Its border is sewn from nine pieces, A to I. Each comes from the foot of a story in this issue, and is made from something in it. Which page is each one from?`;
 const HALF1 = `1. When two elephants jostle,
 2. The rider of two horses
 3. Unless you stop the crack,
@@ -73,19 +73,19 @@ export default {
   _layout: [
     { add: { type: 'sectionhead', x: 10, y: 19, w: 312, h: 15, text: 'GAMES', sub: 'Played on a cloth, with the answers on their heads' } },
     { add: { type: 'image', x: 10, y: 38, w: 312, h: 427, img: 'p15-cloth', fit: 'cover', showCaption: false, caption: '', credit: '' } },
-    { add: { type: 'image', x: A, y: 58, w: 170, h: 113.5, img: 'p15-kipchomber', fit: 'cover', caption: 'Kipchomber, also called arap Koileke, second from left in the middle row, with his son and his advisers at Mombasa, before 1909. Photograph: Powter.', credit: 'A. C. HOLLIS, THE NANDI · PUBLIC DOMAIN' } },
+    { add: { type: 'image', x: A, y: 58, w: 170, h: 113.5, img: 'p15-kipchomber', fit: 'cover', caption: 'Kipchomber, also called arap Koileke, second from left in the middle row, with his son and his advisers at Mombasa, before 1909. Photograph: Powter.', credit: 'A. C. HOLLIS, THE NANDI · PUBLIC DOMAIN' } },
     { add: { type: 'headline', x: 211, y: 59, w: 90, h: 31, size: 37, leading: 1.02, color: '#B5121B', text: 'Do not ask these\nbefore dark' } },
     body(211, 92, 87, 82, 12, ASK),
-    from(A, 134, 'RIDDLES FROM MOMBASA'), list(A, 182, 134, 47, 11.2, MOMBASA, { columns: 2, gutter: 6 }),
-    from(174, 60, 'FROM THE NANDI'), list(174, 182, 60, 47, 11.2, NANDI),
-    from(240, 60, 'FROM THE MAASAI'), list(240, 182, 60, 47, 11.2, MAASAI, { hang: 1.45 }),
+    from(A, 134, 'RIDDLES FROM MOMBASA'), list(A, 182, 134, 47, 11, MOMBASA, { columns: 2, gutter: 6 }),
+    from(174, 60, 'FROM THE NANDI'), list(174, 182, 60, 47, 11, NANDI),
+    from(240, 60, 'FROM THE MAASAI'), list(240, 182, 60, 47, 11, MAASAI, { hang: 1.45 }),
     head(A, 261, 20, 27, 'The jinn in\nthe lime tree'), body(A, 282, W, 67, 11, LIME),
-    head(A, 349, 11, 25, 'Who said it?'), list(A, 361, W, 48, 10.4, LINES, { gap: 0.15 }), list(A, 410.5, W, 16, 10.4, PEOPLE, { columns: 2, gutter: 4, gap: 0 }),
+    head(A, 349, 11, 25, 'Who said it?'), list(A, 361, W, 48, 10, LINES, { gap: 0.15 }), list(A, 410.5, W, 16, 10, PEOPLE, { columns: 2, gutter: 4, gap: 0 }),
     head(B, 261, 11, 27, 'Catch the water'),
-    body(B, 273, W, 21, 10.4, POOL),
+    body(B, 273, W, 21, 10, POOL),
     { add: { type: 'image', x: B, y: 295, w: W, h: 72, img: 'p15-shisima', fit: 'cover', showCaption: false, caption: '', credit: '' } },
-    list(B, 369.5, W, 46.5, 10.4, BUGS, { gap: 0.12 }), body(B, 416, W, 11, 10.4, FAST),
-    head(C, 261, 11, 27, 'Whose cloth is it?'), body(C, 273, W, 50, 11.4, CLOTH),
+    list(B, 369.5, W, 46.5, 10, BUGS, { gap: 0.12 }), body(B, 416, W, 11, 10, FAST),
+    head(C, 261, 11, 27, 'Whose cloth is it?'), body(C, 273, W, 50, 11.6, CLOTH),
     head(C, 325, 11, 25, 'Finish the proverb'), list(C, 338, 39, 88, 11, HALF1, { gap: 0.4 }), list(C + 42, 338, 40, 88, 11, HALF2, { gap: 0.4 }),
   ],
 };

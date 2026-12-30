@@ -79,10 +79,10 @@
       "x": 10,
       "y": 202,
       "w": 154,
-      "h": 178,
+      "h": 203,
       "columns": 3,
       "gutter": 4,
-      "size": 10.1,
+      "size": 10.7,
       "leading": 1.38,
       "justify": false,
       "dropcap": true,
@@ -95,81 +95,42 @@
       "x": 168,
       "y": 60,
       "w": 154,
-      "h": 249,
+      "h": 346,
       "fit": "cover",
-      "caption": "Wangari Maathai, who planted trees, and who sat with the mothers. Photographed in 2006.",
-      "credit": "AGENCIA BRASIL · CC BY 3.0 BR",
-      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p01-maathai. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+      "caption": "Fifty-two candles, one for each name on the list that the mothers gave the Attorney General. What happened next is on page 2.",
+      "credit": "DRAWN BY THE WORLD POST",
+      "src": "issues/009-kenya/images/p01-vigil.jpg",
+      "naturalW": 1819,
+      "naturalH": 4028
      }
     },
     {
      "add": {
       "type": "headline",
-      "x": 168,
-      "y": 313,
-      "w": 154,
-      "h": 54,
-      "size": 35,
-      "leading": 1.05,
-      "color": "#B5121B",
-      "text": "“Don’t come talking to me about my womanhood, because I’m not interested in your manhood.”"
+      "x": 176,
+      "y": 68,
+      "w": 142,
+      "h": 60,
+      "size": 45,
+      "leading": 1.04,
+      "color": "#ffffff",
+      "text": "“What can I be afraid of when my son had been locked up?”"
      }
     },
     {
      "add": {
       "type": "body",
-      "x": 168,
-      "y": 368.5,
-      "w": 154,
-      "h": 7,
+      "x": 176,
+      "y": 122,
+      "w": 138,
+      "h": 8,
       "columns": 1,
-      "size": 11,
+      "size": 12,
       "leading": 1.3,
       "justify": false,
       "dropcap": false,
-      "text": "Wangari Maathai, on what she told the men who mocked her"
-     }
-    },
-    {
-     "add": {
-      "type": "image",
-      "x": 10,
-      "y": 381,
-      "w": 312,
-      "h": 20,
-      "fit": "cover",
-      "showCaption": false,
-      "caption": "",
-      "credit": "",
-      "src": "issues/009-kenya/images/p01-candles.jpg",
-      "naturalW": 3685,
-      "naturalH": 236
-     }
-    },
-    {
-     "add": {
-      "type": "rule",
-      "x": 10,
-      "y": 401,
-      "w": 312,
-      "h": 1,
-      "thickness": 0.4
-     }
-    },
-    {
-     "add": {
-      "type": "body",
-      "x": 10,
-      "y": 402.4,
-      "w": 312,
-      "h": 5,
-      "columns": 1,
-      "size": 8.4,
-      "leading": 1.25,
-      "dropcap": false,
-      "justify": false,
-      "color": "#6b665c",
-      "text": "Fifty-two candles, one for each name on the list that the mothers gave the Attorney General on 28 February 1992. What happened next is on page 2."
+      "color": "#f2d7d3",
+      "text": "Milcah Wanjiku Kinuthia, one of the first three mothers"
      }
     },
     {
@@ -264,7 +225,7 @@
       "h": 27,
       "size": 16.5,
       "leading": 1.02,
-      "text": "Don’t say it. Wear it"
+      "text": "Don’t say it.\nWear it"
      }
     },
     {
@@ -345,7 +306,9 @@
       "showCaption": false,
       "caption": "",
       "credit": "",
-      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p01-keino. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+      "src": "issues/009-kenya/images/p01-lap.jpg",
+      "naturalW": 343,
+      "naturalH": 472
      }
     },
     {
@@ -404,12 +367,12 @@
       "w": 312,
       "h": 9,
       "columns": 1,
-      "size": 8.2,
+      "size": 8.4,
       "leading": 1.2,
       "dropcap": false,
       "indent": false,
       "justify": false,
-      "text": "ALSO INSIDE   The tower that was never built 2 · Strange but true 3 · Two children 5 · The map of Kenya 8–9 · Two flags on one mountain 10 · The hidden files 11 · The keys of Fort Jesus 12 · The table 14 · Games 15 · Next month 16"
+      "text": "ALSO INSIDE   The tower in the park 2 · Strange but true 3 · Two children 5 · The map of Kenya 8–9 · Two flags on one mountain 10 · The hidden files 11 · The keys of Fort Jesus 12 · The table 14 · Games 15 · Next month 16"
      }
     }
    ]
@@ -460,7 +423,7 @@
       "h": 150,
       "columns": 4,
       "gutter": 4,
-      "size": 10.9,
+      "size": 11,
       "leading": 1.37,
       "justify": false,
       "dropcap": true,
@@ -471,13 +434,13 @@
      "add": {
       "type": "headline",
       "x": 10,
-      "y": 259,
+      "y": 259.5,
       "w": 206.67,
-      "h": 27,
-      "size": 34,
-      "leading": 1.06,
+      "h": 26,
+      "size": 29,
+      "leading": 1.08,
       "color": "#B5121B",
-      "text": "“What can I be afraid of when my son had been locked up?”"
+      "text": "“Don’t come talking to me about my womanhood, because I’m not interested in your manhood.”"
      }
     },
     {
@@ -492,7 +455,7 @@
       "leading": 1.3,
       "justify": false,
       "dropcap": false,
-      "text": "Milcah Wanjiku Kinuthia, one of the first three mothers"
+      "text": "Wangari Maathai, on what she told the men who mocked her"
      }
     },
     {
@@ -552,7 +515,7 @@
       "w": 61,
       "h": 76,
       "columns": 1,
-      "size": 10.1,
+      "size": 10,
       "leading": 1.36,
       "justify": false,
       "dropcap": false,
@@ -568,7 +531,7 @@
       "h": 49,
       "columns": 4,
       "gutter": 4,
-      "size": 10.1,
+      "size": 10,
       "leading": 1.36,
       "justify": false,
       "dropcap": false,
@@ -788,7 +751,7 @@
       "leading": 1.36,
       "justify": false,
       "dropcap": false,
-      "text": "One night on the new railway, a lion that had taken to eating the staff climbed on to the roof of Kimaa station and began to tear off the corrugated iron. The telegraph clerk was in the room underneath. He sat down at his instrument and sent those seven words to the Traffic Manager.\nThe lion cut its feet badly and gave up. Colonel Patterson, who tells the story, does not give the clerk’s name.\nNext, an engine driver sat up all night for the lion in an iron water tank, with a hole in the side for his gun. The lion knocked the tank over and tried to pull him out through the top. The tank was just too deep for its paw. He fired, and it ran off.\nOn 6 June 1900 three men waited for it in a railway carriage, and all three fell asleep. The lion came in by the sliding door. It killed C. H. Ryall, a police superintendent, and carried him away through the window."
+      "text": "One night on the new railway, a lion that had taken to eating the staff climbed on to the roof of Kimaa station and began to tear off the corrugated iron. The telegraph clerk was in the room underneath. He sat down at his instrument and sent those seven words to the Traffic Manager.\nThe lion cut its feet badly and gave up. Colonel Patterson, who tells the story, does not give the clerk’s name.\nNext, an engine driver sat up all night for the lion in an iron water tank, with a hole in the side for his gun. The lion knocked the tank over and tried to pull him out through the top. The tank was just too deep for its paw. He fired, and it ran off.\nOn 6 June 1900 three men waited for it in a railway carriage, and all three fell asleep. The lion came in by the sliding door. It killed C. H. Ryall, a police superintendent, and carried him away through the window."
      }
     },
     {
@@ -826,7 +789,7 @@
       "w": 42,
       "h": 102,
       "columns": 1,
-      "size": 10.6,
+      "size": 10.7,
       "leading": 1.34,
       "justify": false,
       "dropcap": false,
@@ -853,7 +816,7 @@
       "w": 60,
       "h": 71.5,
       "columns": 1,
-      "size": 9.5,
+      "size": 9.4,
       "leading": 1.34,
       "justify": false,
       "dropcap": false,
@@ -880,11 +843,11 @@
       "w": 60,
       "h": 71.5,
       "columns": 1,
-      "size": 9.5,
+      "size": 9.4,
       "leading": 1.34,
       "justify": false,
       "dropcap": false,
-      "text": "On 9 September 1959 a plane from Kenya brought eighty-one students to New York. Three were on their way to a college in Little Rock, Arkansas. Two years before, it had taken soldiers to get nine black children into school there.\nA reporter asked them why. “Because I want to experience what is there,” said Frank H. Nabutete, 24.\nHis friends had warned him of danger. It would be no great change, he said: in Kenya, too, Africans and Europeans did not go to school together."
+      "text": "On 9 September 1959 a plane from Kenya brought eighty-one students to New York. Three were on their way to a college in Little Rock, Arkansas. Two years before, it had taken soldiers to get nine black children into school there.\nA reporter asked them why. “Because I want to experience what is there,” said Frank H. Nabutete, 24.\nHis friends had warned him of danger. It would be no great change, he said: in Kenya, too, Africans and Europeans did not go to school together."
      }
     },
     {
@@ -896,7 +859,7 @@
       "h": 17,
       "size": 21,
       "leading": 1.04,
-      "text": "The doctor came by zebra"
+      "text": "The doctor\ncame by zebra"
      }
     },
     {
@@ -907,7 +870,7 @@
       "w": 60,
       "h": 71.5,
       "columns": 1,
-      "size": 9.5,
+      "size": 9.4,
       "leading": 1.34,
       "justify": false,
       "dropcap": false,
@@ -934,7 +897,7 @@
       "w": 60,
       "h": 71.5,
       "columns": 1,
-      "size": 9.5,
+      "size": 9.4,
       "leading": 1.34,
       "justify": false,
       "dropcap": false,
@@ -977,7 +940,7 @@
       "w": 43,
       "h": 66,
       "columns": 1,
-      "size": 9.7,
+      "size": 10,
       "leading": 1.38,
       "justify": false,
       "dropcap": false,
@@ -1037,7 +1000,7 @@
       "h": 52,
       "columns": 2,
       "gutter": 4,
-      "size": 9.7,
+      "size": 10,
       "leading": 1.33,
       "justify": false,
       "dropcap": false,
@@ -1081,11 +1044,11 @@
       "h": 43,
       "columns": 2,
       "gutter": 4,
-      "size": 9.7,
+      "size": 10,
       "leading": 1.36,
       "justify": false,
       "dropcap": false,
-      "text": "In Lamu, about 1910, a lady of rank did not go out in a veil. She went out in a tent: two cloths on four sticks, with a slave in front, a slave behind, and the lady walking in the middle, where nobody could see her. C. H. Stigand, an Englishman, thought that it looked like “a party of children playing at elephants under the tablecloth”."
+      "text": "In Lamu, about 1910, a lady of rank did not go out in a veil. She went out in a tent: two cloths on four sticks, with a slave in front, a slave behind, and the lady walking in the middle, where nobody could see her. C. H. Stigand, an Englishman, thought that it looked like “a party of children playing at elephants under the tablecloth”."
      }
     }
    ]
@@ -1277,7 +1240,7 @@
       "h": 159,
       "columns": 2,
       "gutter": 4,
-      "size": 11.1,
+      "size": 11,
       "leading": 1.38,
       "justify": false,
       "dropcap": true,
@@ -1360,7 +1323,7 @@
       "h": 153,
       "columns": 2,
       "gutter": 4,
-      "size": 11.1,
+      "size": 11,
       "leading": 1.38,
       "justify": false,
       "dropcap": true,
@@ -1452,7 +1415,7 @@
       "h": 141,
       "columns": 3,
       "gutter": 5,
-      "size": 10.9,
+      "size": 11,
       "leading": 1.37,
       "justify": false,
       "dropcap": true,
@@ -1480,7 +1443,7 @@
       "w": 101.33,
       "h": 10,
       "columns": 1,
-      "size": 10.9,
+      "size": 11,
       "leading": 1.3,
       "justify": false,
       "dropcap": false,
@@ -1512,7 +1475,7 @@
       "w": 101.33,
       "h": 16,
       "columns": 1,
-      "size": 10.9,
+      "size": 11,
       "leading": 1.37,
       "justify": false,
       "dropcap": false,
@@ -1572,11 +1535,11 @@
       "h": 137,
       "columns": 4,
       "gutter": 4,
-      "size": 10.9,
+      "size": 11,
       "leading": 1.37,
       "justify": false,
       "dropcap": true,
-      "text": "On the morning of 6 September 1898 an engineer called J. H. Patterson was walking to a quarry when his head mason crept out of the bushes and told him to go back. The mason’s name was Heera Singh. He said that it was not safe.\nPatterson was building a railway bridge over the river Tsavo. His men had been brought from India, many of them from the Punjab, to lay a line from the sea to Lake Victoria. He had put the masons on piecework and fined them heavily. The night before, some of them had met in secret. He was to be murdered at the quarry and thrown into the bush, and everybody would say that a lion had eaten him.\nNobody would have doubted it. Two lions had been coming into the camp since the spring. A foreman called Ungan Singh shared a tent with half a dozen other men, and he slept nearest to the door. At about midnight a lion put its head in and took him by the throat. “Choro!” he cried: let go! He threw his arms round the lion’s neck, and the next moment he was gone. The others lay and listened to the fight outside. What chance did he have? “Was he not fighting with a lion?” said one of the workmen.\nPatterson went on to the quarry. More than a hundred men closed in on him with crowbars and hammers. He jumped on a rock and made them a speech. Then he asked everyone who would go back to work to put up a hand, and every hand went up. The leaders of the plot went to prison.\nThe lions stayed. By December hundreds of men had lain down on the rails to stop a train, climbed on to it and gone. The lions had eaten at least twenty-eight of the workmen from India, and Africans whom nobody had counted. Patterson sat up for them night after night. Before the month was out he had shot them both.\n“Instead of wishing to murder me, as they once did,” he wrote of the men, “they could not now do enough for me.” They collected hundreds of rupees and brought them to him. He would not take a copper, says a poem that one of them wrote, a foreman mason called Roshan. So they sent the money to England for a present that he could not refuse. It must be the colour, says the poem, of “moon and sun”.\nLess than five months after the morning at the quarry they gave him a silver bowl. He won other trophies in his life. That one, he wrote, was “my most highly prized and hardest won”."
+      "text": "On the morning of 6 September 1898 an engineer called J. H. Patterson was walking to a quarry when his head mason crept out of the bushes and told him to go back. The mason’s name was Heera Singh. He said that it was not safe.\nPatterson was building a railway bridge over the river Tsavo. His men had been brought from India, many of them from the Punjab, to lay a line from the sea to Lake Victoria. He had put the masons on piecework and fined them heavily. The night before, some of them had met in secret. He was to be murdered at the quarry and thrown into the bush, and everybody would say that a lion had eaten him.\nNobody would have doubted it. Two lions had been coming into the camp since the spring. A foreman called Ungan Singh shared a tent with half a dozen other men, and he slept nearest to the door. At about midnight a lion put its head in and took him by the throat. “Choro!” he cried: let go! He threw his arms round the lion’s neck, and the next moment he was gone. The others lay and listened to the fight outside. What chance did he have? “Was he not fighting with a lion?” said one of the workmen.\nPatterson went on to the quarry. More than a hundred men closed in on him with crowbars and hammers. He jumped on a rock and made them a speech. Then he asked everyone who would go back to work to put up a hand, and every hand went up. The leaders of the plot went to prison.\nThe lions stayed. By December hundreds of men had lain down on the rails to stop a train, climbed on to it and gone. The lions had eaten at least twenty-eight of the workmen from India, and Africans whom nobody had counted. Patterson sat up for them night after night. Before the month was out he had shot them both.\n“Instead of wishing to murder me, as they once did,” he wrote of the men, “they could not now do enough for me.” They collected hundreds of rupees and brought them to him. He would not take a copper, says a poem that one of them wrote, a foreman mason called Roshan. So they sent the money to England for a present that he could not refuse. It must be the colour, says the poem, of “moon and sun”.\nLess than five months after the morning at the quarry they gave him a silver bowl. He won other trophies in his life. That one, he wrote, was “my most highly prized and hardest won”."
      }
     },
     {
@@ -1703,7 +1666,7 @@
       "h": 81,
       "columns": 3,
       "gutter": 4,
-      "size": 9.9,
+      "size": 10,
       "leading": 1.35,
       "justify": false,
       "dropcap": false,
@@ -1798,6 +1761,7 @@
       "treatment": "none",
       "fold": true,
       "showCaption": false,
+      "caption": "",
       "credit": "MAP: THE WORLD POST · FRONTIERS, LAKES, RIVERS: NATURAL EARTH · PLACES AND HEIGHTS: GEONAMES (CC BY 4.0)",
       "src": "issues/009-kenya/images/p08-map.jpg",
       "naturalW": 3803,
@@ -1831,6 +1795,7 @@
       "treatment": "none",
       "fold": true,
       "showCaption": false,
+      "caption": "",
       "credit": "MAP: THE WORLD POST · FRONTIERS, LAKES, RIVERS: NATURAL EARTH · PLACES AND HEIGHTS: GEONAMES (CC BY 4.0)",
       "src": "issues/009-kenya/images/p09-map.jpg",
       "naturalW": 3803,
@@ -1935,7 +1900,7 @@
       "w": 101.33,
       "h": 146,
       "fit": "cover",
-      "caption": "The eastern face of Mount Kenya. J. D. Melhuish took the photograph. Benuzzi thanks him in his book.",
+      "caption": "The eastern face of Mount Kenya. J. D. Melhuish took the photograph. Benuzzi thanks him in his book.",
       "credit": "GREGORY, 1921 · PUBLIC DOMAIN",
       "src": "issues/009-kenya/images/p10-face.jpg",
       "naturalW": 1233,
@@ -1985,7 +1950,7 @@
       "h": 63,
       "columns": 2,
       "gutter": 4,
-      "size": 11.4,
+      "size": 11.6,
       "leading": 1.37,
       "justify": false,
       "dropcap": false,
@@ -2469,7 +2434,7 @@
       "leading": 1.38,
       "justify": false,
       "dropcap": true,
-      "text": "One midnight in September 1697 a messenger came out of Fort Jesus, in Mombasa, to a Portuguese warship that had just fought its way in to save it. He carried a note from Prince Dau of Faza, a Swahili town up the coast. The governor was dead, it said. So were nearly all his men. The prince was holding the fort for the King of Portugal, with seventeen Swahili, four other Africans, a few women and a Portuguese boy of eleven.\nThe officers thought that it was a trick.\nIt was true. Eighteen months before, seven ships had come from Oman, in Arabia, with 3,000 men to throw the Portuguese out. The governor had fifty soldiers. He had orders to let nobody but Christians inside the walls, and he let the townspeople in all the same. Nearly all of them were Swahili Muslims, and they held the walls for a Christian king whom none of them had ever seen. Then fever and hunger did what the guns had not.\nPrince Dau had better reasons than most to give up. His brother was in the enemy’s camp. His mother was the enemy’s hostage. He was offered good terms, more than once, and refused them “in short, dry, and resolute words”.\nWhen the rescuers came ashore he held out the keys. Their commander would not take them. The prince had saved the fort, he said, and must stay its governor. And so he did, until a new one was sent: “a brutal and tactless man”, in the words of the historian C. R. Boxer. The prince left in disgust, and most of the Swahili went with him.\nBy 12 December 1698 there were fifteen people in the fort. The governor, who was ill, told an enslaved boy to go out for herbs. The boy said that he would be caught. “If they take you, tell them that I am waiting for them,” said the governor. “If they are coming tomorrow, they may as well come today.”\nThey came that night.\nA fleet was on its way with 1,200 men, and Prince Dau was on board. It was too late by a day, or by a week: the records disagree. The victors had hung white cloths over the broken walls, and from out at sea the fort looked as good as new. The general decided that it must have fallen long ago. The prince urged him to go in, or at least to find out. The fleet turned round."
+      "text": "One midnight in September 1697 a messenger came out of Fort Jesus, in Mombasa, to a Portuguese warship that had just fought its way in to save it. He carried a note from Prince Dau of Faza, a Swahili town up the coast. The governor was dead, it said. So were nearly all his men. The prince was holding the fort for the King of Portugal, with seventeen Swahili, four other Africans, a few women and a Portuguese boy of eleven.\nThe officers thought that it was a trick.\nIt was true. Eighteen months before, seven ships had come from Oman, in Arabia, with 3,000 men to throw the Portuguese out. The governor had fifty soldiers. He had orders to let nobody but Christians inside the walls, and he let the townspeople in all the same. Nearly all of them were Swahili Muslims, and they held the walls for a Christian king whom none of them had ever seen. Then fever and hunger did what the guns had not.\nPrince Dau had better reasons than most to give up. His brother was in the enemy’s camp. His mother was the enemy’s hostage. He was offered good terms, more than once, and refused them “in short, dry, and resolute words”.\nWhen the rescuers came ashore he held out the keys. Their commander would not take them. The prince had saved the fort, he said, and must stay its governor. And so he did, until a new one was sent: “a brutal and tactless man”, in the words of the historian C. R. Boxer. The prince left in disgust, and most of the Swahili went with him.\nBy 12 December 1698 there were fifteen people in the fort. The governor, who was ill, told an enslaved boy to go out for herbs. The boy said that he would be caught. “If they take you, tell them that I am waiting for them,” said the governor. “If they are coming tomorrow, they may as well come today.”\nThey came that night.\nA fleet was on its way with 1,200 men, and Prince Dau was on board. It was too late by a day, or by a week: the records disagree. The victors had hung white cloths over the broken walls, and from out at sea the fort looked as good as new. The general decided that it must have fallen long ago. The prince urged him to go in, or at least to find out. The fleet turned round."
      }
     },
     {
@@ -2734,42 +2699,14 @@
       "x": 10,
       "y": 267,
       "w": 154,
-      "h": 138,
+      "h": 179,
       "columns": 3,
       "gutter": 4,
-      "size": 11.9,
+      "size": 13,
       "leading": 1.38,
       "justify": false,
       "dropcap": false,
       "text": "By the second Sunday Keino had run five races and had a silver medal. The sixth was the final of the 1,500 metres, against Jim Ryun of the United States. Nobody had ever run the distance faster than Ryun.\nLater accounts say that Keino was ill all that week with gallbladder trouble. They say that his bus was stuck in traffic on the way to the final, so he got off and ran to the stadium. The newspapers of that week, as far as we have read them, mention neither.\nThey started at half past three. Keino’s team-mate Ben Jipcho tore round the first lap in 56 seconds, with Keino at his shoulder. Jipcho paid for it and came tenth. After two laps Keino was in front, and Ryun was thirty metres behind. Ryun came through the field from ninth place to second, but he could not catch the man in front. Keino won by almost three seconds, in the fastest time ever run at the Olympics.\nThe Standard of Nairobi has reported that his daughter was born that same day. They called her Olympia.\nWhen his racing days were over, he and his wife, Phyllis, gave a home to orphaned children on a farm in western Kenya.\nBut look up the 10,000 metres of 1968. The official result still says that he did not finish.\nAnd he was not the runner in the family, he told reporters in 1972. That was his father, who used to chase zebras across the savannah. Now and then he caught one by the tail."
-     }
-    },
-    {
-     "add": {
-      "type": "headline",
-      "x": 10,
-      "y": 408,
-      "w": 154,
-      "h": 31,
-      "size": 37,
-      "leading": 1.02,
-      "color": "#B5121B",
-      "text": "“He is the fastest man I have ever seen.”"
-     }
-    },
-    {
-     "add": {
-      "type": "body",
-      "x": 10,
-      "y": 438.5,
-      "w": 154,
-      "h": 7,
-      "columns": 1,
-      "size": 11,
-      "leading": 1.3,
-      "justify": false,
-      "dropcap": false,
-      "text": "Kipchoge Keino, on his father"
      }
     },
     {
@@ -2780,9 +2717,52 @@
       "w": 154,
       "h": 178,
       "fit": "cover",
-      "caption": "Kipchoge Keino in 2014.",
-      "credit": "RALF ROLETSCHEK · CC BY 3.0",
-      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p13-keino. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/009-kenya/images/p13-zebra.jpg",
+      "naturalW": 1819,
+      "naturalH": 2102
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 180,
+      "y": 300,
+      "w": 130,
+      "h": 112,
+      "fill": "#faf7ef",
+      "border": 1.2,
+      "borderColor": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 188,
+      "y": 309,
+      "w": 116,
+      "h": 82,
+      "size": 57,
+      "leading": 1.02,
+      "color": "#B5121B",
+      "text": "“He is the fastest man I have ever seen.”"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 188,
+      "y": 398,
+      "w": 114,
+      "h": 9,
+      "columns": 1,
+      "size": 12,
+      "leading": 1.3,
+      "justify": false,
+      "dropcap": false,
+      "text": "Kipchoge Keino, on his father"
      }
     },
     {
@@ -2826,7 +2806,7 @@
       "h": 85,
       "fit": "cover",
       "caption": "Nandi women crushing grain, before 1909. Photograph: Rayne.",
-      "credit": "A. C. HOLLIS, THE NANDI · PUBLIC DOMAIN",
+      "credit": "A. C. HOLLIS, THE NANDI · PUBLIC DOMAIN",
       "src": "issues/009-kenya/images/p14-grain.jpg",
       "naturalW": 1201,
       "naturalH": 886
@@ -3035,7 +3015,7 @@
       "h": 73,
       "columns": 2,
       "gutter": 4,
-      "size": 10.2,
+      "size": 10,
       "leading": 1.34,
       "justify": false,
       "dropcap": false,
@@ -3091,7 +3071,7 @@
       "h": 70,
       "columns": 2,
       "gutter": 4,
-      "size": 10.2,
+      "size": 10,
       "leading": 1.34,
       "justify": false,
       "dropcap": false,
@@ -3146,7 +3126,7 @@
       "w": 80,
       "h": 40,
       "columns": 1,
-      "size": 10.2,
+      "size": 10,
       "leading": 1.36,
       "justify": false,
       "dropcap": false,
@@ -3194,7 +3174,7 @@
       "h": 113.5,
       "fit": "cover",
       "caption": "Kipchomber, also called arap Koileke, second from left in the middle row, with his son and his advisers at Mombasa, before 1909. Photograph: Powter.",
-      "credit": "A. C. HOLLIS, THE NANDI · PUBLIC DOMAIN",
+      "credit": "A. C. HOLLIS, THE NANDI · PUBLIC DOMAIN",
       "src": "issues/009-kenya/images/p15-kipchomber.jpg",
       "naturalW": 2091,
       "naturalH": 1177
@@ -3226,7 +3206,7 @@
       "leading": 1.34,
       "justify": false,
       "dropcap": false,
-      "text": "Kipchomber, in the turban, was chief medicine man of the Kipsigis. One February he sat down with an Englishman, A. C. Hollis, who was writing a book about their neighbours, the Nandi, and helped him to go through his notes.\nThe Nandi riddles in that book came from children, “who entered whole-heartedly into the fun”. There is one rule. You may only ask them after dark.\nYou call out: Tongoch! Everybody answers: Cho! Then you ask."
+      "text": "Kipchomber, in the turban, was chief medicine man of the Kipsigis. One February he sat down with an Englishman, A. C. Hollis, who was writing a book about their neighbours, the Nandi, and helped him to go through his notes.\nThe Nandi riddles in that book came from children, “who entered whole-heartedly into the fun”. There is one rule. You may only ask them after dark.\nYou call out: Tongoch! Everybody answers: Cho! Then you ask."
      }
     },
     {
@@ -3250,7 +3230,7 @@
       "h": 47,
       "columns": 2,
       "gutter": 6,
-      "size": 11.2,
+      "size": 11,
       "leading": 1.34,
       "justify": false,
       "dropcap": false,
@@ -3282,7 +3262,7 @@
       "h": 47,
       "columns": 1,
       "gutter": 7,
-      "size": 11.2,
+      "size": 11,
       "leading": 1.34,
       "justify": false,
       "dropcap": false,
@@ -3314,7 +3294,7 @@
       "h": 47,
       "columns": 1,
       "gutter": 7,
-      "size": 11.2,
+      "size": 11,
       "leading": 1.34,
       "justify": false,
       "dropcap": false,
@@ -3374,7 +3354,7 @@
       "h": 48,
       "columns": 1,
       "gutter": 7,
-      "size": 10.4,
+      "size": 10,
       "leading": 1.34,
       "justify": false,
       "dropcap": false,
@@ -3394,7 +3374,7 @@
       "h": 16,
       "columns": 2,
       "gutter": 4,
-      "size": 10.4,
+      "size": 10,
       "leading": 1.34,
       "justify": false,
       "dropcap": false,
@@ -3426,7 +3406,7 @@
       "h": 21,
       "columns": 1,
       "gutter": 7,
-      "size": 10.4,
+      "size": 10,
       "leading": 1.34,
       "justify": false,
       "dropcap": false,
@@ -3458,7 +3438,7 @@
       "h": 46.5,
       "columns": 1,
       "gutter": 7,
-      "size": 10.4,
+      "size": 10,
       "leading": 1.34,
       "justify": false,
       "dropcap": false,
@@ -3478,7 +3458,7 @@
       "h": 11,
       "columns": 1,
       "gutter": 7,
-      "size": 10.4,
+      "size": 10,
       "leading": 1.34,
       "justify": false,
       "dropcap": false,
@@ -3506,11 +3486,11 @@
       "h": 50,
       "columns": 1,
       "gutter": 7,
-      "size": 11.4,
+      "size": 11.6,
       "leading": 1.34,
       "justify": false,
       "dropcap": false,
-      "text": "This whole page is a kanga, the cloth that talks on page 6, and the line across the middle is what it says.\nIts border is sewn from nine pieces, A to I. Each comes from the foot of a story in this issue, and is made from something in it. Which page is each one from?"
+      "text": "This whole page is a kanga, the cloth that talks on page 6, and the line across the middle is what it says.\nIts border is sewn from nine pieces, A to I. Each comes from the foot of a story in this issue, and is made from something in it. Which page is each one from?"
      }
     },
     {
@@ -4182,7 +4162,7 @@
       "h": 43,
       "columns": 3,
       "gutter": 4,
-      "size": 10.2,
+      "size": 10,
       "leading": 1.35,
       "justify": false,
       "dropcap": false,
