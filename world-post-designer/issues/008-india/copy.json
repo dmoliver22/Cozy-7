@@ -1,0 +1,1176 @@
+{
+ "edition": "india",
+ "issue": {
+  "price": "$14.99"
+ },
+ "pages": [
+  {
+   "template": "frontsentence",
+   "headline": [
+    "Half a minute to twelve"
+   ],
+   "dateline": [
+    {
+     "place": "NEW DELHI",
+     "date": "14 AUGUST 1947"
+    }
+   ],
+   "body": [
+    "At eleven o’clock on the night of 14 August 1947, a Thursday, the Constituent Assembly of India met in New Delhi, in the Constitution Hall of the great round building that became India’s Parliament House. Its members had been chosen to write a constitution for a free India. That night they had a different job: to take power from the British at the stroke of midnight.\nDr Rajendra Prasad, the Assembly’s President, began with a song. “The first item on the Agenda is the singing of the first verse of Vande Mataram,” he said. “We will listen to it all standing.” Sucheta Kripalani, a member from the United Provinces, sang it. Prasad gave his address in Hindustani. The English version in the record does not hide his sorrow: “The country, which was made by God and Nature to be one, stands divided today.” Then the House stood in silence for two minutes “to honour the memory of those who have died in the struggle for freedom in India and elsewhere”.\nJawaharlal Nehru, who was to be free India’s first Prime Minister, rose to move the motion. He spoke first in Hindustani, and he did not pretend that the night was all joy. In the Punjab, which was about to be cut in two, there was killing. “Not far from Delhi, big cities are ablaze and its heat is reaching us here,” he said, in the record’s English translation. “Our happiness cannot be complete.”\nThen he spoke in English, in the words that made the night famous: “Long years ago we made a tryst with destiny, and now the time comes when we shall redeem our pledge, not wholly or in full measure, but very substantially. At the stroke of the midnight hour, when the world sleeps, India will awake to life and freedom.”\nHe did not say them at midnight. Nehru sat down well before it, perhaps half an hour before; the record gives no times. Two more speeches followed. A Muslim member from the United Provinces, Chaudhari Khaliquzzaman, seconded the motion in Hindustani. Then the philosopher Dr S. Radhakrishnan spoke at length in English. “The body politic may be divided,” he said, “but the body historic lives on.” And from midnight, he warned, “we cannot throw the blame on the Britisher.” He ended by asking the House to take the pledge “as soon as the clock strikes 12”.\nBy now the clock was in charge. H. V. Kamath had two amendments ready, but “since the zero hour is fast approaching”, he said, he would not move them. The members said “Aye”. Prasad told them what would happen next. He would read the pledge out sentence by sentence, in Hindustani and then in English, and they would say each sentence after him. Visitors were to stay in their seats.\nThen he waited. “It is just half a minute to 12,” he said. “I am expecting the clock to strike 12.”\nThe record tells the next moment in one line: “As the clock struck twelve (mid-night), Mr. President and all the Members stood up and took the pledge.” Their words are printed on this page. Nobody made a speech at midnight itself, and the Viceroy, Lord Mountbatten, was not in the hall.\nThe Assembly sent him a message instead: it had “assumed power for the governance of India”, and it wanted him to stay on as the first Governor-General of the free country. Prasad and Nehru were to carry it to him themselves. Then Hansa Mehta rose with a flag. “It is in the fitness of things,” she said, “that this first flag that will fly over this august House should be a gift from the women of India.” The record lists the seventy-four women of the committee that gave it. Number 68 on the list is Nehru’s daughter, Indira Gandhi.\nSucheta Kripalani sang again, and the House rose “till Ten of the Clock”. India was a few minutes old. Page 2 follows its first day: crowds beyond counting in Delhi, a fast in Calcutta, and a border kept in a drawer until the celebrations were over.",
+    "The day after · page 2\nStrange but true · page 3\nA letter from a clerk · page 4\nThe bridges that grow · page 5\nZeros in stone · page 6\nWells you walk down into · page 7\nThe map of India · pages 8 and 9\nSix towers · page 10\nThe pundit’s rosary · page 11\nThe first women · page 12\nWords that came home · page 13\nThe table · page 14\nGames and puzzles · page 15\nNext month · page 16"
+   ],
+   "image": [
+    {
+     "fit": "contain",
+     "caption": "The night of 14 August 1947: the order of the sitting, from the Assembly’s own record, and the clock as the President waited for it.",
+     "credit": "DRAWING: THE WORLD POST, FROM THE CONSTITUENT ASSEMBLY DEBATES, VOL. V",
+     "src": "issues/008-india/images/p01-clock.jpg",
+     "naturalW": 2441,
+     "naturalH": 1990
+    }
+   ],
+   "_layout": [
+    {
+     "find": {
+      "type": "masthead",
+      "nth": 0
+     },
+     "set": {
+      "h": 46
+     }
+    },
+    {
+     "add": {
+      "type": "edition",
+      "x": 10,
+      "y": 59,
+      "w": 154,
+      "h": 27,
+      "size": 62
+     }
+    },
+    {
+     "find": {
+      "type": "dateline",
+      "nth": 0
+     },
+     "set": {
+      "x": 168,
+      "y": 63,
+      "w": 154,
+      "h": 8,
+      "align": "right"
+     }
+    },
+    {
+     "find": {
+      "type": "headline",
+      "nth": 0
+     },
+     "set": {
+      "y": 90,
+      "h": 21,
+      "w": 312,
+      "size": 52,
+      "leading": 0.95
+     }
+    },
+    {
+     "add": {
+      "type": "deck",
+      "x": 10,
+      "y": 112,
+      "w": 312,
+      "h": 15,
+      "size": 13,
+      "text": "On the night of 14 August 1947, in a round building in New Delhi, the assembly that would write India’s constitution sat late into the night to take power from the British. Its chairman watched the clock. When it struck, every member stood and made the same promise."
+     }
+    },
+    {
+     "find": {
+      "type": "image",
+      "nth": 0
+     },
+     "set": {
+      "x": 115.33,
+      "y": 130,
+      "w": 206.67,
+      "h": 178
+     }
+    },
+    {
+     "find": {
+      "type": "body",
+      "nth": 0
+     },
+     "set": {
+      "x": 10,
+      "y": 130,
+      "w": 101.33,
+      "h": 335,
+      "columns": 2,
+      "size": 9.5,
+      "leading": 1.42,
+      "dropcap": true
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 113,
+      "y": 130,
+      "w": 1,
+      "h": 335,
+      "orientation": "v",
+      "thickness": 0.2,
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 115.33,
+      "y": 314,
+      "w": 101.33,
+      "h": 100,
+      "border": 0.4,
+      "borderColor": "ink",
+      "fill": "#f3eee2",
+      "frame": "double"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 120.33,
+      "y": 319,
+      "w": 91.33,
+      "h": 7,
+      "color": "red",
+      "text": "THE PROMISE, AT MIDNIGHT"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 120.33,
+      "y": 327,
+      "w": 91.33,
+      "h": 60,
+      "columns": 1,
+      "size": 11.4,
+      "leading": 1.4,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "“At this solemn moment when the people of India, through suffering and sacrifice, have secured freedom, I .........., a member of the Constituent Assembly of India, do dedicate myself in all humility to the service of India and her people to the end that this ancient land attain her rightful and honoured place in the world and make her full and willing contribution to the promotion of world peace and the welfare of mankind.”"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 120.33,
+      "y": 389,
+      "w": 91.33,
+      "h": 21,
+      "columns": 1,
+      "size": 8.6,
+      "leading": 1.32,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "color": "soft",
+      "text": "Each member said it after the President, a sentence at a time, in Hindustani and in English, putting his or her own name where the dots are. Constituent Assembly Debates, vol. V."
+     }
+    },
+    {
+     "add": {
+      "type": "pullquote",
+      "x": 115.33,
+      "y": 420,
+      "w": 101.33,
+      "h": 45,
+      "size": 14,
+      "text": "“Not far from Delhi, big cities are ablaze and its heat is reaching us here. Our happiness cannot be complete.”",
+      "attribution": "Jawaharlal Nehru, that night, in Hindustani (the record’s translation)"
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 218.2,
+      "y": 314,
+      "w": 1,
+      "h": 151,
+      "orientation": "v",
+      "thickness": 0.2
+     }
+    },
+    {
+     "add": {
+      "type": "stat",
+      "x": 220.67,
+      "y": 314,
+      "w": 101.33,
+      "h": 50,
+      "number": "29,002",
+      "unit": "feet",
+      "label": "The height of Peak XV, later called Everest, worked out from sightings taken at six towers on the plains of India in 1849–50. The story is on page 10."
+     }
+    },
+    {
+     "find": {
+      "type": "rule",
+      "nth": 0
+     },
+     "set": {
+      "x": 220.67,
+      "y": 365,
+      "w": 101.33,
+      "h": 1,
+      "thickness": 0.4
+     }
+    },
+    {
+     "find": {
+      "type": "kicker",
+      "nth": 0
+     },
+     "set": {
+      "x": 220.67,
+      "y": 368,
+      "w": 101.33
+     }
+    },
+    {
+     "find": {
+      "type": "body",
+      "nth": 1
+     },
+     "set": {
+      "x": 220.67,
+      "y": 376,
+      "w": 101.33,
+      "h": 89,
+      "columns": 1,
+      "size": 10,
+      "leading": 1.4
+     }
+    }
+   ]
+  },
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "THE DAY AFTER",
+      "sub": "Friday 15 August 1947: crowds in Delhi, a fast in Calcutta, and a border kept in a drawer"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 38,
+      "w": 312,
+      "h": 20,
+      "size": 48,
+      "text": "Delhi cheered. Gandhi fasted and spun."
+     }
+    },
+    {
+     "add": {
+      "type": "deck",
+      "x": 10,
+      "y": 59,
+      "w": 312,
+      "h": 12,
+      "size": 13,
+      "text": "On India’s first day, the capital was packed with more people than anyone had planned for. The man they all shouted for was 800 miles away, in a borrowed house in Calcutta. And the new border was still a secret."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 74,
+      "w": 154,
+      "h": 164,
+      "fit": "contain",
+      "caption": "Where the night happened: the Council House, the building that became India’s Parliament House, in the architect’s first-floor plan, published in 1931. The Constituent Assembly met in its Constitution Hall.",
+      "credit": "SIR HERBERT BAKER, ARCHITECT · THE ARCHITECTURAL REVIEW, JANUARY 1931 · PUBLIC DOMAIN",
+      "src": "issues/008-india/images/p02-plan.jpg",
+      "naturalW": 1873,
+      "naturalH": 1833
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 168,
+      "y": 74,
+      "w": 154,
+      "h": 120,
+      "fit": "cover",
+      "caption": "The same building from the tower of the South Secretariat, as the Review printed it in 1931, with old Delhi in the far distance.",
+      "credit": "THE ARCHITECTURAL REVIEW, JANUARY 1931 · PUBLIC DOMAIN",
+      "src": "issues/008-india/images/p02-tower.jpg",
+      "naturalW": 1873,
+      "naturalH": 1339
+     }
+    },
+    {
+     "add": {
+      "type": "pullquote",
+      "x": 168,
+      "y": 198,
+      "w": 154,
+      "h": 40,
+      "size": 14,
+      "text": "“It resembles a Spanish bull-ring, lying like a mill-wheel dropped accidentally on its side.”",
+      "attribution": "The writer Robert Byron, unimpressed, in 1931"
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 10,
+      "y": 241,
+      "w": 312,
+      "h": 1,
+      "thickness": 0.4
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 10,
+      "y": 244,
+      "w": 128,
+      "h": 7,
+      "color": "ink",
+      "text": "DELHI"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 251,
+      "w": 128,
+      "h": 10,
+      "size": 19,
+      "text": "Six to a chair, and a rainbow"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 263,
+      "w": 128,
+      "h": 127,
+      "columns": 2,
+      "gutter": 4.5,
+      "size": 9.2,
+      "leading": 1.36,
+      "dropcap": true,
+      "text": "Delhi’s day began early. At half past eight on the morning of Friday 15 August, in the Durbar Hall of Government House, Lord Mountbatten was sworn in by the Chief Justice. The last Viceroy was now the first Governor-General of a free India. A press photographer’s flash bulb went off “like a bomb”, wrote Alan Campbell-Johnson, Mountbatten’s press attaché, who kept a diary. Then the great bronze doors were opened, and the band played “God Save the King”, followed by Jana Gana Mana.\nAt ten the Assembly met again, with the Mountbattens as guests. Messages from around the world were read out, but the President forgot one, from President Truman of the United States. It was read only after the American ambassador “had expostulated in a loud whisper”. In the record it comes last, under “Additional Messages”.\nMountbatten spoke, and said of the one man not there: “We miss his presence here today.” Then he gave the signal for the flag, and the record notes: “(The sound of a gun being fired was heard.)” Members shouted “Mahatma Gandhi ki jai”. Outside, a crowd that Campbell-Johnson put at over a quarter of a million kept rushing at the doors, and Nehru had to be called out of the chamber to calm it.\nAfter lunch, five thousand schoolchildren were given sweets. In the evening the flag was to be raised in Princes Park, near the war memorial. The planners had expected about thirty thousand people. “The numbers were nearer three hundred thousand.” They sat “approximately six Indians to a chair”. Mountbatten could not get near the flagpole and took the salute from his carriage. As the flag went up, light rain began to fall, and a rainbow appeared.\nNehru could not reach his car. He rode home sitting on the hood of the state carriage, which by then held twelve people, among them four women, a child and a photographer pulled out of the crush. The BBC’s Wynford Vaughan-Thomas called it the greatest crowd scene he had ever witnessed. Very early next morning the flag went up over the Red Fort, and Nehru spoke to a crowd of perhaps half a million."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 144,
+      "y": 244,
+      "w": 44,
+      "h": 146,
+      "fit": "contain",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/008-india/images/p02-day.jpg",
+      "naturalW": 520,
+      "naturalH": 1724
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 194,
+      "y": 244,
+      "w": 128,
+      "h": 7,
+      "color": "red",
+      "text": "CALCUTTA"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 194,
+      "y": 251,
+      "w": 128,
+      "h": 10,
+      "size": 19,
+      "text": "“They must forget that I know English”"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 194,
+      "y": 263,
+      "w": 128,
+      "h": 127,
+      "columns": 2,
+      "gutter": 4.5,
+      "size": 9.2,
+      "leading": 1.36,
+      "dropcap": true,
+      "text": "The man they shouted for was not in Delhi. Mohandas Gandhi was in Calcutta, some 800 miles away, in an old abandoned house in Beliaghata, a mostly Muslim part of the city. On 13 August he had moved in there with H. S. Suhrawardy, the Muslim League leader who had been premier of Bengal. They would stay together, Gandhi said, “till every Hindu and Muslim was safe”. An angry demonstration of Hindus greeted him.\nDays before, the BBC had asked him for a message to broadcast on the great day. He sent word that he had nothing to say, and wrote on a used slip of paper: “I must not yield to the temptation. They must forget that I know English.”\nOn the 15th he did what he had asked all India to do: he fasted, he spun cotton on his wheel, and he prayed. To his friend Agatha Harrison he dictated a letter in English as he worked. “This letter I am dictating whilst I am spinning,” it begins. “You know, my way of celebrating great events, such as today’s, is to thank God for it and, therefore, to pray. This prayer must be accompanied by a fast, if the taking of fruit juices may be so described.”\nWest Bengal’s new ministers came to see him. He told them to be humble. “Beware of power; power corrupts.” To a group of Communists who called at two o’clock, he said he could not join in the rejoicing, “which is a sorry affair”. All day crowds gathered on the lawns, and each time he went to the window and stood with his hands folded to greet them.\nAt his prayer meeting that day he described what he had seen. Muslims had shouted the same slogans of joy as the Hindus, “the Hindus were admitted to mosques and Muslims were admitted to the Hindu mandirs”. But he was sorry, he said, “that madness still raged in Lahore”.\nNext day he wrote to his friend Amrit Kaur, now a minister in Delhi: “Though there is rejoicing, somehow or other, there is disturbance within.” He was right to worry. At the end of the month violence came back to Calcutta, and Gandhi started a fast “to end only if and when sanity returns to Calcutta”."
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 10,
+      "y": 393,
+      "w": 312,
+      "h": 1,
+      "thickness": 0.4
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 10,
+      "y": 396,
+      "w": 200,
+      "h": 7,
+      "color": "red",
+      "text": "THE LINE IN THE DRAWER"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 403,
+      "w": 206.67,
+      "h": 9,
+      "size": 17,
+      "text": "A border kept secret until the party was over"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 414,
+      "w": 206.67,
+      "h": 51,
+      "columns": 4,
+      "size": 9,
+      "leading": 1.36,
+      "dropcap": false,
+      "text": "On 15 August, millions of people in the Punjab and Bengal did not know which country they lived in. A British lawyer, Sir Cyril Radcliffe, had drawn the lines that would cut both provinces in two. His awards were ready by 13 August. Mountbatten held them back: he did not want “the controversy and grief that it was bound to arouse on both sides” to spoil Independence Day. The lines were made public on 17 August.\nIn Khulna, in Bengal, Congress workers raised the Indian flag on the 15th, sure that their district would stay in India. The award gave it to Pakistan. Gandhi, on his day of silence, wrote out his answer: “The Union Flag must go, Pakistan must be hoisted without demur, with joy if possible. Award is award, good or bad.”\nThat morning in the Assembly, Mountbatten had admitted that “the pain of division has shorn today’s events of some of its joy”. “As might have been anticipated,” wrote V. P. Menon, a senior official of the time, “the Radcliffe award satisfied none of the parties.”\nThen the people moved. India’s census of 1951 counted about 7.2 million who had come from Pakistan, and judged that very nearly as many had gone the other way. Nobody counted the dead. Historians’ estimates run from about 200,000 to two million."
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 218.2,
+      "y": 396,
+      "w": 1,
+      "h": 69,
+      "orientation": "v",
+      "thickness": 0.2
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 220.67,
+      "y": 396,
+      "w": 101.33,
+      "h": 69,
+      "fit": "contain",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/008-india/images/p02-split.jpg",
+      "naturalW": 1197,
+      "naturalH": 803
+     }
+    }
+   ]
+  },
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "STRANGE BUT TRUE",
+      "sub": "Nine true stories from India, one to a square, like a game board"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 38,
+      "w": 312,
+      "h": 18,
+      "size": 36,
+      "text": "Tigers on the salt line, and a law for one poet"
+     }
+    },
+    {
+     "add": {
+      "type": "deck",
+      "x": 10,
+      "y": 57,
+      "w": 312,
+      "h": 12,
+      "size": 13,
+      "text": "Start anywhere. Every story here has been checked against the old books, surveys and records. There are no snakes on this board."
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 10,
+      "y": 73,
+      "w": 104,
+      "h": 130.67,
+      "border": 0.25,
+      "borderColor": "ink",
+      "fill": "#f3eee2"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 14,
+      "y": 75.5,
+      "w": 14,
+      "h": 15,
+      "size": 34,
+      "font": "label",
+      "color": "red",
+      "text": "1"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 27,
+      "y": 78,
+      "w": 83,
+      "h": 9,
+      "size": 16,
+      "text": "The hedge across India"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 14,
+      "y": 90.5,
+      "w": 96,
+      "h": 72.16999999999999,
+      "columns": 2,
+      "gutter": 4,
+      "size": 9.5,
+      "leading": 1.36,
+      "dropcap": false,
+      "text": "In 1869 a customs line ran right across British India, 2,300 miles from the Indus to the Mahanadi. Its job was to stop smuggled salt. Salt was taxed at different rates in different provinces, and the line kept cheap salt out of the dearer ones. Nearly 12,000 men kept watch over it from 1,727 guard-posts.\nEven after it was cut back to just over 1,500 miles, most of it was, in the words of Sir John Strachey, who had run the government’s finances, “an immense impenetrable hedge of thorny trees and bushes”. Patrols watched it night and day, its commissioner reported, except in wild parts of the Central Provinces, “where tigers bar the way alike to smuggler and customs officer after dark”. It was abolished in 1879."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 14,
+      "y": 163.67,
+      "w": 96,
+      "h": 36,
+      "fit": "contain",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/008-india/images/p03-hedge.jpg",
+      "naturalW": 1134,
+      "naturalH": 425
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 114,
+      "y": 73,
+      "w": 104,
+      "h": 130.67,
+      "border": 0.25,
+      "borderColor": "ink",
+      "fill": "#ffffff"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 118,
+      "y": 75.5,
+      "w": 14,
+      "h": 15,
+      "size": 34,
+      "font": "label",
+      "color": "red",
+      "text": "2"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 131,
+      "y": 78,
+      "w": 83,
+      "h": 9,
+      "size": 16,
+      "text": "The rockets that bounced"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 118,
+      "y": 90.5,
+      "w": 96,
+      "h": 72.16999999999999,
+      "columns": 2,
+      "gutter": 4,
+      "size": 9.5,
+      "leading": 1.36,
+      "dropcap": false,
+      "text": "British officers fighting Tipu Sultan of Mysore in the early 1790s met rockets made of an iron tube “about a foot long, and an inch in diameter, fixed to a bamboo rod of ten or twelve feet”. They could fly “upwards of a thousand yards”. Some burst like shells. Others, the “ground rockets”, had “a serpentine motion”: they hit the ground, would “rise again, and bound along till their force be spent”.\nIn 1804 an Englishman, William Congreve, began making war rockets of his own. He knew of the Indian ones, he wrote, but thought them small. From 1817 his rockets were shipped to India, where an East India Company officer copied them, “although I myself have hitherto received no remuneration”."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 118,
+      "y": 163.67,
+      "w": 96,
+      "h": 36,
+      "fit": "contain",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/008-india/images/p03-rocket.jpg",
+      "naturalW": 1134,
+      "naturalH": 425
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 218,
+      "y": 73,
+      "w": 104,
+      "h": 130.67,
+      "border": 0.25,
+      "borderColor": "ink",
+      "fill": "#f3eee2"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 222,
+      "y": 75.5,
+      "w": 14,
+      "h": 15,
+      "size": 34,
+      "font": "label",
+      "color": "red",
+      "text": "3"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 235,
+      "y": 78,
+      "w": 83,
+      "h": 9,
+      "size": 16,
+      "text": "The emperor’s ice"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 222,
+      "y": 90.5,
+      "w": 96,
+      "h": 72.16999999999999,
+      "columns": 2,
+      "gutter": 4,
+      "size": 9.5,
+      "leading": 1.36,
+      "dropcap": false,
+      "text": "The emperor Akbar called it “the water of immortality”, his historian Abul Fazl wrote in the 1590s. “Both at home and on travels, he drinks Ganges water.” It came to him in sealed jars from a town on the river.\nWater was cooled with saltpetre, and there was ice too. It came from mountains 45 kos from Lahore, by land and boat, in fourteen stages. “All ranks use ice in summer; the nobles use it throughout the whole year.”\nWhen Henry Blochmann put the book into English in Calcutta in 1873, he added a footnote from his own day: “Here, in Calcutta, one ser of American ice costs two annas.” It had come across the world by ship."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 222,
+      "y": 163.67,
+      "w": 96,
+      "h": 36,
+      "fit": "contain",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/008-india/images/p03-ice.jpg",
+      "naturalW": 1134,
+      "naturalH": 425
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 10,
+      "y": 203.67,
+      "w": 104,
+      "h": 130.67,
+      "border": 0.25,
+      "borderColor": "ink",
+      "fill": "#ffffff"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 14,
+      "y": 206.17,
+      "w": 14,
+      "h": 15,
+      "size": 34,
+      "font": "label",
+      "color": "red",
+      "text": "4"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 27,
+      "y": 208.67,
+      "w": 83,
+      "h": 9,
+      "size": 16,
+      "text": "The pillar that moved"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 14,
+      "y": 221.17,
+      "w": 96,
+      "h": 72.16999999999999,
+      "columns": 2,
+      "gutter": 4,
+      "size": 9.5,
+      "leading": 1.36,
+      "dropcap": false,
+      "text": "At Mehrauli in Delhi stands a column of iron twenty-three feet eight inches high. It is sixteen inches across at the foot, and has stood out in the weather for something like 1,600 years.\nIts inscription praises a king “having the name of Chandra”, usually taken to be Chandragupta II, who ruled around AD 400. It says that “this lofty standard of the divine Vishnu” was set up on a hill called Vishnupada. So it was raised somewhere else first, and brought here later.\nIn 1888 the scholar J. F. Fleet found the writing “in a state of excellent preservation throughout, owing, of course, to the nature of the substance on which it is engraved”."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 14,
+      "y": 294.34,
+      "w": 96,
+      "h": 36,
+      "fit": "contain",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/008-india/images/p03-pillar.jpg",
+      "naturalW": 1134,
+      "naturalH": 425
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 114,
+      "y": 203.67,
+      "w": 104,
+      "h": 130.67,
+      "border": 0.25,
+      "borderColor": "ink",
+      "fill": "#f3eee2"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 118,
+      "y": 206.17,
+      "w": 14,
+      "h": 15,
+      "size": 34,
+      "font": "label",
+      "color": "red",
+      "text": "5"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 131,
+      "y": 208.67,
+      "w": 83,
+      "h": 9,
+      "size": 16,
+      "text": "Two minutes out"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 118,
+      "y": 221.17,
+      "w": 96,
+      "h": 53,
+      "columns": 2,
+      "gutter": 4,
+      "size": 9.2,
+      "leading": 1.36,
+      "dropcap": false,
+      "text": "Maharaja Jai Singh built his great sundials of stone and lime, and on a giant scale. The great sundial at Jaipur, the Samrat Yantra, is “nearly 90 feet high and 147 feet long”, and its scale is marked to tell the time to the second.\nAn official study of 1918, by G. R. Kaye, took a hard look at it. Seconds, he said, were “impossible in practice”, since the shadow it casts has a fuzzy edge. And its two halves disagree, “the eastern quadrant giving readings that are about two minutes out”.\nThe picture shows his observatory at Delhi, with a sundial of the same kind."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 118,
+      "y": 275.66999999999996,
+      "w": 96,
+      "h": 55.66999999999999,
+      "fit": "cover",
+      "caption": "Jai Singh’s observatory at Delhi: the great sundial on the right, its curved scale on the left. Aquatint by Thomas and William Daniell, published 1815.",
+      "credit": "WELLCOME COLLECTION · PUBLIC DOMAIN",
+      "src": "issues/008-india/images/p03-observatory.jpg",
+      "naturalW": 1168,
+      "naturalH": 725
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 218,
+      "y": 203.67,
+      "w": 104,
+      "h": 130.67,
+      "border": 0.25,
+      "borderColor": "ink",
+      "fill": "#ffffff"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 222,
+      "y": 206.17,
+      "w": 14,
+      "h": 15,
+      "size": 34,
+      "font": "label",
+      "color": "red",
+      "text": "6"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 235,
+      "y": 208.67,
+      "w": 83,
+      "h": 9,
+      "size": 16,
+      "text": "The lake from the sky"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 222,
+      "y": 221.17,
+      "w": 96,
+      "h": 72.16999999999999,
+      "columns": 2,
+      "gutter": 4,
+      "size": 9.5,
+      "leading": 1.36,
+      "dropcap": false,
+      "text": "In the 1590s Akbar’s survey of his empire described Lonar as “a place of great sanctity”, with a lake a kos long and a kos wide, “surrounded by lofty hills”, and a spring “of great depth”. Its water was “brackish”, but it gave the makings of “glass and soap”, and saltpetre that brought in “a considerable revenue”.\nThe lake fills a crater blasted out by a meteorite. NASA puts it at almost 1,830 metres across and 150 deep. The proof, published in 1973, was a glass that only the shock of an impact makes. NASA’s account of 2004 put its age at 35,000 to 50,000 years, though that is still argued over. There is now a crater on Mars called Lonar."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 222,
+      "y": 294.34,
+      "w": 96,
+      "h": 36,
+      "fit": "contain",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/008-india/images/p03-lonar.jpg",
+      "naturalW": 1134,
+      "naturalH": 425
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 10,
+      "y": 334.34,
+      "w": 104,
+      "h": 130.67,
+      "border": 0.25,
+      "borderColor": "ink",
+      "fill": "#f3eee2"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 14,
+      "y": 336.84,
+      "w": 14,
+      "h": 15,
+      "size": 34,
+      "font": "label",
+      "color": "red",
+      "text": "7"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 27,
+      "y": 339.34,
+      "w": 83,
+      "h": 9,
+      "size": 16,
+      "text": "Frogs for chessmen"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 14,
+      "y": 351.84,
+      "w": 96,
+      "h": 72.16999999999999,
+      "columns": 2,
+      "gutter": 4,
+      "size": 9.5,
+      "leading": 1.36,
+      "dropcap": false,
+      "text": "Some of the oldest mentions of chess in Indian writing are puns and poetry. In the early 600s the writer Subandhu pictured the rainy season playing “its game with frogs for chessmen”, yellow and green, which “leapt up on the black field … squares”.\nBana, another writer of the time, praised King Harsha’s reign as so peaceful that “only ashtapadas teach the positions of the chaturanga”. Chaturanga, an army of four parts, was also the name of the game, and the ashtapada was its board, eight squares by eight. So the only drill left in the kingdom was on a game board. And it was a plain board: the chess historian H. J. R. Murray wrote in 1913 that Indian boards took their black and white squares from Europe."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 14,
+      "y": 425.01,
+      "w": 96,
+      "h": 36,
+      "fit": "contain",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/008-india/images/p03-chess.jpg",
+      "naturalW": 1134,
+      "naturalH": 425
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 114,
+      "y": 334.34,
+      "w": 104,
+      "h": 130.67,
+      "border": 0.25,
+      "borderColor": "ink",
+      "fill": "#ffffff"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 118,
+      "y": 336.84,
+      "w": 14,
+      "h": 15,
+      "size": 34,
+      "font": "label",
+      "color": "red",
+      "text": "8"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 131,
+      "y": 339.34,
+      "w": 83,
+      "h": 9,
+      "size": 16,
+      "text": "The dearest tea in London"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 118,
+      "y": 351.84,
+      "w": 96,
+      "h": 72.16999999999999,
+      "columns": 2,
+      "gutter": 4,
+      "size": 9.5,
+      "leading": 1.36,
+      "dropcap": false,
+      "text": "Tea grew wild in Assam, and the Singpho people there had long made and drunk it. The botanists in Calcutta were slow to believe it, and admitted it only in 1834.\nOn 10 January 1839 the first Assam tea came up for auction in Mincing Lane, London, in eight lots. The first bid was five shillings a pound. After “nearly sixty bids” the last lot was “knocked down at the extraordinary price of 34s. per lb.” to a Captain Pidding, for tea that “may be produced at 1s. per lb.” He was said to be moved by “the public-spirited motive” of giving it a fair trial. The tea, a history of 1918 put it, “was not good but it was a curiosity”."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 118,
+      "y": 425.01,
+      "w": 96,
+      "h": 36,
+      "fit": "contain",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/008-india/images/p03-tea.jpg",
+      "naturalW": 1134,
+      "naturalH": 425
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 218,
+      "y": 334.34,
+      "w": 104,
+      "h": 130.67,
+      "border": 0.25,
+      "borderColor": "ink",
+      "fill": "#f3eee2"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 222,
+      "y": 336.84,
+      "w": 14,
+      "h": 15,
+      "size": 34,
+      "font": "label",
+      "color": "red",
+      "text": "9"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 235,
+      "y": 339.34,
+      "w": 83,
+      "h": 9,
+      "size": 16,
+      "text": "A law for one poet"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 222,
+      "y": 351.84,
+      "w": 96,
+      "h": 72.16999999999999,
+      "columns": 2,
+      "gutter": 4,
+      "size": 9.5,
+      "leading": 1.36,
+      "dropcap": false,
+      "text": "Under India’s copyright law, the works of the poet Rabindranath Tagore, who died in 1941, would have passed to everyone fifty years later, at the end of 1991.\nOn 28 December 1991, with three days to go, the President of India issued an ordinance stretching copyright to sixty years after an author’s death. In Parliament the minister, Arjun Singh, said it “arose out of a public demand” that the copyright in “the works of the national poet” was running out, and that the ordinance “was passed only for that specific purpose”. Why, then, did every author get ten more years? Because, he said, “we could not have done it for only one person”. Sixty years is still the rule."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 222,
+      "y": 425.01,
+      "w": 96,
+      "h": 36,
+      "fit": "contain",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/008-india/images/p03-tagore.jpg",
+      "naturalW": 1134,
+      "naturalH": 425
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 10,
+      "y": 73,
+      "w": 312,
+      "h": 1,
+      "thickness": 0.8
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 10,
+      "y": 463.6,
+      "w": 312,
+      "h": 1,
+      "thickness": 0.8
+     }
+    }
+   ]
+  }
+ ]
+}
