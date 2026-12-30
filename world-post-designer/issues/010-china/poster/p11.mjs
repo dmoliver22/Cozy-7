@@ -13,10 +13,10 @@ export default [
     'One night in late May somebody knocked at Xu’s door. The rising was near, and the money was gone. Xu turned out her jewel box and gave it all to her. Qiu pulled two bracelets off her arms. “As one never knows what may happen,” she said, “I should like you to have these.” Then, at the door: “Of course I can trust you to keep the promise that you gave me?”',
     'On 15 July, at daybreak, they cut off Qiu Jin’s head. None of her family dared to come for her. A charity put her in a coffin and buried it on a hill at Shaoxing.',
     'That autumn Xu’s young daughter died. On 27 November Xu crossed the river in wind and snow. She climbed the hill by night with Qiu Jin’s elder brother, and by candle and torch they looked for the coffin until they found it. In January she buried her friend beside the lake, as she had said she would.',
-    'Before the year was out the government had the grave levelled, and wanted Xu under arrest. In 1912, when there was no emperor any more, she fetched the coffin back and did it again.',
+    'Before the year was out the grave was levelled, and a censor wanted Xu arrested. When there was no emperor any more, she had the coffin brought back, and did it again.',
     'Qiu Jin had left a daughter of six. In July 1927, when the girl was grown up and had finished her studies, Xu gave her the two bracelets, and wrote down where they had come from.'], 18, 262, 222, 124, 3, { size: 13.4, leading: 1.31, gutter: 7 }),
   pic('n11-bracelets', 18, 388, 107, 70.73),
   set(['“To see them is like', 'seeing your mother.”'], 134, 397, 124, 34, 38, { color: RED, leading: 1.08 }),
-  text('So Xu wrote to Qiu Jin’s daughter in 1927. She died in 1935. Her grave looks across at her friend’s.', 134, 432, 116, 22, 1, { size: 15.5, leading: 1.3 }),
+  text('So Xu wrote to Qiu Jin’s daughter in 1927. Xu died in 1935. Her grave looks across at her friend’s.', 134, 432, 116, 22, 1, { size: 15.5, leading: 1.3 }),
   note('The bracelets were of green jade, which this paper cannot print. Drawn by The World Post.', 134, 455, 112, 8),
 ];

@@ -18,7 +18,7 @@ export default [
   ...s(10, 249, 153, 34, ['The guards were afraid', 'of the princess’s hat.'], 34.5, 30, 281, 74, [
     'Nobody was allowed to take silkworms out of China. So, says an old tale, when a Chinese princess was to marry the king of Khotan, he sent her a message. If she wanted silk robes in her new home, she had better bring the worms.',
     'She hid them in the lining of her headdress, which the chief of the frontier guards “did not dare to examine”. As queen she had a law cut in stone: no cocoon might be used until the moth had flown out of it. It is a legend. But somebody painted it on a board, and there a servant is still pointing at the hat.']),
-  ...s(169, 249, 153, 34, ['The witch said he’d die,', 'so he killed her first.'], 34.5, 30, 281, 74, [
+  ...s(169, 249, 153, 34, ['The witch said he’d die.', 'He had her killed first.'], 34.5, 30, 281, 74, [
     'In 581 BC the Duke of Jin dreamt of a demon, and sent for a witch. You will not live, she said, to taste the new wheat. In the sixth month they cooked him the new wheat. He called for the witch, showed her the bowl, and had her put to death.',
     'He was about to eat when “he felt it necessary to go to the privy, into which he fell, and so died”. That morning a servant had dreamt of carrying him up to heaven. At noon he carried him out of the privy. Then, says the chronicle, they buried the servant with him, alive.']),
   ...s(10, 360, 153, 34, ['Homework, AD 710:', '“Please let us go home.”'], 34.5, 30, 392, 73, [

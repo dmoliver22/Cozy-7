@@ -167,5 +167,7 @@ Where this section and the older "Design" section disagree, this one wins; the o
 4. **One ending of each kind per issue.** List the last lines of all the stories side by side before press; do the same with the headlines.
 5. **Look at every headline at 200% before press.** Descenders, overprints and captions.
 6. **Reading times are counted**: 200 words a minute, rounded up.
+7. **A rewritten headline is a new claim.** Four of the headlines changed for punch said more than the source did. Every headline goes back to the fact check after its last change.
+8. **What was at stake is a fact too.** Exile is not death. Check what the law, the rule or the danger really was before writing the line that turns on it.
 
 Every tone in a drawing is a mix of the ink and the cream, or the one red. Browns and tans are not on the press.

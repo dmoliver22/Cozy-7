@@ -6,7 +6,7 @@ export default [
   fol('Come hungry. Bring a pen.'),
   head(['The guests had finished supper', 'before they heard it was a wedding.'], 10, 18, 312, 62, { leading: 1.09 }),
   text([
-    'Buwei Yang, a doctor, and Yuen Ren Chao, a scholar of languages, had each got out of a marriage that their families had arranged. Now they would marry each other, with no wedding at all. The least that the law would take, said their friend Hu Shi, was two witnesses and a forty-cent stamp.',
+    'Buwei Yang, a doctor, and Yuen Ren Chao, a scholar of languages, had each got out of an engagement that their families had made. Now they would marry each other, with no wedding at all. The least that the law would take, said their friend Hu Shi, was two witnesses and a forty-cent stamp.',
     'Then one day Chao rang him up. Was he free for supper tomorrow? Hu Shi had a suspicion. He took a famous novel, with his own notes in it, and wrapped it beautifully, as a present. Then he wrapped it again in plain paper, in case he was wrong.',
     'It was 1 June 1921, in Peking. The other guest was a Dr Zhu. Dr Yang had cooked four dishes herself. When they had eaten, Chao took out a sheet of paper, written by hand, and said how honoured they would be if their two guests would sign it. And so they were married.',
     'Some four hundred friends got a notice in the post. By the time this reaches you, it said, we shall have been married, at three o’clock in the afternoon. (At three o’clock they were at the post office, sending it off.) One went to Wisconsin, where an astronomer pinned it up at his observatory.'],
@@ -23,7 +23,7 @@ export default [
     'Break six eggs with the seventh, and beat them with a third of the salt. Cut the tomatoes into wedges. Heat two tablespoons of oil until it shimmers, pour in the eggs, push them about in big soft pieces, and take them out when they are just set. In goes the last of the oil, then the tomatoes (stand back, they spit), the sugar and the rest of the salt. Give them four or five minutes, until they swim. Put the eggs back for half a minute. Scatter the onion. For the very young, the old, or anyone pregnant, cook the eggs right through.'], 172, 282, 150, 77, 2, { size: 13.6, leading: 1.3, gutter: 6 }),
   flood(10, 367, 312, 98, RED),
   set('A little of Halley’s Comet will fall on Friday the 22nd.', 15, 370, 302, 14, 34, { color: CREAM }),
-  ...F(15, '8', 'The ninth day of the ninth month', 'Climb a hill. China has done it on this day for well over a thousand years. Wang Wei, a homesick boy, once pictured his brothers up there, each wearing a scented sprig, and one brother short. So ring up the one who is missing.'),
+  ...F(15, '8', 'The ninth day of the ninth month', 'Climb a hill. China has done it on this day for well over a thousand years. Wang Wei, far from home, once pictured his brothers up there, each wearing a scented sprig, and one brother short. So ring up the one who is missing.'),
   ...F(91, '15', 'The full Moon, with a friend', 'Look east at sunset, wherever you are, and it will be coming up. The bright star beside it all night is no star. It is Saturn.'),
   ...F(167, '22', 'Shooting stars, after midnight', 'They are dust from Halley’s Comet. Half a Moon will be in the way, so stand where a house or a tree hides it.'),
   ...F(243, '29', 'Winter coats for the dead', 'The first day of the tenth month. In the north of China, people burn paper clothes, so that their dead will be warm this winter.'),

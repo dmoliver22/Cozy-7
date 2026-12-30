@@ -12,8 +12,8 @@ STORY = ('Jin’er and Xiangzi were eight years old. They were sitting outside a
  '“From the waist down his bones are all broken,” Jin’er’s father wrote to the court. “I fear he will not live.” Xiangzi’s father wrote nearly the same about her. '
  'The driver was Kang Shifen, a hired man of thirty. The cart was borrowed. He had not known the ox. He had pulled, he said, but it was “beyond my strength”. They questioned him three times, and he denied nothing. '
  'Then he asked for something. Let me nurse them, he said. “If they do not recover and die, I ask to be sentenced according to the law.” '
- 'The law had a clock for this. You could take the people you had hurt into your care, and you answered for their lives. For broken bones it was fifty days. If one of them died before the fiftieth, it was judged as a killing. If they lived, so did you. '
- 'The court let him. Other men had to sign for him. On the 22nd of the month he was let out, to go to the children.')
+ 'The law had a clock for this. He could take the children into his care, and he answered for their lives. For broken bones it was fifty days. If one of them died before the fiftieth, it was judged as a killing, and he would be sent into exile, three thousand li away. '
+ 'The court let him try. Other men had to sign for him. On the 22nd of the month he was let out, to go to the children.')
 R0, R1 = 43.0, RI - 5
 def wrap(size):
     L, cur = [], ''
@@ -38,7 +38,7 @@ for i, t_ in enumerate(L):                                                      
     t = T0 + i * step; x, y = P(R0, t); s, c = math.sin(t), math.cos(t); b = size * .30
     ws = (R1 - R0 - width(t_, size)) / max(1, t_.count(' ')) if i < len(L) - 1 else 0
     a(line(t_, x - b * s, y + b * c, size, 'read', INK, math.degrees(t), extra=f'word-spacing="{ws:.3f}"'))
-t = T0 + 49 * step; blade(t, RED, 1.25); x, y = P(R0, t); b = 1.75; a(line('Day fifty. If they lived to see this day, so did he.', x - b * math.sin(t), y + b * math.cos(t), 5.4, 'read', WHITE, math.degrees(t)))
+t = T0 + 49 * step; blade(t, RED, 1.25); x, y = P(R0, t); b = 1.75; a(line('Day fifty. After this day, nobody could call it a killing.', x - b * math.sin(t), y + b * math.cos(t), 5.4, 'read', WHITE, math.degrees(t)))
 # the rim
 ring(RI, RO, INK)
 for k in range(10):
