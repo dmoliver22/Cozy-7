@@ -341,12 +341,6 @@
   "naturalH": 1617,
   "bytes": 1131076
  },
- "p16-krapf": {
-  "file": "p16-krapf.jpg",
-  "naturalW": 804,
-  "naturalH": 490,
-  "bytes": 125879
- },
  "p16-tent": {
   "file": "p16-tent.jpg",
   "naturalW": 804,
@@ -425,10 +419,16 @@
   "naturalH": 1394,
   "bytes": 224167
  },
- "p16-siege": {
-  "file": "p16-siege.jpg",
-  "naturalW": 774,
-  "naturalH": 476,
-  "bytes": 71255
+ "p16-kanga": {
+  "file": "p16-kanga.jpg",
+  "naturalW": 798,
+  "naturalH": 490,
+  "bytes": 112830
+ },
+ "p16-fort": {
+  "file": "p16-fort.jpg",
+  "naturalW": 798,
+  "naturalH": 523,
+  "bytes": 162418
  }
 }
