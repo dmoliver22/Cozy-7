@@ -6,7 +6,7 @@ const S = { size: 13.4, leading: 1.3 }, F = (x, y, d, t, b) => [set(d, x, y - 1.
 export default [
   fol('Three minutes. Then put the pan on.'),
   pic('n14-shiki', 178, 18, 144, 147.8),
-  set(['The dying', 'poet sacked', 'his illness.'], 10, 34, 176, 110, 96, { leading: 1.04 }),
+  set(['The dying', 'poet gave', 'his illness', 'the sack.'], 10, 20, 176, 146, 98, { leading: 1.03 }),
   text(['Masaoka Shiki was a poet. He was 33, and he had tuberculosis of the spine. He could no longer stand. When his mother wanted to clean the room he had to crawl to the other bed, less than two metres away, “a tenth of an inch at a time”. It felt, he said, like a journey of a thousand leagues.',
     'So he wrote about lunch. In October 1900 he had asked the readers of his magazine to describe one ordinary day, and he described his own. The best thing in it came in on a tray.',
     'For the New Year he printed a dream. It is the first of January. He sits before the New Year soup in his best clothes and has a second bowl. “Hey, bring me my stick.” Which stick? “You don’t suppose I still use the crutches! Any walking stick will do.” He goes out to call on his friends. What he notices is the cold under his feet.',
