@@ -401,12 +401,6 @@
   "naturalH": 1724,
   "bytes": 369109
  },
- "p02-crowd": {
-  "file": "p02-crowd.jpg",
-  "naturalW": 2441,
-  "naturalH": 1081,
-  "bytes": 403341
- },
  "p02-tower": {
   "file": "p02-tower.jpg",
   "naturalW": 1233,
@@ -430,5 +424,11 @@
   "naturalW": 363,
   "naturalH": 519,
   "bytes": 64705
+ },
+ "p02-crowd": {
+  "file": "p02-crowd.jpg",
+  "naturalW": 2441,
+  "naturalH": 1081,
+  "bytes": 408125
  }
 }

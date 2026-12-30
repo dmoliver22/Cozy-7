@@ -2,7 +2,7 @@
 Campbell-Johnson, Mission with Mountbatten (1951), diary for 15 August, p. 160: the planners expected "some thirty thousand", "the numbers
 were nearer three hundred thousand"; "approximately six Indians to a chair"; Mountbatten could not reach the flagpole; as the flag went up
 light rain began to fall and a rainbow appeared. The scene is a diagram, not a likeness: the counts are exact (300 figures, 30 of them red),
-the park, the pole and the bow are not to scale. The rainbow is drawn in the paper's own colours. The flag is a line drawing."""
+the park, the pole and the bow are not to scale. The rainbow is drawn in the paper's own colours."""
 import math, random, sys
 from common import *
 W, H, o = start('206.67x91.5')
@@ -17,19 +17,10 @@ for _ in range(150):
     x, y = random.uniform(2, W - 2), random.uniform(9, G + 2)
     o.append(f'<line x1="{x:.2f}" y1="{y:.2f}" x2="{x - 0.7:.2f}" y2="{y + 2.4:.2f}" stroke="{PALE}" stroke-width="0.2"/>')
 # the ground
-o.append(f'<path d="M0,{G + 2} Q{cx},{G - 5} {W},{G + 2} L{W},{H} L0,{H} Z" fill="{CRUMB}"/>')
-# the pole and the flag
-top = 5.0
-o.append(f'<line x1="{cx}" y1="{top}" x2="{cx}" y2="{G + 13}" stroke="{INK}" stroke-width="0.9"/><circle cx="{cx}" cy="{top - 0.6}" r="1.0" fill="{INK}"/>')
-fw, fh, fy = 21.0, 14.0, top + 1.2
-def edge(y): return f'M{cx + 0.4},{y:.2f} C{cx + 7},{y - 1.7:.2f} {cx + 13},{y + 1.7:.2f} {cx + fw},{y:.2f}'
-o.append(f'<path d="{edge(fy)} L{cx + fw},{fy + fh} C{cx + 13},{fy + fh + 1.7:.2f} {cx + 7},{fy + fh - 1.7:.2f} {cx + 0.4},{fy + fh} Z" fill="#fff" stroke="{INK}" stroke-width="0.45"/>')
-for f in (1/3, 2/3): o.append(f'<path d="{edge(fy + fh * f)}" fill="none" stroke="{INK}" stroke-width="0.3"/>')
-wx, wy = cx + fw / 2, fy + fh / 2
-o.append(f'<circle cx="{wx}" cy="{wy}" r="1.95" fill="none" stroke="{INK}" stroke-width="0.3"/>')
-for i in range(24):
-    a = 2 * math.pi * i / 24
-    o.append(f'<line x1="{wx}" y1="{wy}" x2="{wx + 1.95 * math.cos(a):.2f}" y2="{wy + 1.95 * math.sin(a):.2f}" stroke="{INK}" stroke-width="0.12"/>')
+o.append(f'<path d="M0,{G + 2} Q{cx},{G - 5} {W},{G + 2} L{W},{H + 2} L0,{H + 2} Z" fill="{CRUMB}"/>')
+# the pole and its rope, running up out of the picture (the paper does not picture the flag: research_notes/G section 2)
+o.append(f'<line x1="{cx}" y1="0" x2="{cx}" y2="{G + 13}" stroke="{INK}" stroke-width="1.0"/>')
+o.append(f'<path d="M{cx + 2.6},0 Q{cx + 3.4},{G * 0.5} {cx + 0.5},{G + 1}" fill="none" stroke="{INK}" stroke-width="0.3"/>')
 # three hundred figures, in rows that grow toward the front; the thirty nearest the pole are red
 rows = [(26, 0.62), (31, 0.72), (34, 0.82), (37, 0.92), (41, 1.0), (43, 1.08), (44, 1.16), (44, 1.24)]
 assert sum(n for n, _ in rows) == 300
@@ -51,6 +42,7 @@ print('front row at', round(y, 1), 'of', H, 'red', len(near), file=sys.stderr)
 # the words
 text(o, 1, 6.6, 'ONE FIGURE, ONE THOUSAND PEOPLE', 3.3, 'start', fam='Oswald', weight=700, ls=0.5, halo='#fff', hw=1.2)
 text(o, 1, 11.6, 'Princes Park, Delhi, on the evening of 15 August', 3.2, 'start', italic=True, fill=SOFT, halo='#fff', hw=1.2)
+text(o, cx - 3, 5.0, 'the flag is going up', 3.2, 'end', italic=True, halo='#fff', hw=1.2)
 text(o, 1, 21.4, '30,000', 8.0, 'start', fam='Oswald', weight=700, fill=RED, halo='#fff', hw=1.4)
 text(o, 1, 25.8, 'expected, in red', 3.4, 'start', italic=True, halo='#fff', hw=1.2)
 text(o, W - 1, 10.4, '300,000', 11.0, 'end', fam='Oswald', weight=700, halo='#fff', hw=1.4)

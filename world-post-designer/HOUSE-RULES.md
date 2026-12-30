@@ -12,7 +12,7 @@ The test for every page: **would a stranger who paid for this enjoy the page and
 
 An issue moves through these in order. It does not move on until each is passed, and the check file for the issue records each one.
 
-1. **Plan.** Stories chosen for feeling first and fact second: for every page, name the one moment a reader will remember and the emotion it carries. The emotional arc across 16 pages is written down before any copy.
+1. **Plan.** Stories chosen for feeling first and fact second: for every page, name the one moment a reader will remember and the emotion it carries. The emotional arc across 16 pages is written down before any copy, mapped for laughter, awe, anger, tears and play. The plan is checked against four tests: never three dry or cool pages in a row; never two stories on the same theme facing each other; no single book or source carrying more than two pages; one piece that touches the living country in a way that will not date.
 2. **Build.** Each page built, proofed and checked (the machine checks below) as it is made, not at the end.
 3. **Independent review.** A separate agent that did not make the issue reads all 16 proofs as a paying reader and a demanding editor, using `REVIEW-BRIEF.md` word for word. It scores each page out of 10.
 4. **Fixes.** Every point of the review is answered in `checks/review-response.md`: done, not done (with the reason), or changed differently. Every error is fixed, and every top-ten change made unless a rule or the record forbids it.
@@ -27,15 +27,20 @@ An issue moves through these in order. It does not move on until each is passed,
 - **The line they will repeat.** Every page has one fact or sentence a reader would tell someone at dinner. Put it where the eye lands: the headline, the deck, the pull quote or the caption of the main picture.
 - **Headlines say the surprising thing**, in plain words, not a label or a pun that needs the story to decode it.
 - **Short beats long.** A story is as long as its best material and no longer. When a page is too full, cut the weakest paragraph rather than squeezing every paragraph.
-- **Scholarship stays behind the scenes.** Sources, dates of editions and the reasons for doubt go in the credits, a source line or the editor's notes; in the story, one plain clause of hedging is enough ("the record does not say").
+- **Word budgets.** About 11,000 words an issue; about 750 on a story page; no page over 1,000. The front-page story is 550 to 650. The count for every page goes in the check file.
+- **Say each thing once a page.** The section line, headline, deck, pull quote, caption and boxed fact each carry something new. A pull quote repeats the story only when it is the best line in the issue.
+- **Scholarship stays behind the scenes.** Sources, dates of editions and the reasons for doubt go in the credits, a source line or the editor's notes; in the story, one plain clause of hedging is enough ("the record does not say"). At most one "so-and-so wrote" to a paragraph, and never open a story with who recorded it.
 - **Make once, sell forever.** Nothing depends on being recent; only p14's month ahead and prices are dated, and they say so.
 - **Every fact read at source.** Anything marked "via search", "from memory" or CHECK is re-read, cut or hedged. In-copyright texts: short quotes or paraphrase.
 - British English.
 
 ## Design
 
-- **A spread is the unit.** Every spread (2–3, 4–5, 6–7, 10–11, 12–13, 14–15) has one picture that dominates it, big enough to be seen across a room.
+- **A spread is the unit.** Every spread (2–3, 4–5, 6–7, 10–11, 12–13, 14–15) has one picture that dominates it, big enough to be seen across a room. The main picture takes about 40% of a story page, and at least three pages an issue are carried by a single picture two-thirds of the page wide or more.
 - **Entry points.** A reader skims before reading. Every page gives the eye several ways in: headline, deck, a big picture with a caption worth reading, a pull quote or a boxed fact, subheads in long stories.
+- **The front sells three things:** the country's name as the big word, one human face, and four picture teasers with a line that makes you turn the page. The price and the web address are on pages 1 and 16.
+- **The map is one poster** across pages 8 and 9, with each place's line and small drawings on the map itself, not in a list beside it. Nothing that matters sits on the fold.
+- **Narrow columns are ragged.** Any column under about 50 mm is set ragged-right, never justified.
 - **Air.** Body columns are not all filled to the brim; white space is set on purpose: around headlines, between stories, inside boxes.
 - **Every issue's layouts are its own.** No two story pages share a layout, and none repeats one from the last four issues.
 - **The six regulars stay where readers expect them:** front p1, STRANGE BUT TRUE p3, THE MAP pp8–9, THE TABLE p14, GAMES p15, NEXT MONTH p16.
@@ -45,12 +50,16 @@ An issue moves through these in order. It does not move on until each is passed,
 
 - Public domain, CC0, CC BY or CC BY-SA, or drawn for the paper. Never NC or ND. Free in the country and in the US for the month of sale.
 - Commons pictures only by direct links given to the owner in one batch.
+- **Show the faces.** At least five human faces an issue, and every protagonist who has a free portrait appears with it.
 - Every maker credited. Pictures never recoloured.
+- The national rules on flags, emblems, money and maps in the plan's law notes are read again before any drawing that might show one.
 
 ## Machine checks (every build)
 
 - Overflows 0, preflight errors 0, warnings 0 (`build.mjs`).
 - **Every character prints in the paper's fonts** (`scripts/check-glyphs.py`, run inside the build): no fallback type.
+- Cross-references: contents, teasers, map page numbers, "see page" lines, quiz answers and section names, all checked against the pages. One spelling of each name across all sixteen. No dates outside page 14's dated panels.
+- Drawings: every label clear of lines, borders and other labels; every number legible at newsprint size (figures in the label face, never the display serif); nothing clipped at the edge.
 - Loose lines: every justified column scanned; reword, never inside a quotation.
 - Layouts unique (`layouts.mjs` across the last five issues).
 - PDF: 16 pages at 332 × 475 mm, only the paper's fonts, every picture at or near 300 DPI.

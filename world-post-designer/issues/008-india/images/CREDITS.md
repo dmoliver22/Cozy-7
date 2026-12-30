@@ -21,60 +21,58 @@ All by The World Post. The script that draws each one is in `../drawings/`, and 
 
 | Page · frame | File | Picture | Script |
 |---|---|---|---|
-| 1 · lead | p01-clock.jpg | The clock at half a minute to twelve, and the order of the night of 14–15 August 1947, from the Constituent Assembly Debates, vol. V | p01_clock.py |
+| 1 · teasers | p01-rosary, p01-1729 .jpg | A rosary of 100 beads; the taxi's number and its two pairs of cubes | p01_teasers.py |
+| 1 · lead | p01-clock.jpg | The clock at half a minute to twelve, the President's words and the night in five lines, from the Constituent Assembly Debates, vol. V | p01_clock.py |
+| 2 · top | p02-crowd.jpg | The crowd in Princes Park, one figure to a thousand people, from Campbell-Johnson (1951). The flag is not pictured | p02_crowd.py |
 | 2 · middle | p02-day.jpg | The day in two cities, Delhi and Calcutta, as a time rule | p02_day.py |
-| 2 · foot | p02-split.jpg | How the two awards split the Punjab and Bengal, by area and people, from V. P. Menon (1957) | p02_split.py |
+| 2 · foot | p02-lines.jpg | The two Radcliffe lines through the Punjab and Bengal, with the shares of land and people from V. P. Menon (1957). Outlines from Natural Earth admin-1 (public domain); towns from GeoNames (CC BY 4.0) | p02_lines.py |
 | 3 · nine squares | p03-hedge, -rocket, -ice, -pillar, -lonar, -chess, -tea, -tagore .jpg | The small drawings in STRANGE BUT TRUE | p03_squares.py |
 | 4 · top | p04-cubes.jpg | 1729, two ways: two piles of cubes | p04_cubes.py |
-| 4 · Bose | p04-cells.jpg | Bose's cells, after his own description (1924) | p04_cells.py |
 | 5 · left | p05-gauge.jpg | How deep the rain at Cherrapunji, from Yule (1844), Hooker (1854) and Blanford (1889) | p05_gauge.py |
 | 5 · middle | p05-grow.jpg | How a root bridge is made, as Yule described it (1844) | p05_grow.py |
 | 6 · lead | p06-glass.jpg | Two magnifying glasses over the Gwalior inscription, Epigraphia Indica I (1892), public domain | p06_glass.py |
 | 6 · foot | p06-word.jpg | How "empty" became zero and cipher, from Skeat | p06_word.py |
 | 7 · lead | p07-section.jpg | The well at Adalaj cut in half, to scale, from Burgess (1905) and Cousens's section | p07_section.py |
-| 8 · the map | p08-map.jpg | India at 1:10,000,000, every place in the issue numbered. India's outline as India claims it, the neighbours, the Line of Control and the Line of Actual Control, rivers and lakes from Natural Earth 5.1.1 (public domain); places and heights from GeoNames (CC BY 4.0). The place list is `../drawings/p08_places.json` | p08_map.py |
+| 7 · foot | p07-patan.jpg | The Queen's well at Patan as a pit and as it was dug out | p07_patan.py |
+| 8–9 · the map | p08-map, p09-map .jpg | India at 1:8,500,000 across two pages, every place in the issue numbered, with a line from its story and small drawings. India's outline as India claims it, the neighbours, the Line of Control, the Line of Actual Control and rivers from Natural Earth 5.1.1 (public domain); places and heights from GeoNames (CC BY 4.0) | wall_map.py, wall_places.json, run_wall.sh |
 | 9 · lead | p09-north.jpg | The far north enlarged. Lines, glaciers, rivers and lakes from Natural Earth (public domain); towns from GeoNames (CC BY 4.0) | p09_north.py |
 | 9 · the rains | p09-rain.jpg | The monsoon months and their share of the year's rain, from MoSPI's Statistical Year Book | p09_small.py |
-| 9 · one clock | p09-clock.jpg | Sunrise on 15 August at India's eastern and western tips: our calculation | p09_small.py |
-| 10 · top | p10-fan.jpg | Six tower stations and their rays to Peak XV, from Burrard and Hayden (1907), Table IX | p10_rays.py |
-| 10 · right | p10-answers.jpg | The six answers on one height scale, from the same table | p10_rays.py |
+| 9 · one clock | p09-clock.jpg | Sunrise and sunset on 15 August at the eastern tip, New Delhi and the western tip: our calculation | p09_small.py |
+| 10 · top | p10-fan.jpg | Six tower stations, their rays to Peak XV and the six heights they gave, from Burrard and Hayden (1907), Table IX | p10_rays.py |
 | 11 · frame | p11-frame.jpg | The pundit's rosary of 100 beads, from Montgomerie (1868) | p11_rosary.py |
-| 11 · foot | p11-strip.jpg | The eighteen months of the journey of 1865–66 | p11_rosary.py |
+| 11 · foot | p11-strip.jpg | The twenty-one months of the journey of 1865–66 | p11_rosary.py |
 | 12 · top | p12-questions.jpg | Anandibai Joshee's six questions, from Dall (1888) | p12_questions.py |
 | 13 · middle | p13-glossary.jpg | A little Hobson-Jobson, from Yule and Burnell (1886, ed. Crooke 1903) | p13_glossary.py |
 | 14 · middle | p14-khichri.jpg | Akbar's khichri as a sum, from the Ain-i-Akbari (Blochmann, 1873) | p14_khichri.py |
 | 14 · month | p14-month.jpg | August 2027, with the partial eclipse of 2 August | p14_month.py |
 | 15 · lead | p15-board.jpg | A chaupar board to play on, from the Ain-i-Akbari | p15_board.py |
-| 15 · puzzle | p15-kaprekar.jpg | Kaprekar's routine for 2027: our calculation | p15_kaprekar.py |
+| 15 · puzzle | p15-kaprekar.jpg | Kaprekar's routine for 1947: our calculation | p15_kaprekar.py |
 | 16 · strip | p16-crossing.jpg | Malindi to Calicut, 1498, from Ravenstein (1898). Land from Natural Earth | p16_crossing.py |
 | 16 · strip | p16-siege.jpg | The siege of Mombasa's fort, 1696–98, from Patterson (1907) and Guillain (1856) | p16_siege.py |
+| 16 · the collection | p16-f001 to p16-f008 .jpg | The front pages of Issues 001 to 008, reduced | from our own pages |
 
 ## Old pictures
 
 | Page · frame | File | Picture | Source | Status |
 |---|---|---|---|---|
-| 2 · lead | p02-plan.jpg | Plan of the Council House, Sir Herbert Baker, architect | *The Architectural Review*, January 1931 (Robert Byron's article on New Delhi), archive.org `in.gov.ignca.46168`, leaf 64 | Published 1931, photographer and draughtsman not named: public domain |
 | 2 · lead | p02-tower.jpg | The round Council House, photograph | The same issue and leaf | As above |
-| 3 · square 5 | p03-observatory.jpg | T. and W. Daniell, "The Observatory at Delhi", aquatint, 1 May 1815 | Wellcome Collection V0024773 | Public Domain Mark |
+| 3 · Tagore | p03-tagore-portrait.jpg; p01-tagore.jpg (page 1, the same picture cut to the head) | Rabindranath Tagore, photograph by John Trevor | Ernest Rhys, *Rabindranath Tagore: a biographical study* (London: Macmillan, 1915), frontispiece, archive.org | Published 1915: public domain |
 | 4 · the letter | p04-letter.jpg | Ramanujan's letter of 16 January 1913, as printed | *Collected Papers of Srinivasa Ramanujan* (Cambridge, 1927), archive.org `g.-h.-hardy-p.-v.-seshu-aiyan-b.-m.-wilson-ed.-collected-papers-of-srinivasa-ram`, leaf 18 | Ramanujan died 1920; published 1927: public domain |
 | 4 · foot | p04-taxi.jpg | Hardy's taxi paragraph, as he first printed it | G. H. Hardy, obituary of Ramanujan, *Proceedings of the Royal Society* A 99 (1921), p. xxix, archive.org `dli.ernet.7442` | Hardy died 1947: public domain. Named in the text above it |
-| 5 · top | p05-live.jpg | A living bridge of fig roots, woodcut | J. D. Hooker, *Himalayan Journals*, 1855 edition, Wellcome Collection b29353403, canvas 0374 (works/tvpb8wfu) | Public Domain Mark |
-| 5 · middle | p05-yule.jpg | Yule's Plate I, “Bridge at Temshung in the Kasia Hills” | *Journal of the Asiatic Society of Bengal* XIII (1844), archive.org `journalofasiatic132asia` | Public domain |
+| 5 · top | p05-live.jpg; p01-bridge.jpg (page 1, a detail) | A living bridge of fig roots, woodcut | J. D. Hooker, *Himalayan Journals*, 1855 edition, Wellcome Collection b29353403, canvas 0374 (works/tvpb8wfu) | Public Domain Mark |
 | 5 · foot | p05-churra.jpg | Churra, woodcut | J. D. Hooker, *Himalayan Journals*, 1854, vol. II, Wellcome Collection b28125800_0002, canvas 0306 (works/va8dk7tq) | Public Domain Mark |
 | 6 · lead (source) | p06-plate.jpg | The Gwalior inscription of the year 933 | *Epigraphia Indica* I (1892), plate facing p. 160, archive.org `in.ernet.dli.2015.121005` | Public domain |
 | 6 · left | p06-kaye.jpg | The Bakhshali manuscript, plate XII | G. R. Kaye, *The Bakhshālī Manuscript* (Calcutta: Government of India, 1927), archive.org `mpl.091.kay.1105`, leaf 201 | Government work of 1927: public domain |
-| 6 · right | p06-alg.jpg | *Algoritmi de numero Indorum*, p. 1 | B. Boncompagni, *Trattati d'aritmetica* I (Rome, 1857), archive.org `bub_gb_Jyat9f1pSIYC` | Public domain |
 | 7 · middle | p07-adalaj.jpg | Women carrying water-pots up the steps at Adalaj | Bourne & Shepherd, in *Photographs of Architecture and Scenery in Gujarat and Rajputana* (Calcutta, 1874), archive.org `photographsofarc00murr` | Public domain |
 | 7 · box | p07-nava.jpg | The nine planets | J. Burgess, *The Muhammadan Architecture of Ahmadabad* I (ASI, 1905), p. 11 | Public domain. Prints at 279 DPI: the scan at full size |
 | 7 · foot | p07-rani.jpg | The Queen's well at Patan, 1903 | Archaeological Survey of India, 1903, archive.org `gri_33125010769012`, leaf 55 | Public domain |
 | 10 · middle | p10-schl.jpg | “Gaurisánkar, or Mount Everest”, Hermann de Schlagintweit's watercolour of June 1855, printed in colour in Berlin | Wellcome Collection L0038491 | Public Domain Mark |
-| 10 · strip | p10-strip.jpg | Captain Harman's outline of the snows from Sandakphu, 1882 | Burrard and Hayden, *A Sketch of the Geography and Geology of the Himalaya Mountains and Tibet* (Calcutta, 1907), Chart VI, archive.org `sketchofgeograph00burr` | Public domain |
 | 10 · box | p10-theo.jpg | The great circle of a Ramsden theodolite, engraved in 1819 | Farey and Lowry, 1819, Wellcome Collection V0025105 | Public Domain Mark |
 | 11 · left | p11-paar.jpg | A lama in Darjeeling with a prayer-wheel and rosary, photograph | Thomas Paar, about 1900, Wellcome Collection V0048576 | Public Domain Mark |
 | 11 · middle | p11-lhasa.jpg | Lhasa, a plan painted for L. A. Waddell | Padma the Painter (Pa-dma ri-mo-mkhan), 1890, Wellcome Collection V0046091 | Public Domain Mark |
 | 11 · right | p11-map.jpg | The route to Lhasa | T. G. Montgomerie, *Journal of the Royal Geographical Society* 38 (1868), archive.org `jstor-1798572` | Public domain |
-| 12 · lead | p12-joshee.jpg | Anandibai Joshee in her Mahratta dress | C. H. Dall, *The Life of Dr. Anandabai Joshee* (Boston, 1888), frontispiece, archive.org `lifeofdranandaba00dalluoft`, leaf 8 | Public domain |
-| 13 · foot | p13-title.jpg | The title page of Hobson-Jobson | Yule and Burnell, new edition by W. Crooke (London: John Murray, 1903), archive.org `hobsonjobsonbein00yuleuoft` | Public domain |
+| 12 · lead | p12-joshee.jpg; p01-joshee.jpg (page 1, cut to the upper half) | Anandibai Joshee in her Mahratta dress | C. H. Dall, *The Life of Dr. Anandabai Joshee* (Boston, 1888), frontispiece, archive.org `lifeofdranandaba00dalluoft`, leaf 8 | Public domain |
+| 13 · left | p13-yule.jpg | Sir Henry Yule, engraved after a painting by T. B. Wirgman | *The Book of Ser Marco Polo*, 3rd ed. (London: John Murray, 1903), vol. I, frontispiece, archive.org `bookofsermarcopo01polouoft`, leaf 6 | Published 1903; Wirgman died 1925: public domain |
 | 13 · right | p13-mahomed.jpg | Sake Deen Mahomed, “Shampooing surgeon, Brighton”, hand-coloured lithograph, probably 1820s | T. M. Baynes, Wellcome Collection V0003787 (works/waz4fmmp) | Public Domain Mark |
 | 14 · lead | p14-cook.jpg | A man cooking meat on an Indian barbecue, gouache on mica, 19th century | Wellcome Collection V0046171 | Public Domain Mark |
 | 15 · right | p15-chaupar.jpg | Couple playing chaupar on a terrace, Kangra school, about 1790–1800 | Cleveland Museum of Art 1936.683, archive.org `clevelandart-1936.683-couple-playing-chaup` | CC0 |
@@ -85,7 +83,7 @@ All by The World Post. The script that draws each one is in `../drawings/`, and 
 ## Map data
 
 - **Natural Earth** 5.1.1 (2022), public domain: India's outline and the neighbours from the India point-of-view boundary set; the Line of Control (land boundary lines 509–511, with 431 beyond its end), the Line of Actual Control, and the areas held by Pakistan and by China that India claims; rivers and lake centrelines, lakes and glaciated areas at 1:10m. The lines are drawn as Natural Earth gives them; no line is drawn at sea.
-- **GeoNames** (CC BY 4.0): every town, place and peak position, and the heights behind the height bands on page 8 (`../drawings/geoprep/india_relief.py`). The glaciers on page 9 are clipped by `../drawings/geoprep/india_glaciers.py`.
+- **GeoNames** (CC BY 4.0): every town, place and peak position, and the heights behind the height bands on pages 8 and 9 (`../drawings/geoprep/india_relief.py`). The glaciers on page 9 are clipped by `../drawings/geoprep/india_glaciers.py`.
 
 ## What was not used, and why
 
