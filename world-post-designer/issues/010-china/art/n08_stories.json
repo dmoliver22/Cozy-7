@@ -1,0 +1,566 @@
+{
+ "places": {
+  "Dunhuang": [
+   40.142,
+   94.662
+  ],
+  "T12a": [
+   40.35,
+   93.6
+  ],
+  "Samarkand": [
+   39.654,
+   66.96
+  ],
+  "Tangshan": [
+   39.633,
+   118.183
+  ],
+  "Beijing": [
+   39.907,
+   116.397
+  ],
+  "Hangzhou": [
+   30.254,
+   120.139
+  ],
+  "Shaoxing": [
+   30.0,
+   120.583
+  ],
+  "Huaiyang": [
+   33.733,
+   114.883
+  ],
+  "Yunmeng": [
+   31.021,
+   113.753
+  ],
+  "Zhenping": [
+   33.03,
+   112.23
+  ],
+  "Kaifeng": [
+   34.797,
+   114.308
+  ],
+  "Lishui": [
+   31.65,
+   119.03
+  ],
+  "UlanHua": [
+   41.52,
+   111.69
+  ],
+  "Shanghai": [
+   31.23,
+   121.47
+  ],
+  "Turfan": [
+   42.95,
+   89.19
+  ],
+  "Khotan": [
+   37.11,
+   79.92
+  ],
+  "Wuxi": [
+   31.57,
+   120.29
+  ],
+  "Suzhou": [
+   31.3,
+   120.6
+  ],
+  "Xian": [
+   34.26,
+   108.94
+  ],
+  "Chengdu": [
+   30.67,
+   104.07
+  ],
+  "Guangzhou": [
+   23.12,
+   113.25
+  ],
+  "HongKong": [
+   22.28,
+   114.17
+  ],
+  "Lhasa": [
+   29.65,
+   91.1
+  ],
+  "Urumqi": [
+   43.8,
+   87.6
+  ],
+  "Harbin": [
+   45.75,
+   126.65
+  ],
+  "Wuhan": [
+   30.58,
+   114.27
+  ],
+  "Kunming": [
+   25.04,
+   102.72
+  ],
+  "Taipei": [
+   25.05,
+   121.53
+  ],
+  "Seoul": [
+   37.57,
+   127.0
+  ],
+  "Ulaanbaatar": [
+   47.91,
+   106.88
+  ],
+  "Hanoi": [
+   21.02,
+   105.84
+  ],
+  "Kathmandu": [
+   27.7,
+   85.32
+  ],
+  "Delhi": [
+   28.65,
+   77.23
+  ],
+  "Almaty": [
+   43.25,
+   76.95
+  ],
+  "Kashgar": [
+   39.47,
+   75.99
+  ],
+  "Nanjing": [
+   32.06,
+   118.78
+  ],
+  "East": [
+   35.2,
+   107.2
+  ],
+  "Out": [
+   60.8,
+   130.6
+  ]
+ },
+ "journeys": [
+  {
+   "id": "miwnay",
+   "via": [
+    "Dunhuang",
+    "T12a"
+   ],
+   "nohead": true,
+   "w": 2.4
+  },
+  {
+   "id": "miwnay2",
+   "via": [
+    "T12a",
+    "Samarkand"
+   ],
+   "dash": "2.2 2.6",
+   "bend": -0.12,
+   "w": 1.5
+  },
+  {
+   "id": "hat",
+   "via": [
+    "East",
+    "Khotan"
+   ],
+   "bend": -0.13,
+   "dash": "6 1.8",
+   "nodot": true
+  },
+  {
+   "id": "son",
+   "via": [
+    "UlanHua",
+    "Lishui"
+   ],
+   "bend": -0.14
+  },
+  {
+   "id": "driver",
+   "via": [
+    "Tangshan",
+    "Beijing"
+   ],
+   "bend": 0
+  },
+  {
+   "id": "name",
+   "via": [
+    "Zhenping",
+    "Kaifeng",
+    "Beijing"
+   ],
+   "bend": [
+    0.05,
+    0.08
+   ]
+  },
+  {
+   "id": "mum",
+   "via": [
+    "Huaiyang",
+    "Yunmeng"
+   ],
+   "bend": -0.1
+  },
+  {
+   "id": "friend",
+   "via": [
+    "Hangzhou",
+    "Shaoxing"
+   ],
+   "bend": 0,
+   "w": 1.5
+  },
+  {
+   "id": "eggs",
+   "via": [
+    "Beijing",
+    [
+     543,
+     -4
+    ]
+   ],
+   "bend": -0.06,
+   "dash": "6 1.8",
+   "nodot": true
+  }
+ ],
+ "spots": [
+  "Turfan",
+  "Wuxi",
+  "Suzhou"
+ ],
+ "cities": [
+  {
+   "k": "Xian",
+   "n": "Xi’an",
+   "d": "t"
+  },
+  {
+   "k": "Chengdu"
+  },
+  {
+   "k": "Guangzhou",
+   "d": "t"
+  },
+  {
+   "k": "HongKong",
+   "n": "Hong Kong",
+   "sea": 1,
+   "d": "b"
+  },
+  {
+   "k": "Lhasa"
+  },
+  {
+   "k": "Urumqi",
+   "n": "Urumqi",
+   "d": "t"
+  },
+  {
+   "k": "Harbin"
+  },
+  {
+   "k": "Wuhan",
+   "d": "r"
+  },
+  {
+   "k": "Kunming"
+  },
+  {
+   "k": "Taipei",
+   "sea": 1
+  },
+  {
+   "k": "Seoul"
+  },
+  {
+   "k": "Ulaanbaatar"
+  },
+  {
+   "k": "Hanoi"
+  },
+  {
+   "k": "Kathmandu",
+   "d": "b"
+  },
+  {
+   "k": "Delhi"
+  },
+  {
+   "k": "Almaty",
+   "d": "t"
+  },
+  {
+   "k": "Samarkand",
+   "nodot": 1,
+   "d": "t"
+  },
+  {
+   "k": "Khotan",
+   "nodot": 1,
+   "d": "l"
+  },
+  {
+   "k": "Dunhuang",
+   "nodot": 1,
+   "d": "r"
+  },
+  {
+   "k": "Turfan",
+   "nodot": 1,
+   "d": "b"
+  },
+  {
+   "k": "Beijing",
+   "nodot": 1,
+   "d": "l"
+  },
+  {
+   "k": "Tangshan",
+   "nodot": 1,
+   "d": "t"
+  },
+  {
+   "k": "Kaifeng",
+   "nodot": 1,
+   "d": "r"
+  }
+ ],
+ "leaders": [
+  [
+   241,
+   126,
+   254,
+   112,
+   "#141211",
+   "#faf4e6"
+  ],
+  [
+   539,
+   264,
+   575,
+   247,
+   "#faf4e6",
+   "#b5121b"
+  ],
+  [
+   543,
+   267,
+   575,
+   279,
+   "#faf4e6",
+   "#b5121b"
+  ],
+  [
+   546,
+   283,
+   575,
+   311,
+   "#faf4e6",
+   "#b5121b"
+  ],
+  [
+   472.5,
+   281,
+   466,
+   302,
+   "#141211",
+   "#faf4e6"
+  ]
+ ],
+ "clear": [
+  [
+   572,
+   234,
+   634,
+   334
+  ]
+ ],
+ "names": [
+  {
+   "t": "Yellow River",
+   "x": 411,
+   "y": 200
+  },
+  {
+   "t": "Yangtze",
+   "x": 430,
+   "y": 292,
+   "rot": -22
+  },
+  {
+   "t": "Himalaya",
+   "x": 205,
+   "y": 322,
+   "s": 6,
+   "ls": 0.6
+  },
+  {
+   "t": "Tian Shan",
+   "x": 170,
+   "y": 106,
+   "s": 6,
+   "ls": 0.6
+  },
+  {
+   "t": "Kunlun",
+   "x": 168,
+   "y": 214,
+   "s": 6,
+   "ls": 0.6
+  },
+  {
+   "t": "Taklamakan Desert",
+   "x": 212,
+   "y": 148,
+   "s": 5
+  },
+  {
+   "t": "Gobi",
+   "x": 352,
+   "y": 128,
+   "s": 6,
+   "ls": 1.4
+  },
+  {
+   "t": "Taiwan",
+   "x": 560,
+   "y": 356,
+   "s": 4,
+   "rot": 70
+  },
+  {
+   "t": "Hainan",
+   "x": 441,
+   "y": 428,
+   "s": 4
+  }
+ ],
+ "bare": [
+  [
+   -20,
+   -20,
+   316,
+   96
+  ],
+  [
+   322,
+   0,
+   506,
+   66
+  ]
+ ],
+ "labels": [
+  {
+   "n": "2,354 km",
+   "t": "to a husband who did not answer.\nThe letter got 93.",
+   "p": "Dunhuang to Samarkand. Page 12",
+   "x": 203,
+   "y": 163.5,
+   "w": 104
+  },
+  {
+   "n": "In her hat",
+   "t": "a princess took silkworms\nto her wedding, they say.",
+   "p": "Khotan. Page 3",
+   "x": 166,
+   "y": 226,
+   "w": 84
+  },
+  {
+   "n": "50 days",
+   "t": "to keep two\nchildren alive.",
+   "p": "Turfan. Page 5",
+   "x": 255,
+   "y": 84,
+   "w": 56
+  },
+  {
+   "n": "1,277 km",
+   "t": "to a sister he had\nlost for 64 years.",
+   "p": "Ulan Hua to Lishui. Page 7",
+   "x": 376,
+   "y": 112,
+   "w": 62,
+   "a": "right"
+  },
+  {
+   "n": "10,506 km",
+   "t": "with a wedding notice for\nan observatory in Wisconsin.",
+   "p": "Beijing to Williams Bay. Page 14",
+   "x": 534,
+   "y": 20,
+   "w": 100
+  },
+  {
+   "n": "156 km",
+   "t": "to say that a city\nhad fallen down.",
+   "p": "Tangshan to Beijing. Page 10",
+   "x": 514,
+   "y": 108,
+   "w": 72
+  },
+  {
+   "n": "872 km",
+   "t": "to say his\nown name.",
+   "p": "Zhenping to Beijing. Page 2",
+   "x": 396,
+   "y": 251,
+   "w": 54,
+   "a": "right"
+  },
+  {
+   "n": "320 km",
+   "t": "to ask Mother\nfor money.",
+   "p": "Huaiyang to Yunmeng. Page 3",
+   "x": 438,
+   "y": 302,
+   "w": 62
+  },
+  {
+   "n": "One table",
+   "t": "to put his arms\nround a machine.",
+   "p": "Wuxi. Page 6",
+   "x": 577,
+   "y": 236,
+   "w": 54,
+   "sea": 1
+  },
+  {
+   "n": "All night",
+   "t": "to keep off men\nmade of paper.",
+   "p": "Suzhou. Page 4",
+   "x": 577,
+   "y": 270,
+   "w": 54,
+   "sea": 1
+  },
+  {
+   "n": "51 km",
+   "t": "in the snow, to\ndig up a friend.",
+   "p": "Shaoxing. Page 11",
+   "x": 577,
+   "y": 304,
+   "w": 54,
+   "sea": 1
+  }
+ ]
+}

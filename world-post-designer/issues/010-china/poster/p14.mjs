@@ -6,11 +6,11 @@ export default [
   fol('Come hungry. Bring a pen.'),
   head(['Two friends came to supper.', 'It turned out to be the wedding.'], 10, 18, 312, 62, { leading: 1.09 }),
   text([
-    'Buwei Yang, a doctor, and Yuen Ren Chao, a scholar of languages, had each got out of a marriage that their families had arranged. Now they wanted to marry each other, with no wedding at all. Their friend Hu Shi told them the least that the law would take: two witnesses, and a forty-cent stamp.',
+    'Buwei Yang, a doctor, and Yuen Ren Chao, a scholar of languages, had each got out of a marriage that their families had arranged. Now they would marry each other, with no wedding at all. The least that the law would take, said their friend Hu Shi, was two witnesses and a forty-cent stamp.',
     'Then one day Chao rang him up. Was he free for supper tomorrow? Hu Shi had a suspicion. He took a famous novel, with his own notes in it, and wrapped it beautifully, as a present. Then he wrapped it again in plain paper, in case he was wrong.',
     'It was 1 June 1921, in Peking. The other guest was a Dr Zhu. Dr Yang had cooked four dishes herself. When they had eaten, Chao took out a sheet of paper, written by hand, and said how honoured they would be if their two guests would sign it. And so they were married.',
-    'Some four hundred friends got a notice in the post. By the time this reaches you, it said, we shall have been married, at three o’clock in the afternoon. (At three o’clock they were at the post office, sending off the notices.) No presents, it said, but for letters, poems and music. His favourite aunt sent a basket of flowers. It was not writing, and it was not music, so he sent it back. His wife had told him not to. He was sorry about it ever after.'],
-    10, 84, 312, 80, 4, { size: 14.5, leading: 1.3, gutter: 6 }),
+    'Some four hundred friends got a notice in the post. By the time this reaches you, it said, we shall have been married, at three o’clock in the afternoon. (At three o’clock they were at the post office, sending off the notices.) In Wisconsin an astronomer pinned his up at the observatory, so that his colleagues could look up what the sky had been doing. No presents, it said, but for letters, poems and music. His favourite aunt sent a basket of flowers. It was not writing, and it was not music, so he sent it back. His wife had told him not to. He was sorry about it ever after.'],
+    10, 84, 312, 81, 4, { size: 14.2, leading: 1.3, gutter: 6 }),
   pic('n14-eggs', 10, 167, 312, 84),
   set(['He could cook one dish. For six eggs, he needed [red]seven.[/]'], 10, 253.5, 312, 15, 39.6, { leading: 1.04 }),
   text([
