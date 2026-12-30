@@ -20,7 +20,7 @@ And if a woman wants it to be quite clear that she is saying nothing at all? She
 export default {
   template: 'blank',
   _layout: [
-    { add: { type: 'sectionhead', x: 10, y: 19, w: 312, h: 15, text: 'THE CLOTH THAT TALKS', sub: 'What a kanga says, so that nobody has to' } },
+    { add: { type: 'sectionhead', x: 10, y: 19, w: 312, h: 15, text: 'THE CLOTH THAT TALKS', sub: 'What a kanga says, in Mombasa and Zanzibar, so that nobody has to' } },
     { add: { type: 'headline', x: 10, y: 34.5, w: 312, h: 42, size: 96, leading: 1, align: 'center', text: 'Don’t say it. Wear it.' } },
     { add: { type: 'image', x: 10, y: 77, w: 312, h: 224.5, img: 'p06-line', fit: 'cover',
       caption: 'Every line here was printed on a real cloth, the big one in Mombasa and the rest in Zanzibar. The patterns are ours. Ms Yasmin, Ms Hafswa, Hawa and Salama are not their real names.', credit: 'DRAWN BY THE WORLD POST' } },

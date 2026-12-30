@@ -25,7 +25,7 @@ A reporter asked them why. “Because I want to experience what is there,” sai
 His friends had warned him of danger. It would be no great change, he said: in Kenya, too, Africans and Europeans did not go to school together.`;
 const ZEBRA = `There was once a tame zebra in Kenya that followed its owner into the house and jumped on the bed. The governor, Sir Charles Eliot, thought that “somewhat embarrassing in a hoofed animal”. It showed you, he wrote, “what horse-play means”.
 Another one went to work. Dr Rosendo Ayres Ribeiro came from India in 1899 and began with a surgery in a tent. In 1907, says The Standard of Nairobi, he bought a tame zebra and rode it to see his patients. Later he sold it to a zoo in India, for 800 rupees.`;
-const WATER = `At Nanyuki, on the equator, somebody will pour water through a hole in a bowl for you. Twenty paces north of the line it spins one way. Twenty paces south it spins the other way. On the line it goes straight down.
+const WATER = `At Nanyuki, on the equator, somebody will pour water through a hole in a bowl for you. Twenty metres north of the line it spins one way. Twenty metres south it spins the other way. On the line it goes straight down.
 It is a good trick, and it is a trick. So near the line, the turning of the Earth would need about 870 years to take that water round once. It turns because of the way that it is poured. Try it in the kitchen sink: you can send it round whichever way you like.`;
 const CLOCK = `In Swahili you count the hours from sunrise and from sunset, so the first hour of the day is seven in the morning. Noon is six o’clock, and so is midnight.
 Look straight across the dial. When the hand is on 9, say 3. It always works.`;

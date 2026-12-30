@@ -9,6 +9,7 @@ Data (all in geoprep/, with the scripts that made them):
 - The sea line set by the International Court of Justice, 12 October 2021: coordinates from the judgment (research_notes/V2).
 - Height bands: 31,349 GeoNames heights (CC BY 4.0): the shape of the land, not exact levels.
 - Lakes and the Tana: Natural Earth. Athi-Galana, Tsavo, Mara, Turkwel, Kerio: build_rivers.py, courses approximate.
+- The climb of the railway: the timetable of 1906 (see profile()).
   Naivasha, Nakuru, Elmenteita, Baringo, Bogoria, Magadi: small shapes at their GeoNames positions, sizes approximate.
 - The Uganda Railway, Mombasa to Port Florence (Kisumu), finished 1901: straight between its stations (GeoNames).
 Inputs: wall_places.json. Usage: wall_map.py out.svg (SIZE=644x426)."""
@@ -95,8 +96,8 @@ for f in load('lines.geojson'):
         o.append(f'<polyline points="{pts}" fill="none" stroke="{PALE}" stroke-width="0.85" stroke-dasharray="0.01,1.9"/>')
 # the equator, across both pages
 ex, ey = pr(0, 34)
-o.append(f'<line x1="0" y1="{ey:.2f}" x2="{W}" y2="{ey:.2f}" stroke="{INK}" stroke-width="0.4" stroke-dasharray="3,1.6" stroke-linecap="butt"/>')
-o.append(f'<g clip-path="url(#sea)"><line x1="0" y1="{ey:.2f}" x2="{W}" y2="{ey:.2f}" stroke="#fff" stroke-width="0.4" stroke-dasharray="3,1.6" stroke-linecap="butt"/></g>')
+o.append(f'<line x1="0" y1="{ey:.2f}" x2="{W}" y2="{ey:.2f}" stroke="{INK}" stroke-width="0.35" stroke-dasharray="9,1.5,0.9,1.5" stroke-linecap="butt"/>')
+o.append(f'<g clip-path="url(#sea)"><line x1="0" y1="{ey:.2f}" x2="{W}" y2="{ey:.2f}" stroke="#fff" stroke-width="0.35" stroke-dasharray="9,1.5,0.9,1.5" stroke-linecap="butt"/></g>')
 for lat in (-4, -2, 2, 4):
     y = pr(lat, 34)[1]; o.append(f'<line x1="0" y1="{y:.2f}" x2="2.5" y2="{y:.2f}" stroke="{SOFT}" stroke-width="0.3"/><line x1="{W-2.5}" y1="{y:.2f}" x2="{W}" y2="{y:.2f}" stroke="{SOFT}" stroke-width="0.3"/>')
     text(o, 3.4, y + 0.8, f'{abs(lat)}°{"N" if lat > 0 else "S"}', 2.3, fam='Oswald', fill=SOFT)
@@ -118,6 +119,25 @@ def peak(x, y, s=1.9):
 for nm, la, lo, side in J['peaks']:
     x, y = pr(la, lo); peak(x, y)
     if nm: text(o, x + (3.2 if side == 'e' else -2.6), y + 1.1, nm, 3.1, 'start' if side == 'e' else 'end', 'Newsreader', 400, INK, True, halo=None)
+# the climb of the railway, in the empty sea: every station's miles from Mombasa and feet above the sea, as the timetable of 1906 prints them
+# (Handbook for East Africa, Uganda & Zanzibar, 1906, pp. 168-169, page images; Kenani's first figure from p. 171). Port Florence is Kisumu.
+LINE = [(0, 70), (6, 180), (16, 530), (35, 570), (44, 910), (61, 1180), (85, 1700), (103, 1830), (133, 1530), (148, 2080), (165, 2500), (185, 2900), (196, 2990), (209, 3280),
+        (229, 3350), (248, 3790), (267, 4860), (276, 5250), (288, 5350), (311, 4850), (327, 5450), (342, 6700), (352, 7340), (364, 7390), (371, 6790), (391, 6230), (409, 6460),
+        (431, 5890), (449, 5950), (461, 6990), (474, 6820), (484, 7940), (500, 7410), (518, 6220), (536, 4980), (550, 4140), (561, 3820), (578, 3650), (584, 3650)]
+def profile(o):
+    x0, x1, base, top = 534.0, 634.0, 409.0, 374.0; X = lambda m: x0 + (x1 - x0) * m / 584; Y = lambda f: base - (base - top) * f / 7940
+    text(o, x0, 354.5, 'Up from the sea by train', 5.8, 'start', 'Fraunces', 700, '#fff')
+    text(o, x0, 359.6, 'THE RAILWAY IN 1906', 3.1, 'start', 'Oswald', 600, PINK, ls=0.4)
+    text(o, x0, 364.2, 'Forty-six hours from Mombasa to Lake Victoria', 3.8, 'start', 'Newsreader', 400, '#fff', True)
+    pts = [(X(m), Y(f)) for m, f in LINE]
+    o.append(f'<path d="M{x0},{base} L{" L".join(f"{a:.2f},{b:.2f}" for a, b in pts)} L{x1},{base} Z" fill="{SOFT}"/><polyline points="{P(pts)}" fill="none" stroke="#fff" stroke-width="0.7"/>')
+    o.append(f'<line x1="{x0}" y1="{base}" x2="{x1}" y2="{base}" stroke="#fff" stroke-width="0.35"/>')
+    for nm, m, f, an, dx, up in (('Mombasa', 0, 70, 'start', 0, 0), ('Tsavo', 133, 1530, 'middle', 3.0, 2), ('Nairobi', 327, 5450, 'end', -1.6, 1), ('Molo', 484, 7940, 'middle', 0, 1), ('Kisumu', 584, 3650, 'end', 0, 0)):
+        x, y = X(m), Y(f); o.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="0.95" fill="{RED}" stroke="#fff" stroke-width="0.35"/>'); lab = f'{nm} {round(f * 0.3048):,} m'
+        if up == 2: text(o, x + dx, y + 4.7, lab, 3.1, an, 'Newsreader', 400, '#fff')
+        elif up: text(o, x + dx, y - 2.2 + (1.2 if an == 'end' else 0), lab, 3.1, an, 'Newsreader', 400, '#fff')
+        else: text(o, x + dx, base + 4.4, lab, 3.1, an, 'Newsreader', 400, '#fff')
+    text(o, (x0 + x1) / 2, base + 4.4, '940 kilometres', 3.1, 'middle', 'Newsreader', 400, PALE, True)
 # the stories, each beside its place
 import wall_icons
 for s in J['stories']:
@@ -131,11 +151,15 @@ for s in J['stories']:
         o.append(f'<g transform="translate({ix} {ly-4.4}) scale(1.1)">'); wall_icons.ICONS[s['icon']](o, c, b); o.append('</g>'); tx = lx + sgn * 13.6
     else: tx = lx + sgn * 1.4
     nm = s['name'].split('\n'); hl = None if s.get('dark') else s.get('halo', CRUMB)
-    for k, ln in enumerate(nm): text(o, tx, ly + 6.0 * k, ln, s.get('size', 5.8), an, 'Fraunces', 700, c, halo=hl, hw=1.0)
+    for k, ln in enumerate(nm): text(o, tx, ly + 6.0 * k, ln, s.get('size', 5.8), an, 'Fraunces', 700, c, halo=hl, hw=s.get('hw', 1.0))
     ly += 6.0 * (len(nm) - 1)
-    text(o, tx, ly + 4.7, s['page'].upper(), 3.1, an, 'Oswald', 600, RED if not s.get('dark') else PINK, ls=0.4, halo=hl, hw=0.9)
-    for k, ln in enumerate(s['lines']): text(o, tx, ly + 9.4 + 4.4 * k, ln, 3.8, an, 'Newsreader', 400, c, True, halo=hl, hw=0.9)
-x, y = pr(-0.15252, 37.30833); text(o, x - 0.6, y + 8.4, 'Mount Kenya, 5,199 m', 3.1, 'start', 'Newsreader', 400, INK, True)
+    text(o, tx, ly + 4.7, s['page'].upper(), 3.1, an, 'Oswald', 600, RED if not s.get('dark') else PINK, ls=0.4, halo=hl, hw=s.get('hw', 0.9))
+    for k, ln in enumerate(s['lines']): text(o, tx, ly + 9.4 + 4.4 * k, ln, 3.8, an, 'Newsreader', 400, c, True, halo=hl, hw=s.get('hw', 0.9))
+x, y = pr(-0.15252, 37.30833); text(o, x - 0.6, y + 7.2, 'Mount Kenya,', 3.1, 'start', 'Newsreader', 400, INK, True); text(o, x - 0.6, y + 11.0, '5,199 m', 3.1, 'start', 'Newsreader', 400, INK, True)
+for nm, la, lo, side, dx, dy in J['places']:                 # the name beside each red dot that is not a town
+    x, y = pr(la, lo); ox, oy, an = {'e': (1.9, 1.05, 'start'), 'w': (-1.9, 1.05, 'end'), 's': (0, 4.0, 'middle')}[side]
+    text(o, x + ox + dx, y + oy + dy, nm, 3.1, an, 'Newsreader', 400, INK)
+profile(o)
 wall_icons.furniture(o, W, H, pr, ey, MMD)
 o.append('</g>')
 if os.environ.get('FOLD'): o.append(f'<line x1="322" y1="0" x2="322" y2="{H}" stroke="{RED}" stroke-width="0.3" stroke-dasharray="3 2"/>')

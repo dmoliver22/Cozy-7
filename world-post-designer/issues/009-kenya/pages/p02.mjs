@@ -1,5 +1,5 @@
 // Issue 009 · page 2 · THE TOWER AND THE TREE · custom: a tower the height of the page in the fifth column, to scale, with a woman and a tree at
-// its foot; the numbers of the affair down the sixth column; the story in four columns at the left; Maathai's own retort across them (Press p. 217, to him in 2002); and at the
+// its foot; beside it, down the sixth column, the trees that were planted, one for each hundred thousand; the story in four columns at the left; Maathai's own retort across them (Press p. 217, to him in 2002); and at the
 // foot the government's own list of the dead of 1922 as a document.
 // Sources (V1, sections 3-7):
 // - The tower: P. Stamp, Current History, May 1991, pp. 228-229 [read]; Defending the Earth (HRW/NRDC, 1992), pp. 43-46 [read]; October 1989: Mutongi 2017 p. 209.
@@ -23,14 +23,9 @@ That is why the mothers on page 1 came to her house. A week after the police too
 On 8 October 2004 Maathai was in the village of Ihururu, handing out food, when somebody rang from Oslo on a bad line. “My God, my God,” she said. She told the people round her, most of them women, that she had won the Nobel Peace Prize. They clapped politely. Then she told them that it came with so much money that she couldn’t even count it, and they laughed out loud.`;
 const OLD = `On 16 March 1922 seven or eight thousand people stood outside the police lines in Nairobi and asked for Harry Thuku. He worked the telephone switchboard at the Treasury, he had spoken up against cuts in wages, and he was locked up inside.
 Soon after midday the crowd’s own delegates asked it to go home, and people got up to leave. Then some women called the men cowards. At about five to one there was a shot, and firing for a minute or two.`;
-const OLD2 = `The list has twenty names, spelled as the clerk spelled them, and a boy whom nobody could name. Look for the women. Binti is Swahili for daughter: Njeri, daughter of Kamau, and Miriam, daughter of Gitura. The coroner found no evidence that anyone had ordered the police to fire. He thought the firing justified. He regretted “the unfortunate interference by the women of the crowd”.
+const OLD2 = `The list has twenty names, spelled as the clerk spelled them, and a boy whom nobody could name. Look for the women. There are four: Njeri of Ewongo; Njeri, daughter of Kamau; Dinah; and Miriam, daughter of Gitura. The coroner found no evidence that anyone had ordered the police to fire. He thought the firing justified. He regretted “the unfortunate interference by the women of the crowd”.
 Kenyans remember one of the women as Muthoni Nyanjiru. The story, handed down and printed long afterwards, is that she pulled up her dress and told the men to trade it for their trousers. The report does not name her, and her name is not on the list.`;
-const NUM = [
-  ['60', 'storeys, or a few more: the reports do not agree', 38],
-  ['24', 'hours for the tree planters to get out of their office', 140],
-  ['7', 'trees, to begin with', 242],
-  ['30m', 'trees planted by her movement by 2004', 344, 58],
-];
+const P = have('p02-maathai') ? 86 : 0;                        // the portrait, when it is there, pushes the trees down (redraw p02_trees with SIZE=48.67x249 COLS=10)
 export default {
   template: 'blank',
   _layout: [
@@ -45,16 +40,19 @@ export default {
     { add: { type: 'kicker', x: 14, y: 297, w: 198.67, h: 5, color: '#B5121B', text: 'SEVENTY YEARS BEFORE' } },
     { add: { type: 'headline', x: 14, y: 303.5, w: 198.67, h: 13, size: 27, leading: 1, text: '“The women of the crowd”' } },
     { add: { type: 'image', x: 80, y: 319, w: 132.67, h: 72.5, img: 'p02-list', fit: 'cover',
-      caption: 'The government’s own list, and the government’s own word for the people it had shot.', credit: 'CMD. 1691, LONDON, 1922 · PUBLIC DOMAIN' } },
-    { add: { type: 'body', x: 14, y: 318, w: 61, h: 76, columns: 1, size: 10, leading: 1.36, justify: false, dropcap: false, text: OLD } },
-    { add: { type: 'body', x: 14, y: 395, w: 198.67, h: 49, columns: 4, gutter: 4, size: 10, leading: 1.36, justify: false, dropcap: false, text: OLD2 } },
+      caption: 'The government’s own list, and the government’s own word for the people it had shot. The red lines are ours.', credit: 'CMD. 1691, LONDON, 1922 · PUBLIC DOMAIN' } },
+    { add: { type: 'body', x: 14, y: 318, w: 61, h: 81, columns: 1, size: 10.7, leading: 1.36, justify: false, dropcap: false, text: OLD } },
+    { add: { type: 'body', x: 14, y: 399.5, w: 198.67, h: 44.5, columns: 4, gutter: 4, size: 10.7, leading: 1.36, justify: false, dropcap: false, text: OLD2 } },
     // the tower and its numbers
     { add: { type: 'image', x: 220.67, y: 37, w: 48.67, h: 408, img: 'p02-tower', fit: 'cover', showCaption: false, caption: '', credit: '' } },
-    ...(have('p02-maathai') ? [{ add: { type: 'image', x: 273.33, y: 37, w: 48.67, h: 82, img: 'p02-maathai', fit: 'cover', caption: 'Wangari Maathai in 2006.', credit: 'AGÊNCIA BRASIL · CC BY 3.0 BR' } }] : []),
-    ...NUM.slice(have('p02-maathai') ? 1 : 0).flatMap(([n, t, y, z = 74]) => [
-      { add: { type: 'headline', x: 273.33, y, w: 48.67, h: 34, size: z, leading: 1, color: '#B5121B', text: n } },
-      { add: { type: 'body', x: 273.33, y: y + (z < 70 ? 25 : 30), w: 48.67, h: 24, columns: 1, size: 11, leading: 1.32, justify: false, dropcap: false, text: t } },
-    ]),
+    ...(P ? [{ add: { type: 'image', x: 273.33, y: 37, w: 48.67, h: 82, img: 'p02-maathai', fit: 'cover', caption: 'Wangari Maathai in 2006.', credit: 'AGÊNCIA BRASIL · CC BY 3.0 BR' } }] : []),
+    { add: { type: 'kicker', x: 273.33, y: 37 + P, w: 48.67, h: 5, color: '#B5121B', text: '1977' } },
+    { add: { type: 'headline', x: 273.33, y: 43 + P, w: 48.67, h: 12, size: 28.5, leading: 1, text: 'Seven trees' } },
+    { add: { type: 'image', x: 273.33, y: 57 + P, w: 48.67, h: 9, img: 'p02-seven', fit: 'cover', showCaption: false, caption: '', credit: '' } },
+    { add: { type: 'kicker', x: 273.33, y: 74 + P, w: 48.67, h: 5, color: '#B5121B', text: '2004' } },
+    { add: { type: 'headline', x: 273.33, y: 80 + P, w: 48.67, h: 12, size: 31, leading: 1, text: '30 million' } },
+    { add: { type: 'body', x: 273.33, y: 93 + P, w: 48.67, h: 12, columns: 1, size: 11, leading: 1.32, justify: false, dropcap: false, text: 'Here one tree stands for a hundred thousand.' } },
+    { add: { type: 'image', x: 273.33, y: 110 + P, w: 48.67, h: 335 - P, img: 'p02-trees', fit: 'cover', showCaption: false, caption: '', credit: '' } },
     { add: { type: 'image', x: 10, y: 449, w: 312, h: 16, img: 'p02-kanga', fit: 'cover', showCaption: false, caption: '', credit: '' } },
   ],
 };

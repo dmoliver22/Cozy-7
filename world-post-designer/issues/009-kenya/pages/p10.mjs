@@ -1,6 +1,6 @@
-// Issue 009 · page 10 · TWO FLAGS ON ONE MOUNTAIN · custom: a triptych under a night mountain. The mountain runs the width of the page with both
-// headlines in its sky and both routes on its slopes; beneath it the prisoners' story at the left, Munyao's at the right, and between them a
-// photograph of the mountain and the man who joins the two.
+// Issue 009 · page 10 · TWO FLAGS ON ONE MOUNTAIN · custom: a triptych. The mountain itself in the middle, in colour, with a white line from each
+// flag to its own peak and a headline on either side; beneath it the prisoners' story at the left, Munyao's at the right, and between them
+// Melhuish's photograph and the man who joins the two. The photograph: Franco Pecchio, 31 December 2008, CC BY 2.0; the peaks named by him, left to right.
 // Sources (V3, Q1-Q2, and B, story 1):
 // - Felice Benuzzi, No Picnic on Mount Kenya (Readers Union / Kimber, 1953), pp. 19-22, 34-35, 46, 48-50, 62-63, 150, 157-159, 172-174, 187-197, 203-211;
 //   footnote p. 137 and p. 169 for Firmin [page images for 34, 48-50, 62-63, 137, 169, 173, 189, 209, 210; the rest in the scan's text]. In copyright: short quotations.
@@ -11,9 +11,9 @@
 // Not printed: ages; hospital bills; snowstorms; fireworks; which twin summit; "midnight"; that Firmin himself took the flag down; the state funeral; the two friends' names (Robert Chambers and Denis Rutovitz); the argument about the summits.
 const OUT = `At five past twelve on Sunday 24 January 1943 a man who was dressed like a British officer walked up to the garden gate of a prison camp at Nanyuki. He unlocked it. “Come on! Quick!” he shouted, in English, at three prisoners with shovels. The three walked out. The man locked the gate behind them and strolled away. He was a prisoner too.
 The camp held Italians, and from between the huts, on a clear morning, you could see Mount Kenya. Felice Benuzzi had been looking at it for eight months. He was not trying to get home. He wanted to climb the mountain and come back.
-Everything had to be made. The key was copied from a print in a lump of tar, and would not turn until somebody thought of oiling it. The spikes for their boots were cut from the mudguards of a scrapped car, with rings from the camp’s own wire fence. The ropes had held up bed-nets. Giovanni Balletto, a doctor, could climb. Enzo Barsotti could not, and he had a fever on the day. “It’s all right,” he said. “I have left my will in my barrack.”
+Everything had to be made. The key was copied from a print in a lump of tar, and would not turn until somebody thought of oiling it. The spikes for their boots were cut from the mudguards of a scrapped car. Giovanni Balletto, a doctor, could climb. Enzo Barsotti could not, and he had a fever on the day. “It’s all right,” he said. “I have left my will in my barrack.”
 They left a letter as well. They would be back within fourteen days, it said. “We regret causing you this bother.”
-On 4 February Benuzzi and Balletto tried the highest peak, and a blizzard turned them back. Two days later they stood on the third peak, Point Lenana, with an Italian flag that had come up in three pieces, one of them in a hat. They put their names in a bottle and left it there.
+A blizzard turned them back from the highest peak. Two days later, on 6 February, they stood on the third peak, Point Lenana, with an Italian flag that had come up in three pieces, one of them in a hat. They put their names in a bottle and left it there.
 On the way down the food ran out. Benuzzi had hidden one biscuit. They cut it in three, and each piece was the size of a fingernail. “It tasted heavenly.” Lower down, two Kenyans gave them a drink that smelled of honey. Benuzzi was sure that they were after the reward for escaped prisoners. They asked for soap and razor blades, and said goodbye.
 Before dawn on 10 February the three crept back into the camp under the sentry towers. They slept, ate, had their hair cut, put on ironed clothes and went to see the British officer. “Good morning!” they said.
 The punishment was twenty-eight days in the cells. The commandant let them out after seven. He had, he told them, “appreciated our sporting effort”. From the window of the cell you could see the mountain.`;
@@ -28,20 +28,28 @@ export default {
   template: 'blank',
   _layout: [
     { add: { type: 'sectionhead', x: 10, y: 19, w: 312, h: 15, text: 'TWO FLAGS ON ONE MOUNTAIN', sub: 'Mount Kenya, 1943 to 2010' } },
-    { add: { type: 'image', x: 10, y: 37, w: 312, h: 152, img: 'p10-mountain', fit: 'cover', showCaption: false, caption: '', credit: '' } },
-    { add: { type: 'headline', x: 15, y: 42, w: 122, h: 40, size: 33, leading: 1.02, color: '#ffffff', text: 'They broke out of prison\nto climb it. Then they\nbroke back in' } },
-    { add: { type: 'headline', x: 219, y: 42, w: 101, h: 40, size: 33, leading: 1.02, color: '#ffffff', text: 'The cook who\ncarried up his\ncountry’s flag' } },
-    { add: { type: 'body', x: 10, y: 190.2, w: 312, h: 5, columns: 1, size: 9.4, leading: 1.2, justify: false, dropcap: false, color: '#6b665c', text: 'The mountain is drawn by the paper: a likeness, not a survey. The routes are only a sketch.' } },
-    { add: { type: 'body', x: 10, y: 198, w: 101.33, h: 247, columns: 2, gutter: 4, size: 10.7, leading: 1.38, justify: false, dropcap: true, text: OUT } },
-    { add: { type: 'image', x: 115.33, y: 198, w: 101.33, h: 146, img: 'p10-face', fit: 'cover',
-      caption: 'The eastern face of Mount Kenya. J. D. Melhuish took the photograph. Benuzzi thanks him in his book.', credit: 'GREGORY, 1921 · PUBLIC DOMAIN' } },
+    { add: { type: 'headline', x: 10, y: 37, w: 76, h: 72, size: 37, leading: 1.02, text: 'They broke\nout of prison\nto climb it.\nThen they\nbroke back in' } },
+    { add: { type: 'deck', x: 10, y: 113, w: 74, h: 32, size: 13, text: 'In 1943 three Italian prisoners of war let themselves out of a British camp. They had a flag in three pieces.' } },
+    { add: { type: 'image', x: 89, y: 37, w: 154, h: 117, img: 'p10-peaks', fit: 'cover',
+      caption: 'Mount Kenya. Point Lenana, 4,985 metres, is on the left. The twin summits on the right are Nelion and, just beyond it, Batian, the highest: 5,199 metres.', credit: 'FRANCO PECCHIO, 2008 · CC BY 2.0' } },
+    { add: { type: 'rule', x: 113.6, y: 58, w: 1, h: 15.5, orientation: 'v', thickness: 0.5, color: '#ffffff' } },
+    { add: { type: 'kicker', x: 94, y: 43, w: 60, h: 5, style: 'plain', size: 10, color: '#ffffff', text: '6 FEBRUARY 1943' } },
+    { add: { type: 'body', x: 94, y: 48.5, w: 62, h: 10, columns: 1, size: 11, leading: 1.25, justify: false, dropcap: false, color: '#ffffff', text: 'The Italian flag, in three pieces' } },
+    { add: { type: 'rule', x: 190.4, y: 57, w: 1, h: 8, orientation: 'v', thickness: 0.5, color: '#ffffff' } },
+    { add: { type: 'kicker', x: 171, y: 41, w: 70, h: 5, style: 'plain', size: 10, color: '#ffffff', text: 'EARLY 1959' } },
+    { add: { type: 'body', x: 171, y: 46.5, w: 70, h: 10, columns: 1, size: 11, leading: 1.25, justify: false, dropcap: false, color: '#ffffff', text: 'An old T-shirt on a bamboo pole' } },
+    { add: { type: 'headline', x: 247, y: 37, w: 75, h: 72, size: 37, leading: 1.02, text: 'The cook\nwho carried\nup his\ncountry’s\nflag' } },
+    { add: { type: 'deck', x: 247, y: 113, w: 74, h: 32, size: 13, text: 'Kisoi Munyao climbed it in 1959 with an old shirt. In 1963 he went back with the real thing.' } },
+    { add: { type: 'body', x: 10, y: 160, w: 101.33, h: 285, columns: 2, gutter: 4, size: 11.6, leading: 1.38, justify: false, dropcap: true, text: OUT } },
+    { add: { type: 'image', x: 115.33, y: 160, w: 101.33, h: 184, img: 'p10-face', fit: 'cover',
+      caption: 'The eastern face of Mount Kenya. J. D. Melhuish took the photograph. Benuzzi thanks him in his book.', credit: 'GREGORY, 1921 · PUBLIC DOMAIN' } },
     { add: { type: 'box', x: 115.33, y: 348, w: 101.33, h: 97, fill: '#f3eee2', border: 0 } },
     { add: { type: 'kicker', x: 119.33, y: 351, w: 93.33, h: 5, color: '#B5121B', text: 'THE MAN IN THE MIDDLE' } },
     { add: { type: 'headline', x: 119.33, y: 357.5, w: 93.33, h: 20, size: 18.4, leading: 1.04, text: 'He helped bring one flag down, and\ntaught the man with the other' } },
     { add: { type: 'body', x: 119.33, y: 380, w: 93.33, h: 63, columns: 2, gutter: 4, size: 11.6, leading: 1.37, justify: false, dropcap: false, text: MID } },
-    { add: { type: 'body', x: 220.67, y: 198, w: 101.33, h: 188, columns: 2, gutter: 4, size: 10.7, leading: 1.38, justify: false, dropcap: true, text: UP } },
-    { add: { type: 'headline', x: 220.67, y: 375, w: 101.33, h: 62, size: 50, leading: 1.02, color: '#B5121B', text: '“Kenya,\nKenyatta, the\nflag is flying”' } },
-    { add: { type: 'body', x: 220.67, y: 438.5, w: 101.33, h: 7, columns: 1, size: 10.7, leading: 1.3, justify: false, dropcap: false, text: 'Kisoi Munyao, from the top, in December 1963' } },
+    { add: { type: 'body', x: 220.67, y: 160, w: 101.33, h: 212, columns: 2, gutter: 4, size: 11.6, leading: 1.38, justify: false, dropcap: true, text: UP } },
+    { add: { type: 'headline', x: 220.67, y: 375, w: 101.33, h: 62, size: 50, leading: 1.02, color: '#B5121B', text: '“Kenya,\nKenyatta, the\nflag is flying.”' } },
+    { add: { type: 'body', x: 220.67, y: 438.5, w: 101.33, h: 7, columns: 1, size: 11, leading: 1.3, justify: false, dropcap: false, text: 'Kisoi Munyao, from the top, in December 1963' } },
     { add: { type: 'image', x: 10, y: 449, w: 312, h: 16, img: 'p10-kanga', fit: 'cover', showCaption: false, caption: '', credit: '' } },
   ],
 };

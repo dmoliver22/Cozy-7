@@ -50,8 +50,8 @@
   ],
   [
    "Indian Ocean",
-   584,
-   376,
+   600,
+   322,
    8,
    "Newsreader",
    400,
@@ -210,7 +210,9 @@
    "Nairobi",
    -1.2833,
    36.8167,
-   "w"
+   "w",
+   -7.0,
+   -5.2
   ],
   [
    "Kisumu",
@@ -222,7 +224,7 @@
    "Nyeri",
    -0.4201,
    36.9476,
-   "e"
+   "w"
   ],
   [
    "Garissa",
@@ -243,8 +245,8 @@
    3.5266,
    39.0561,
    "e",
-   0.6,
-   3.0
+   1.0,
+   -3.4
   ],
   [
    "Lodwar",
@@ -256,7 +258,7 @@
    "Isiolo",
    0.3546,
    37.5822,
-   "e"
+   "w"
   ],
   [
    "Voi",
@@ -370,7 +372,8 @@
     "A boy who died here about",
     "1.5 million years ago"
    ],
-   "anchor": "end"
+   "anchor": "end",
+   "hw": 3.0
   },
   {
    "at": [
@@ -385,10 +388,11 @@
    "name": "He got up",
    "page": "page 13",
    "lines": [
-    "Kipchoge Keino ran",
-    "six races in eight days"
+    "He ran in Mexico. The farm where he",
+    "and Phyllis took in orphans was here"
    ],
-   "anchor": "end"
+   "anchor": "end",
+   "hw": 3.0
   },
   {
    "at": [
@@ -397,7 +401,7 @@
    ],
    "label": [
     104,
-    186
+    182
    ],
    "icon": "fire",
    "name": "Riddles by the fire",
@@ -406,7 +410,8 @@
     "But you may only",
     "ask them after dark"
    ],
-   "anchor": "end"
+   "anchor": "end",
+   "hw": 3.0
   },
   {
    "at": [
@@ -424,13 +429,7 @@
     "He took his own food",
     "to the election"
    ],
-   "anchor": "end",
-   "elbow": [
-    [
-     238,
-     270
-    ]
-   ]
+   "anchor": "end"
   },
   {
    "at": [
@@ -474,7 +473,7 @@
     36.8167
    ],
    "label": [
-    186,
+    192,
     312
    ],
    "icon": "bag",
@@ -706,5 +705,87 @@
    "anchor": "start",
    "dark": 1
   }
+ ],
+ "places": [
+  [
+   "Nariokotome",
+   4.10985,
+   35.71441,
+   "s",
+   -4.6,
+   1.6
+  ],
+  [
+   "Kapsabet",
+   0.201,
+   35.098,
+   "e",
+   1.2,
+   0.6
+  ],
+  [
+   "Dandora",
+   -1.2461,
+   36.8936,
+   "e",
+   1.2,
+   0
+  ],
+  [
+   "Kitengela",
+   -1.47612,
+   36.96144,
+   "e",
+   1.4,
+   0
+  ],
+  [
+   "Kimaa",
+   -1.95759,
+   37.25673,
+   "e",
+   1.2,
+   -1.2
+  ],
+  [
+   "Tsavo",
+   -2.99783,
+   38.45846,
+   "e",
+   1.0,
+   -2.2
+  ],
+  [
+   "Nanyuki",
+   0.00624,
+   37.07398,
+   "w",
+   -1.0,
+   -1.4
+  ],
+  [
+   "Hola",
+   -1.48256,
+   40.03341,
+   "w",
+   -1.0,
+   0.6
+  ],
+  [
+   "San Marco",
+   -2.938,
+   40.213,
+   "w",
+   -1.6,
+   0
+  ],
+  [
+   "Panga ya Saidi",
+   -3.678,
+   39.736,
+   "w",
+   -1.0,
+   0
+  ]
  ]
 }

@@ -1,5 +1,5 @@
 """Issue 009 page 14: a cooking pot on three stones, the answer to the riddle on its rim (Beech, 1918, no. 12). The recipe is set inside the pot and the
-regulars inside the stones. Usage: p14_hearth.py out.svg (SIZE=312x335); WHICH=noon the metre stick, to scale; WHICH=work the prices as hours."""
+regulars inside the stones. Usage: p14_hearth.py out.svg (SIZE=312x335); WHICH=noon the shadow of the metre stick from above, one third of its true length; WHICH=work the prices as hours."""
 import math, os, sys, random
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import start, finish, text, INK, RED, SOFT, PALE, SAND, CRUMB, CLAY, GRAVEL, PINK
@@ -39,14 +39,17 @@ if WHICH == 'hearth':
         o.append('</g>')
     finish(o, sys.argv[1], 'hearth')
 elif WHICH == 'noon':
+    # the shadow alone, seen from straight above, at a third of its real length; the red dot is the top of the stick
     W, H, o = start('80x35'); del o[2]; o[1] = f'<rect width="{W}" height="{H}" fill="{SAND}"/>'
-    gy = 27; S = 0.21                                       # 1 cm = 0.21 mm, sticks and shadows alike
-    o.append(f'<line x1="0" y1="{gy}" x2="{W}" y2="{gy}" stroke="{INK}" stroke-width="0.35"/>')
+    S = 10 / 3; w = 4.4
     for i, (d, sh) in enumerate((('1 Sept', 16.9), ('15 Sept', 7.6), ('23 Sept', 2.1), ('26 Sept', 0.1))):
-        x = 9 + i * 20.5; col = RED if i == 3 else INK
-        o.append(f'<rect x="{x}" y="{gy-100*S:.2f}" width="1.1" height="{100*S}" fill="{col}"/>')
-        if sh > 1: o.append(f'<rect x="{x+1.1}" y="{gy-0.55}" width="{sh*S:.2f}" height="1.1" fill="{SOFT}"/>')
-        text(o, x + 0.55, gy + 4, d, 2.7, 'middle', 'Oswald', 500, col); text(o, x + 0.55, gy + 7.2, f'{round(sh)} cm' if sh > 1 else '1 mm', 2.7, 'middle', 'Newsreader', 400, col, True)
+        y = 4.2 + i * 8.7; x = 14.5; L = sh * S
+        text(o, 0, y + 1.3, d, 3.5, 'start', 'Oswald', 600, INK)
+        if L > 1: o.append(f'<rect x="{x}" y="{y-w/2}" width="{L:.2f}" height="{w}" fill="{INK}"/>')
+        o.append(f'<circle cx="{x}" cy="{y}" r="{w/2+0.35:.2f}" fill="{RED}"/>')
+        lab = f'{round(sh)} centimetres' if i == 1 else f'{round(sh)} cm' if sh > 1 else 'one millimetre'
+        if L > 40: text(o, x + L - 2, y + 1.25, lab, 3.4, 'end', 'Newsreader', 600, '#fff')
+        else: text(o, x + max(L, w / 2) + 2, y + 1.25, lab, 3.4, 'start', 'Newsreader', 600, RED if i == 3 else INK)
     finish(o, sys.argv[1], 'noon')
 else:
     W, H, o = start('80x56'); del o[2]; o[1] = f'<rect width="{W}" height="{H}" fill="{SAND}"/>'

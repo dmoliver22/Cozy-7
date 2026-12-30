@@ -21,7 +21,7 @@ const LIGHTS = `Richard Turere had the same trouble, more than a hundred years l
 He tried fire. It only helped the lions to see the cows. He tried a scarecrow. By the second night they had seen through it. Then he walked round the cowshed one night with a torch, and no lions came. They were afraid, he worked out, of a light that moved.
 He knew some electronics, because he had taken his mother’s new radio to pieces (“that day she almost killed me”). He found an old car battery, some torch bulbs, and the box that makes a motorcycle’s indicators blink. He wired them round the pen, facing out, with a solar panel to charge the battery. Now the lions saw somebody walking about all night with a torch. “But I was sleeping in my bed.”
 A study published in 2018 looked at forty-three pens near the park. Before the lights, lions had attacked them 184 times. Afterwards, seven. The lions did not give up. They went to pens with no lights, and they began to come by day.
-In 2013 he told all this to an audience in California. What would he invent next? An electric fence, he said. “I know electric fences are already invented, but I want to make mine.” He had tried once already. “I stopped because it gave me a shock.”`;
+In 2013 he told all this to an audience in California. What would he invent next? An electric fence of his own, he said. He had tried once already. “I stopped because it gave me a shock.”`;
 export default {
   template: 'blank',
   _layout: [

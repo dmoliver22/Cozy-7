@@ -5,12 +5,12 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import start, finish, text, INK, RED, SOFT, PALE, SAND, CRUMB
 W, H, o = start('312x314'); del o[2]
-TAB = 7.5; H7 = [30, 44, 75, 33, 33, 34, 57.5]
-DATES = ['DECEMBER 1953', 'IN THE EMERGENCY', '4 JUNE 1956', '4 MARCH 1959', '1961', 'JULY 2012', '6 JUNE 2013']
+TAB = 7.5; H7 = [30, 75, 44, 33, 33, 34, 57.5]
+DATES = ['DECEMBER 1953', '4 JUNE 1956', 'JUNE 1957', '4 MARCH 1959', '1961', 'JULY 2012', '6 JUNE 2013']
 tw = 58; step = (W - tw - 0.6) / 6
 y = TAB
 for i, (h, d) in enumerate(zip(H7, DATES)):
-    red = i in (1, 6); f = {1: RED, 6: INK}.get(i, SAND if i % 2 == 0 else CRUMB); s = f if red else PALE
+    red = i in (2, 6); f = {2: RED, 6: INK}.get(i, SAND if i % 2 == 0 else CRUMB); s = f if red else PALE
     x = 0.3 + i * step; b = H - 0.3
     o.append(f'<path d="M0.3,{y} H{x:.2f} l2.6,{-TAB+1.2} q0.5,-1 1.6,-1 H{x+tw-4.2:.2f} q1.1,0 1.6,1 l2.6,{TAB-1.2} H{W-0.3} V{b} H0.3 Z" fill="{f}" stroke="{s}" stroke-width="0.4" stroke-linejoin="round"/>')
     c = '#fff' if red else INK

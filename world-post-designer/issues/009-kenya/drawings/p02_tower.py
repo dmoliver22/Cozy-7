@@ -11,18 +11,18 @@ W, H, o = start('48.67x408'); del o[2]
 G0 = H - 15.0                                             # the ground
 N = 60; FL = (G0 - 13.0) / N; M = FL / 3.5                # mm per storey, mm per metre
 tx, tw = 0.4, 21.0
-o.append(f'<rect x="{tx}" y="{G0 - N*FL:.2f}" width="{tw}" height="{N*FL:.2f}" fill="{SAND}"/>')
+o.append(f'<rect x="{tx}" y="{G0 - N*FL:.2f}" width="{tw}" height="{N*FL:.2f}" fill="{GRAVEL}"/>')
 for k in range(N + 1):
     y = G0 - k * FL; ten = k % 10 == 0
-    o.append(f'<line x1="{tx}" y1="{y:.2f}" x2="{tx+tw}" y2="{y:.2f}" stroke="{INK if ten else SOFT}" stroke-width="{0.4 if ten else 0.25}" stroke-dasharray="1.1,0.9" stroke-linecap="butt"/>')
+    o.append(f'<line x1="{tx}" y1="{y:.2f}" x2="{tx+tw}" y2="{y:.2f}" stroke="{INK}" stroke-width="{0.55 if ten else 0.25}" stroke-dasharray="1.1,0.9" stroke-linecap="butt"/>')
     if k < N:
-        for j in range(5): o.append(f'<rect x="{tx + 1.7 + j*3.82:.2f}" y="{y - FL*0.78:.2f}" width="2.3" height="{FL*0.52:.2f}" fill="#fff" stroke="{SOFT}" stroke-width="0.2"/>')
+        for j in range(5): o.append(f'<rect x="{tx + 1.7 + j*3.82:.2f}" y="{y - FL*0.78:.2f}" width="2.3" height="{FL*0.52:.2f}" fill="{CRUMB}" stroke="{INK}" stroke-width="0.2"/>')
     if ten and k: text(o, tx + tw + 1.6, y + 1.2, str(k), 3.6, 'start', 'Oswald', 500, SOFT)
 for x in (tx, tx + tw): o.append(f'<line x1="{x}" y1="{G0 - N*FL:.2f}" x2="{x}" y2="{G0}" stroke="{INK}" stroke-width="0.45" stroke-dasharray="1.1,0.9" stroke-linecap="butt"/>')
 text(o, tx, G0 - N * FL - 6.6, 'ABOUT SIXTY', 3.4, 'start', 'Oswald', 700, INK, ls=0.4); text(o, tx, G0 - N * FL - 2.2, 'STOREYS', 3.4, 'start', 'Oswald', 700, INK, ls=0.4)
 # the statue, a blank block on a plinth
 sx = tx + tw + 2.6; sh = 4 * FL
-o.append(f'<rect x="{sx}" y="{G0 - sh:.2f}" width="7.5" height="{sh:.2f}" fill="{SAND}" stroke="{SOFT}" stroke-width="0.35" stroke-dasharray="1.1,0.9"/>')
+o.append(f'<rect x="{sx}" y="{G0 - sh:.2f}" width="7.5" height="{sh:.2f}" fill="{GRAVEL}" stroke="{INK}" stroke-width="0.4" stroke-dasharray="1.1,0.9"/>')
 for k, s in enumerate(('a statue of', 'the President,', 'four storeys', 'high')): text(o, tx + tw + 1.6, G0 - sh - 13.4 + k * 3.5, s, 2.9, 'start', 'Newsreader', 400, SOFT, True)
 # the ground, the tree and the woman, solid
 o.append(f'<line x1="0" y1="{G0}" x2="{W}" y2="{G0}" stroke="{INK}" stroke-width="1.6"/>')

@@ -1,9 +1,14 @@
 """Issue 009 page 5: a scale of years down the middle of the page, today at the head, 1,600,000 years ago at the foot, all to one scale.
-Mtoto: about 78,000 years (Nature, 2021). The boy: 1.5 to 1.6 million (Smithsonian; Leakey Foundation). The disc: 30.6 mm, the size of an American
-fifty-cent piece, "no larger than" which the first piece of skull was (Harris, Terra, 1986). Usage: p05_years.py out.svg (SIZE=32x408)."""
+Mtoto: about 78,000 years (Nature, 2021). The boy: 1.5 to 1.6 million (Smithsonian; Leakey Foundation). WHICH=disc: a disc of 30.6 mm, the size of an American
+fifty-cent piece, "no larger than" which the first piece of skull was (Harris, Terra, 1986), set in the story itself. Usage: p05_years.py out.svg (SIZE=32x408)."""
 import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import start, finish, text, INK, RED, SOFT, PALE, SAND, CRUMB, CLAY, GRAVEL
+if os.environ.get('WHICH') == 'disc':
+    W, H, o = start('30.6x30.6'); del o[2]; r = 15.3
+    o.append(f'<circle cx="{r}" cy="{r}" r="{r}" fill="{INK}"/>')
+    for i, t in enumerate(('The first piece', 'of the boy', 'was no larger', 'than this.')): text(o, r, r - 5.4 + 4.4 * i, t, 3.5, 'middle', 'Newsreader', 400, '#fff', True)
+    finish(o, sys.argv[1], 'disc'); sys.exit()
 W, H, o = start('32x408'); del o[2]
 Y0, Y1 = 3.0, H - 2.0; k = (Y1 - Y0) / 1_600_000; Y = lambda a: Y0 + a * k; cx = W / 2; bw = 5.0
 o.append(f'<rect x="{cx-bw/2}" y="{Y0}" width="{bw}" height="{Y1-Y0}" fill="{CLAY}"/>')
@@ -24,6 +29,4 @@ def para(y, lines, size=3.3, fill=SOFT):
     for i, t in enumerate(lines): text(o, cx, y + 4.3 * i, t, size, 'middle', 'Newsreader', 400, fill, True)
 para(62, ('Each step down', 'is a hundred', 'thousand years.'))
 para(178, ('A long human life', 'would be a fiftieth', 'of a millimetre.'))
-r = 15.3; cy = 330; o.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{INK}"/>')
-for i, t in enumerate(('The first piece', 'of the boy', 'was no larger', 'than this.')): text(o, cx, cy - 5.4 + 4.4 * i, t, 3.5, 'middle', 'Newsreader', 400, '#fff', True)
 finish(o, sys.argv[1], 'years')

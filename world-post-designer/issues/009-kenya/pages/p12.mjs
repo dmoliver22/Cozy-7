@@ -11,7 +11,7 @@
 // - The plan: António Bocarro and Pedro Barreto de Resende, Livro das plantas de todas as fortalezas..., 1635, public library of Évora, seen in the library's own small copy
 //   (1,024 px); the full-size copy is on the list for the user.
 // Not printed: "two days" as a fact; 15 March; fifty women; every Portuguese dead; the feast as Easter; the blown-up treasure hunters; the first prince; the red coat.
-const STORY = `One midnight in September 1697 a messenger came out of Fort Jesus, in Mombasa, to a Portuguese warship that had just fought its way in to save it. He carried a note from Prince Dau of Faza, a Swahili town up the coast. The governor was dead, it said. So were nearly all his men. The prince was holding the fort for the King of Portugal, with seventeen Swahili, four other Africans, a few women and a Portuguese boy of eleven.
+const STORY = `One midnight in September 1697 a messenger came out of Fort Jesus, in Mombasa, to a Portuguese warship that had just fought its way in to save it. He carried a note from Prince Dau of Faza, a Swahili town up the coast. The governor was dead, it said. So were nearly all his men. The prince was holding the fort for the King of Portugal. Those left alive in it were seventeen Swahili, four other Africans, a few women and a Portuguese boy of eleven.
 The officers thought that it was a trick.
 It was true. Eighteen months before, seven ships had come from Oman, in Arabia, with 3,000 men to throw the Portuguese out. The governor had fifty soldiers. He had orders to let nobody but Christians inside the walls, and he let the townspeople in all the same. Nearly all of them were Swahili Muslims, and they held the walls for a Christian king whom none of them had ever seen. Then fever and hunger did what the guns had not.
 Prince Dau had better reasons than most to give up. His brother was in the enemy’s camp. His mother was the enemy’s hostage. He was offered good terms, more than once, and refused them “in short, dry, and resolute words”.
@@ -34,8 +34,8 @@ export default {
       caption: 'Mombasa in 1635, sixty years before the siege: the fort, the town beside it, and palm trees behind.',
       credit: 'ANTÓNIO BOCARRO AND PEDRO BARRETO DE RESENDE · PUBLIC LIBRARY OF ÉVORA · PUBLIC DOMAIN' } },
     { add: { type: 'headline', x: 168, y: 186, w: 154, h: 48, size: 42, leading: 1.04, color: '#B5121B', text: '“If they are coming tomorrow, they may as well come today.”' } },
-    { add: { type: 'body', x: 168, y: 235, w: 154, h: 7, columns: 1, size: 11, leading: 1.3, justify: false, dropcap: false, text: 'The governor of Fort Jesus, 12 December 1698' } },
-    { add: { type: 'kicker', x: 10, y: 246, w: 312, h: 5, color: '#B5121B', text: 'HOW MANY WERE LEFT INSIDE · ONE DOT IS ONE PERSON, AND THE RED ONES ARE PORTUGUESE' } },
+    { add: { type: 'body', x: 168, y: 235, w: 154, h: 7, columns: 1, size: 11, leading: 1.3, justify: false, dropcap: false, text: 'The last governor of Fort Jesus, on his last evening, 12 December 1698' } },
+    { add: { type: 'kicker', x: 10, y: 246, w: 312, h: 5, color: '#B5121B', text: 'HOW MANY WERE LEFT INSIDE · ONE DOT IS ONE PERSON, THE RED ONES ARE PORTUGUESE' } },
     { add: { type: 'image', x: 10, y: 254.5, w: 312, h: 104, img: 'p12-inside', fit: 'cover', showCaption: false, caption: '', credit: '' } },
     { add: { type: 'box', x: 10, y: 363, w: 312, h: 82, fill: '#f3eee2', border: 0 } },
     { add: { type: 'kicker', x: 16, y: 367, w: 92, h: 5, color: '#B5121B', text: 'THIRTY YEARS LATER' } },

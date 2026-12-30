@@ -25,15 +25,15 @@ But look up the 10,000 metres of 1968. The official result still says that he di
 And he was not the runner in the family, he told reporters in 1972. That was his father, who used to chase zebras across the savannah. Now and then he caught one by the tail.`;
 const PORTRAIT = [
     { add: { type: 'headline', x: 10, y: 408, w: 154, h: 31, size: 37, leading: 1.02, color: '#B5121B', text: '“He is the fastest man I have ever seen.”' } },
-    { add: { type: 'body', x: 10, y: 438.5, w: 154, h: 7, columns: 1, size: 11, leading: 1.3, justify: false, dropcap: false, text: 'Kipchoge Keino, on his father' } },
+    { add: { type: 'body', x: 10, y: 438.5, w: 154, h: 7, columns: 1, size: 11, leading: 1.3, justify: false, dropcap: false, text: 'Kipchoge Keino, in 1972. He was not talking about a runner' } },
     { add: { type: 'image', x: 168, y: 267, w: 154, h: 178, img: 'p13-keino', fit: 'cover', caption: 'Kipchoge Keino in 2014.', credit: 'RALF ROLETSCHEK · CC BY 3.0' } },
 ];
-// until the photograph comes: his father's zebras, and his line about him, large
+// until the photograph comes: the stripes of his father's zebras, and his line about him, large; the story keeps the joke for its end
 const STRIPES = [
-    { add: { type: 'image', x: 168, y: 267, w: 154, h: 178, img: 'p13-zebra', fit: 'cover', showCaption: false, caption: '', credit: '' } },
-    { add: { type: 'box', x: 180, y: 300, w: 130, h: 112, fill: '#faf7ef', border: 1.2, borderColor: 'ink' } },
-    { add: { type: 'headline', x: 188, y: 309, w: 116, h: 82, size: 57, leading: 1.02, color: '#B5121B', text: '“He is the fastest man I have ever seen.”' } },
-    { add: { type: 'body', x: 188, y: 398, w: 114, h: 9, columns: 1, size: 12, leading: 1.3, justify: false, dropcap: false, text: 'Kipchoge Keino, on his father' } },
+    { add: { type: 'image', x: 115.33, y: 267, w: 206.67, h: 178, img: 'p13-zebra', fit: 'cover', showCaption: false, caption: '', credit: '' } },
+    { add: { type: 'box', x: 131, y: 305, w: 175.33, h: 102, fill: '#faf7ef', border: 1.2, borderColor: 'ink' } },
+    { add: { type: 'headline', x: 141, y: 314, w: 160, h: 72, size: 61, leading: 1.02, color: '#B5121B', text: '“He is the fastest\nman I have\never seen.”' } },
+    { add: { type: 'body', x: 141, y: 392, w: 156, h: 9, columns: 1, size: 12, leading: 1.3, justify: false, dropcap: false, text: 'Kipchoge Keino, in 1972. He was not talking about a runner' } },
 ];
 export default {
   template: 'blank',
@@ -45,7 +45,7 @@ export default {
     { add: { type: 'body', x: 10, y: 201.5, w: 312, h: 5, columns: 1, size: 9.4, leading: 1.3, justify: false, dropcap: false, color: '#6b665c', text: 'A running track of today’s standard size, to scale. At the finish: how far Keino was ahead of Jim Ryun on the second Sunday, by our own sum.' } },
     { add: { type: 'kicker', x: 10, y: 211, w: 312, h: 5, color: '#B5121B', text: 'KEINO’S WEEK · EACH RED BAR IS A RACE, DRAWN TO ITS LENGTH; EACH DIVISION IS ONE LAP' } },
     { add: { type: 'image', x: 10, y: 219, w: 312, h: 42, img: 'p13-week', fit: 'cover', showCaption: false, caption: '', credit: '' } },
-    { add: { type: 'body', x: 10, y: 267, w: 154, h: have('p13-keino') ? 138 : 179, columns: 3, gutter: 4, size: have('p13-keino') ? 11.9 : 13, leading: 1.38, justify: false, dropcap: false, text: WEEK } },
+    { add: { type: 'body', x: 10, y: 267, w: have('p13-keino') ? 154 : 101.33, h: have('p13-keino') ? 138 : 179, columns: have('p13-keino') ? 3 : 2, gutter: 4, size: 11.6, leading: 1.38, justify: false, dropcap: false, text: WEEK } },
     ...(have('p13-keino') ? PORTRAIT : STRIPES),
     { add: { type: 'image', x: 10, y: 449, w: 312, h: 16, img: 'p13-kanga', fit: 'cover', showCaption: false, caption: '', credit: '' } },
   ],
