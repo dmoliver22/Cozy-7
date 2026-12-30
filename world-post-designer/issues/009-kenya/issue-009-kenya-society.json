@@ -14,10 +14,10 @@
  "accent": "#0E7C7B",
  "pages": [
   {
-   "id": "0c08icvc027",
+   "id": "reon4jx864a",
    "blocks": [
     {
-     "id": "kzfjaair029",
+     "id": "71lzbzu964b",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -33,7 +33,7 @@
      "color": "ink"
     },
     {
-     "id": "etmpjqvq029",
+     "id": "k8mgd9yf64c",
      "type": "masthead",
      "x": 10,
      "y": 10,
@@ -51,7 +51,7 @@
      "color": "ink"
     },
     {
-     "id": "2xzeqq3h029",
+     "id": "zywqafpj64c",
      "type": "edition",
      "x": 10,
      "y": 58,
@@ -67,7 +67,7 @@
      "align": "left"
     },
     {
-     "id": "al21dgy7029",
+     "id": "uczk0bga64c",
      "type": "dateline",
      "x": 10,
      "y": 116,
@@ -82,7 +82,7 @@
      "align": "left"
     },
     {
-     "id": "bmwqbz3c029",
+     "id": "qge9x8gi64c",
      "type": "headline",
      "x": 10,
      "y": 123.5,
@@ -100,7 +100,7 @@
      "color": "ink"
     },
     {
-     "id": "w5jiguiy029",
+     "id": "lqi94anb64c",
      "type": "deck",
      "x": 10,
      "y": 185,
@@ -116,7 +116,7 @@
      "color": "ink"
     },
     {
-     "id": "k61bep81029",
+     "id": "p3bkf9zk64c",
      "type": "body",
      "x": 10,
      "y": 202,
@@ -138,7 +138,7 @@
      "color": "ink"
     },
     {
-     "id": "dwlanjac029",
+     "id": "mjpd3qp464c",
      "type": "image",
      "x": 168,
      "y": 60,
@@ -160,7 +160,7 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p01-maathai. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "3ojmnmcz029",
+     "id": "uz1ogqb764c",
      "type": "headline",
      "x": 168,
      "y": 322,
@@ -178,7 +178,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "c8v0n0mj029",
+     "id": "amyz1bb064c",
      "type": "body",
      "x": 168,
      "y": 370.5,
@@ -200,7 +200,7 @@
      "color": "ink"
     },
     {
-     "id": "o1do12c1029",
+     "id": "5phmv1qv64c",
      "type": "image",
      "x": 10,
      "y": 381,
@@ -221,7 +221,7 @@
      "naturalH": 236
     },
     {
-     "id": "65ayl21v029",
+     "id": "fpn89ggk64c",
      "type": "rule",
      "x": 10,
      "y": 401,
@@ -234,7 +234,7 @@
      "color": "ink"
     },
     {
-     "id": "x7eyok26029",
+     "id": "tzocgpzj64c",
      "type": "body",
      "x": 10,
      "y": 402.4,
@@ -256,7 +256,7 @@
      "color": "#6b665c"
     },
     {
-     "id": "9gza75h8029",
+     "id": "5par8qaj64c",
      "type": "image",
      "x": 10,
      "y": 409,
@@ -277,7 +277,7 @@
      "naturalH": 487
     },
     {
-     "id": "sk0k21io029",
+     "id": "nyhqbtvn64c",
      "type": "kicker",
      "x": 42,
      "y": 408.5,
@@ -292,7 +292,7 @@
      "font": "label"
     },
     {
-     "id": "kzk0mup6029",
+     "id": "9ledwdhi64c",
      "type": "headline",
      "x": 42,
      "y": 418,
@@ -310,7 +310,7 @@
      "color": "ink"
     },
     {
-     "id": "r64gsekp029",
+     "id": "kq9uyo4e64c",
      "type": "kicker",
      "x": 42,
      "y": 444.4,
@@ -325,7 +325,7 @@
      "font": "label"
     },
     {
-     "id": "lgl1db0c029",
+     "id": "wiuiasif64c",
      "type": "image",
      "x": 89,
      "y": 409,
@@ -346,7 +346,7 @@
      "naturalH": 487
     },
     {
-     "id": "jkfxxmod029",
+     "id": "vmer4ez264c",
      "type": "kicker",
      "x": 121,
      "y": 408.5,
@@ -361,7 +361,7 @@
      "font": "label"
     },
     {
-     "id": "ml8ke4w3029",
+     "id": "0ay2jpj264c",
      "type": "headline",
      "x": 121,
      "y": 418,
@@ -379,7 +379,7 @@
      "color": "ink"
     },
     {
-     "id": "ffrlzdig029",
+     "id": "s0lo3l7p64c",
      "type": "kicker",
      "x": 121,
      "y": 444.4,
@@ -394,7 +394,7 @@
      "font": "label"
     },
     {
-     "id": "40hrh6cn029",
+     "id": "lgtu264n64c",
      "type": "image",
      "x": 168,
      "y": 409,
@@ -415,7 +415,7 @@
      "naturalH": 487
     },
     {
-     "id": "mqt8slhf029",
+     "id": "rc33a64v64c",
      "type": "kicker",
      "x": 200,
      "y": 408.5,
@@ -430,7 +430,7 @@
      "font": "label"
     },
     {
-     "id": "usd3qocs029",
+     "id": "9mia6g0k64c",
      "type": "headline",
      "x": 200,
      "y": 418,
@@ -448,7 +448,7 @@
      "color": "ink"
     },
     {
-     "id": "nwbg78sf029",
+     "id": "yfwvje0964c",
      "type": "kicker",
      "x": 200,
      "y": 444.4,
@@ -463,7 +463,7 @@
      "font": "label"
     },
     {
-     "id": "pz6aoi9p029",
+     "id": "2hytlcju64c",
      "type": "image",
      "x": 247,
      "y": 409,
@@ -485,7 +485,7 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p01-keino. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "b3gqvta5029",
+     "id": "h2n8lw9664c",
      "type": "kicker",
      "x": 279,
      "y": 408.5,
@@ -500,7 +500,7 @@
      "font": "label"
     },
     {
-     "id": "6tqhrldq029",
+     "id": "yfihq7hp64c",
      "type": "headline",
      "x": 279,
      "y": 418,
@@ -518,7 +518,7 @@
      "color": "ink"
     },
     {
-     "id": "imo2fun8029",
+     "id": "o0aug8pu64c",
      "type": "kicker",
      "x": 279,
      "y": 444.4,
@@ -533,7 +533,7 @@
      "font": "label"
     },
     {
-     "id": "iy0o2h6m029",
+     "id": "5oslcn4a64c",
      "type": "rule",
      "x": 10,
      "y": 453.5,
@@ -546,7 +546,7 @@
      "color": "ink"
     },
     {
-     "id": "i3muxtps029",
+     "id": "us022j2364c",
      "type": "body",
      "x": 10,
      "y": 456,
@@ -570,10 +570,10 @@
    ]
   },
   {
-   "id": "v97fnu4s027",
+   "id": "8oi0hzvr64a",
    "blocks": [
     {
-     "id": "9pfft78f029",
+     "id": "r0cw84l364c",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -589,7 +589,7 @@
      "color": "ink"
     },
     {
-     "id": "4v8ddqbj029",
+     "id": "14cin5u964c",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -605,7 +605,7 @@
      "font": "label"
     },
     {
-     "id": "ktjshbdc029",
+     "id": "rq7vqcco64c",
      "type": "headline",
      "x": 10,
      "y": 37,
@@ -623,7 +623,7 @@
      "color": "ink"
     },
     {
-     "id": "8z6f85mo029",
+     "id": "ckcrjtnd64c",
      "type": "deck",
      "x": 10,
      "y": 96,
@@ -639,7 +639,7 @@
      "color": "ink"
     },
     {
-     "id": "yirk9nmb029",
+     "id": "qtot1b6564c",
      "type": "body",
      "x": 10,
      "y": 111,
@@ -661,7 +661,7 @@
      "color": "ink"
     },
     {
-     "id": "ufnjtg6w029",
+     "id": "8l93l6t164c",
      "type": "headline",
      "x": 10,
      "y": 263,
@@ -679,7 +679,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "1hnejcv6029",
+     "id": "pu876y0364c",
      "type": "body",
      "x": 10,
      "y": 286,
@@ -701,7 +701,7 @@
      "color": "ink"
     },
     {
-     "id": "wzuc4o9s029",
+     "id": "bgpezk3w64c",
      "type": "box",
      "x": 10,
      "y": 294,
@@ -717,7 +717,7 @@
      "frame": "none"
     },
     {
-     "id": "lwpml7rb029",
+     "id": "t13wjk1s64c",
      "type": "kicker",
      "x": 14,
      "y": 297,
@@ -732,7 +732,7 @@
      "font": "label"
     },
     {
-     "id": "l9r0wxoz029",
+     "id": "urer1z4x64c",
      "type": "headline",
      "x": 14,
      "y": 303.5,
@@ -750,7 +750,7 @@
      "color": "ink"
     },
     {
-     "id": "kki8s0mt029",
+     "id": "xpo56m3564c",
      "type": "image",
      "x": 62.67,
      "y": 319,
@@ -771,7 +771,7 @@
      "naturalH": 906
     },
     {
-     "id": "zl1mtloy029",
+     "id": "lbg7kiwk64c",
      "type": "body",
      "x": 14,
      "y": 318,
@@ -793,7 +793,7 @@
      "color": "ink"
     },
     {
-     "id": "ldubsso9029",
+     "id": "rqzml4c364c",
      "type": "body",
      "x": 14,
      "y": 404,
@@ -815,7 +815,7 @@
      "color": "ink"
     },
     {
-     "id": "4ta939lr029",
+     "id": "9vmly5ou64c",
      "type": "image",
      "x": 220.67,
      "y": 37,
@@ -836,7 +836,7 @@
      "naturalH": 4819
     },
     {
-     "id": "0s3mkfk2029",
+     "id": "fqmws56i64c",
      "type": "headline",
      "x": 273.33,
      "y": 38,
@@ -854,7 +854,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "v3q3dh5a029",
+     "id": "pa00qi9g64c",
      "type": "body",
      "x": 273.33,
      "y": 60,
@@ -876,7 +876,7 @@
      "color": "ink"
     },
     {
-     "id": "a3aus9jk029",
+     "id": "tkw1itt164c",
      "type": "headline",
      "x": 273.33,
      "y": 108,
@@ -894,7 +894,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "ngste5s0029",
+     "id": "xk52vhot64c",
      "type": "body",
      "x": 273.33,
      "y": 130,
@@ -916,7 +916,7 @@
      "color": "ink"
     },
     {
-     "id": "2j9t9hq8029",
+     "id": "rgr1tn3f64c",
      "type": "headline",
      "x": 273.33,
      "y": 178,
@@ -934,7 +934,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "13laqjwq029",
+     "id": "bg1sdjeh64c",
      "type": "body",
      "x": 273.33,
      "y": 200,
@@ -956,7 +956,7 @@
      "color": "ink"
     },
     {
-     "id": "q009mj0a029",
+     "id": "d6f39wu764c",
      "type": "headline",
      "x": 273.33,
      "y": 248,
@@ -974,7 +974,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "0h7dpydv029",
+     "id": "fvurna4r64c",
      "type": "body",
      "x": 273.33,
      "y": 270,
@@ -996,7 +996,7 @@
      "color": "ink"
     },
     {
-     "id": "52fyqm5c029",
+     "id": "1teagbq664c",
      "type": "headline",
      "x": 273.33,
      "y": 318,
@@ -1014,7 +1014,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "1s3oqe9n029",
+     "id": "uqlprn8764c",
      "type": "body",
      "x": 273.33,
      "y": 340,
@@ -1036,7 +1036,7 @@
      "color": "ink"
     },
     {
-     "id": "l8wzphaj029",
+     "id": "qdygx2t664c",
      "type": "headline",
      "x": 273.33,
      "y": 388,
@@ -1054,7 +1054,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "9vyb8zco029",
+     "id": "t3s8mo2264c",
      "type": "body",
      "x": 273.33,
      "y": 410,
@@ -1076,7 +1076,7 @@
      "color": "ink"
     },
     {
-     "id": "ntcnceft029",
+     "id": "r6u5pvjl64c",
      "type": "image",
      "x": 10,
      "y": 449,
@@ -1099,10 +1099,10 @@
    ]
   },
   {
-   "id": "8c0u1mjg028",
+   "id": "5vsnq4dx64a",
    "blocks": [
     {
-     "id": "4m8j2ddn029",
+     "id": "nb3mqdgo64c",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1118,7 +1118,7 @@
      "color": "ink"
     },
     {
-     "id": "c0se1ivf029",
+     "id": "0egfwniq64c",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -1134,7 +1134,7 @@
      "font": "label"
     },
     {
-     "id": "b7e31d5o029",
+     "id": "gjwq97a064c",
      "type": "image",
      "x": 10,
      "y": 38,
@@ -1155,7 +1155,7 @@
      "naturalH": 5043
     },
     {
-     "id": "v56kyf8p029",
+     "id": "koc8qohm64c",
      "type": "kicker",
      "x": 30,
      "y": 77,
@@ -1170,7 +1170,7 @@
      "font": "label"
     },
     {
-     "id": "mj2h9pqq029",
+     "id": "3acnuwcm64c",
      "type": "headline",
      "x": 30,
      "y": 83,
@@ -1188,7 +1188,7 @@
      "color": "ink"
     },
     {
-     "id": "axhvcuor029",
+     "id": "zcx9qjeu64c",
      "type": "body",
      "x": 30,
      "y": 118,
@@ -1210,7 +1210,7 @@
      "color": "ink"
     },
     {
-     "id": "0pas8qfb029",
+     "id": "kyixdujf64c",
      "type": "headline",
      "x": 202,
      "y": 77,
@@ -1228,7 +1228,7 @@
      "color": "ink"
     },
     {
-     "id": "tnunjhlm029",
+     "id": "xvd3uyp964c",
      "type": "image",
      "x": 202,
      "y": 92,
@@ -1249,7 +1249,7 @@
      "naturalH": 738
     },
     {
-     "id": "m3v2895c029",
+     "id": "061zgbzv64d",
      "type": "body",
      "x": 255,
      "y": 91,
@@ -1271,7 +1271,7 @@
      "color": "ink"
     },
     {
-     "id": "w2t4iiri029",
+     "id": "nf3723b764d",
      "type": "headline",
      "x": 26,
      "y": 220,
@@ -1289,7 +1289,7 @@
      "color": "ink"
     },
     {
-     "id": "t1s4v1c9029",
+     "id": "kcv26lvh64d",
      "type": "body",
      "x": 26,
      "y": 238,
@@ -1311,7 +1311,7 @@
      "color": "ink"
     },
     {
-     "id": "egyvt4q5029",
+     "id": "fnrfb60364d",
      "type": "headline",
      "x": 98,
      "y": 220,
@@ -1329,7 +1329,7 @@
      "color": "ink"
     },
     {
-     "id": "j995dpen029",
+     "id": "1z8oh6n664d",
      "type": "body",
      "x": 98,
      "y": 238,
@@ -1351,7 +1351,7 @@
      "color": "ink"
     },
     {
-     "id": "3lwovkuy029",
+     "id": "a1cgdu4264d",
      "type": "headline",
      "x": 174,
      "y": 220,
@@ -1369,7 +1369,7 @@
      "color": "ink"
     },
     {
-     "id": "nouw5fu1029",
+     "id": "xnjj2jx164d",
      "type": "body",
      "x": 174,
      "y": 238,
@@ -1391,7 +1391,7 @@
      "color": "ink"
     },
     {
-     "id": "hpssa9bq029",
+     "id": "kennk3rr64d",
      "type": "headline",
      "x": 246,
      "y": 220,
@@ -1409,7 +1409,7 @@
      "color": "ink"
     },
     {
-     "id": "ba37vxdo029",
+     "id": "9dqf4vkf64d",
      "type": "body",
      "x": 246,
      "y": 238,
@@ -1431,7 +1431,7 @@
      "color": "ink"
     },
     {
-     "id": "7xqkq5cb029",
+     "id": "rixv1anl64d",
      "type": "headline",
      "x": 26,
      "y": 321,
@@ -1449,7 +1449,7 @@
      "color": "ink"
     },
     {
-     "id": "zvgdu5g9029",
+     "id": "qpf52h1u64d",
      "type": "image",
      "x": 26,
      "y": 342,
@@ -1470,7 +1470,7 @@
      "naturalH": 449
     },
     {
-     "id": "inmeenz6029",
+     "id": "q7i4qlgz64d",
      "type": "body",
      "x": 67,
      "y": 340,
@@ -1492,7 +1492,7 @@
      "color": "ink"
     },
     {
-     "id": "2095i400029",
+     "id": "9x29bzp264d",
      "type": "body",
      "x": 26,
      "y": 384,
@@ -1514,7 +1514,7 @@
      "color": "#6b665c"
     },
     {
-     "id": "zo0g5li4029",
+     "id": "0cbn7s9364d",
      "type": "headline",
      "x": 122,
      "y": 321,
@@ -1532,7 +1532,7 @@
      "color": "ink"
     },
     {
-     "id": "htp95hs6029",
+     "id": "q2z2ezrn64d",
      "type": "image",
      "x": 136,
      "y": 333,
@@ -1553,7 +1553,7 @@
      "naturalH": 213
     },
     {
-     "id": "2zsjglqm029",
+     "id": "p454svzs64d",
      "type": "body",
      "x": 122,
      "y": 354,
@@ -1575,7 +1575,7 @@
      "color": "ink"
     },
     {
-     "id": "9dle28f2029",
+     "id": "xhgdgnm064d",
      "type": "headline",
      "x": 222,
      "y": 321,
@@ -1593,7 +1593,7 @@
      "color": "ink"
     },
     {
-     "id": "nzfqwe68029",
+     "id": "5gfqpvit64d",
      "type": "image",
      "x": 222,
      "y": 334,
@@ -1614,7 +1614,7 @@
      "naturalH": 319
     },
     {
-     "id": "aqflrs4v029",
+     "id": "98nun03364d",
      "type": "body",
      "x": 222,
      "y": 363,
@@ -1638,10 +1638,10 @@
    ]
   },
   {
-   "id": "ubbkil71028",
+   "id": "52kw3dbx64a",
    "blocks": [
     {
-     "id": "k4ek6u16029",
+     "id": "9cel1a0q64d",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1657,7 +1657,7 @@
      "color": "ink"
     },
     {
-     "id": "tx33pa80029",
+     "id": "4zup98wh64d",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -1673,7 +1673,7 @@
      "font": "label"
     },
     {
-     "id": "sy2gw5jz029",
+     "id": "e5cym8oc64d",
      "type": "headline",
      "x": 10,
      "y": 37,
@@ -1691,7 +1691,7 @@
      "color": "ink"
     },
     {
-     "id": "hxiepajp029",
+     "id": "1kd0sixu64d",
      "type": "body",
      "x": 10,
      "y": 114,
@@ -1713,7 +1713,7 @@
      "color": "ink"
     },
     {
-     "id": "c1fp9fx7029",
+     "id": "9c1isnb964d",
      "type": "image",
      "x": 10,
      "y": 259,
@@ -1734,7 +1734,7 @@
      "naturalH": 986
     },
     {
-     "id": "jd9fuk5d029",
+     "id": "n4kbilv764d",
      "type": "image",
      "x": 115.33,
      "y": 38,
@@ -1755,7 +1755,7 @@
      "naturalH": 3101
     },
     {
-     "id": "svdudr8c029",
+     "id": "h46nesos64d",
      "type": "rule",
      "x": 10,
      "y": 349,
@@ -1768,7 +1768,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "lblz2cv0029",
+     "id": "gy3m87sq64d",
      "type": "headline",
      "x": 10,
      "y": 352,
@@ -1786,7 +1786,7 @@
      "color": "ink"
     },
     {
-     "id": "8q10kl7f029",
+     "id": "ld3buqmd64d",
      "type": "headline",
      "x": 10,
      "y": 416,
@@ -1804,7 +1804,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "12tq66k6029",
+     "id": "1tvedfk564d",
      "type": "body",
      "x": 115.33,
      "y": 354,
@@ -1826,7 +1826,7 @@
      "color": "ink"
     },
     {
-     "id": "zjq5qpc1029",
+     "id": "7a4j1f1m64d",
      "type": "image",
      "x": 10,
      "y": 449,
@@ -1849,10 +1849,10 @@
    ]
   },
   {
-   "id": "h71c41wf028",
+   "id": "967m1y4v64a",
    "blocks": [
     {
-     "id": "v3tdy50g029",
+     "id": "chwxbyb764d",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1868,7 +1868,7 @@
      "color": "ink"
     },
     {
-     "id": "gj7724ek029",
+     "id": "zavspf2c64d",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -1884,7 +1884,7 @@
      "font": "label"
     },
     {
-     "id": "8z1vy6c9029",
+     "id": "6laz3cy064d",
      "type": "kicker",
      "x": 10,
      "y": 38,
@@ -1899,7 +1899,7 @@
      "font": "label"
     },
     {
-     "id": "lj77teig02a",
+     "id": "1qgwiowm64d",
      "type": "headline",
      "x": 10,
      "y": 44,
@@ -1917,7 +1917,7 @@
      "color": "ink"
     },
     {
-     "id": "0rto49nz02a",
+     "id": "yw92x0nv64d",
      "type": "image",
      "x": 10,
      "y": 90,
@@ -1938,7 +1938,7 @@
      "naturalH": 1800
     },
     {
-     "id": "zxyauw8l02a",
+     "id": "u847k4ca64d",
      "type": "body",
      "x": 10,
      "y": 243,
@@ -1960,7 +1960,7 @@
      "color": "ink"
     },
     {
-     "id": "qhy2knwk02a",
+     "id": "ycmydqxs64d",
      "type": "headline",
      "x": 10,
      "y": 405,
@@ -1978,7 +1978,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "zqlp9a5202a",
+     "id": "vplnyl4p64d",
      "type": "image",
      "x": 150,
      "y": 37,
@@ -1999,7 +1999,7 @@
      "naturalH": 4819
     },
     {
-     "id": "fv5ir20o02a",
+     "id": "6zjktc8e64d",
      "type": "kicker",
      "x": 186,
      "y": 38,
@@ -2014,7 +2014,7 @@
      "font": "label"
     },
     {
-     "id": "lsb7hwgr02a",
+     "id": "jxr1rp9r64d",
      "type": "headline",
      "x": 186,
      "y": 44,
@@ -2032,7 +2032,7 @@
      "color": "ink"
     },
     {
-     "id": "ig9ey8jo02a",
+     "id": "gop2k0k064d",
      "type": "body",
      "x": 186,
      "y": 90,
@@ -2054,7 +2054,7 @@
      "color": "ink"
     },
     {
-     "id": "nctjsmj402a",
+     "id": "pu1749b364d",
      "type": "image",
      "x": 186,
      "y": 247,
@@ -2075,7 +2075,7 @@
      "naturalH": 2339
     },
     {
-     "id": "1kcnmkt402a",
+     "id": "qz0wnbme64d",
      "type": "image",
      "x": 10,
      "y": 449,
@@ -2098,10 +2098,10 @@
    ]
   },
   {
-   "id": "q65monjl028",
+   "id": "okrx6zna64a",
    "blocks": [
     {
-     "id": "lbz0oj6602a",
+     "id": "8036ac1e64d",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2117,7 +2117,7 @@
      "color": "ink"
     },
     {
-     "id": "yfljgcmi02a",
+     "id": "3p0h697264d",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -2133,7 +2133,7 @@
      "font": "label"
     },
     {
-     "id": "tng1dawt02a",
+     "id": "wwv3unf864d",
      "type": "headline",
      "x": 10,
      "y": 36.5,
@@ -2151,7 +2151,7 @@
      "color": "ink"
     },
     {
-     "id": "cutidy2602a",
+     "id": "jigy52mb64d",
      "type": "kicker",
      "x": 10,
      "y": 76,
@@ -2166,7 +2166,7 @@
      "font": "label"
     },
     {
-     "id": "tkjfiic602a",
+     "id": "3yvvuftv64d",
      "type": "headline",
      "x": 10,
      "y": 83,
@@ -2184,7 +2184,7 @@
      "color": "ink"
     },
     {
-     "id": "5b6wj03s02a",
+     "id": "90kc6zlo64d",
      "type": "body",
      "x": 10,
      "y": 129,
@@ -2206,7 +2206,7 @@
      "color": "#6b665c"
     },
     {
-     "id": "3zjvd7t002a",
+     "id": "7rdk07dg64d",
      "type": "headline",
      "x": 10,
      "y": 147,
@@ -2224,7 +2224,7 @@
      "color": "ink"
     },
     {
-     "id": "qk72v3ij02a",
+     "id": "v97rqk0x64d",
      "type": "body",
      "x": 10,
      "y": 158,
@@ -2246,7 +2246,7 @@
      "color": "#6b665c"
     },
     {
-     "id": "h683psln02a",
+     "id": "2fesy1zg64d",
      "type": "headline",
      "x": 10,
      "y": 180,
@@ -2264,7 +2264,7 @@
      "color": "ink"
     },
     {
-     "id": "x35ys3gk02a",
+     "id": "c6c15x2064d",
      "type": "body",
      "x": 10,
      "y": 200,
@@ -2286,7 +2286,7 @@
      "color": "#6b665c"
     },
     {
-     "id": "d3xk2wl102a",
+     "id": "9ax830cl64d",
      "type": "image",
      "x": 62.67,
      "y": 76,
@@ -2307,7 +2307,7 @@
      "naturalH": 1551
     },
     {
-     "id": "ltvf9tzf02a",
+     "id": "8qzk1s6c64d",
      "type": "kicker",
      "x": 273.33,
      "y": 76,
@@ -2322,7 +2322,7 @@
      "font": "label"
     },
     {
-     "id": "ydwwv7p602a",
+     "id": "kk2o9oc164d",
      "type": "headline",
      "x": 273.33,
      "y": 83,
@@ -2340,7 +2340,7 @@
      "color": "ink"
     },
     {
-     "id": "1rd5q3l102a",
+     "id": "7o9iunlq64d",
      "type": "body",
      "x": 273.33,
      "y": 103,
@@ -2362,7 +2362,7 @@
      "color": "#6b665c"
     },
     {
-     "id": "gg6mr64p02a",
+     "id": "srnrqt8l64d",
      "type": "headline",
      "x": 273.33,
      "y": 140,
@@ -2380,7 +2380,7 @@
      "color": "ink"
     },
     {
-     "id": "wcvwf46702a",
+     "id": "oxytf74c64d",
      "type": "body",
      "x": 273.33,
      "y": 169,
@@ -2402,7 +2402,7 @@
      "color": "#6b665c"
     },
     {
-     "id": "onj6h6wq02a",
+     "id": "ci7s1ely64d",
      "type": "body",
      "x": 10,
      "y": 235,
@@ -2424,7 +2424,7 @@
      "color": "ink"
     },
     {
-     "id": "xhaobpmj02a",
+     "id": "u7ectgvy64d",
      "type": "image",
      "x": 220.67,
      "y": 235,
@@ -2445,7 +2445,7 @@
      "naturalH": 739
     },
     {
-     "id": "gwsp04ag02a",
+     "id": "7tb2dicm64d",
      "type": "kicker",
      "x": 220.67,
      "y": 303.5,
@@ -2460,7 +2460,7 @@
      "font": "label"
     },
     {
-     "id": "zpsf9m9o02a",
+     "id": "718mw20n64d",
      "type": "image",
      "x": 220.67,
      "y": 310.5,
@@ -2481,7 +2481,7 @@
      "naturalH": 555
     },
     {
-     "id": "01x4m7vr02a",
+     "id": "4gifhsek64d",
      "type": "body",
      "x": 220.67,
      "y": 359,
@@ -2503,7 +2503,7 @@
      "color": "ink"
     },
     {
-     "id": "1nogs1ik02a",
+     "id": "2bgy852o64d",
      "type": "box",
      "x": 10,
      "y": 384,
@@ -2519,7 +2519,7 @@
      "frame": "none"
     },
     {
-     "id": "wfphv7nw02a",
+     "id": "h6gqjhmb64d",
      "type": "headline",
      "x": 16,
      "y": 388,
@@ -2537,7 +2537,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "3484ijlw02a",
+     "id": "cunzjrj164d",
      "type": "body",
      "x": 220.67,
      "y": 390,
@@ -2559,7 +2559,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "7mu3hno802a",
+     "id": "kgvnjpo864d",
      "type": "image",
      "x": 10,
      "y": 449,
@@ -2582,10 +2582,10 @@
    ]
   },
   {
-   "id": "4bubsdmz028",
+   "id": "20glo1vb64a",
    "blocks": [
     {
-     "id": "aofexs1902a",
+     "id": "xkrlte2k64d",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2601,7 +2601,7 @@
      "color": "ink"
     },
     {
-     "id": "qx2drvy102a",
+     "id": "gqlot66964d",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -2617,7 +2617,7 @@
      "font": "label"
     },
     {
-     "id": "eobtnupn02a",
+     "id": "y5hmd8ke64d",
      "type": "headline",
      "x": 10,
      "y": 36.5,
@@ -2635,7 +2635,7 @@
      "color": "ink"
     },
     {
-     "id": "h6ebwtpe02a",
+     "id": "r6k2a4ac64d",
      "type": "body",
      "x": 10,
      "y": 85,
@@ -2657,7 +2657,7 @@
      "color": "ink"
     },
     {
-     "id": "4rggwy4j02a",
+     "id": "vg2pohw364d",
      "type": "image",
      "x": 220.67,
      "y": 37,
@@ -2678,7 +2678,7 @@
      "naturalH": 1197
     },
     {
-     "id": "hv2na56o02a",
+     "id": "morg7rcf64d",
      "type": "body",
      "x": 220.67,
      "y": 139.5,
@@ -2700,7 +2700,7 @@
      "color": "#6b665c"
     },
     {
-     "id": "x01m00mf02a",
+     "id": "ad4vi1yc64d",
      "type": "image",
      "x": 220.67,
      "y": 150,
@@ -2721,7 +2721,7 @@
      "naturalH": 634
     },
     {
-     "id": "w91hdxkn02a",
+     "id": "iuhqp5mr64d",
      "type": "image",
      "x": 10,
      "y": 214,
@@ -2742,7 +2742,7 @@
      "naturalH": 1011
     },
     {
-     "id": "z0o5djgk02a",
+     "id": "vexii2jd64d",
      "type": "kicker",
      "x": 10,
      "y": 347,
@@ -2757,7 +2757,7 @@
      "font": "label"
     },
     {
-     "id": "uh2wi1k702a",
+     "id": "ysbcan6o64d",
      "type": "headline",
      "x": 10,
      "y": 353,
@@ -2775,7 +2775,7 @@
      "color": "ink"
     },
     {
-     "id": "z7n8xmxk02a",
+     "id": "9qgtputo64d",
      "type": "image",
      "x": 10,
      "y": 369,
@@ -2796,7 +2796,7 @@
      "naturalH": 475
     },
     {
-     "id": "pxd2kbgm02a",
+     "id": "2adzq86c64d",
      "type": "body",
      "x": 62.67,
      "y": 369,
@@ -2818,7 +2818,7 @@
      "color": "ink"
     },
     {
-     "id": "waiqw7xg02a",
+     "id": "im53xksw64d",
      "type": "image",
      "x": 220.67,
      "y": 347,
@@ -2839,7 +2839,7 @@
      "naturalH": 874
     },
     {
-     "id": "aogbj66402a",
+     "id": "yfemkabs64d",
      "type": "headline",
      "x": 220.67,
      "y": 424,
@@ -2857,7 +2857,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "fnf44aa702a",
+     "id": "pnxg2wnu64d",
      "type": "image",
      "x": 10,
      "y": 449,
@@ -2880,10 +2880,10 @@
    ]
   },
   {
-   "id": "whhit03a028",
+   "id": "k74muslc64b",
    "blocks": [
     {
-     "id": "lea0lweg02a",
+     "id": "bijc3g6664d",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2899,7 +2899,7 @@
      "color": "ink"
     },
     {
-     "id": "gkae7t9c02a",
+     "id": "c8c81b2q64d",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -2915,7 +2915,7 @@
      "font": "label"
     },
     {
-     "id": "7vto8xt202a",
+     "id": "wzlyvkxh64d",
      "type": "image",
      "x": 10,
      "y": 38,
@@ -2938,10 +2938,10 @@
    ]
   },
   {
-   "id": "tolmcas6028",
+   "id": "tr1zh7qa64b",
    "blocks": [
     {
-     "id": "qi5hipzj02a",
+     "id": "gzqd1t5064d",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2957,7 +2957,7 @@
      "color": "ink"
     },
     {
-     "id": "n8s2hcs202a",
+     "id": "zwzjuzzk64d",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -2973,7 +2973,7 @@
      "font": "label"
     },
     {
-     "id": "yt80g7pz02a",
+     "id": "7wwsgo8o64d",
      "type": "image",
      "x": 10,
      "y": 38,
@@ -2996,10 +2996,10 @@
    ]
   },
   {
-   "id": "0lm9tzee028",
+   "id": "bfxwmjuh64b",
    "blocks": [
     {
-     "id": "mue0pifw02a",
+     "id": "iwnp1ygw64d",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3015,7 +3015,7 @@
      "color": "ink"
     },
     {
-     "id": "j73r97li02a",
+     "id": "bfhegny864d",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -3031,7 +3031,7 @@
      "font": "label"
     },
     {
-     "id": "v1l1e0in02a",
+     "id": "g98skzux64d",
      "type": "image",
      "x": 10,
      "y": 37,
@@ -3052,7 +3052,7 @@
      "naturalH": 1795
     },
     {
-     "id": "msgwe9b302a",
+     "id": "1rjggyuq64d",
      "type": "headline",
      "x": 15,
      "y": 42,
@@ -3070,7 +3070,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "uj84qedk02a",
+     "id": "n5t3r5y164d",
      "type": "headline",
      "x": 219,
      "y": 42,
@@ -3088,7 +3088,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "ojj5h61202a",
+     "id": "k35ddd4e64d",
      "type": "body",
      "x": 10,
      "y": 190.2,
@@ -3110,7 +3110,7 @@
      "color": "#6b665c"
     },
     {
-     "id": "ngpu08xh02a",
+     "id": "ndlcafbe64d",
      "type": "body",
      "x": 10,
      "y": 198,
@@ -3132,7 +3132,7 @@
      "color": "ink"
     },
     {
-     "id": "vygk5t0q02a",
+     "id": "pkii42pc64d",
      "type": "image",
      "x": 115.33,
      "y": 198,
@@ -3153,7 +3153,7 @@
      "naturalH": 1692
     },
     {
-     "id": "0arw3rpr02a",
+     "id": "lxji5xyj64d",
      "type": "box",
      "x": 115.33,
      "y": 348,
@@ -3169,7 +3169,7 @@
      "frame": "none"
     },
     {
-     "id": "m334k9i702a",
+     "id": "ra2yu0gt64d",
      "type": "kicker",
      "x": 119.33,
      "y": 351,
@@ -3184,7 +3184,7 @@
      "font": "label"
     },
     {
-     "id": "tbg79mc802a",
+     "id": "i5v81zqt64d",
      "type": "headline",
      "x": 119.33,
      "y": 357.5,
@@ -3202,7 +3202,7 @@
      "color": "ink"
     },
     {
-     "id": "0ggnb1ar02a",
+     "id": "85beuhts64d",
      "type": "body",
      "x": 119.33,
      "y": 380,
@@ -3224,7 +3224,7 @@
      "color": "ink"
     },
     {
-     "id": "ssqc7hru02a",
+     "id": "snjoc6jv64d",
      "type": "body",
      "x": 220.67,
      "y": 198,
@@ -3246,7 +3246,7 @@
      "color": "ink"
     },
     {
-     "id": "3q42hevo02a",
+     "id": "20bjx0lc64d",
      "type": "headline",
      "x": 220.67,
      "y": 389,
@@ -3264,7 +3264,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "8kmqhobc02a",
+     "id": "qr300t0u64d",
      "type": "image",
      "x": 10,
      "y": 449,
@@ -3287,10 +3287,10 @@
    ]
   },
   {
-   "id": "lcknr8uu028",
+   "id": "cou4y8tq64b",
    "blocks": [
     {
-     "id": "eetjpvnv02a",
+     "id": "mzvm5sna64d",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3306,7 +3306,7 @@
      "color": "ink"
     },
     {
-     "id": "fte3jgec02a",
+     "id": "6ehtsxbm64d",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -3322,7 +3322,7 @@
      "font": "label"
     },
     {
-     "id": "615z79m102a",
+     "id": "ee3jd2pr64d",
      "type": "headline",
      "x": 10,
      "y": 35.5,
@@ -3340,7 +3340,7 @@
      "color": "ink"
     },
     {
-     "id": "wjl179nw02a",
+     "id": "zzaqg8el64d",
      "type": "deck",
      "x": 10,
      "y": 61.8,
@@ -3356,7 +3356,7 @@
      "color": "ink"
     },
     {
-     "id": "1hbk80qb02a",
+     "id": "dsrnxq0d64d",
      "type": "body",
      "x": 10,
      "y": 70.5,
@@ -3378,7 +3378,7 @@
      "color": "ink"
     },
     {
-     "id": "xd9f2vz602a",
+     "id": "qfen6c0364d",
      "type": "image",
      "x": 10,
      "y": 128,
@@ -3399,7 +3399,7 @@
      "naturalH": 3709
     },
     {
-     "id": "8dvm2r1c02a",
+     "id": "egmrb65p64d",
      "type": "kicker",
      "x": 15,
      "y": 138.9,
@@ -3414,7 +3414,7 @@
      "font": "label"
     },
     {
-     "id": "hlrlfx1202a",
+     "id": "adip8wi464d",
      "type": "headline",
      "x": 15,
      "y": 144.9,
@@ -3432,7 +3432,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "6z4d2vlf02a",
+     "id": "bnh662kb64d",
      "type": "body",
      "x": 216,
      "y": 138.9,
@@ -3454,7 +3454,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "g97u7ckd02a",
+     "id": "co8reclq64d",
      "type": "kicker",
      "x": 15,
      "y": 171.9,
@@ -3469,7 +3469,7 @@
      "font": "label"
     },
     {
-     "id": "axjnyijk02a",
+     "id": "2j77d4k664d",
      "type": "headline",
      "x": 15,
      "y": 177.9,
@@ -3487,7 +3487,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "z78ojb1i02a",
+     "id": "9dc5wvcx64d",
      "type": "body",
      "x": 216,
      "y": 171.9,
@@ -3509,7 +3509,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "6lkfzq2402a",
+     "id": "fkigxc8h64d",
      "type": "kicker",
      "x": 15,
      "y": 215.9,
@@ -3524,7 +3524,7 @@
      "font": "label"
     },
     {
-     "id": "tkjtxhwk02a",
+     "id": "9b59celj64d",
      "type": "headline",
      "x": 15,
      "y": 221.9,
@@ -3542,7 +3542,7 @@
      "color": "ink"
     },
     {
-     "id": "v372ec9t02a",
+     "id": "s43ojxo064d",
      "type": "body",
      "x": 216,
      "y": 215.9,
@@ -3564,7 +3564,7 @@
      "color": "ink"
     },
     {
-     "id": "r7hmdco402a",
+     "id": "rgg2dhao64d",
      "type": "image",
      "x": 15,
      "y": 233,
@@ -3585,7 +3585,7 @@
      "naturalH": 555
     },
     {
-     "id": "p967oydm02a",
+     "id": "wofrylf564d",
      "type": "kicker",
      "x": 15,
      "y": 290.9,
@@ -3600,7 +3600,7 @@
      "font": "label"
     },
     {
-     "id": "ty738js402a",
+     "id": "satk1jx864d",
      "type": "headline",
      "x": 15,
      "y": 296.9,
@@ -3618,7 +3618,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "eirs4lp202a",
+     "id": "qmavobor64d",
      "type": "body",
      "x": 216,
      "y": 290.9,
@@ -3640,7 +3640,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "3o5akjpo02a",
+     "id": "yyaysasp64d",
      "type": "kicker",
      "x": 15,
      "y": 326.9,
@@ -3655,7 +3655,7 @@
      "font": "label"
     },
     {
-     "id": "ku79ns5a02a",
+     "id": "ti1u9m1p64d",
      "type": "headline",
      "x": 15,
      "y": 332.9,
@@ -3673,7 +3673,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "fu76j6hp02a",
+     "id": "oja4caqr64d",
      "type": "body",
      "x": 216,
      "y": 326.9,
@@ -3695,7 +3695,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "e62xr0yz02a",
+     "id": "q3z8cqqw64d",
      "type": "kicker",
      "x": 15,
      "y": 362.9,
@@ -3710,7 +3710,7 @@
      "font": "label"
     },
     {
-     "id": "qhdr2w9m02a",
+     "id": "0cx19mah64d",
      "type": "headline",
      "x": 15,
      "y": 368.9,
@@ -3728,7 +3728,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "3b9gpavs02a",
+     "id": "hi7xmxom64d",
      "type": "body",
      "x": 216,
      "y": 362.9,
@@ -3750,7 +3750,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "twduv39q02a",
+     "id": "ky9e9tw964d",
      "type": "kicker",
      "x": 15,
      "y": 398.9,
@@ -3765,7 +3765,7 @@
      "font": "label"
     },
     {
-     "id": "ufz055n902a",
+     "id": "811tmz5d64d",
      "type": "headline",
      "x": 15,
      "y": 404.9,
@@ -3783,7 +3783,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "f6989wh602a",
+     "id": "dhzsyf5e64d",
      "type": "body",
      "x": 216,
      "y": 398.9,
@@ -3805,7 +3805,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "xgwkdq2v02a",
+     "id": "s0xfytzk64d",
      "type": "image",
      "x": 10,
      "y": 449,
@@ -3828,10 +3828,10 @@
    ]
   },
   {
-   "id": "uc0jfjkb028",
+   "id": "m5aoe6bp64b",
    "blocks": [
     {
-     "id": "hs6r6p4b02a",
+     "id": "kz9fjsxt64d",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3847,7 +3847,7 @@
      "color": "ink"
     },
     {
-     "id": "vd1vi87y02a",
+     "id": "qqecn8ge64d",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -3863,7 +3863,7 @@
      "font": "label"
     },
     {
-     "id": "cuqvmji902a",
+     "id": "uj1fzok864d",
      "type": "headline",
      "x": 10,
      "y": 36.5,
@@ -3881,7 +3881,7 @@
      "color": "ink"
     },
     {
-     "id": "sn0cltoj02a",
+     "id": "0d7ee9v664d",
      "type": "deck",
      "x": 10,
      "y": 55,
@@ -3897,7 +3897,7 @@
      "color": "ink"
     },
     {
-     "id": "9jgy6wsf02a",
+     "id": "p44y5ej664d",
      "type": "body",
      "x": 10,
      "y": 70,
@@ -3919,7 +3919,7 @@
      "color": "ink"
     },
     {
-     "id": "7vv4xxe002a",
+     "id": "ueveb68764d",
      "type": "box",
      "x": 220.67,
      "y": 37,
@@ -3935,7 +3935,7 @@
      "frame": "none"
     },
     {
-     "id": "v13vkipc02a",
+     "id": "etv7utt564d",
      "type": "kicker",
      "x": 224.67,
      "y": 40,
@@ -3950,7 +3950,7 @@
      "font": "label"
     },
     {
-     "id": "miasauqa02a",
+     "id": "lad4ufwj64d",
      "type": "headline",
      "x": 224.67,
      "y": 46.5,
@@ -3968,7 +3968,7 @@
      "color": "ink"
     },
     {
-     "id": "gbqm2ze602a",
+     "id": "qpbai6uo64d",
      "type": "image",
      "x": 224.67,
      "y": 68.5,
@@ -3989,7 +3989,7 @@
      "naturalH": 472
     },
     {
-     "id": "lr68lx7z02a",
+     "id": "1fsquuvq64d",
      "type": "body",
      "x": 224.67,
      "y": 110.5,
@@ -4011,7 +4011,7 @@
      "color": "ink"
     },
     {
-     "id": "uunuvclp02a",
+     "id": "o3p5ziik64d",
      "type": "kicker",
      "x": 10,
      "y": 217,
@@ -4026,7 +4026,7 @@
      "font": "label"
     },
     {
-     "id": "6czpnxp602a",
+     "id": "goldkkhy64d",
      "type": "image",
      "x": 10,
      "y": 225,
@@ -4047,7 +4047,7 @@
      "naturalH": 390
     },
     {
-     "id": "w6dblmpj02a",
+     "id": "il6muypt64d",
      "type": "image",
      "x": 10,
      "y": 261,
@@ -4068,7 +4068,7 @@
      "naturalH": 1924
     },
     {
-     "id": "xbewjve402a",
+     "id": "r3pt2gzk64d",
      "type": "headline",
      "x": 16,
      "y": 407.5,
@@ -4086,7 +4086,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "45e8xdtg02a",
+     "id": "rsnkmleo64d",
      "type": "body",
      "x": 16,
      "y": 426.5,
@@ -4108,7 +4108,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "9mox4omb02a",
+     "id": "bo6o5tfq64d",
      "type": "image",
      "x": 10,
      "y": 449,
@@ -4131,10 +4131,10 @@
    ]
   },
   {
-   "id": "zt1v8ixp028",
+   "id": "z9wn3xlw64b",
    "blocks": [
     {
-     "id": "we2gcnzk02a",
+     "id": "8d1x5f1164d",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -4150,7 +4150,7 @@
      "color": "ink"
     },
     {
-     "id": "xbhyumfu02a",
+     "id": "lvxt7klv64d",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -4166,7 +4166,7 @@
      "font": "label"
     },
     {
-     "id": "exz161dn02a",
+     "id": "ohi56nm764d",
      "type": "headline",
      "x": 10,
      "y": 36.5,
@@ -4184,7 +4184,7 @@
      "color": "ink"
     },
     {
-     "id": "mq9sgyyk02a",
+     "id": "auxfjgdq64d",
      "type": "deck",
      "x": 168,
      "y": 43,
@@ -4200,7 +4200,7 @@
      "color": "ink"
     },
     {
-     "id": "7ucfxmt702a",
+     "id": "w6m9ej3964d",
      "type": "image",
      "x": 10,
      "y": 67,
@@ -4221,7 +4221,7 @@
      "naturalH": 1928
     },
     {
-     "id": "8y92uhzd02a",
+     "id": "vuo09o9864d",
      "type": "body",
      "x": 95,
      "y": 90,
@@ -4243,7 +4243,7 @@
      "color": "ink"
     },
     {
-     "id": "x4sjb8jv02a",
+     "id": "u4npp6dn64d",
      "type": "headline",
      "x": 32,
      "y": 122,
@@ -4261,7 +4261,7 @@
      "color": "ink"
     },
     {
-     "id": "ou87zwnn02a",
+     "id": "opi4p84m64d",
      "type": "body",
      "x": 32,
      "y": 167,
@@ -4283,7 +4283,7 @@
      "color": "ink"
     },
     {
-     "id": "mw5dgfnz02a",
+     "id": "uwltngoy64d",
      "type": "headline",
      "x": 245,
      "y": 113,
@@ -4301,7 +4301,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "9r4mdc7202a",
+     "id": "qd2aprec64d",
      "type": "body",
      "x": 245,
      "y": 125.6,
@@ -4323,7 +4323,7 @@
      "color": "ink"
     },
     {
-     "id": "j0lewyef02a",
+     "id": "qnfazj8n64d",
      "type": "headline",
      "x": 245,
      "y": 136,
@@ -4341,7 +4341,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "v0vnz0ql02a",
+     "id": "a0l91mnf64d",
      "type": "body",
      "x": 245,
      "y": 148.6,
@@ -4363,7 +4363,7 @@
      "color": "ink"
     },
     {
-     "id": "y56re20b02a",
+     "id": "dl533ilt64d",
      "type": "headline",
      "x": 245,
      "y": 159,
@@ -4381,7 +4381,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "35d0odsd02a",
+     "id": "t0uzi7hk64d",
      "type": "body",
      "x": 245,
      "y": 171.6,
@@ -4403,7 +4403,7 @@
      "color": "ink"
     },
     {
-     "id": "xxnqae1j02a",
+     "id": "xc5jk2lg64d",
      "type": "body",
      "x": 10,
      "y": 231.5,
@@ -4425,7 +4425,7 @@
      "color": "#6b665c"
     },
     {
-     "id": "pzwre1e902a",
+     "id": "4uk16eie64d",
      "type": "kicker",
      "x": 10,
      "y": 240,
@@ -4440,7 +4440,7 @@
      "font": "label"
     },
     {
-     "id": "kh04z0su02a",
+     "id": "ezvhusbj64d",
      "type": "image",
      "x": 10,
      "y": 248,
@@ -4461,7 +4461,7 @@
      "naturalH": 496
     },
     {
-     "id": "i0vv9p5i02a",
+     "id": "dbt1uopz64d",
      "type": "body",
      "x": 10,
      "y": 297,
@@ -4483,7 +4483,7 @@
      "color": "ink"
     },
     {
-     "id": "kdoumvr602a",
+     "id": "h6exc4ex64d",
      "type": "pullquote",
      "x": 10,
      "y": 396,
@@ -4499,7 +4499,7 @@
      "align": "center"
     },
     {
-     "id": "y2mg01f602a",
+     "id": "n6suahsz64d",
      "type": "image",
      "x": 220.67,
      "y": 297,
@@ -4521,7 +4521,7 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p13-keino. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "ejsy15o802a",
+     "id": "804cnuzb64d",
      "type": "image",
      "x": 10,
      "y": 449,
@@ -4544,10 +4544,10 @@
    ]
   },
   {
-   "id": "m49f16g8028",
+   "id": "3gmxb71564b",
    "blocks": [
     {
-     "id": "zqrpv9nt028",
+     "id": "y1v700ka64d",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -4563,505 +4563,15 @@
      "color": "ink"
     },
     {
-     "id": "t5oxzm8b028",
+     "id": "b30y145d64d",
      "type": "sectionhead",
      "x": 10,
-     "y": 21,
+     "y": 19,
      "w": 312,
      "h": 15,
      "locked": false,
-     "text": "STRANGE BUT TRUE",
-     "sub": "Extraordinary, unusual and surprising real events",
-     "size": 20,
-     "style": "banner",
-     "align": "center",
-     "color": "accent",
-     "font": "label"
-    },
-    {
-     "id": "w1pt5z87028",
-     "type": "dateline",
-     "x": 10,
-     "y": 41,
-     "w": 153.5,
-     "h": 8,
-     "locked": false,
-     "place": "NAIROBI, KENYA",
-     "date": "1902",
-     "size": 9.5,
-     "style": "bar",
-     "color": "ink",
-     "align": "left"
-    },
-    {
-     "id": "6j1vaumg028",
-     "type": "headline",
-     "x": 10,
-     "y": 50,
-     "w": 153.5,
-     "h": 18,
-     "locked": false,
-     "text": "Short item 1: a true story that sounds invented",
-     "size": 20,
-     "align": "left",
-     "font": "headline",
-     "weight": 700,
-     "italic": false,
-     "upper": false,
-     "leading": 0.94,
-     "color": "ink"
-    },
-    {
-     "id": "7exqx1y9028",
-     "type": "body",
-     "x": 10,
-     "y": 70,
-     "w": 153.5,
-     "h": 71,
-     "locked": false,
-     "text": "Each short item is 180 to 230 words: the surprising fact first, the evidence second, and one line on why it matters.\nIf a story is disputed or a legend, say so plainly in the text.",
-     "size": 9.5,
-     "leading": 1.34,
-     "columns": 2,
-     "gutter": 5,
-     "justify": true,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "body",
-     "indent": true,
-     "gap": 0.9,
-     "color": "ink"
-    },
-    {
-     "id": "hl05frp5028",
-     "type": "dateline",
-     "x": 168.5,
-     "y": 41,
-     "w": 153.5,
-     "h": 8,
-     "locked": false,
-     "place": "MOMBASA, KENYA",
-     "date": "1998",
-     "size": 9.5,
-     "style": "bar",
-     "color": "ink",
-     "align": "left"
-    },
-    {
-     "id": "lz3uh64i028",
-     "type": "headline",
-     "x": 168.5,
-     "y": 50,
-     "w": 153.5,
-     "h": 18,
-     "locked": false,
-     "text": "Short item 2: a true story that sounds invented",
-     "size": 20,
-     "align": "left",
-     "font": "headline",
-     "weight": 700,
-     "italic": false,
-     "upper": false,
-     "leading": 0.94,
-     "color": "ink"
-    },
-    {
-     "id": "ujus25vu028",
-     "type": "body",
-     "x": 168.5,
-     "y": 70,
-     "w": 153.5,
-     "h": 71,
-     "locked": false,
-     "text": "Each short item is 180 to 230 words: the surprising fact first, the evidence second, and one line on why it matters.\nIf a story is disputed or a legend, say so plainly in the text.",
-     "size": 9.5,
-     "leading": 1.34,
-     "columns": 2,
-     "gutter": 5,
-     "justify": true,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "body",
-     "indent": true,
-     "gap": 0.9,
-     "color": "ink"
-    },
-    {
-     "id": "kz7c2y11028",
-     "type": "dateline",
-     "x": 10,
-     "y": 147,
-     "w": 153.5,
-     "h": 8,
-     "locked": false,
-     "place": "LAKE TURKANA, KENYA",
-     "date": "1634",
-     "size": 9.5,
-     "style": "bar",
-     "color": "ink",
-     "align": "left"
-    },
-    {
-     "id": "ljn9t111028",
-     "type": "headline",
-     "x": 10,
-     "y": 156,
-     "w": 153.5,
-     "h": 18,
-     "locked": false,
-     "text": "Short item 3: a true story that sounds invented",
-     "size": 20,
-     "align": "left",
-     "font": "headline",
-     "weight": 700,
-     "italic": false,
-     "upper": false,
-     "leading": 0.94,
-     "color": "ink"
-    },
-    {
-     "id": "xuudar4b028",
-     "type": "body",
-     "x": 10,
-     "y": 176,
-     "w": 153.5,
-     "h": 71,
-     "locked": false,
-     "text": "Each short item is 180 to 230 words: the surprising fact first, the evidence second, and one line on why it matters.\nIf a story is disputed or a legend, say so plainly in the text.",
-     "size": 9.5,
-     "leading": 1.34,
-     "columns": 2,
-     "gutter": 5,
-     "justify": true,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "body",
-     "indent": true,
-     "gap": 0.9,
-     "color": "ink"
-    },
-    {
-     "id": "8fw8awx7028",
-     "type": "dateline",
-     "x": 168.5,
-     "y": 147,
-     "w": 153.5,
-     "h": 8,
-     "locked": false,
-     "place": "MAASAI MARA, KENYA",
-     "date": "2014",
-     "size": 9.5,
-     "style": "bar",
-     "color": "ink",
-     "align": "left"
-    },
-    {
-     "id": "gcwg793n028",
-     "type": "headline",
-     "x": 168.5,
-     "y": 156,
-     "w": 153.5,
-     "h": 18,
-     "locked": false,
-     "text": "Short item 4: a true story that sounds invented",
-     "size": 20,
-     "align": "left",
-     "font": "headline",
-     "weight": 700,
-     "italic": false,
-     "upper": false,
-     "leading": 0.94,
-     "color": "ink"
-    },
-    {
-     "id": "o4n568uf028",
-     "type": "body",
-     "x": 168.5,
-     "y": 176,
-     "w": 153.5,
-     "h": 71,
-     "locked": false,
-     "text": "Each short item is 180 to 230 words: the surprising fact first, the evidence second, and one line on why it matters.\nIf a story is disputed or a legend, say so plainly in the text.",
-     "size": 9.5,
-     "leading": 1.34,
-     "columns": 2,
-     "gutter": 5,
-     "justify": true,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "body",
-     "indent": true,
-     "gap": 0.9,
-     "color": "ink"
-    },
-    {
-     "id": "a55uuqj0028",
-     "type": "dateline",
-     "x": 10,
-     "y": 253,
-     "w": 153.5,
-     "h": 8,
-     "locked": false,
-     "place": "MOUNT KENYA, KENYA",
-     "date": "1945",
-     "size": 9.5,
-     "style": "bar",
-     "color": "ink",
-     "align": "left"
-    },
-    {
-     "id": "wmnnab1w028",
-     "type": "headline",
-     "x": 10,
-     "y": 262,
-     "w": 153.5,
-     "h": 18,
-     "locked": false,
-     "text": "Short item 5: a true story that sounds invented",
-     "size": 20,
-     "align": "left",
-     "font": "headline",
-     "weight": 700,
-     "italic": false,
-     "upper": false,
-     "leading": 0.94,
-     "color": "ink"
-    },
-    {
-     "id": "y84p01q5028",
-     "type": "body",
-     "x": 10,
-     "y": 282,
-     "w": 153.5,
-     "h": 71,
-     "locked": false,
-     "text": "Each short item is 180 to 230 words: the surprising fact first, the evidence second, and one line on why it matters.\nIf a story is disputed or a legend, say so plainly in the text.",
-     "size": 9.5,
-     "leading": 1.34,
-     "columns": 2,
-     "gutter": 5,
-     "justify": true,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "body",
-     "indent": true,
-     "gap": 0.9,
-     "color": "ink"
-    },
-    {
-     "id": "w402utym028",
-     "type": "dateline",
-     "x": 168.5,
-     "y": 253,
-     "w": 153.5,
-     "h": 8,
-     "locked": false,
-     "place": "LAMU, KENYA",
-     "date": "752",
-     "size": 9.5,
-     "style": "bar",
-     "color": "ink",
-     "align": "left"
-    },
-    {
-     "id": "63ylnymh028",
-     "type": "headline",
-     "x": 168.5,
-     "y": 262,
-     "w": 153.5,
-     "h": 18,
-     "locked": false,
-     "text": "Short item 6: a true story that sounds invented",
-     "size": 20,
-     "align": "left",
-     "font": "headline",
-     "weight": 700,
-     "italic": false,
-     "upper": false,
-     "leading": 0.94,
-     "color": "ink"
-    },
-    {
-     "id": "r2d6s6f0028",
-     "type": "body",
-     "x": 168.5,
-     "y": 282,
-     "w": 153.5,
-     "h": 71,
-     "locked": false,
-     "text": "Each short item is 180 to 230 words: the surprising fact first, the evidence second, and one line on why it matters.\nIf a story is disputed or a legend, say so plainly in the text.",
-     "size": 9.5,
-     "leading": 1.34,
-     "columns": 2,
-     "gutter": 5,
-     "justify": true,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "body",
-     "indent": true,
-     "gap": 0.9,
-     "color": "ink"
-    },
-    {
-     "id": "dcgbumgu028",
-     "type": "dateline",
-     "x": 10,
-     "y": 359,
-     "w": 153.5,
-     "h": 8,
-     "locked": false,
-     "place": "NAIROBI, KENYA",
-     "date": "1889",
-     "size": 9.5,
-     "style": "bar",
-     "color": "ink",
-     "align": "left"
-    },
-    {
-     "id": "8oy0nwdn028",
-     "type": "headline",
-     "x": 10,
-     "y": 368,
-     "w": 153.5,
-     "h": 18,
-     "locked": false,
-     "text": "Short item 7: a true story that sounds invented",
-     "size": 20,
-     "align": "left",
-     "font": "headline",
-     "weight": 700,
-     "italic": false,
-     "upper": false,
-     "leading": 0.94,
-     "color": "ink"
-    },
-    {
-     "id": "lgwvxwh5028",
-     "type": "body",
-     "x": 10,
-     "y": 388,
-     "w": 153.5,
-     "h": 71,
-     "locked": false,
-     "text": "Each short item is 180 to 230 words: the surprising fact first, the evidence second, and one line on why it matters.\nIf a story is disputed or a legend, say so plainly in the text.",
-     "size": 9.5,
-     "leading": 1.34,
-     "columns": 2,
-     "gutter": 5,
-     "justify": true,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "body",
-     "indent": true,
-     "gap": 0.9,
-     "color": "ink"
-    },
-    {
-     "id": "b6cvyt6m028",
-     "type": "dateline",
-     "x": 168.5,
-     "y": 359,
-     "w": 153.5,
-     "h": 8,
-     "locked": false,
-     "place": "MOMBASA, KENYA",
-     "date": "2023",
-     "size": 9.5,
-     "style": "bar",
-     "color": "ink",
-     "align": "left"
-    },
-    {
-     "id": "yh5ac8j2028",
-     "type": "headline",
-     "x": 168.5,
-     "y": 368,
-     "w": 153.5,
-     "h": 18,
-     "locked": false,
-     "text": "Short item 8: a true story that sounds invented",
-     "size": 20,
-     "align": "left",
-     "font": "headline",
-     "weight": 700,
-     "italic": false,
-     "upper": false,
-     "leading": 0.94,
-     "color": "ink"
-    },
-    {
-     "id": "b1u69twc028",
-     "type": "body",
-     "x": 168.5,
-     "y": 388,
-     "w": 153.5,
-     "h": 71,
-     "locked": false,
-     "text": "Each short item is 180 to 230 words: the surprising fact first, the evidence second, and one line on why it matters.\nIf a story is disputed or a legend, say so plainly in the text.",
-     "size": 9.5,
-     "leading": 1.34,
-     "columns": 2,
-     "gutter": 5,
-     "justify": true,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "body",
-     "indent": true,
-     "gap": 0.9,
-     "color": "ink"
-    },
-    {
-     "id": "y86f5pvt028",
-     "type": "rule",
-     "x": 166,
-     "y": 41,
-     "w": 1,
-     "h": 424,
-     "locked": false,
-     "orientation": "v",
-     "thickness": 0.3,
-     "style": "solid",
-     "color": "ink"
-    }
-   ]
-  },
-  {
-   "id": "z7x8cthb028",
-   "blocks": [
-    {
-     "id": "rsfedvpm028",
-     "type": "folio",
-     "x": 10,
-     "y": 10,
-     "w": 312,
-     "h": 7,
-     "locked": false,
-     "left": "{title}",
-     "center": "{destination} · ISSUE NO. {issue}",
-     "right": "PAGE {page}",
-     "size": 8,
-     "style": "caps",
-     "rule": "bottom",
-     "color": "ink"
-    },
-    {
-     "id": "s06h2i9z028",
-     "type": "sectionhead",
-     "x": 10,
-     "y": 21,
-     "w": 312,
-     "h": 15,
-     "locked": false,
-     "text": "GAMES & ACTIVITIES",
-     "sub": "Traditional games, quizzes and challenges from {destination}",
+     "text": "THE TABLE",
+     "sub": "Maize, beans and three stones",
      "size": 20,
      "style": "underline",
      "align": "center",
@@ -5069,64 +4579,116 @@
      "font": "label"
     },
     {
-     "id": "eyf5bq1s028",
-     "type": "wordsearch",
+     "id": "paif0pzd64d",
+     "type": "image",
      "x": 10,
-     "y": 41,
-     "w": 153.5,
-     "h": 200,
+     "y": 38,
+     "w": 101.33,
+     "h": 85,
      "locked": false,
-     "title": "WORD SEARCH",
-     "intro": "Find the hidden words. They run forwards, backwards, up, down and diagonally.",
-     "words": "TOKYO, KYOTO, SUSHI, SAKURA, SAMURAI, FUJI, SHINKANSEN, ORIGAMI, KIMONO, HAIKU, SUMO, TEMPLE",
-     "size": 13,
-     "seed": 1,
-     "grid": null,
-     "showList": true,
-     "color": "accent"
-    },
-    {
-     "id": "j49a66ly028",
-     "type": "box",
-     "x": 168.5,
-     "y": 41,
-     "w": 153.5,
-     "h": 200,
-     "locked": false,
-     "fill": "#f1ede4",
-     "fillAccent": false,
-     "shape": "rect",
+     "src": "issues/009-kenya/images/p14-grain.jpg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "Nandi women crushing grain, before 1909. Photograph: Rayne.",
+     "credit": "A. C. HOLLIS, THE NANDI · PUBLIC DOMAIN",
      "border": 0,
-     "borderColor": "ink",
-     "pattern": "none",
-     "frame": "none"
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": true,
+     "naturalW": 1201,
+     "naturalH": 886
     },
     {
-     "id": "m10qq72y028",
-     "type": "kicker",
-     "x": 173.5,
-     "y": 47,
-     "w": 143.5,
-     "h": 8,
+     "id": "7jtz31tw64d",
+     "type": "headline",
+     "x": 115.33,
+     "y": 38,
+     "w": 206.67,
+     "h": 20,
      "locked": false,
-     "text": "THE {destination} QUIZ",
-     "size": 10,
+     "text": "The most popular man in the queue",
+     "size": 39.5,
      "align": "left",
-     "color": "ink",
-     "style": "rule",
-     "font": "label"
+     "font": "headline",
+     "weight": 900,
+     "italic": false,
+     "upper": false,
+     "leading": 1,
+     "color": "ink"
     },
     {
-     "id": "qdu4j0lt028",
+     "id": "0po0ooox64d",
      "type": "body",
-     "x": 173.5,
-     "y": 59,
-     "w": 143.5,
-     "h": 176,
+     "x": 115.33,
+     "y": 60,
+     "w": 206.67,
+     "h": 66,
      "locked": false,
-     "text": "1. Write ten questions that can all be answered from stories in this issue.\n2. Number them and leave room for the reader to write.\n3. Put the answers upside down at the foot of the page, or on the back page.\n4. Keep every answer verifiable.",
-     "size": 9.5,
-     "leading": 1.5,
+     "text": "Martin Kamotho got up at midnight. It was 8 August 2017, election day, and he wanted to be one of the first to vote at Imara Primary School in Dandora, Nairobi. He was 41, and he cleaned the city’s streets.\nIt is a long wait for the doors to open, and he had brought something to eat: githeri, which is maize and beans boiled together, in a bag. Somebody took a picture of him holding it.\nThat week the whole country was waiting for the count. It fell in love with the picture instead. They called him Githeri Man, and The Standard of Nairobi said that he had “managed to unite all Kenyans”.\nHe had packed the right thing. In 1910 two visitors to the Kikuyu, the Routledges, made a list of what people cooked. One dish was a stiff cake of grain and whole beans, boiled. “It is eaten hot or cold,” they wrote, “and is a favourite food to carry on a journey.”",
+     "size": 12,
+     "leading": 1.36,
+     "columns": 4,
+     "gutter": 4,
+     "justify": false,
+     "dropcap": true,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "ink"
+    },
+    {
+     "id": "0sldbxn864d",
+     "type": "image",
+     "x": 10,
+     "y": 130,
+     "w": 312,
+     "h": 335,
+     "locked": false,
+     "src": "issues/009-kenya/images/p14-hearth.jpg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 3685,
+     "naturalH": 3957
+    },
+    {
+     "id": "35waolvn64d",
+     "type": "headline",
+     "x": 40,
+     "y": 134,
+     "w": 252,
+     "h": 10,
+     "locked": false,
+     "text": "“My children are three: if one goes away the other two are no use.”",
+     "size": 20,
+     "align": "center",
+     "font": "headline",
+     "weight": 900,
+     "italic": false,
+     "upper": false,
+     "leading": 1,
+     "color": "#ffffff"
+    },
+    {
+     "id": "dusnysem64d",
+     "type": "body",
+     "x": 99,
+     "y": 149,
+     "w": 160,
+     "h": 7,
+     "locked": false,
+     "text": "A riddle from Mombasa, written down in 1918. The answer is holding up this pot.",
+     "size": 10,
+     "leading": 1.3,
      "columns": 1,
      "gutter": 5,
      "justify": false,
@@ -5134,61 +4696,180 @@
      "columnRules": false,
      "fill": "balance",
      "font": "body",
-     "indent": false,
-     "gap": 0.3,
-     "color": "ink"
+     "indent": true,
+     "gap": 0.9,
+     "color": "#f2d7d3"
     },
     {
-     "id": "g70l4qv1028",
-     "type": "sectionhead",
-     "x": 10,
-     "y": 248,
-     "w": 312,
-     "h": 12,
+     "id": "a4mzho3r64d",
+     "type": "headline",
+     "x": 60,
+     "y": 173,
+     "w": 212,
+     "h": 26,
      "locked": false,
-     "text": "HOW TO PLAY: A TRADITIONAL GAME",
-     "sub": "",
-     "size": 14,
-     "style": "underline",
+     "text": "Githeri for four",
+     "size": 58,
+     "align": "center",
+     "font": "headline",
+     "weight": 900,
+     "italic": false,
+     "upper": false,
+     "leading": 1,
+     "color": "#ffffff"
+    },
+    {
+     "id": "35q4lpks64d",
+     "type": "body",
+     "x": 31,
+     "y": 203,
+     "w": 58,
+     "h": 96,
+     "locked": false,
+     "text": "2 tins (400 g each) of red kidney beans, or 250 g dried\n400 g white maize, cooked, or frozen sweetcorn\n2 tablespoons of oil\n1 large onion, chopped\n2 cloves of garlic\n3 tomatoes, chopped\n2 potatoes and 2 carrots, in small cubes\n300 ml water\n1 teaspoon of salt\n150 g kale or cabbage, shredded finely",
+     "size": 11.8,
+     "leading": 1.36,
+     "columns": 1,
+     "gutter": 5,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "#ffffff"
+    },
+    {
+     "id": "91l18ghq64d",
+     "type": "body",
+     "x": 97,
+     "y": 203,
+     "w": 126,
+     "h": 96,
+     "locked": false,
+     "text": "Dried beans first. Soak them overnight, and throw that water away. Boil them hard in fresh water for ten minutes, then gently for about an hour, until they are soft. Do not skip the hard boil: half-cooked kidney beans can make you ill. Tinned beans need none of this.\nFry the onion in the oil for eight minutes, until it is golden. Add the garlic, and a minute later the tomatoes. Give them five minutes.\nAdd the potatoes, the carrots, the salt and the water. Put on the lid for fifteen minutes.\nAdd the beans and the maize, and cook for ten minutes more. Stir in the greens for the last three.\nIn the old way, dried maize and beans cook together for hours, and that is all there is in the pot. The rest is how it is made in town. Like most stews, it is better tomorrow.",
+     "size": 11.6,
+     "leading": 1.36,
+     "columns": 2,
+     "gutter": 6,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "#ffffff"
+    },
+    {
+     "id": "trbtfspy64d",
+     "type": "headline",
+     "x": 231,
+     "y": 202,
+     "w": 66,
+     "h": 19,
+     "locked": false,
+     "text": "And tea, all\nin one pot",
+     "size": 24,
      "align": "left",
-     "color": "accent",
+     "font": "headline",
+     "weight": 900,
+     "italic": false,
+     "upper": false,
+     "leading": 1.04,
+     "color": "#ffffff"
+    },
+    {
+     "id": "1nva942z64d",
+     "type": "body",
+     "x": 231,
+     "y": 223,
+     "w": 60,
+     "h": 76,
+     "locked": false,
+     "text": "Boil 500 ml of water with four teaspoons of black tea and a crushed thumb of ginger. After three minutes add 500 ml of milk and four teaspoons of sugar. Bring it back to the boil, and watch it, because it climbs. Strain.\nThe milk is boiled with the tea, not added after. Tea came to Kenya from India in 1903. The country has not stopped drinking it since.",
+     "size": 11.6,
+     "leading": 1.36,
+     "columns": 1,
+     "gutter": 5,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "#ffffff"
+    },
+    {
+     "id": "zdgflaw864d",
+     "type": "kicker",
+     "x": 19,
+     "y": 327,
+     "w": 80,
+     "h": 5,
+     "locked": false,
+     "text": "THE FARES OF 1906",
+     "size": 10,
+     "align": "left",
+     "color": "#B5121B",
+     "style": "plain",
      "font": "label"
     },
     {
-     "id": "3c9qsxp2028",
-     "type": "image",
-     "x": 10,
-     "y": 266,
-     "w": 100.7,
-     "h": 100,
+     "id": "53y8i0pj64d",
+     "type": "headline",
+     "x": 19,
+     "y": 332.5,
+     "w": 80,
+     "h": 17,
      "locked": false,
-     "src": null,
+     "text": "A horse paid more\nthan first class",
+     "size": 21,
+     "align": "left",
+     "font": "headline",
+     "weight": 900,
+     "italic": false,
+     "upper": false,
+     "leading": 1.04,
+     "color": "ink"
+    },
+    {
+     "id": "wl1jl25c64d",
+     "type": "image",
+     "x": 19,
+     "y": 351,
+     "w": 80,
+     "h": 31.6,
+     "locked": false,
+     "src": "issues/009-kenya/images/p14-table.jpg",
      "fit": "cover",
      "posX": 50,
      "posY": 50,
-     "caption": "Illustrate the board, pieces or playing area.",
-     "credit": "ILLUSTRATION: ARTIST / SOURCE",
+     "caption": "Cut from the timetable: heading, Mombasa, Nairobi.",
+     "credit": "",
      "border": 0,
-     "treatment": "engraving",
+     "treatment": "none",
      "captionSize": 8,
      "showCaption": true,
-     "naturalW": 0,
-     "naturalH": 0
+     "naturalW": 973,
+     "naturalH": 329
     },
     {
-     "id": "ahjklpet028",
+     "id": "ds60v33u64d",
      "type": "body",
-     "x": 115.7,
-     "y": 266,
-     "w": 206.3,
-     "h": 100,
+     "x": 19,
+     "y": 388,
+     "w": 80,
+     "h": 73,
      "locked": false,
-     "text": "Describe where the game comes from and how it is played, step by step. Pick a game readers can actually try at home with paper, stones or cards.",
-     "size": 9.5,
+     "text": "The train left Mombasa at eleven, three days a week, and reached Nairobi at a quarter past eleven the next morning. The best seat was 61 rupees 5 annas. In the last column are horses and mules, in horse boxes: 81 rupees 12 annas.\nThird class was 10 rupees 4 annas. That was about two-thirds of what a porter earned in a month.\n“The Railway does not guarantee punctuality,” says the foot of the page, “but every endeavour will be made to ensure it.”",
+     "size": 10.2,
      "leading": 1.34,
-     "columns": 3,
-     "gutter": 5,
-     "justify": true,
+     "columns": 2,
+     "gutter": 4,
+     "justify": false,
      "dropcap": false,
      "columnRules": false,
      "fill": "balance",
@@ -5198,34 +4879,149 @@
      "color": "ink"
     },
     {
-     "id": "7a6829ni028",
-     "type": "stat",
-     "x": 10,
-     "y": 372,
-     "w": 100.7,
-     "h": 40,
+     "id": "mydq6p8w64d",
+     "type": "kicker",
+     "x": 126,
+     "y": 337,
+     "w": 80,
+     "h": 5,
      "locked": false,
-     "number": "2",
-     "unit": "players",
-     "label": "All you need to play",
-     "size": 44,
-     "color": "accent",
-     "align": "left"
+     "text": "THE MONTH AHEAD: SEPTEMBER 2027",
+     "size": 10,
+     "align": "left",
+     "color": "#B5121B",
+     "style": "plain",
+     "font": "label"
     },
     {
-     "id": "4qugmc98028",
-     "type": "body",
-     "x": 115.7,
-     "y": 372,
-     "w": 206.3,
-     "h": 93,
+     "id": "7os53fcz64d",
+     "type": "headline",
+     "x": 126,
+     "y": 342.5,
+     "w": 80,
+     "h": 9.5,
      "locked": false,
-     "text": "Answers to the quiz, a map challenge, or a \"spot the difference\" between two photographs can go here.",
-     "size": 9.5,
+     "text": "Noon without a shadow",
+     "size": 21,
+     "align": "left",
+     "font": "headline",
+     "weight": 900,
+     "italic": false,
+     "upper": false,
+     "leading": 1.04,
+     "color": "ink"
+    },
+    {
+     "id": "f9ld7u5p64d",
+     "type": "image",
+     "x": 126,
+     "y": 353,
+     "w": 80,
+     "h": 35,
+     "locked": false,
+     "src": "issues/009-kenya/images/p14-noon.jpg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 945,
+     "naturalH": 413
+    },
+    {
+     "id": "sfh91ekm64d",
+     "type": "body",
+     "x": 126,
+     "y": 391,
+     "w": 80,
+     "h": 70,
+     "locked": false,
+     "text": "Stand a metre stick in the sun in Nairobi and watch its shadow at midday. On Sunday 26 September, at 12.24, it is one millimetre long. On the equator, at Nanyuki, that happens on Thursday the 23rd, also at 12.24.\nWhy not at twelve? Because Kenya keeps the time of a line farther east.\nThe Moon is full on the 16th, at 2.03 in the morning, and new on the 30th. Mercury, the shy planet, stands in the west after sunset all month. From Kenya it is easy to see.",
+     "size": 9.9,
      "leading": 1.34,
      "columns": 2,
-     "gutter": 5,
-     "justify": true,
+     "gutter": 4,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "ink"
+    },
+    {
+     "id": "if6kjgid64d",
+     "type": "kicker",
+     "x": 233,
+     "y": 327,
+     "w": 80,
+     "h": 5,
+     "locked": false,
+     "text": "WHAT THINGS COST, IN SHILLINGS",
+     "size": 10,
+     "align": "left",
+     "color": "#B5121B",
+     "style": "plain",
+     "font": "label"
+    },
+    {
+     "id": "rps67y5r64d",
+     "type": "headline",
+     "x": 233,
+     "y": 332.5,
+     "w": 80,
+     "h": 17,
+     "locked": false,
+     "text": "A kilo of sugar is\nan hour’s work",
+     "size": 21,
+     "align": "left",
+     "font": "headline",
+     "weight": 900,
+     "italic": false,
+     "upper": false,
+     "leading": 1.04,
+     "color": "ink"
+    },
+    {
+     "id": "io7cixrq64d",
+     "type": "image",
+     "x": 233,
+     "y": 353,
+     "w": 80,
+     "h": 44,
+     "locked": false,
+     "src": "issues/009-kenya/images/p14-work.jpg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 945,
+     "naturalH": 520
+    },
+    {
+     "id": "f23p5qvj64d",
+     "type": "body",
+     "x": 233,
+     "y": 400,
+     "w": 80,
+     "h": 61,
+     "locked": false,
+     "text": "In 2026 the lowest legal wage for a labourer in Kenya’s big cities was reported as 161.34 shillings an hour. This is how long that person works for each of these.\nFood and fuel: November 2026, as reported. Train: the cheapest seat from Nairobi, 2026. A US dollar was about 130 shillings in December 2026, and prices had risen 7.6 per cent in a year. The wage is before a housing allowance of 15 per cent.",
+     "size": 9.9,
+     "leading": 1.34,
+     "columns": 2,
+     "gutter": 4,
+     "justify": false,
      "dropcap": false,
      "columnRules": false,
      "fill": "balance",
@@ -5237,10 +5033,10 @@
    ]
   },
   {
-   "id": "qni15cj2028",
+   "id": "fjkf5ayn64b",
    "blocks": [
     {
-     "id": "5qt0te47028",
+     "id": "4wzrty9z64d",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -5256,7 +5052,391 @@
      "color": "ink"
     },
     {
-     "id": "iedr7def028",
+     "id": "v0jtp1zj64d",
+     "type": "sectionhead",
+     "x": 10,
+     "y": 19,
+     "w": 312,
+     "h": 15,
+     "locked": false,
+     "text": "GAMES",
+     "sub": "Played on a cloth, with the answers on their heads",
+     "size": 20,
+     "style": "underline",
+     "align": "center",
+     "color": "accent",
+     "font": "label"
+    },
+    {
+     "id": "d3m84e6p64d",
+     "type": "image",
+     "x": 10,
+     "y": 38,
+     "w": 312,
+     "h": 427,
+     "locked": false,
+     "src": "issues/009-kenya/images/p15-cloth.jpg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 3685,
+     "naturalH": 5043
+    },
+    {
+     "id": "pctviysn64d",
+     "type": "image",
+     "x": 34,
+     "y": 61,
+     "w": 170,
+     "h": 113.5,
+     "locked": false,
+     "src": "issues/009-kenya/images/p15-kipchomber.jpg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "Kipchomber, also called arap Koileke, second from left in the middle row, with his son and his advisers at Mombasa, before 1909. Photograph: Powter.",
+     "credit": "A. C. HOLLIS, THE NANDI · PUBLIC DOMAIN",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": true,
+     "naturalW": 2091,
+     "naturalH": 1177
+    },
+    {
+     "id": "juz3te1864e",
+     "type": "headline",
+     "x": 211,
+     "y": 60,
+     "w": 90,
+     "h": 31,
+     "locked": false,
+     "text": "Do not ask these\nbefore dark",
+     "size": 37,
+     "align": "left",
+     "font": "headline",
+     "weight": 900,
+     "italic": false,
+     "upper": false,
+     "leading": 1.02,
+     "color": "#B5121B"
+    },
+    {
+     "id": "whs6so9r64e",
+     "type": "body",
+     "x": 211,
+     "y": 93,
+     "w": 87,
+     "h": 82,
+     "locked": false,
+     "text": "Kipchomber, in the turban, was chief medicine man of the Kipsigis. One February he sat down with an Englishman, A. C. Hollis, who was writing a book about their neighbours, the Nandi, and helped him to go through his notes.\nMost of the riddles in that book came from children, “who entered whole-heartedly into the fun”. There is one rule. You may only ask them after dark.\nYou call out: Tongoch! Everybody answers: Cho! Then you ask.",
+     "size": 12.2,
+     "leading": 1.34,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "ink"
+    },
+    {
+     "id": "w4mp8me064e",
+     "type": "body",
+     "x": 34,
+     "y": 180,
+     "w": 264,
+     "h": 47,
+     "locked": false,
+     "text": "1. The sultan’s tooth makes the world laugh.\n2. My house is large and has but one pole.\n3. There is fruit in the garden but it is not eaten.\n4. Long is my string yet it cannot tie anything up.\n5. We are two on a road: nor does one say to the other, “Let us rest.”\n6. My servants are forever going: they return not: nor know I whither they go.\n7. What is in the cup from which both the thunder-god and ourselves obtain food?\n8. I have a hundred children and I support them all. What am I and what are they?\n9. I whistle, and they all come running from the forests. What am I?\n10. I have two skins, one to lie on and the other to cover myself with. What are they?",
+     "size": 11.6,
+     "leading": 1.34,
+     "columns": 3,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "ink"
+    },
+    {
+     "id": "fs4xwtvv64e",
+     "type": "headline",
+     "x": 34,
+     "y": 261,
+     "w": 82,
+     "h": 20,
+     "locked": false,
+     "text": "The jinn in\nthe lime tree",
+     "size": 27,
+     "align": "left",
+     "font": "headline",
+     "weight": 900,
+     "italic": false,
+     "upper": false,
+     "leading": 1.02,
+     "color": "ink"
+    },
+    {
+     "id": "r11o6hrl64e",
+     "type": "body",
+     "x": 34,
+     "y": 283,
+     "w": 82,
+     "h": 76,
+     "locked": false,
+     "text": "A man has been ill for many days. Fifteen doctors come, each by his own road, and each says the same: only a sour lime can cure him.\nThere is one lime tree in the town. It has a stone wall round it, and the wall has no door. Inside the wall is a trench, and the trench has no bridge. In the top of the tree lives its owner, a jinn, who will see nobody and speak to nobody.\nYou are outside. How do you get the lime?",
+     "size": 12,
+     "leading": 1.34,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "ink"
+    },
+    {
+     "id": "kg67kq7c64e",
+     "type": "headline",
+     "x": 34,
+     "y": 363,
+     "w": 82,
+     "h": 11,
+     "locked": false,
+     "text": "The boat for two",
+     "size": 25,
+     "align": "left",
+     "font": "headline",
+     "weight": 900,
+     "italic": false,
+     "upper": false,
+     "leading": 1.02,
+     "color": "ink"
+    },
+    {
+     "id": "oi6nn7qk64e",
+     "type": "body",
+     "x": 34,
+     "y": 376,
+     "w": 82,
+     "h": 50,
+     "locked": false,
+     "text": "You must cross a creek with a leopard, a goat and a load of grass. The boat holds the ferryman and one of them. Alone together, the leopard eats the goat, and the goat eats the grass. What goes first?",
+     "size": 12,
+     "leading": 1.34,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "ink"
+    },
+    {
+     "id": "kp5zjvls64e",
+     "type": "headline",
+     "x": 125,
+     "y": 261,
+     "w": 82,
+     "h": 20,
+     "locked": false,
+     "text": "A whole game\nin an egg-box",
+     "size": 27,
+     "align": "left",
+     "font": "headline",
+     "weight": 900,
+     "italic": false,
+     "upper": false,
+     "leading": 1.02,
+     "color": "ink"
+    },
+    {
+     "id": "4hzc5sv664e",
+     "type": "image",
+     "x": 125,
+     "y": 283,
+     "w": 82,
+     "h": 39,
+     "locked": false,
+     "src": "issues/009-kenya/images/p15-box.jpg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 969,
+     "naturalH": 461
+    },
+    {
+     "id": "6yatec2q64e",
+     "type": "body",
+     "x": 125,
+     "y": 325,
+     "w": 82,
+     "h": 101,
+     "locked": false,
+     "text": "1. Two players. Take a box of twelve. The six cups nearest you are yours. Put four beans in every cup.\n2. On your turn, take all the beans out of one of your cups. Drop them one at a time into the cups that follow, to the right and then back along the other side.\n3. If your last bean lands on the other side and makes two or three in that cup, you win them all.\n4. With twelve beans or more you come right round. Skip the cup that you started from.\n5. Stop when nobody can win any more, or when the player to move has no beans. Most beans won is the winner.\nAll down this coast people play a harder game, bao, on thirty-two holes. This is a simple cousin from the other side of Africa. Dry beans are for playing, not for eating raw.",
+     "size": 10.4,
+     "leading": 1.34,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "ink"
+    },
+    {
+     "id": "r9g42a4q64e",
+     "type": "headline",
+     "x": 216,
+     "y": 261,
+     "w": 82,
+     "h": 11,
+     "locked": false,
+     "text": "Whose cloth is it?",
+     "size": 27,
+     "align": "left",
+     "font": "headline",
+     "weight": 900,
+     "italic": false,
+     "upper": false,
+     "leading": 1.02,
+     "color": "ink"
+    },
+    {
+     "id": "xzw17puu64e",
+     "type": "body",
+     "x": 216,
+     "y": 274,
+     "w": 82,
+     "h": 70,
+     "locked": false,
+     "text": "This page is a kanga, the cotton cloth that is worn all along the coast. A kanga has a border, a middle, and a line of writing that says what its owner would like to say. The writing, people say, was first added in about 1910 by a trader in Mombasa, Kaderdina Harjee Essak.\nOur border is sewn from nine pieces, A to I. Each comes from the foot of a story in this issue, and is made from something in it. Which page is each one from?",
+     "size": 11.4,
+     "leading": 1.34,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "ink"
+    },
+    {
+     "id": "x39s4bny64e",
+     "type": "headline",
+     "x": 216,
+     "y": 345,
+     "w": 82,
+     "h": 11,
+     "locked": false,
+     "text": "Finish the proverb",
+     "size": 25,
+     "align": "left",
+     "font": "headline",
+     "weight": 900,
+     "italic": false,
+     "upper": false,
+     "leading": 1.02,
+     "color": "ink"
+    },
+    {
+     "id": "lfx95hcn64e",
+     "type": "body",
+     "x": 216,
+     "y": 357,
+     "w": 39,
+     "h": 69,
+     "locked": false,
+     "text": "1. When two elephants jostle,\n2. The rider of two horses\n3. Unless you stop the crack,\n4. When the cat goes away,\n5. When you mention a snake,\n6. A few and a few\n7. The tongue\n8. Haste, haste,",
+     "size": 10,
+     "leading": 1.34,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "ink"
+    },
+    {
+     "id": "u5uxeje564f",
+     "type": "body",
+     "x": 259,
+     "y": 357,
+     "w": 40,
+     "h": 69,
+     "locked": false,
+     "text": "a. you will build a wall.\nb. get hold of a cudgel.\nc. has no bone.\nd. that which is hurt is the grass.\ne. has no blessing.\nf. splits asunder.\ng. fills up the measure.\nh. the rat holds sway.",
+     "size": 10,
+     "leading": 1.34,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "ink"
+    }
+   ]
+  },
+  {
+   "id": "vvip4cf464b",
+   "blocks": [
+    {
+     "id": "c3w7h2rq64b",
+     "type": "folio",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 7,
+     "locked": false,
+     "left": "{title}",
+     "center": "{destination} · ISSUE NO. {issue}",
+     "right": "PAGE {page}",
+     "size": 8,
+     "style": "caps",
+     "rule": "bottom",
+     "color": "ink"
+    },
+    {
+     "id": "8f1rnw1v64b",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -5272,7 +5452,7 @@
      "font": "label"
     },
     {
-     "id": "qny2alun028",
+     "id": "g42wfdum64b",
      "type": "headline",
      "x": 10,
      "y": 42,
@@ -5290,7 +5470,7 @@
      "color": "ink"
     },
     {
-     "id": "u22hyxww028",
+     "id": "np27ts5x64b",
      "type": "deck",
      "x": 10,
      "y": 88,
@@ -5306,7 +5486,7 @@
      "color": "ink"
     },
     {
-     "id": "jd1quk7v028",
+     "id": "qjxumnby64b",
      "type": "image",
      "x": 10,
      "y": 108,
@@ -5327,7 +5507,7 @@
      "naturalH": 0
     },
     {
-     "id": "233isfjx028",
+     "id": "nzdt3afd64b",
      "type": "box",
      "x": 10,
      "y": 326,
@@ -5343,7 +5523,7 @@
      "frame": "none"
     },
     {
-     "id": "93z9ovfc028",
+     "id": "e9zihh2z64b",
      "type": "kicker",
      "x": 15,
      "y": 332,
@@ -5358,7 +5538,7 @@
      "font": "label"
     },
     {
-     "id": "5lw42opo028",
+     "id": "a15av1yn64b",
      "type": "body",
      "x": 15,
      "y": 344,
@@ -5380,7 +5560,7 @@
      "color": "ink"
     },
     {
-     "id": "lhhrngm9028",
+     "id": "rpndjc9i64b",
      "type": "kicker",
      "x": 168.5,
      "y": 326,
@@ -5395,7 +5575,7 @@
      "font": "label"
     },
     {
-     "id": "qz4zzsqk028",
+     "id": "b1stlzxm64b",
      "type": "body",
      "x": 168.5,
      "y": 338,
@@ -5421,6 +5601,6 @@
  ],
  "library": {
   "key": "009-kenya",
-  "revision": "2026-12-30T13:06:07Z"
+  "revision": "2026-12-30T13:14:02Z"
  }
 }

@@ -3125,6 +3125,618 @@
      }
     }
    ]
+  },
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "THE TABLE",
+      "sub": "Maize, beans and three stones"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 38,
+      "w": 101.33,
+      "h": 85,
+      "fit": "cover",
+      "caption": "Nandi women crushing grain, before 1909. Photograph: Rayne.",
+      "credit": "A. C. HOLLIS, THE NANDI · PUBLIC DOMAIN",
+      "src": "issues/009-kenya/images/p14-grain.jpg",
+      "naturalW": 1201,
+      "naturalH": 886
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 115.33,
+      "y": 38,
+      "w": 206.67,
+      "h": 20,
+      "size": 39.5,
+      "leading": 1,
+      "text": "The most popular man in the queue"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 115.33,
+      "y": 60,
+      "w": 206.67,
+      "h": 66,
+      "columns": 4,
+      "gutter": 4,
+      "size": 12,
+      "leading": 1.36,
+      "justify": false,
+      "dropcap": true,
+      "text": "Martin Kamotho got up at midnight. It was 8 August 2017, election day, and he wanted to be one of the first to vote at Imara Primary School in Dandora, Nairobi. He was 41, and he cleaned the city’s streets.\nIt is a long wait for the doors to open, and he had brought something to eat: githeri, which is maize and beans boiled together, in a bag. Somebody took a picture of him holding it.\nThat week the whole country was waiting for the count. It fell in love with the picture instead. They called him Githeri Man, and The Standard of Nairobi said that he had “managed to unite all Kenyans”.\nHe had packed the right thing. In 1910 two visitors to the Kikuyu, the Routledges, made a list of what people cooked. One dish was a stiff cake of grain and whole beans, boiled. “It is eaten hot or cold,” they wrote, “and is a favourite food to carry on a journey.”"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 130,
+      "w": 312,
+      "h": 335,
+      "fit": "cover",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/009-kenya/images/p14-hearth.jpg",
+      "naturalW": 3685,
+      "naturalH": 3957
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 40,
+      "y": 134,
+      "w": 252,
+      "h": 10,
+      "size": 20,
+      "leading": 1,
+      "align": "center",
+      "color": "#ffffff",
+      "text": "“My children are three: if one goes away the other two are no use.”"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 99,
+      "y": 149,
+      "w": 160,
+      "h": 7,
+      "columns": 1,
+      "size": 10,
+      "leading": 1.3,
+      "justify": false,
+      "dropcap": false,
+      "color": "#f2d7d3",
+      "text": "A riddle from Mombasa, written down in 1918. The answer is holding up this pot."
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 60,
+      "y": 173,
+      "w": 212,
+      "h": 26,
+      "size": 58,
+      "leading": 1,
+      "align": "center",
+      "color": "#ffffff",
+      "text": "Githeri for four"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 31,
+      "y": 203,
+      "w": 58,
+      "h": 96,
+      "columns": 1,
+      "size": 11.8,
+      "leading": 1.36,
+      "justify": false,
+      "dropcap": false,
+      "color": "#ffffff",
+      "text": "2 tins (400 g each) of red kidney beans, or 250 g dried\n400 g white maize, cooked, or frozen sweetcorn\n2 tablespoons of oil\n1 large onion, chopped\n2 cloves of garlic\n3 tomatoes, chopped\n2 potatoes and 2 carrots, in small cubes\n300 ml water\n1 teaspoon of salt\n150 g kale or cabbage, shredded finely"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 97,
+      "y": 203,
+      "w": 126,
+      "h": 96,
+      "columns": 2,
+      "gutter": 6,
+      "size": 11.6,
+      "leading": 1.36,
+      "justify": false,
+      "dropcap": false,
+      "color": "#ffffff",
+      "text": "Dried beans first. Soak them overnight, and throw that water away. Boil them hard in fresh water for ten minutes, then gently for about an hour, until they are soft. Do not skip the hard boil: half-cooked kidney beans can make you ill. Tinned beans need none of this.\nFry the onion in the oil for eight minutes, until it is golden. Add the garlic, and a minute later the tomatoes. Give them five minutes.\nAdd the potatoes, the carrots, the salt and the water. Put on the lid for fifteen minutes.\nAdd the beans and the maize, and cook for ten minutes more. Stir in the greens for the last three.\nIn the old way, dried maize and beans cook together for hours, and that is all there is in the pot. The rest is how it is made in town. Like most stews, it is better tomorrow."
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 231,
+      "y": 202,
+      "w": 66,
+      "h": 19,
+      "size": 24,
+      "leading": 1.04,
+      "color": "#ffffff",
+      "text": "And tea, all\nin one pot"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 231,
+      "y": 223,
+      "w": 60,
+      "h": 76,
+      "columns": 1,
+      "size": 11.6,
+      "leading": 1.36,
+      "justify": false,
+      "dropcap": false,
+      "color": "#ffffff",
+      "text": "Boil 500 ml of water with four teaspoons of black tea and a crushed thumb of ginger. After three minutes add 500 ml of milk and four teaspoons of sugar. Bring it back to the boil, and watch it, because it climbs. Strain.\nThe milk is boiled with the tea, not added after. Tea came to Kenya from India in 1903. The country has not stopped drinking it since."
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 19,
+      "y": 327,
+      "w": 80,
+      "h": 5,
+      "color": "#B5121B",
+      "style": "plain",
+      "text": "THE FARES OF 1906"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 19,
+      "y": 332.5,
+      "w": 80,
+      "h": 17,
+      "size": 21,
+      "leading": 1.04,
+      "text": "A horse paid more\nthan first class"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 19,
+      "y": 351,
+      "w": 80,
+      "h": 31.6,
+      "fit": "cover",
+      "caption": "Cut from the timetable: heading, Mombasa, Nairobi.",
+      "credit": "",
+      "src": "issues/009-kenya/images/p14-table.jpg",
+      "naturalW": 973,
+      "naturalH": 329
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 19,
+      "y": 388,
+      "w": 80,
+      "h": 73,
+      "columns": 2,
+      "gutter": 4,
+      "size": 10.2,
+      "leading": 1.34,
+      "justify": false,
+      "dropcap": false,
+      "text": "The train left Mombasa at eleven, three days a week, and reached Nairobi at a quarter past eleven the next morning. The best seat was 61 rupees 5 annas. In the last column are horses and mules, in horse boxes: 81 rupees 12 annas.\nThird class was 10 rupees 4 annas. That was about two-thirds of what a porter earned in a month.\n“The Railway does not guarantee punctuality,” says the foot of the page, “but every endeavour will be made to ensure it.”"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 126,
+      "y": 337,
+      "w": 80,
+      "h": 5,
+      "color": "#B5121B",
+      "style": "plain",
+      "text": "THE MONTH AHEAD: SEPTEMBER 2027"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 126,
+      "y": 342.5,
+      "w": 80,
+      "h": 9.5,
+      "size": 21,
+      "leading": 1.04,
+      "text": "Noon without a shadow"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 126,
+      "y": 353,
+      "w": 80,
+      "h": 35,
+      "fit": "cover",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/009-kenya/images/p14-noon.jpg",
+      "naturalW": 945,
+      "naturalH": 413
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 126,
+      "y": 391,
+      "w": 80,
+      "h": 70,
+      "columns": 2,
+      "gutter": 4,
+      "size": 9.9,
+      "leading": 1.34,
+      "justify": false,
+      "dropcap": false,
+      "text": "Stand a metre stick in the sun in Nairobi and watch its shadow at midday. On Sunday 26 September, at 12.24, it is one millimetre long. On the equator, at Nanyuki, that happens on Thursday the 23rd, also at 12.24.\nWhy not at twelve? Because Kenya keeps the time of a line farther east.\nThe Moon is full on the 16th, at 2.03 in the morning, and new on the 30th. Mercury, the shy planet, stands in the west after sunset all month. From Kenya it is easy to see."
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 233,
+      "y": 327,
+      "w": 80,
+      "h": 5,
+      "color": "#B5121B",
+      "style": "plain",
+      "text": "WHAT THINGS COST, IN SHILLINGS"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 233,
+      "y": 332.5,
+      "w": 80,
+      "h": 17,
+      "size": 21,
+      "leading": 1.04,
+      "text": "A kilo of sugar is\nan hour’s work"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 233,
+      "y": 353,
+      "w": 80,
+      "h": 44,
+      "fit": "cover",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/009-kenya/images/p14-work.jpg",
+      "naturalW": 945,
+      "naturalH": 520
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 233,
+      "y": 400,
+      "w": 80,
+      "h": 61,
+      "columns": 2,
+      "gutter": 4,
+      "size": 9.9,
+      "leading": 1.34,
+      "justify": false,
+      "dropcap": false,
+      "text": "In 2026 the lowest legal wage for a labourer in Kenya’s big cities was reported as 161.34 shillings an hour. This is how long that person works for each of these.\nFood and fuel: November 2026, as reported. Train: the cheapest seat from Nairobi, 2026. A US dollar was about 130 shillings in December 2026, and prices had risen 7.6 per cent in a year. The wage is before a housing allowance of 15 per cent."
+     }
+    }
+   ]
+  },
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "GAMES",
+      "sub": "Played on a cloth, with the answers on their heads"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 38,
+      "w": 312,
+      "h": 427,
+      "fit": "cover",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/009-kenya/images/p15-cloth.jpg",
+      "naturalW": 3685,
+      "naturalH": 5043
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 34,
+      "y": 61,
+      "w": 170,
+      "h": 113.5,
+      "fit": "cover",
+      "caption": "Kipchomber, also called arap Koileke, second from left in the middle row, with his son and his advisers at Mombasa, before 1909. Photograph: Powter.",
+      "credit": "A. C. HOLLIS, THE NANDI · PUBLIC DOMAIN",
+      "src": "issues/009-kenya/images/p15-kipchomber.jpg",
+      "naturalW": 2091,
+      "naturalH": 1177
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 211,
+      "y": 60,
+      "w": 90,
+      "h": 31,
+      "size": 37,
+      "leading": 1.02,
+      "color": "#B5121B",
+      "text": "Do not ask these\nbefore dark"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 211,
+      "y": 93,
+      "w": 87,
+      "h": 82,
+      "columns": 1,
+      "gutter": 7,
+      "size": 12.2,
+      "leading": 1.34,
+      "justify": false,
+      "dropcap": false,
+      "text": "Kipchomber, in the turban, was chief medicine man of the Kipsigis. One February he sat down with an Englishman, A. C. Hollis, who was writing a book about their neighbours, the Nandi, and helped him to go through his notes.\nMost of the riddles in that book came from children, “who entered whole-heartedly into the fun”. There is one rule. You may only ask them after dark.\nYou call out: Tongoch! Everybody answers: Cho! Then you ask."
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 34,
+      "y": 180,
+      "w": 264,
+      "h": 47,
+      "columns": 3,
+      "gutter": 7,
+      "size": 11.6,
+      "leading": 1.34,
+      "justify": false,
+      "dropcap": false,
+      "text": "1. The sultan’s tooth makes the world laugh.\n2. My house is large and has but one pole.\n3. There is fruit in the garden but it is not eaten.\n4. Long is my string yet it cannot tie anything up.\n5. We are two on a road: nor does one say to the other, “Let us rest.”\n6. My servants are forever going: they return not: nor know I whither they go.\n7. What is in the cup from which both the thunder-god and ourselves obtain food?\n8. I have a hundred children and I support them all. What am I and what are they?\n9. I whistle, and they all come running from the forests. What am I?\n10. I have two skins, one to lie on and the other to cover myself with. What are they?"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 34,
+      "y": 261,
+      "w": 82,
+      "h": 20,
+      "size": 27,
+      "leading": 1.02,
+      "text": "The jinn in\nthe lime tree"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 34,
+      "y": 283,
+      "w": 82,
+      "h": 76,
+      "columns": 1,
+      "gutter": 7,
+      "size": 12,
+      "leading": 1.34,
+      "justify": false,
+      "dropcap": false,
+      "text": "A man has been ill for many days. Fifteen doctors come, each by his own road, and each says the same: only a sour lime can cure him.\nThere is one lime tree in the town. It has a stone wall round it, and the wall has no door. Inside the wall is a trench, and the trench has no bridge. In the top of the tree lives its owner, a jinn, who will see nobody and speak to nobody.\nYou are outside. How do you get the lime?"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 34,
+      "y": 363,
+      "w": 82,
+      "h": 11,
+      "size": 25,
+      "leading": 1.02,
+      "text": "The boat for two"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 34,
+      "y": 376,
+      "w": 82,
+      "h": 50,
+      "columns": 1,
+      "gutter": 7,
+      "size": 12,
+      "leading": 1.34,
+      "justify": false,
+      "dropcap": false,
+      "text": "You must cross a creek with a leopard, a goat and a load of grass. The boat holds the ferryman and one of them. Alone together, the leopard eats the goat, and the goat eats the grass. What goes first?"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 125,
+      "y": 261,
+      "w": 82,
+      "h": 20,
+      "size": 27,
+      "leading": 1.02,
+      "text": "A whole game\nin an egg-box"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 125,
+      "y": 283,
+      "w": 82,
+      "h": 39,
+      "fit": "cover",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/009-kenya/images/p15-box.jpg",
+      "naturalW": 969,
+      "naturalH": 461
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 125,
+      "y": 325,
+      "w": 82,
+      "h": 101,
+      "columns": 1,
+      "gutter": 7,
+      "size": 10.4,
+      "leading": 1.34,
+      "justify": false,
+      "dropcap": false,
+      "text": "1. Two players. Take a box of twelve. The six cups nearest you are yours. Put four beans in every cup.\n2. On your turn, take all the beans out of one of your cups. Drop them one at a time into the cups that follow, to the right and then back along the other side.\n3. If your last bean lands on the other side and makes two or three in that cup, you win them all.\n4. With twelve beans or more you come right round. Skip the cup that you started from.\n5. Stop when nobody can win any more, or when the player to move has no beans. Most beans won is the winner.\nAll down this coast people play a harder game, bao, on thirty-two holes. This is a simple cousin from the other side of Africa. Dry beans are for playing, not for eating raw."
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 216,
+      "y": 261,
+      "w": 82,
+      "h": 11,
+      "size": 27,
+      "leading": 1.02,
+      "text": "Whose cloth is it?"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 216,
+      "y": 274,
+      "w": 82,
+      "h": 70,
+      "columns": 1,
+      "gutter": 7,
+      "size": 11.4,
+      "leading": 1.34,
+      "justify": false,
+      "dropcap": false,
+      "text": "This page is a kanga, the cotton cloth that is worn all along the coast. A kanga has a border, a middle, and a line of writing that says what its owner would like to say. The writing, people say, was first added in about 1910 by a trader in Mombasa, Kaderdina Harjee Essak.\nOur border is sewn from nine pieces, A to I. Each comes from the foot of a story in this issue, and is made from something in it. Which page is each one from?"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 216,
+      "y": 345,
+      "w": 82,
+      "h": 11,
+      "size": 25,
+      "leading": 1.02,
+      "text": "Finish the proverb"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 216,
+      "y": 357,
+      "w": 39,
+      "h": 69,
+      "columns": 1,
+      "gutter": 7,
+      "size": 10,
+      "leading": 1.34,
+      "justify": false,
+      "dropcap": false,
+      "text": "1. When two elephants jostle,\n2. The rider of two horses\n3. Unless you stop the crack,\n4. When the cat goes away,\n5. When you mention a snake,\n6. A few and a few\n7. The tongue\n8. Haste, haste,"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 259,
+      "y": 357,
+      "w": 40,
+      "h": 69,
+      "columns": 1,
+      "gutter": 7,
+      "size": 10,
+      "leading": 1.34,
+      "justify": false,
+      "dropcap": false,
+      "text": "a. you will build a wall.\nb. get hold of a cudgel.\nc. has no bone.\nd. that which is hurt is the grass.\ne. has no blessing.\nf. splits asunder.\ng. fills up the measure.\nh. the rat holds sway."
+     }
+    }
+   ]
   }
  ]
 }
