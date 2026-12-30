@@ -19,4 +19,4 @@ for i,p in enumerate(J['pages']):
         except Exception as e: print('missing',n); continue
         pr=b.get('props',b); cap=pr.get('showCaption',True) and (pr.get('caption') or pr.get('credit'))
         r=(im.width/im.height)/(b['w']/b['h']); 
-        print(f"p{i+1:<3}{n:24}{b['w']:7.1f} x {b['h']:6.1f} mm  picture/frame shape {r:5.2f} {'+caption' if cap else ''}{'   <-- cut' if (not cap and abs(r-1)>0.015) else ''}")
+        print(f"p{i+1:<3}{n:24}{b['w']:7.1f} x {b['h']:6.1f} mm  picture/frame shape {r:5.2f} {'+caption' if cap else ''}{'   <-- cut' if (not cap and abs(r-1)>0.015 and pr.get('fit')!='contain') else ''}")
