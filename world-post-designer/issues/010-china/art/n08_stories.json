@@ -174,16 +174,6 @@
    "w": 1.5
   },
   {
-   "id": "hat",
-   "via": [
-    "East",
-    "Khotan"
-   ],
-   "bend": -0.13,
-   "dash": "6 1.8",
-   "nodot": true
-  },
-  {
    "id": "son",
    "via": [
     "UlanHua",
@@ -202,14 +192,10 @@
   {
    "id": "name",
    "via": [
-    "Zhenping",
     "Kaifeng",
     "Beijing"
    ],
-   "bend": [
-    0.05,
-    0.08
-   ]
+   "bend": 0.08
   },
   {
    "id": "mum",
@@ -233,8 +219,8 @@
    "via": [
     "Beijing",
     [
-     543,
-     -4
+     541,
+     9
     ]
    ],
    "bend": -0.06,
@@ -244,15 +230,10 @@
  ],
  "spots": [
   "Turfan",
-  "Wuxi",
+  "Khotan",
   "Suzhou"
  ],
  "cities": [
-  {
-   "k": "Xian",
-   "n": "Xi’an",
-   "d": "t"
-  },
   {
    "k": "Chengdu"
   },
@@ -302,9 +283,6 @@
    "d": "b"
   },
   {
-   "k": "Delhi"
-  },
-  {
    "k": "Almaty",
    "d": "t"
   },
@@ -348,32 +326,32 @@
   [
    241,
    126,
-   254,
-   112,
+   252,
+   115,
    "#141211",
    "#faf4e6"
   ],
   [
-   539,
-   264,
-   575,
-   247,
-   "#faf4e6",
-   "#b5121b"
+   142.6,
+   180.6,
+   160.5,
+   221,
+   "#141211",
+   "#faf4e6"
   ],
   [
    543,
    267,
-   575,
-   279,
+   569,
+   248,
    "#faf4e6",
    "#b5121b"
   ],
   [
-   546,
-   283,
-   575,
-   311,
+   549.5,
+   284.6,
+   569,
+   293,
    "#faf4e6",
    "#b5121b"
   ],
@@ -381,17 +359,25 @@
    472.5,
    281,
    466,
-   302,
+   301,
+   "#141211",
+   "#faf4e6"
+  ],
+  [
+   472,
+   234,
+   424,
+   247,
    "#141211",
    "#faf4e6"
   ]
  ],
  "clear": [
   [
-   572,
+   566,
    234,
    634,
-   334
+   330
   ]
  ],
  "names": [
@@ -399,12 +385,6 @@
    "t": "Yellow River",
    "x": 411,
    "y": 200
-  },
-  {
-   "t": "Yangtze",
-   "x": 430,
-   "y": 292,
-   "rot": -22
   },
   {
    "t": "Himalaya",
@@ -421,24 +401,10 @@
    "ls": 0.6
   },
   {
-   "t": "Kunlun",
-   "x": 168,
-   "y": 214,
-   "s": 6,
-   "ls": 0.6
-  },
-  {
    "t": "Taklamakan Desert",
    "x": 212,
    "y": 148,
    "s": 5
-  },
-  {
-   "t": "Gobi",
-   "x": 352,
-   "y": 128,
-   "s": 6,
-   "ls": 1.4
   },
   {
    "t": "Taiwan",
@@ -452,6 +418,19 @@
    "x": 441,
    "y": 428,
    "s": 4
+  },
+  {
+   "t": "Yangtze",
+   "x": 398,
+   "y": 318,
+   "rot": -34
+  },
+  {
+   "t": "Gobi",
+   "x": 344,
+   "y": 92,
+   "s": 6,
+   "ls": 1.4
   }
  ],
  "bare": [
@@ -473,93 +452,85 @@
    "n": "2,354 km",
    "t": "to a husband who did not answer.\nThe letter got 93.",
    "p": "Dunhuang to Samarkand. Page 12",
-   "x": 203,
-   "y": 163.5,
-   "w": 104
+   "x": 192,
+   "y": 170,
+   "w": 118
   },
   {
    "n": "In her hat",
    "t": "a princess took silkworms\nto her wedding, they say.",
    "p": "Khotan. Page 3",
-   "x": 166,
-   "y": 226,
-   "w": 84
+   "x": 162,
+   "y": 222,
+   "w": 104,
+   "ink": 1
   },
   {
    "n": "50 days",
    "t": "to keep two\nchildren alive.",
-   "p": "Turfan. Page 5",
-   "x": 255,
-   "y": 84,
-   "w": 56
+   "p": "Turfan. Page 13",
+   "x": 252,
+   "y": 72,
+   "w": 59,
+   "ink": 1
   },
   {
    "n": "1,277 km",
    "t": "to a sister he had\nlost for 64 years.",
-   "p": "Ulan Hua to Lishui. Page 7",
-   "x": 376,
-   "y": 112,
-   "w": 62,
+   "p": "Inner Mongolia to Lishui. Page 7",
+   "x": 352,
+   "y": 98,
+   "w": 84,
    "a": "right"
   },
   {
    "n": "10,506 km",
-   "t": "with a wedding notice for\nan observatory in Wisconsin.",
-   "p": "Beijing to Williams Bay. Page 14",
-   "x": 534,
-   "y": 20,
-   "w": 100
+   "t": "with a wedding notice\nfor an observatory.",
+   "p": "Beijing to Wisconsin. Page 14",
+   "x": 549,
+   "y": 14,
+   "w": 86
   },
   {
    "n": "156 km",
    "t": "to say that a city\nhad fallen down.",
    "p": "Tangshan to Beijing. Page 10",
    "x": 514,
-   "y": 108,
-   "w": 72
+   "y": 94,
+   "w": 90
   },
   {
-   "n": "872 km",
-   "t": "to say his\nown name.",
-   "p": "Zhenping to Beijing. Page 2",
-   "x": 396,
-   "y": 251,
-   "w": 54,
-   "a": "right"
+   "n": "597 km",
+   "t": "to get back\nhis own name.",
+   "p": "Kaifeng to Beijing. Page 2",
+   "x": 374,
+   "y": 236,
+   "w": 66
   },
   {
    "n": "320 km",
    "t": "to ask Mother\nfor money.",
    "p": "Huaiyang to Yunmeng. Page 3",
    "x": 438,
-   "y": 302,
-   "w": 62
-  },
-  {
-   "n": "One table",
-   "t": "to put his arms\nround a machine.",
-   "p": "Wuxi. Page 6",
-   "x": 577,
-   "y": 236,
-   "w": 54,
-   "sea": 1
+   "y": 300,
+   "w": 72
   },
   {
    "n": "All night",
    "t": "to keep off men\nmade of paper.",
    "p": "Suzhou. Page 4",
-   "x": 577,
-   "y": 270,
-   "w": 54,
+   "x": 570,
+   "y": 236,
+   "w": 62,
    "sea": 1
   },
   {
    "n": "51 km",
    "t": "in the snow, to\ndig up a friend.",
-   "p": "Shaoxing. Page 11",
-   "x": 577,
-   "y": 304,
-   "w": 54,
+   "p": "Hangzhou to Shaoxing. Page 11",
+   "x": 570,
+   "y": 283,
+   "w": 66,
    "sea": 1
   }
  ]

@@ -1,12 +1,13 @@
-"""Page 13. The contract with the cat, set again large in the almanac's own way: the words run round the cat against the clock, from the inside out.
+"""Page 5. The contract with the cat, set again large in the almanac's own way: the words run round the cat against the clock, from the inside out.
 The cat is the one in the almanac (Xinkan yinyang baojian keze tongshu, Yuan dynasty), traced from the woodcut and cleaned of dust; nothing is drawn in.
-n13_cat.py <the woodcut.jpg> <out.svg> <east.svg> <west.svg>"""
+n05_cat.py <the woodcut.jpg> <out.svg> <east.svg> <west.svg>"""
 import sys, math
 import numpy as np
 from PIL import Image
 from scipy.ndimage import gaussian_filter as gf, label
 from skimage import measure
 from brush import glyph, put, column
+from latin import word
 INK, RED = '#141211', '#B5121B'; W, H = 312.0, 300.0; CX, CY = 156.0, 150.0; o = []; a = o.append
 # ---- the cat
 im = Image.open(sys.argv[1]).convert('L').crop((108, 192, 246, 306)); z = 12; b = np.asarray(im.resize((im.width * z, im.height * z), Image.BICUBIC)).astype(np.float32); f = 140 - gf(b, 5.0)
@@ -25,7 +26,9 @@ for i, ch in enumerate(S):
     A = float(np.interp(Q[i], L, ang)); rr = r0 + g * A; x, y = CX + rr * math.cos(math.pi - A), CY + rr * math.sin(math.pi - A)                                         # screen y runs down: from the left, down, right, up
     sz = step * (.98 + .16 * i / len(S)); rot = -math.degrees(A)
     if ch == '○': a(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="{sz*.27:.2f}" fill="none" stroke="{INK}" stroke-width=".7"/>'); continue
-    a(f'<g transform="translate({x:.2f} {y:.2f}) rotate({rot:.2f})">{put(ch, -sz/2, -sz/2, sz, INK)}</g>')
+    line = i // 7; mark = {0: '1', 11: '2', 13: '3'}.get(line) if i < 126 else None                     # three lines in red, for the reader to find: one cat; catch the rats; steal no food
+    a(f'<g transform="translate({x:.2f} {y:.2f}) rotate({rot:.2f})">{put(ch, -sz/2, -sz/2, sz, RED if mark else INK)}</g>')
+    if mark and i % 7 == 0: rn, tn = (rr - 9.2 - .012 * i, A - .02) if i else (rr, A - .15); a(f'<g transform="translate({CX + rn * math.cos(math.pi - tn):.2f} {CY + rn * math.sin(math.pi - tn):.2f})"><circle r="3.9" fill="{RED}"/>{word(mark, 0, 2.05, 6.2, "#fff")}</g>')
 print(len(S), 'characters', round(step, 2), 'mm apart; last radius', round(float(rr), 1))
 # ---- the title in the corners, as in a later printing
 for ch, x, y in (('貓', 283, 3), ('兒', 283, 272), ('契', 4, 3), ('式', 4, 272)): a(put(ch, x, y, 25, RED))

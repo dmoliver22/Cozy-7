@@ -16,7 +16,7 @@ export default [
     'In court he said the name. They beat him, and he said his own. That enraged the magistrate, who had him burnt along the spine with a stick of incense until he was Hu Ti’an again. The sentence was death.',
     'His shouting stopped the execution. Now either the great men of the province were wrong, or the boy was. For a year and a half they tried to make him Hu Ti’an. They kept him kneeling on an instrument of torture, day after day, until late in the evening.',
     'His father could tell them who he was. The magistrate of his home district, Zhu Guangdi, was told not to send him. It would cost him his post. “A life is the heaviest thing there is,” Zhu says in a later telling. He sent the father.',
-    'In April 1883 the emperor’s decree was printed for all to read. The governor lost his post, and so did the director of the Yellow River. The magistrate who had burnt the boy was sent to hard labour on the post roads.',
+    'At last Peking sent for him. In April 1883 the emperor’s decree was printed for all to read. The governor lost his post, and so did the director of the Yellow River. The magistrate who had burnt the boy was sent to hard labour on the post roads.',
     'And the boy? He had minded the robbers’ coats. A hundred blows, said the decree, and three years’ banishment. “No remission or reduction of the sentence will be allowed.”',
     'The real Hu Ti’an was never caught. The police had heard where he was. He was living in the next county, under another name.'], 10, 216, 186, 249, 3, { size: 14.4, leading: 1.33, gap: 6 }),
   flood(202, 216, 120, 249, INK),

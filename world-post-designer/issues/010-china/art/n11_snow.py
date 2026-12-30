@@ -12,14 +12,17 @@ def smooth(P, n=24, closed=False):                                              
     return np.vstack(out + ([] if closed else [P[-1:]]))
 ridge = smooth([(-4, 156), (30, 149), (66, 153), (104, 165), (150, 170), (196, 164), (240, 166), (280, 160), (318, 150)]); RX, RY = ridge.T; ry = lambda x: float(np.interp(x, RX, RY))
 a(f'<path d="M0,0H{W}V{ridge[-1][1]:.2f}L{pt(ridge[::-1])}L0,0Z" fill="{INK}"/>')
-# the light of the torch: a disc cut out of the night, its edge as uneven as the flame
-CX, CY, R = 228.0, 130.0, 50.0; th = np.linspace(0, 2 * np.pi, 361)[:-1]; r = R * (1 + .006 * np.sin(5 * th + 1) + .006 * np.sin(13 * th) + .005 * np.sin(29 * th + 2))
-disc = np.stack([CX + r * np.cos(th), CY + r * np.sin(th)], 1); a(f'<clipPath id="sky"><path d="M0,0H{W}V{ridge[-1][1]:.2f}L{pt(ridge[::-1])}Z"/></clipPath><path d="M{pt(disc)}Z" fill="{CREAM}" clip-path="url(#sky)"/>')
+# the light of the torch: rays cut out of the night, as in a woodcut; short above the flame, long towards the ground
+CX, CY = 218.0, 116.0; NR = 150; th = np.linspace(0, 2 * np.pi, NR + 1)[:-1]; down = (1 + np.sin(th)) / 2; core = 17 + 52 * down ** .9; tipr = core + rng.uniform(3, 9, NR) + (rng.uniform(size=NR) < .34) * rng.uniform(6, 26, NR) * (.3 + .7 * np.clip(down * 1.6, 0, 1)); V = []
+for k in range(NR):
+    a0, a1 = th[k], th[k] + np.pi / NR; V.append((CX + core[k] * np.cos(a0), CY + core[k] * np.sin(a0))); V.append((CX + tipr[k] * np.cos(a1), CY + tipr[k] * np.sin(a1)))
+a(f'<clipPath id="sky"><path d="M0,0H{W}V{ridge[-1][1]:.2f}L{pt(ridge[::-1])}Z"/></clipPath><path d="M{pt(V)}Z" fill="{CREAM}" clip-path="url(#sky)"/>')
+lit = lambda x, y: np.hypot(x - CX, y - CY) < np.interp(np.arctan2(y - CY, x - CX) % (2 * np.pi), np.r_[th, 2 * np.pi], np.r_[tipr, tipr[0]]) + 1.5
 # the snow that is falling
 F = []; tries = 0
 while len(F) < 620 and tries < 60000:
     tries += 1; x, y = rng.uniform(1, W - 1), rng.uniform(1, 172); s = rng.choice([.32, .46, .66, .95, 1.35], p=[.34, .30, .20, .11, .05])
-    if y > ry(x) - 2 or np.hypot(x - CX, y - CY) < R + 2 + s or any((x - u) ** 2 + (y - v) ** 2 < (s + t + 1.6) ** 2 for u, v, t in F): continue
+    if y > ry(x) - 2 or lit(x, y) or np.hypot(x - CX, y - CY) < 18 + 52 * (1 + (y - CY) / (np.hypot(x - CX, y - CY) + .01)) / 2 + 12 or any((x - u) ** 2 + (y - v) ** 2 < (s + t + 1.6) ** 2 for u, v, t in F): continue
     if y < 72 and 3 < x < 306 or y < 104 and rng.uniform() > (y - 66) / 38: continue                                         # not through the headline
     F.append((x, y, s))
 a(f'<g fill="{CREAM}">' + ''.join(f'<ellipse cx="{x:.2f}" cy="{y:.2f}" rx="{s:.2f}" ry="{s*1.12:.2f}"/>' for x, y, s in F) + '</g>')
@@ -35,9 +38,13 @@ for x, y, s in ((24, 163, .62), (58, 166, .66), (92, 175, .72), (128, 181, .78),
 # the coffin, half out of the snow, with the earth thrown up beside it
 gx, gy = 231, 192
 pit = smooth([(gx - 27, gy + 3), (gx - 20, gy - 4), (gx - 4, gy - 6), (gx + 16, gy - 5), (gx + 27, gy + 1), (gx + 24, gy + 9), (gx + 6, gy + 12), (gx - 18, gy + 10)], closed=True); a(f'<path d="M{pt(pit)}Z" fill="{INK}"/>')
-a(f'<path d="M{gx-21},{gy+4.6}L{gx-19.6},{gy-7.4}L{gx+17},{gy-10.8}L{gx+22},{gy-9.2}L{gx+21.6},{gy+1.6}L{gx-15.4},{gy+7.2}Z" fill="{CREAM}" stroke="{INK}" stroke-width=".9" stroke-linejoin="round"/>')
-a(f'<path d="M{gx-21},{gy+4.6}L{gx-19.6},{gy-7.4}L{gx-14},{gy-5.0}L{gx-15.4},{gy+7.2}Z" fill="{INK}"/><path d="M{gx-14},{gy-5.0}L{gx+22},{gy-9.2}" stroke="{INK}" stroke-width=".9"/>')
-for k in range(5): a(f'<path d="M{gx-13.4+.1*k:.2f},{gy-2.6+k*2.0:.2f}L{gx+21.2:.2f},{gy-6.6+k*1.72:.2f}" stroke="{INK}" stroke-width="{.22+.14*k:.2f}"/>')
+poly = lambda q, f, w=.8: a('<path d="M' + 'L'.join(f'{gx+u:.2f},{gy+v:.2f}' for u, v in q) + f'Z" fill="{f}" stroke="{INK}" stroke-width="{w}" stroke-linejoin="round"/>')
+poly([(-13, 8.4), (-12.4, -2.4), (22, -7.4), (21.4, 2.4)], CREAM)                              # the long side, two planks
+a(f'<path d="M{gx-12.7},{gy+3.2}L{gx+21.7},{gy-2.2}" stroke="{INK}" stroke-width=".5"/>')
+poly([(-24, 4.6), (-24.4, -6.6), (-12.4, -2.4), (-13, 8.4)], CREAM); poly([(-21.6, 2.8), (-21.9, -3.6), (-15, -1.2), (-15.4, 5.2)], INK, .1)   # the head end, with its panel
+lid = [(-27, -7.6), (-12, -2.6), (25, -8.0), (24.6, -10.6), (9.6, -15.6), (-26.6, -10.4)]; poly(lid, CREAM, .9)                                  # the lid, thick, and wider than the box
+poly([(-27, -7.6), (-12, -2.6), (25, -8.0), (24.6, -10.6), (-11.8, -5.4), (-26.6, -10.4)], INK, .5); a(f'<path d="M{gx-20.4},{gy-8.3}L{gx+16.4},{gy-13.3}" stroke="{INK}" stroke-width=".45"/>')
+for u in (-4, 6, 16): a(f'<circle cx="{gx+u}" cy="{gy-6.7-.138*(u+12)+1.0:.2f}" r=".55" fill="{CREAM}"/>')
 for _ in range(46):
     x = gx + 31 + rng.normal(0, 6); y = gy + 7 + rng.normal(0, 2.4); s = rng.uniform(.5, 1.7); a(f'<path d="M{x-s:.2f},{y:.2f}L{x-s*.2:.2f},{y-s*.9:.2f}L{x+s:.2f},{y-s*.1:.2f}L{x+s*.3:.2f},{y+s*.6:.2f}Z" fill="{INK}"/>')
 # the two people, black against the light. She holds the torch; he has the spade. Units: 1 = 1 mm, the ground at 0
@@ -51,7 +58,7 @@ she = (f'<path d="M-3.2,-34.6C-6.8,-33.4 -8.6,-30 -9.0,-24C-9.6,-16 -10.8,-7 -12
        f'<path d="M15.4,-36.4L18.6,-55.4" stroke="{INK}" stroke-width="1.7" stroke-linecap="round"/>'
        f'<path d="M18.4,-54.6C15.0,-57 14.6,-61 17.0,-64.6C17.4,-62.6 18.2,-62 18.8,-62.6C18.4,-66.4 20,-69.4 22.6,-71.4C22.2,-67.6 24.6,-65.6 24.6,-61.2C24.6,-57.4 22,-54.8 18.4,-54.6Z" fill="{RED}"/><path d="M19.4,-56.4C17.6,-58 17.8,-60.4 19.6,-62.2C19.8,-60.4 21.8,-60.2 21.6,-58C21.4,-56.8 20.4,-56.2 19.4,-56.4Z" fill="{CREAM}"/>')
 he = (f'<path d="M-6.4,0L-7.0,-9.6C-7.4,-14 -6.2,-17.6 -3.6,-20.6L4.6,-28.4C6.8,-30.2 9.4,-30.2 10.8,-28C11.8,-26.2 11.6,-24 10.2,-21.6L5.2,-14.2L6.0,-7.4L6.8,0H1.8L.2,-8.4L-1.6,0Z" fill="{INK}"/>'
-      f'<path d="M7.2,-27.6L14.4,-17.8L12.2,-15.4L4.2,-22.6Z" fill="{INK}"/><path d="M4.4,-26L10.4,-11.8L8.0,-10.4L1.2,-21.4Z" fill="{INK}"/><ellipse cx="13.6" cy="-31.6" rx="3.9" ry="4.4" transform="rotate(32 13.6 -31.6)" fill="{INK}"/>'
+      f'<path d="M7.2,-27.6L14.4,-17.8L12.2,-15.4L4.2,-22.6Z" fill="{INK}"/><path d="M4.4,-26L10.4,-11.8L8.0,-10.4L1.2,-21.4Z" fill="{INK}"/><path d="M5.4,-28.6L10.2,-34.0L15.4,-29.6L10.6,-24.6Z" fill="{INK}"/><ellipse cx="13.4" cy="-32.0" rx="3.9" ry="4.4" transform="rotate(32 13.4 -32)" fill="{INK}"/>'
       f'<path d="M10.0,-33.4C10.4,-37.6 15.8,-38.4 17.6,-34.6L10.4,-31.8Z" fill="{INK}"/><path d="M10.6,-32.6C7.6,-31.2 5.0,-27.4 3.6,-22.6C2.8,-19.8 1.8,-17.6 .8,-16.2" stroke="{CREAM}" stroke-width="1.7" fill="none"/><path d="M10.6,-32.6C7.6,-31.2 5.0,-27.4 3.6,-22.6C2.8,-19.8 1.8,-17.6 .8,-16.2" stroke="{INK}" stroke-width=".9" fill="none" stroke-linecap="round"/>'
       f'<path d="M15.6,-22.4L7.6,-4.6" stroke="{INK}" stroke-width="1.2" stroke-linecap="round"/><path d="M8.8,-6.2L5.4,-7.6C4,-4.4 3.8,-1.4 4.4,1.2C6.4,.2 8.0,-2.8 8.8,-6.2Z" fill="{INK}"/><path d="M-3.2,-19.6C-1.0,-17.8 1.6,-16.4 4.2,-15.6" stroke="{CREAM}" stroke-width=".45" fill="none"/>')
 fig(196, 188, 1.22, 1, she); fig(270, 192, 1.22, -1, he)

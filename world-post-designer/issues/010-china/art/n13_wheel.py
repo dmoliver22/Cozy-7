@@ -1,5 +1,5 @@
-"""Page 5. A cart wheel with fifty spokes, one for each day of the term that the Tang code gave for broken bones. Spokes 1-19 are dark: the days that the file covers (4th to 22nd of the month).
-Spoke 50 is red. n05_wheel.py out.svg (300 x 300 mm)"""
+"""Page 13. A cart wheel with fifty spokes, one for each day of the term that the Tang code gave for broken bones. Spokes 1-19 are dark: the days that the file covers (4th to 22nd of the month).
+Spoke 50 is red. n13_wheel.py out.svg (300 x 300 mm)"""
 import sys, math, random; sys.path.insert(0, __file__.rsplit('/', 1)[0] or '.')
 from latin import word
 R = 150; INK, RED, CREAM, WHITE = '#141211', '#B5121B', '#faf4e6', '#ffffff'; random.seed(762); o = []; a = o.append

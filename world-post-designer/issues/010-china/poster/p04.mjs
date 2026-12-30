@@ -7,7 +7,7 @@ export default [
   pic('n04-paper', 10, 62, 312, 285),
   head(['Whole villages beat gongs all night', 'to keep off men made of paper.'], 18, 22, 296, 62, { color: CREAM, leading: 1.12 }),
   set(['“It is', 'noted.”'], 230, 232, 90, 58, 74, { color: CREAM, leading: .95 }),
-  pic('n04-noted', 228, 293, 88, 30.83),
+  pic('n04-noted', 228, 293.5, 88, 29.15),
   note('The throne’s whole answer, when two people had been put to death for sending the paper men. Peking Gazette, February 1877', 231, 325.3, 82, 14, { color: CREAM, size: 9.4 }),
   text(['Everybody in the villages knew how it was done. A sorcerer cut a little man out of paper and sent him off in the dark. The paper man came in through the roof. Then he grew, some said to the size of a cow, and lay down on you as you slept.',
     'It was the summer of 1876, along the lower Yangtze. Farmers left their houses to sleep in the fields. The shops ran out of gongs. “All night long in every hamlet, was bang, bang, bang!” wrote an American missionary.',

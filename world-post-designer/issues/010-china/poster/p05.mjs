@@ -1,17 +1,17 @@
-import { fol, head, text, note, pic, RED } from '../../../scripts/poster-kit.mjs';
-// Sources: research_notes/P, 3a with its SECOND ROUND: Jiang Aihua, The Paper, 3 May 2024, from 大唐谜案 (2024), who quotes two passages of the file (Turfan, 762; dug in 1973). The file does not say whether the children lived.
-// The numbers are counted from the file's own dates, 4th to 22nd. Do not write "speeding": he said the ox bolted.
+import { fol, head, text, note, pic, INK, RED } from '../../../scripts/poster-kit.mjs';
+// Sources: Li Renyuan (Academia Sinica), guavanthropology.tw/article/6480, read: the text of the contract, how it is laid out, the rules for bringing a cat home, his last line. The Paper, 26314821, read: the same contract.
+// The almanac: Xinkan yinyang baojian keze tongshu, of the Yuan dynasty (1271-1368). The rules for the bucket are from a later one, of the end of the Ming. It is a charm in the form of a contract: nobody took a cat to court.
 export default [
-  fol('Three minutes. Nobody knows the end.'),
-  head(['His cart ran over two children.', 'He had fifty days to keep them alive.'], 10, 18, 312, 66),
-  pic('n05-wheel', 21, 172, 290, 290),
-  text(['Two children of eight were sitting outside Zhang Youhe’s shop. It was the summer of 762, in a town on the Silk Road near Turfan. A cart was coming back from the brickfield, and its ox had bolted. It went over both of them.',
-    '“From the waist down his bones are all broken,” the boy’s father wrote to the court. “I fear he will not live.” The boy was called Jin’er. The girl was Xiangzi, and her father’s letter said nearly the same.',
-    'The driver was Kang Shifen, a hired man of thirty. The cart was borrowed. He had not known the ox. He had pulled, he told the court, but it was “beyond my strength”. They questioned him three times, and he denied nothing.',
-    'Then he asked them for something. Let me nurse them, he said. “If they do not recover and die, I ask to be sentenced according to the law.”',
-    'The law had a name for this, and a clock. You could take the people you had hurt into your care. For broken bones you had fifty days. If one of them died before the fiftieth, it was judged as a killing. If they lived, so did you.',
-    'The court let him. Other men had to sign for him. If he ran, they would take his punishment, and twenty strokes of the heavy rod as well. He was not to leave the county.',
-    'On the 22nd of the month he was let out, to go to the children.',
-    'There the papers stop. They were dug out of a grave in 1973, and nothing comes after that day. For more than twelve hundred years those two children have been getting better, or not.'], 10, 86, 312, 84, 4, { size: 13.6, leading: 1.32, gap: 7 }),
-  note('Fifty spokes for fifty days. The black ones are the days that the court’s papers cover, from the 4th of the month to the 22nd. Drawn by The World Post.', 10, 440, 62, 24),
+  fol('Two minutes. For anyone who works for a cat.'),
+  head(['This is a contract for a cat.', 'Two gods are the witnesses.'], 18, 20, 296, 56, { color: INK, leading: 1.0 }),
+  pic('n05-cat', 24, 72, 284, 273.08),
+  pic('n05-west', 12, 356, 12, 98),
+  pic('n05-east', 308, 356, 12, 98),
+  head('The cat did not sign.', 34, 350, 176, 23, { color: RED }),
+  text(['“(1) One cat, with black markings. It used to live in the West, in front of the buddhas. The monk Tripitaka brought it home to guard the holy books. It is sold by So-and-so to a neighbour, and the money has been paid. May the seller grow as rich as Shi Chong, and live as long as Peng Zu.',
+    'From now on the cat shall patrol the grain and never tire. (2) It shall catch the thieving rats and never rest. It shall not hurt the hens or the other animals. (3) It shall not steal food of any kind. It shall stay at home day and night and look after things. It shall not wander off to the east side or the west. If it runs away, it shall own up in front of the hall and be whipped.”',
+    'This was printed in a Chinese almanac about seven hundred years ago, for anybody to copy. The two gods are the red words at the sides of this page. On the right, the King Father of the East sees to it that the cat does not go south. On the left, the Queen Mother of the West sees to it that it does not stray north. That shut the last two sides.',
+    'A later almanac explains how to bring the cat home. Carry it in a bucket or a bag, and let nobody see. Have it bow to the hall and to the stove. Plant a chopstick in a heap of earth, so that it will not dirty the house.',
+    'A few hundred years later the contract is hardly to be found in the almanacs. Perhaps, says the historian Li Renyuan, people had failed for so long that they gave up, and became the cat’s slaves.'], 34, 377, 264, 78, 4, { size: 12.8, leading: 1.28, gutter: 6 }),
+  note('The words begin at 1 and run round the cat against the clock, as they do in the almanac. The corners say: model contract for a cat. The cat is traced from the old woodcut. The characters were set again by The World Post.', 34, 456.4, 264, 8.6),
 ];

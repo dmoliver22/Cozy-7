@@ -2,7 +2,7 @@
 import numpy as np, sys, multiprocessing as mp
 from scipy.ndimage import gaussian_filter as gf, map_coordinates
 S = int(sys.argv[1]) if len(sys.argv) > 1 else 624
-W, H = 312.0, 218.0; nx, ny = S, int(S * H / W); mm = W / nx
+W, H = 312.0, 206.0; nx, ny = S, int(S * H / W); mm = W / nx
 X, Y = np.meshgrid((np.arange(nx) + .5) * mm, (np.arange(ny) + .5) * mm)
 U = 56.0; CX, CY = 156, -20; x = (X - CX) / U; vy = (Y - CY) / U
 TL = np.radians(24); ct, st = np.cos(TL), np.sin(TL)          # we look down on him a little
@@ -40,12 +40,15 @@ def strings(z):
     for q in (-.026, .026): d = np.minimum(d, cap(p, (-1.98 if q < 0 else -1.66, FY + q, FZ + .11), (DX, FY + q, FZ + .245), .0075, .0075)); d = np.minimum(d, cap(p, (DX, FY + q, FZ + .245), (DX + .34, FY + q, FZ + .20), .0075, .0075))
     d = np.minimum(d, box(p, (DX, FY, FZ + .215), (.018, .075, .03), .01))                                                  # the bridge
     return np.minimum(d, cap(p, (-.98, FY - .06, FZ + .06), (-.98, FY + .06, FZ + .06), .02, .02))                          # the loop that ties the strings to the neck
+# the hair of the bow of an erhu runs between its two strings, so the bow can never be put down apart from the fiddle: it lies along the neck
+B0, B1 = (-2.30, FY + .07, FZ + .50), (1.44, FY + .015, FZ + .17)
 def bow(z):
-    y, zz = sc(z); t = np.clip((x + 1.95) / 4.25, 0, 1); lift = .10 * np.sin(np.pi * t); d = np.full_like(x, 9.); P = [(-1.95 + 4.25 * i / 12, FY + .22, FZ + .46 + .13 * np.sin(np.pi * i / 12)) for i in range(13)]
-    for a, b in zip(P, P[1:]): d = np.minimum(d, cap((x, y, zz), a, b, .030, .030))
-    return np.minimum(d, box((x, y, zz), (2.02, FY + .22, FZ + .43), (.13, .03, .05), .02))
+    y, zz = sc(z); p = (x, y, zz); d = np.full_like(x, 9.); P = []
+    for i in range(13): t = i / 12; P.append([B0[k] + (B1[k] - B0[k]) * t for k in range(3)]); P[-1][2] += .30 * min(1, np.sin(np.pi * t) * 1.9)
+    for a, b in zip(P, P[1:]): d = np.minimum(d, cap(p, a, b, .034, .034))
+    return np.minimum(d, box(p, (B0[0] + .14, B0[1], B0[2] + .06), (.16, .045, .07), .02))
 def hair(z):
-    y, zz = sc(z); return box((x, y, zz), (.08, FY + .24, FZ + .40), (1.96, .012, .045), .01)
+    y, zz = sc(z); t = np.clip((x - B0[0]) / (B1[0] - B0[0]), 0, 1); d = np.maximum(np.abs(x - (B0[0] + B1[0]) / 2) - (B1[0] - B0[0]) / 2, np.maximum(np.abs(y - (B0[1] + (B1[1] - B0[1]) * t)) - .014, np.abs(zz - (B0[2] + (B1[2] - B0[2]) * t)) - .05)); return d
 def gown(z):
     y, zz = sc(z); p = (x, y, zz); s = (np.abs(x), y, zz)
     d = cap(s, (0.0, 0.72, -0.55), (1.30, 0.98, -0.50), .62, .56)                       # shoulders

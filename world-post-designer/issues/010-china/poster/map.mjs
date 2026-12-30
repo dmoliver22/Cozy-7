@@ -5,13 +5,14 @@ import { fol, set, deck, note, pic, CREAM, INK, RED } from '../../../scripts/pos
 const { labels } = JSON.parse(fs.readFileSync(new URL('../art/n08_stories.json', import.meta.url)));
 export const map = (page) => {
   const ox = page === 8 ? 10 : -322, mine = labels.filter((s) => (s.x < 322) === (page === 8));
-  const out = [fol(page === 8 ? 'Pin it up.' : 'Every journey is in this issue.'), pic(page === 8 ? 'n08-map' : 'n09-map', page === 8 ? 10 : 0, 18, 322, 447, { fold: true })];
+  const out = [fol(page === 8 ? 'Pin it up.' : 'Which one would you do?'), pic(page === 8 ? 'n08-map' : 'n09-map', page === 8 ? 10 : 0, 18, 322, 447, { fold: true })];
   for (const s of mine) {
     const x = s.x + ox, y = s.y + 18, n = s.t.split('\n').length, align = s.a || 'left';
-    out.push(set(s.n, x, y, s.w, 13, 33, { color: s.sea ? CREAM : RED, align, leading: 1 }), set(s.t, x, y + 11.6, s.w, n * 7.6 + 1, 19, { color: s.sea ? CREAM : INK, weight: 400, align, leading: 1.12 }),
-      deck(s.p, x, y + 12.2 + n * 7.6, s.w, 6.2, 11.6, { color: s.sea ? CREAM : INK, align }));
+    const c = s.sea ? CREAM : INK;
+    out.push(set(s.n, x, y, s.w, 16, 43, { color: s.sea ? CREAM : s.ink ? INK : RED, align, leading: 1 }), set(s.t, x, y + 15.2, s.w, n * 9.9 + 1, 24.5, { color: c, weight: 400, align, leading: 1.13 }),
+      deck(s.p, x, y + 16.2 + n * 9.9, s.w, 7.6, 14.4, { color: c, align }));
   }
-  if (page === 8) out.push(set('How far would', 16, 18, 306, 60, 141, { color: INK, leading: 1 }), deck('Every red line is a journey in this issue.', 18, 76, 150, 9, 19, { color: INK }),
+  if (page === 8) out.push(set('How far would', 16, 18, 306, 60, 141, { color: INK, leading: 1 }), deck('Every red line is a journey in this issue.', 18, 76, 170, 10, 23, { color: INK }),
     note(['This is a map of journeys, not of frontiers. No borders are drawn on it, and no country is named. A name here is a signpost, to help you find the place. It is not an opinion on who governs it.', 'Distances are in a straight line. Very small islands are left out. Map: The World Post. Coasts, rivers and lakes: Natural Earth. Places: GeoNames, CC BY 4.0.'], 32, 372, 134, 34, { color: INK, size: 8.6, align: 'left' }));
   else out.push(set('you go?', 10, 18, 172, 60, 141, { color: INK, leading: 1 }));
   return out;
