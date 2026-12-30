@@ -168,7 +168,7 @@ Where the husband was · 08:06 or after half past eight · one wrong boy or two 
 # What was done (30 December 2026)
 
 All eight errors and the overstated and unsupported lines were changed, in the words suggested or in others that say no more than the source. Read again at source before changing: 1 (dl-P/paper.html: exile of 3,000 li if a child died within the fifty days; injury law after them), 4, 5, 10, 14, 15, 18 and 34. Wang Wei's poem (35) was checked by a web search: written away from home, a hill, a sprig of dogwood, one person short.
-- **13:** the wheel now says "it was judged as a killing, and he would be sent into exile, three thousand li away"; spoke 50 says "After this day, nobody could call it a killing."
+- **13:** the text now says "it was judged as a killing, and he would be sent into exile, three thousand li away". (Pages 5 and 13 are back in their first layout, by the editor's decision.)
 - **10:** "The ambulance left the wounded behind, and passed the driver's own front door."
 - **11, the year of the second burial:** the year is cut; the sources disagree.
 - **15:** "Beat the Emperor's consort at a riddle." The pillow is "box-shaped, to have eight corners", which the riddle itself says. The washing-up quotation now ends, as the book does, with "I don't know how many guests."

@@ -170,4 +170,13 @@ Where this section and the older "Design" section disagree, this one wins; the o
 7. **A rewritten headline is a new claim.** Four of the headlines changed for punch said more than the source did. Every headline goes back to the fact check after its last change.
 8. **What was at stake is a fact too.** Exile is not death. Check what the law, the rule or the danger really was before writing the line that turns on it.
 
+## Remarkable design and layout, and easy to read (the editor's decision, 30 December 2026)
+
+Two China pages were rebuilt with the story written round a wheel and in a spiral. The editor turned them down: too weird, hard to read. The design as it stood was going well: keep going that way. And: "the design is what makes it remarkable, and the layout." So:
+
+1. **The story text always runs straight, upright, in good clear columns.** Nobody has to turn the paper, follow a curve or hunt for the beginning. Upside-down answers in the games are the one exception.
+2. **The layout is designed for the story.** Vary the plain recipe (headline, picture, columns) where the story gives a reason: a headlight that lights the words, a trail of footprints down the page.
+3. **A page is remarkable for its idea**, and the idea shows at a glance. A bigger picture is not an idea.
+4. **Custom to the story, not strange for its own sake.** Test: does a stranger get it in three seconds, and then read without effort? If either answer is no, change it.
+
 Every tone in a drawing is a mix of the ink and the cream, or the one red. Browns and tans are not on the press.

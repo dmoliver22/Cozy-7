@@ -13,6 +13,8 @@ THE WORLD POST is a monthly physical broadsheet (332 × 475 mm, 16 pages) sold t
 
 The owner on the stories and headlines: "utterly beautiful… a masterfully designed and state of the art newspaper"; stories must not be "things people would already know" but "push the human emotions and intrigue to the edge"; and of headlines, "would these get clicks and go viral? Or would they be dead videos?"
 
+The owner on the design: "the design is what makes it remarkable, and the layout"; but never strange for its own sake: "you don't want it hard to read and consume."
+
 Fixed parts of every issue: front page (p1), a page of short true stories (p3), the map across the centre spread (pp8–9), food (p14), games (p15), next month (p16). Readers mostly read 2–3, 4–5, 6–7 … as spreads.
 
 Constraints the issue must keep, so make your suggestions possible within them:
