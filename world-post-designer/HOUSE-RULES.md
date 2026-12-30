@@ -20,12 +20,33 @@ An issue moves through these in order. It does not move on until each is passed,
 6. **Final checks, PDF, the designer.** As before (see "Machine checks").
 7. **A printed proof.** Before the first print run of any issue, one copy printed full size on newsprint by the printer, and looked at by a person. This is the only gate the editor cannot pass alone; it is listed in the issue's "Before press".
 
+## Stories: nothing they have already met
+
+In December 2026 the 205 stories of Issues 001–009 were checked against what is online: 75 were in the usual "facts about" lists, 103 were well known, and 27 were fresh (`new-look/audit/known.md`). From Issue 010 on:
+
+- **Search it before choosing it.** If it is in the "top ten facts about" lists, it is out. If the big magazines have told it, we need a witness or a document they did not have.
+- **At least eight of the ten main stories are fresh, and the front page always is.** The search that shows it goes in the check file.
+- **Every main story has a person, a danger and a turn.** Someone wants something and may lose everything. Score the feeling out of 10: 8 for a main story, 7 for a short.
+- **Banned:** records and prices; where a word comes from; the biggest, oldest and shortest; the origin of a dish.
+- **Start from testimony:** letters, petitions, court files, captives' accounts, local newspapers.
+- **Ask what every child there learns and nobody abroad has heard.**
+
+## Headlines: they have to read it
+
+A reader who had not seen the stories scored 290 of our headlines: 71 would have stopped them (`new-look/audit/cold-read.md`). From now on:
+
+- **The stranger test.** Every headline is read by a separate agent with no picture, no deck and no story. It scores CLEAR and PULL out of 10. Main headlines need 8 for both, shorts 7. Below that it is rewritten.
+- **Say who and what.** No "it", "they" or "the stone" unless the same line explains it.
+- **Put two facts together that should not fit.** If nothing clashes, there is no headline yet.
+- **A verb that does something, small hard words, 15 words at most.**
+- **Hold back the why, never the what.**
+- **Never promise what the story does not give.** Every headline is checked against its own text. We want the pull of the best video titles, and none of the lies.
+
 ## Writing
 
 - **Open on the person and the moment.** Every story's first sentence puts a named person somewhere, doing something, at a moment that matters. Background comes after the reader cares, never before.
 - **One story, one feeling.** Each page knows what it wants the reader to feel (wonder, laughter, grief, anger, awe, warmth) and every paragraph serves it.
 - **The line they will repeat.** Every page has one fact or sentence a reader would tell someone at dinner. Put it where the eye lands: the headline, the deck, the pull quote or the caption of the main picture.
-- **Headlines say the surprising thing**, in plain words, not a label or a pun that needs the story to decode it.
 - **Short beats long.** A story is as long as its best material and no longer. When a page is too full, cut the weakest paragraph rather than squeezing every paragraph.
 - **Word budgets.** About 9,000 words an issue. No main story over about 400 words unless the page carries nothing else; no page over 800. The front-page story is about 500. The count for every page goes in the check file.
 - **One page, one story, one feeling.** Before layout, write the sentence a reader will say at dinner, and the emotion. If a page needs two sentences, it is two pages or a cut. Page 6 of Issue 009 had seven subjects and scored 5; one cloth took its place.
