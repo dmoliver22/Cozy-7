@@ -84,7 +84,10 @@ window.WP = window.WP || {};
       files: { society: 'issues/007-peru/issue-007-peru-society.json' } },
     { key: '008-india', title: 'Issue 008 · India', edition: 'india',
       note: 'The eighth written edition, in the Society design with sections of its own: sixteen pages on India, from the Assembly that met at eleven at night on 14 August 1947 and watched the clock to the samosa in Akbar’s kitchen. Every frame is filled: old prints, paintings and photographs from the Wellcome Collection, Yule’s and Hooker’s living bridges, the Gwalior zero from Epigraphia Indica, Bourne & Shepherd’s Adalaj of 1874, Schlagintweit’s watercolour of the snows, the pundit’s road to Lhasa, Anandibai Joshee’s portrait of 1888 and a Kangra drawing from the Cleveland Museum of Art, each credited under the picture. India now protects a photograph for its maker’s life and sixty years, so no photograph of 1947 is used; where none would do, the issue draws. The drawings made for the issue: the clock at half a minute to twelve, the day in two cities, the nine squares of Strange but True, 1729 in cubes, the rain gauge of Cherrapunji, the zero under two glasses, the stepwell cut in half, the map of India across the centre spread with the three lines in the north, the six towers and Peak XV, the pundit’s rosary, Anandibai’s six questions, a little Hobson-Jobson, Akbar’s khichri, a chaupar board to play on and next month’s Kenya.',
-      files: { society: 'issues/008-india/issue-008-india-society.json' } }
+      files: { society: 'issues/008-india/issue-008-india-society.json' } },
+    { key: '009-kenya', title: 'Issue 009 · Kenya', edition: 'kenya',
+      note: 'The ninth written edition, in the Society design with sections of its own: sixteen pages on Kenya, from the mothers who sat down in a Nairobi park in 1992 to the runner who stopped to embrace the man he had beaten. A strip of drawn kanga cloth, each with its own saying, runs under every story, and the games are played on the whole cloth. Page 14’s month ahead and prices are the only dated copy.',
+      files: { society: 'issues/009-kenya/issue-009-kenya-society.json' } }
   ];
 
   WP.ACCENT_PRESETS = WP.EDITIONS.map((e) => ({ name: `${e.color} (${e.name})`, hex: e.accent }))
