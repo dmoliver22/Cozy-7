@@ -3,7 +3,16 @@ Issue 001 · Japan, rebuilt in the new look. Research only, no newspaper copy.
 
 **Tags:** [primary] the document itself · [institutional] library, museum, government · [scholarly] · [press] · [Wikipedia-only] · [enthusiast/unverified] · [from memory] unchecked. "via search" = seen only in a search summary: a lead, not a fact. All translations are mine unless said. Family names first.
 
-<!--ORDER-->
+## Order of strength, in one look
+| | Story | Verdict | Freshness |
+|---|---|---|---|
+| 1 | **3 · Everything he owned was in this bag** (Tanaka Shōzō) | the face, the act, the turn, the last scene, all from an eyewitness | man known to specialists; the scenes FRESH |
+| 2 | **2 · A letter written until the air ran out** (Sakuma) | whole text in hand, and the navy's secret inquiry | letter KNOWN to submarine readers; the turn FRESH |
+| 3 | **4 · The poet who could not get up** (Shiki) | on two other texts than the one asked for: one day's meals, and a New Year's dream | probably FRESH, not searched by title |
+| 4 | **1 · Twelve years on the bird island** (Chōhei) | **hold**: no primary text reached; much of the popular tale is from a novel | FRESH |
+
+Regulars: **5** January, ready but for one page to open · **6** Games, ready (four puzzles, three from one book of the 1600s; no picture riddle) · **7** Board game, ready; I advise a road, not a map · **8** Egypt: Theon, exact words in hand.
+
 
 ---
 
@@ -179,7 +188,7 @@ Not verified. Modern accounts say "tens of thousands" (30,000 to 50,000) [from m
 
 # STORY 4 · THE TABLE, page 14: the poet who could not get up
 
-**Verdict: strong, but on a different document from the one asked for.** Masaoka Shiki's 仰臥漫録 (his private sick-bed notebook, September 1901 on) could not be opened: Aozora Bunko lists it only as "in progress", and the National Diet Library (NDL) scans are for registered or on-site readers. **Two shorter pieces by him, both read here in full and both public domain, make a better page:** every meal of one whole day (15 October 1900), and a New Year's dream in which he can walk (January 1901). The second is made for a January issue. Freshness: Shiki is KNOWN abroad to haiku readers (Janine Beichman's and Donald Keene's lives of him [from memory]); in none of the "facts about Japan" lists; I found neither text told in English in the searches made. FRESH for our readers.
+**Verdict: strong, but on a different document from the one asked for.** Masaoka Shiki's 仰臥漫録 (his private sick-bed notebook, September 1901 on) could not be opened: Aozora Bunko lists it only as "in progress", and the National Diet Library (NDL) scans are for registered or on-site readers. **Two shorter pieces by him, both read here in full and both public domain, make a better page:** every meal of one whole day (15 October 1900), and a New Year's dream in which he can walk (January 1901). The second is made for a January issue. Freshness: Shiki is KNOWN abroad to haiku readers (Janine Beichman's and Donald Keene's lives of him [from memory]); in none of the "facts about Japan" lists; I came on both late and did not search for them by name in English: **probably FRESH; one search to make.**
 
 **Sources read**
 - **[M1] [primary]** Masaoka Shiki 正岡子規 (14 October 1867 – 19 September 1902), 「明治卅三年十月十五日記事」 (An account of 15 October 1900). https://www.aozora.gr.jp/cards/000305/files/50390_40616.html
@@ -210,7 +219,7 @@ Shiki died 1902: public domain everywhere. All translations below are mine, free
 7. She stood at the edge of the room with her broom and said to herself: "You can hear the voices from the sports day at Ueno." (上野の運動会の声が聞えるよ) [M1]
 8. He had asked the readers of his magazine to write down one ordinary day. "Truly an utterly ordinary day" (実に平凡極る日なり), he complained, with nothing to report. Then he reported it. [M1]
 9. Evening: 38.1 °C. He and his mother plan tomorrow's supper for four friends, and he asks for cabbage "boiled and then cooked in beef fat, as you did once: it is extraordinarily good". She says one guest will never eat it. "That is the beauty of it," he says. [M1]
-10. **The turn. Eleven weeks later he printed a dream.** [M2, published 31 January 1901] It is New Year's Day; he sits in formal dress before the New Year soup and has a second bowl: "The soup has never tasted so good." He calls: "Hey, bring me my stick." "Which stick?" "**Which? You don't suppose I still use the crutches! Any walking stick will do.**" (どの杖ててまさかもう撞木杖なんかはつきやしないヨ。どれでもいいステッキサ。)
+10. **The turn. That January he printed a dream.** [M2, published 31 January 1901, three and a half months later] It is New Year's Day; he sits in formal dress before the New Year soup and has a second bowl: "The soup has never tasted so good." He calls: "Hey, bring me my stick." "Which stick?" "**Which? You don't suppose I still use the crutches! Any walking stick will do.**" (どの杖ててまさかもう撞木杖なんかはつきやしないヨ。どれでもいいステッキサ。)
 11. He steps out, and what he notices is the cold under the soles of his feet, "so different from when I used to press them, freezing, against a lukewarm hot-water bottle". [M2]
 12. To everyone he calls on: "**The illness? I was sick and tired of it, so at the end of last year I gave it notice.** When I woke this morning my arms and legs had suddenly filled out." (病気なんかもう厭き厭きしましたから、去年の暮にすっかり暇をやりましたヨ。) [M2]
 13. A friend: "Since when can you stand?" "**Since this morning.** I tried, and there was no pain at all." [M2]
@@ -262,7 +271,7 @@ Notes: the red-skinned, yellow Japanese kind holds its shape; the orange kind go
 
 **Sources read**
 - **[C1] [press, read, Japanese and English]** Ishi Hiroyuki 石弘之, nippon.com, https://www.nippon.com/ja/articles/-/2674 and https://www.nippon.com/en/articles/-/13516, using 『鳥島漂流史』. The Japanese gives Chōhei's story; the English gives only "a 1788 shipwreck".
-- **[C2] [scholarly, read]** Koyama Shigeru 小山茂 (geologist, by its content), 島しょ医療研究会誌 6 (2014), https://www.jstage.jst.go.jp/article/tousho/6/0/6_25/_pdf : the island and the disaster of 1902.
+- **[C2] [scholarly, read]** Koyama Shigeru 小山茂, 島しょ医療研究会誌 6 (2014), https://www.jstage.jst.go.jp/article/tousho/6/0/6_25/_pdf : the island and the disaster of 1902.
 - **[C3] [institutional, read]** Library reference case, https://crd.ndl.go.jp/reference/entry/index.php?id=1000290088&page=ref_view : where the texts are.
 - **[C4] [via search]** Kōnan city, Kōchi: https://www.city.kochi-konan.lg.jp/soshikikarasagasu/shokokankoka/kankojoho/5/2516.html and https://kounan-navi.com/sightseeing/category2/mujintochohei/
 
@@ -276,7 +285,7 @@ Notes: the red-skinned, yellow Japanese kind holds its shape; the orange kind go
 7. **The birds leave.** About the end of April to early May they go, and come back in early October. Those who had not dried meat for the summer starved. [C1] → *a page can hang on this: five months a year with nothing.*
 8. 1788: eleven men of an Osaka ship; two died. Two years later six men of a Satsuma ship; two died. [C1]
 9. Fourteen men (one, nine and four) built a sailing boat out of driftwood, reached Aogashima, then Hachijō, then Edo. [C1] 1797 for the sailing is the usual date; C1 says "more than twelve years".
-10. Between 1600 and 1868, **14 wrecks on Torishima, 98 people known, 80 brought home alive**. Longest stay: 19 years and 3 months (three survivors of twelve, wrecked 1720). Shortest: none at all; they arrived on the day others were leaving. [C1]
+10. In the Edo period (1603–1868), **14 wrecks on Torishima, 98 people known, 80 brought home alive**. Longest stay: 19 years and 3 months (three survivors of twelve, wrecked 1720). Shortest: none at all; they arrived on the day others were leaving. [C1]
 11. Home: his gravestone at Kishimoto carries the nickname **「無人島」, "Uninhabited Island"**. He went about telling his story for gifts, and had a wife and children. [C4 via search] → *the best ending found, and it needs one look at the stone.*
 12. **The coda, solid.** From 1887 Tamaoki Han'emon's company killed the birds there for feathers: at least five million by 1902. In August 1902 the volcano killed all 125 people on the island, 32 of them children of 15 or under. The bird was thought all but gone; it was found breeding there again and has been protected since 1962. [C1, C2]
 
@@ -290,3 +299,141 @@ Boat's length, bellows, nails, calendar, message left for the next castaways, a 
 **Retelling:** A young sailor was thrown on a volcano in the ocean with no water, watched his friends die, and lived on albatrosses for twelve years, until two more wrecks brought him enough hands to build a boat. At home they carved "Uninhabited Island" on his grave.
 
 **Pictures:** no portrait exists. The statue is modern: no. Best is a drawing by the paper with no bird in it (house rule): one eggshell full of rain, at actual size, "six times a hen's egg". Old picture of castaways or of the island: not found free.
+
+---
+
+# 5 · Every January (five fixed dates, true every year)
+
+| Date | What happened, or happens | Person or deed | Source |
+|---|---|---|---|
+| **1 January** | **1873: the day after 2 December was New Year's Day.** Japan changed from the old moon calendar to the Western one; the last month of the old year had two days. | The official Shishido Tamaki 宍戸璣 wrote on the last evening: 「太陰暦、以此日為結尾」, "The moon calendar: with this day it ends." Next day: "On this day the sun calendar is first used." | **[institutional, read]** NDL, https://www.ndl.go.jp/nikki/citeid/shishido_18721202 (2 December of Meiji 5 = 31 December 1872). The order had come out on the 9th of the month before, about three weeks' notice [via search, crd.ndl.go.jp 1000041454] |
+| **2 January** (the night differs from place to place: say "the first dream of the year") | The first dream tells the year. People put a picture of a treasure ship under the pillow [via search, intojapanwaraku.com/rock/culture-rock/12180/]. | **Masaoka Shiki, who could not stand, printed his in January 1901: he asks for his stick, walks out, climbs Fuji, falls, and wakes.** | **[primary, read]** M2 above. Use it here only if page 14 does not |
+| **7 January** | Seven herbs in rice porridge, for a year without illness. In the snow country, where the herbs cannot be had, anything lucky would do, such as dried persimmon; other places use beans, tofu, carrot or burdock. | The cook. Seven kinds of grain in the Heian period; the greens came later (the books disagree: Kamakura or Muromachi). | **[institutional, read]** library reference case quoting four books, https://crd.ndl.go.jp/reference/entry/index.php?id=1000167515&page=ref_view |
+| **15 January** (14 or 15; 6 or 7 in Kyūshū) | The New Year is burnt. A tower of bamboo goes up with everyone's pine branches, straw ropes **and the year's first handwriting**. Rice cakes toasted in the fire keep you well all year. | The children whose writing goes up in flames. | **[institutional, read]** same service, quoting *Sekai daihyakka jiten* and *Nihon kokugo daijiten*, https://crd.ndl.go.jp/reference/entry/index.php?id=1000356350&page=ref_view |
+| **26 January** | **1949: the main hall of Hōryū-ji, among the oldest wooden buildings on earth, burned inside, and most of its twelve great wall paintings with it.** Since 1955, every year on that day, temples and castles all over Japan hold a fire drill. | The fire crews who turn their hoses on nothing, so that it never happens again. | **[institutional, via search]** Agency for Cultural Affairs, https://www.bunka.go.jp/seisaku/bunkazai/hogofukyu/boka_day.html ; Tokyo Fire Department, https://www.tfd.metro.tokyo.lg.jp/learning/elib/qa/qa_50.html. Both to open |
+
+Best three: 1, 15, 26 January. **17 January** (Kobe earthquake, 5.46 a.m., 1995; since then the Day of Disaster Prevention and Volunteers) is right and known [from memory, not checked]: it is a day of mourning for living families, so not in a cheerful list; one plain line or nothing.
+Do not write "the oldest wooden building" without "believed to be".
+
+---
+
+# 6 · GAMES, page 15 (three from one book, one from a shrine; all public domain)
+
+**The book:** 『新編塵劫記』 (Shinpen Jinkōki), Yoshida Mitsuyoshi 吉田光由 (1598–1673); undated early edition, its content close to the one of 1634; NDL pid **3508170**, call number 104-180, colour scans 3072 x 2308 px, public domain. https://dl.ndl.go.jp/pid/3508170. The most used arithmetic book of old Japan. The contents of volume 3 are on frame 46: no. 1 stepchildren, 5 the mice, 10 **the silk thieves**, 11 the oil, 13 the 105 trick. [primary, looked at]
+*Three puzzles from one book of the 1600s make a page with its own story; the silk thieves (no. 10) could be a fourth, not worked out here.*
+
+## (a) The stepchildren 継子立て: ready
+Frame **47**: https://dl.ndl.go.jp/api/iiif/3508170/R0000047/full/full/0/default.jpg
+**Story, from the page (read by eye):** a woman has 30 children, 15 her own and 15 her dead husband's first wife's. She stands them in a ring round the pond: every tenth child is out, and the last one left inherits everything. Fourteen stepchildren go, one after another. The last one says: this is too one-sided; from now on, count from me. She cannot refuse. All fifteen of hers go out, and he is left.
+**The ring, clockwise from the start (T = hers, S = stepchild): `T T S T T T S S S S S T T S S T T T T S T S S S T S S T T S`** (groups 2-1-3-5-2-2-4-1-1-3-1-2-2-1).
+**Checked by script:** counting 1 to 10 from the first child takes out 10, 20, 30, 11, 22, 3, 15, 27, 9, 24, 7, 23, 8, 26, all stepchildren; the one left is **no. 14**. Now start again with **no. 14 himself as "one"**: 1, 18, 12, 2, 25, 19, 17, 21, 29, 6, 28, 16, 5, 13, 4 go out, all hers. He wins, whichever way round you count. If the count starts with the child *after* him, he loses: print the rule exactly.
+**A find of my own, for eagle eyes:** in this printed picture the child at place 16 is drawn in the pale dress of a stepchild. So the picture shows 16 pale and 14 dark, though the text says 15 and 15. *"There is a mistake in this picture. It has been there for centuries. Find it."* Checked by zoom, by one pair of eyes: **have a second person count before printing.** (And number the ring from our own drawing, not from the old picture.)
+Words: "stepchildren" is the fact of the story; no "wicked stepmother" needed.
+
+## (b) The oil 油わけ: ready
+Frame **53**, right page, no. 11 「あぶらわつるさんの古文」 (reading of the title by eye). https://dl.ndl.go.jp/api/iiif/3508170/R0000053/full/full/0/default.jpg. **Lovely small picture** (looked at): a standing man pours oil from a square measure into another, a round tub beside him, a second man squats and watches. In the full-size scan it sits at about x 2230–2610, y 1630–1980 (so only some 380 x 350 px: about 45 mm wide at 200 dpi, or redraw it).
+**Puzzle:** a tub with 10 measures of oil (one *to*, about 18 litres), a 7-measure and a 3-measure. Two men want exactly half each.
+**The book's way** (text read): fill the 3 three times into the 7; 2 stay in the 3. Empty the 7 back into the tub. Put the 2 into the 7, add one more 3: five, and five in the tub. Script: 10 pourings.
+States (tub, 7, 3): 10-0-0, 7-0-3, 7-3-0, 4-3-3, 4-6-0, 1-6-3, 1-7-2, 8-0-2, 8-2-0, 5-2-3, **5-5-0**.
+**The surprise: one pouring fewer is possible, and there is only one way** (script, all routes searched): 10-0-0, 3-7-0, 3-4-3, 6-4-0, 6-1-3, 9-1-0, 9-0-1, 2-7-1, 2-5-3, **5-5-0**: 9 pourings. *"The book takes ten. Can you beat it?"*
+
+## (c) A picture riddle: not found; here is something better, from the same page
+No free, sharp scan of a *hanji-e* or of Hiroshige's 即興かげぼしづくし was reachable. Seen only [via search]: Tokyo Metropolitan Library (library.metro.tokyo.lg.jp, items d=5444 and d=5445, with hands making a wild goose, a cat, a daruma), Minneapolis Institute of Art 61745 "Eight Shadow Figures", c. 1842, Brooklyn Museum 121704, Tokyo National Museum C0067482. **Hiroshige died in 1858, so the prints are public domain; the museum's own photograph rule must be read.** Ask for d=5444: it would be the best children's box in the paper.
+**Instead: read your friend's mind, 百五減 (the 105 trick)**, no. 13 on frame 53, across the fold. Ask a friend to think of a number up to 105 and tell you only what is left after taking away sevens, then fives, then threes. The book's own example (text read): sevens leave 2, fives leave 1, threes leave 2. Count 15 for each one left by seven (30), 21 for each left by five (21), 70 for each left by three (140): 191. Take away 105: **86**. Script: right for every number from 1 to 105 (if you get 0, it is 105; take away 105 as often as you can).
+
+## (d) A temple problem 算額: ready, but the picture must be ours
+**For the child:** two equal coins stand side by side on a table, touching. How big is the ball that just fits in the gap under them? *Answer: exactly a quarter as wide as a coin.* **For the adult:** the circles are not equal: radii 9 and 36. The small one? *Answer: 4.*
+The rule: three circles touch one another and all stand on one line; then **1/√r = 1/√a + 1/√b**.
+**Source:** on a wooden tablet of 1824 hung in a shrine in Gunma [via search: J. Marshall Unger, Ohio State, https://math.osu.edu/sites/math.osu.edu/files/Sangaku.pdf ; *Science News*, "Temple Circles"; from Fukagawa and Pedoe, *Japanese Temple Geometry Problems*]. Name of the shrine and of the person who hung it: not found.
+**Proof (mine):** two circles of radius a and b that touch and stand on a line: join the centres, the slope is a+b, the difference of heights is a−b, so the distance between their feet is √((a+b)²−(a−b)²) = 2√(ab). The small circle stands between them, so 2√(ab) = 2√(ar) + 2√(rb). Divide by 2√(abr): 1/√r = 1/√b + 1/√a. For a = b: √r = √a/2, r = a/4. For 9 and 36: 1/3 + 1/6 = 1/2, r = 4. Script agrees.
+
+---
+
+# 7 · A board game across pages 8 and 9
+
+## The custom (four facts)
+1. **The old board on show is by Hiroshige**: 「浮世道中膝栗毛滑稽双六」, 1855 (Ansei 2), publisher Ebisuya Shōshichi, a comic race from Edo to Kyoto through the places of the road Tōkaidō. The players follow the two fools of the best-selling novel *Tōkaidōchū hizakurige* (from 1802), so it starts not at Nihonbashi but in **Kanda Hatchōbori, where the two men live**. [institutional, read: NDL exhibition, https://www.ndl.go.jp/kaleido/entry/12/1.html ; board looked at]
+2. **Its rule for the finish is printed beside Kyoto** (read by eye from the scan): 「一ツあまれば大津　二ツあまれば草つ　三ツあまれば石べ　四ツあまれば水口　五ツあまれば宮へかへる」: "One too many, Ōtsu; two too many, Kusatsu; three, Ishibe; four, Minakuchi; **five too many: back to Miya.**" Miya is 13 stops before Kyoto on the road (counted from the usual list of stations). *Use this rule in our game: it is 170 years old and it is cruel.* Second reader to confirm the reading.
+3. Two kinds: 廻り双六 (*mawari*: round and round, square by square) and 飛び双六 (*tobi*: the number you throw sends you to a named square). [institutional, NDL; press, https://intojapanwaraku.com/rock/culture-rock/115355/] Squares marked 泊 ("stay the night") mean miss a turn. [NDL]
+4. The first picture boards were religious: the way to paradise. [NDL] Later there were boards for a career, for a woman's life, for a walk past the great shrines, and, about 1870, one round the world, with squares for England, Afghanistan and Ceylon (pid 1310695). [NDL] Around 1900 a board came with the January number of children's magazines [press, waraku]. The older game called *sugoroku*, a kind of backgammon, was **banned in December 689** [press, waraku, after the *Nihon shoki*].
+**The words:** start = ふり出し *furidashi* ("the throw-out"); finish = 上り *agari* ("going up").
+
+**A rule set (mine, from the above):** 2 to 6 players, one die, a bean each. Youngest starts. Move by the die. A night-stop square: miss a turn. A story square: read it aloud, do what it says. You need the exact number to finish; if you overshoot, go back as the old board says. First up wins.
+
+## The old board, free
+**NDL pid 1310717**, frame 1, https://dl.ndl.go.jp/api/iiif/1310717/R0000001/full/full/0/default.jpg, **6144 x 4096 px** (the sheet itself about 4,600 x 3,200), marked PDM (public domain) in the manifest; full colour, light stains, a vertical join. Sheet about 73 x 51 cm by the ruler in the photograph. Looked at: some squares have comic half-naked men in baths, and dogs and horses. **Shown small it is fine; do not enlarge single squares without looking.**
+Alternative with the shape of our idea: 「新板日本名所名物飛廻双六」 (famous places *and products* of all Japan), pid **1304983**, black and white, late Edo; starts with whaling at Kumano, ends with digging shells at Sumiyoshi (looked at; damaged, less handsome, and its first square is a whale hunt).
+
+**The best thing this gives the paper:** NDL says of another Hiroshige board (1857, pid 1310712) that its layout "differs from the real geography". **The old makers did not draw a map; they drew a road.** If ours is a winding road of squares and not a map, the whole question of frontiers below goes away.
+
+## The law and the map (not legal advice)
+| Subject | Rule | Source | For the paper |
+|---|---|---|---|
+| **Flag, chrysanthemum crest** | Nobody may *register* as a trade mark anything identical with or similar to "the national flag, the imperial chrysanthemum crest, a decoration, a medal or a foreign national flag": Trademark Act, art. 4(1)(i); (ii) state emblems of Paris Convention countries | **[primary, read]** WIPO Lex, https://www.wipo.int/wipolex/en/text/580212 (I read the same document under /ar/). It carries out Paris Convention art. 6*ter* [via search, Japan Patent Office guideline 42-103-01] | This is about marks, not about pictures in a story. But **no crest of 16 petals and no flag in the masthead, the cover, an advertisement or the game's pieces** |
+| **The flag, in general** | Act on National Flag and Anthem, 1999, sets the design [from memory]. Damaging a *foreign* flag to insult is a crime (Criminal Code art. 92) [from memory]. **A law on damaging the Japanese flag was being proposed in politics in 2025–26 [from memory]: look before printing** | not checked | Never on something to be cut up, stepped on or thrown away: a board game is all three |
+| **Banknotes** | Act Controlling the Imitation of Currency and Securities, 1895: no making or selling of things that look confusingly like money [from memory]. US rule for pictures of foreign notes: one side only, under ¾ or over 1½ of real size (18 U.S.C. 504, 31 CFR 411) [from memory] | not checked | **Print no note, no play money that looks like yen.** Prices in figures |
+| **Emperors** | The crime of insulting the throne was abolished in 1947 [from memory]. Custom, not law: portraits are not used on goods, jokes or near a price | not checked | No emperor's face. Our stories do not need one: Tanaka's page shows the runner, not the carriage |
+| **Takeshima / Dokdo** | Held by South Korea, claimed by Japan | [from memory] | 0.2 km²: far below a dot at this scale. Do not draw, do not name. The sea between is "Sea of Japan" to Tokyo and "East Sea" to Seoul: **leave the water without a name** |
+| **Senkaku / Diaoyu** | Held by Japan, claimed by China and Taiwan | Issue 010's notes, §2.2 (Natural Earth's label) | A few km²: not drawn |
+| **Four northern islands / Southern Kurils** (Etorofu/Iturup, Kunashiri/Kunashir, Shikotan, Habomai) | Held by Russia since 1945, claimed by Japan | [from memory] | **These are large (Etorofu is about 200 km long) and cannot be "too small to draw".** On a real map, end the sheet at the north-east tip of Hokkaidō, or draw all land in one colour with no name there |
+| **Selling abroad** | China: maps need approval, whatever they show (Map Administration Regulations, arts. 8, 15). Russia punishes maps that dispute its borders [from memory]. South Korea: no ban known to me, but anger is certain | Issue 010's notes, §2.1 [via search there] | The paper breaks nothing where it is printed. For China, any map is a problem |
+
+**Recommendation:** a road of squares, not a map. If it must be a map: coast only, one colour for all land, no borders, no names of seas, Okinawa in a small box, and the two lines agreed for Issue 010: *"This is a map of stories, not of frontiers. It shows where things happened, and no borders are drawn. A name here is a signpost, to help you find the place. It is not an opinion on who governs it."*
+
+---
+
+# 8 · NEXT MONTH, page 16: Egypt
+
+**The stronger one is the boy Theon, clearly.** Two reasons. His words are exact, free and funny, and I have read them in the first edition. And he is **already on page 4 of our own Issue 002** (its plan and notes), so the promise will be kept. Naunakhte is a fine story but her words are not ready.
+
+## Theon [primary, read]
+B. P. Grenfell and A. S. Hunt, *The Oxyrhynchus Papyri*, Part I, London, Egypt Exploration Fund, **1898** (not 1899), no. 119, "A Boy's Letter", pp. 185–186. Public domain. Text: https://archive.org/stream/oxyrhynchuspapyr01grenuoft/oxyrhynchuspapyr01grenuoft_djvu.txt. Papyrus 10 x 13.5 cm, second or third century AD. "The letter is written in a rude uncial hand, and its grammar and spelling leave a good deal to be desired."
+
+> "Theon to his father Theon, greeting. It was a fine thing of you not to take me with you to the city! If you won't take me with you to Alexandria I won't write you a letter or speak to you or say goodbye to you; and if you go to Alexandria I won't take your hand nor ever greet you again. That is what will happen if you won't take me. Mother said to Archelaus, 'It quite upsets him to be left behind(?).' It was good of you to send me presents ... on the 12th, the day you sailed. Send me a lyre, I implore you. If you don't, I won't eat, I won't drink; there now!"
+
+On the back: "Deliver to Theon from Theonas his son" (Greek, l. 18: ἀπόδος Θέωνι ἀπὸ Θεωνᾶτος υἱοῦ, my reading of the scanned text). **He threatens never to write again, in a letter. And he signs himself with the pet form of his father's name.** This settles the "Theonas" question left open in Issue 002's notes.
+For the teaser: "He was going to stop eating. He was going to stop drinking. He would never write again. He said so in a letter, about 1,800 years ago." Freshness: known to classicists and on a few websites; new to nearly everyone else.
+What happened next: nobody knows. Say so.
+
+## Naunakhte
+Year 3 of Ramesses V, about 1145 BC; a free woman of the workmen's village at Deir el-Medina; before the village court she named which of her eight children would inherit, and cut out those who had not looked after her in old age. Papyrus Ashmolean 1945.97. [via search: Wikipedia, encyclopedia.com] Edition: J. Černý, *Journal of Egyptian Archaeology* 31 (1945): in copyright. **I have no exact words I can stand behind, the sources differ on who was cut out, and one daughter is on both lists.** Keep her for a later issue.
+
+## Three more, one line each
+1. The register of absences from the same village (British Museum EA 5634, about 1250 BC): the reasons men gave for missing work. [already in Issue 002's notes]
+2. Fourteen ships went into the Suez Canal one morning in June 1967 and came out eight years later. [front page of Issue 002]
+3. A widower's letter to his dead wife, asking what he ever did to her that she should haunt him (Leiden papyrus I 371, 19th dynasty). [scholarly, via search, for the papyrus and its subject; the wording is [from memory]]
+
+---
+
+# Method and limits
+- **Read directly** (through get.sh): the navy inquiry article (NIDS, in full); the frames of the 1922 Sakuma book; three essays by Kinoshita (one in the decisive parts); Shiki's day of 15 October 1900, his dream, and his essay on fruit (parts); Terada; nippon.com on Torishima in Japanese and English; Koyama; two library reference cases on January and one on Chōhei; NDL pages on sugoroku, on the calendar and on portraits; the 和樂web article; frames 46, 47, 48 and 53 of the *Jinkōki*; the two sugoroku boards; Japan's Trademark Act; Grenfell and Hunt no. 119.
+- **Requests:** 56 through get.sh, and 4 tries with WebFetch that all failed (hosts outside the session's network): 60 of 60. **Web searches: 38.** The brief suggested about 14: I went well over, mostly looking for Chōhei, the bag and the law.
+- **Everything marked "via search" is a lead**, seen in a summary only. Everything "from memory" needs a source before print.
+- **Old handwriting** (Sakuma's letter apart, which is in print): the *Jinkōki* pages and the sugoroku rule were read by eye by one reader.
+- **Scripts:** puzzle checks in `/tmp/claude-0/s/504754327388/scratchpad/japan/scripts-D/mamako.py` and `games.py`.
+- Hosts that answered 403 or failed, and were left alone: www.mod.go.jp (403, three pages), open.bu.edu (expired certificate). No refusal was worked around.
+
+# Blocked (importance 1 = changes a page, 3 = nice to have)
+| URL or item | What it would give | |
+|---|---|---|
+| Sano City Local Museum 佐野市郷土博物館 and city pages | exact list and sizes of the bag, where the petition is, a scan | 1 |
+| Chōhei's text in 『土佐国群書類従』 vol. 81 (NDL わ218-2) or 『異国漂流記集』 (Kress 2002) | his own words: everything Story 1 lacks | 1 |
+| https://www.city.kochi-konan.lg.jp/soshikikarasagasu/shokokankoka/kankojoho/5/2516.html ; https://kounan-navi.com/sightseeing/category2/mujintochohei/ | the grave, "Uninhabited Island", dates | 1 |
+| https://www.archives.go.jp/exhibition/digital/hyoryu/contents/03.html (and 05) | official castaway records, free scans | 1 |
+| https://www.yamashina.or.jp/hp/yomimono/albatross/02column/01column.html | the castaways, from the bird institute | 1 |
+| dl.ndl.go.jp full-text search (needs a POST, which get.sh cannot send) | free scans of 仰臥漫録, the Sakuma facsimile of 1910, castaway collections, shadow figures | 1 |
+| u-kochi.repo.nii.ac.jp record 1216 | a scholar on Chōhei | 1 |
+| https://www.library.metro.tokyo.lg.jp/portals/0/edo/tokyo_library/english/modal/index.html?d=5444 | Hiroshige's shadow figures and the library's reuse rule | 2 |
+| https://www.japanesecooking101.com/?p=11909 ; https://fundokin.co.jp/recipe/misoshiru365_english/misosoup298.php | the two recipes in full | 2 |
+| https://www.bunka.go.jp/seisaku/bunkazai/hogofukyu/boka_day.html | 26 January | 2 |
+| https://serai.jp/hobby/1281756 ; aino.repo.nii.ac.jp KJ00010274339.pdf ; obirin.repo.nii.ac.jp 24362689_02_224-239.pdf | 仰臥漫録: meals, birthday dinner, his sister | 2 |
+| www.mod.go.jp museum_report_2 to 4 ; blogs.loc.gov Sakuma post | how the crew were found; the facsimile | 2 |
+| open.bu.edu dissertation ; jti.lib.virginia.edu ; taylorfrancis (Strong) ; apjjf.org (Stolz) | scholarship in English | 3 |
+
+# Open questions
+1. Sano museum: the list of the bag, and are there three pebbles?
+2. NDL portrait books: which books hold Tanaka 0290 and Shiki 0329, and their dates (before 1931 for the USA)?
+3. Sakuma: a better scan of the notebook than the 1922 microfilm?
+4. Jinkōki frame 47: does a second pair of eyes also see 16 pale children?
+5. Is there a Japanese flag-damage law in force at the date of printing?
+6. The editor's: road or map for pages 8–9 (I say road); the dream on page 14 or on 2 January, not both.
