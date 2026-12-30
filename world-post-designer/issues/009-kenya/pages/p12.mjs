@@ -46,5 +46,6 @@ export default {
       credit: 'BOCARRO AND REZENDE, LIVRO DO ESTADO DA INDIA, 1636 · PUBLIC DOMAIN' } },
     { add: { type: 'headline', x: 16, y: 407.5, w: 108, h: 18, size: 19.5, leading: 1.1, color: '#ffffff', text: '“Loyalty counted for more with me than ambition or maternal love.”' } },
     { add: { type: 'body', x: 16, y: 426.5, w: 100, h: 5, columns: 1, size: 9.4, leading: 1.3, justify: false, dropcap: false, color: '#ffffff', text: 'Prince Dau to the King of Portugal, 18 November 1698' } },
+    { add: { type: 'image', x: 10, y: 449, w: 312, h: 16, img: 'p12-kanga', fit: 'cover', showCaption: false, caption: '', credit: '' } },
   ],
 };

@@ -4,13 +4,981 @@
   "price": "$14.99"
  },
  "pages": [
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "masthead",
+      "x": 10,
+      "y": 10,
+      "w": 312,
+      "h": 46
+     }
+    },
+    {
+     "add": {
+      "type": "edition",
+      "x": 10,
+      "y": 58,
+      "w": 154,
+      "h": 56,
+      "size": 171,
+      "number": "KENYA",
+      "text": ""
+     }
+    },
+    {
+     "add": {
+      "type": "dateline",
+      "x": 10,
+      "y": 116,
+      "w": 154,
+      "h": 7,
+      "align": "left",
+      "style": "plain",
+      "color": "accent",
+      "size": 11,
+      "place": "NAIROBI",
+      "date": "3 MARCH 1992"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 123.5,
+      "w": 154,
+      "h": 60,
+      "size": 54,
+      "leading": 0.98,
+      "text": "The mothers\nwho would\nnot go home"
+     }
+    },
+    {
+     "add": {
+      "type": "deck",
+      "x": 10,
+      "y": 185,
+      "w": 154,
+      "h": 13,
+      "size": 12.5,
+      "text": "They sat down in a park, lit a candle for every prisoner and refused to eat. Then the riot police came, and one of them began to sing."
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 202,
+      "w": 154,
+      "h": 178,
+      "columns": 3,
+      "gutter": 4,
+      "size": 10.1,
+      "leading": 1.38,
+      "justify": false,
+      "dropcap": true,
+      "text": "Monica Wamwere began to sing. She was standing under a canopy in Uhuru Park, in the middle of Nairobi, with a dozen or so other women. Round them sat a ring of young men with their arms locked together. Round the men stood the riot police, with shields and clubs. When Monica Wamwere smiled you could see that most of her front teeth were gone. The song was an old one, in Kikuyu. It was Tuesday 3 March 1992, and some of the women had not eaten since Friday.\nThey wanted their sons back. The sons were political prisoners. They had asked for reform in a country where, until three months before, the president’s party was the only one allowed. Some had been tortured in the basement of a government building across the street. Now there was a rumour that they would be put to death.\nThree of the mothers had found one another first. On the Friday they had taken the Attorney General a list of fifty-two names. He told them to go home and wait. They walked to the park and stopped eating. A stranger lent them the canopy, the kind that is put up for garden parties. When it got dark they lit candles, one for each prisoner.\nWangari Maathai was with them. She was a scientist who was famous for planting trees, and for standing up to the president; page 2 tells how. People came just to stare, she said later: “Look at this bunch of crazy women who are sleeping outside!” By the third day they were staying to talk. Strangers stood in the park and told what had been done to them in the cells.\nOn the Tuesday, at lunchtime, police closed off the corner. The people round the canopy sang hymns, and officers told them to shut up. Even the government’s own news agency reported that journalists had seen the birds “flying away from the charging policemen”.\nThen the police charged the ring of men, who fell back on top of the women. A tear-gas canister bounced off the head of a reporter, Robert Press, and exploded. Maathai was taken to hospital; one news agency said that she had been beaten unconscious. And some of the mothers did the most terrible thing they knew. They took off their clothes in front of the police.\nA clergyman told the papers that it was “immoral and shameful”. The women knew exactly what it was. “That is a curse,” said Margaret Wangui Kinuthia, whose brother was one of the prisoners, “a way of cursing those people – the president and the people who had imprisoned our sons unfairly.”\nAt half past ten that night armed policewomen took the women away. The police drove them home, to towns and villages far from the city, and that should have been the end of it.\nThey came straight back."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 168,
+      "y": 60,
+      "w": 154,
+      "h": 256,
+      "fit": "cover",
+      "caption": "Wangari Maathai, who planted trees, and who sat with the mothers. Photographed in 2006.",
+      "credit": "AGENCIA BRASIL · CC BY 3.0 BR",
+      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p01-maathai. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 168,
+      "y": 322,
+      "w": 154,
+      "h": 47,
+      "size": 40,
+      "leading": 1.06,
+      "color": "#B5121B",
+      "text": "“What can I be afraid of when my son had been locked up?”"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 168,
+      "y": 370.5,
+      "w": 154,
+      "h": 6,
+      "columns": 1,
+      "size": 9.6,
+      "leading": 1.3,
+      "justify": false,
+      "dropcap": false,
+      "text": "Milcah Wanjiku Kinuthia, one of the first three mothers"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 381,
+      "w": 312,
+      "h": 20,
+      "fit": "cover",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/009-kenya/images/p01-candles.jpg",
+      "naturalW": 3685,
+      "naturalH": 236
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 10,
+      "y": 401,
+      "w": 312,
+      "h": 1,
+      "thickness": 0.4
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 402.4,
+      "w": 312,
+      "h": 5,
+      "columns": 1,
+      "size": 8.4,
+      "leading": 1.25,
+      "dropcap": false,
+      "justify": false,
+      "color": "#6b665c",
+      "text": "Fifty-two candles, one for each name on the list that the mothers gave the Attorney General on 28 February 1992. What happened next is on page 2."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 409,
+      "w": 29,
+      "h": 40,
+      "fit": "cover",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/009-kenya/images/p01-keepers.jpg",
+      "naturalW": 355,
+      "naturalH": 487
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 42,
+      "y": 408.5,
+      "w": 43,
+      "h": 9,
+      "style": "plain",
+      "size": 6.8,
+      "color": "#B5121B",
+      "text": "A PRESENT FOR THE EMPEROR"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 42,
+      "y": 418,
+      "w": 43,
+      "h": 26,
+      "size": 14,
+      "leading": 1.04,
+      "text": "A giraffe from Kenya at the palace gate in China"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 42,
+      "y": 444.4,
+      "w": 43,
+      "h": 5,
+      "style": "plain",
+      "size": 7.6,
+      "color": "ink",
+      "text": "PAGE 4"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 89,
+      "y": 409,
+      "w": 29,
+      "h": 40,
+      "fit": "cover",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/009-kenya/images/p01-stone.jpg",
+      "naturalW": 353,
+      "naturalH": 487
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 121,
+      "y": 408.5,
+      "w": 43,
+      "h": 9,
+      "style": "plain",
+      "size": 6.8,
+      "color": "#B5121B",
+      "text": "A BOWL FROM TSAVO"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 121,
+      "y": 418,
+      "w": 43,
+      "h": 26,
+      "size": 14,
+      "leading": 1.04,
+      "text": "They planned to kill him. Then they gave him a silver bowl"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 121,
+      "y": 444.4,
+      "w": 43,
+      "h": 5,
+      "style": "plain",
+      "size": 7.6,
+      "color": "ink",
+      "text": "PAGE 7"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 168,
+      "y": 409,
+      "w": 29,
+      "h": 40,
+      "fit": "cover",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/009-kenya/images/p01-mountain.jpg",
+      "naturalW": 354,
+      "naturalH": 487
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 200,
+      "y": 408.5,
+      "w": 43,
+      "h": 9,
+      "style": "plain",
+      "size": 6.8,
+      "color": "#B5121B",
+      "text": "TWO FLAGS ON ONE MOUNTAIN"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 200,
+      "y": 418,
+      "w": 43,
+      "h": 26,
+      "size": 14,
+      "leading": 1.04,
+      "text": "Out of prison to climb a mountain, then back in"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 200,
+      "y": 444.4,
+      "w": 43,
+      "h": 5,
+      "style": "plain",
+      "size": 7.6,
+      "color": "ink",
+      "text": "PAGE 10"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 247,
+      "y": 409,
+      "w": 29,
+      "h": 40,
+      "fit": "cover",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p01-keino. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 279,
+      "y": 408.5,
+      "w": 43,
+      "h": 9,
+      "style": "plain",
+      "size": 6.8,
+      "color": "#B5121B",
+      "text": "EIGHT DAYS IN MEXICO"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 279,
+      "y": 418,
+      "w": 43,
+      "h": 26,
+      "size": 14,
+      "leading": 1.04,
+      "text": "The runner who stopped for a hug"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 279,
+      "y": 444.4,
+      "w": 43,
+      "h": 5,
+      "style": "plain",
+      "size": 7.6,
+      "color": "ink",
+      "text": "PAGE 13"
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 10,
+      "y": 453.5,
+      "w": 312,
+      "h": 1,
+      "thickness": 0.4
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 456,
+      "w": 312,
+      "h": 9,
+      "columns": 1,
+      "size": 8.2,
+      "leading": 1.2,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "ALSO INSIDE   The tower that was never built 2 · Strange but true 3 · Two children 5 · Snow on the equator 6 · The map of Kenya 8–9 · The hidden files 11 · The keys of Fort Jesus 12 · The table 14 · Games 15 · Next month 16"
+     }
+    }
+   ]
+  },
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "THE TOWER AND THE TREE",
+      "sub": "Nairobi, 1977 to 2004"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 37,
+      "w": 206.67,
+      "h": 57,
+      "size": 76,
+      "leading": 0.96,
+      "text": "The tower that\nwas never built"
+     }
+    },
+    {
+     "add": {
+      "type": "deck",
+      "x": 10,
+      "y": 96,
+      "w": 206.67,
+      "h": 12,
+      "size": 13,
+      "text": "Before the mothers sat down in Uhuru Park, somebody had to save the park. She did it with polite letters, and she kept on writing them."
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 111,
+      "w": 206.67,
+      "h": 151,
+      "columns": 4,
+      "gutter": 4,
+      "size": 10.3,
+      "leading": 1.38,
+      "justify": false,
+      "dropcap": true,
+      "text": "In October 1989 Wangari Maathai heard that a tower was to be built in the middle of Uhuru Park, and she sat down and wrote a letter.\nThe tower would have some sixty storeys. It would belong to the ruling party, and the plan came with a statue of the president, Daniel arap Moi, four storeys high. The park was where Nairobi lay down on the grass at lunchtime. She wrote to the government. She wrote to the foreign lenders who would be asked to pay. She kept every letter polite.\nThe answers were not. Parliament stopped its work to talk about her, and members made crude jokes about her divorce. The president said that people who were against the tower had insects in their heads. Women of the ruling party marched against her, with police officers leading the way. She went to court and lost. Her organisation was given twenty-four hours to leave the office it had used for ten years.\nWhat her organisation did was plant trees. She was a scientist, the first woman in East and Central Africa to earn a doctorate. In 1977 she and some women from the National Council of Women planted seven trees in a small park. “At that time we had no tree nursery, no staff and no funds,” she wrote. Then she went to the villages. She called the women who joined her “foresters without diplomas”, and paid them a little for each seedling that lived three months.\n“If I didn’t react to their interfering with the central park,” she said, “I may as well not plant another tree.”\nSo the letters went on. In June 1990 Moi was still promising to build. But the money had to come from abroad, and the lenders had begun to ask why. By May 1991 the skyscraper had been given up. People had believed that the party was a rock, she said years later, and that nobody could move it. Now they told one another: “It has been cracked by this woman.”\nThat is why, in 1992, the mothers on page 1 came to her house. A week after the police took them out of the park they were back in the city, and so was she. On 10 March the High Court turned their sons down. The mothers chained their hands together, and hers with them, and led a huge procession through the streets. The judges could not free their sons, she told the crowd, because the judges were not free either.\nThey moved into the basement of All Saints’ Cathedral, beside the park, and stayed for eleven months. Drivers of matatus, the painted minibuses of Nairobi, changed their routes so that they could pass the mothers’ corner and sound their horns. By the end of the year all but one of some fifty prisoners had been let out. By most accounts the last of them came out in January 1993.\nOn 8 October 2004 Maathai was in the village of Ihururu, handing out food, when somebody rang from Oslo on a bad line. “My God, my God,” she said. She told the people round her, most of them women, that she had won the Nobel Peace Prize. They clapped politely. Then she told them that it came with so much money that she couldn’t even count it, and they laughed out loud."
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 263,
+      "w": 206.67,
+      "h": 24,
+      "size": 29,
+      "leading": 1.08,
+      "color": "#B5121B",
+      "text": "“Don’t come talking to me about my womanhood, because I’m not interested in your manhood.”"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 286,
+      "w": 206.67,
+      "h": 6,
+      "columns": 1,
+      "size": 9.4,
+      "leading": 1.3,
+      "justify": false,
+      "dropcap": false,
+      "text": "Wangari Maathai on what she told the men who mocked her, to the reporter Robert Press, 2002"
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 10,
+      "y": 294,
+      "w": 206.67,
+      "h": 151,
+      "fill": "#f3eee2",
+      "border": 0
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 14,
+      "y": 297,
+      "w": 198.67,
+      "h": 5,
+      "color": "#B5121B",
+      "text": "SEVENTY YEARS BEFORE"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 14,
+      "y": 303.5,
+      "w": 198.67,
+      "h": 13,
+      "size": 27,
+      "leading": 1,
+      "text": "“The women of the crowd”"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 62.67,
+      "y": 319,
+      "w": 150,
+      "h": 81,
+      "fit": "cover",
+      "caption": "The government’s own list, and the government’s own word for the people it had shot.",
+      "credit": "CMD. 1691, LONDON, 1922 · PUBLIC DOMAIN",
+      "src": "issues/009-kenya/images/p02-list.jpg",
+      "naturalW": 1825,
+      "naturalH": 906
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 14,
+      "y": 318,
+      "w": 45,
+      "h": 82,
+      "columns": 1,
+      "size": 9.4,
+      "leading": 1.36,
+      "justify": false,
+      "dropcap": false,
+      "text": "On 16 March 1922 seven or eight thousand people stood outside the police lines in Nairobi and asked for Harry Thuku. He worked the telephone switchboard at the Treasury, he had spoken up against cuts in wages, and he was locked up inside.\nSoon after midday the crowd’s own delegates asked it to go home, and people got up to leave. Then some women called the men cowards. At about five to one there was a shot, and firing for a minute or two."
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 14,
+      "y": 404,
+      "w": 198.67,
+      "h": 39,
+      "columns": 4,
+      "gutter": 4,
+      "size": 10.6,
+      "leading": 1.36,
+      "justify": false,
+      "dropcap": false,
+      "text": "The list has twenty names, spelled as the clerk spelled them, and a boy whom nobody could name. The coroner found no evidence that anyone had ordered the police to fire. He thought the firing justified. He regretted “the unfortunate interference by the women of the crowd”.\nKenyans remember one of the women as Muthoni Nyanjiru. The story, handed down and printed long afterwards, is that she pulled up her dress and told the men to trade it for their trousers. The report does not name her, and her name is not on the list."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 220.67,
+      "y": 37,
+      "w": 48.67,
+      "h": 408,
+      "fit": "cover",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/009-kenya/images/p02-tower.jpg",
+      "naturalW": 575,
+      "naturalH": 4819
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 273.33,
+      "y": 38,
+      "w": 48.67,
+      "h": 22,
+      "size": 54,
+      "leading": 1,
+      "color": "#B5121B",
+      "text": "60"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 273.33,
+      "y": 60,
+      "w": 48.67,
+      "h": 22,
+      "columns": 1,
+      "size": 10.4,
+      "leading": 1.32,
+      "justify": false,
+      "dropcap": false,
+      "text": "storeys, or a few more: the reports do not agree"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 273.33,
+      "y": 108,
+      "w": 48.67,
+      "h": 22,
+      "size": 54,
+      "leading": 1,
+      "color": "#B5121B",
+      "text": "4.3bn"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 273.33,
+      "y": 130,
+      "w": 48.67,
+      "h": 22,
+      "columns": 1,
+      "size": 10.4,
+      "leading": 1.32,
+      "justify": false,
+      "dropcap": false,
+      "text": "shillings: 7 per cent of Kenya’s budget for a year"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 273.33,
+      "y": 178,
+      "w": 48.67,
+      "h": 22,
+      "size": 54,
+      "leading": 1,
+      "color": "#B5121B",
+      "text": "24"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 273.33,
+      "y": 200,
+      "w": 48.67,
+      "h": 22,
+      "columns": 1,
+      "size": 10.4,
+      "leading": 1.32,
+      "justify": false,
+      "dropcap": false,
+      "text": "hours for the tree planters to get out of their office"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 273.33,
+      "y": 248,
+      "w": 48.67,
+      "h": 22,
+      "size": 54,
+      "leading": 1,
+      "color": "#B5121B",
+      "text": "4"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 273.33,
+      "y": 270,
+      "w": 48.67,
+      "h": 22,
+      "columns": 1,
+      "size": 10.4,
+      "leading": 1.32,
+      "justify": false,
+      "dropcap": false,
+      "text": "storeys of statue"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 273.33,
+      "y": 318,
+      "w": 48.67,
+      "h": 22,
+      "size": 54,
+      "leading": 1,
+      "color": "#B5121B",
+      "text": "30m"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 273.33,
+      "y": 340,
+      "w": 48.67,
+      "h": 22,
+      "columns": 1,
+      "size": 10.4,
+      "leading": 1.32,
+      "justify": false,
+      "dropcap": false,
+      "text": "trees planted by her movement by 2004"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 273.33,
+      "y": 388,
+      "w": 48.67,
+      "h": 22,
+      "size": 54,
+      "leading": 1,
+      "color": "#B5121B",
+      "text": "7"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 273.33,
+      "y": 410,
+      "w": 48.67,
+      "h": 22,
+      "columns": 1,
+      "size": 10.4,
+      "leading": 1.32,
+      "justify": false,
+      "dropcap": false,
+      "text": "trees to begin with. Two were still standing in the early 1990s"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 449,
+      "w": 312,
+      "h": 16,
+      "fit": "cover",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/009-kenya/images/p02-kanga.jpg",
+      "naturalW": 3685,
+      "naturalH": 189
+     }
+    }
+   ]
+  },
   null,
   null,
   null,
   null,
-  null,
-  null,
-  null,
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "A BOWL FROM TSAVO",
+      "sub": "the railway camp, 1898 and 1899"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 36.5,
+      "w": 206.67,
+      "h": 45,
+      "size": 55,
+      "leading": 1,
+      "text": "They planned to kill him.\nThen they gave him a bowl"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 85,
+      "w": 206.67,
+      "h": 126,
+      "columns": 4,
+      "gutter": 4,
+      "size": 10.5,
+      "leading": 1.38,
+      "justify": false,
+      "dropcap": true,
+      "text": "On the morning of 6 September 1898 J. H. Patterson was walking to a quarry when his head mason crept out of the bushes and told him to go back. The mason’s name was Heera Singh. He said that it was not safe.\nPatterson was an engineer, and he was building a railway bridge over the river Tsavo. His men had been brought from India, many of them from the Punjab, to lay a line from the sea to Lake Victoria. He had put the masons on piecework and fined them heavily. The night before, some of them had met in secret. He was to be murdered at the quarry and thrown into the bush, and everybody would say that a lion had eaten him. Each man put his finger-mark on a strip of paper.\nNobody would have doubted it. Two lions were coming into the camp at night, through the thorn fences and past the fires, and carrying men off.\nPatterson went on to the quarry. More than a hundred men closed in on him with crowbars and hammers. One took him by the wrists and shouted that he was going to “be hung and shot for me”. Patterson jumped on a rock and made a speech in Hindustani. Then he asked everyone who would go back to work to put up a hand, and every hand went up. There was a second plot that night. The police came, and the leaders went to prison.\nThe lions stayed. By December hundreds of men had lain down on the rails to stop a train, climbed on to it and gone. The lions had eaten at least twenty-eight of the workmen from India, and Africans whom nobody had counted. Patterson sat up for them night after night, and before the month was out he had shot them both.\nThe men collected hundreds of rupees and brought them to him. He would not take a pice, says a poem that one of them wrote, a foreman mason called Roshan. So they talked it over, and sent the money to England for a present that he could not refuse. It must be the colour, says the poem, of “moon and sun”.\nLess than five months after the morning at the quarry they gave him a silver bowl. He won other trophies in his life. That one, he wrote, was “my most highly prized and hardest won”."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 220.67,
+      "y": 37,
+      "w": 101.33,
+      "h": 101.33,
+      "fit": "cover",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/009-kenya/images/p07-bowl.jpg",
+      "naturalW": 1197,
+      "naturalH": 1197
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 220.67,
+      "y": 139.5,
+      "w": 101.33,
+      "h": 9,
+      "columns": 1,
+      "size": 8.4,
+      "leading": 1.3,
+      "justify": false,
+      "dropcap": false,
+      "color": "#6b665c",
+      "text": "What the bowl says, read from the rim inwards. Turn the page as you go. The words are the men’s. The shape is ours: we have not seen the bowl."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 220.67,
+      "y": 150,
+      "w": 101.33,
+      "h": 60,
+      "fit": "cover",
+      "caption": "The instant before the splash. Heera Singh, the mason who gave the warning, on a block of stone that is about to fall into the river. About 1898.",
+      "credit": "J. H. PATTERSON, 1907",
+      "src": "issues/009-kenya/images/p07-stone.jpg",
+      "naturalW": 1233,
+      "naturalH": 634
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 214,
+      "w": 312,
+      "h": 128,
+      "fit": "cover",
+      "caption": "“Railhead Camp, with its two or three thousand workmen.” That is all that Patterson’s book says about this picture. It names none of the men.",
+      "credit": "THE MAN-EATERS OF TSAVO, LONDON, 1907 · PUBLIC DOMAIN",
+      "src": "issues/009-kenya/images/p07-camp.jpg",
+      "naturalW": 2408,
+      "naturalH": 1011
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 10,
+      "y": 347,
+      "w": 206.67,
+      "h": 5,
+      "color": "#B5121B",
+      "text": "THE SAME TROUBLE, ABOUT 2011"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 353,
+      "w": 206.67,
+      "h": 13,
+      "size": 28,
+      "leading": 1,
+      "text": "The boy who kept lions off in his sleep"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 369,
+      "w": 48.67,
+      "h": 76,
+      "fit": "cover",
+      "caption": "Richard Turere, grown up.",
+      "credit": "LION LIGHTS · CC BY 4.0",
+      "src": "issues/009-kenya/images/p07-turere.jpg",
+      "naturalW": 338,
+      "naturalH": 475
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 62.67,
+      "y": 369,
+      "w": 154,
+      "h": 77,
+      "columns": 3,
+      "gutter": 4,
+      "size": 9.4,
+      "leading": 1.35,
+      "justify": false,
+      "dropcap": false,
+      "text": "Richard Turere had the same trouble, more than a hundred years later. He was eleven. He looked after his father’s cows, and home was beside Nairobi National Park, where the lions live.\nHe tried fire. It only helped the lions to see the cows. He tried a scarecrow. By the second night they had understood that “this thing is not moving here, it’s always here”. Then he walked round the cowshed one night with a torch, and no lions came. They were afraid, he worked out, of a light that moved.\nHe knew some electronics, because he had taken his mother’s new radio to pieces (“that day she almost killed me”). He found an old car battery, some torch bulbs, and the box that makes a motorcycle’s indicators blink. He wired them round the pen. Now the lions saw somebody walking about all night with a torch. “But I was sleeping in my bed.”\nOther families asked for the lights. A study published in 2018 looked at forty-three pens near the park. Before the lights, lions had attacked them 184 times. Afterwards, seven. The lions did not give up. They went to pens with no lights, and they began to come by day.\nIn 2013 he told all this to an audience in California, and was asked what he would invent next. An electric fence, he said. “I know electric fences are already invented, but I want to make mine.” He had tried once already. “I stopped because it gave me a shock.”"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 220.67,
+      "y": 347,
+      "w": 101.33,
+      "h": 74,
+      "fit": "cover",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/009-kenya/images/p07-lights.jpg",
+      "naturalW": 1197,
+      "naturalH": 874
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 220.67,
+      "y": 424,
+      "w": 101.33,
+      "h": 21,
+      "size": 19,
+      "leading": 1.08,
+      "color": "#B5121B",
+      "text": "“I know electric fences are already invented, but I want to make mine.”"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 449,
+      "w": 312,
+      "h": 16,
+      "fit": "cover",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/009-kenya/images/p07-kanga.jpg",
+      "naturalW": 3685,
+      "naturalH": 189
+     }
+    }
+   ]
+  },
   null,
   null,
   null,
@@ -375,6 +1343,22 @@
       "color": "#1d1b18",
       "text": "So William Hague told Parliament. The government “sincerely regrets” it, he went on. It paid £19.9 million, for 5,228 people and their lawyers: about £2,600 each, newspapers reported. It did not accept that it was liable, and the statement does not contain the word “sorry”.\nWambugu wa Nyingi had asked for one thing in his own statement: that the wrongs be “recognised by the British Government so that I can die in peace”."
      }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 449,
+      "w": 312,
+      "h": 16,
+      "fit": "cover",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/009-kenya/images/p11-kanga.jpg",
+      "naturalW": 3685,
+      "naturalH": 189
+     }
     }
    ]
   },
@@ -567,6 +1551,22 @@
       "color": "#ffffff",
       "text": "Prince Dau to the King of Portugal, 18 November 1698"
      }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 449,
+      "w": 312,
+      "h": 16,
+      "fit": "cover",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/009-kenya/images/p12-kanga.jpg",
+      "naturalW": 3685,
+      "naturalH": 189
+     }
     }
    ]
   },
@@ -604,7 +1604,7 @@
       "w": 154,
       "h": 18,
       "size": 13.5,
-      "text": "On the first Sunday he was flat on the grass with an oxygen cylinder. On the second he ran his sixth race of the week, and nobody could catch him."
+      "text": "On the first Sunday he was flat on the grass with an oxygen cylinder. On the second he ran his sixth race of the week, and nobody caught him."
      }
     },
     {
@@ -636,7 +1636,7 @@
       "leading": 1.38,
       "justify": false,
       "dropcap": true,
-      "text": "Kipchoge Keino lay on the grass beside the track, and two men held an oxygen cylinder to his face. It was Sunday 13 October 1968, the first day of running at the Olympic Games in Mexico City.\nThe evening was beautiful. “The setting sun reddened the clouds and the top of the stands,” wrote Bruno Perucca, a reporter from Turin, and the floodlights “gave the track glints of gold”. Thirty-seven men had set off to run 10,000 metres, twenty-five times round, more than two kilometres above the sea, where the air is thin. Keino, a policeman from Kenya, was one of the great favourites. Near the end he lost touch with the leaders and rolled to the ground.\nThen he got up and ran on. The race was already won. The winner was another Kenyan, Naftali Temu, and when Keino came to him he stopped and put his arms round him. Then he remembered that he had not finished, and set off again.\nNo Kenyan had ever won an Olympic gold medal before Temu. In the confusion his team’s bus left without him, so the new champion started walking to the athletes’ village, with the medal round his neck. Some Soviet athletes saw him and gave him a lift. At the gate at least a thousand people were waiting. They carried him in on their shoulders, and he wept with joy."
+      "text": "Kipchoge Keino lay on the grass beside the track, and two men held an oxygen cylinder to his face. It was Sunday 13 October 1968, the first day of running at the Olympic Games in Mexico City.\nThe evening was beautiful. “The setting sun reddened the clouds and the top of the stands,” wrote Bruno Perucca, a reporter from Turin, and the floodlights “gave the track glints of gold”. Thirty-seven men had set off to run 10,000 metres, twenty-five times round, more than two kilometres above the sea, where the air is thin. Keino, a policeman from Kenya, was one of the great favourites. Near the end he lost touch with the leaders and rolled to the ground.\nThen he got up and ran on. The race was already won. The winner was another Kenyan, Naftali Temu, and when Keino came to him he stopped, put his arms round him, and ran on.\nNo Kenyan had ever won an Olympic gold medal before Temu. In the confusion his team’s bus left without him, so the new champion started walking to the athletes’ village, with the medal round his neck. Some Soviet athletes saw him and gave him a lift. At the gate at least a thousand people were waiting. They carried him in on their shoulders, and he wept with joy."
      }
     },
     {
@@ -813,10 +1813,10 @@
      "add": {
       "type": "pullquote",
       "x": 10,
-      "y": 408,
+      "y": 396,
       "w": 206.67,
-      "h": 36,
-      "size": 23,
+      "h": 48,
+      "size": 26,
       "color": "#B5121B",
       "style": "rules",
       "text": "He is the fastest man I have ever seen.",
@@ -834,6 +1834,22 @@
       "caption": "Kipchoge Keino in 2014.",
       "credit": "RALF ROLETSCHEK · CC BY 3.0",
       "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p13-keino. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 449,
+      "w": 312,
+      "h": 16,
+      "fit": "cover",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/009-kenya/images/p13-kanga.jpg",
+      "naturalW": 3685,
+      "naturalH": 189
      }
     }
    ]

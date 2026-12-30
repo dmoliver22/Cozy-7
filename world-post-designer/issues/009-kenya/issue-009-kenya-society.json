@@ -14,10 +14,26 @@
  "accent": "#0E7C7B",
  "pages": [
   {
-   "id": "n2oejpoed03",
+   "id": "0xnu47p64tb",
    "blocks": [
     {
-     "id": "kkhixz4od03",
+     "id": "boddjaqx4tc",
+     "type": "folio",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 7,
+     "locked": false,
+     "left": "{title}",
+     "center": "{destination} · ISSUE NO. {issue}",
+     "right": "PAGE {page}",
+     "size": 8,
+     "style": "caps",
+     "rule": "bottom",
+     "color": "ink"
+    },
+    {
+     "id": "atijkzc84tc",
      "type": "masthead",
      "x": 10,
      "y": 10,
@@ -35,231 +51,64 @@
      "color": "ink"
     },
     {
-     "id": "1gm5biazd03",
+     "id": "cxolrv6t4tc",
      "type": "edition",
      "x": 10,
-     "y": 60,
-     "w": 153.5,
-     "h": 28,
+     "y": 58,
+     "w": 154,
+     "h": 56,
      "locked": false,
-     "number": "{issue2}",
-     "text": "— {destination}",
-     "size": 66,
+     "number": "KENYA",
+     "text": "",
+     "size": 171,
      "style": "inline",
      "color": "accent",
      "font": "label",
      "align": "left"
     },
     {
-     "id": "o7hdi3ptd03",
+     "id": "6tghd3jn4tc",
      "type": "dateline",
-     "x": 168.5,
-     "y": 62,
-     "w": 153.5,
-     "h": 8,
-     "locked": false,
-     "place": "NAIROBI, KENYA",
-     "date": "SEPTEMBER 1923",
-     "size": 9.5,
-     "style": "tag",
-     "color": "ink",
-     "align": "right"
-    },
-    {
-     "id": "o84hrf9zd03",
-     "type": "deck",
-     "x": 168.5,
-     "y": 73,
-     "w": 153.5,
-     "h": 15,
-     "locked": false,
-     "text": "The single most astonishing true story in this issue, told in one monumental headline and one extraordinary picture.",
-     "size": 11.5,
-     "align": "right",
-     "font": "deck",
-     "italic": true,
-     "leading": 1.25,
-     "color": "ink"
-    },
-    {
-     "id": "7uha89odd03",
-     "type": "headline",
      "x": 10,
-     "y": 94,
-     "w": 312,
-     "h": 90,
-     "locked": false,
-     "text": "Headline of the story people will tell their friends about",
-     "size": 84,
-     "align": "left",
-     "font": "headline",
-     "weight": 900,
-     "italic": false,
-     "upper": false,
-     "leading": 0.92,
-     "color": "ink"
-    },
-    {
-     "id": "9w52m2ntd03",
-     "type": "image",
-     "x": 10,
-     "y": 190,
-     "w": 312,
-     "h": 208,
-     "locked": false,
-     "src": null,
-     "fit": "cover",
-     "posX": 50,
-     "posY": 50,
-     "caption": "One extraordinary, oversized illustration: an engraving, a scientific diagram or a map detail from the story.",
-     "credit": "ENGRAVING: ARTIST / SOURCE",
-     "border": 0,
-     "treatment": "engraving",
-     "captionSize": 8,
-     "showCaption": true,
-     "naturalW": 0,
-     "naturalH": 0
-    },
-    {
-     "id": "i3w2n9rnd04",
-     "type": "body",
-     "x": 10,
-     "y": 404,
-     "w": 206.3,
-     "h": 61,
-     "locked": false,
-     "text": "The opening of the story: the single most surprising fact first, then the evidence. The story continues inside, where the reader is told the page.\nContinued on page 2.",
-     "size": 9.5,
-     "leading": 1.34,
-     "columns": 3,
-     "gutter": 5,
-     "justify": true,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "body",
-     "indent": true,
-     "gap": 0.9,
-     "color": "ink"
-    },
-    {
-     "id": "4xoxzlahd04",
-     "type": "box",
-     "x": 221.3,
-     "y": 404,
-     "w": 100.7,
-     "h": 61,
-     "locked": false,
-     "fill": "#f1ede4",
-     "fillAccent": false,
-     "shape": "rect",
-     "border": 0,
-     "borderColor": "ink",
-     "pattern": "none",
-     "frame": "none"
-    },
-    {
-     "id": "at8hdwzfd04",
-     "type": "kicker",
-     "x": 225.3,
-     "y": 408,
-     "w": 92.7,
+     "y": 116,
+     "w": 154,
      "h": 7,
      "locked": false,
-     "text": "INSIDE THIS ISSUE",
-     "size": 10,
-     "align": "left",
-     "color": "ink",
-     "style": "rule",
-     "font": "label"
-    },
-    {
-     "id": "wux0b3w2d04",
-     "type": "body",
-     "x": 225.3,
-     "y": 417,
-     "w": 92.7,
-     "h": 46,
-     "locked": false,
-     "text": "Strange but True · 3\nHistory · 4\nScience & Discovery · 6\nThe map · 8–9\nPeople · 10\nCulture · 12\nGames · 15",
-     "size": 8.5,
-     "leading": 1.45,
-     "columns": 2,
-     "gutter": 5,
-     "justify": false,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "body",
-     "indent": false,
-     "gap": 0.3,
-     "color": "ink"
-    }
-   ]
-  },
-  {
-   "id": "ha59x6xbd04",
-   "blocks": [
-    {
-     "id": "gwbsjmi3d04",
-     "type": "folio",
-     "x": 10,
-     "y": 10,
-     "w": 312,
-     "h": 7,
-     "locked": false,
-     "left": "{title}",
-     "center": "{destination} · ISSUE NO. {issue}",
-     "right": "PAGE {page}",
-     "size": 8,
-     "style": "caps",
-     "rule": "bottom",
-     "color": "ink"
-    },
-    {
-     "id": "d0fks1n0d04",
-     "type": "sectionhead",
-     "x": 10,
-     "y": 21,
-     "w": 312,
-     "h": 15,
-     "locked": false,
-     "text": "HISTORY",
-     "sub": "Remarkable events, forgotten people and extraordinary episodes from the past",
-     "size": 20,
-     "style": "underline",
-     "align": "center",
+     "place": "NAIROBI",
+     "date": "3 MARCH 1992",
+     "size": 11,
+     "style": "plain",
      "color": "accent",
-     "font": "label"
+     "align": "left"
     },
     {
-     "id": "plrjwc0jd04",
+     "id": "ongfc7744tc",
      "type": "headline",
      "x": 10,
-     "y": 40,
-     "w": 312,
-     "h": 32,
+     "y": 123.5,
+     "w": 154,
+     "h": 60,
      "locked": false,
-     "text": "A headline that makes the reader stop and ask: wait, that really happened?",
-     "size": 44,
+     "text": "The mothers\nwho would\nnot go home",
+     "size": 54,
      "align": "left",
      "font": "headline",
      "weight": 900,
      "italic": false,
      "upper": false,
-     "leading": 0.94,
+     "leading": 0.98,
      "color": "ink"
     },
     {
-     "id": "2sjafkuid04",
+     "id": "w1173n8j4tc",
      "type": "deck",
      "x": 10,
-     "y": 74,
-     "w": 206.3,
-     "h": 14,
+     "y": 185,
+     "w": 154,
+     "h": 13,
      "locked": false,
-     "text": "A one- or two-sentence summary that pulls the reader into the story and promises them something astonishing.",
-     "size": 14,
+     "text": "They sat down in a park, lit a candle for every prisoner and refused to eat. Then the riot police came, and one of them began to sing.",
+     "size": 12.5,
      "align": "left",
      "font": "deck",
      "italic": true,
@@ -267,69 +116,19 @@
      "color": "ink"
     },
     {
-     "id": "rex056mwd04",
-     "type": "dateline",
-     "x": 221.3,
-     "y": 74,
-     "w": 100.7,
-     "h": 8,
-     "locked": false,
-     "place": "NAIROBI, KENYA",
-     "date": "SEPTEMBER 1923",
-     "size": 9.5,
-     "style": "bar",
-     "color": "ink",
-     "align": "right"
-    },
-    {
-     "id": "bdzzwzird04",
-     "type": "byline",
-     "x": 10,
-     "y": 90,
-     "w": 153.5,
-     "h": 6,
-     "locked": false,
-     "text": "By Staff Writer · Illustration by Artist Name",
-     "size": 8.5,
-     "align": "left",
-     "color": "ink",
-     "font": "label"
-    },
-    {
-     "id": "8lprik78d04",
-     "type": "image",
-     "x": 168.5,
-     "y": 99,
-     "w": 153.5,
-     "h": 118,
-     "locked": false,
-     "src": null,
-     "fit": "cover",
-     "posX": 50,
-     "posY": 50,
-     "caption": "Caption describing the picture, with the date and place it shows.",
-     "credit": "ILLUSTRATION: ARTIST / SOURCE",
-     "border": 0,
-     "treatment": "engraving",
-     "captionSize": 8,
-     "showCaption": true,
-     "naturalW": 0,
-     "naturalH": 0
-    },
-    {
-     "id": "vs7idq9vd04",
+     "id": "uzhqy42w4tc",
      "type": "body",
      "x": 10,
-     "y": 99,
-     "w": 153.5,
-     "h": 118,
+     "y": 202,
+     "w": 154,
+     "h": 178,
      "locked": false,
-     "text": "Replace this text with your story. Every article in The World Post must earn its place through genuine fascination, so open with the single most surprising fact and let the reader catch up.\nPress Enter once to start a new paragraph. The text flows automatically across the number of columns you choose in the panel on the right, and a red marker appears on the box if the story runs longer than the space.\nLabel every story with the original date and place of the event using the Date & place block, so a tale from 1600 can sit beside a discovery from last year without confusing anyone.\nKeep sensational headlines truthful, separate confirmed facts from legends and open mysteries, and keep your sources in the research notes outside the paper.",
-     "size": 9.5,
-     "leading": 1.34,
+     "text": "Monica Wamwere began to sing. She was standing under a canopy in Uhuru Park, in the middle of Nairobi, with a dozen or so other women. Round them sat a ring of young men with their arms locked together. Round the men stood the riot police, with shields and clubs. When Monica Wamwere smiled you could see that most of her front teeth were gone. The song was an old one, in Kikuyu. It was Tuesday 3 March 1992, and some of the women had not eaten since Friday.\nThey wanted their sons back. The sons were political prisoners. They had asked for reform in a country where, until three months before, the president’s party was the only one allowed. Some had been tortured in the basement of a government building across the street. Now there was a rumour that they would be put to death.\nThree of the mothers had found one another first. On the Friday they had taken the Attorney General a list of fifty-two names. He told them to go home and wait. They walked to the park and stopped eating. A stranger lent them the canopy, the kind that is put up for garden parties. When it got dark they lit candles, one for each prisoner.\nWangari Maathai was with them. She was a scientist who was famous for planting trees, and for standing up to the president; page 2 tells how. People came just to stare, she said later: “Look at this bunch of crazy women who are sleeping outside!” By the third day they were staying to talk. Strangers stood in the park and told what had been done to them in the cells.\nOn the Tuesday, at lunchtime, police closed off the corner. The people round the canopy sang hymns, and officers told them to shut up. Even the government’s own news agency reported that journalists had seen the birds “flying away from the charging policemen”.\nThen the police charged the ring of men, who fell back on top of the women. A tear-gas canister bounced off the head of a reporter, Robert Press, and exploded. Maathai was taken to hospital; one news agency said that she had been beaten unconscious. And some of the mothers did the most terrible thing they knew. They took off their clothes in front of the police.\nA clergyman told the papers that it was “immoral and shameful”. The women knew exactly what it was. “That is a curse,” said Margaret Wangui Kinuthia, whose brother was one of the prisoners, “a way of cursing those people – the president and the people who had imprisoned our sons unfairly.”\nAt half past ten that night armed policewomen took the women away. The police drove them home, to towns and villages far from the city, and that should have been the end of it.\nThey came straight back.",
+     "size": 10.1,
+     "leading": 1.38,
      "columns": 3,
-     "gutter": 5,
-     "justify": true,
+     "gutter": 4,
+     "justify": false,
      "dropcap": true,
      "columnRules": false,
      "fill": "balance",
@@ -339,19 +138,59 @@
      "color": "ink"
     },
     {
-     "id": "mcjjwezgd04",
-     "type": "body",
-     "x": 10,
-     "y": 222,
-     "w": 206.3,
-     "h": 243,
+     "id": "dvuxa25q4tc",
+     "type": "image",
+     "x": 168,
+     "y": 60,
+     "w": 154,
+     "h": 256,
      "locked": false,
-     "text": "Replace this text with your story. Every article in The World Post must earn its place through genuine fascination, so open with the single most surprising fact and let the reader catch up.\nPress Enter once to start a new paragraph. The text flows automatically across the number of columns you choose in the panel on the right, and a red marker appears on the box if the story runs longer than the space.\nLabel every story with the original date and place of the event using the Date & place block, so a tale from 1600 can sit beside a discovery from last year without confusing anyone.\nKeep sensational headlines truthful, separate confirmed facts from legends and open mysteries, and keep your sources in the research notes outside the paper.",
-     "size": 9.5,
-     "leading": 1.34,
-     "columns": 4,
+     "src": null,
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "Wangari Maathai, who planted trees, and who sat with the mothers. Photographed in 2006.",
+     "credit": "AGENCIA BRASIL · CC BY 3.0 BR",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": true,
+     "naturalW": 0,
+     "naturalH": 0,
+     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p01-maathai. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+    },
+    {
+     "id": "iikspsil4tc",
+     "type": "headline",
+     "x": 168,
+     "y": 322,
+     "w": 154,
+     "h": 47,
+     "locked": false,
+     "text": "“What can I be afraid of when my son had been locked up?”",
+     "size": 40,
+     "align": "left",
+     "font": "headline",
+     "weight": 900,
+     "italic": false,
+     "upper": false,
+     "leading": 1.06,
+     "color": "#B5121B"
+    },
+    {
+     "id": "01a9katy4tc",
+     "type": "body",
+     "x": 168,
+     "y": 370.5,
+     "w": 154,
+     "h": 6,
+     "locked": false,
+     "text": "Milcah Wanjiku Kinuthia, one of the first three mothers",
+     "size": 9.6,
+     "leading": 1.3,
+     "columns": 1,
      "gutter": 5,
-     "justify": true,
+     "justify": false,
      "dropcap": false,
      "columnRules": false,
      "fill": "balance",
@@ -361,64 +200,380 @@
      "color": "ink"
     },
     {
-     "id": "6ytp0dq6d04",
-     "type": "pullquote",
-     "x": 221.3,
-     "y": 222,
-     "w": 100.7,
-     "h": 55,
+     "id": "ok7ra0zr4tc",
+     "type": "image",
+     "x": 10,
+     "y": 381,
+     "w": 312,
+     "h": 20,
      "locked": false,
-     "text": "“A line from the story so astonishing that it stops the reader turning the page.”",
-     "attribution": "— Who said it, and when",
-     "size": 18,
-     "style": "box",
-     "color": "ink",
-     "font": "headline",
-     "align": "center"
+     "src": "issues/009-kenya/images/p01-candles.jpg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 3685,
+     "naturalH": 236
     },
     {
-     "id": "xd70fvwwd04",
-     "type": "stat",
-     "x": 221.3,
-     "y": 285,
-     "w": 100.7,
+     "id": "8gghmrsz4tc",
+     "type": "rule",
+     "x": 10,
+     "y": 401,
+     "w": 312,
+     "h": 1,
+     "locked": false,
+     "orientation": "h",
+     "thickness": 0.4,
+     "style": "solid",
+     "color": "ink"
+    },
+    {
+     "id": "jjwzn3rt4tc",
+     "type": "body",
+     "x": 10,
+     "y": 402.4,
+     "w": 312,
+     "h": 5,
+     "locked": false,
+     "text": "Fifty-two candles, one for each name on the list that the mothers gave the Attorney General on 28 February 1992. What happened next is on page 2.",
+     "size": 8.4,
+     "leading": 1.25,
+     "columns": 1,
+     "gutter": 5,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "#6b665c"
+    },
+    {
+     "id": "f6333ktp4tc",
+     "type": "image",
+     "x": 10,
+     "y": 409,
+     "w": 29,
      "h": 40,
      "locked": false,
-     "number": "3,776",
-     "unit": "m",
-     "label": "Height of Mount Fuji, the highest peak in the country",
-     "size": 44,
-     "color": "accent",
-     "align": "left"
+     "src": "issues/009-kenya/images/p01-keepers.jpg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 355,
+     "naturalH": 487
     },
     {
-     "id": "17riem0zd04",
+     "id": "eke7vr574tc",
+     "type": "kicker",
+     "x": 42,
+     "y": 408.5,
+     "w": 43,
+     "h": 9,
+     "locked": false,
+     "text": "A PRESENT FOR THE EMPEROR",
+     "size": 6.8,
+     "align": "left",
+     "color": "#B5121B",
+     "style": "plain",
+     "font": "label"
+    },
+    {
+     "id": "d6y3ch4x4tc",
+     "type": "headline",
+     "x": 42,
+     "y": 418,
+     "w": 43,
+     "h": 26,
+     "locked": false,
+     "text": "A giraffe from Kenya at the palace gate in China",
+     "size": 14,
+     "align": "left",
+     "font": "headline",
+     "weight": 900,
+     "italic": false,
+     "upper": false,
+     "leading": 1.04,
+     "color": "ink"
+    },
+    {
+     "id": "wy1rvtlc4tc",
+     "type": "kicker",
+     "x": 42,
+     "y": 444.4,
+     "w": 43,
+     "h": 5,
+     "locked": false,
+     "text": "PAGE 4",
+     "size": 7.6,
+     "align": "left",
+     "color": "ink",
+     "style": "plain",
+     "font": "label"
+    },
+    {
+     "id": "2akn92ng4tc",
      "type": "image",
-     "x": 221.3,
-     "y": 332,
-     "w": 100.7,
-     "h": 133,
+     "x": 89,
+     "y": 409,
+     "w": 29,
+     "h": 40,
+     "locked": false,
+     "src": "issues/009-kenya/images/p01-stone.jpg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 353,
+     "naturalH": 487
+    },
+    {
+     "id": "4iecebuo4tc",
+     "type": "kicker",
+     "x": 121,
+     "y": 408.5,
+     "w": 43,
+     "h": 9,
+     "locked": false,
+     "text": "A BOWL FROM TSAVO",
+     "size": 6.8,
+     "align": "left",
+     "color": "#B5121B",
+     "style": "plain",
+     "font": "label"
+    },
+    {
+     "id": "ag0bqute4tc",
+     "type": "headline",
+     "x": 121,
+     "y": 418,
+     "w": 43,
+     "h": 26,
+     "locked": false,
+     "text": "They planned to kill him. Then they gave him a silver bowl",
+     "size": 14,
+     "align": "left",
+     "font": "headline",
+     "weight": 900,
+     "italic": false,
+     "upper": false,
+     "leading": 1.04,
+     "color": "ink"
+    },
+    {
+     "id": "8qpdzhqi4tc",
+     "type": "kicker",
+     "x": 121,
+     "y": 444.4,
+     "w": 43,
+     "h": 5,
+     "locked": false,
+     "text": "PAGE 7",
+     "size": 7.6,
+     "align": "left",
+     "color": "ink",
+     "style": "plain",
+     "font": "label"
+    },
+    {
+     "id": "u3xddcmr4tc",
+     "type": "image",
+     "x": 168,
+     "y": 409,
+     "w": 29,
+     "h": 40,
+     "locked": false,
+     "src": "issues/009-kenya/images/p01-mountain.jpg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 354,
+     "naturalH": 487
+    },
+    {
+     "id": "qcdo382l4tc",
+     "type": "kicker",
+     "x": 200,
+     "y": 408.5,
+     "w": 43,
+     "h": 9,
+     "locked": false,
+     "text": "TWO FLAGS ON ONE MOUNTAIN",
+     "size": 6.8,
+     "align": "left",
+     "color": "#B5121B",
+     "style": "plain",
+     "font": "label"
+    },
+    {
+     "id": "7ggkw5yy4tc",
+     "type": "headline",
+     "x": 200,
+     "y": 418,
+     "w": 43,
+     "h": 26,
+     "locked": false,
+     "text": "Out of prison to climb a mountain, then back in",
+     "size": 14,
+     "align": "left",
+     "font": "headline",
+     "weight": 900,
+     "italic": false,
+     "upper": false,
+     "leading": 1.04,
+     "color": "ink"
+    },
+    {
+     "id": "juq0knkf4tc",
+     "type": "kicker",
+     "x": 200,
+     "y": 444.4,
+     "w": 43,
+     "h": 5,
+     "locked": false,
+     "text": "PAGE 10",
+     "size": 7.6,
+     "align": "left",
+     "color": "ink",
+     "style": "plain",
+     "font": "label"
+    },
+    {
+     "id": "zuz9cexq4tc",
+     "type": "image",
+     "x": 247,
+     "y": 409,
+     "w": 29,
+     "h": 40,
      "locked": false,
      "src": null,
      "fit": "cover",
      "posX": 50,
      "posY": 50,
-     "caption": "Caption describing the picture, with the date and place it shows.",
-     "credit": "ILLUSTRATION: ARTIST / SOURCE",
+     "caption": "",
+     "credit": "",
      "border": 0,
-     "treatment": "engraving",
+     "treatment": "none",
      "captionSize": 8,
-     "showCaption": true,
+     "showCaption": false,
      "naturalW": 0,
-     "naturalH": 0
+     "naturalH": 0,
+     "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p01-keino. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+    },
+    {
+     "id": "5y3k1n3l4tc",
+     "type": "kicker",
+     "x": 279,
+     "y": 408.5,
+     "w": 43,
+     "h": 9,
+     "locked": false,
+     "text": "EIGHT DAYS IN MEXICO",
+     "size": 6.8,
+     "align": "left",
+     "color": "#B5121B",
+     "style": "plain",
+     "font": "label"
+    },
+    {
+     "id": "djk8ktp74tc",
+     "type": "headline",
+     "x": 279,
+     "y": 418,
+     "w": 43,
+     "h": 26,
+     "locked": false,
+     "text": "The runner who stopped for a hug",
+     "size": 14,
+     "align": "left",
+     "font": "headline",
+     "weight": 900,
+     "italic": false,
+     "upper": false,
+     "leading": 1.04,
+     "color": "ink"
+    },
+    {
+     "id": "05qi5dmb4tc",
+     "type": "kicker",
+     "x": 279,
+     "y": 444.4,
+     "w": 43,
+     "h": 5,
+     "locked": false,
+     "text": "PAGE 13",
+     "size": 7.6,
+     "align": "left",
+     "color": "ink",
+     "style": "plain",
+     "font": "label"
+    },
+    {
+     "id": "5hbtuszc4tc",
+     "type": "rule",
+     "x": 10,
+     "y": 453.5,
+     "w": 312,
+     "h": 1,
+     "locked": false,
+     "orientation": "h",
+     "thickness": 0.4,
+     "style": "solid",
+     "color": "ink"
+    },
+    {
+     "id": "z1vclzc94tc",
+     "type": "body",
+     "x": 10,
+     "y": 456,
+     "w": 312,
+     "h": 9,
+     "locked": false,
+     "text": "ALSO INSIDE   The tower that was never built 2 · Strange but true 3 · Two children 5 · Snow on the equator 6 · The map of Kenya 8–9 · The hidden files 11 · The keys of Fort Jesus 12 · The table 14 · Games 15 · Next month 16",
+     "size": 8.2,
+     "leading": 1.2,
+     "columns": 1,
+     "gutter": 5,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": false,
+     "gap": 0.9,
+     "color": "ink"
     }
    ]
   },
   {
-   "id": "7l81lkm6d04",
+   "id": "yk11xoug4tb",
    "blocks": [
     {
-     "id": "uj0h6jg3d04",
+     "id": "r65d1aaj4tc",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -434,7 +589,536 @@
      "color": "ink"
     },
     {
-     "id": "0vw6tokqd04",
+     "id": "svno7h6n4tc",
+     "type": "sectionhead",
+     "x": 10,
+     "y": 19,
+     "w": 312,
+     "h": 15,
+     "locked": false,
+     "text": "THE TOWER AND THE TREE",
+     "sub": "Nairobi, 1977 to 2004",
+     "size": 20,
+     "style": "underline",
+     "align": "center",
+     "color": "accent",
+     "font": "label"
+    },
+    {
+     "id": "81gddaxc4tc",
+     "type": "headline",
+     "x": 10,
+     "y": 37,
+     "w": 206.67,
+     "h": 57,
+     "locked": false,
+     "text": "The tower that\nwas never built",
+     "size": 76,
+     "align": "left",
+     "font": "headline",
+     "weight": 900,
+     "italic": false,
+     "upper": false,
+     "leading": 0.96,
+     "color": "ink"
+    },
+    {
+     "id": "v5tyn1454tc",
+     "type": "deck",
+     "x": 10,
+     "y": 96,
+     "w": 206.67,
+     "h": 12,
+     "locked": false,
+     "text": "Before the mothers sat down in Uhuru Park, somebody had to save the park. She did it with polite letters, and she kept on writing them.",
+     "size": 13,
+     "align": "left",
+     "font": "deck",
+     "italic": true,
+     "leading": 1.25,
+     "color": "ink"
+    },
+    {
+     "id": "z5fxurx94tc",
+     "type": "body",
+     "x": 10,
+     "y": 111,
+     "w": 206.67,
+     "h": 151,
+     "locked": false,
+     "text": "In October 1989 Wangari Maathai heard that a tower was to be built in the middle of Uhuru Park, and she sat down and wrote a letter.\nThe tower would have some sixty storeys. It would belong to the ruling party, and the plan came with a statue of the president, Daniel arap Moi, four storeys high. The park was where Nairobi lay down on the grass at lunchtime. She wrote to the government. She wrote to the foreign lenders who would be asked to pay. She kept every letter polite.\nThe answers were not. Parliament stopped its work to talk about her, and members made crude jokes about her divorce. The president said that people who were against the tower had insects in their heads. Women of the ruling party marched against her, with police officers leading the way. She went to court and lost. Her organisation was given twenty-four hours to leave the office it had used for ten years.\nWhat her organisation did was plant trees. She was a scientist, the first woman in East and Central Africa to earn a doctorate. In 1977 she and some women from the National Council of Women planted seven trees in a small park. “At that time we had no tree nursery, no staff and no funds,” she wrote. Then she went to the villages. She called the women who joined her “foresters without diplomas”, and paid them a little for each seedling that lived three months.\n“If I didn’t react to their interfering with the central park,” she said, “I may as well not plant another tree.”\nSo the letters went on. In June 1990 Moi was still promising to build. But the money had to come from abroad, and the lenders had begun to ask why. By May 1991 the skyscraper had been given up. People had believed that the party was a rock, she said years later, and that nobody could move it. Now they told one another: “It has been cracked by this woman.”\nThat is why, in 1992, the mothers on page 1 came to her house. A week after the police took them out of the park they were back in the city, and so was she. On 10 March the High Court turned their sons down. The mothers chained their hands together, and hers with them, and led a huge procession through the streets. The judges could not free their sons, she told the crowd, because the judges were not free either.\nThey moved into the basement of All Saints’ Cathedral, beside the park, and stayed for eleven months. Drivers of matatus, the painted minibuses of Nairobi, changed their routes so that they could pass the mothers’ corner and sound their horns. By the end of the year all but one of some fifty prisoners had been let out. By most accounts the last of them came out in January 1993.\nOn 8 October 2004 Maathai was in the village of Ihururu, handing out food, when somebody rang from Oslo on a bad line. “My God, my God,” she said. She told the people round her, most of them women, that she had won the Nobel Peace Prize. They clapped politely. Then she told them that it came with so much money that she couldn’t even count it, and they laughed out loud.",
+     "size": 10.3,
+     "leading": 1.38,
+     "columns": 4,
+     "gutter": 4,
+     "justify": false,
+     "dropcap": true,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "ink"
+    },
+    {
+     "id": "zgoz300h4tc",
+     "type": "headline",
+     "x": 10,
+     "y": 263,
+     "w": 206.67,
+     "h": 24,
+     "locked": false,
+     "text": "“Don’t come talking to me about my womanhood, because I’m not interested in your manhood.”",
+     "size": 29,
+     "align": "left",
+     "font": "headline",
+     "weight": 900,
+     "italic": false,
+     "upper": false,
+     "leading": 1.08,
+     "color": "#B5121B"
+    },
+    {
+     "id": "fo52dewy4tc",
+     "type": "body",
+     "x": 10,
+     "y": 286,
+     "w": 206.67,
+     "h": 6,
+     "locked": false,
+     "text": "Wangari Maathai on what she told the men who mocked her, to the reporter Robert Press, 2002",
+     "size": 9.4,
+     "leading": 1.3,
+     "columns": 1,
+     "gutter": 5,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "ink"
+    },
+    {
+     "id": "xryb1gnc4tc",
+     "type": "box",
+     "x": 10,
+     "y": 294,
+     "w": 206.67,
+     "h": 151,
+     "locked": false,
+     "fill": "#f3eee2",
+     "fillAccent": false,
+     "shape": "rect",
+     "border": 0,
+     "borderColor": "ink",
+     "pattern": "none",
+     "frame": "none"
+    },
+    {
+     "id": "qs1kqdtr4tc",
+     "type": "kicker",
+     "x": 14,
+     "y": 297,
+     "w": 198.67,
+     "h": 5,
+     "locked": false,
+     "text": "SEVENTY YEARS BEFORE",
+     "size": 10,
+     "align": "left",
+     "color": "#B5121B",
+     "style": "rule",
+     "font": "label"
+    },
+    {
+     "id": "2pabstzj4tc",
+     "type": "headline",
+     "x": 14,
+     "y": 303.5,
+     "w": 198.67,
+     "h": 13,
+     "locked": false,
+     "text": "“The women of the crowd”",
+     "size": 27,
+     "align": "left",
+     "font": "headline",
+     "weight": 900,
+     "italic": false,
+     "upper": false,
+     "leading": 1,
+     "color": "ink"
+    },
+    {
+     "id": "dzih1yyb4tc",
+     "type": "image",
+     "x": 62.67,
+     "y": 319,
+     "w": 150,
+     "h": 81,
+     "locked": false,
+     "src": "issues/009-kenya/images/p02-list.jpg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "The government’s own list, and the government’s own word for the people it had shot.",
+     "credit": "CMD. 1691, LONDON, 1922 · PUBLIC DOMAIN",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": true,
+     "naturalW": 1825,
+     "naturalH": 906
+    },
+    {
+     "id": "cdtqoaa44tc",
+     "type": "body",
+     "x": 14,
+     "y": 318,
+     "w": 45,
+     "h": 82,
+     "locked": false,
+     "text": "On 16 March 1922 seven or eight thousand people stood outside the police lines in Nairobi and asked for Harry Thuku. He worked the telephone switchboard at the Treasury, he had spoken up against cuts in wages, and he was locked up inside.\nSoon after midday the crowd’s own delegates asked it to go home, and people got up to leave. Then some women called the men cowards. At about five to one there was a shot, and firing for a minute or two.",
+     "size": 9.4,
+     "leading": 1.36,
+     "columns": 1,
+     "gutter": 5,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "ink"
+    },
+    {
+     "id": "8okkx8m34tc",
+     "type": "body",
+     "x": 14,
+     "y": 404,
+     "w": 198.67,
+     "h": 39,
+     "locked": false,
+     "text": "The list has twenty names, spelled as the clerk spelled them, and a boy whom nobody could name. The coroner found no evidence that anyone had ordered the police to fire. He thought the firing justified. He regretted “the unfortunate interference by the women of the crowd”.\nKenyans remember one of the women as Muthoni Nyanjiru. The story, handed down and printed long afterwards, is that she pulled up her dress and told the men to trade it for their trousers. The report does not name her, and her name is not on the list.",
+     "size": 10.6,
+     "leading": 1.36,
+     "columns": 4,
+     "gutter": 4,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "ink"
+    },
+    {
+     "id": "w6tm78394tc",
+     "type": "image",
+     "x": 220.67,
+     "y": 37,
+     "w": 48.67,
+     "h": 408,
+     "locked": false,
+     "src": "issues/009-kenya/images/p02-tower.jpg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 575,
+     "naturalH": 4819
+    },
+    {
+     "id": "f1smqugd4tc",
+     "type": "headline",
+     "x": 273.33,
+     "y": 38,
+     "w": 48.67,
+     "h": 22,
+     "locked": false,
+     "text": "60",
+     "size": 54,
+     "align": "left",
+     "font": "headline",
+     "weight": 900,
+     "italic": false,
+     "upper": false,
+     "leading": 1,
+     "color": "#B5121B"
+    },
+    {
+     "id": "o0gop1i54tc",
+     "type": "body",
+     "x": 273.33,
+     "y": 60,
+     "w": 48.67,
+     "h": 22,
+     "locked": false,
+     "text": "storeys, or a few more: the reports do not agree",
+     "size": 10.4,
+     "leading": 1.32,
+     "columns": 1,
+     "gutter": 5,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "ink"
+    },
+    {
+     "id": "6yefvdk84tc",
+     "type": "headline",
+     "x": 273.33,
+     "y": 108,
+     "w": 48.67,
+     "h": 22,
+     "locked": false,
+     "text": "4.3bn",
+     "size": 54,
+     "align": "left",
+     "font": "headline",
+     "weight": 900,
+     "italic": false,
+     "upper": false,
+     "leading": 1,
+     "color": "#B5121B"
+    },
+    {
+     "id": "utqu6avp4tc",
+     "type": "body",
+     "x": 273.33,
+     "y": 130,
+     "w": 48.67,
+     "h": 22,
+     "locked": false,
+     "text": "shillings: 7 per cent of Kenya’s budget for a year",
+     "size": 10.4,
+     "leading": 1.32,
+     "columns": 1,
+     "gutter": 5,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "ink"
+    },
+    {
+     "id": "eb3fa9uq4tc",
+     "type": "headline",
+     "x": 273.33,
+     "y": 178,
+     "w": 48.67,
+     "h": 22,
+     "locked": false,
+     "text": "24",
+     "size": 54,
+     "align": "left",
+     "font": "headline",
+     "weight": 900,
+     "italic": false,
+     "upper": false,
+     "leading": 1,
+     "color": "#B5121B"
+    },
+    {
+     "id": "fm0c1rnj4tc",
+     "type": "body",
+     "x": 273.33,
+     "y": 200,
+     "w": 48.67,
+     "h": 22,
+     "locked": false,
+     "text": "hours for the tree planters to get out of their office",
+     "size": 10.4,
+     "leading": 1.32,
+     "columns": 1,
+     "gutter": 5,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "ink"
+    },
+    {
+     "id": "96r4xsdz4tc",
+     "type": "headline",
+     "x": 273.33,
+     "y": 248,
+     "w": 48.67,
+     "h": 22,
+     "locked": false,
+     "text": "4",
+     "size": 54,
+     "align": "left",
+     "font": "headline",
+     "weight": 900,
+     "italic": false,
+     "upper": false,
+     "leading": 1,
+     "color": "#B5121B"
+    },
+    {
+     "id": "ls9pzk364tc",
+     "type": "body",
+     "x": 273.33,
+     "y": 270,
+     "w": 48.67,
+     "h": 22,
+     "locked": false,
+     "text": "storeys of statue",
+     "size": 10.4,
+     "leading": 1.32,
+     "columns": 1,
+     "gutter": 5,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "ink"
+    },
+    {
+     "id": "1gi6rjry4td",
+     "type": "headline",
+     "x": 273.33,
+     "y": 318,
+     "w": 48.67,
+     "h": 22,
+     "locked": false,
+     "text": "30m",
+     "size": 54,
+     "align": "left",
+     "font": "headline",
+     "weight": 900,
+     "italic": false,
+     "upper": false,
+     "leading": 1,
+     "color": "#B5121B"
+    },
+    {
+     "id": "eseeas6t4td",
+     "type": "body",
+     "x": 273.33,
+     "y": 340,
+     "w": 48.67,
+     "h": 22,
+     "locked": false,
+     "text": "trees planted by her movement by 2004",
+     "size": 10.4,
+     "leading": 1.32,
+     "columns": 1,
+     "gutter": 5,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "ink"
+    },
+    {
+     "id": "7844hiwn4td",
+     "type": "headline",
+     "x": 273.33,
+     "y": 388,
+     "w": 48.67,
+     "h": 22,
+     "locked": false,
+     "text": "7",
+     "size": 54,
+     "align": "left",
+     "font": "headline",
+     "weight": 900,
+     "italic": false,
+     "upper": false,
+     "leading": 1,
+     "color": "#B5121B"
+    },
+    {
+     "id": "euwfpp8h4td",
+     "type": "body",
+     "x": 273.33,
+     "y": 410,
+     "w": 48.67,
+     "h": 22,
+     "locked": false,
+     "text": "trees to begin with. Two were still standing in the early 1990s",
+     "size": 10.4,
+     "leading": 1.32,
+     "columns": 1,
+     "gutter": 5,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "ink"
+    },
+    {
+     "id": "jxk8le534td",
+     "type": "image",
+     "x": 10,
+     "y": 449,
+     "w": 312,
+     "h": 16,
+     "locked": false,
+     "src": "issues/009-kenya/images/p02-kanga.jpg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 3685,
+     "naturalH": 189
+    }
+   ]
+  },
+  {
+   "id": "ftweo3tu4tb",
+   "blocks": [
+    {
+     "id": "go71gh1h4tb",
+     "type": "folio",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 7,
+     "locked": false,
+     "left": "{title}",
+     "center": "{destination} · ISSUE NO. {issue}",
+     "right": "PAGE {page}",
+     "size": 8,
+     "style": "caps",
+     "rule": "bottom",
+     "color": "ink"
+    },
+    {
+     "id": "odcoxt714tb",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -450,7 +1134,7 @@
      "font": "label"
     },
     {
-     "id": "kq9dk9e5d04",
+     "id": "wwhcyy2o4tb",
      "type": "dateline",
      "x": 10,
      "y": 41,
@@ -465,7 +1149,7 @@
      "align": "left"
     },
     {
-     "id": "mtgdt4jfd04",
+     "id": "o8mao1er4tb",
      "type": "headline",
      "x": 10,
      "y": 50,
@@ -483,7 +1167,7 @@
      "color": "ink"
     },
     {
-     "id": "newii218d04",
+     "id": "n1cgasco4tb",
      "type": "body",
      "x": 10,
      "y": 70,
@@ -505,7 +1189,7 @@
      "color": "ink"
     },
     {
-     "id": "phpf460jd04",
+     "id": "klarpv1f4tb",
      "type": "dateline",
      "x": 168.5,
      "y": 41,
@@ -520,7 +1204,7 @@
      "align": "left"
     },
     {
-     "id": "383o2zvxd04",
+     "id": "zenraccb4tb",
      "type": "headline",
      "x": 168.5,
      "y": 50,
@@ -538,7 +1222,7 @@
      "color": "ink"
     },
     {
-     "id": "qs1ik1zbd04",
+     "id": "qlhwv1564tb",
      "type": "body",
      "x": 168.5,
      "y": 70,
@@ -560,7 +1244,7 @@
      "color": "ink"
     },
     {
-     "id": "ayiu4y2od04",
+     "id": "sdnbwc6r4tb",
      "type": "dateline",
      "x": 10,
      "y": 147,
@@ -575,7 +1259,7 @@
      "align": "left"
     },
     {
-     "id": "hp5tt71ud04",
+     "id": "uv4suvw74tb",
      "type": "headline",
      "x": 10,
      "y": 156,
@@ -593,7 +1277,7 @@
      "color": "ink"
     },
     {
-     "id": "xgorzh51d04",
+     "id": "7qhrz0du4tb",
      "type": "body",
      "x": 10,
      "y": 176,
@@ -615,7 +1299,7 @@
      "color": "ink"
     },
     {
-     "id": "6qk4bzz4d04",
+     "id": "r77lx7aq4tb",
      "type": "dateline",
      "x": 168.5,
      "y": 147,
@@ -630,7 +1314,7 @@
      "align": "left"
     },
     {
-     "id": "grjku9kqd04",
+     "id": "2scgnhcn4tb",
      "type": "headline",
      "x": 168.5,
      "y": 156,
@@ -648,7 +1332,7 @@
      "color": "ink"
     },
     {
-     "id": "f2v8wokbd04",
+     "id": "87mgz5984tb",
      "type": "body",
      "x": 168.5,
      "y": 176,
@@ -670,7 +1354,7 @@
      "color": "ink"
     },
     {
-     "id": "1e9589hzd04",
+     "id": "9nba61z54tb",
      "type": "dateline",
      "x": 10,
      "y": 253,
@@ -685,7 +1369,7 @@
      "align": "left"
     },
     {
-     "id": "sbbrzy4zd04",
+     "id": "oc3e1ktg4tb",
      "type": "headline",
      "x": 10,
      "y": 262,
@@ -703,7 +1387,7 @@
      "color": "ink"
     },
     {
-     "id": "dyuj75j9d04",
+     "id": "xaxz2y1g4tb",
      "type": "body",
      "x": 10,
      "y": 282,
@@ -725,7 +1409,7 @@
      "color": "ink"
     },
     {
-     "id": "r255mg1ld04",
+     "id": "h0lu7xkx4tb",
      "type": "dateline",
      "x": 168.5,
      "y": 253,
@@ -740,7 +1424,7 @@
      "align": "left"
     },
     {
-     "id": "18v2es8pd04",
+     "id": "ayrwmaos4tb",
      "type": "headline",
      "x": 168.5,
      "y": 262,
@@ -758,7 +1442,7 @@
      "color": "ink"
     },
     {
-     "id": "qhnb4vq9d04",
+     "id": "lplzrv074tb",
      "type": "body",
      "x": 168.5,
      "y": 282,
@@ -780,7 +1464,7 @@
      "color": "ink"
     },
     {
-     "id": "z0mvdme9d04",
+     "id": "43bdjev34tb",
      "type": "dateline",
      "x": 10,
      "y": 359,
@@ -795,7 +1479,7 @@
      "align": "left"
     },
     {
-     "id": "f300cja9d04",
+     "id": "xfvrzlil4tb",
      "type": "headline",
      "x": 10,
      "y": 368,
@@ -813,7 +1497,7 @@
      "color": "ink"
     },
     {
-     "id": "8t5cpqlzd04",
+     "id": "e6tocs264tb",
      "type": "body",
      "x": 10,
      "y": 388,
@@ -835,7 +1519,7 @@
      "color": "ink"
     },
     {
-     "id": "oba2tmjld04",
+     "id": "6bttmf7m4tb",
      "type": "dateline",
      "x": 168.5,
      "y": 359,
@@ -850,7 +1534,7 @@
      "align": "left"
     },
     {
-     "id": "spvtf8hzd04",
+     "id": "xsx1uvv24tb",
      "type": "headline",
      "x": 168.5,
      "y": 368,
@@ -868,7 +1552,7 @@
      "color": "ink"
     },
     {
-     "id": "48jyyd9cd04",
+     "id": "req2hssk4tb",
      "type": "body",
      "x": 168.5,
      "y": 388,
@@ -890,7 +1574,7 @@
      "color": "ink"
     },
     {
-     "id": "7lpwy2xpd04",
+     "id": "1t6pcguk4tb",
      "type": "rule",
      "x": 166,
      "y": 41,
@@ -905,10 +1589,10 @@
    ]
   },
   {
-   "id": "wch8758nd04",
+   "id": "eairs4lu4tb",
    "blocks": [
     {
-     "id": "irvzh5atd04",
+     "id": "32jj5ehh4tb",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -924,7 +1608,7 @@
      "color": "ink"
     },
     {
-     "id": "cykxc6lmd04",
+     "id": "53skqlur4tb",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -940,7 +1624,7 @@
      "font": "label"
     },
     {
-     "id": "a7lnwgryd04",
+     "id": "yz6g5onm4tb",
      "type": "kicker",
      "x": 10,
      "y": 41,
@@ -955,7 +1639,7 @@
      "font": "label"
     },
     {
-     "id": "jy9cxoy3d04",
+     "id": "adt5w9yz4tb",
      "type": "headline",
      "x": 10,
      "y": 49,
@@ -973,7 +1657,7 @@
      "color": "ink"
     },
     {
-     "id": "ltdwuceqd04",
+     "id": "yqg7o52k4tb",
      "type": "dateline",
      "x": 10,
      "y": 79,
@@ -988,7 +1672,7 @@
      "align": "left"
     },
     {
-     "id": "3qh592m9d04",
+     "id": "d23g9tw74tb",
      "type": "image",
      "x": 221.3,
      "y": 41,
@@ -1009,7 +1693,7 @@
      "naturalH": 0
     },
     {
-     "id": "le54vohpd04",
+     "id": "5mvt74dl4tb",
      "type": "body",
      "x": 10,
      "y": 90,
@@ -1031,7 +1715,7 @@
      "color": "ink"
     },
     {
-     "id": "0hqz8ml3d04",
+     "id": "dml2xu8y4tb",
      "type": "body",
      "x": 221.3,
      "y": 144,
@@ -1053,7 +1737,7 @@
      "color": "ink"
     },
     {
-     "id": "meudh5tid04",
+     "id": "11upfqit4tb",
      "type": "rule",
      "x": 10,
      "y": 244,
@@ -1066,7 +1750,7 @@
      "color": "ink"
     },
     {
-     "id": "4tbg97uyd04",
+     "id": "gvttgdb54tb",
      "type": "image",
      "x": 10,
      "y": 250,
@@ -1087,7 +1771,7 @@
      "naturalH": 0
     },
     {
-     "id": "27w85cved04",
+     "id": "ywz6kkz64tb",
      "type": "kicker",
      "x": 115.7,
      "y": 250,
@@ -1102,7 +1786,7 @@
      "font": "label"
     },
     {
-     "id": "8kxd7nj3d04",
+     "id": "dk3qpkhn4tb",
      "type": "headline",
      "x": 115.7,
      "y": 258,
@@ -1120,7 +1804,7 @@
      "color": "ink"
     },
     {
-     "id": "trbjod6gd04",
+     "id": "li01pal14tb",
      "type": "dateline",
      "x": 115.7,
      "y": 288,
@@ -1135,7 +1819,7 @@
      "align": "left"
     },
     {
-     "id": "bx25pgibd04",
+     "id": "ct6j7ppe4tb",
      "type": "body",
      "x": 115.7,
      "y": 299,
@@ -1157,7 +1841,7 @@
      "color": "ink"
     },
     {
-     "id": "zldoi7dvd04",
+     "id": "6cbks8ny4tb",
      "type": "stat",
      "x": 10,
      "y": 366,
@@ -1172,7 +1856,7 @@
      "align": "left"
     },
     {
-     "id": "z2lp33jed04",
+     "id": "hzr15cek4tb",
      "type": "body",
      "x": 10,
      "y": 410,
@@ -1196,10 +1880,10 @@
    ]
   },
   {
-   "id": "d7vj3gasd04",
+   "id": "4dx0ig824tb",
    "blocks": [
     {
-     "id": "wkraicnbd04",
+     "id": "272a4bq24tb",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1215,7 +1899,7 @@
      "color": "ink"
     },
     {
-     "id": "4j5jlov5d04",
+     "id": "wsg83iqv4tb",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -1231,7 +1915,7 @@
      "font": "label"
     },
     {
-     "id": "i0s34tyqd04",
+     "id": "l513nsys4tb",
      "type": "image",
      "x": 10,
      "y": 40,
@@ -1252,7 +1936,7 @@
      "naturalH": 0
     },
     {
-     "id": "tszecblad04",
+     "id": "oj4h36xv4tb",
      "type": "headline",
      "x": 10,
      "y": 310,
@@ -1270,7 +1954,7 @@
      "color": "ink"
     },
     {
-     "id": "anz5csu7d04",
+     "id": "e68uryg64tb",
      "type": "dateline",
      "x": 221.3,
      "y": 310,
@@ -1285,7 +1969,7 @@
      "align": "right"
     },
     {
-     "id": "che60nv1d04",
+     "id": "pidpyg5e4tb",
      "type": "stat",
      "x": 221.3,
      "y": 322,
@@ -1300,7 +1984,7 @@
      "align": "left"
     },
     {
-     "id": "hypevl62d04",
+     "id": "qvsbpnrf4tb",
      "type": "body",
      "x": 10,
      "y": 350,
@@ -1322,7 +2006,7 @@
      "color": "ink"
     },
     {
-     "id": "it5qklmkd04",
+     "id": "d69bfo8n4tb",
      "type": "pullquote",
      "x": 221.3,
      "y": 362,
@@ -1340,10 +2024,10 @@
    ]
   },
   {
-   "id": "6hkex6lsd04",
+   "id": "ibm7fmld4tb",
    "blocks": [
     {
-     "id": "wdqjwetod04",
+     "id": "4xftn9eg4tb",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1359,7 +2043,7 @@
      "color": "ink"
     },
     {
-     "id": "g6t4mga8d04",
+     "id": "c5esn4mt4tb",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -1375,7 +2059,7 @@
      "font": "label"
     },
     {
-     "id": "64ixo98jd04",
+     "id": "mcfhtv4v4tb",
      "type": "headline",
      "x": 10,
      "y": 40,
@@ -1393,7 +2077,7 @@
      "color": "ink"
     },
     {
-     "id": "fhs7fsh8d04",
+     "id": "yj3po8je4tb",
      "type": "deck",
      "x": 10,
      "y": 74,
@@ -1409,7 +2093,7 @@
      "color": "ink"
     },
     {
-     "id": "ve7z2c7kd04",
+     "id": "fw3slne94tb",
      "type": "dateline",
      "x": 221.3,
      "y": 74,
@@ -1424,7 +2108,7 @@
      "align": "right"
     },
     {
-     "id": "w9nif3rdd04",
+     "id": "ifaexc994tb",
      "type": "byline",
      "x": 10,
      "y": 90,
@@ -1438,7 +2122,7 @@
      "font": "label"
     },
     {
-     "id": "7iu8tt9qd04",
+     "id": "duorj1dg4tb",
      "type": "image",
      "x": 168.5,
      "y": 99,
@@ -1459,7 +2143,7 @@
      "naturalH": 0
     },
     {
-     "id": "b0ceglt1d04",
+     "id": "9d2mqi8s4tb",
      "type": "body",
      "x": 10,
      "y": 99,
@@ -1481,7 +2165,7 @@
      "color": "ink"
     },
     {
-     "id": "swn1201pd04",
+     "id": "wxwyhtig4tb",
      "type": "body",
      "x": 10,
      "y": 222,
@@ -1503,7 +2187,7 @@
      "color": "ink"
     },
     {
-     "id": "f81o1wy9d04",
+     "id": "uja9u7f64tb",
      "type": "pullquote",
      "x": 221.3,
      "y": 222,
@@ -1519,7 +2203,7 @@
      "align": "center"
     },
     {
-     "id": "cox4hw75d04",
+     "id": "3mv7pzi84tb",
      "type": "stat",
      "x": 221.3,
      "y": 285,
@@ -1534,7 +2218,7 @@
      "align": "left"
     },
     {
-     "id": "qa598gvid04",
+     "id": "akq39fpt4tb",
      "type": "image",
      "x": 221.3,
      "y": 332,
@@ -1557,10 +2241,10 @@
    ]
   },
   {
-   "id": "eacyeyabd04",
+   "id": "eibmcbya4tb",
    "blocks": [
     {
-     "id": "bvmtpdu5d04",
+     "id": "v1lnvrl04td",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1576,15 +2260,15 @@
      "color": "ink"
     },
     {
-     "id": "8kgyore8d04",
+     "id": "00izcr134td",
      "type": "sectionhead",
      "x": 10,
-     "y": 21,
+     "y": 19,
      "w": 312,
      "h": 15,
      "locked": false,
-     "text": "SCIENCE & DISCOVERY",
-     "sub": "Breakthroughs, inventions, archaeology and unusual research",
+     "text": "A BOWL FROM TSAVO",
+     "sub": "the railway camp, 1898 and 1899",
      "size": 20,
      "style": "underline",
      "align": "center",
@@ -1592,88 +2276,37 @@
      "font": "label"
     },
     {
-     "id": "sgya13axd04",
-     "type": "kicker",
-     "x": 10,
-     "y": 41,
-     "w": 206.3,
-     "h": 7,
-     "locked": false,
-     "text": "SCIENCE & DISCOVERY",
-     "size": 10,
-     "align": "left",
-     "color": "accent",
-     "style": "rule",
-     "font": "label"
-    },
-    {
-     "id": "h7zln7odd04",
+     "id": "vla475gf4td",
      "type": "headline",
      "x": 10,
-     "y": 49,
-     "w": 206.3,
-     "h": 28,
+     "y": 36.5,
+     "w": 206.67,
+     "h": 45,
      "locked": false,
-     "text": "First story headline, two lines long",
-     "size": 34,
+     "text": "They planned to kill him.\nThen they gave him a bowl",
+     "size": 55,
      "align": "left",
      "font": "headline",
      "weight": 900,
      "italic": false,
      "upper": false,
-     "leading": 0.94,
+     "leading": 1,
      "color": "ink"
     },
     {
-     "id": "ih3qq3nad04",
-     "type": "dateline",
-     "x": 10,
-     "y": 79,
-     "w": 100.7,
-     "h": 8,
-     "locked": false,
-     "place": "NAIROBI, KENYA",
-     "date": "SEPTEMBER 1923",
-     "size": 9.5,
-     "style": "tag",
-     "color": "ink",
-     "align": "left"
-    },
-    {
-     "id": "ywl5yawbd04",
-     "type": "image",
-     "x": 221.3,
-     "y": 41,
-     "w": 100.7,
-     "h": 100,
-     "locked": false,
-     "src": null,
-     "fit": "cover",
-     "posX": 50,
-     "posY": 50,
-     "caption": "Caption describing the picture, with the date and place it shows.",
-     "credit": "ILLUSTRATION: ARTIST / SOURCE",
-     "border": 0,
-     "treatment": "engraving",
-     "captionSize": 8,
-     "showCaption": true,
-     "naturalW": 0,
-     "naturalH": 0
-    },
-    {
-     "id": "rzqzemfnd04",
+     "id": "pg9h6zwt4td",
      "type": "body",
      "x": 10,
-     "y": 90,
-     "w": 206.3,
-     "h": 148,
+     "y": 85,
+     "w": 206.67,
+     "h": 126,
      "locked": false,
-     "text": "Replace this text with your story. Every article in The World Post must earn its place through genuine fascination, so open with the single most surprising fact and let the reader catch up.\nPress Enter once to start a new paragraph. The text flows automatically across the number of columns you choose in the panel on the right, and a red marker appears on the box if the story runs longer than the space.\nLabel every story with the original date and place of the event using the Date & place block, so a tale from 1600 can sit beside a discovery from last year without confusing anyone.\nKeep sensational headlines truthful, separate confirmed facts from legends and open mysteries, and keep your sources in the research notes outside the paper.",
-     "size": 9.5,
-     "leading": 1.34,
+     "text": "On the morning of 6 September 1898 J. H. Patterson was walking to a quarry when his head mason crept out of the bushes and told him to go back. The mason’s name was Heera Singh. He said that it was not safe.\nPatterson was an engineer, and he was building a railway bridge over the river Tsavo. His men had been brought from India, many of them from the Punjab, to lay a line from the sea to Lake Victoria. He had put the masons on piecework and fined them heavily. The night before, some of them had met in secret. He was to be murdered at the quarry and thrown into the bush, and everybody would say that a lion had eaten him. Each man put his finger-mark on a strip of paper.\nNobody would have doubted it. Two lions were coming into the camp at night, through the thorn fences and past the fires, and carrying men off.\nPatterson went on to the quarry. More than a hundred men closed in on him with crowbars and hammers. One took him by the wrists and shouted that he was going to “be hung and shot for me”. Patterson jumped on a rock and made a speech in Hindustani. Then he asked everyone who would go back to work to put up a hand, and every hand went up. There was a second plot that night. The police came, and the leaders went to prison.\nThe lions stayed. By December hundreds of men had lain down on the rails to stop a train, climbed on to it and gone. The lions had eaten at least twenty-eight of the workmen from India, and Africans whom nobody had counted. Patterson sat up for them night after night, and before the month was out he had shot them both.\nThe men collected hundreds of rupees and brought them to him. He would not take a pice, says a poem that one of them wrote, a foreman mason called Roshan. So they talked it over, and sent the money to England for a present that he could not refuse. It must be the colour, says the poem, of “moon and sun”.\nLess than five months after the morning at the quarry they gave him a silver bowl. He won other trophies in his life. That one, he wrote, was “my most highly prized and hardest won”.",
+     "size": 10.5,
+     "leading": 1.38,
      "columns": 4,
-     "gutter": 5,
-     "justify": true,
+     "gutter": 4,
+     "justify": false,
      "dropcap": true,
      "columnRules": false,
      "fill": "balance",
@@ -1683,160 +2316,158 @@
      "color": "ink"
     },
     {
-     "id": "vcsf6j99d04",
-     "type": "body",
-     "x": 221.3,
-     "y": 144,
-     "w": 100.7,
-     "h": 94,
-     "locked": false,
-     "text": "Replace this text with your story. Every article in The World Post must earn its place through genuine fascination, so open with the single most surprising fact and let the reader catch up.\nPress Enter once to start a new paragraph. The text flows automatically across the number of columns you choose in the panel on the right, and a red marker appears on the box if the story runs longer than the space.\nLabel every story with the original date and place of the event using the Date & place block, so a tale from 1600 can sit beside a discovery from last year without confusing anyone.\nKeep sensational headlines truthful, separate confirmed facts from legends and open mysteries, and keep your sources in the research notes outside the paper.",
-     "size": 9.5,
-     "leading": 1.34,
-     "columns": 2,
-     "gutter": 5,
-     "justify": true,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "body",
-     "indent": true,
-     "gap": 0.9,
-     "color": "ink"
-    },
-    {
-     "id": "uc7huid3d04",
-     "type": "rule",
-     "x": 10,
-     "y": 244,
-     "w": 312,
-     "h": 1,
-     "locked": false,
-     "orientation": "h",
-     "thickness": 0.6,
-     "style": "solid",
-     "color": "ink"
-    },
-    {
-     "id": "x6ug5bcfd04",
+     "id": "uhj2a2ub4td",
      "type": "image",
-     "x": 10,
-     "y": 250,
-     "w": 100.7,
-     "h": 110,
+     "x": 220.67,
+     "y": 37,
+     "w": 101.33,
+     "h": 101.33,
      "locked": false,
-     "src": null,
+     "src": "issues/009-kenya/images/p07-bowl.jpg",
      "fit": "cover",
      "posX": 50,
      "posY": 50,
-     "caption": "Caption for the second story picture.",
-     "credit": "ILLUSTRATION: ARTIST / SOURCE",
+     "caption": "",
+     "credit": "",
      "border": 0,
-     "treatment": "engraving",
+     "treatment": "none",
      "captionSize": 8,
-     "showCaption": true,
-     "naturalW": 0,
-     "naturalH": 0
+     "showCaption": false,
+     "naturalW": 1197,
+     "naturalH": 1197
     },
     {
-     "id": "b1fc8949d04",
-     "type": "kicker",
-     "x": 115.7,
-     "y": 250,
-     "w": 206.3,
-     "h": 7,
-     "locked": false,
-     "text": "SCIENCE & DISCOVERY",
-     "size": 10,
-     "align": "left",
-     "color": "accent",
-     "style": "rule",
-     "font": "label"
-    },
-    {
-     "id": "hefbl4zud04",
-     "type": "headline",
-     "x": 115.7,
-     "y": 258,
-     "w": 206.3,
-     "h": 28,
-     "locked": false,
-     "text": "Second story headline sits beside its picture",
-     "size": 32,
-     "align": "left",
-     "font": "headline",
-     "weight": 900,
-     "italic": false,
-     "upper": false,
-     "leading": 0.94,
-     "color": "ink"
-    },
-    {
-     "id": "odzd1gfmd04",
-     "type": "dateline",
-     "x": 115.7,
-     "y": 288,
-     "w": 100.7,
-     "h": 8,
-     "locked": false,
-     "place": "MOMBASA, KENYA",
-     "date": "CIRCA 1600",
-     "size": 9.5,
-     "style": "tag",
-     "color": "ink",
-     "align": "left"
-    },
-    {
-     "id": "od24229td04",
+     "id": "xvz20rti4td",
      "type": "body",
-     "x": 115.7,
-     "y": 299,
-     "w": 206.3,
-     "h": 166,
+     "x": 220.67,
+     "y": 139.5,
+     "w": 101.33,
+     "h": 9,
      "locked": false,
-     "text": "Replace this text with your story. Every article in The World Post must earn its place through genuine fascination, so open with the single most surprising fact and let the reader catch up.\nPress Enter once to start a new paragraph. The text flows automatically across the number of columns you choose in the panel on the right, and a red marker appears on the box if the story runs longer than the space.\nLabel every story with the original date and place of the event using the Date & place block, so a tale from 1600 can sit beside a discovery from last year without confusing anyone.\nKeep sensational headlines truthful, separate confirmed facts from legends and open mysteries, and keep your sources in the research notes outside the paper.",
-     "size": 9.5,
-     "leading": 1.34,
-     "columns": 4,
-     "gutter": 5,
-     "justify": true,
-     "dropcap": true,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "body",
-     "indent": true,
-     "gap": 0.9,
-     "color": "ink"
-    },
-    {
-     "id": "prk9nyjdd04",
-     "type": "stat",
-     "x": 10,
-     "y": 366,
-     "w": 100.7,
-     "h": 40,
-     "locked": false,
-     "number": "47",
-     "unit": "",
-     "label": "Prefectures in the country",
-     "size": 44,
-     "color": "accent",
-     "align": "left"
-    },
-    {
-     "id": "hgrvzqynd04",
-     "type": "body",
-     "x": 10,
-     "y": 410,
-     "w": 100.7,
-     "h": 55,
-     "locked": false,
-     "text": "A short sidebar note, a timeline, or a \"did you know\" fact belongs here.",
-     "size": 9,
-     "leading": 1.34,
+     "text": "What the bowl says, read from the rim inwards. Turn the page as you go. The words are the men’s. The shape is ours: we have not seen the bowl.",
+     "size": 8.4,
+     "leading": 1.3,
      "columns": 1,
      "gutter": 5,
-     "justify": true,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "#6b665c"
+    },
+    {
+     "id": "0gdreexq4td",
+     "type": "image",
+     "x": 220.67,
+     "y": 150,
+     "w": 101.33,
+     "h": 60,
+     "locked": false,
+     "src": "issues/009-kenya/images/p07-stone.jpg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "The instant before the splash. Heera Singh, the mason who gave the warning, on a block of stone that is about to fall into the river. About 1898.",
+     "credit": "J. H. PATTERSON, 1907",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": true,
+     "naturalW": 1233,
+     "naturalH": 634
+    },
+    {
+     "id": "ch5jdt474td",
+     "type": "image",
+     "x": 10,
+     "y": 214,
+     "w": 312,
+     "h": 128,
+     "locked": false,
+     "src": "issues/009-kenya/images/p07-camp.jpg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "“Railhead Camp, with its two or three thousand workmen.” That is all that Patterson’s book says about this picture. It names none of the men.",
+     "credit": "THE MAN-EATERS OF TSAVO, LONDON, 1907 · PUBLIC DOMAIN",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": true,
+     "naturalW": 2408,
+     "naturalH": 1011
+    },
+    {
+     "id": "kdmwqrij4td",
+     "type": "kicker",
+     "x": 10,
+     "y": 347,
+     "w": 206.67,
+     "h": 5,
+     "locked": false,
+     "text": "THE SAME TROUBLE, ABOUT 2011",
+     "size": 10,
+     "align": "left",
+     "color": "#B5121B",
+     "style": "rule",
+     "font": "label"
+    },
+    {
+     "id": "vvgq6jsa4td",
+     "type": "headline",
+     "x": 10,
+     "y": 353,
+     "w": 206.67,
+     "h": 13,
+     "locked": false,
+     "text": "The boy who kept lions off in his sleep",
+     "size": 28,
+     "align": "left",
+     "font": "headline",
+     "weight": 900,
+     "italic": false,
+     "upper": false,
+     "leading": 1,
+     "color": "ink"
+    },
+    {
+     "id": "sadu5uh64td",
+     "type": "image",
+     "x": 10,
+     "y": 369,
+     "w": 48.67,
+     "h": 76,
+     "locked": false,
+     "src": "issues/009-kenya/images/p07-turere.jpg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "Richard Turere, grown up.",
+     "credit": "LION LIGHTS · CC BY 4.0",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": true,
+     "naturalW": 338,
+     "naturalH": 475
+    },
+    {
+     "id": "e4aqk9b54td",
+     "type": "body",
+     "x": 62.67,
+     "y": 369,
+     "w": 154,
+     "h": 77,
+     "locked": false,
+     "text": "Richard Turere had the same trouble, more than a hundred years later. He was eleven. He looked after his father’s cows, and home was beside Nairobi National Park, where the lions live.\nHe tried fire. It only helped the lions to see the cows. He tried a scarecrow. By the second night they had understood that “this thing is not moving here, it’s always here”. Then he walked round the cowshed one night with a torch, and no lions came. They were afraid, he worked out, of a light that moved.\nHe knew some electronics, because he had taken his mother’s new radio to pieces (“that day she almost killed me”). He found an old car battery, some torch bulbs, and the box that makes a motorcycle’s indicators blink. He wired them round the pen. Now the lions saw somebody walking about all night with a torch. “But I was sleeping in my bed.”\nOther families asked for the lights. A study published in 2018 looked at forty-three pens near the park. Before the lights, lions had attacked them 184 times. Afterwards, seven. The lions did not give up. They went to pens with no lights, and they began to come by day.\nIn 2013 he told all this to an audience in California, and was asked what he would invent next. An electric fence, he said. “I know electric fences are already invented, but I want to make mine.” He had tried once already. “I stopped because it gave me a shock.”",
+     "size": 9.4,
+     "leading": 1.35,
+     "columns": 3,
+     "gutter": 4,
+     "justify": false,
      "dropcap": false,
      "columnRules": false,
      "fill": "balance",
@@ -1844,14 +2475,74 @@
      "indent": true,
      "gap": 0.9,
      "color": "ink"
+    },
+    {
+     "id": "9r5ooz7u4td",
+     "type": "image",
+     "x": 220.67,
+     "y": 347,
+     "w": 101.33,
+     "h": 74,
+     "locked": false,
+     "src": "issues/009-kenya/images/p07-lights.jpg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 1197,
+     "naturalH": 874
+    },
+    {
+     "id": "q0vcoz684td",
+     "type": "headline",
+     "x": 220.67,
+     "y": 424,
+     "w": 101.33,
+     "h": 21,
+     "locked": false,
+     "text": "“I know electric fences are already invented, but I want to make mine.”",
+     "size": 19,
+     "align": "left",
+     "font": "headline",
+     "weight": 900,
+     "italic": false,
+     "upper": false,
+     "leading": 1.08,
+     "color": "#B5121B"
+    },
+    {
+     "id": "i25d7p764td",
+     "type": "image",
+     "x": 10,
+     "y": 449,
+     "w": 312,
+     "h": 16,
+     "locked": false,
+     "src": "issues/009-kenya/images/p07-kanga.jpg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 3685,
+     "naturalH": 189
     }
    ]
   },
   {
-   "id": "p6ilz4uzd04",
+   "id": "k0co507e4tb",
    "blocks": [
     {
-     "id": "q0ht941ud04",
+     "id": "v2uln34k4tb",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1867,7 +2558,7 @@
      "color": "ink"
     },
     {
-     "id": "hvkhejjkd04",
+     "id": "5d3qsnd04tb",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -1883,7 +2574,7 @@
      "font": "label"
     },
     {
-     "id": "11rbr69nd04",
+     "id": "l4kjp53k4tb",
      "type": "image",
      "x": 10,
      "y": 41,
@@ -1905,7 +2596,7 @@
      "placeholder": "Left half of the map"
     },
     {
-     "id": "y0lx640wd04",
+     "id": "2ycr624n4tb",
      "type": "kicker",
      "x": 10,
      "y": 366,
@@ -1920,7 +2611,7 @@
      "font": "label"
     },
     {
-     "id": "yv67bhynd04",
+     "id": "r0lvxz0t4tb",
      "type": "body",
      "x": 10,
      "y": 376,
@@ -1942,7 +2633,7 @@
      "color": "ink"
     },
     {
-     "id": "ei8erg3hd04",
+     "id": "4rnzqwgx4tb",
      "type": "stat",
      "x": 221.3,
      "y": 366,
@@ -1957,7 +2648,7 @@
      "align": "left"
     },
     {
-     "id": "fx45vro2d04",
+     "id": "leas71vo4tb",
      "type": "body",
      "x": 221.3,
      "y": 414,
@@ -1981,10 +2672,10 @@
    ]
   },
   {
-   "id": "15bjfrq6d04",
+   "id": "k9d7vcxc4tb",
    "blocks": [
     {
-     "id": "298jko2ad04",
+     "id": "7hhc7wr94tb",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2000,7 +2691,7 @@
      "color": "ink"
     },
     {
-     "id": "yn3dzro2d04",
+     "id": "bf932sit4tb",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -2016,7 +2707,7 @@
      "font": "label"
     },
     {
-     "id": "0qe2f9ekd04",
+     "id": "okpe1j284tb",
      "type": "image",
      "x": 10,
      "y": 41,
@@ -2038,7 +2729,7 @@
      "placeholder": "Right half of the map"
     },
     {
-     "id": "pm0w2glbd04",
+     "id": "2b3m5rrf4tb",
      "type": "kicker",
      "x": 10,
      "y": 366,
@@ -2053,7 +2744,7 @@
      "font": "label"
     },
     {
-     "id": "xgrpgijed04",
+     "id": "jclxk5ff4tb",
      "type": "body",
      "x": 10,
      "y": 376,
@@ -2075,7 +2766,7 @@
      "color": "ink"
     },
     {
-     "id": "mipg0j48d04",
+     "id": "yjkmudpa4tb",
      "type": "kicker",
      "x": 115.7,
      "y": 366,
@@ -2090,7 +2781,7 @@
      "font": "label"
     },
     {
-     "id": "mrggbwqsd04",
+     "id": "w2ersyw84tb",
      "type": "body",
      "x": 115.7,
      "y": 376,
@@ -2114,10 +2805,10 @@
    ]
   },
   {
-   "id": "cnsqlua3d04",
+   "id": "bobz5smh4tb",
    "blocks": [
     {
-     "id": "9gwe1wpod04",
+     "id": "m2pv12gh4tb",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2133,7 +2824,7 @@
      "color": "ink"
     },
     {
-     "id": "neuvhpvbd04",
+     "id": "j26zbacj4tb",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -2149,7 +2840,7 @@
      "font": "label"
     },
     {
-     "id": "5boak1e2d04",
+     "id": "53bld42f4tb",
      "type": "image",
      "x": 10,
      "y": 41,
@@ -2170,7 +2861,7 @@
      "naturalH": 0
     },
     {
-     "id": "p37x4t06d04",
+     "id": "19dkpspu4tb",
      "type": "kicker",
      "x": 115.7,
      "y": 41,
@@ -2185,7 +2876,7 @@
      "font": "label"
     },
     {
-     "id": "621996gld04",
+     "id": "ywigaogd4tb",
      "type": "headline",
      "x": 115.7,
      "y": 49,
@@ -2203,7 +2894,7 @@
      "color": "ink"
     },
     {
-     "id": "krqx4x5qd04",
+     "id": "4dh04v5w4tb",
      "type": "deck",
      "x": 115.7,
      "y": 99,
@@ -2219,7 +2910,7 @@
      "color": "ink"
     },
     {
-     "id": "6bslc7tpd04",
+     "id": "bthwabyb4tb",
      "type": "dateline",
      "x": 115.7,
      "y": 123,
@@ -2234,7 +2925,7 @@
      "align": "left"
     },
     {
-     "id": "5kti8auvd04",
+     "id": "s6xz5mu24tb",
      "type": "byline",
      "x": 221.3,
      "y": 123,
@@ -2248,7 +2939,7 @@
      "font": "label"
     },
     {
-     "id": "prlabosod04",
+     "id": "tgeysczl4tb",
      "type": "pullquote",
      "x": 115.7,
      "y": 135,
@@ -2264,7 +2955,7 @@
      "align": "center"
     },
     {
-     "id": "rbzjxfvkd04",
+     "id": "ggoyb8qx4tb",
      "type": "body",
      "x": 10,
      "y": 176,
@@ -2288,10 +2979,10 @@
    ]
   },
   {
-   "id": "up7hfj1hd04",
+   "id": "udmm8u2q4tb",
    "blocks": [
     {
-     "id": "ivfu3z8zd05",
+     "id": "kaqggb844td",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2307,7 +2998,7 @@
      "color": "ink"
     },
     {
-     "id": "xb54bepsd05",
+     "id": "g5fsetum4td",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -2323,7 +3014,7 @@
      "font": "label"
     },
     {
-     "id": "o075vb7zd05",
+     "id": "8ikswhc14td",
      "type": "headline",
      "x": 10,
      "y": 35.5,
@@ -2341,7 +3032,7 @@
      "color": "ink"
     },
     {
-     "id": "981jhaesd05",
+     "id": "9b85ks994td",
      "type": "deck",
      "x": 10,
      "y": 61.8,
@@ -2357,7 +3048,7 @@
      "color": "ink"
     },
     {
-     "id": "uybirnknd05",
+     "id": "of0glr9d4td",
      "type": "body",
      "x": 10,
      "y": 70.5,
@@ -2379,7 +3070,7 @@
      "color": "ink"
     },
     {
-     "id": "8anepazdd05",
+     "id": "9scg5mlf4td",
      "type": "image",
      "x": 10,
      "y": 128,
@@ -2400,7 +3091,7 @@
      "naturalH": 3709
     },
     {
-     "id": "67ebx0zwd05",
+     "id": "zr24g9gy4td",
      "type": "kicker",
      "x": 15,
      "y": 138.9,
@@ -2415,7 +3106,7 @@
      "font": "label"
     },
     {
-     "id": "ptut49cbd05",
+     "id": "3acwotis4td",
      "type": "headline",
      "x": 15,
      "y": 144.9,
@@ -2433,7 +3124,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "4r593f8kd05",
+     "id": "qqolt3244td",
      "type": "body",
      "x": 216,
      "y": 138.9,
@@ -2455,7 +3146,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "0tuvwn5jd05",
+     "id": "qu8bagm14td",
      "type": "kicker",
      "x": 15,
      "y": 171.9,
@@ -2470,7 +3161,7 @@
      "font": "label"
     },
     {
-     "id": "8tqbigrgd05",
+     "id": "vnsh1n6g4td",
      "type": "headline",
      "x": 15,
      "y": 177.9,
@@ -2488,7 +3179,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "eqsks7e0d05",
+     "id": "rksm9uap4td",
      "type": "body",
      "x": 216,
      "y": 171.9,
@@ -2510,7 +3201,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "13lhus45d05",
+     "id": "hda41qe34td",
      "type": "kicker",
      "x": 15,
      "y": 215.9,
@@ -2525,7 +3216,7 @@
      "font": "label"
     },
     {
-     "id": "5ckusr74d05",
+     "id": "d8m8y06w4td",
      "type": "headline",
      "x": 15,
      "y": 221.9,
@@ -2543,7 +3234,7 @@
      "color": "ink"
     },
     {
-     "id": "zs8gf2p0d05",
+     "id": "jv8reask4td",
      "type": "body",
      "x": 216,
      "y": 215.9,
@@ -2565,7 +3256,7 @@
      "color": "ink"
     },
     {
-     "id": "cezeasr1d05",
+     "id": "h5us9xga4td",
      "type": "image",
      "x": 15,
      "y": 233,
@@ -2586,7 +3277,7 @@
      "naturalH": 555
     },
     {
-     "id": "tma3utobd05",
+     "id": "c0rm4ul94td",
      "type": "kicker",
      "x": 15,
      "y": 290.9,
@@ -2601,7 +3292,7 @@
      "font": "label"
     },
     {
-     "id": "tm0sdg5sd05",
+     "id": "l3ai5rpc4td",
      "type": "headline",
      "x": 15,
      "y": 296.9,
@@ -2619,7 +3310,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "wk4v9v5ad05",
+     "id": "in6w78614td",
      "type": "body",
      "x": 216,
      "y": 290.9,
@@ -2641,7 +3332,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "reodufe1d05",
+     "id": "irh4bo2y4td",
      "type": "kicker",
      "x": 15,
      "y": 326.9,
@@ -2656,7 +3347,7 @@
      "font": "label"
     },
     {
-     "id": "9uy01juqd05",
+     "id": "hsg0qf9o4td",
      "type": "headline",
      "x": 15,
      "y": 332.9,
@@ -2674,7 +3365,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "gje0m3fad05",
+     "id": "5t4n6i2g4td",
      "type": "body",
      "x": 216,
      "y": 326.9,
@@ -2696,7 +3387,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "43jgy6d3d05",
+     "id": "sxw67ajt4td",
      "type": "kicker",
      "x": 15,
      "y": 362.9,
@@ -2711,7 +3402,7 @@
      "font": "label"
     },
     {
-     "id": "t0a1l8z4d05",
+     "id": "2dd94tp44td",
      "type": "headline",
      "x": 15,
      "y": 368.9,
@@ -2729,7 +3420,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "43ozm3wod05",
+     "id": "y22oeret4td",
      "type": "body",
      "x": 216,
      "y": 362.9,
@@ -2751,7 +3442,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "4ogetga4d05",
+     "id": "4d2faecl4td",
      "type": "kicker",
      "x": 15,
      "y": 398.9,
@@ -2766,7 +3457,7 @@
      "font": "label"
     },
     {
-     "id": "nfgns32jd05",
+     "id": "2auawwoc4td",
      "type": "headline",
      "x": 15,
      "y": 404.9,
@@ -2784,7 +3475,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "d4sdl1cyd05",
+     "id": "b99xvbgs4td",
      "type": "body",
      "x": 216,
      "y": 398.9,
@@ -2804,14 +3495,35 @@
      "indent": true,
      "gap": 0.9,
      "color": "#1d1b18"
+    },
+    {
+     "id": "9jcbwrgj4td",
+     "type": "image",
+     "x": 10,
+     "y": 449,
+     "w": 312,
+     "h": 16,
+     "locked": false,
+     "src": "issues/009-kenya/images/p11-kanga.jpg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 3685,
+     "naturalH": 189
     }
    ]
   },
   {
-   "id": "3e829ws4d04",
+   "id": "ikqggcep4tc",
    "blocks": [
     {
-     "id": "jr2ueiiwd05",
+     "id": "3h3uxmp94td",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2827,7 +3539,7 @@
      "color": "ink"
     },
     {
-     "id": "sj6ot0amd05",
+     "id": "ec8btfpp4td",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -2843,7 +3555,7 @@
      "font": "label"
     },
     {
-     "id": "8jr5je1yd05",
+     "id": "4b9vf6it4td",
      "type": "headline",
      "x": 10,
      "y": 36.5,
@@ -2861,7 +3573,7 @@
      "color": "ink"
     },
     {
-     "id": "9jgmo6kxd05",
+     "id": "tt8ljisv4td",
      "type": "deck",
      "x": 10,
      "y": 55,
@@ -2877,7 +3589,7 @@
      "color": "ink"
     },
     {
-     "id": "70zje7ymd05",
+     "id": "wuhzzzt94td",
      "type": "body",
      "x": 10,
      "y": 70,
@@ -2899,7 +3611,7 @@
      "color": "ink"
     },
     {
-     "id": "1n5xanepd05",
+     "id": "wzk8m1k94td",
      "type": "box",
      "x": 220.67,
      "y": 37,
@@ -2915,7 +3627,7 @@
      "frame": "none"
     },
     {
-     "id": "u9kr4idfd05",
+     "id": "j84dez764td",
      "type": "kicker",
      "x": 224.67,
      "y": 40,
@@ -2930,7 +3642,7 @@
      "font": "label"
     },
     {
-     "id": "v0jvcy7vd05",
+     "id": "yi2iy5lu4td",
      "type": "headline",
      "x": 224.67,
      "y": 46.5,
@@ -2948,7 +3660,7 @@
      "color": "ink"
     },
     {
-     "id": "8udocwwfd05",
+     "id": "tq4pz54s4td",
      "type": "image",
      "x": 224.67,
      "y": 68.5,
@@ -2969,7 +3681,7 @@
      "naturalH": 472
     },
     {
-     "id": "kaw3gvbjd05",
+     "id": "oqw2hz6c4td",
      "type": "body",
      "x": 224.67,
      "y": 110.5,
@@ -2991,7 +3703,7 @@
      "color": "ink"
     },
     {
-     "id": "6rap12etd05",
+     "id": "k6i333674td",
      "type": "kicker",
      "x": 10,
      "y": 217,
@@ -3006,7 +3718,7 @@
      "font": "label"
     },
     {
-     "id": "za2fbad7d05",
+     "id": "76hunelh4td",
      "type": "image",
      "x": 10,
      "y": 225,
@@ -3027,7 +3739,7 @@
      "naturalH": 390
     },
     {
-     "id": "sjmthgttd05",
+     "id": "blahie8h4td",
      "type": "image",
      "x": 10,
      "y": 261,
@@ -3048,7 +3760,7 @@
      "naturalH": 1924
     },
     {
-     "id": "6jla07mld05",
+     "id": "4d0bpf894td",
      "type": "headline",
      "x": 16,
      "y": 407.5,
@@ -3066,7 +3778,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "bedu2olrd05",
+     "id": "bgjyw8wl4td",
      "type": "body",
      "x": 16,
      "y": 426.5,
@@ -3086,14 +3798,35 @@
      "indent": true,
      "gap": 0.9,
      "color": "#ffffff"
+    },
+    {
+     "id": "7d9adm2s4td",
+     "type": "image",
+     "x": 10,
+     "y": 449,
+     "w": 312,
+     "h": 16,
+     "locked": false,
+     "src": "issues/009-kenya/images/p12-kanga.jpg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 3685,
+     "naturalH": 189
     }
    ]
   },
   {
-   "id": "kr4e51ukd04",
+   "id": "64z2ar3p4tc",
    "blocks": [
     {
-     "id": "k2qx2u8md05",
+     "id": "4knh5a3v4td",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3109,7 +3842,7 @@
      "color": "ink"
     },
     {
-     "id": "7qdzb16wd05",
+     "id": "yh0cky1g4td",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -3125,7 +3858,7 @@
      "font": "label"
     },
     {
-     "id": "mdszsg8ed05",
+     "id": "fm4o4u4g4td",
      "type": "headline",
      "x": 10,
      "y": 36.5,
@@ -3143,14 +3876,14 @@
      "color": "ink"
     },
     {
-     "id": "9h93o3eod05",
+     "id": "jcux3uui4td",
      "type": "deck",
      "x": 168,
      "y": 43,
      "w": 154,
      "h": 18,
      "locked": false,
-     "text": "On the first Sunday he was flat on the grass with an oxygen cylinder. On the second he ran his sixth race of the week, and nobody could catch him.",
+     "text": "On the first Sunday he was flat on the grass with an oxygen cylinder. On the second he ran his sixth race of the week, and nobody caught him.",
      "size": 13.5,
      "align": "left",
      "font": "deck",
@@ -3159,7 +3892,7 @@
      "color": "ink"
     },
     {
-     "id": "02g33lhtd05",
+     "id": "c47waia64td",
      "type": "image",
      "x": 10,
      "y": 67,
@@ -3180,14 +3913,14 @@
      "naturalH": 1928
     },
     {
-     "id": "h3snadvld05",
+     "id": "49jeatse4td",
      "type": "body",
      "x": 95,
      "y": 90,
      "w": 142,
      "h": 118,
      "locked": false,
-     "text": "Kipchoge Keino lay on the grass beside the track, and two men held an oxygen cylinder to his face. It was Sunday 13 October 1968, the first day of running at the Olympic Games in Mexico City.\nThe evening was beautiful. “The setting sun reddened the clouds and the top of the stands,” wrote Bruno Perucca, a reporter from Turin, and the floodlights “gave the track glints of gold”. Thirty-seven men had set off to run 10,000 metres, twenty-five times round, more than two kilometres above the sea, where the air is thin. Keino, a policeman from Kenya, was one of the great favourites. Near the end he lost touch with the leaders and rolled to the ground.\nThen he got up and ran on. The race was already won. The winner was another Kenyan, Naftali Temu, and when Keino came to him he stopped and put his arms round him. Then he remembered that he had not finished, and set off again.\nNo Kenyan had ever won an Olympic gold medal before Temu. In the confusion his team’s bus left without him, so the new champion started walking to the athletes’ village, with the medal round his neck. Some Soviet athletes saw him and gave him a lift. At the gate at least a thousand people were waiting. They carried him in on their shoulders, and he wept with joy.",
+     "text": "Kipchoge Keino lay on the grass beside the track, and two men held an oxygen cylinder to his face. It was Sunday 13 October 1968, the first day of running at the Olympic Games in Mexico City.\nThe evening was beautiful. “The setting sun reddened the clouds and the top of the stands,” wrote Bruno Perucca, a reporter from Turin, and the floodlights “gave the track glints of gold”. Thirty-seven men had set off to run 10,000 metres, twenty-five times round, more than two kilometres above the sea, where the air is thin. Keino, a policeman from Kenya, was one of the great favourites. Near the end he lost touch with the leaders and rolled to the ground.\nThen he got up and ran on. The race was already won. The winner was another Kenyan, Naftali Temu, and when Keino came to him he stopped, put his arms round him, and ran on.\nNo Kenyan had ever won an Olympic gold medal before Temu. In the confusion his team’s bus left without him, so the new champion started walking to the athletes’ village, with the medal round his neck. Some Soviet athletes saw him and gave him a lift. At the gate at least a thousand people were waiting. They carried him in on their shoulders, and he wept with joy.",
      "size": 9.9,
      "leading": 1.38,
      "columns": 3,
@@ -3202,7 +3935,7 @@
      "color": "ink"
     },
     {
-     "id": "u8pbzzwnd05",
+     "id": "09xvsnv54td",
      "type": "headline",
      "x": 32,
      "y": 122,
@@ -3220,7 +3953,7 @@
      "color": "ink"
     },
     {
-     "id": "awvggxzud05",
+     "id": "jmoydvf24td",
      "type": "body",
      "x": 32,
      "y": 167,
@@ -3242,7 +3975,7 @@
      "color": "ink"
     },
     {
-     "id": "rm8bdkuvd05",
+     "id": "4l3laytc4td",
      "type": "headline",
      "x": 245,
      "y": 113,
@@ -3260,7 +3993,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "gafxfk2ud05",
+     "id": "mkfaijtw4td",
      "type": "body",
      "x": 245,
      "y": 125.6,
@@ -3282,7 +4015,7 @@
      "color": "ink"
     },
     {
-     "id": "c9aj6hkjd05",
+     "id": "dvge68f54td",
      "type": "headline",
      "x": 245,
      "y": 136,
@@ -3300,7 +4033,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "y89g0fg7d05",
+     "id": "md9gf5kt4td",
      "type": "body",
      "x": 245,
      "y": 148.6,
@@ -3322,7 +4055,7 @@
      "color": "ink"
     },
     {
-     "id": "u2xf7jvkd05",
+     "id": "pax7mjwi4td",
      "type": "headline",
      "x": 245,
      "y": 159,
@@ -3340,7 +4073,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "rs7nu7ocd05",
+     "id": "g39n6snq4td",
      "type": "body",
      "x": 245,
      "y": 171.6,
@@ -3362,7 +4095,7 @@
      "color": "ink"
     },
     {
-     "id": "4h038nxgd05",
+     "id": "7orcpdvu4td",
      "type": "body",
      "x": 10,
      "y": 231.5,
@@ -3384,7 +4117,7 @@
      "color": "#6b665c"
     },
     {
-     "id": "cs7x51ozd05",
+     "id": "zig40n244td",
      "type": "kicker",
      "x": 10,
      "y": 240,
@@ -3399,7 +4132,7 @@
      "font": "label"
     },
     {
-     "id": "s7441yycd05",
+     "id": "25middqz4td",
      "type": "image",
      "x": 10,
      "y": 248,
@@ -3420,7 +4153,7 @@
      "naturalH": 496
     },
     {
-     "id": "8ymqj3h8d05",
+     "id": "p3ccinq64td",
      "type": "body",
      "x": 10,
      "y": 297,
@@ -3442,23 +4175,23 @@
      "color": "ink"
     },
     {
-     "id": "aoa63jy9d05",
+     "id": "5rt5rtgw4td",
      "type": "pullquote",
      "x": 10,
-     "y": 408,
+     "y": 396,
      "w": 206.67,
-     "h": 36,
+     "h": 48,
      "locked": false,
      "text": "He is the fastest man I have ever seen.",
      "attribution": "Keino on his father, who chased zebras",
-     "size": 23,
+     "size": 26,
      "style": "rules",
      "color": "#B5121B",
      "font": "headline",
      "align": "center"
     },
     {
-     "id": "n9412layd05",
+     "id": "cea9kwbq4td",
      "type": "image",
      "x": 220.67,
      "y": 297,
@@ -3478,14 +4211,35 @@
      "naturalW": 0,
      "naturalH": 0,
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p13-keino. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+    },
+    {
+     "id": "6vlbjzgi4td",
+     "type": "image",
+     "x": 10,
+     "y": 449,
+     "w": 312,
+     "h": 16,
+     "locked": false,
+     "src": "issues/009-kenya/images/p13-kanga.jpg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 3685,
+     "naturalH": 189
     }
    ]
   },
   {
-   "id": "5y69b7n6d04",
+   "id": "x80msyzy4tc",
    "blocks": [
     {
-     "id": "2ar0cc6md04",
+     "id": "t5qru7f74tc",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3501,7 +4255,7 @@
      "color": "ink"
     },
     {
-     "id": "nvljff0od04",
+     "id": "mlf5q2ja4tc",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -3517,7 +4271,7 @@
      "font": "label"
     },
     {
-     "id": "ho25cjbkd04",
+     "id": "t8ikqw0n4tc",
      "type": "dateline",
      "x": 10,
      "y": 41,
@@ -3532,7 +4286,7 @@
      "align": "left"
     },
     {
-     "id": "809laqvmd04",
+     "id": "2g5h2sm34tc",
      "type": "headline",
      "x": 10,
      "y": 50,
@@ -3550,7 +4304,7 @@
      "color": "ink"
     },
     {
-     "id": "q2rv3ynid04",
+     "id": "zbdmz9jc4tc",
      "type": "body",
      "x": 10,
      "y": 70,
@@ -3572,7 +4326,7 @@
      "color": "ink"
     },
     {
-     "id": "wos8mlxhd04",
+     "id": "udh3f0mv4tc",
      "type": "dateline",
      "x": 168.5,
      "y": 41,
@@ -3587,7 +4341,7 @@
      "align": "left"
     },
     {
-     "id": "2imx3pemd04",
+     "id": "bvuy5vic4tc",
      "type": "headline",
      "x": 168.5,
      "y": 50,
@@ -3605,7 +4359,7 @@
      "color": "ink"
     },
     {
-     "id": "lcnnycvfd04",
+     "id": "ookllzwe4tc",
      "type": "body",
      "x": 168.5,
      "y": 70,
@@ -3627,7 +4381,7 @@
      "color": "ink"
     },
     {
-     "id": "916t208bd04",
+     "id": "mmio6vjg4tc",
      "type": "dateline",
      "x": 10,
      "y": 147,
@@ -3642,7 +4396,7 @@
      "align": "left"
     },
     {
-     "id": "pp2zeph2d04",
+     "id": "egu9yt6u4tc",
      "type": "headline",
      "x": 10,
      "y": 156,
@@ -3660,7 +4414,7 @@
      "color": "ink"
     },
     {
-     "id": "28s415t0d04",
+     "id": "tt82epbc4tc",
      "type": "body",
      "x": 10,
      "y": 176,
@@ -3682,7 +4436,7 @@
      "color": "ink"
     },
     {
-     "id": "j3by98sod04",
+     "id": "mz3vivp74tc",
      "type": "dateline",
      "x": 168.5,
      "y": 147,
@@ -3697,7 +4451,7 @@
      "align": "left"
     },
     {
-     "id": "pe3funsjd04",
+     "id": "3vq0bzr74tc",
      "type": "headline",
      "x": 168.5,
      "y": 156,
@@ -3715,7 +4469,7 @@
      "color": "ink"
     },
     {
-     "id": "dc911mkod04",
+     "id": "6l81t03c4tc",
      "type": "body",
      "x": 168.5,
      "y": 176,
@@ -3737,7 +4491,7 @@
      "color": "ink"
     },
     {
-     "id": "7an4urnod04",
+     "id": "la1yza0a4tc",
      "type": "dateline",
      "x": 10,
      "y": 253,
@@ -3752,7 +4506,7 @@
      "align": "left"
     },
     {
-     "id": "l3vpvgekd04",
+     "id": "5tc8za0u4tc",
      "type": "headline",
      "x": 10,
      "y": 262,
@@ -3770,7 +4524,7 @@
      "color": "ink"
     },
     {
-     "id": "npixihrgd04",
+     "id": "9nfh8rzv4tc",
      "type": "body",
      "x": 10,
      "y": 282,
@@ -3792,7 +4546,7 @@
      "color": "ink"
     },
     {
-     "id": "wd4qzierd04",
+     "id": "9h5vx29k4tc",
      "type": "dateline",
      "x": 168.5,
      "y": 253,
@@ -3807,7 +4561,7 @@
      "align": "left"
     },
     {
-     "id": "uw3ewp0md04",
+     "id": "2q88mtwj4tc",
      "type": "headline",
      "x": 168.5,
      "y": 262,
@@ -3825,7 +4579,7 @@
      "color": "ink"
     },
     {
-     "id": "4c73xxopd04",
+     "id": "fuoujo6z4tc",
      "type": "body",
      "x": 168.5,
      "y": 282,
@@ -3847,7 +4601,7 @@
      "color": "ink"
     },
     {
-     "id": "nkkvhw7hd04",
+     "id": "45gpbrp74tc",
      "type": "dateline",
      "x": 10,
      "y": 359,
@@ -3862,7 +4616,7 @@
      "align": "left"
     },
     {
-     "id": "nmznw40td04",
+     "id": "ebh14xmc4tc",
      "type": "headline",
      "x": 10,
      "y": 368,
@@ -3880,7 +4634,7 @@
      "color": "ink"
     },
     {
-     "id": "jmi3i2bzd04",
+     "id": "0yfmn95f4tc",
      "type": "body",
      "x": 10,
      "y": 388,
@@ -3902,7 +4656,7 @@
      "color": "ink"
     },
     {
-     "id": "rizhvzesd04",
+     "id": "f6jtf78f4tc",
      "type": "dateline",
      "x": 168.5,
      "y": 359,
@@ -3917,7 +4671,7 @@
      "align": "left"
     },
     {
-     "id": "a2terfafd04",
+     "id": "ygjbzrnp4tc",
      "type": "headline",
      "x": 168.5,
      "y": 368,
@@ -3935,7 +4689,7 @@
      "color": "ink"
     },
     {
-     "id": "bvx7gw9od04",
+     "id": "44nac8ti4tc",
      "type": "body",
      "x": 168.5,
      "y": 388,
@@ -3957,7 +4711,7 @@
      "color": "ink"
     },
     {
-     "id": "5aznxcsod04",
+     "id": "zoi7nvde4tc",
      "type": "rule",
      "x": 166,
      "y": 41,
@@ -3972,10 +4726,10 @@
    ]
   },
   {
-   "id": "w2v42kgqd04",
+   "id": "o9z1jn504tc",
    "blocks": [
     {
-     "id": "zrp9brg9d04",
+     "id": "53t7sqo74tc",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3991,7 +4745,7 @@
      "color": "ink"
     },
     {
-     "id": "7wxvhoctd04",
+     "id": "u8r5pxo54tc",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -4007,7 +4761,7 @@
      "font": "label"
     },
     {
-     "id": "ibyrbey1d04",
+     "id": "0u4w3pqi4tc",
      "type": "wordsearch",
      "x": 10,
      "y": 41,
@@ -4024,7 +4778,7 @@
      "color": "accent"
     },
     {
-     "id": "c2u2523md05",
+     "id": "wuglw1b14tc",
      "type": "box",
      "x": 168.5,
      "y": 41,
@@ -4040,7 +4794,7 @@
      "frame": "none"
     },
     {
-     "id": "zm4pk3qkd05",
+     "id": "owb9e0l34tc",
      "type": "kicker",
      "x": 173.5,
      "y": 47,
@@ -4055,7 +4809,7 @@
      "font": "label"
     },
     {
-     "id": "znw89e0nd05",
+     "id": "0blfpyax4tc",
      "type": "body",
      "x": 173.5,
      "y": 59,
@@ -4077,7 +4831,7 @@
      "color": "ink"
     },
     {
-     "id": "ufkq72p3d05",
+     "id": "6nce1fop4tc",
      "type": "sectionhead",
      "x": 10,
      "y": 248,
@@ -4093,7 +4847,7 @@
      "font": "label"
     },
     {
-     "id": "n57muuj0d05",
+     "id": "2vs4u7li4tc",
      "type": "image",
      "x": 10,
      "y": 266,
@@ -4114,7 +4868,7 @@
      "naturalH": 0
     },
     {
-     "id": "8hu64fyud05",
+     "id": "1eytmet14tc",
      "type": "body",
      "x": 115.7,
      "y": 266,
@@ -4136,7 +4890,7 @@
      "color": "ink"
     },
     {
-     "id": "8lewncsld05",
+     "id": "el7t91mh4tc",
      "type": "stat",
      "x": 10,
      "y": 372,
@@ -4151,7 +4905,7 @@
      "align": "left"
     },
     {
-     "id": "v2pzsyszd05",
+     "id": "xxhysfhb4tc",
      "type": "body",
      "x": 115.7,
      "y": 372,
@@ -4175,10 +4929,10 @@
    ]
   },
   {
-   "id": "gz3sf7a0d05",
+   "id": "51opz7mu4tc",
    "blocks": [
     {
-     "id": "aiyzdn0yd05",
+     "id": "s28rnt7k4tc",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -4194,7 +4948,7 @@
      "color": "ink"
     },
     {
-     "id": "kxnk655sd05",
+     "id": "mxw86al34tc",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -4210,7 +4964,7 @@
      "font": "label"
     },
     {
-     "id": "wvvowt6hd05",
+     "id": "j1fwp6994tc",
      "type": "headline",
      "x": 10,
      "y": 42,
@@ -4228,7 +4982,7 @@
      "color": "ink"
     },
     {
-     "id": "qwow2yqed05",
+     "id": "mgyr1vk34tc",
      "type": "deck",
      "x": 10,
      "y": 88,
@@ -4244,7 +4998,7 @@
      "color": "ink"
     },
     {
-     "id": "tyxkt718d05",
+     "id": "qw13ip1y4tc",
      "type": "image",
      "x": 10,
      "y": 108,
@@ -4265,7 +5019,7 @@
      "naturalH": 0
     },
     {
-     "id": "ffjmhbqrd05",
+     "id": "sq977j9w4tc",
      "type": "box",
      "x": 10,
      "y": 326,
@@ -4281,7 +5035,7 @@
      "frame": "none"
     },
     {
-     "id": "6lu12tbed05",
+     "id": "pzm8kzic4tc",
      "type": "kicker",
      "x": 15,
      "y": 332,
@@ -4296,7 +5050,7 @@
      "font": "label"
     },
     {
-     "id": "vml3ymhzd05",
+     "id": "78tr5ham4tc",
      "type": "body",
      "x": 15,
      "y": 344,
@@ -4318,7 +5072,7 @@
      "color": "ink"
     },
     {
-     "id": "9xb6vcmvd05",
+     "id": "jswu3hpd4tc",
      "type": "kicker",
      "x": 168.5,
      "y": 326,
@@ -4333,7 +5087,7 @@
      "font": "label"
     },
     {
-     "id": "641vqubnd05",
+     "id": "tbt5nxgg4tc",
      "type": "body",
      "x": 168.5,
      "y": 338,
@@ -4359,6 +5113,6 @@
  ],
  "library": {
   "key": "009-kenya",
-  "revision": "2026-12-30T12:36:51Z"
+  "revision": "2026-12-30T12:44:27Z"
  }
 }

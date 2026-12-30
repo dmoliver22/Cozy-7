@@ -60,5 +60,6 @@ export default {
       'Paulo Nzili was castrated in detention in 1957. Of the man who did it, his statement says: “I forgive him.” That October the judge let all three cases go to trial, fifty years on. (In independent Kenya, too, Mau Mau supporters were forbidden to meet until about 2003.)', { size: 36 }),
     ...doc(6, 'THE FOREIGN SECRETARY', '“The British Government recognises that Kenyans were subject to torture.”',
       'So William Hague told Parliament. The government “sincerely regrets” it, he went on. It paid £19.9 million, for 5,228 people and their lawyers: about £2,600 each, newspapers reported. It did not accept that it was liable, and the statement does not contain the word “sorry”.\nWambugu wa Nyingi had asked for one thing in his own statement: that the wrongs be “recognised by the British Government so that I can die in peace”.', { size: 27 }),
+    { add: { type: 'image', x: 10, y: 449, w: 312, h: 16, img: 'p11-kanga', fit: 'cover', showCaption: false, caption: '', credit: '' } },
   ],
 };

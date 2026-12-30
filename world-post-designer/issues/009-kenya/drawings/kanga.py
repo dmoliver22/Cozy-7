@@ -36,7 +36,7 @@ elif PAT == 'hex':
     for j in range(-1, 4):
         for x in both(dx, (dx / 2 if j % 2 else 0) - dx):
             y = Y0 + 1.0 + j * dy; k = 0.90 + 0.10 * math.sin(x * 1.7 + j)
-            o.append(f'<polygon points="{P([(x + r*k*math.sin(math.radians(60*a)), y + r*k*math.cos(math.radians(60*a))) for a in range(6)])}" fill="{C if (int(x)+j)%5 else INK}"/>')
+            o.append(f'<polygon points="{P([(x + r*k*math.sin(math.radians(60*a)), y + r*k*math.cos(math.radians(60*a))) for a in range(6)])}" fill="{INK if (int(x*7)*31+j*17)%7==0 else C}"/>')
 elif PAT == 'ripple':
     for i, x in enumerate(both(15.6, 3)):
         for r in (1.0, 2.5, 4.0, 5.5, 7.0):

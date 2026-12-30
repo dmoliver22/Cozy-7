@@ -44,5 +44,6 @@ export default {
     { add: { type: 'body', x: 10, y: 297, w: 206.67, h: 105, columns: 4, gutter: 4, size: 10.2, leading: 1.38, justify: false, dropcap: false, text: WEEK } },
     { add: { type: 'pullquote', x: 10, y: 396, w: 206.67, h: 48, size: 26, color: '#B5121B', style: 'rules', text: 'He is the fastest man I have ever seen.', attribution: 'Keino on his father, who chased zebras' } },
     { add: { type: 'image', x: 220.67, y: 297, w: 101.33, h: 148, img: 'p13-keino', fit: 'cover', caption: 'Kipchoge Keino in 2014.', credit: 'RALF ROLETSCHEK · CC BY 3.0' } },
+    { add: { type: 'image', x: 10, y: 449, w: 312, h: 16, img: 'p13-kanga', fit: 'cover', showCaption: false, caption: '', credit: '' } },
   ],
 };
