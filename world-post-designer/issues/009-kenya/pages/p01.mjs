@@ -21,7 +21,7 @@ At half past ten that night armed policewomen took the women away. The police dr
 They came straight back.`;
 const X = [10, 62.67, 115.33, 168, 220.67, 273.33];
 const TEASERS = [
-  ['p01-keepers', 'A PRESENT FOR THE EMPEROR', 'A giraffe from Kenya at the palace gate in China', 4],
+  ['p01-keepers', 'TWO PRESENTS FROM MALINDI', 'A giraffe from Kenya at the palace gate in China', 4],
   ['p01-stone', 'A BOWL FROM TSAVO', 'They planned to kill him. Then they gave him a silver bowl', 7],
   ['p01-mountain', 'TWO FLAGS ON ONE MOUNTAIN', 'Out of prison to climb a mountain, then back in', 10],
   ['p01-keino', 'EIGHT DAYS IN MEXICO', 'The runner who stopped for a hug', 13],
