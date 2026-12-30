@@ -125,7 +125,7 @@ window.WP = window.WP || {};
       : `<div class="img-placeholder"><div><strong>${b.placeholder ? esc(b.placeholder) : 'Picture'}</strong><br>${b.w.toFixed(0)} × ${b.h.toFixed(0)} mm<br>${WP.px300(b.w)} × ${WP.px300(b.h)} px at 300 DPI<br><em>${opts && opts.mode === 'edit' ? 'Drop a file here or use the panel →' : 'No picture placed'}</em></div></div>`;
     const credit = smallcapsDesign(issue) ? wordsHTML : inlineHTML;
     const cap = b.showCaption ? `<div class="img-caption" style="font-size:${b.captionSize}pt"><span class="cap">${inlineHTML(b.caption, issue, pi)}</span>${b.credit ? ` <span class="credit">${credit(b.credit, issue, pi)}</span>` : ''}</div>` : '';
-    return `<div class="image-block"><div class="img-frame" style="${b.border ? `border:${b.border}mm solid #000;` : ''}">${inner}</div>${cap}</div>`;
+    return `<div class="image-block"><div class="img-frame" style="${b.src && b.fit === 'cover' ? 'background:none;' : ''}${b.border ? `border:${b.border}mm solid #000;` : ''}">${inner}</div>${cap}</div>`;
   };
 
   R.rule = (b, issue) => {

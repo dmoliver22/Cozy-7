@@ -35,21 +35,21 @@ She graduated on 11 March 1886. “There was not a vacant seat in the Academy,�
 She was to take charge of the women’s wards of the Albert Edward Hospital at Kolhapur. But she was already ill, and on the voyage home that autumn “her cough was severe”. In Bombay, those who had expected to see her cast out saw instead “the eyes of grave men filling with tears as they gazed upon her wasted form”. In Poona, where she lay ill, “the Brahmo, the Hindu, and the Christian came, regardless of their superstitions, forgetful of their caste, to pray for her”. She died of consumption at midnight on 26 February 1887, a month before her twenty-second birthday. “Her last audible words were, ‘I have done all that I could.’”
 Her husband sent her ashes to America, to be buried in a cemetery at Poughkeepsie, New York, “where a suitable stone will tell the short story of Anandabai’s life”.`;
 
-const ALBUM = `Roselle, New Jersey, three months after she landed:
-Colour? White.
-Tree? The Mango.
-Hour? Sunrise and set.
-Perfume? Jasmine.
-Piece of architecture? The Taj Mahal.
-Poet? Pope, Manu, and Kalidasa.
-Book to take up for an hour? The Bhagavat-Gita.
-What epoch would you prefer to live in? The Present.
-Where would you prefer to live? In Roselle now, hereafter in Heaven.
-If not yourself, whom would you like to be? No one.
-What is your bête noire? Slavery and Dependence.
-What is your distinguishing characteristic? I have not yet found out.
-What is your aim? To be useful.
-What is your motto? The Lord will provide.`;
+const ALBUM = [
+  ['Colour?', 'White.'], ['Tree?', 'The Mango.'], ['Hour?', 'Sunrise and set.'], ['Perfume?', 'Jasmine.'],
+  ['Piece of architecture?', 'The Taj Mahal.'], ['Poet?', 'Pope, Manu, and Kalidasa.'], ['Book to take up for an hour?', 'The Bhagavat-Gita.'],
+  ['What epoch would you prefer to live in?', 'The Present.'], ['Where would you prefer to live?', 'In Roselle now, hereafter in Heaven.'],
+  ['If not yourself, whom would you like to be?', 'No one.'], ['What is your bête noire?', 'Slavery and Dependence.'],
+  ['What is your distinguishing characteristic?', 'I have not yet found out.'], ['What is your aim?', 'To be useful.'], ['What is your motto?', 'The Lord will provide.']
+];
+// the question small, the answer in italic under it: seven to a column
+const album = ALBUM.flatMap(([q, a], i) => {
+  const x = 173 + (i > 6 ? 70 : 0), y = 235.5 + (i % 7) * 8.9;
+  return [
+    { add: { type: 'body', x, y, w: 72, h: 4, columns: 1, size: 8, leading: 1.15, justify: false, dropcap: false, color: '#6b665c', text: q } },
+    { add: { type: 'deck', x, y: y + 3.1, w: 72, h: 5.4, size: 10.6, leading: 1.2, text: a } }
+  ];
+});
 
 // The sidebar is condensed from the checked CALCUTTA and VOTE copy of the first build (same sources: University of Calcutta
 // convocation addresses, 1877, 1883 and 1891; the 1890 Congress report). Album: Dall prints "bete noir"; accents and the
@@ -63,21 +63,21 @@ export default {
   _layout: [
     { add: { type: 'sectionhead', x: 10, y: 19, w: 312, h: 15, text: 'THE FIRST WOMEN', sub: 'A doctor’s degree in Philadelphia, two degrees in Calcutta' } },
     { add: { type: 'headline', x: 10, y: 38, w: 312, h: 18, size: 40, text: 'Seventeen, alone, and going to be a doctor' } },
-    { add: { type: 'deck', x: 10, y: 57.5, w: 312, h: 12, size: 13, text: 'In 1883 a young wife from Poona answered her critics in a public hall, sold her bangles for the fare and sailed to America to study medicine. That same fortnight, Calcutta gave degrees to its first two women.' } },
+    { add: { type: 'deck', x: 10, y: 57.5, w: 312, h: 12, size: 13, text: 'In 1883 a young wife from Poona answered her critics in a public hall, sold her bangles for the fare and sailed to America to study medicine. A fortnight after that speech, Calcutta gave degrees to its first two women.' } },
     // the portrait, large
     { add: { type: 'image', x: 10, y: 72, w: 154, h: 225, img: 'p12-joshee', fit: 'cover',
       caption: 'Anandibai Joshee in Maratha dress: the frontispiece of Caroline Dall’s Life of Dr. Anandabai Joshee (Boston, 1888), published the year after her death. Her American friends, like Dall, spelt her name Anandabai.',
       credit: 'DALL, 1888 · PUBLIC DOMAIN' } },
     // the six questions and the album
-    { add: { type: 'image', x: 168, y: 72, w: 154, h: 140, img: 'p12-questions', fit: 'contain', showCaption: false, caption: '', credit: '' } },
+    { add: { type: 'image', x: 168, y: 72, w: 154, h: 140, img: 'p12-questions', fit: 'cover', showCaption: false, caption: '', credit: '' } },
     { add: { type: 'box', x: 168, y: 216, w: 154, h: 83, fill: '#f3eee2', border: 0 } },
-    { add: { type: 'kicker', x: 173, y: 219.5, w: 144, h: 5, color: 'red', text: 'MRS CARPENTER’S ALBUM · 3 SEPTEMBER 1883' } },
-    { add: { type: 'headline', x: 173, y: 225.5, w: 144, h: 8, size: 17, text: 'A “mental photograph”' } },
-    { add: { type: 'body', x: 173, y: 236, w: 144, h: 62, columns: 2, gutter: 5, size: 9.0, leading: 1.28, justify: false, dropcap: false, indent: false, gap: 0.5, text: ALBUM } },
+    { add: { type: 'kicker', x: 173, y: 219.5, w: 144, h: 5, color: '#B5121B', text: 'MRS CARPENTER’S ALBUM · 3 SEPTEMBER 1883' } },
+    { add: { type: 'headline', x: 173, y: 225.5, w: 144, h: 8, size: 17, text: 'A “mental photograph”, three months after she landed' } },
+    ...album,
     // across the foot: Calcutta first, then her story, which ends the page
     { add: { type: 'rule', x: 10, y: 302, w: 312, h: 1, thickness: 0.6 } },
     { add: { type: 'box', x: 10, y: 305, w: 101.33, h: 160, fill: '#f3eee2', border: 0 } },
-    { add: { type: 'kicker', x: 14, y: 308.5, w: 93.33, h: 5, color: 'red', text: 'MEANWHILE · CALCUTTA, 1877–1891' } },
+    { add: { type: 'kicker', x: 14, y: 308.5, w: 93.33, h: 5, color: '#B5121B', text: 'MEANWHILE · CALCUTTA, 1877–1891' } },
     { add: { type: 'headline', x: 14, y: 314.5, w: 93.33, h: 16, size: 17, text: 'Two women in the Senate House' } },
     { add: { type: 'body', x: 14, y: 332, w: 93.33, h: 130, columns: 2, gutter: 4, size: 9.6, leading: 1.4, justify: false, dropcap: false, text: CALCUTTA } },
     { add: { type: 'body', x: 115.33, y: 305, w: 206.67, h: 160, columns: 3, gutter: 4, size: 9.5, leading: 1.4, justify: false, dropcap: true, text: STORY } },

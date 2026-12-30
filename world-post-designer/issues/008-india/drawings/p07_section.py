@@ -57,6 +57,15 @@ o.append(f'<path d="M{X(59.2):.2f},{Y(BOT):.2f} L{X(36.9):.2f},{Y(BOT):.2f} L{X(
 o.append(f'<path d="M{X(20):.2f},{GY:.2f} L{X(20):.2f},{Y(BOT):.2f} L{X(2.5):.2f},{Y(BOT):.2f} L{X(2.5):.2f},{GY:.2f}" fill="none" stroke="{INK}" stroke-width="0.35"/>')
 
 
+# the frieze and parapet round the mouth of the well: 2.3 ft above the platform, which makes Burgess's "fully 53 feet" to the bottom
+FR = 2.3
+for f in (59.2, 36.9):
+    o.append(f'<rect x="{X(f) - 0.9:.2f}" y="{Y(FR):.2f}" width="1.8" height="{FR * S:.2f}" fill="{SOFT}"/>')
+dx_ = X(36.9) + 3.4
+o.append(f'<line x1="{dx_:.2f}" y1="{Y(FR):.2f}" x2="{dx_:.2f}" y2="{Y(BOT):.2f}" stroke="{RED}" stroke-width="0.35"/>')
+for lv in (FR, BOT):
+    o.append(f'<line x1="{dx_ - 1.1:.2f}" y1="{Y(lv):.2f}" x2="{dx_ + 1.1:.2f}" y2="{Y(lv):.2f}" stroke="{RED}" stroke-width="0.35"/>')
+text(o, dx_ + 1.6, Y(-24), '53 ft', 3.0, 'start', fam='Oswald', weight=600, fill=RED)
 # pillared galleries: one storey more at each step down. Slabs are SOFT bands; each pillar gets a small capital and base
 def slab(fa, fb, lv):
     o.append(f'<rect x="{X(fa):.2f}" y="{Y(lv):.2f}" width="{X(fb) - X(fa):.2f}" height="1.0" fill="{SOFT}"/>')
@@ -108,9 +117,9 @@ def label(fx, ly, lines, tx=None, ty=None, anchor='start'):
 text(o, 0.5, 5.0, 'THE WELL AT ADALAJ, CUT IN HALF', 4.2, 'start', fam='Oswald', weight=700, fill=INK, ls=0.4)
 text(o, 0.5, 9.4, 'To scale. Walk in at the left and down to the water.', 2.9, 'start', italic=True, fill=SOFT)
 label(240, 16.0, ['1 · IN HERE', 'a few steps up to the', 'platform, then down 11 feet'])
-label(206, 16.0, ['2 · THE FIRST LANDING', '41 feet each way, roofed', 'only at the corners'], 202.5, -11.7)
+label(206, 16.0, ['2 · THE FIRST LANDING', '35 feet from stair to stair,', 'roofed only at the corners'], 202.5, -11.7)
 label(155, 16.0, ['3 · DOWN, STOREY BY STOREY', '“about 11 feet 6 inches” floor to', 'floor; every fifth step double width'], 153, -22.9)
-label(98, 16.0, ['4 · THE OCTAGONAL WELL', '“fully 53 feet” deep. In 1874 the', 'winter water stood about here'], 48, -42)
+label(98, 16.0, ['4 · THE OCTAGONAL WELL', '“fully 53 feet” from its frieze down. In', '1874 the winter water stood here'], 48, -42)
 label(31, 16.0, ['5 · THE DRAW-WELL', 'the water “drawn up in', 'skins, by bullocks”'], 11, -42)
 # scale bars
 sx, sy = X(253.6), 95.2

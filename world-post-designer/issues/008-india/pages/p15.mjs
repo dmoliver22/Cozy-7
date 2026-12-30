@@ -49,14 +49,16 @@ const quiz = `Every answer is in this issue, and upside down below.
 4. One round of his rosary: how many miles?
 5. What did the living bridges of the Khasi hills grow from?
 6. How much rain fell at Cherrapunji in August 1841?
-7. How many garlands a day did the garden at Gwalior owe its temple?
+7. How many garlands a day did Gwalior’s gardeners owe two temples?
 8. What number was on the taxi that took Hardy to see Ramanujan?
 9. What did Anandibai Joshee sell to pay her fare?
 10. In which English seaside town did a surgeon from Patna teach shampooing?
 11. What did Subandhu’s rainy season use for chessmen?
-12. Akbar’s khichri: how many dishes?`;
+12. Akbar’s khichri: how many dishes?
+13. Harder: on Independence Day, how much earlier does the Sun rise at India’s eastern tip than at its western tip?
+14. Harder still: which officer crosses a bridge on one page, collects another man’s medal on a second and collects words on a third?`;
 
-const answers = `1. Calcutta (page 2). 2. Peak XV (page 10). 3. On a rosary of 100 beads, a bead every hundredth pace (page 11). 4. Five: 10,000 paces at 2,000 to the mile. 5. The roots of living trees (page 5). 6. Twenty-two feet (page 5). 7. Fifty (page 6). 8. 1729 (page 4). 9. Her bangles (page 12). 10. Brighton (page 13). 11. Frogs (page 3). 12. Seven (page 14).
+const answers = `1. Calcutta (page 2). 2. Peak XV (page 10). 3. On a rosary of 100 beads, a bead every hundredth pace (page 11). 4. Five: 10,000 paces at 2,000 to the mile. 5. The roots of living trees (page 5). 6. Twenty-two feet (page 5). 7. Fifty (page 6). 8. 1729 (page 4). 9. Her bangles (page 12). 10. Brighton (page 13). 11. Frogs (page 3). 12. Seven (page 14). 13. Two hours and two minutes (page 9). 14. Henry Yule (pages 5, 11 and 13).
 6174: 1947 takes five steps (8262, 6354, 3087, 8352, 6174). 1729 takes seven, the most there is (8442, 5994, 5355, 1998, 8082, 8532, 6174).`;
 
 const small = { columns: 1, size: 9, leading: 1.34, gap: 0.45, dropcap: false, indent: false, justify: false };
@@ -70,14 +72,14 @@ export default {
     { add: { type: 'deck', x: 10, y: 57.5, w: 312, h: 12, size: 13, text: 'At Akbar’s court the grandees played chaupar on a board shaped like a cross, sometimes for three months on end. Here is the board, with the rules written down in 1832 and six coins in place of cowrie shells.' } },
 
     // the board, with every rule printed on it
-    { add: { type: 'kicker', x: 10, y: 72, w: 206.67, h: 6, color: 'red', text: 'PLAY IT · CHAUPAR, OR PACHISI · THE RULES ARE ON THE BOARD' } },
-    { add: { type: 'image', x: 10, y: 79, w: 206.67, h: 206.67, img: 'p15-board', fit: 'contain', showCaption: false, caption: '', credit: '' } },
+    { add: { type: 'kicker', x: 10, y: 72, w: 206.67, h: 6, color: '#B5121B', text: 'PLAY IT · CHAUPAR, OR PACHISI · THE RULES ARE ON THE BOARD' } },
+    { add: { type: 'image', x: 10, y: 79, w: 206.67, h: 206.67, img: 'p15-board', fit: 'cover', showCaption: false, caption: '', credit: '' } },
 
     // the drawing and the court
     { add: { type: 'image', x: X[4], y: 72, w: W2, h: 118, img: 'p15-chaupar', fit: 'cover',
       caption: 'A couple at chaupar on a terrace, the cross-shaped cloth board between them: a drawing of the Kangra school, about 1790–1800.',
       credit: 'CLEVELAND MUSEUM OF ART · CC0' } },
-    { add: { type: 'kicker', x: X[4], y: 194, w: W2, h: 6, color: 'red', text: 'AT AKBAR’S COURT' } },
+    { add: { type: 'kicker', x: X[4], y: 194, w: W2, h: 6, color: '#B5121B', text: 'AT AKBAR’S COURT' } },
     { add: { type: 'body', x: X[4], y: 201, w: W2, h: 85, columns: 1, size: 9.2, leading: 1.36, gap: 0.5, dropcap: false, indent: false, justify: false, text: story } },
 
     { add: { type: 'rule', x: 10, y: BY - 2, w: 312, h: 2, orientation: 'h', style: 'double', thickness: 0.3 } },
@@ -90,16 +92,16 @@ export default {
 
     // numbers
     { add: { type: 'box', x: X[2], y: BY + 1, w: W2, h: 172, fill: '#ffffff', border: 0.4, borderColor: 'ink' } },
-    { add: { type: 'kicker', x: X[2] + 3, y: BY + 4, w: W2 - 6, h: 6, color: 'red', text: 'NUMBERS · THE ROAD TO 6174' } },
+    { add: { type: 'kicker', x: X[2] + 3, y: BY + 4, w: W2 - 6, h: 6, color: '#B5121B', text: 'NUMBERS · THE ROAD TO 6174' } },
     { add: { type: 'body', x: X[2] + 3, y: BY + 11, w: W2 - 6, h: 29, ...small, text: numbers } },
-    { add: { type: 'image', x: X[2] + 3, y: BY + 43, w: 95, h: 90, img: 'p15-kaprekar', fit: 'contain', showCaption: false, caption: '', credit: '' } },
+    { add: { type: 'image', x: X[2] + 3, y: BY + 43, w: 95, h: 90, img: 'p15-kaprekar', fit: 'cover', showCaption: false, caption: '', credit: '' } },
     { add: { type: 'body', x: X[2] + 3, y: BY + 136, w: W2 - 6, h: 35, ...small, text: tryit } },
 
     // the quiz and the answers
-    { add: { type: 'kicker', x: X[4], y: BY + 1, w: W2, h: 7, color: 'ink', text: 'THE INDIA QUIZ: TWELVE QUESTIONS' } },
-    { add: { type: 'body', x: X[4], y: BY + 9, w: W2, h: 110, ...small, size: 9.2, leading: 1.3, gap: 0.5, text: quiz } },
-    { add: { type: 'box', x: X[4], y: BY + 121, w: W2, h: 52, fill: '#f3eee2', border: 0 } },
-    { add: { type: 'body', x: X[4] + 3, y: BY + 123, w: W2 - 6, h: 40, columns: 1, size: 8.0, leading: 1.28, gap: 0.25, dropcap: false, indent: false, justify: false, rotate: 180, text: answers } },
-    { add: { type: 'kicker', x: X[4] + 3, y: BY + 165, w: W2 - 6, h: 6, color: 'red', rotate: 180, text: 'ANSWERS' } },
+    { add: { type: 'kicker', x: X[4], y: BY + 1, w: W2, h: 7, color: 'ink', text: 'THE INDIA QUIZ: FOURTEEN QUESTIONS' } },
+    { add: { type: 'body', x: X[4], y: BY + 9, w: W2, h: 113, ...small, size: 9.2, leading: 1.3, gap: 0.4, text: quiz } },
+    { add: { type: 'box', x: X[4], y: BY + 123, w: W2, h: 50, fill: '#f3eee2', border: 0 } },
+    { add: { type: 'body', x: X[4] + 3, y: BY + 125, w: W2 - 6, h: 38.5, columns: 1, size: 8.0, leading: 1.28, gap: 0.25, dropcap: false, indent: false, justify: false, rotate: 180, text: answers } },
+    { add: { type: 'kicker', x: X[4] + 3, y: BY + 165, w: W2 - 6, h: 6, color: '#B5121B', rotate: 180, text: 'ANSWERS' } },
   ],
 };

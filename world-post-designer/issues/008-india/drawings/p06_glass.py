@@ -88,13 +88,13 @@ def label(x, y, lines, anchor='start'):
     text(o, x, y, lines[0], 3.4, anchor, fam='Oswald', weight=700, fill=RED, ls=0.3)
     for i, ln in enumerate(lines[1:]):
         text(o, x, y + 4.2 + i * 3.6, ln, 3.0, anchor, italic=True, fill=INK)
-label(103.5, 87.0, ['LINE 4 · THE GARDEN', '“two hundred and seventy royal hastas”,', 'then again in figures: hasta 270'])
+label(103.5, 91.4, ['LINE 4 · THE GARDEN', '“two hundred and seventy royal hastas”,', 'then again in figures: hasta 270'])
 label(181.0, 16.0, ['LINE 20', '“fifty garlands”,', 'then in figures:', 'mālā 50'])
 # the arrow to the zero of 270
 zx, zy = at1(1620.5, 602)
-o.append(f'<path d="M101.5,72.6 Q86,71 {zx + 3.6:.2f},{zy + 2.4:.2f}" fill="none" stroke="{RED}" stroke-width="0.5"/>')
+o.append(f'<path d="M101.5,77.0 Q86,74 {zx + 3.6:.2f},{zy + 2.4:.2f}" fill="none" stroke="{RED}" stroke-width="0.5"/>')
 o.append(f'<circle cx="{zx + 3.6:.2f}" cy="{zy + 2.4:.2f}" r="0.7" fill="{RED}"/>')
-text(o, 103.5, 74.0, 'THE ZERO: A SMALL RING, SET HIGH', 3.4, 'start', fam='Oswald', weight=700, fill=RED, ls=0.3)
-text(o, 103.5, 78.2, 'beside the 7, not on the line. Dark: the number; pale: the words around it.', 3.0, 'start', italic=True, fill=INK)
+text(o, 103.5, 78.4, 'THE ZERO: A SMALL RING, SET HIGH', 3.4, 'start', fam='Oswald', weight=700, fill=RED, ls=0.3)
+text(o, 103.5, 82.6, 'beside the 7, not on the line. Dark: the number; pale: the words around it.', 3.0, 'start', italic=True, fill=INK)
 text(o, W - 0.5, H - 1.2, 'Enlarged from the 1892 plate, printed in reverse so the letters show dark. Drawing: The World Post', 2.5, 'end', fill=SOFT)
 finish(o, sys.argv[1], 'p06_glass')

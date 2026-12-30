@@ -22,7 +22,7 @@ They are remembered as the words of midnight. They were not. Nehru sat down well
 Prasad explained how they would take the pledge: a sentence at a time, after him, in Hindustani and then in English. Then there was half a minute left, and nothing to do but wait for the clock.
 When the promise had been made, the House sent word to the Viceroy, Lord Mountbatten, who was not in the hall. It had “assumed power for the governance of India”, and it wanted him to stay on as the free country’s first Governor-General.
 Hansa Mehta rose with a flag. “It is in the fitness of things,” she said, “that this first flag that will fly over this august House should be a gift from the women of India.” The record prints the names of the seventy-four women of the committee that gave it. Number 68 is Nehru’s daughter, Indira Gandhi.
-Sucheta Kripalani sang again, and the House rose until ten in the morning. Page 2 follows that first day: crowds beyond counting in Delhi, a fast in Calcutta, and a new border that was ready, and kept secret until the party was over.`;
+Sucheta Kripalani sang again, and the House rose until ten in the morning. Page 2 follows that first day: ten times the crowd anyone had planned for, a fast in Calcutta, and a new border that was ready, and kept secret until the party was over.`;
 
 const poem = `Where the mind is without fear and the head is held high;
 Where knowledge is free;
@@ -48,7 +48,7 @@ const teasers = TEASERS.flatMap(([img, k, t, pg], i) => {
   const x = 10 + i * 79;
   return [
     { add: { type: 'image', x, y: 10, w: 27, h: 34, img, fit: 'cover', showCaption: false, caption: '', credit: '' } },
-    { add: { type: 'kicker', x: x + 30, y: 10, w: 45, h: 5, style: 'plain', size: 6.8, color: 'red', text: k } },
+    { add: { type: 'kicker', x: x + 30, y: 10, w: 45, h: 5, style: 'plain', size: 6.8, color: '#B5121B', text: k } },
     { add: { type: 'headline', x: x + 30, y: 16, w: 45, h: 23, size: 16, leading: 1.0, text: t } },
     { add: { type: 'kicker', x: x + 30, y: 39.4, w: 45, h: 5, style: 'plain', size: 7.6, color: 'ink', text: `PAGE ${pg}` } }
   ];
@@ -60,25 +60,25 @@ export default {
   dateline: [{ place: 'NEW DELHI', date: '14 AUGUST 1947' }],
   body: [story, poem],
   image: [
-    { img: 'p01-clock', fit: 'contain', caption: '', credit: '' }
+    { img: 'p01-clock', fit: 'cover', caption: '', credit: '' }
   ],
   _layout: [
     { find: { type: 'masthead', nth: 0 }, set: { y: 44.5, h: 46 } },
-    { find: { type: 'dateline', nth: 0 }, set: { x: 168, y: 112, w: 154, h: 8, align: 'right', style: 'plain', color: 'accent', size: 12 } },
-    { find: { type: 'headline', nth: 0 }, set: { y: 124, h: 21, w: 312, size: 52, leading: 0.95 } },
+    { find: { type: 'dateline', nth: 0 }, set: { x: 88, y: 95.5, w: 234, h: 8, align: 'left', style: 'plain', color: 'accent', size: 12 } },
+    { find: { type: 'headline', nth: 0 }, set: { y: 124.5, h: 36, w: 312, size: 93, leading: 0.95 } },
     { find: { type: 'image', nth: 0 }, set: { x: X[2], y: TOP, w: W4, h: 146, treatment: 'none', showCaption: false } },
     { find: { type: 'body', nth: 0 }, set: { x: 10, y: TOP, w: W2, h: END - TOP, columns: 2, size: 9.8, leading: 1.41, dropcap: true, justify: false } },
-    { find: { type: 'body', nth: 1 }, set: { x: X[4], y: BY + 9, w: W2, h: 88, columns: 1, size: 10.4, leading: 1.38, gap: 0.45, dropcap: false, indent: false, justify: false } },
+    { find: { type: 'body', nth: 1 }, set: { x: X[4], y: BY + 9, w: W2, h: 97, columns: 1, size: 10.7, leading: 1.4, gap: 0.75, dropcap: false, indent: false, justify: false } },
     { find: { type: 'kicker', nth: 0 }, set: { x: X[4], y: BY, w: W2, h: 7, color: 'ink', text: 'LET MY COUNTRY AWAKE' } },
     { find: { type: 'rule', nth: 0 }, set: { x: 10, y: 47, w: 312, h: 1, thickness: 0.4 } },
     ...teasers,
-    { add: { type: 'edition', x: 10, y: 94, w: 154, h: 29, size: 86, number: 'INDIA', text: '' } },
-    { add: { type: 'deck', x: 10, y: 146, w: 312, h: 13, size: 13.5,
+    { add: { type: 'edition', x: 10, y: 94, w: 76, h: 29, size: 86, number: 'INDIA', text: '' } },
+    { add: { type: 'deck', x: 88, y: 104.6, w: 234, h: 19, size: 13.5,
       text: 'Nehru’s famous words about the midnight hour were spoken before midnight. When the clock struck, nobody made a speech. Every member of India’s new Assembly stood up and made the same promise, and you can read it out loud from this page.' } },
     { add: { type: 'rule', x: 113.0, y: TOP, w: 1, h: END - TOP, orientation: 'v', thickness: 0.2, color: 'ink' } },
     // the pledge, as a document
     { add: { type: 'box', x: X[2], y: BY, w: W2, h: END - BY, border: 0.4, borderColor: 'ink', fill: '#f3eee2', frame: 'double' } },
-    { add: { type: 'kicker', x: X[2] + 5, y: BY + 5, w: W2 - 10, h: 7, color: 'red', text: 'THE PROMISE, AT MIDNIGHT' } },
+    { add: { type: 'kicker', x: X[2] + 5, y: BY + 5, w: W2 - 10, h: 7, color: '#B5121B', text: 'THE PROMISE, AT MIDNIGHT' } },
     { add: { type: 'body', x: X[2] + 5, y: BY + 15, w: W2 - 10, h: 96, columns: 1, size: 14.2, leading: 1.42, dropcap: false, indent: false, justify: false, text: pledge } },
     { add: { type: 'body', x: X[2] + 5, y: BY + 112, w: W2 - 10, h: 24, columns: 1, size: 8.5, leading: 1.32, dropcap: false, indent: false, justify: false, color: '#6b665c',
       text: 'Each member said it after the President, a sentence at a time, in Hindustani and in English, putting his or her own name where the dots are. The promise, and the order of the night above, are from the Assembly’s own record, the Constituent Assembly Debates, vol. V.' } },

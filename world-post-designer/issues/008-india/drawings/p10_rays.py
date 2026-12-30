@@ -23,12 +23,12 @@ assert abs(sum(r[5] for r in T) / 6 - 29002.3) < 0.05
 
 if PART == 'fan':
     # ---------- the scene
-    GY = 62.0                     # the plain, near
-    HY = 35.0                     # the foot of the mountains, far
+    GY = 70.0                     # the plain, near
+    HY = 39.0                     # the foot of the mountains, far
     SX, SY = 112.0, 9.5          # the summit of Peak XV
-    # far range: a long low line of snow peaks, Peak XV not the most striking
+    # far range: a long low line of snow peaks, Peak XV the highest point drawn
     rng = [(14, HY), (24, HY - 5), (32, HY - 3), (40, HY - 9), (48, HY - 6), (58, HY - 14), (66, HY - 12), (76, HY - 18), (86, HY - 16),
-           (98, HY - 22), (SX, SY + 0.0), (120, HY - 21), (126, HY - 19), (133, HY - 28.5), (141, HY - 18), (148, HY - 19), (158, HY - 12), (168, HY - 14),
+           (98, HY - 20), (SX, SY + 0.0), (120, HY - 17.5), (126, HY - 14.5), (133, HY - 18), (141, HY - 14), (148, HY - 15.5), (158, HY - 12), (168, HY - 14),
            (178, HY - 7), (188, HY - 9), (196, HY - 4), (204, HY)]
     o.append(f'<path d="M{P(rng)} Z" fill="{CRUMB}" stroke="{SOFT}" stroke-width="0.35"/>')
     # snow lines on the range: short strokes below each crest
@@ -38,7 +38,7 @@ if PART == 'fan':
     # the plain
     o.append(f'<rect x="2" y="{HY:.2f}" width="203" height="{GY - HY + 18:.2f}" fill="#fff"/>')
     o.append(f'<line x1="2" y1="{HY:.2f}" x2="205" y2="{HY:.2f}" stroke="{SOFT}" stroke-width="0.3"/>')
-    for i, yy in enumerate((40, 45.5, 51, 56.5)):
+    for i, yy in enumerate((44.5, 50.5, 57, 63.5)):
         o.append(f'<line x1="{12 + i * 6}" y1="{yy}" x2="{195 - i * 6}" y2="{yy}" stroke="{GRAVEL}" stroke-width="0.25" stroke-dasharray="{3 + i * 2},{2 + i}"/>')
     o.append(f'<line x1="2" y1="{GY:.2f}" x2="205" y2="{GY:.2f}" stroke="{SOFT}" stroke-width="0.35"/>')
 
@@ -60,19 +60,19 @@ if PART == 'fan':
         o.append(f'<line x1="{tx:.2f}" y1="{ty:.2f}" x2="{SX:.2f}" y2="{SY:.2f}" stroke="{RED}" stroke-width="0.32" stroke-dasharray="1.6,0.9"/>')
         name, yr, sh, mi, raw, wa, one = r
         text(o, x, GY + 4.6, name.upper(), 2.7, 'middle', 'Oswald', 500, INK, ls=0.4)
-        text(o, x, GY + 8.0, f'{yr} · {mi:.1f} miles', 2.25, 'middle', 'Newsreader', 400, SOFT, italic=True)
-        text(o, x, GY + 11.8, f'{wa:,.1f} ft', 2.9, 'middle', 'Oswald', 500, INK, ls=0.2)
+        text(o, x, GY + 8.2, f'{yr} · {mi:.1f} miles', 2.7, 'middle', 'Newsreader', 400, SOFT, italic=True)
+        text(o, x, GY + 12.6, f'{wa:,.1f} ft', 3.4, 'middle', 'Oswald', 500, INK, ls=0.2)
     # the summit marker and label
     o.append(f'<circle cx="{SX:.2f}" cy="{SY:.2f}" r="0.9" fill="{RED}"/>')
-    text(o, SX + 3.0, SY - 2.6, 'PEAK XV', 3.2, 'start', 'Oswald', 600, INK, ls=0.6, halo=True, hw=0.8)
-    text(o, SX + 3.0, SY + 0.8, 'mean of the six: 29,002 ft', 2.4, 'start', 'Newsreader', 400, INK, italic=True, halo=True, hw=0.8)
+    text(o, SX + 3.0, SY - 3.0, 'PEAK XV', 3.2, 'start', 'Oswald', 600, INK, ls=0.6, halo=True, hw=0.8)
+    text(o, SX + 3.0, SY + 0.8, 'average of the six: 29,002 ft', 2.8, 'start', 'Newsreader', 400, INK, italic=True, halo=True, hw=0.8)
     # title
     text(o, 2.5, 5.2, 'SIX TOWERS, ONE PEAK', 3.6, 'start', 'Oswald', 600, INK, ls=0.6)
-    text(o, 2.5, 9.2, 'Sights taken from the plains in 1849 and 1850.', 2.35, 'start', 'Newsreader', 400, SOFT, italic=True)
-    text(o, 2.5, 12.4, 'Not to scale: the peak was 108 to 119 miles', 2.35, 'start', 'Newsreader', 400, SOFT, italic=True)
-    text(o, 2.5, 15.6, 'away, and nobody at the towers knew which it was.', 2.35, 'start', 'Newsreader', 400, SOFT, italic=True)
-    text(o, 204.5, GY + 16.4, 'Under each tower: the year, its distance from the peak, and Waugh’s answer. The towers are drawn in a row; their real places are not shown.',
-         2.0, 'end', 'Newsreader', 400, SOFT, italic=True)
+    text(o, 2.5, 9.2, 'Sights taken from the plains in 1849 and 1850.', 2.7, 'start', 'Newsreader', 400, SOFT, italic=True)
+    text(o, 2.5, 12.8, 'Not to scale: the peak was 108 to 119 miles', 2.7, 'start', 'Newsreader', 400, SOFT, italic=True)
+    text(o, 2.5, 16.4, 'away, and nobody at the towers knew which it was.', 2.7, 'start', 'Newsreader', 400, SOFT, italic=True)
+    text(o, 204.5, GY + 18.6, 'Under each tower: the year, its distance from the peak, and Waugh’s answer. The towers are drawn in a row, not in their real places.',
+         2.6, 'end', 'Newsreader', 400, SOFT, italic=True)
 
 else:
     # ---------- the six answers, on one height scale

@@ -50,12 +50,12 @@ export default {
       caption: 'A lama in Darjeeling about 1900, with a hand prayer-wheel and a long rosary: “Mongal Lama She-rab”, numbered 28 by the photographer Thomas Paar. He is not Nain Singh; the pundit’s wheel and beads were of this kind.',
       credit: 'THOMAS PAAR, ABOUT 1900 · WELLCOME COLLECTION · PUBLIC DOMAIN' } },
     { add: { type: 'box', x: 10, y: 226, w: 101.33, h: 76, fill: '#f3eee2', border: 0 } },
-    { add: { type: 'kicker', x: 14, y: 229, w: 93.33, h: 5, color: 'red', text: 'ANOTHER PUNDIT · 1878–82' } },
+    { add: { type: 'kicker', x: 14, y: 229, w: 93.33, h: 5, color: '#B5121B', text: 'ANOTHER PUNDIT · 1878–82' } },
     { add: { type: 'headline', x: 14, y: 235, w: 93.33, h: 8, size: 17, text: 'The horse that kept count' } },
     { add: { type: 'body', x: 14, y: 245, w: 93.33, h: 55, columns: 2, gutter: 4, size: 9, leading: 1.38, justify: false, dropcap: false, text: HORSE } },
     // right: the story inside the rosary
-    { add: { type: 'image', x: 115.33, y: 72, w: 206.67, h: 228, img: 'p11-frame', fit: 'contain', showCaption: false, caption: '', credit: '' } },
-    { add: { type: 'body', x: 126, y: 91, w: 185.33, h: 187, columns: 3, gutter: 5, size: 9.5, leading: 1.4, dropcap: true, text: STORY } },
+    { add: { type: 'image', x: 115.33, y: 72, w: 206.67, h: 228, img: 'p11-frame', fit: 'cover', showCaption: false, caption: '', credit: '' } },
+    { add: { type: 'body', x: 126, y: 91, w: 185.33, h: 187, columns: 3, gutter: 5, size: 9.5, leading: 1.4, justify: false, dropcap: true, text: STORY } },
     // below: the painted plan of Lhasa and the road there
     { add: { type: 'image', x: 10, y: 306, w: 101.33, h: 103, img: 'p11-lhasa', fit: 'cover',
       caption: 'Lhasa in 1890, centred on its great temple, the Jokhang: a plan painted for L. A. Waddell by the lama artist Padma the Painter from sketches made on the spot. Each building was painted separately and pasted into place.',
@@ -64,6 +64,6 @@ export default {
       caption: 'The road to Lhasa as the Royal Geographical Society printed it in 1868, from the pundit’s paces and star sights. The red line is his route: from Shigatze on the left, past Gyangze and the Yamdok lake, to Lhasa at the top right.',
       credit: 'T. G. MONTGOMERIE, JOURNAL OF THE ROYAL GEOGRAPHICAL SOCIETY, 1868 · PUBLIC DOMAIN' } },
     { add: { type: 'rule', x: 10, y: 411, w: 312, h: 1, thickness: 0.6 } },
-    { add: { type: 'image', x: 10, y: 413, w: 312, h: 52, img: 'p11-strip', fit: 'contain', showCaption: false, caption: '', credit: '' } },
+    { add: { type: 'image', x: 10, y: 413, w: 312, h: 52, img: 'p11-strip', fit: 'cover', showCaption: false, caption: '', credit: '' } },
   ],
 };

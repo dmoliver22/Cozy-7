@@ -31,7 +31,7 @@ export default {
     { add: { type: 'headline', x: 10, y: 38, w: 312, h: 18, size: 40, text: 'The bridge their grandfathers planted' } },
     { add: { type: 'deck', x: 10, y: 57.5, w: 312, h: 12, size: 13, text: 'Under some of the heaviest rain on earth, Khasi villages grew bridges from the roots of living trees.' } },
     // the rain column, left
-    { add: { type: 'image', x: 10, y: 72, w: 48.67, h: 393, img: 'p05-gauge', fit: 'contain', showCaption: false, caption: '', credit: '' } },
+    { add: { type: 'image', x: 10, y: 72, w: 48.67, h: 393, img: 'p05-gauge', fit: 'cover', showCaption: false, caption: '', credit: '' } },
     // top: the living bridge, the full five columns
     { add: { type: 'image', x: 62.67, y: 72, w: 259.33, h: 152, img: 'p05-live', fit: 'cover',
       caption: 'A “living bridge” of fig roots in the Khasi hills: a wood engraving by J. W. Whymper for Joseph Hooker’s Himalayan Journals, 1855 edition.',
@@ -39,11 +39,11 @@ export default {
     { add: { type: 'rule', x: 62.67, y: 227, w: 259.33, h: 1, thickness: 0.6 } },
     // the bridges story
     { add: { type: 'body', x: 62.67, y: 231, w: 154, h: 113, columns: 3, gutter: 4, size: 9.5, leading: 1.4, dropcap: true, justify: false, text: BRIDGES } },
-    { add: { type: 'image', x: 220.67, y: 231, w: 101.33, h: 46, img: 'p05-grow', fit: 'contain', showCaption: false, caption: '', credit: '' } },
-    { add: { type: 'pullquote', x: 220.67, y: 280, w: 101.33, h: 64, size: 19, text: '“Drunk or sober, light or laden, with indifference and security.”', attribution: 'Yule, 1844, of the valley men on a cane bridge' } },
+    { add: { type: 'image', x: 220.67, y: 231, w: 101.33, h: 80, img: 'p05-grow', fit: 'cover', showCaption: false, caption: '', credit: '' } },
+    { add: { type: 'pullquote', x: 220.67, y: 315, w: 101.33, h: 29, size: 14.5, text: '“Drunk or sober, light or laden, with indifference and security.”', attribution: 'Yule, 1844, of the valley men on a cane bridge' } },
     { add: { type: 'rule', x: 62.67, y: 347, w: 259.33, h: 1, thickness: 0.6 } },
     // the rain
-    { add: { type: 'kicker', x: 62.67, y: 350, w: 259.33, h: 5, color: 'red', text: 'THE RAIN THAT FEEDS THEM' } },
+    { add: { type: 'kicker', x: 62.67, y: 350, w: 259.33, h: 5, color: '#B5121B', text: 'THE RAIN THAT FEEDS THEM' } },
     { add: { type: 'headline', x: 62.67, y: 356, w: 259.33, h: 12, size: 24, text: '“Or, that there may be no mistake, twenty-two feet of rain”' } },
     { add: { type: 'image', x: 62.67, y: 370, w: 154, h: 95, img: 'p05-churra', fit: 'cover',
       caption: 'Churra from the hills, drawn by Joseph Hooker: Khasi standing stones in front, the station on its bare plateau, and the flooded plains far below. Tinted lithograph, 1854.',

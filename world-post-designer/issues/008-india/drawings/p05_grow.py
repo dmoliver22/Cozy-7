@@ -6,60 +6,48 @@ the bridges Yule saw were made ("grown from the roots of two trees, one on each 
 import sys, os
 from common import *
 
-W, H, o = start('101.33x46')
+W, H, o = start('101.33x80')
 o[2] = ''
-if os.environ.get('BG'):
-    o[1] = o[1].replace('#fff', os.environ['BG'])
-wl = 38.0
-bank = 21.0
-# banks and water
-o.append(f'<path d="M0,{H} L0,{bank} Q8,{bank - 1} 15,{bank + 2} L21,{wl} L{W-21:.2f},{wl} L{W-15:.2f},{bank + 2} Q{W-8:.2f},{bank - 1} {W:.2f},{bank} L{W:.2f},{H} Z" fill="{CLAY}"/>')
-o.append(f'<rect x="21" y="{wl}" width="{W-42:.2f}" height="{H-wl:.2f}" fill="{GRAVEL}"/>')
-for i in range(3):
-    x = 34 + i * 11
-    o.append(f'<path d="M{x},{wl + 2.5} q 2,-1 4,0 t 4,0" fill="none" stroke="{SOFT}" stroke-width="0.25"/>')
-# a living tree on each bank: crown, trunk, and the roots it sends across
-for side in (1, -1):
-    tx = 7.5 if side == 1 else W - 7.5
-    # crown
-    o.append(f'<ellipse cx="{tx:.2f}" cy="5.2" rx="10.5" ry="6.2" fill="{GRAVEL}" stroke="{SOFT}" stroke-width="0.35"/>')
-    for k in range(5):
-        cx = tx + side * (-6 + k * 3.2); cy = 3.4 + (k % 2) * 3.2
-        o.append(f'<ellipse cx="{cx:.2f}" cy="{cy:.2f}" rx="3.2" ry="2.3" fill="none" stroke="{SOFT}" stroke-width="0.25"/>')
-    # trunk, flaring into the bank
-    o.append(f'<path d="M{tx - 2.2:.2f},{bank + 0.5} Q{tx - 1.4:.2f},14 {tx - 1.5:.2f},8 L{tx + 1.5:.2f},8 Q{tx + 1.4:.2f},14 {tx + 2.2:.2f},{bank + 0.5} Z" fill="{SOFT}"/>')
-    # hanging aerial roots
-    for dx in (-4.5, 3.8):
-        o.append(f'<path d="M{tx + dx:.2f},9.5 q {side * 0.6:.2f},5 0,{bank - 10:.2f}" fill="none" stroke="{SOFT}" stroke-width="0.3"/>')
+wl, bank = 60.0, 40.0
 mid = W / 2
-# the upper roots (hand-rail) and lower roots (footway), one from each tree, overlapping in the middle
-def root(x0, y0, x1, y1, sag, wdt):
-    xc = (x0 + x1) / 2
-    o.append(f'<path d="M{x0:.2f},{y0:.2f} Q{xc:.2f},{y1 + sag:.2f} {x1:.2f},{y1:.2f}" fill="none" stroke="{INK}" stroke-width="{wdt}" stroke-linecap="round"/>')
-root(9.5, 11.5, mid + 8, 17.6, 2.2, 1.0)
-root(W - 9.5, 11.5, mid - 8, 17.6, 2.2, 1.0)
-root(10.0, 17.5, mid + 8, 23.6, 2.2, 1.6)
-root(W - 10.0, 17.5, mid - 8, 23.6, 2.2, 1.6)
-# where the two trees' roots overlap: tied together
-for x in (mid - 6, mid - 2, mid + 2, mid + 6):
-    for y in (17.7, 23.7):
-        o.append(f'<ellipse cx="{x:.2f}" cy="{y:.2f}" rx="0.6" ry="1.1" fill="none" stroke="{RED}" stroke-width="0.35"/>')
-# shoots bound from upper into lower
-for x in (17, 23, 29, 35, W - 35, W - 29, W - 23, W - 17):
-    t = (x - 9.5) / (mid + 8 - 9.5) if x < mid else (W - 9.5 - x) / (W - 9.5 - (mid - 8))
-    yu = (1 - t) ** 2 * 11.5 + 2 * (1 - t) * t * (17.6 + 2.2) + t * t * 17.6
-    yl = (1 - t) ** 2 * 17.5 + 2 * (1 - t) * t * (23.6 + 2.2) + t * t * 23.6
-    o.append(f'<line x1="{x:.2f}" y1="{yu + 0.5:.2f}" x2="{x:.2f}" y2="{yl - 0.7:.2f}" stroke="{RED}" stroke-width="0.35"/>')
-# "a sort of ladder" of laced roots up the left bank
-for i in range(4):
-    y = bank + 1.2 + i * 3.5
-    o.append(f'<line x1="{12.6 + i*1.25:.2f}" y1="{y:.2f}" x2="{16.0 + i*1.25:.2f}" y2="{y:.2f}" stroke="{INK}" stroke-width="0.4"/>')
-o.append(f'<line x1="12.6" y1="{bank}" x2="16.8" y2="{bank + 13}" stroke="{INK}" stroke-width="0.4"/><line x1="16" y1="{bank}" x2="20.2" y2="{bank + 13}" stroke="{INK}" stroke-width="0.4"/>')
-# labels
-text(o, mid, 5.0, 'upper roots: the hand-rail', 2.6, 'middle', italic=True)
-text(o, mid, 13.6, 'tied in the middle', 2.2, 'middle', fill=RED)
-text(o, mid, 29.6, 'lower roots: the footway', 2.6, 'middle', italic=True)
-text(o, mid, 34.0, 'red: shoots “bound round, and grown into the lower”', 2.3, 'middle', fill=RED)
-text(o, 2.5, 44.4, '“a sort of ladder”', 2.3, 'start', italic=True, fill=SOFT)
-text(o, W - 2, 44.4, 'After Yule, 1844. Not to scale', 2.2, 'end', fill=SOFT)
+text(o, 0.3, 4.0, 'HOW A BRIDGE IS GROWN', 3.4, 'start', fam='Oswald', weight=700, fill=RED, ls=0.4)
+# banks and water
+o.append(f'<path d="M0,{H - 9} L0,{bank} Q9,{bank - 1.4} 18,{bank + 2.5} L26,{wl} L26,{H - 9} L{W-26:.2f},{H - 9} L{W-26:.2f},{wl} L{W-18:.2f},{bank + 2.5} Q{W-9:.2f},{bank - 1.4} {W:.2f},{bank} L{W:.2f},{H - 9} Z" fill="{CLAY}"/>')
+o.append(f'<rect x="26" y="{wl}" width="{W-52:.2f}" height="{H - 9 - wl:.2f}" fill="{GRAVEL}"/>')
+for i in range(5):
+    x = 30 + i * 8.6
+    o.append(f'<path d="M{x},{wl + 3 + (i % 2) * 2.6} q 1.6,-0.9 3.2,0 t 3.2,0" fill="none" stroke="{SOFT}" stroke-width="0.3"/>')
+# a living tree on each bank: crown, trunk, hanging roots
+for side in (1, -1):
+    tx = 13.0 if side == 1 else W - 13.0
+    for dx, dy, rr in ((-6.5, 2.5, 5.0), (6.2, 2.2, 5.2), (-3.2, -2.2, 5.0), (3.4, -2.4, 4.8), (0, 2.0, 6.2)):
+        o.append(f'<circle cx="{tx + dx:.2f}" cy="{15.6 + dy:.2f}" r="{rr}" fill="{GRAVEL}" stroke="{SOFT}" stroke-width="0.35"/>')
+    o.append(f'<path d="M{tx - 3.2:.2f},{bank + 0.8} Q{tx - 1.8:.2f},31 {tx - 1.9:.2f},22 L{tx + 1.9:.2f},22 Q{tx + 1.8:.2f},31 {tx + 3.2:.2f},{bank + 0.8} Z" fill="{SOFT}"/>')
+    for dx in (-7.2, -4.8, 5.4):
+        o.append(f'<path d="M{tx + dx:.2f},21.5 q {side * 0.7:.2f},8 0,{bank - 22:.2f}" fill="none" stroke="{SOFT}" stroke-width="0.35"/>')
+def q(a, b, c, t): return (1 - t) ** 2 * a + 2 * (1 - t) * t * b + t * t * c
+XA, XB, UP, LO = 15.0, mid + 9, (25.0, 34.5, 31.5), (34.0, 45.5, 42.5)
+for m in (lambda x: x, lambda x: W - x):
+    for (y0, yc, y1), wd in ((UP, 1.3), (LO, 2.1)):
+        o.append(f'<path d="M{m(XA):.2f},{y0} Q{m((XA + XB) / 2):.2f},{yc} {m(XB):.2f},{y1}" fill="none" stroke="{INK}" stroke-width="{wd}" stroke-linecap="round"/>')
+    for k in range(1, 6):                  # the shoots, from the upper root into the lower
+        t = 0.08 + k * 0.125; x = m(q(XA, (XA + XB) / 2, XB, t))
+        o.append(f'<line x1="{x:.2f}" y1="{q(*UP, t) + 0.5:.2f}" x2="{x:.2f}" y2="{q(*LO, t) - 0.9:.2f}" stroke="{RED}" stroke-width="0.55"/>')
+for x in (mid - 6, mid - 2, mid + 2, mid + 6):        # tied together where the two trees' roots overlap
+    for y in (31.9, 42.9):
+        o.append(f'<ellipse cx="{x:.2f}" cy="{y:.2f}" rx="0.8" ry="1.6" fill="none" stroke="{RED}" stroke-width="0.5"/>')
+# "a sort of ladder" of laced roots, from the water up the left bank
+ax, ay, bx, by = 27.5, wl + 1.0, 18.5, bank + 1.5
+nx, ny = 1.9, 0.85
+for sg in (1, -1):
+    o.append(f'<line x1="{ax + sg*nx:.2f}" y1="{ay + sg*ny:.2f}" x2="{bx + sg*nx:.2f}" y2="{by + sg*ny:.2f}" stroke="{INK}" stroke-width="0.7"/>')
+for k in range(1, 7):
+    t = k / 7; cx, cy = ax + (bx - ax) * t, ay + (by - ay) * t
+    o.append(f'<line x1="{cx - nx:.2f}" y1="{cy - ny:.2f}" x2="{cx + nx:.2f}" y2="{cy + ny:.2f}" stroke="{INK}" stroke-width="0.6"/>')
+text(o, mid, 14.0, 'upper roots:', 3.1, 'middle', italic=True); text(o, mid, 18.0, 'the hand-rail', 3.1, 'middle', italic=True)
+o.append(f'<line x1="{mid}" y1="19.4" x2="{mid}" y2="29.6" stroke="{SOFT}" stroke-width="0.25"/>')
+text(o, mid, 50.4, 'lower roots: the footway', 3.1, 'middle', italic=True)
+text(o, 32.0, 56.6, 'a ladder of laced roots', 2.9, 'start', italic=True)
+text(o, 0.3, H - 4.4, 'Red: shoots “grown into the lower” root; rings, where the trees are tied.', 2.75, 'start', fill=RED)
+text(o, 0.3, H - 0.6, 'After Yule’s description, 1844. Not to scale. Drawing: The World Post', 2.6, 'start', fill=SOFT)
 finish(o, sys.argv[1], 'p05_grow')

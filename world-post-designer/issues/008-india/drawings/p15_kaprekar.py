@@ -37,9 +37,10 @@ for i, l in enumerate(['and 6174 makes', '7641 − 1467 = 6174', 'for ever']):
 cy0 = y + 5.0
 o.append(f'<line x1="0.3" y1="{cy0 - 3.2:.2f}" x2="{W - 0.3:.2f}" y2="{cy0 - 3.2:.2f}" stroke="{INK}" stroke-width="0.3"/>')
 text(o, 0.5, cy0 + 1.0, 'HOW MANY STEPS? ALL 9,990 NUMBERS', 3.0, 'start', 'Oswald', 600, INK, ls=0.3)
+text(o, 0.5, cy0 + 4.8, 'Along the foot: steps to 6174. Above each bar: how many numbers take them.', 2.45, 'start', fill=SOFT, italic=True)
 counts = [1, 383, 576, 2400, 1272, 1518, 1656, 2184]
 base = H - 5.0
-top = cy0 + 7.5
+top = cy0 + 11.5
 mx = 2400
 bw = 8.6; gap = (W - 1 - 8 * bw) / 7
 for k, n in enumerate(counts):
@@ -51,6 +52,4 @@ for k, n in enumerate(counts):
     text(o, x + bw / 2, base - h - 1.1, f'{n:,}', 2.5, 'middle', 'Oswald', 500, RED if k == 7 else INK)
     text(o, x + bw / 2, base + 3.5, f'{k}', 2.7, 'middle', 'Oswald', 500, INK)
 o.append(f'<line x1="0.3" y1="{base:.2f}" x2="{W - 0.3:.2f}" y2="{base:.2f}" stroke="{INK}" stroke-width="0.3"/>')
-text(o, 0.5, top + 1.0, 'Steps to 6174, along the bottom;', 2.4, 'start', fill=SOFT, italic=True)
-text(o, 0.5, top + 3.9, 'how many numbers take them, above.', 2.4, 'start', fill=SOFT, italic=True)
 finish(o, os.sys.argv[1], 'p15-kaprekar')

@@ -30,7 +30,7 @@ Undated. A book of sums on birch bark, found in 1881 in what is now Pakistan, us
 The idea of a mark for an empty place was not India’s alone: the Babylonians and the Maya had their own. What came out of India was the whole set, nine figures and a zero, each worth ten times more for every step to the left. It is the system the world now counts in.`;
 
 const WORD = `In Sanskrit the empty place was called śūnya, “empty”. Arabic writers translated it as sifr, which also means empty. Latin books spelled that zephirum, and Italians wore it down to zefiro and then to zero. The same Arabic word gave English cipher.
-The figures reached Europe through a book written in Baghdad around 825 by al-Khwārizmī, whose name, by most accounts, gave us the word algorithm. In 1202 Leonardo of Pisa, who had learned them as a boy at Bugia, in North Africa, where his father worked in the customs house, began his Book of the Abacus with them: “The nine figures of the Indians are these: 9 8 7 6 5 4 3 2 1. With these nine figures, and with this sign 0, which in Arabic is called zephirum, any number whatever is written.”`;
+The figures reached Europe through a book written in Baghdad around 825 by al-Khwarizmi, whose name, by most accounts, gave us the word algorithm. In 1202 Leonardo of Pisa, who had learned them as a boy at Bugia, in North Africa, where his father worked in the customs house, began his Book of the Abacus with them: “The nine figures of the Indians are these: 9 8 7 6 5 4 3 2 1. With these nine figures, and with this sign 0, which in Arabic is called zephirum, any number whatever is written.”`;
 
 export default {
   template: 'blank',
@@ -44,26 +44,26 @@ export default {
       credit: 'EPIGRAPHIA INDICA, VOL. I · PUBLIC DOMAIN' } },
     // left: which zero came first
     { add: { type: 'box', x: 10, y: 188, w: 101.33, h: 140, fill: '#f3eee2', border: 0 } },
-    { add: { type: 'kicker', x: 14, y: 192, w: 93.33, h: 5, color: 'red', text: 'THE BOX · WHAT CAME FIRST' } },
+    { add: { type: 'kicker', x: 14, y: 192, w: 93.33, h: 5, color: '#B5121B', text: 'THE BOX · WHAT CAME FIRST' } },
     { add: { type: 'headline', x: 14, y: 198, w: 93.33, h: 10, size: 21, text: 'Which zero is the oldest?' } },
     { add: { type: 'body', x: 14, y: 211, w: 93.33, h: 114, columns: 2, gutter: 4, size: 9.3, leading: 1.4, dropcap: false, justify: false, text: OLDEST } },
     { add: { type: 'image', x: 10, y: 332, w: 101.33, h: 133, img: 'p06-kaye', fit: 'cover',
       caption: 'Two leaves of the Bakhshali manuscript, written on birch bark and found in 1881, as photographed for G. R. Kaye’s edition of 1927.',
       credit: 'KAYE, THE BAKHSHALI MANUSCRIPT, 1927 · PUBLIC DOMAIN' } },
     // right: the lenses
-    { add: { type: 'image', x: 115.33, y: 72, w: 206.67, h: 112, img: 'p06-glass', fit: 'contain', showCaption: false, caption: '', credit: '' } },
+    { add: { type: 'image', x: 115.33, y: 72, w: 206.67, h: 112, img: 'p06-glass', fit: 'cover', showCaption: false, caption: '', credit: '' } },
     { add: { type: 'rule', x: 115.33, y: 187, w: 206.67, h: 1, thickness: 0.6 } },
     { add: { type: 'body', x: 115.33, y: 190, w: 206.67, h: 124, columns: 3, gutter: 4.5, size: 9.8, leading: 1.42, dropcap: true, justify: false, text: STORY } },
     { add: { type: 'rule', x: 115.33, y: 317, w: 206.67, h: 1, thickness: 0.6 } },
-    { add: { type: 'kicker', x: 115.33, y: 320, w: 206.67, h: 5, color: 'red', text: 'THE WORD FOR NOTHING' } },
+    { add: { type: 'kicker', x: 115.33, y: 320, w: 206.67, h: 5, color: '#B5121B', text: 'THE WORD FOR NOTHING' } },
     { add: { type: 'headline', x: 115.33, y: 326, w: 206.67, h: 10, size: 22, text: 'How “empty” became zero, and cipher too' } },
-    { add: { type: 'image', x: 115.33, y: 340, w: 101.33, h: 46, img: 'p06-word', fit: 'contain', showCaption: false, caption: '', credit: '' } },
-    { add: { type: 'pullquote', x: 115.33, y: 390, w: 101.33, h: 75, size: 28, text: 'A little circle like the letter o', attribution: 'Al-Khwārizmī, in Latin, on the sign for an empty place' } },
+    { add: { type: 'image', x: 115.33, y: 340, w: 101.33, h: 78, img: 'p06-word', fit: 'cover', showCaption: false, caption: '', credit: '' } },
     { add: { type: 'body', x: 220.67, y: 340, w: 101.33, h: 78, columns: 2, gutter: 4, size: 9.6, leading: 1.4, dropcap: false, justify: false, text: WORD } },
-    { add: { type: 'rule', x: 220.67, y: 421, w: 101.33, h: 1, thickness: 0.3 } },
-    { add: { type: 'kicker', x: 220.67, y: 424, w: 101.33, h: 5, color: 'red', style: 'plain', text: 'LEONARDO’S NINE FIGURES, AND HIS SIGN' } },
-    { add: { type: 'headline', x: 220.67, y: 431, w: 84, h: 20, size: 30, font: 'label', text: '9 8 7 6 5 4 3 2 1' } },
-    { add: { type: 'headline', x: 304, y: 431, w: 18, h: 20, size: 30, font: 'label', color: 'red', text: '0' } },
-    { add: { type: 'kicker', x: 220.67, y: 452, w: 101.33, h: 5, style: 'plain', color: '#6b665c', text: 'IN THE ORDER HE WROTE THEM, PISA, 1202' } }
+    // Leonardo's nine figures, and his sign, across the foot
+    { add: { type: 'rule', x: 115.33, y: 421, w: 206.67, h: 1, thickness: 0.6 } },
+    { add: { type: 'kicker', x: 115.33, y: 424.5, w: 206.67, h: 5, color: '#B5121B', style: 'plain', text: 'LEONARDO’S NINE FIGURES, IN HIS ORDER, AND HIS SIGN' } },
+    { add: { type: 'headline', x: 115.33, y: 429, w: 140, h: 36, size: 62, font: 'label', text: '9 8 7 6 5 4 3 2 1' } },
+    { add: { type: 'headline', x: 262, y: 424, w: 22, h: 41, size: 84, font: 'label', color: '#B5121B', text: '0' } },
+    { add: { type: 'body', x: 287, y: 434, w: 35, h: 31, columns: 1, size: 11, leading: 1.3, dropcap: false, justify: false, text: 'The Latin version of al-Khwarizmi’s book calls it “a little circle like the letter o”.' } }
   ]
 };

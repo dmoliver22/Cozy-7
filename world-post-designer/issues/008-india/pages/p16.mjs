@@ -48,8 +48,8 @@ const strips = [
     'PUBLIC DOMAIN',
     `On 3 December 1849, leaving Kitui, the missionary Johann Ludwig Krapf saw the mountain the chief Kivoi had told him of: “two large horns or pillars, as it were, rising over an enormous mountain … covered with a white substance.” Snow, so near the equator? In London, W. D. Cooley, who doubted it, dismissed Krapf’s “wretchedly jejune account”. Fifty years later Halford Mackinder, with an Alpine guide and a porter from Courmayeur, cut steps across a glacier for three hours, and at noon on 13 September 1899 stood on the summit. “There was no snow there,” he wrote.`],
   ['The pilot from Malindi', 'p16-crossing',
-    'The crossing of 1498, drawn for the paper from the journal and Ravenstein’s notes of 1898.',
-    'DRAWING: THE WORLD POST · LAND: NATURAL EARTH',
+    'The crossing of 1498, after the journal and its editor E. G. Ravenstein.',
+    'DRAWING: THE WORLD POST',
     `In April 1498 Vasco da Gama’s ships anchored off Malindi, on what is now the coast of Kenya. The king sent cloves, cumin, ginger, nutmeg and pepper, and came out to see them, seated beneath a round sunshade of crimson satin, to the music of “two trumpets of ivory, richly carved, and of the size of a man”. He also gave them a pilot. On 24 April the fleet sailed; five days out, they saw the North Star again. After twenty-three days with no land in sight, lofty mountains rose ahead, and the pilot knew them: they stood above Calicut. He was, the old chroniclers say, a man from Gujarat.`],
   ['Two days too late', 'p16-siege',
     'The siege month by month, drawn for the paper from Patterson, 1907, and Guillain, 1856.',
@@ -80,9 +80,9 @@ const strip = ([title, img, caption, credit, text], i) => {
   const tx = picLeft ? 10 + PW + 5 : 10;
   return [
     ...(i ? [{ add: { type: 'rule', x: 10, y: y - SG / 2 - 0.5, w: LW, h: 1, orientation: 'horizontal', thickness: 0.3 } }] : []),
-    { add: { type: 'image', x: px, y, w: PW, h: PH, img, fit: img === 'p16-crossing' ? 'contain' : 'cover', treatment: 'none', caption, credit } },
+    { add: { type: 'image', x: px, y, w: PW, h: PH, img, fit: 'cover', treatment: 'none', caption, credit } },
     { add: { type: 'headline', x: tx, y, w: TW, h: 7, size: 15, leading: 1.0, text: title } },
-    { add: { type: 'body', x: tx, y: y + 8, w: TW, h: PH - 8, columns: 1, size: 10.1, leading: 1.42, gap: 0, dropcap: false, indent: false, justify: true, text } }
+    { add: { type: 'body', x: tx, y: y + 8, w: TW, h: PH - 8, columns: 1, size: 10.1, leading: 1.42, gap: 0, dropcap: false, indent: false, justify: false, text } }
   ];
 };
 
@@ -109,13 +109,13 @@ export default {
     { add: { type: 'rule', x: R - 2.5, y: 38, w: 1, h: 427, orientation: 'v', thickness: 0.3 } },
 
     // B · the house column: clarification, letters, subscribe, how the paper is made
-    { add: { type: 'kicker', x: R, y: CY, w: RW, h: 7, text: 'A CLARIFICATION', color: 'red' } },
+    { add: { type: 'kicker', x: R, y: CY, w: RW, h: 7, text: 'A CLARIFICATION', color: '#B5121B' } },
     { add: { type: 'body', x: R, y: CY + 8, w: RW, h: 33, ...small, text: clarif } },
     { add: { type: 'rule', x: R, y: CY + 43, w: RW, h: 1, orientation: 'horizontal', thickness: 0.3 } },
     { add: { type: 'kicker', x: R, y: CY + 46, w: RW, h: 7, text: 'LETTERS', color: 'ink' } },
     { add: { type: 'body', x: R, y: CY + 54, w: RW, h: 32, ...small, text: letters } },
     // subscribe, with the collection so far: eight front pages and the next
-    { add: { type: 'box', x: R, y: CY + 90, w: RW, h: 226, fill: '#f3eee2', border: 0 } },
+    { add: { type: 'box', x: R, y: CY + 90, w: RW, h: 217, fill: '#f3eee2', border: 0 } },
     { add: { type: 'kicker', x: R + 3, y: CY + 94, w: RW - 6, h: 7, text: 'SUBSCRIBE, AND COLLECT EVERY EDITION', color: 'ink' } },
     { add: { type: 'body', x: R + 3, y: CY + 102, w: RW - 6, h: 38, columns: 1, size: 10.4, leading: 1.42, gap: 0, dropcap: false, indent: false, justify: false, text: subscribe } },
     ...FRONTS.flatMap(([n, country], i) => {
@@ -123,16 +123,16 @@ export default {
       const label = { type: 'kicker', x: cx, y: cy + FH + 1.2, w: FW, h: 5, size: 7.5, style: 'plain', align: 'center', color: 'ink', text: `${n} · ${country}` };
       if (n === '009') return [
         { add: { type: 'box', x: cx, y: cy, w: FW, h: FH, fill: '#ffffff', border: 0.4, borderColor: 'ink' } },
-        { add: { type: 'kicker', x: cx, y: cy + FH / 2 - 9, w: FW, h: 10, size: 22, style: 'plain', align: 'center', color: 'red', text: '009' } },
+        { add: { type: 'kicker', x: cx, y: cy + FH / 2 - 9, w: FW, h: 10, size: 22, style: 'plain', align: 'center', color: '#B5121B', text: '009' } },
         { add: { type: 'kicker', x: cx, y: cy + FH / 2 + 2, w: FW, h: 5, size: 7.5, style: 'plain', align: 'center', color: 'ink', text: 'NEXT MONTH' } },
-        { add: { ...label, color: 'red' } },
+        { add: { ...label, color: '#B5121B' } },
       ];
       return [
         { add: { type: 'image', x: cx, y: cy, w: FW, h: FH, img: `p16-f${n}`, fit: 'cover', treatment: 'none', showCaption: false, caption: '', credit: '' } },
         { add: label },
       ];
     }),
-    { add: { type: 'kicker', x: R, y: CY + 320, w: RW, h: 7, text: 'HOW THIS PAPER IS MADE', color: 'ink' } },
-    { add: { type: 'body', x: R, y: CY + 328, w: RW, h: 99, ...small, text: colophon } }
+    { add: { type: 'kicker', x: R, y: CY + 313, w: RW, h: 7, text: 'HOW THIS PAPER IS MADE', color: 'ink' } },
+    { add: { type: 'body', x: R, y: CY + 321, w: RW, h: 106, ...small, size: 9.8, text: colophon } }
   ]
 };

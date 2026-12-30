@@ -30,7 +30,7 @@ if os.environ['WHICH'] == 'rosary':
     text(o, W/2, 14.6, '100', 6.4, 'middle', fam='Oswald', weight=600)
     text(o, W/2, 18.4, 'BEADS', 2.5, 'middle', fam='Oswald', weight=600, fill=RED, ls=0.4)
 else:
-    text(o, W/2, 6.6, 'TAXI-CAB No.', 2.7, 'middle', fam='Oswald', weight=600, fill=RED, ls=0.35)
+    text(o, W/2, 6.6, 'TAXICAB No.', 2.7, 'middle', fam='Oswald', weight=600, fill=RED, ls=0.35)
     text(o, W/2, 18.6, '1729', 12.4, 'middle', fam='Oswald', weight=700)
     o.append(f'<line x1="3" y1="21.6" x2="{W-3}" y2="21.6" stroke="{INK}" stroke-width="0.3"/>')
     text(o, W/2, 26.4, '= 12³ + 1³', 3.9, 'middle', fam='Oswald', weight=500)

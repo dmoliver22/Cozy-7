@@ -70,14 +70,14 @@ for i in range(7):
 xe = x
 air = [(x0 + 2, G)] + prof[1:] + [(xe, B), (x0 + 58, B), (x0 + 58, G)]
 o.append(f'<polygon points="{P(air)}" fill="{SAND}" stroke="{INK}" stroke-width="0.35"/>')
-# carvings on the far wall: rows of small niches, one row to a level
+# carvings on the far wall: pointed niches, one row to a level
 o.append(f'<clipPath id="nowclip"><polygon points="{P(air)}"/></clipPath><g clip-path="url(#nowclip)">')
 for i in range(8):
-    yy = G + 0.9 + i * dy
-    xx = x0 + 3 + i * 6.4
-    while xx < x0 + 55:
-        o.append(f'<rect x="{xx:.2f}" y="{yy:.2f}" width="0.9" height="1.6" fill="none" stroke="{PALE}" stroke-width="0.15"/>')
-        xx += 1.6
+    yy = G + 0.75 + i * dy
+    xx = x0 + 6.4 + i * 6.3
+    while xx < x0 + 56.5:
+        o.append(f'<path d="M{xx:.2f},{yy + 2.0:.2f} L{xx:.2f},{yy + 0.8:.2f} L{xx + 0.75:.2f},{yy:.2f} L{xx + 1.5:.2f},{yy + 0.8:.2f} L{xx + 1.5:.2f},{yy + 2.0:.2f} Z" fill="{PALE}"/>')
+        xx += 2.5
 o.append('</g>')
 # the water at the foot of the shaft
 o.append(f'<rect x="{xe:.2f}" y="36" width="{x0 + 58 - xe:.2f}" height="{B - 36:.2f}" fill="{GRAVEL}"/>')

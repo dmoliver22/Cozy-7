@@ -19,15 +19,15 @@
 //   30 Dec 2026): "seven levels of stairs"; "more than 500 principle sculptures and over a thousand minor ones"; "inverted temple".
 //   Excavation dates differ between sources (ledger E §2.2), so no year is given. Tradition (Burgess 1903): "constructed under the
 //   auspices of Udayamati, the queen of Bhimadeva I".
-const STORY = `They say that the queen of Adalaj, widowed in war, promised to marry the sultan if he finished her well, and threw herself into it when he did. The stone inside the well tells a plainer story. It names her, and says that she built it: “Vîrasinha’s queen, whose name is Rûjhâ, has constructed this well.” She spent 5,00,111 tankas on it, “or over five lakhs”.
+const STORY = `They say that the queen of Adalaj, widowed in war, promised to marry the sultan if he finished her well, and threw herself into it when he did. The stone inside the well tells a plainer story. It names her, and says that she built it: “Vîrasinha’s queen, whose name is Rûjhâ, has constructed this well.” It cost her 5,00,111 tankas, the coins of the time. That is how India writes 500,111: a lakh is a hundred thousand, and she had spent a little over five of them.
 In Gujarat a well could be a building, with “a wide staircase by which the women descend to the level of the water, there to fill their water-pots”, as the 1874 album explained.
 Above ground, wrote A. K. Forbes in 1856, only “a row of four or five open pavilions” could be seen. You entered by the first, and a flight of steps took you down under the second, whose roof was “now seen to be supported by two rows of columns, one over the other”. Under the third the columns stood three high. “In this manner the descent continues stage by stage, the number of the columns increasing at each pavilion, until the level of the water is at last reached.” The drawing across the top of this page shows one, cut in half.
 They were built “for the thirst-suffering mortals from the four points of the heavens, for animals and for birds”, in country that suffered from drought, or where travellers passed, “at the gates of cities”.
 The well at Adalaj, twelve miles or so north of Ahmedabad, is perhaps the finest of them. “Every fifth step” is “of double breadth”, and the walls carry “figures of elephants, and other animals”. In one gallery sit the nine planets of Hindu astronomy. In the niche of Budha, the planet Mercury and lord of Wednesday, the day the well was dedicated, “the sculptor has here carved a figure of Buddha”, the archaeologist James Burgess thought. Two places along, Śukra, Venus, holds up “something like three water-pots one upon another”, much as the women in the photograph carry theirs.
 The story of the sultan is not in the inscription as it was translated in 1874, and Burgess does not tell it either. What the stone does say is that the work was hers.`;
 
-const SUM = `The inscription dates itself with care: the year 1555 of the Vikrama era, the month Māgha, the bright half, the fifth day, a Wednesday. The 1874 translation made that A.D. 1498. In 1905 Burgess printed the year as 1558, A.D. 1502.
-We worked the old calendar out with modern astronomical tables. In 1555 the bright fifth of Māgha fell on Wednesday 16 January 1499, by the Julian calendar then in use, and every other detail fits. In 1558 it fell on a Thursday. So the well was dedicated in January 1499, and the 1558 was probably a misprint. (A Vikrama year begins partway through one of ours, so its winter falls in our next year.)`;
+const SUM = `The stone dates itself with care: the year 1555 of the Vikrama era, the month Māgha, the fifth day of the bright half, a Wednesday. But the books disagreed. The 1874 translation made it A.D. 1498. In 1905 Burgess printed 1558, or A.D. 1502.
+So we ran the old calendar through modern astronomical tables. In 1555 the day fell on Wednesday 16 January 1499. In 1558 it fell on a Thursday. So the queen’s well was dedicated in January 1499, and the 1558 was probably a misprint.`;
 
 const RANI = `Forbes thought the most interesting well of all was “the Rânee’s”, the Queen’s, at the old capital now called Patan, “of which, however, but little has been preserved”. Tradition says it was built by Udayamati, queen of Bhimadeva I, in the eleventh century.
 In 1903 the Archaeological Survey found “nothing … except a huge pit, 285 feet in length”, part of the well-shaft, one pillar, and “still a pool of stagnant water”. “Every stone of the walls and pillars has been dug out and carried off”, much of it, by report, to build another well in the town. Water was drawn from the pool in a leather bag to irrigate the next field.
@@ -40,7 +40,7 @@ export default {
     { add: { type: 'headline', x: 10, y: 38, w: 312, h: 18, size: 40, text: 'They built downwards, storey by storey, to the water' } },
     { add: { type: 'deck', x: 10, y: 57.5, w: 312, h: 12, size: 13, text: 'In the dry west of India, wells were stairways of carved stone that went down, past pillared galleries, to the water. One was a queen’s; another was stripped to a muddy pit, then dug out again.' } },
     // the cut, full width
-    { add: { type: 'image', x: 10, y: 72, w: 312, h: 100, img: 'p07-section', fit: 'contain', showCaption: false, caption: '', credit: '' } },
+    { add: { type: 'image', x: 10, y: 72, w: 312, h: 100, img: 'p07-section', fit: 'cover', showCaption: false, caption: '', credit: '' } },
     { add: { type: 'rule', x: 10, y: 175, w: 312, h: 1, thickness: 0.6 } },
     // the photograph, under the entrance
     { add: { type: 'image', x: 10, y: 179, w: 154, h: 139, img: 'p07-adalaj', fit: 'cover',
@@ -50,9 +50,9 @@ export default {
     { add: { type: 'rule', x: 10, y: 321, w: 312, h: 1, thickness: 0.6 } },
     // the sum, in a box, punchline first
     { add: { type: 'box', x: 10, y: 325, w: 101.33, h: 94, fill: '#f3eee2', border: 0 } },
-    { add: { type: 'kicker', x: 14, y: 328, w: 93.33, h: 5, color: 'red', text: 'THE BOX · WE DID THE SUM' } },
-    { add: { type: 'headline', x: 14, y: 334, w: 68, h: 15, size: 16, text: 'The stone says Wednesday. Only 1499 fits.' } },
-    { add: { type: 'body', x: 14, y: 351, w: 93.33, h: 66, columns: 2, gutter: 4, size: 8.9, leading: 1.36, justify: false, dropcap: false, text: SUM } },
+    { add: { type: 'kicker', x: 14, y: 328, w: 93.33, h: 5, color: '#B5121B', text: 'THE BOX · WE DID THE SUM' } },
+    { add: { type: 'headline', x: 14, y: 334, w: 93.33, h: 21, size: 21, leading: 1.02, text: 'The stone says Wednesday. Only 1499 fits.' } },
+    { add: { type: 'body', x: 14, y: 358, w: 93.33, h: 60, columns: 2, gutter: 4, size: 9.8, leading: 1.4, justify: false, dropcap: false, text: SUM } },
     // the nine planets
     { add: { type: 'image', x: 10, y: 423, w: 101.33, h: 42, img: 'p07-nava', fit: 'cover',
       caption: 'The nine planets in the Adalaj well, printed in 1905. Fourth from the left, in Budha’s place, sits the figure Burgess took for the Buddha; sixth, Śukra holds his pots.',
@@ -61,9 +61,9 @@ export default {
     { add: { type: 'image', x: 115.33, y: 325, w: 66, h: 140, img: 'p07-rani', fit: 'cover',
       caption: 'Patan, 1903: one carved wall of the well-shaft, standing out of the bushes.',
       credit: 'ARCHAEOLOGICAL SURVEY OF INDIA, 1903 · PUBLIC DOMAIN' } },
-    { add: { type: 'kicker', x: 186, y: 325, w: 136, h: 5, color: 'red', text: 'THE QUEEN’S WELL AT PATAN' } },
+    { add: { type: 'kicker', x: 186, y: 325, w: 136, h: 5, color: '#B5121B', text: 'THE QUEEN’S WELL AT PATAN' } },
     { add: { type: 'headline', x: 186, y: 331, w: 136, h: 9, size: 19, text: 'Stripped to a pit, then dug out again' } },
-    { add: { type: 'image', x: 186, y: 342, w: 136, h: 45.8, img: 'p07-patan', fit: 'contain', showCaption: false, caption: '', credit: '' } },
+    { add: { type: 'image', x: 186, y: 342, w: 136, h: 45.8, img: 'p07-patan', fit: 'cover', showCaption: false, caption: '', credit: '' } },
     { add: { type: 'body', x: 186, y: 391, w: 136, h: 74, columns: 2, gutter: 4, size: 9.2, leading: 1.38, justify: false, text: RANI } },
   ],
 };

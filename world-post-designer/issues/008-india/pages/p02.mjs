@@ -45,7 +45,7 @@ export default {
     { add: { type: 'headline', x: 10, y: 38, w: 312, h: 20, size: 48, text: 'Delhi cheered. Gandhi fasted and spun.' } },
     { add: { type: 'deck', x: 10, y: 59, w: 312, h: 12, size: 13,
       text: 'On India’s first day the capital was packed with more people than anyone had planned for. The man they all shouted for was 800 miles away, in an abandoned house in Calcutta. And the new border was still a secret.' } },
-    { add: { type: 'image', x: 10, y: 74, w: W4, h: 91.5, img: 'p02-crowd', fit: 'contain', showCaption: false, caption: '', credit: '' } },
+    { add: { type: 'image', x: 10, y: 74, w: W4, h: 91.5, img: 'p02-crowd', fit: 'cover', showCaption: false, caption: '', credit: '' } },
     { add: { type: 'image', x: X[4], y: 74, w: W2, h: 91.5, img: 'p02-tower', fit: 'cover',
       caption: 'The round building where the Assembly met that morning, as the Architectural Review showed it in 1931. “It resembles a Spanish bull-ring,” wrote its critic Robert Byron, “lying like a mill-wheel dropped accidentally on its side.”',
       credit: 'THE ARCHITECTURAL REVIEW, JANUARY 1931 · PUBLIC DOMAIN' } },
@@ -55,17 +55,17 @@ export default {
     { add: { type: 'headline', x: 10, y: TOP + 9, w: 128, h: 10, size: 19, text: 'Six to a chair, and a rainbow' } },
     { add: { type: 'body', x: 10, y: TOP + 21, w: 128, h: MID - TOP - 21, columns: 2, gutter: 4.5, size: 9.35, leading: 1.36, dropcap: true, justify: false, text: delhi } },
     // the time rule between them
-    { add: { type: 'image', x: 144, y: TOP + 1, w: 44, h: MID - TOP - 1, img: 'p02-day', fit: 'contain', showCaption: false, caption: '', credit: '' } },
+    { add: { type: 'image', x: 144, y: TOP + 1, w: 44, h: MID - TOP - 1, img: 'p02-day', fit: 'cover', showCaption: false, caption: '', credit: '' } },
     // Calcutta
-    { add: { type: 'kicker', x: 194, y: TOP + 1, w: 128, h: 7, color: 'red', text: 'CALCUTTA' } },
+    { add: { type: 'kicker', x: 194, y: TOP + 1, w: 128, h: 7, color: '#B5121B', text: 'CALCUTTA' } },
     { add: { type: 'headline', x: 194, y: TOP + 9, w: 128, h: 10, size: 19, text: '“They must forget that I know English”' } },
     { add: { type: 'body', x: 194, y: TOP + 21, w: 128, h: MID - TOP - 21, columns: 2, gutter: 4.5, size: 9.35, leading: 1.36, dropcap: true, justify: false, text: calcutta } },
     // the border
     { add: { type: 'rule', x: 10, y: MID + 3, w: 312, h: 1, thickness: 0.4 } },
-    { add: { type: 'kicker', x: 10, y: MID + 7, w: W2, h: 7, color: 'red', text: 'THE SECRET LINE' } },
+    { add: { type: 'kicker', x: 10, y: MID + 7, w: W2, h: 7, color: '#B5121B', text: 'THE SECRET LINE' } },
     { add: { type: 'headline', x: 10, y: MID + 16, w: W2, h: 10, size: 19, text: 'Secret until the party was over' } },
     { add: { type: 'body', x: 10, y: MID + 28, w: W2, h: 465 - MID - 28, columns: 2, gutter: 4.5, size: 9.4, leading: 1.37, dropcap: false, justify: false, text: line } },
     { add: { type: 'rule', x: 113.0, y: MID + 7, w: 1, h: 465 - MID - 7, orientation: 'v', thickness: 0.2 } },
-    { add: { type: 'image', x: X[2], y: MID + 8, w: W4, h: 154, img: 'p02-lines', fit: 'contain', showCaption: false, caption: '', credit: '' } }
+    { add: { type: 'image', x: X[2], y: MID + 8, w: W4, h: 154, img: 'p02-lines', fit: 'cover', showCaption: false, caption: '', credit: '' } }
   ]
 };

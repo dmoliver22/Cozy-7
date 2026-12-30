@@ -200,20 +200,24 @@ o.append(f'<line x1="{STRIP:.2f}" y1="0" x2="{STRIP:.2f}" y2="{H:.2f}" stroke="{
 
 # ---------- seas, neighbours, regions, rivers
 def spaced(s): return s.replace(' ', '\u2003')
-for s_, la, lo, sz in (('ARABIAN SEA', 20.6, 63.6, 5.2), ('BAY OF BENGAL', 19.35, 89.0, 4.6), ('INDIAN OCEAN', 3.6, 66.0, 5.2)):
+for s_, la, lo, sz in (('ARABIAN SEA', 20.6, 63.6, 5.2), ('BAY OF BENGAL', 18.7, 89.0, 4.6), ('INDIAN OCEAN', 3.6, 66.0, 5.2)):
     x, y = pr(la, lo); label(x, y, spaced(s_), sz, 'Oswald', 400, PALE, ls=1.8)
 for c, la, lo, sz in (('PAKISTAN', 28.9, 68.6, 4.0), ('AFGHANISTAN', 33.0, 64.6, 3.4), ('IRAN', 29.0, 58.5, 3.4),
-                      ('CHINA', 36.4, 86.0, 4.6), ('NEPAL', 28.95, 82.55, 3.0), ('BHUTAN', 27.75, 90.5, 2.4),
+                      ('NEPAL', 28.95, 82.55, 3.0), ('BHUTAN', 27.75, 90.5, 2.4),
                       ('BANGLADESH', 24.6, 89.65, 2.4), ('MYANMAR', 21.0, 94.9, 3.4), ('SRI LANKA', 7.75, 80.72, 2.2)):
     x, y = pr(la, lo); label(x, y, c, sz, 'Oswald', 400, PALE, ls=1.2, halo=False)
-x, y = pr(31.55, 78.35); label(x, y, spaced('THE HIMALAYA'), 4.0, 'Oswald', 500, SOFT, ls=1.4, rotate=-28, halo=True, hw=0.9)
+for x, y, sz in ((281.0, 64.0, 4.0), (428.0, 97.0, 4.6)): label(x, y, 'CHINA', sz, 'Oswald', 400, PALE, ls=1.2, halo=False)   # one on each page
+x, y = pr(31.22, 77.5); label(x, y, 'THE HIMALAYA', 3.1, 'Oswald', 500, SOFT, ls=0.6, rotate=-29, halo=True, hw=0.9)
+for x, y, t in ((175.0, 376.5, 'LAKSHADWEEP'), (173.0, 413.0, 'MALDIVES')): label(x, y, t, 2.2, 'Oswald', 400, SOFT if t[0] == 'L' else PALE, ls=0.6, halo=False)
+x, y = pr(9.6, 93.35)
+for k, t in enumerate(('ANDAMAN', 'AND NICOBAR', 'ISLANDS')): label(x, y + 3.0 * k, t, 2.2, 'Oswald', 400, SOFT, ls=0.5, anchor='start', halo=False)
 x, y = pr(18.2, 77.0); label(x, y, 'DECCAN', 4.6, 'Oswald', 500, SOFT, ls=2.6, halo=True, hw=0.9)
 x, y = pr(27.0, 71.2); label(x, y, 'THAR DESERT', 3.4, 'Oswald', 400, SOFT, ls=1.0, halo=True, hw=0.8)
 x, y = pr(23.75, 69.9); label(x, y, 'KUTCH', 2.6, 'Oswald', 400, SOFT, ls=0.8, halo=True, hw=0.7)
-x, y = pr(13.8, 74.95); label(x, y, 'WESTERN GHATS', 2.8, 'Oswald', 400, SOFT, ls=0.8, rotate=-73, halo=True, hw=0.8)
+x, y = pr(14.1, 75.45); label(x, y, 'WESTERN GHATS', 2.8, 'Oswald', 400, SOFT, ls=0.8, rotate=-73, halo=True, hw=0.8)
 x, y = pr(26.1, 81.6); label(x, y, 'GANGES PLAIN', 2.9, 'Oswald', 400, SOFT, ls=1.0, rotate=-20, halo=True, hw=0.8)
-for nm, la, lo, rot, big in (('Ganges', 25.05, 86.6, 15, True), ('Brahmaputra', 27.02, 94.35, -24, True), ('Indus', 26.9, 68.4, -62, True),
-                              ('Narmada', 22.45, 75.6, 10, False), ('Godavari', 18.7, 80.3, 38, False),
+for nm, la, lo, rot, big in (('Ganges', 25.05, 86.6, 15, True), ('Brahmaputra', 26.62, 94.0, -24, True), ('Indus', 26.9, 68.4, -62, True),
+                              ('Narmada', 22.52, 78.6, -8, False), ('Godavari', 18.7, 80.3, 38, False),
                               ('Krishna', 16.4, 77.6, 10, False), ('Kaveri', 11.25, 78.15, 28, False), ('Mahanadi', 20.95, 82.7, 20, False),
                               ('Sutlej', 30.7, 75.5, -40, False)):
     x, y = pr(la, lo); text(o, x, y, nm, 3.0 if big else 2.5, 'middle', 'Newsreader', 400, SOFT, italic=True, rotate=rot)
@@ -226,11 +230,11 @@ def town(nm, la, lo, side, size=2.8, italic=False, shown=None):
     dx, dy, anc = {'e': (1.7, 1.0, 'start'), 'w': (-1.7, 1.0, 'end'), 'n': (0, -1.8, 'middle'), 's': (0, 3.7, 'middle')}[side]
     text(o, x + dx, y + dy, shown or nm, size, anc, 'Newsreader', 400, INK, italic=italic, halo=True, hw=0.6)
 TOWNS = [('Bengaluru', 'e', None), ('Hyderabad', 'e', None), ('Lucknow', 'e', None), ('Bhopal', 'w', None), ('Nagpur', 'e', None),
-         ('Srinagar', 'w', None), ('Leh', 'e', None), ('Guwahati', 's', None), ('Thiruvananthapuram', 'w', None),
-         ('Itanagar', 'n', None), ('Imphal', 'e', None), ('Jammu', 'w', None), ('Raipur', 'w', None), ('Ranchi', 'e', None),
-         ('Madurai', 'e', None), ('Jodhpur', 'w', None), ('Amritsar', 'e', None), ('Indore', 'w', None), ('Kanpur', 'skip', None),
+         ('Srinagar', 'e', None), ('Leh', 'e', None), ('Guwahati', 's', None), ('Thiruvananthapuram', 'w', None),
+         ('Itanagar', 'n', None), ('Imphal', 'w', None), ('Jammu', 'e', None), ('Raipur', 'w', None), ('Ranchi', 'e', None),
+         ('Madurai', 'w', None), ('Jodhpur', 'w', None), ('Amritsar', 'e', None), ('Indore', 'w', None), ('Kanpur', 'skip', None),
          ('Port Blair', 'e', None), ('Bhubaneswar', 'w', None), ('Ahmedabad', 'e', None), ('Jaipur', 'w', None), ('Agra', 'e', None),
-         ('Panjim', 'w', 'Panaji'), ('Kochi', 'w', None), ('Shillong', 'e', None), ('Kanniyakumari', 'w', 'Kanyakumari')]
+         ('Panjim', 'w', 'Panaji'), ('Kochi', 'w', None), ('Shillong', 'e', None), ('Kanniyakumari', 's', 'Kanyakumari')]
 SKIP = set(json.loads(os.environ.get('SKIP', '[]')))
 for nm, side, shown in TOWNS:
     if nm not in SKIP and side != 'skip': town(nm, *GN[nm], side, shown=shown)
@@ -248,11 +252,13 @@ def note(la, lo, lines, anchor='middle', fill=INK, size=2.5):
     x, y = pr(la, lo)
     for i, s_ in enumerate(lines):
         text(o, x, y + i * size * 1.25, s_, size, anchor, 'Newsreader', 400, fill, italic=True, halo=True, hw=0.7)
-note(35.9, 72.7, ['held by Pakistan,', 'claimed by India'], 'end', fill=RED)
+note(35.9, 72.0, ['held by Pakistan,', 'claimed by India'], 'end', fill=RED)
 note(35.1, 80.7, ['held by China,', 'claimed by India'], 'start', fill=RED)
-x, y = pr(35.42, 76.95); text(o, x - 1.0, y - 1.6, 'Siachen Glacier', 2.3, 'end', 'Newsreader', 400, INK, italic=True, halo=True)
-x, y = pr(28.05, 94.2); label(x, y, 'ARUNACHAL PRADESH', 2.5, 'Oswald', 400, SOFT, ls=0.5, halo=True, hw=0.7)
-note(27.7, 94.2, ['claimed by China'], fill=SOFT, size=2.3)
+x, y = pr(35.42, 77.1)                         # the glacier lies east of the Line of Control, inside the ground India holds
+o.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="0.75" fill="{INK}" stroke="#fff" stroke-width="0.25"/><polyline points="{x:.2f},{y:.2f} {x + 8:.2f},{y - 15:.2f} {x + 10:.2f},{y - 15:.2f}" fill="none" stroke="{INK}" stroke-width="0.25"/>')
+for k, t in enumerate(('Siachen Glacier: held by India,', 'claimed by Pakistan')): text(o, x + 11, y - 15 + k * 3.1, t, 2.5, 'start', 'Newsreader', 400, INK, italic=True, halo=False)
+x, y = pr(28.05, 94.5); label(x, y, 'ARUNACHAL PRADESH', 2.4, 'Oswald', 400, SOFT, ls=0.3, halo=True, hw=0.7)
+note(27.7, 94.5, ['claimed by China'], fill=SOFT, size=2.3)
 x, y = pr(33.25, 77.1); label(x, y, 'LADAKH', 2.5, 'Oswald', 400, SOFT, ls=0.5, halo=True, hw=0.7)
 
 # ---------- the monsoon: two arrows from the sea
@@ -270,8 +276,8 @@ MON = json.loads(os.environ.get('MONSOON', '[[11.6, 71.2, 40, 30], [8.4, 86.9, 5
 for k, (la, lo, ang, L) in enumerate(MON):
     ax, ay = arrow(la, lo, ang, L)
     if k == 0:
-        text(o, ax - 2, ay + 6.0, 'THE MONSOON WIND', 2.5, 'start', 'Oswald', 500, SOFT, ls=0.6)
-        text(o, ax - 2, ay + 9.2, 'June to September: the rains, page 9', 2.4, 'start', 'Newsreader', 400, SOFT, italic=True)
+        text(o, ax - 2, ay + 7.5, 'THE MONSOON WIND', 2.5, 'start', 'Oswald', 500, SOFT, ls=0.6)
+        text(o, ax - 2, ay + 10.9, 'June to September: the rains, page 9', 2.4, 'start', 'Newsreader', 400, SOFT, italic=True)
 
 
 # ---------- the numbered places: a red disc and the name; the hook is in the seas
@@ -303,22 +309,23 @@ for num, (name, key, side, dx, dy, ts, flags) in sorted(SPOTS.items(), key=lambd
 
 
 # ---------- the small drawings (pictograms, not to scale)
+TAGX = {'bridge': 19.5, 'pillar': 12, 'fifty': 12, 'cup': 13.5, 'cube': 12}
 def tag(x, y, num):
     marker(x, y, num, 2.2, 2.6)
 def ic_pillar(x, y):        # the iron pillar: a plain shaft, a bell capital
     o.append(f'<rect x="{x-1.0:.2f}" y="{y-14:.2f}" width="2.0" height="14" fill="{INK}"/>')
     o.append(f'<path d="M{x-2.2:.2f},{y-14:.2f} Q{x:.2f},{y-18:.2f} {x+2.2:.2f},{y-14:.2f} Z" fill="{INK}"/>')
-    o.append(f'<rect x="{x-1.6:.2f}" y="{y-18.6:.2f}" width="3.2" height="1.0" fill="{INK}"/>')
+    o.append(f'<rect x="{x-1.6:.2f}" y="{y-16.7:.2f}" width="3.2" height="1.0" fill="{INK}"/>')
     o.append(f'<line x1="{x-8:.2f}" y1="{y:.2f}" x2="{x+8:.2f}" y2="{y:.2f}" stroke="{SOFT}" stroke-width="0.4"/>')
     o.append(f'<rect x="{x+4.2:.2f}" y="{y-5.6:.2f}" width="0.9" height="5.6" fill="{SOFT}"/><circle cx="{x+4.65:.2f}" cy="{y-6.4:.2f}" r="0.7" fill="{SOFT}"/>')
 def ic_rocket(x, y):        # Tipu's rocket: an iron tube on a bamboo stick, its path bouncing along the ground
     o.append(f'<line x1="{x-15:.2f}" y1="{y:.2f}" x2="{x+15:.2f}" y2="{y:.2f}" stroke="{SOFT}" stroke-width="0.4"/>')
     o.append(f'<path d="M{x-15:.2f},{y-9:.2f} Q{x-10:.2f},{y-6:.2f} {x-7:.2f},{y:.2f} Q{x-3.5:.2f},{y-7:.2f} {x:.2f},{y:.2f} '
              f'Q{x+2.5:.2f},{y-4.5:.2f} {x+5:.2f},{y:.2f}" fill="none" stroke="{RED}" stroke-width="0.4" stroke-dasharray="0.6,0.7"/>')
-    a = math.radians(22); hx, hy = x + 12.5, y - 4.0
+    a = math.radians(22); hx, hy = x + 12.5, y - 6.0
     tx, ty = hx - 4.0 * math.cos(a), hy + 4.0 * math.sin(a)
     sx, sy = tx - 9.0 * math.cos(a), ty + 9.0 * math.sin(a)
-    o.append(f'<line x1="{tx:.2f}" y1="{ty:.2f}" x2="{sx:.2f}" y2="{sy:.2f}" stroke="#b07a4a" stroke-width="0.6"/>')
+    o.append(f'<line x1="{tx:.2f}" y1="{ty:.2f}" x2="{sx:.2f}" y2="{sy:.2f}" stroke="{SOFT}" stroke-width="0.6"/>')
     o.append(f'<line x1="{hx:.2f}" y1="{hy:.2f}" x2="{tx:.2f}" y2="{ty:.2f}" stroke="{INK}" stroke-width="1.7"/>')
 def ic_step(x, y):          # a stepwell, cut in half
     pts = [(x - 11, y - 14)]
@@ -364,7 +371,7 @@ def ic_cup(x, y):           # a cup of tea
     o.append(f'<path d="M{x-6:.2f},{y-9:.2f} L{x+6:.2f},{y-9:.2f} Q{x+5.4:.2f},{y-2:.2f} {x:.2f},{y-2:.2f} Q{x-5.4:.2f},{y-2:.2f} {x-6:.2f},{y-9:.2f} Z" fill="#fff" stroke="{INK}" stroke-width="0.45"/>')
     o.append(f'<path d="M{x+5.8:.2f},{y-7.6:.2f} q 3.2,0.2 2.4,2.6 q -0.6,1.4 -3.2,1.2" fill="none" stroke="{INK}" stroke-width="0.45"/>')
     o.append(f'<ellipse cx="{x:.2f}" cy="{y-1.2:.2f}" rx="9" ry="1.3" fill="#fff" stroke="{INK}" stroke-width="0.4"/>')
-    o.append(f'<ellipse cx="{x:.2f}" cy="{y-9:.2f}" rx="6" ry="1.0" fill="#b07a4a" stroke="{INK}" stroke-width="0.35"/>')
+    o.append(f'<ellipse cx="{x:.2f}" cy="{y-9:.2f}" rx="6" ry="1.0" fill="{GRAVEL}" stroke="{INK}" stroke-width="0.35"/>')
     for k in (-2, 0.5, 3):
         o.append(f'<path d="M{x+k:.2f},{y-11:.2f} q -1.2,-1.6 0,-3 q 1.2,-1.4 0,-3" fill="none" stroke="{PALE}" stroke-width="0.35"/>')
 def ic_cube(x, y):          # 1729: a cube of little cubes
@@ -427,9 +434,11 @@ for px, py, pw, cols, title, nums, icons, panel in PANELS:
         iy = bottom + 20
         for ic, num, dx, cap in icons:
             ICONS[ic](px + dx, iy)
-            tag(px + dx - 16, iy - 16, num)
+            tag(px + dx - TAGX.get(ic, 16), iy - 16, num)
             text(o, px + dx, iy + 5.2, cap, 2.4, 'middle', 'Newsreader', 400, SOFT, italic=True, halo=True)
         bottom = iy + 7
+    if not panel:                            # white under the list, so no grid line runs through the words
+        o.insert(mark, f'<rect x="{px - 3:.2f}" y="{py - 1:.2f}" width="{pw + 4:.2f}" height="{bottom - py + 1:.2f}" fill="#fff"/>')
     if panel:
         o.insert(mark, f'<rect x="{px - 3:.2f}" y="{py - 1:.2f}" width="{pw + 6:.2f}" height="{bottom - py + 2:.2f}" fill="#fff" fill-opacity="0.92" stroke="{PALE}" stroke-width="0.3"/>')
     if title:
@@ -440,7 +449,8 @@ for px, py, pw, cols, title, nums, icons, panel in PANELS:
 
 # ---------- the title, the key and the scale
 text(o, 6.0, 30.0, 'INDIA', 30.0, 'start', 'Oswald', 600, INK, ls=3.0, halo=True, hw=1.2)
-for k, s_ in enumerate(('Every place in this issue, with a line from', 'its story and the pages to turn to.')):
+o.append(f'<rect x="6.0" y="34.2" width="56" height="8.6" fill="{CRUMB}"/>')   # plain ground, so no frontier runs through the words
+for k, s_ in enumerate(('The places in this issue, with a line from', 'each story and the pages to turn to.')):
     text(o, 6.6, 37.5 + k * 3.8, s_, 3.0, 'start', 'Newsreader', 400, SOFT, italic=True, halo=True)
 KX, KY, KW, KH = [float(v) for v in os.environ.get('KEYBOX', '6,352,144,62').split(',')]
 o.append(f'<rect x="{KX:.2f}" y="{KY:.2f}" width="{KW:.2f}" height="{KH:.2f}" fill="#fff" stroke="{INK}" stroke-width="0.35"/>')
@@ -450,7 +460,7 @@ def krow(i, draw, s1, s2=None):
     draw(x, y)
     text(o, x + 6, y + (0.9 if not s2 else -0.4), s1, 2.4, 'start', 'Newsreader', 400, INK)
     if s2: text(o, x + 6, y + 2.4, s2, 2.4, 'start', 'Newsreader', 400, INK)
-krow(0, lambda x, y: marker(x, y, 3, 2.1, 2.5), 'a place in this issue: its line', 'and pages are in the sea nearby')
+krow(0, lambda x, y: marker(x, y, 3, 2.1, 2.5), 'a place in this issue: its line', 'and pages are in the lists')
 krow(1, lambda x, y: (o.append(f'<rect x="{x-4.4:.2f}" y="{y-1.2:.2f}" width="2.4" height="2.4" fill="{INK}"/>'),
                       o.append(f'<circle cx="{x+1.8:.2f}" cy="{y:.2f}" r="0.75" fill="{INK}"/>')), 'the capital; a town')
 krow(2, lambda x, y: o.append(f'<line x1="{x-4:.2f}" y1="{y:.2f}" x2="{x+3:.2f}" y2="{y:.2f}" stroke="{INK}" stroke-width="0.45"/>'),
@@ -460,7 +470,7 @@ krow(3, lambda x, y: o.append(f'<line x1="{x-4:.2f}" y1="{y:.2f}" x2="{x+3:.2f}"
 krow(4, lambda x, y: o.append(f'<line x1="{x-4:.2f}" y1="{y:.2f}" x2="{x+3:.2f}" y2="{y:.2f}" stroke="{RED}" stroke-width="0.5" stroke-dasharray="0.3,0.8"/>'),
      'Line of Actual Control:', 'India and China')
 krow(5, lambda x, y: o.append(f'<rect x="{x-4:.2f}" y="{y-1.8:.2f}" width="7" height="3.6" fill="url(#hpk)" stroke="{PALE}" stroke-width="0.2"/>'),
-     'claimed by India, held by', 'Pakistan or China (page 9)')
+     'claimed by India, held by', 'Pakistan or China')
 o.append(f'<line x1="{KX+52:.2f}" y1="{KY+8:.2f}" x2="{KX+52:.2f}" y2="{KY+KH-3:.2f}" stroke="{PALE}" stroke-width="0.25"/>')
 c2 = KX + 55
 hy = KY + 11.0

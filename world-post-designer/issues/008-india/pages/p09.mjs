@@ -1,7 +1,7 @@
 // Issue 008 · page 9 · THE MAP, right half of the spread (rebuilt after the independent review, 30 Dec 2026). The map runs
 // across both pages: one drawing, drawings/wall_map.py with drawings/wall_places.json, 624 x 426 mm, cut at the fold. Its
-// right-hand strip (page x 168-322) is left white for three boxes set here: the far north enlarged, with the three lines; one
-// clock; the rains. The places' hooks are on the map itself; each was checked against the page it cites (see wall_places.json).
+// right-hand strip (page x 168-322) is left white for three boxes set here: one clock, with a drawn map of sunrise; the rains; the
+// three lines in the north (the enlarged inset was dropped after the second review: the lines are on the big map). The places' hooks are on the map itself; each was checked against the page it cites (see wall_places.json).
 // Sources (all read at source this round unless stated):
 // - Cease-fire line agreement, Karachi, 27 July 1949 (UNCIP, annex 26), as printed in P. L. Lakhanpal, Essential Documents
 //   and Notes on Kashmir Dispute, Delhi 1965, pp. 177-179 (archive.org vaze-essential-documents-and-notes-on-kashmir-dispute-b,
@@ -27,36 +27,42 @@
 // - Page 5's twenty-two feet: Yule, August 1841, 264 inches in the month, as page 5 prints it. Page 3: Subandhu's frogs.
 // - The clock: our calculation (scripts M_clock.py, V4_almanac.py), 15 August, sea-level horizon: east tip (27.995 N 97.362 E)
 //   rises 4.30, sets 5.39 p.m.; west tip (23.613 N 68.143 E) 6.32 and 7.30 p.m.; New Delhi 5.50. IST = UTC + 5.30.
+// - The sunrise lines: drawings/p09_sunrise.py, the same NOAA equations.
+// - Garden time: [via search, 30 Dec 2026, not read at source: the news sites are outside this session's network] several
+//   independent accounts (Deccan Herald opinion page, The National, Newstrack, Wikipedia "Indian Standard Time" and "Time in India")
+//   say Assam's tea estates have by a custom of British days kept "garden time" (bagan time), an hour ahead of IST; some say it is
+//   not kept everywhere now. So the copy says "many" and "have long".
 
-const NORTH = `The black line round India is the frontier India claims. India holds the plain ground inside it; the hatched ground in the north is held by Pakistan or by China. The dashed red line is the Line of Control with Pakistan. It began as a ceasefire line, agreed at Karachi on 27 July 1949, which went from village to pass to numbered summit as far as Chalunka, and then said only “thence north to the glaciers”. Both countries claim the Siachen Glacier beyond its end, and Indian soldiers are posted on it.
-The dotted line is the Line of Actual Control with China. In 2000 India’s government told Parliament that the two sides “have differences in perception” of where it runs. Under an Indian Act of 1961, questioning “the territorial integrity or frontiers of India” in a way likely to harm its safety or security can bring up to three years in jail.`;
+const CLOCK = `India keeps one time from end to end, five and a half hours ahead of Greenwich. But it spans almost thirty degrees of longitude, and the Earth takes four minutes to turn through each. On Independence Day the Sun is up over the eastern tip of Arunachal Pradesh at half past four. In Kutch, by the same clock, there are still two hours of night to go.
+The tea gardens of Assam found their own answer. By a custom that goes back to the British planters, many have long kept “garden time”, an hour ahead of the rest of the country, so that the day’s picking starts nearer the light. On a garden that keeps it, nine o’clock is eight o’clock at the railway station.`;
 
-const CLOCK = `All India keeps one time, Indian Standard Time, five and a half hours ahead of Greenwich: the clock of the meridian 82½ degrees east, which runs down the middle of the country. But India spans almost thirty degrees of longitude, from 68° east in Kutch to 97° east in Arunachal Pradesh, and the Earth turns through a degree every four minutes. So the Sun keeps hours of its own. On Independence Day it rises over the eastern tip about two hours before it rises over the western one, and sets there nearly two hours sooner.`;
+const RAINS = `The dashed arrows on the map are the south-west monsoon, the wind that brings the summer rains in from the sea. It usually reaches Kerala around the start of June, and has normally covered the country by early July. In four months India gets “more than 75 %” of its year’s rain, says the government’s statistical year book. Subandhu pictured the rains playing chess with frogs (page 3). At Cherrapunji, in August 1841, a gauge caught twenty-two feet in the month (page 5).`;
 
-const RAINS = `The dashed arrows on the map are the south-west monsoon, the wind that carries the summer rains in from the sea. It usually reaches Kerala around the start of June, has normally covered the whole country by early July, and from mid-September begins to withdraw. In those four months India gets about three-quarters of its year’s rain: “more than 75 %”, in the words of the government’s statistical year book. Subandhu pictured the rains playing chess with frogs (page 3); at Cherrapunji, in August 1841, a gauge caught twenty-two feet of rain in the month (page 5).`;
+const NORTH = `The black line round India on our map is the frontier India claims. India holds the plain ground inside it; the hatched ground in the north is held by Pakistan or by China.
+The dashed line is the Line of Control with Pakistan. It began as a ceasefire line, agreed at Karachi in 1949, which ran from village to pass to numbered summit as far as Chalunka on the Shyok river, and then said only “thence north to the glaciers”. Both countries claim the Siachen, beyond where the words gave out, and Indian soldiers are posted on it.
+The dotted line is the Line of Actual Control with China. The two sides, India’s government told Parliament in 2000, “have differences in perception” of where it runs.`;
 
 const X = 170, W = 150;                   // the white strip of the map, inside the hairline at x 168
+const box = (y, h, text) => ({ add: { type: 'body', x: X, y, w: W, h, columns: 2, gutter: 4.5, size: 10, leading: 1.4, dropcap: false, indent: true, justify: false, text } });
 export default {
   template: 'blank',
   _layout: [
-    { add: { type: 'sectionhead', x: 10, y: 19, w: 312, h: 15, text: 'THE MAP', sub: 'The frontier in the north, one clock for the whole country, and the rains' } },
-    { add: { type: 'image', x: 10, y: 38, w: 312, h: 426, img: 'p09-map', fit: 'contain', treatment: 'none', showCaption: false,
+    { add: { type: 'sectionhead', x: 10, y: 19, w: 312, h: 15, text: 'THE MAP', sub: 'One clock and three sunrises, the rains, and three lines in the north' } },
+    { add: { type: 'image', x: 10, y: 38, w: 312, h: 426, img: 'p09-map', fit: 'cover', treatment: 'none', showCaption: false,
       credit: 'MAP: THE WORLD POST · FRONTIERS, LINES, RIVERS: NATURAL EARTH · PLACES AND HEIGHTS: GEONAMES (CC BY 4.0)' } },
 
-    { add: { type: 'kicker', x: X, y: 40, w: W, h: 6, text: 'THE FRONTIER ON OUR MAP', color: 'red' } },
-    { add: { type: 'headline', x: X, y: 46, w: W, h: 11, size: 24, text: 'Three lines in the north' } },
-    { add: { type: 'image', x: X, y: 58, w: W, h: 108.6, img: 'p09-north', fit: 'contain', treatment: 'none', showCaption: false,
-      credit: 'MAP: THE WORLD POST · FRONTIERS, LINES, GLACIERS: NATURAL EARTH · PLACES: GEONAMES (CC BY 4.0)' } },
-    { add: { type: 'body', x: X, y: 170, w: W, h: 56, columns: 2, gutter: 4.5, size: 9.4, leading: 1.4, dropcap: false, indent: true, justify: false, text: NORTH } },
+    { add: { type: 'kicker', x: X, y: 40, w: W, h: 6, text: 'ONE CLOCK FOR ALL INDIA', color: '#B5121B' } },
+    { add: { type: 'headline', x: X, y: 46, w: W, h: 11, size: 24, text: 'In the east, the Sun is two hours early' } },
+    { add: { type: 'image', x: X, y: 60, w: W, h: 146, img: 'p09-sunrise', fit: 'cover', treatment: 'none', showCaption: false,
+      credit: 'DRAWING: THE WORLD POST · OUTLINE: NATURAL EARTH' } },
+    box(212, 48, CLOCK),
 
-    { add: { type: 'kicker', x: X, y: 233, w: W, h: 6, text: 'ONE CLOCK FOR ALL INDIA', color: 'ink' } },
-    { add: { type: 'image', x: X, y: 240, w: W, h: 38, img: 'p09-clock', fit: 'contain', treatment: 'none', showCaption: false,
+    { add: { type: 'kicker', x: X, y: 266, w: W, h: 6, text: 'THE RAINS', color: 'ink' } },
+    { add: { type: 'image', x: X, y: 273, w: W, h: 26, img: 'p09-rain', fit: 'cover', treatment: 'none', showCaption: false,
       credit: 'DRAWING: THE WORLD POST' } },
-    { add: { type: 'body', x: X, y: 281, w: W, h: 34, columns: 2, gutter: 4.5, size: 9.4, leading: 1.4, dropcap: false, indent: true, justify: false, text: CLOCK } },
+    box(302, 36, RAINS),
 
-    { add: { type: 'kicker', x: X, y: 327, w: W, h: 6, text: 'THE RAINS', color: 'ink' } },
-    { add: { type: 'image', x: X, y: 334, w: W, h: 26, img: 'p09-rain', fit: 'contain', treatment: 'none', showCaption: false,
-      credit: 'DRAWING: THE WORLD POST' } },
-    { add: { type: 'body', x: X, y: 363, w: W, h: 34, columns: 2, gutter: 4.5, size: 9.4, leading: 1.4, dropcap: false, indent: true, justify: false, text: RAINS } }
+    { add: { type: 'kicker', x: X, y: 341, w: W, h: 6, text: 'THREE LINES IN THE NORTH', color: 'ink' } },
+    box(349, 49, NORTH)
   ]
 };

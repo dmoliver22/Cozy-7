@@ -55,7 +55,7 @@ if PART == 'frame':
             o.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="2.25" fill="{RED}"/>')
             o.append(f'<circle cx="{x - 0.7:.2f}" cy="{y - 0.75:.2f}" r="0.55" fill="{PINK}"/>')
     # the top line and the key along the foot
-    text(o, W / 2, 6.0, 'A ROSARY OF 100 BEADS, NOT 108, LIKE THE PUNDIT’S', 3.0, 'middle', 'Oswald', 500, INK, ls=0.35)
+    text(o, W / 2, 6.0, 'THE PUNDIT’S ROSARY: 100 BEADS, NOT THE USUAL 108', 3.0, 'middle', 'Oswald', 500, INK, ls=0.35)
     ky = H - 5.2
     o.append(f'<circle cx="8" cy="{ky - 1.05:.2f}" r="2.0" fill="{RED}"/>')
     text(o, 11.5, ky, 'each small bead: 100 paces', 3.0, 'start', 'Newsreader', 400, INK, italic=True)
@@ -92,21 +92,26 @@ else:
     o.append(f'<rect x="{a:.2f}" y="{LY - 0.9}" width="{b - a:.2f}" height="1.8" fill="{RED}"/>')
     ev = [  # date, line 1, line 2, side (1 below, -1 above), dy level
         (dt.date(1865, 1, 23), 'Bareilly, 23 Jan.', 'the counting starts', 1, 0),
-        (dt.date(1865, 3, 7), 'Kathmandu, 7 Mar.', '', 1, 1),
-        (dt.date(1865, 3, 28), 'Kirong, 28 Mar.', 'stopped, turns back', 1, 2),
+        (dt.date(1865, 3, 7), 'Kathmandu, 7 Mar.', '', 1, 2.1),
+        (dt.date(1865, 3, 28), 'Kirong, 28 Mar.', 'stopped, turns back', 1, 1.05),
         (dt.date(1865, 6, 3), 'out again, 3 June', 'dressed as a Ladakhi', 1, 0),
         (dt.date(1865, 10, 3), 'Tadum, 3 Oct.', 'joins a caravan', 1, 0),
         (dt.date(1866, 1, 10), 'LHASA, 10 JAN.', 'he stays three months', 1, 0),
         (dt.date(1866, 4, 21), 'leaves, 21 Apr.', '', 1, 1),
         (dt.date(1866, 6, 26), 'over the Himalaya', '26 June', 1, 0),
-        (dt.date(1866, 10, 27), 'survey headquarters', '27 Oct.', 1, 0),
+        (dt.date(1866, 10, 27), 'back at base', '27 Oct.', 1, 0),
     ]
     for d, l1, l2, side, lev in ev:
         x = X(d)
         big = 'LHASA' in l1
         o.append(f'<circle cx="{x:.2f}" cy="{LY}" r="{1.5 if big else 1.0}" fill="{RED if big else INK}"/>')
         y = LY + 6.2 + lev * 7.6
-        o.append(f'<line x1="{x:.2f}" y1="{LY + 1.2:.2f}" x2="{x:.2f}" y2="{y - 2.6:.2f}" stroke="{PALE}" stroke-width="0.25"/>')
+        o.append(f'<line x1="{x:.2f}" y1="{LY + 1.2:.2f}" x2="{x:.2f}" y2="{y - (2.6 if l1[:3] not in ('Kat', 'Kir') else -0.6):.2f}" stroke="{PALE}" stroke-width="0.25"/>')
+        if l1[:3] in ('Kat', 'Kir'):          # three weeks apart: one label to each side of its own line
+            sd = 1; an = 'end' if sd < 0 else 'start'
+            text(o, x + sd * 1.0, y, l1, 2.9, an, 'Newsreader', 600, INK)
+            if l2: text(o, x + sd * 1.0, y + 3.4, l2, 2.7, an, 'Newsreader', 400, SOFT, italic=True)
+            continue
         text(o, x, y, l1, 2.9, 'middle', 'Oswald' if big else 'Newsreader', 600 if big else 600, RED if big else INK)
         if l2: text(o, x, y + 3.4, l2, 2.7, 'middle', 'Newsreader', 400, SOFT, italic=True)
     # after: London

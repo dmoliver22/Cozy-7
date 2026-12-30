@@ -34,7 +34,8 @@ def rings():
                 x, y = pr(la, lo)
                 if last and abs(x - last[0]) + abs(y - last[1]) < 0.12: continue
                 pts.append((x, y)); last = (x, y)
-            if len(pts) > 2: yield pts
+            xs = [q[0] for q in pts]; ys = [q[1] for q in pts]
+            if len(pts) > 2 and (max(xs) - min(xs)) * (max(ys) - min(ys)) > 0.6: yield pts      # specks of islands left out
 
 R = list(rings())
 # coast: an ink line under the land, so frontiers between neighbours are covered by the fills and only the coast shows
@@ -73,10 +74,11 @@ o.append(f'<circle cx="{eli[0]:.2f}" cy="{eli[1]:.2f}" r="0.5" fill="{RED}"/>')
 # labels
 text(o, malindi[0] + 1.4, malindi[1] + 0.9, 'MALINDI', 2.3, 'start', 'Oswald', 600, INK, ls=0.25, halo=True)
 text(o, malindi[0] + 1.4, malindi[1] + 3.5, 'sailed 24 April 1498', 2.1, 'start', 'Newsreader', 400, INK, italic=True)
-text(o, calicut[0] + 1.5, calicut[1] + 1.0, 'CALICUT', 2.3, 'start', 'Oswald', 600, INK, ls=0.25, halo=SAND)
-text(o, calicut[0] + 1.5, calicut[1] + 3.6, '20 May', 2.1, 'start', 'Newsreader', 400, INK, italic=True, halo=SAND)
-text(o, eli[0] - 1.6, eli[1] - 2.6, 'MOUNT ELI, THE FIRST LAND', 2.0, 'end', 'Oswald', 500, RED, ls=0.2, halo=True)
-text(o, eli[0] - 1.6, eli[1] - 0.4, '18 May', 2.1, 'end', 'Newsreader', 400, RED, italic=True, halo=True)
+o.append(f'<line x1="{calicut[0]:.2f}" y1="{calicut[1] + 0.9:.2f}" x2="{calicut[0]:.2f}" y2="{calicut[1] + 8.0:.2f}" stroke="{INK}" stroke-width="0.25"/>')
+text(o, calicut[0] - 0.8, calicut[1] + 7.2, 'CALICUT', 2.3, 'end', 'Oswald', 600, INK, ls=0.25, halo=True)
+text(o, calicut[0] - 0.8, calicut[1] + 9.8, '20 May', 2.1, 'end', 'Newsreader', 400, INK, italic=True, halo=True)
+text(o, eli[0] - 5.0, eli[1] - 3.0, 'MOUNT ELI, THE FIRST LAND', 2.2, 'end', 'Oswald', 500, RED, ls=0.2, halo=True)
+text(o, eli[0] - 5.0, eli[1] - 0.4, '18 May', 2.3, 'end', 'Newsreader', 400, RED, italic=True, halo=True)
 
 ax, ay = pr(8.5, 42.0)
 text(o, ax, ay, 'AFRICA', 2.4, 'middle', 'Oswald', 500, SOFT, ls=0.6)
@@ -88,7 +90,7 @@ text(o, sx, sy, 'Arabian Sea', 2.6, 'middle', 'Newsreader', 400, SOFT, italic=Tr
 # the twenty-three days, along the open sea
 mx, my = pr(-3.0, 63.0)
 text(o, mx, my, '“NO LAND FOR TWENTY-THREE DAYS”', 2.0, 'middle', 'Oswald', 500, RED, ls=0.2)
-text(o, W - 1.4, H - 1.6, 'The course across is our sketch: the journal gives none', 2.0, 'end', 'Newsreader', 400, SOFT, italic=True)
+text(o, W - 1.4, H - 2.6, 'The course across is our sketch: the journal gives none', 2.0, 'end', 'Newsreader', 400, SOFT, italic=True)
 
-o.append(f'<rect x="0.15" y="0.15" width="{W - 0.3:.2f}" height="{H - 0.3:.2f}" fill="none" stroke="{INK}" stroke-width="0.3"/>')
+0 and o.append(f'<rect x="0.15" y="0.15" width="{W - 0.3:.2f}" height="{H - 0.3:.2f}" fill="none" stroke="{INK}" stroke-width="0.3"/>')
 finish(o, os.sys.argv[1], 'p16-crossing')

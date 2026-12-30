@@ -41,7 +41,7 @@ def fig_bungalow(x, y, w):
     h = 21.0
     cx = x + w / 2
     gy = y + h - 1.0                                  # ground
-    ln(x + 1, gy, x + w - 1, gy, 0.3)
+    ln(cx - 19, gy, cx + 19, gy, 0.3)
     wx0, wx1, wy = cx - 15, cx + 15, gy - 8.5         # walls / verandah line
     ex0, ex1, ey = cx - 18.5, cx + 18.5, wy - 0.6     # eaves overhang
     apex = (cx, y + 1.5)
@@ -114,7 +114,6 @@ ENTRIES = [
     '**CHIT,** _s._ “A letter or note; also a certificate given to a servant … a pass.” Hind. _chitthi_. In 1785 a Calcutta advertisement told ladies and gentlemen wanting drawing lessons from a Mr Hone that they “may know his terms by sending a Chit”.',
     '**CURRY,** _s._ Tamil _kari_, “sauce”: in India a little of it “gives a flavour to a large mess of rice”. “In England the proportions of rice and ‘kitchen’ are usually reversed.”',
     '**DUNGAREE,** _s._ A coarse cotton cloth; in 1886 “the word is not in any dictionary that we know.” [1903: from cloth sold by the Dongari fort in Bombay; _dongari_, “a little hill”.]',
-    '**GRIFFIN,** _s._ “One newly arrived in India, and unaccustomed to Indian ways and peculiarities: a Johnny Newcome. The origin of the phrase is unknown to us.”',
     '**HOBSON-JOBSON,** _s._ “A native festal excitement … but especially the Moharram ceremonies”: the British soldier’s version of the mourners’ cry “_Ya Hasan! Ya Hosain!_” Hence the name of this dictionary.',
     '**JUGGERNAUT,** _n.p._ Skt. _Jagannatha_, “Lord of the Universe”, the god of the temple at Puri, dragged out in procession “on a monstrous car”. The old belief that pilgrims often threw themselves under its wheels “was greatly exaggerated”.',
     '**JUNGLE,** _s._ Hind. _jangal_: “in strictness only waste, uncultivated ground”. In English, “a forest; a thicket; a tangled wilderness”.',
@@ -144,7 +143,8 @@ def blocks():
             out.append([('line', l, 0 if i == 0 else 2.2) for i, l in enumerate(ls)])
     return out
 
-def figh(name, caps): return {'bungalow': 21.0, 'pyjamas': 25.0, 'teapoy': 21.0}[name] + 2.6 + len(caps) * 3.3
+SC = {'bungalow': 1.2, 'pyjamas': 1.55, 'teapoy': 1.35}       # how much each figure is enlarged
+def figh(name, caps): return {'bungalow': 21.0, 'pyjamas': 25.0, 'teapoy': 21.0}[name] * SC[name] + 2.6 + len(caps) * 3.3
 
 def flow(lim1, draw=False):
     col, y, lim = 0, TOP + SZ, lim1
@@ -157,7 +157,8 @@ def flow(lim1, draw=False):
                     end1 = end1 or y; col += 1; y, lim = TOP + SZ, BOT
                     if col > 1: return None
                 if draw:
-                    x = COLS[col]; fh = FIGS[it[1]][0](x, y - SZ + 0.6, CW); yy = y - SZ + 0.6 + fh + 2.6
+                    x = COLS[col]; k_ = SC[it[1]]; gx_, gy_ = x + CW / 2, y - SZ + 0.6
+                    o.append(f'<g transform="translate({gx_:.2f},{gy_:.2f}) scale({k_}) translate({-gx_:.2f},{-gy_:.2f})">'); fh = FIGS[it[1]][0](x, gy_, CW) * k_; o.append('</g>'); yy = y - SZ + 0.6 + fh + 2.6
                     for cl in it[2]: emit(o, cl, x, yy, FIG_CAP, fill=SOFT); yy += 3.3
                 y = y - SZ + 0.6 + hh + SZ
             else:
