@@ -2,7 +2,7 @@
  "names": [
   [
    "UGANDA",
-   40,
+   50,
    140,
    7,
    "Oswald",
@@ -14,8 +14,8 @@
   ],
   [
    "TANZANIA",
-   56,
-   392,
+   48,
+   378,
    7,
    "Oswald",
    500,
@@ -26,7 +26,7 @@
   ],
   [
    "ETHIOPIA",
-   262,
+   272,
    17,
    7,
    "Oswald",
@@ -38,8 +38,8 @@
   ],
   [
    "SOMALIA",
-   437,
-   182,
+   452,
+   178,
    7,
    "Oswald",
    500,
@@ -50,9 +50,9 @@
   ],
   [
    "Indian Ocean",
-   560,
-   262,
-   9,
+   584,
+   376,
+   8,
    "Newsreader",
    400,
    "P",
@@ -62,20 +62,20 @@
   ],
   [
    "Lake Victoria",
-   62,
+   72,
    246,
    5.6,
    "Newsreader",
    400,
-   "W",
+   "I",
    0.6,
    0,
    1
   ],
   [
    "Tana",
-   327,
-   218.6,
+   343,
+   214,
    3.2,
    "Newsreader",
    400,
@@ -86,7 +86,7 @@
   ],
   [
    "Turkwel",
-   170,
+   172.6,
    122,
    3.0,
    "Newsreader",
@@ -98,19 +98,19 @@
   ],
   [
    "Lake Turkana",
-   192.8,
+   202.8,
    66,
    3.6,
    "Newsreader",
    400,
-   "W",
+   "I",
    0.3,
    90,
    1
   ],
   [
    "Galana",
-   326,
+   336,
    344,
    3.2,
    "Newsreader",
@@ -122,7 +122,7 @@
   ],
   [
    "SOUTH SUDAN",
-   40,
+   50,
    36,
    5,
    "Oswald",
@@ -134,7 +134,7 @@
   ],
   [
    "Ilemi Triangle: run by Kenya,",
-   96,
+   106,
    15,
    3.3,
    "Newsreader",
@@ -146,7 +146,7 @@
   ],
   [
    "claimed by South Sudan",
-   96,
+   106,
    19.2,
    3.3,
    "Newsreader",
@@ -158,7 +158,7 @@
   ],
   [
    "Kilimanjaro, 5,895 m",
-   244.0,
+   254.0,
    353.2,
    2.8,
    "Newsreader",
@@ -170,13 +170,37 @@
   ],
   [
    "(in Tanzania)",
-   244.0,
+   254.0,
    356.8,
    2.8,
    "Newsreader",
    400,
    "I",
    0,
+   0,
+   1
+  ],
+  [
+   "Great Rift Valley",
+   212.5,
+   158,
+   4.0,
+   "Newsreader",
+   400,
+   "I",
+   0.7,
+   -82,
+   1
+  ],
+  [
+   "Maasai Mara",
+   176,
+   287,
+   3.4,
+   "Newsreader",
+   400,
+   "I",
+   0.2,
    0,
    1
   ]
@@ -198,7 +222,7 @@
    "Nyeri",
    -0.4201,
    36.9476,
-   "w"
+   "e"
   ],
   [
    "Garissa",
@@ -207,22 +231,20 @@
    "e"
   ],
   [
-   "Wajir",
-   1.7471,
-   40.0573,
-   "e"
-  ],
-  [
    "Mandera",
    3.9373,
    41.8569,
-   "e"
+   "e",
+   1.0,
+   2.6
   ],
   [
    "Moyale",
    3.5266,
    39.0561,
-   "s"
+   "e",
+   0.6,
+   3.0
   ],
   [
    "Lodwar",
@@ -314,17 +336,10 @@
    "Kericho",
    -0.3677,
    35.2831,
-   "e",
-   0.6
+   "e"
   ]
  ],
  "peaks": [
-  [
-   "Mount Kenya, 5,199 m",
-   -0.1525,
-   37.3083,
-   "e"
-  ],
   [
    "Mount Elgon, 4,321 m",
    1.12,
@@ -336,12 +351,6 @@
    -3.0758,
    37.3533,
    "w"
-  ],
-  [
-   "",
-   -0.3203,
-   36.6048,
-   "e"
   ]
  ],
  "stories": [
@@ -351,8 +360,8 @@
     35.71441
    ],
    "label": [
-    98,
-    60
+    110,
+    58
    ],
    "icon": "cairn",
    "name": "Found on washing day",
@@ -361,7 +370,6 @@
     "A boy who died here about",
     "1.5 million years ago"
    ],
-   "elbow": [],
    "anchor": "end"
   },
   {
@@ -370,17 +378,16 @@
     35.26993
    ],
    "label": [
-    98,
+    110,
     98
    ],
    "icon": "medal",
    "name": "He got up",
    "page": "page 13",
    "lines": [
-    "Kipchoge Keino, who ran",
-    "to his own Olympic final"
+    "Kipchoge Keino, ill, ran",
+    "six races in eight days"
    ],
-   "elbow": [],
    "anchor": "end"
   },
   {
@@ -389,7 +396,7 @@
     35.098
    ],
    "label": [
-    92,
+    104,
     186
    ],
    "icon": "fire",
@@ -403,22 +410,27 @@
   },
   {
    "at": [
-    -0.36774,
-    35.28314
+    -1.2461,
+    36.8936
    ],
    "label": [
-    96,
-    276
+    112,
+    281
    ],
-   "icon": "cup",
-   "name": "A cup of tea",
+   "icon": "pot",
+   "name": "The man with the maize",
    "page": "page 14",
    "lines": [
-    "It came to Kenya from India",
-    "in 1903"
+    "He took his own food",
+    "to the election"
    ],
-   "dark": 1,
-   "anchor": "end"
+   "anchor": "end",
+   "elbow": [
+    [
+     238,
+     270
+    ]
+   ]
   },
   {
    "at": [
@@ -427,14 +439,14 @@
    ],
    "label": [
     178,
-    318
+    343
    ],
    "icon": "candle",
    "name": "The mothers who\nwould not go home",
    "page": "pages 1 and 2",
    "lines": [
-    "They lit fifty-two candles, one for each name",
-    "on the list that they had made"
+    "They lit a candle",
+    "for each prisoner"
    ],
    "anchor": "end"
   },
@@ -444,8 +456,8 @@
     36.96144
    ],
    "label": [
-    150,
-    350
+    180,
+    375
    ],
    "icon": "lamp",
    "name": "The boy who kept lions off",
@@ -458,12 +470,30 @@
   },
   {
    "at": [
+    -1.2833,
+    36.8167
+   ],
+   "label": [
+    186,
+    312
+   ],
+   "icon": "bag",
+   "name": "The doctor came by zebra",
+   "page": "page 3",
+   "lines": [
+    "He bought it in 1907 and rode",
+    "it to see his patients"
+   ],
+   "anchor": "end"
+  },
+  {
+   "at": [
     -1.95759,
     37.25673
    ],
    "label": [
-    214,
-    389
+    222,
+    400
    ],
    "icon": "station",
    "name": "“Lion fighting with station”",
@@ -480,15 +510,15 @@
     38.45846
    ],
    "label": [
-    282,
-    407
+    294,
+    404
    ],
    "icon": "bowl",
    "name": "A bowl from Tsavo",
    "page": "page 7",
    "lines": [
-    "The men who gave it to him",
-    "had planned to kill him"
+    "A present, five months",
+    "after the murder plot"
    ],
    "anchor": "end"
   },
@@ -498,16 +528,17 @@
     37.99086
    ],
    "label": [
-    318,
-    100
+    334,
+    97
    ],
    "icon": "honey",
-   "name": "The bird that told on the bees",
+   "name": "The bird that\ntold on the bees",
    "page": "page 3",
    "lines": [
     "It is still getting its own back"
    ],
-   "size": 5.1
+   "anchor": "start",
+   "size": 5.8
   },
   {
    "at": [
@@ -515,16 +546,17 @@
     37.30833
    ],
    "label": [
-    318,
-    166
+    334,
+    146
    ],
-   "icon": "snow",
-   "name": "Everybody knew but London",
-   "page": "page 6",
+   "icon": "pennants",
+   "name": "Two flags,\none mountain",
+   "page": "page 10",
    "lines": [
-    "There is snow on the equator"
+    "One was put up by men who had",
+    "broken out of prison to climb it"
    ],
-   "size": 5.1
+   "anchor": "start"
   },
   {
    "at": [
@@ -532,38 +564,18 @@
     37.07398
    ],
    "label": [
-    318,
-    196
+    356,
+    248
    ],
-   "icon": "pennants",
-   "name": "They broke out to climb it",
-   "page": "page 10",
+   "icon": "bowlhole",
+   "name": "The water that\ndoes not swirl",
+   "page": "page 3",
    "lines": [
-    "Then they broke back into prison"
+    "It turns the way",
+    "that you pour it"
    ],
-   "elbow": [
-    [
-     240,
-     200
-    ]
-   ]
-  },
-  {
-   "at": [
-    -1.36696,
-    38.01055
-   ],
-   "label": [
-    345,
-    250
-   ],
-   "icon": "tree",
-   "name": "The man under\nthe tree",
-   "page": "page 6",
-   "lines": [
-    "A chief told him",
-    "where to look"
-   ]
+   "anchor": "start",
+   "size": 5.3
   },
   {
    "at": [
@@ -571,16 +583,16 @@
     40.03341
    ],
    "label": [
-    470,
-    282
+    486,
+    284
    ],
    "icon": "box",
    "name": "The files they did not burn",
    "page": "page 11",
    "lines": [
-    "Eleven men died here on",
-    "one day in March 1959"
+    "Eleven men were beaten to death here"
    ],
+   "anchor": "start",
    "dark": 1
   },
   {
@@ -589,15 +601,16 @@
     40.90201
    ],
    "label": [
-    470,
-    308
+    486,
+    303
    ],
    "icon": "tent",
-   "name": "A lady in a tent",
+   "name": "There is a lady in the tent",
    "page": "page 3",
    "lines": [
     "Taking the air in Lamu"
    ],
+   "anchor": "start",
    "dark": 1
   },
   {
@@ -606,8 +619,8 @@
     40.213
    ],
    "label": [
-    440,
-    340
+    438,
+    335
    ],
    "icon": "satellite",
    "name": "A satellite called Freedom",
@@ -616,6 +629,7 @@
     "It went up from a platform",
     "off this coast in 1970"
    ],
+   "anchor": "start",
    "dark": 1
   },
   {
@@ -624,16 +638,17 @@
     40.11692
    ],
    "label": [
-    440,
-    364
+    444,
+    356
    ],
    "icon": "present",
-   "name": "What use is a giraffe?",
+   "name": "A giraffe and a pilot",
    "page": "page 4",
    "lines": [
-    "One went from here to the",
-    "emperor of China in 1415"
+    "One went to the emperor of China,",
+    "and the other was taken to India"
    ],
+   "anchor": "start",
    "dark": 1
   },
   {
@@ -642,17 +657,36 @@
     39.736
    ],
    "label": [
-    432,
-    388
+    438,
+    377
    ],
    "icon": "grave",
    "name": "Somebody tucked the child in",
    "page": "page 5",
    "lines": [
-    "A small grave in a cave,",
-    "78,000 years old"
+    "A small grave, 78,000 years old"
    ],
+   "anchor": "start",
    "dark": 1
+  },
+  {
+   "at": [
+    -4.05,
+    39.67
+   ],
+   "label": [
+    430,
+    394
+   ],
+   "icon": "cloth",
+   "name": "Don’t say it. Wear it",
+   "page": "page 6",
+   "lines": [
+    "How to quarrel without a word"
+   ],
+   "anchor": "start",
+   "dark": 1,
+   "elbow": []
   },
   {
    "at": [
@@ -669,6 +703,7 @@
    "lines": [
     "Fort Jesus, 1697"
    ],
+   "anchor": "start",
    "dark": 1
   }
  ]

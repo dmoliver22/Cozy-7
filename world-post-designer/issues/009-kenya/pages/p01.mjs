@@ -31,7 +31,7 @@ const teasers = TEASERS.flatMap(([img, k, t, pg], i) => {
   return [
     { add: { type: 'image', x, y: 409, w: 29, h: 40, img, fit: 'cover', showCaption: false, caption: '', credit: '' } },
     { add: { type: 'kicker', x: x + 32, y: 408.5, w: 43, h: 9, style: 'plain', size: 6.8, color: '#B5121B', text: k } },
-    { add: { type: 'headline', x: x + 32, y: 417, w: 45, h: 27, size: 17.5, leading: 1.02, text: t } },
+    { add: { type: 'headline', x: x + 32, y: 417, w: 43, h: 27, size: 16.5, leading: 1.02, text: t } },
     { add: { type: 'kicker', x: x + 32, y: 444.4, w: 43, h: 5, style: 'plain', size: 7.6, color: 'ink', text: `PAGE ${pg}` } },
   ];
 });

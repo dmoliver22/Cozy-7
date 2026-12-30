@@ -13,7 +13,7 @@ It was a bit of a skull. They “made a celebratory pot of tea”. Kimeu told Ri
 When the digging started there was nothing for an hour or so, and then there was a great deal. The roof of the mouth lay in the ground with a small acacia tree growing through it. Schoolboys came at weekends and carried earth to the sieves, for five shillings a day “and all they could eat”.
 What came out was a boy of eight or nine. He was already 1.6 metres tall. He had been there for about a million and a half years, and nobody knows how he died.
 Kimeu’s father kept goats. When Leakey’s father hired him in 1960 he was 21. “I thought we were coming to dig some graves of dead people,” he said, and to his people, the Kamba, touching the dead was a serious wrong. He went. By 1985 a newspaper in Jordan was calling him “the world’s greatest fossil finder”.
-He died in July 2022. In 1994, at a place called Kanapoi, he had held some teeth that were older still, about four million years old. This is what he said.`;
+In 1994, at a place called Kanapoi, he held some teeth that were older still, about four million years old. This is what he said.`;
 const CHILD = `In 2017 Emmanuel Ndiema’s team came to a small round patch of earth that was the wrong colour. It was three metres down in Panga ya Saidi, a cave fifteen kilometres from the sea. The Mijikenda, who live there, hold the cave sacred, and the people of the place had said that the team might dig.
 There were bones in the patch, and they were too soft to lift. “We weren’t sure what we had found,” says Ndiema, who is at the National Museums of Kenya. “The bones were just too delicate to study in the field.”
 So they lifted the ground. They covered the whole patch in plaster and took it out in one block. It went to Nairobi, and later to a laboratory at Burgos, in Spain. When two teeth came to light, they began to think that this was a person.
@@ -28,9 +28,10 @@ export default {
     { add: { type: 'kicker', x: 10, y: 38, w: 136, h: 5, color: '#B5121B', text: 'ABOUT 1.5 MILLION YEARS AGO' } },
     { add: { type: 'headline', x: 10, y: 44, w: 136, h: 43, size: 51, leading: 1.0, text: 'He went for a walk on washing day' } },
     { add: { type: 'image', x: 10, y: 90, w: 136, h: 148, img: 'p05-lake', fit: 'cover',
-      caption: 'The south end of Lake Turkana, seen from the space station in 2025. The boy lay near the western shore, beyond the top of the picture.', credit: 'NASA · PUBLIC DOMAIN' } },
-    { add: { type: 'body', x: 10, y: 243, w: 136, h: 158, columns: 2, gutter: 4, size: 11.1, leading: 1.38, justify: false, dropcap: true, text: BOY } },
-    { add: { type: 'headline', x: 10, y: 405, w: 136, h: 41, size: 46, leading: 1.02, color: '#B5121B', text: '“Surely this is where we come from.”' } },
+      caption: 'The south end of Lake Turkana, from the space station, 2025. The boy lay farther up the western shore.', credit: 'NASA · PUBLIC DOMAIN' } },
+    { add: { type: 'body', x: 10, y: 242, w: 136, h: 159, columns: 2, gutter: 4, size: 11.1, leading: 1.38, justify: false, dropcap: true, text: BOY } },
+    { add: { type: 'headline', x: 10, y: 403, w: 136, h: 36, size: 45, leading: 1.0, color: '#B5121B', text: '“Surely this is where we come from.”' } },
+    { add: { type: 'body', x: 10, y: 438.5, w: 136, h: 7, columns: 1, size: 11, leading: 1.3, justify: false, dropcap: false, text: 'Kamoya Kimeu, who died in July 2022' } },
     { add: { type: 'image', x: 150, y: 37, w: 32, h: 408, img: 'p05-years', fit: 'cover', showCaption: false, caption: '', credit: '' } },
     { add: { type: 'kicker', x: 186, y: 38, w: 136, h: 5, color: '#B5121B', text: 'ABOUT 78,000 YEARS AGO' } },
     { add: { type: 'headline', x: 186, y: 44, w: 136, h: 43, size: 51, leading: 1.0, text: 'Somebody tucked the child in' } },

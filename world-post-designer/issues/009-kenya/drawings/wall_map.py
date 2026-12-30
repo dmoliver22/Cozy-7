@@ -1,5 +1,5 @@
-"""Issue 009 pages 8-9: the wall map of Kenya, drawn as one picture 624 x 426 mm and cut in two at x = 312 (38.94 E; no
-story stands within 8 mm of the fold). Mercator, 1:2,700,000 on the equator (0.4 per cent larger at 5 degrees).
+"""Issue 009 pages 8-9: the wall map of Kenya, drawn as one picture 644 x 426 mm and cut in two at x = 322 (38.94 E), so that it runs
+through the fold: pages 8 and 9 are one sheet of paper (no word stands within 8 mm of the fold). Mercator, 1:2,700,000 on the equator (0.4 per cent larger at 5 degrees).
 
 Every story in the issue is written beside its own place, with its page and a small drawing; there is no list to look up.
 
@@ -11,14 +11,14 @@ Data (all in geoprep/, with the scripts that made them):
 - Lakes and the Tana: Natural Earth. Athi-Galana, Tsavo, Mara, Turkwel, Kerio: build_rivers.py, courses approximate.
   Naivasha, Nakuru, Elmenteita, Baringo, Bogoria, Magadi: small shapes at their GeoNames positions, sizes approximate.
 - The Uganda Railway, Mombasa to Port Florence (Kisumu), finished 1901: straight between its stations (GeoNames).
-Inputs: wall_places.json. Usage: wall_map.py out.svg (SIZE=624x426)."""
+Inputs: wall_places.json. Usage: wall_map.py out.svg (SIZE=644x426)."""
 import json, math, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from common import start, finish, text, P, INK, RED, SOFT, PALE, SAND, CRUMB, CLAY, GRAVEL, PINK
-OUT = sys.argv[1]; W, H, o = start('624x426'); del o[2]
+OUT = sys.argv[1]; W, H, o = start('644x426'); del o[2]
 GP = HERE + '/geoprep/'
 MMD = 111.32 / 2.7                                   # mm per degree of longitude
-X0, LON0, TOP = 104.0, 33.894, 12.0
+X0, LON0, TOP = 114.0, 33.894, 12.0
 def my(lat): return math.degrees(math.log(math.tan(math.pi / 4 + math.radians(lat) / 2)))
 def pr(lat, lon): return X0 + (lon - LON0) * MMD, TOP + (my(5.06) - my(lat)) * MMD
 def load(n): return json.load(open(GP + n, encoding='utf-8'))['features']
@@ -40,11 +40,11 @@ def pline(coords): return P([pr(la, lo) for lo, la, *_ in coords])
 ke = load('kenya.geojson')[0]['geometry']; KD = gd(ke)
 nb = load('neighbours_wide.geojson'); ND = ' '.join(gd(f['geometry']) for f in nb)
 water = load('water.geojson'); lakes = [f for f in water if f['properties']['kind'] == 'lake']
-LD = ' '.join(gd(f['geometry']) for f in lakes if f['properties']['name'] != 'Lake Lembeni')
+LD = ' '.join(gd(f['geometry']) for f in lakes if f['properties']['name'] not in ('Lake Lembeni', 'Lake Eyasi'))
 rel = {f['properties']['above']: f['geometry'] for f in load('relief.geojson')}
 ilemi = load('ilemi.geojson')[0]['geometry']
 o.append(f'<defs><clipPath id="fr"><rect width="{W}" height="{H}"/></clipPath><clipPath id="ke"><path d="{KD}" clip-rule="evenodd"/></clipPath>'
-         f'<clipPath id="land"><path d="{ND}"/></clipPath><clipPath id="lk"><path d="{LD}"/></clipPath>'
+         f'<clipPath id="land"><path d="{ND}"/></clipPath><clipPath id="sea"><path d="M0,0 H{W} V{H} H0 Z {ND} {KD}" clip-rule="evenodd"/></clipPath><clipPath id="lk"><path d="{LD}"/></clipPath>'
          f'<pattern id="dots" width="1.1" height="1.1" patternUnits="userSpaceOnUse"><circle cx="0.55" cy="0.55" r="0.2" fill="{SOFT}"/></pattern>'
          f'<pattern id="il" width="1.5" height="1.5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0.75" y1="0" x2="0.75" y2="1.5" stroke="{PALE}" stroke-width="0.3"/></pattern></defs>')
 o.append('<g clip-path="url(#fr)">')
@@ -63,10 +63,10 @@ for e, col in ((500, CLAY), (1000, GRAVEL), (1500, PALE), (2000, '#a39c8e'), (30
 o.append(f'<path d="{gd(ilemi)}" fill="{CRUMB}" fill-opacity="0.75"/><path d="{gd(ilemi)}" fill="url(#il)"/>')
 o.append('</g>')
 # lakes, with their own water lines
-o.append(f'<path d="{LD}" fill="{INK}"/><g clip-path="url(#lk)">')
+o.append(f'<path d="{LD}" fill="{PINK}"/><g clip-path="url(#lk)">')
 for w_, c in ((7.2, 0.14), (4.4, 0.17), (2.0, 0.2)):
-    o.append(f'<path d="{LD}" fill="none" stroke="{SOFT}" stroke-width="{w_}"/><path d="{LD}" fill="none" stroke="{INK}" stroke-width="{w_ - 2 * c:.2f}"/>')
-o.append(f'</g><path d="{LD}" fill="none" stroke="{SOFT}" stroke-width="0.3"/>')
+    o.append(f'<path d="{LD}" fill="none" stroke="{SOFT}" stroke-width="{w_}"/><path d="{LD}" fill="none" stroke="{PINK}" stroke-width="{w_ - 2 * c:.2f}"/>')
+o.append(f'</g><path d="{LD}" fill="none" stroke="{INK}" stroke-width="0.35"/>')
 # rivers
 for f in water:
     if f['properties']['kind'] == 'river' and f['properties']['name'] in ('Tana', 'Omo', 'Jubba', 'Pangani', 'Victoria Nile', ''):
@@ -81,12 +81,12 @@ for f in load('rivers.geojson'):
 for la, lo, w_, h_, rot in ((-0.7658, 36.3556, 4.6, 4.2, 0), (-0.4383, 36.2416, 1.9, 2.4, 0), (-0.3603, 36.0935, 2.3, 3.9, 0), (0.6466, 36.0637, 3.2, 7.4, 0),
                             (0.2594, 36.0939, 1.5, 6.2, -8), (-1.9012, 36.2700, 1.8, 10.0, 8)):
     x, y = pr(la, lo)
-    o.append(f'<ellipse cx="{x:.2f}" cy="{y:.2f}" rx="{w_/2}" ry="{h_/2}" transform="rotate({rot} {x:.2f} {y:.2f})" fill="{INK}" stroke="{SOFT}" stroke-width="0.3"/>')
+    o.append(f'<ellipse cx="{x:.2f}" cy="{y:.2f}" rx="{w_/2}" ry="{h_/2}" transform="rotate({rot} {x:.2f} {y:.2f})" fill="{PINK}" stroke="{INK}" stroke-width="0.35"/>')
 # the railway of 1901
 rail = [f for f in load('rivers.geojson') if f['properties']['kind'] == 'rail'][0]['geometry']['coordinates']
 o.append(f'<polyline points="{pline(rail)}" fill="none" stroke="{INK}" stroke-width="0.9"/><polyline points="{pline(rail)}" fill="none" stroke="#fff" stroke-width="0.5" stroke-dasharray="2.2,2.2" stroke-linecap="butt"/>')
 # borders
-o.append(f'<path d="{KD}" fill="none" stroke="{INK}" stroke-width="0.9"/><g clip-path="url(#lk)"><path d="{KD}" fill="none" stroke="#fff" stroke-width="0.6"/></g>')
+o.append(f'<path d="{KD}" fill="none" stroke="{INK}" stroke-width="0.9"/>')
 for f in load('lines.geojson'):
     k = f['properties']['kind']; pts = pline(f['geometry']['coordinates'])
     if k == 'dashed':
@@ -95,7 +95,8 @@ for f in load('lines.geojson'):
         o.append(f'<polyline points="{pts}" fill="none" stroke="{PALE}" stroke-width="0.85" stroke-dasharray="0.01,1.9"/>')
 # the equator, across both pages
 ex, ey = pr(0, 34)
-o.append(f'<line x1="0" y1="{ey:.2f}" x2="{W}" y2="{ey:.2f}" stroke="{RED}" stroke-width="0.4"/>')
+o.append(f'<line x1="0" y1="{ey:.2f}" x2="{W}" y2="{ey:.2f}" stroke="{INK}" stroke-width="0.4" stroke-dasharray="3,1.6" stroke-linecap="butt"/>')
+o.append(f'<g clip-path="url(#sea)"><line x1="0" y1="{ey:.2f}" x2="{W}" y2="{ey:.2f}" stroke="#fff" stroke-width="0.4" stroke-dasharray="3,1.6" stroke-linecap="butt"/></g>')
 for lat in (-4, -2, 2, 4):
     y = pr(lat, 34)[1]; o.append(f'<line x1="0" y1="{y:.2f}" x2="2.5" y2="{y:.2f}" stroke="{SOFT}" stroke-width="0.3"/><line x1="{W-2.5}" y1="{y:.2f}" x2="{W}" y2="{y:.2f}" stroke="{SOFT}" stroke-width="0.3"/>')
     text(o, 3.4, y + 0.8, f'{abs(lat)}°{"N" if lat > 0 else "S"}', 2.3, fam='Oswald', fill=SOFT)
@@ -109,14 +110,14 @@ for nm, la, lo, side, *off in J['towns']:
     if nm == 'Nairobi': o.append(f'<rect x="{x-1.7:.2f}" y="{y-1.7:.2f}" width="3.4" height="3.4" fill="{INK}" stroke="#fff" stroke-width="0.35"/>')
     else: o.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="0.85" fill="{INK}" stroke="#fff" stroke-width="0.25"/>')
     dx, dy, an = {'e': (1.9, 1.05, 'start'), 'w': (-1.9, 1.05, 'end'), 'n': (0, -1.9, 'middle'), 's': (0, 4.0, 'middle')}[side]
-    dx += off[0] if off else 0
-    if side != '-': text(o, x + dx, y + dy, nm, 3.6 if nm == 'Nairobi' else 2.9, an, 'Newsreader', 700 if nm == 'Nairobi' else 400, INK, halo=None)
+    dx += off[0] if off else 0; dy += off[1] if len(off) > 1 else 0
+    if side != '-': text(o, x + dx, y + dy, nm, 4.2 if nm == 'Nairobi' else 3.1, an, 'Newsreader', 700 if nm == 'Nairobi' else 400, INK, halo=None)
 # summits
 def peak(x, y, s=1.9):
     o.append(f'<path d="M{x-s:.2f},{y+s*0.72:.2f} L{x:.2f},{y-s:.2f} L{x+s:.2f},{y+s*0.72:.2f} Z" fill="{INK}" stroke="#fff" stroke-width="0.3"/>')
 for nm, la, lo, side in J['peaks']:
     x, y = pr(la, lo); peak(x, y)
-    if nm: text(o, x + (3.2 if side == 'e' else -2.6), y + 1.1, nm, 2.8, 'start' if side == 'e' else 'end', 'Newsreader', 400, INK, True, halo=None)
+    if nm: text(o, x + (3.2 if side == 'e' else -2.6), y + 1.1, nm, 3.1, 'start' if side == 'e' else 'end', 'Newsreader', 400, INK, True, halo=None)
 # the stories, each beside its place
 import wall_icons
 for s in J['stories']:
@@ -129,12 +130,13 @@ for s in J['stories']:
         ix = lx if an == 'start' else lx - 11
         o.append(f'<g transform="translate({ix} {ly-4.4}) scale(1.1)">'); wall_icons.ICONS[s['icon']](o, c, b); o.append('</g>'); tx = lx + sgn * 13.6
     else: tx = lx + sgn * 1.4
-    nm = s['name'].split('\n')
-    for k, ln in enumerate(nm): text(o, tx, ly + 5.5 * k, ln, s.get('size', 5.3), an, 'Fraunces', 700, c, halo=None if s.get('dark') else CRUMB, hw=0.9)
-    ly += 5.5 * (len(nm) - 1)
-    text(o, tx, ly + 4.3, s['page'].upper(), 2.8, an, 'Oswald', 600, RED if not s.get('dark') else PINK, ls=0.4)
-    for k, ln in enumerate(s['lines']): text(o, tx, ly + 8.6 + 4.0 * k, ln, 3.4, an, 'Newsreader', 400, c, True)
+    nm = s['name'].split('\n'); hl = None if s.get('dark') else s.get('halo', CRUMB)
+    for k, ln in enumerate(nm): text(o, tx, ly + 6.0 * k, ln, s.get('size', 5.8), an, 'Fraunces', 700, c, halo=hl, hw=1.0)
+    ly += 6.0 * (len(nm) - 1)
+    text(o, tx, ly + 4.7, s['page'].upper(), 3.1, an, 'Oswald', 600, RED if not s.get('dark') else PINK, ls=0.4, halo=hl, hw=0.9)
+    for k, ln in enumerate(s['lines']): text(o, tx, ly + 9.4 + 4.4 * k, ln, 3.8, an, 'Newsreader', 400, c, True, halo=hl, hw=0.9)
+x, y = pr(-0.15252, 37.30833); text(o, x - 0.6, y + 8.4, 'Mount Kenya, 5,199 m', 3.1, 'start', 'Newsreader', 400, INK, True)
 wall_icons.furniture(o, W, H, pr, ey, MMD)
 o.append('</g>')
-if os.environ.get('FOLD'): o.append(f'<line x1="312" y1="0" x2="312" y2="{H}" stroke="{RED}" stroke-width="0.3" stroke-dasharray="3 2"/>')
+if os.environ.get('FOLD'): o.append(f'<line x1="322" y1="0" x2="322" y2="{H}" stroke="{RED}" stroke-width="0.3" stroke-dasharray="3 2"/>')
 finish(o, OUT, 'wall_map')

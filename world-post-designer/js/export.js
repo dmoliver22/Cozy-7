@@ -83,7 +83,9 @@ window.WP = window.WP || {};
       let hasFolio = false;
       p.blocks.forEach((b) => {
         const name = (label[b.type] || { label: b.type }).label;
-        const outside = b.x < m - 0.05 || b.y < m - 0.05 || b.x + b.w > f.w - m + 0.05 || b.y + b.h > f.h - m + 0.05;
+        // A picture marked `fold: true` may run to the inner edge of its page, where it meets its other half on the facing page (a left page has an even number).
+        const left = b.fold && pi % 2 === 0 ? 0 : m, right = b.fold && pi % 2 === 1 ? 0 : m;
+        const outside = b.x < left - 0.05 || b.y < m - 0.05 || b.x + b.w > f.w - right + 0.05 || b.y + b.h > f.h - m + 0.05;
         const offPage = b.x < 0 || b.y < 0 || b.x + b.w > f.w || b.y + b.h > f.h;
         if (offPage) out.push({ level: 'error', page: pi, blockId: b.id, msg: `${name} extends beyond the page edge and will be cut off.` });
         else if (outside) out.push({ level: b.type === 'box' || b.type === 'rule' ? 'warn' : 'error', page: pi, blockId: b.id, msg: `${name} crosses the ${m} mm safe margin. Keep text and essential images inside it.` });
