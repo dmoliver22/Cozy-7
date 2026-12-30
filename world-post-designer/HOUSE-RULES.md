@@ -34,8 +34,8 @@ An issue moves through these in order. It does not move on until each is passed,
 - **Explain the odd word where it stands.** An old weight, coin or title gets four plain words the first time it appears ("a kos was a couple of miles"), or it goes.
 - **The explaining pages need a person too.** A map, a table or a page of rules opens on somebody: a tea-picker's clock, a cook, a player.
 - **Scholarship stays behind the scenes.** Sources, dates of editions and the reasons for doubt go in the credits, a source line or the editor's notes; in the story, one plain clause of hedging is enough ("the record does not say"). At most one "so-and-so wrote" to a paragraph, and never open a story with who recorded it.
-- **Whisper the doubts.** At most one "we do not know" to a page; the rest go to "How this paper is made" or the source notes.
-- **Vary the voice.** Not every story is short sentences with a dry last line. Let one page be a list, one a letter, one a conversation.
+- **Whisper the doubts.** At most three "nobody knows" or "the record does not say" lines in a whole issue, kept for the places where the silence is the story. The rest go to "How this paper is made" or the source notes.
+- **Vary the voice.** Not every story is short sentences with a dry last line. Let one page be a list, one a letter, one a conversation. **In every issue one story page is told by somebody else**: a letter, an interview, a song or a court transcript, in their words and not the paper's.
 - **Cast the emotions as the stories are cast.** Every issue has a laugh, a love story, a marvel, a wrong, a triumph, and something with music in it. Never two dense or grim pages side by side.
 - **Small print is print.** Headlines, decks, map labels, teasers, section titles and diagram labels are checked against the finished story, line by line. Most of the errors the reviewer found in Issue 009 were in those lines, not in the stories.
 - **An error in a printed issue is corrected in that issue**, not apologised for in the next, for as long as that issue is not yet on sale.
@@ -68,7 +68,7 @@ An issue moves through these in order. It does not move on until each is passed,
 - **Show the country.** Choose at least five large colour photographs of the place and its people as they are now *before* the stories are fixed, and ask for them in the first week. A drawing explains what a camera could not see; it does not stand in for what a camera could.
 - **No page waits for a picture.** A frame whose photograph has not come has a finished drawing or other picture in it, chosen for the story (see `standby.mjs` in Issue 009).
 - Commons pictures only by direct links given to the owner in one batch.
-- **Show the faces.** At least five human faces an issue, and every protagonist who has a free portrait appears with it.
+- **A face for every name in a headline.** At least five human faces an issue. Stories are chosen with the portrait already in hand, not "until the photograph comes"; at least two living people of the country are seen in large colour pictures.
 - Every maker credited. Pictures never recoloured.
 - The national rules on flags, emblems, money and maps in the plan's law notes are read again before any drawing that might show one.
 
@@ -81,6 +81,11 @@ An issue moves through these in order. It does not move on until each is passed,
 - **After a move, look at what is underneath.** When a label, panel or picture moves on a map or a drawing, look at everything its background now covers. In Issue 008 a list with a white ground hid the west of the Andaman Islands.
 - **A table keeps every qualifier.** When sentences become a table or a chart, carry each "best", "cheapest" and "from the garden" across. Compare like with like, or do not compare.
 - **When a thing leaves a picture, its label changes too.**
+- **Count the people you draw.** One dot for one person is a promise: everybody in the story is in the drawing, above all the one in the headline, and the main ones are named.
+- **A map names its places.** Every story dot has the name of its place beside it. Each line is followed at full size from end to end: it touches its dot and crosses no word. A line of one kind (dashes, dots) means one thing.
+- **Nothing is cut by its frame.** `crops.py` compares the shape of every drawing with its frame, and the left and right edges of every chart are looked at.
+- **Names do not break.** Foreign names and words stay whole at the end of a line (`hyphens: false`).
+- **An answer to a reviewer is checked against the files** before it says "fixed".
 - **Round, never cut.** Times and measures go to the nearest unit: 6.32.9 is 6.33.
 - **"To scale" is a promise.** Measure the drawing against its own labels before printing the words; otherwise say "not to scale". A drawing never contradicts its story: the highest peak is the highest point.
 - Letters with marks (ī, ş, ł) looked at enlarged on the page: a font can hold the letter and still draw it wrong. The body font's ī carries a dot as well as a bar, so it is not used.

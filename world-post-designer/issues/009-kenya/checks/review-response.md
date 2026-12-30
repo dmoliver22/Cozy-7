@@ -62,3 +62,60 @@ The first review scored the issue **7 out of 10** (lowest pages: 6 and 12, both 
 - **About 11,000 words** are now about 9,000 on the pages, with the map.
 - **One doubt a page.** The repeated "we have not seen" lines are cut.
 - **Show the country.** The weakest answer. Free colour photographs have been found and asked for; the rule is in HOUSE-RULES.md for Issue 010.
+
+---
+
+# Answers to the second review
+
+A second reader, who had not worked on the issue and was given the first review, scored it **8.2 out of 10**, with no page under 7.5. **The issue passes.** Their points were answered all the same.
+
+## The ranked changes
+
+| Asked for | Answer |
+|---|---|
+| Faces for Maathai (p2) and Keino (p13) | **Not yet.** Free portraits have been found and asked for. Pages 2 and 13 are built to take them on the day they arrive (`have('p02-maathai')`, `have('p13-keino')`), and are finished without them. |
+| Page 5: the lake | **Done.** The lake is now a true-colour picture from NASA's Terra satellite, with a red dot and the words "The boy lay here". Beside it stands a door, to scale, with the boy's height marked on it against boys of six to nine today. |
+| Page 10: the real mountain | **Done.** Franco Pecchio's colour photograph runs across the head of the page, with a pin and a date for each flag. It prints at 169 DPI until the larger file comes. |
+| Pages 8–9: name the places | **Done.** Every red dot has the name of its place beside it. |
+| Page 12: the prince in the picture | **Done.** Boxer (p. 64) was read again: the prince is one of the seventeen Swahili. The story and the drawing now say so, and he, the boy and the governor each have a ring and a name. |
+| Page 14: show the shadow, show the food | **Half done.** The shadow lies on the page as seen from above, a third of its true size. The photograph of a plate of githeri has been asked for. |
+| Page 2: the women on the list | **Done.** All four names are given in the story and underlined in red on the list. The caption says that the red lines are ours. |
+| Page 11: what "sin quietly" was about | **Done.** The note says that he sent it with a secret memorandum on how prisoners might be beaten, and prints a line of that. |
+| Page 16: the address | **Open, with the owner.** |
+
+## The errors
+
+1. The maize line reaches its dot. **Fixed.**
+2. Moyale stands clear above the border. **Fixed.**
+3. The zebra headline, Isiolo, Nyeri, Mount Kenya, the Uganda border and Nairobi's last letter: each looked at enlarged after the change. **Fixed.**
+4. Keino's line on the map now says "He ran in Mexico. The farm where he and Phyllis took in orphans was here". The place is from his son, in The Standard ("I grew up in Eldoret and we lived in a farm"); the orphans on that farm, from Olympedia. **Fixed.**
+5. The prince: see above. **Fixed.**
+6. Four women on the list, not two. **Fixed.**
+7. "Twenty metres", twice. **Fixed.**
+8. The birds. **Fixed.**
+9. **Open, with the owner.**
+10. The old book's fold on page 4: the lower half was moved to meet the upper, and three smeared rows rebuilt between them (`p04_fold.py`). **Fixed.**
+11. The scan was broken in the book itself. The same five fares are now drawn as five tickets, the horse's in red. **Fixed, differently.**
+12. Two pins on one photograph; a full stop in the quotation. **Fixed.**
+13. The folders are in order of date. Most reports date the letter to June 1957, and one to 1953; the note says "most reports". **Fixed.**
+14. *Not fixed.* The only scan we can reach is black and white. A colour photograph of the same page has been asked for.
+15. The front page's cloth has the same hearts, in the same order, as page 6: three of the six. **Fixed.**
+16. "Malin", as it is spelled now, and "imbalavali" in one piece. **Fixed.**
+
+## The smaller points
+
+- **1.** The headline fills its column; the new second sentence of the deck is the reviewer's own. *Not changed:* the candles stay upright.
+- **2.** The column of numbers has gone. In its place stand seven trees, and thirty million: three hundred trees, one for each hundred thousand. The tower is darker.
+- **3.** The photograph is narrower and the satellite story shorter.
+- **4.** "Nobody wrote down" is said once. The keeper on the right is cut by the edge of the silk itself.
+- **5.** The black disc stands in the column of its own story. The child is asleep, covered, with a closed eye.
+- **6.** Zanzibar is in the line under the title.
+- **7.** The fence is said once. *Not changed:* the falling stone, because it shows Heera Singh, and Turere's width, because the file is the largest there is.
+- **8–9.** The sea has the climb of the railway from Mombasa to Lake Victoria, from the heights and miles in the timetable of 1906. The equator has its own kind of line.
+- **10.** The prisoners lose the bed-nets and the wire fence.
+- **11.** The archives' three refusals end their paragraph, in their own sentence.
+- **12.** "The last governor" throughout; larger red dots in the first fort.
+- **13.** The white strip is gone, and the large quotation no longer gives the joke away.
+- **14.** The rim sits on the pot. While mending it we found a fault that nobody had seen: the shadow drawing was cut at the left, so that "1 Sept" read "Sept". `crops.py` now looks for that on every page. *Not changed:* Githeri Man's story. He is a private person, and what came after was hard.
+- **15.** No answer runs from one column into the next.
+- **"Nobody knows."** About fifteen such lines are down to the few where the silence is the story.

@@ -59,18 +59,18 @@ From I-law-map-pictures.md:
 What changed between the plan and the pages. The pages win; each page file's opening comment gives its sources and its "Not printed" list.
 
 - **Page 1.** KENYA as the big word. The right half is the park at night: fifty-two drawn candles, one for each name on the mothers' list, under the words of Milcah Wanjiku Kinuthia. Teasers to pages 4, 6, 7 and 13. (First built with a frame for a portrait of Wangari Maathai.)
-- **Page 2.** The tower keeps its place in the fifth column, four numbers beside it; Maathai's retort across the story; the list of the dead of 1922 is a panel at the foot, "The women of the crowd".
+- **Page 2.** The tower keeps its place in the fifth column, and beside it seven trees and thirty million, one drawn tree to a hundred thousand; Maathai's retort across the story; the list of the dead of 1922 is a panel at the foot, "The women of the crowd".
 - **Page 3.** Nine stories. The princess in the tree and the city that spoiled the view are out; the clock that starts at sunrise and the zebra that made house calls are in.
-- **Page 4.** A GIRAFFE AND A PILOT: the whole painting in colour; the pilot's story opens on the hostage.
-- **Page 5.** As planned, with Lake Turkana from orbit.
+- **Page 4.** A GIRAFFE AND A PILOT: the whole painting, from a black-and-white plate toned to the brown of its silk; the pilot's story opens on the hostage.
+- **Page 5.** As planned, with Lake Turkana from orbit, a door to measure the boy against, and a coin-sized black disc the size of the first piece found.
 - **Page 6.** THE CLOTH THAT TALKS, after the first review: nine drawn cloths with real sayings, a marriage that ended on a cloth, and an empty one for the reader. SNOW ON THE EQUATOR is out of the issue; its sources stay in the notes.
 - **Page 7.** One lion scene and the second lion's photograph; Richard Turere's story has its own panel, with a drawn circuit of his lights.
-- **Pages 8-9.** One map through the fold, 1 : 2,700,000. The sea is ink black, the lakes pink. Nineteen stories beside their places, each with a small drawn sign and its page number.
-- **Page 10.** Both stories open on the moment. The man who joins them has the middle.
+- **Pages 8-9.** One map through the fold, 1 : 2,700,000. The sea is ink black, the lakes pink. Nineteen stories beside their places, each with a small drawn sign and its page number; every place is named. In the sea, the climb of the railway from Mombasa to Lake Victoria, from the timetable of 1906.
+- **Page 10.** The real mountain in colour, with a pin and a date for each flag. Both stories open on the moment. The man who joins them has the middle.
 - **Page 11.** THE HIDDEN FILES: seven folders, the last one the tractor driver's.
 - **Page 12.** THE KEYS OF FORT JESUS: a coloured plan of 1635, the people left inside as dots, and "The rice trick".
 - **Page 13.** The first story runs inside the track; the week is a row of bars; zebra stripes and the zebra father at the foot, until a portrait of Keino comes.
-- **Page 14.** The recipe is written in white inside a drawn cooking pot that stands on three stones; the stones hold the railway fares, the month ahead and the prices.
+- **Page 14.** The recipe is written in white inside a drawn cooking pot that stands on three stones; the stones hold the railway fares (five tickets), the month ahead and the prices.
 - **Page 15.** The page is a kanga whose border is sewn from the nine strips of the issue, lettered A to I for the last game. "Who said it?" and Shisima are new.
 - **Page 16.** A painted board from Dandan-Uiliq, one question, four stories on a paper roll and nine fronts. The corrections to Issue 008's back page were made in Issue 008.
 
