@@ -770,7 +770,375 @@
     }
    ]
   },
-  null,
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "STRANGE BUT TRUE",
+      "sub": "Please read before overtaking"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 38,
+      "w": 312,
+      "h": 427,
+      "fit": "cover",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/009-kenya/images/p03-matatu.jpg",
+      "naturalW": 3685,
+      "naturalH": 5043
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 30,
+      "y": 77,
+      "w": 156,
+      "h": 5,
+      "color": "#B5121B",
+      "style": "plain",
+      "text": "KIMAA STATION, UGANDA RAILWAY, ABOUT 1900"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 30,
+      "y": 83,
+      "w": 158,
+      "h": 33,
+      "size": 40,
+      "leading": 1.02,
+      "text": "“Lion fighting with station.\nSend urgent succour.”"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 30,
+      "y": 118,
+      "w": 156,
+      "h": 73,
+      "columns": 3,
+      "gutter": 4,
+      "size": 11.2,
+      "leading": 1.36,
+      "justify": false,
+      "dropcap": false,
+      "text": "One night on the new railway, a lion that had taken to eating the staff climbed on to the roof of Kimaa station and began to tear off the corrugated iron. The telegraph clerk was in the room underneath. He sat down at his instrument and sent those seven words to the Traffic Manager.\nThe lion cut its feet badly and gave up. Colonel Patterson, who tells the story, does not give the clerk’s name.\nNext, an engine driver sat up all night for the lion in an iron water tank, with a hole in the side for his gun. The lion knocked the tank over and tried to pull him out through the top. The tank was just too deep for its paw. He fired, and it ran off.\nOn 6 June 1900 three men waited for it in a railway carriage, and all three fell asleep. The lion came in by the sliding door. It killed C. H. Ryall, a police superintendent, and carried him away through the window."
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 202,
+      "y": 77,
+      "w": 104,
+      "h": 12,
+      "size": 27,
+      "leading": 1.02,
+      "text": "A satellite called Freedom"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 202,
+      "y": 92,
+      "w": 49,
+      "h": 74,
+      "fit": "cover",
+      "caption": "Marjorie Townsend and a colleague with the satellite, in Maryland.",
+      "credit": "NASA · PUBLIC DOMAIN",
+      "src": "issues/009-kenya/images/p03-uhuru.jpg",
+      "naturalW": 596,
+      "naturalH": 738
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 255,
+      "y": 91,
+      "w": 48,
+      "h": 100,
+      "columns": 1,
+      "size": 11,
+      "leading": 1.36,
+      "justify": false,
+      "dropcap": false,
+      "text": "Marjorie Townsend ran a project for NASA. On 12 December 1970 an Italian team launched her satellite from a platform off the coast of Kenya.\nIt was the country’s seventh independence day, so she named it Uhuru, the Swahili for freedom. It was the first satellite that was sent up only to look at the sky in X-rays. It counted 339 sources, and helped to find what its team called “probably the first black hole”."
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 26,
+      "y": 220,
+      "w": 61,
+      "h": 17,
+      "size": 21,
+      "leading": 1.04,
+      "text": "The bird that told on the bees"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 26,
+      "y": 238,
+      "w": 60,
+      "h": 71.5,
+      "columns": 1,
+      "size": 9.8,
+      "leading": 1.34,
+      "justify": false,
+      "dropcap": false,
+      "text": "A small bird, the honeyguide, calls to people and leads them to the nests of wild bees. They take the honey and leave the bird some comb.\nThe Boran of northern Kenya can tell you why. Hussein Isack, of Marsabit, wrote it down. When the honeyguide’s mother died it went for help with the burial, and the bees said that they were in too much of a hurry. So the bird swore that they would never have a safe home again. The safari ant stayed to guard the body, and that is why it “now stinks!”"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 98,
+      "y": 220,
+      "w": 61,
+      "h": 17,
+      "size": 21,
+      "leading": 1.04,
+      "text": "“But why Little Rock?”"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 98,
+      "y": 238,
+      "w": 60,
+      "h": 71.5,
+      "columns": 1,
+      "size": 9.3,
+      "leading": 1.34,
+      "justify": false,
+      "dropcap": false,
+      "text": "On 9 September 1959 a plane from Kenya brought eighty-one students to New York. Three were on their way to a college in Little Rock, Arkansas. Two years before, it had taken soldiers to get nine black children into a school there.\nA reporter asked them why on earth. “Because I want to experience what is there,” said Frank H. Nabutete, who was 24.\nHis friends had told him that he might be in danger. He said that there was not much difference: in Kenya, too, Africans and Europeans did not go to school together."
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 174,
+      "y": 220,
+      "w": 61,
+      "h": 17,
+      "size": 21,
+      "leading": 1.04,
+      "text": "The doctor came by zebra"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 174,
+      "y": 238,
+      "w": 60,
+      "h": 71.5,
+      "columns": 1,
+      "size": 9.8,
+      "leading": 1.34,
+      "justify": false,
+      "dropcap": false,
+      "text": "Dr Rosendo Ayres Ribeiro came from India in 1899 and began with a surgery in a tent. In 1907, says The Standard of Nairobi, he bought a tame zebra and rode it to see his patients. Later he sold it to a zoo in India, for 800 rupees.\nAn early governor, Sir Charles Eliot, knew of another tame zebra. It followed its owner into the house and jumped on the bed. That was “somewhat embarrassing in a hoofed animal”, he wrote, and made you see “what horse-play means”."
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 246,
+      "y": 220,
+      "w": 61,
+      "h": 17,
+      "size": 21,
+      "leading": 1.04,
+      "text": "The water that does not swirl"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 246,
+      "y": 238,
+      "w": 60,
+      "h": 71.5,
+      "columns": 1,
+      "size": 9.9,
+      "leading": 1.34,
+      "justify": false,
+      "dropcap": false,
+      "text": "At Nanyuki, on the equator, somebody will pour water through a hole in a bowl for you. Twenty paces north of the line it spins one way. Twenty paces south it spins the other way. On the line it goes straight down.\nIt is a good trick, and it is a trick. So near the line, the turning of the Earth would need about 870 years to take that water round once. What spins it is the way that it is poured. Try it in the kitchen sink: you can send it round whichever way you like."
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 26,
+      "y": 321,
+      "w": 85,
+      "h": 18,
+      "size": 22,
+      "leading": 1.04,
+      "text": "Seven in the morning is one o’clock"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 26,
+      "y": 342,
+      "w": 38,
+      "h": 38,
+      "fit": "cover",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/009-kenya/images/p03-clock.jpg",
+      "naturalW": 449,
+      "naturalH": 449
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 67,
+      "y": 340,
+      "w": 43,
+      "h": 66,
+      "columns": 1,
+      "size": 10.4,
+      "leading": 1.34,
+      "justify": false,
+      "dropcap": false,
+      "text": "In Swahili you count the hours from sunrise and from sunset, so the first hour of the day is seven in the morning. Noon is six o’clock, and so is midnight.\nLook straight across the dial. When the hand is on 9, say 3. It always works."
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 26,
+      "y": 384,
+      "w": 38,
+      "h": 22,
+      "columns": 1,
+      "size": 8.4,
+      "leading": 1.28,
+      "justify": false,
+      "dropcap": false,
+      "color": "#6b665c",
+      "text": "Black for the clock on the wall, red for the time in Swahili"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 122,
+      "y": 321,
+      "w": 89,
+      "h": 11,
+      "size": 24,
+      "leading": 1.04,
+      "text": "A bus called three"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 136,
+      "y": 333,
+      "w": 60,
+      "h": 18,
+      "fit": "cover",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/009-kenya/images/p03-coins.jpg",
+      "naturalW": 709,
+      "naturalH": 213
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 122,
+      "y": 354,
+      "w": 88,
+      "h": 52,
+      "columns": 2,
+      "gutter": 4,
+      "size": 9.9,
+      "leading": 1.33,
+      "justify": false,
+      "dropcap": false,
+      "text": "What you are looking at is a matatu. The first ones were put together in Nairobi out of old cars and lorries, and the fare was three ten-cent coins. People say that the name comes from that: it is from the Kikuyu word for three. They were against the law until 1 June 1973, when President Kenyatta let them go free, and a stadium cheered for several minutes. They have been called See You in Heaven, Psalm 23 and Daddy Barack."
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 222,
+      "y": 321,
+      "w": 85,
+      "h": 11,
+      "size": 22,
+      "leading": 1.04,
+      "text": "There is a lady in the tent"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 222,
+      "y": 334,
+      "w": 84,
+      "h": 27,
+      "fit": "cover",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/009-kenya/images/p03-tent.jpg",
+      "naturalW": 992,
+      "naturalH": 319
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 222,
+      "y": 363,
+      "w": 84,
+      "h": 43,
+      "columns": 2,
+      "gutter": 4,
+      "size": 10,
+      "leading": 1.33,
+      "justify": false,
+      "dropcap": false,
+      "text": "In Lamu, about 1910, a lady of rank did not go out in a veil. She went out in a tent: two cloths on four sticks, with a slave in front, a slave behind, and the lady walking in the middle, where nobody could see her. C. H. Stigand, an Englishman, thought that it looked like “a party of children playing at elephants under the tablecloth”."
+     }
+    }
+   ]
+  },
   {
    "template": "blank",
    "_layout": [
