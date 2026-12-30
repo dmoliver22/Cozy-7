@@ -127,7 +127,7 @@ if os.environ.get('WHICH') == 'blank':                      # one for the reader
 if os.environ.get('WHICH') == 'teaser':                     # page 1: a folded one, 29 x 40
     W, H, o = 29, 40, ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 29 40" font-family="Newsreader" stroke-linecap="round" stroke-linejoin="round">']
     border('waves', 0, 0, 29, 40, 4.4, INK, PINK, RED); o.append(f'<rect x="4.4" y="4.4" width="20.2" height="31.2" fill="{INK}"/>')
-    for k, (cx, cy, r, c) in enumerate(((14.5, 9.6, 3.0, RED), (9.9, 16.4, 2.3, WH), (19.1, 16.4, 2.3, WH))):
+    for k, (cx, cy, r, c) in enumerate(((8.3, 14.4, 2.7, RED), (14.5, 11.6, 2.7, WH), (20.7, 14.4, 2.7, RED))):   # three of the six hearts on page 6
         o.append(f'<path d="M{cx},{cy+r*1.5:.2f} C{cx-r*2.3:.2f},{cy:.2f} {cx-r*1.1:.2f},{cy-r*1.7:.2f} {cx},{cy-r*0.5:.2f} C{cx+r*1.1:.2f},{cy-r*1.7:.2f} {cx+r*2.3:.2f},{cy:.2f} {cx},{cy+r*1.5:.2f} Z" fill="{c}"/>')
     o.append(f'<rect x="5.4" y="22.4" width="18.2" height="11.6" fill="{CRUMB}"/>')
     text(o, 14.5, 27.2, 'PENZI LAKE', 3.6, 'middle', 'Oswald', 600, INK, ls=0.15); text(o, 14.5, 31.7, 'KWANGU DAWA', 2.6, 'middle', 'Oswald', 600, INK, ls=0.1)

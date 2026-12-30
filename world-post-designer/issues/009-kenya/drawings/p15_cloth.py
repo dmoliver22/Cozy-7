@@ -55,20 +55,21 @@ ANS = [('RIDDLES', '1 The moon. 2 A mushroom. 3 The stars. 4 A road. 5 A man and
        ('WHO SAID IT', '1 e, page 7. 2 f, page 10. 3 c, page 4. 4 d, page 2. 5 b, page 5. 6 a, page 12.'),
        ('PROVERBS', '1 d, 2 f, 3 a, 4 h, 5 b, 6 g, 7 c, 8 e.'),
        ('THE CLOTH', 'A page 12. B page 7. C page 4. D page 13. E page 2. F page 11. G page 5. H page 10. I page 6.')]
-SZ, LEAD, CW, GAP = 2.75, 3.55, 82, 9; lines = []
-for head, t in ANS:
+SZ, LEAD, CW, GAP = 2.75, 3.55, 82, 9; COLS = [[], [], []]; WHERE = (0, 1, 1, 2, 2)      # no answer runs over from one column to the next
+for g, (head, t) in enumerate(ANS):
+    lines = COLS[WHERE[g]]
     cur = '\u0001' + head + '\u0001'; w = width(head, SZ * 0.92, 'Oswald', 600 if False else 700) + 1.2
     for word in t.split(' '):
         ww = width(' ' + word, SZ, 'Newsreader', 400)
         if w + ww > CW: lines.append(cur); cur, w = word, width(word, SZ, 'Newsreader', 400)
         else: cur += ' ' + word; w += ww
     lines.append(cur)
-per = math.ceil(len(lines) / 3); bottom = H - B - 5; h = per * LEAD
+per = max(map(len, COLS)); bottom = H - B - 5; h = per * LEAD
 o.append(f'<g transform="rotate(180 {W/2} {bottom-h/2+0.6:.2f})">'); top = bottom - h
-for i, l in enumerate(lines):
+for i, l in ((c * per + k, l) for c, ls in enumerate(COLS) for k, l in enumerate(ls)):
     x, y = (W - 3 * CW - 2 * GAP) / 2 + (i // per) * (CW + GAP), top + LEAD * (i % per) + 2.6
     m = re.match('\u0001(.*?)\u0001(.*)', l)
     if m: l = f'<tspan font-family="Oswald" font-weight="600" font-size="{SZ*0.92:.2f}" fill="{RED}">{m[1]}</tspan>{m[2]}'
     text(o, x, y, l, SZ, 'start', 'Newsreader', 400, INK)
-o.append('</g>'); print(len(lines), 'answer lines; top of the answers at', round(top, 1))
+o.append('</g>'); print([len(c) for c in COLS], 'answer lines; top of the answers at', round(top, 1))
 finish(o, sys.argv[1], 'cloth')

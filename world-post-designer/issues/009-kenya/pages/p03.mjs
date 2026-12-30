@@ -17,7 +17,7 @@ The lion cut its feet badly and gave up. Colonel Patterson, who tells the story,
 Next, an engine driver sat up all night for the lion in an iron water tank, with a hole in the side for his gun. The lion knocked the tank over and tried to pull him out through the top. The tank was just too deep for its paw. He fired, and it ran off.
 On 6 June 1900 three men waited for it in a railway carriage, and all three fell asleep. The lion came in by the sliding door. It killed C. H. Ryall, a police superintendent, and carried him away through the window.`;
 const UHURU = `Marjorie Townsend ran a project for NASA. On 12 December 1970 an Italian team launched her satellite from a platform off the coast of Kenya.
-It was the country’s seventh independence day, so she named it Uhuru, the Swahili for freedom. It was the first satellite that was sent up only to look at the sky in X-rays. It counted 339 sources, and helped to find what its team called “probably the first black hole”.`;
+It was the country’s seventh independence day, so she named it Uhuru, the Swahili for freedom. It was the first satellite that was sent up only to look at the sky in X-rays. It counted 339 sources. One of them, its team said, was “probably the first black hole”.`;
 const HONEY = `A small bird, the honeyguide, calls to people and leads them to the nests of wild bees. They take the honey and leave the bird some comb.
 The Boran of northern Kenya can tell you why. Hussein Isack, of Marsabit, wrote it down. When the honeyguide’s mother died it went for help with the burial, and the bees said that they were in too much of a hurry. So the bird swore that they would never have a safe home again. The safari ant, the kind that marches in columns, stayed to guard the body, and that is why it “now stinks!”`;
 const ROCK = `On 9 September 1959 a plane from Kenya brought eighty-one students to New York. Three were on their way to a college in Little Rock, Arkansas. Two years before, it had taken soldiers to get nine black children into school there.
@@ -40,8 +40,8 @@ export default {
     { add: { type: 'headline', x: 30, y: 83, w: 158, h: 33, size: 40, leading: 1.02, text: '“Lion fighting with station.\nSend urgent succour.”' } },
     { add: { type: 'body', x: 30, y: 118, w: 156, h: 73, columns: 3, gutter: 4, size: 11, leading: 1.36, justify: false, dropcap: false, text: LION } },
     { add: { type: 'headline', x: 202, y: 77, w: 104, h: 12, size: 27, leading: 1.02, text: 'A satellite called Freedom' } },
-    { add: { type: 'image', x: 202, y: 92, w: 58, h: 84, img: 'p03-uhuru', fit: 'cover', caption: 'Marjorie Townsend and a colleague with the satellite, in Maryland.', credit: 'NASA · PUBLIC DOMAIN' } },
-    { add: { type: 'body', x: 264, y: 91, w: 42, h: 102, columns: 1, size: 10.7, leading: 1.34, justify: false, dropcap: false, text: UHURU } },
+    { add: { type: 'image', x: 202, y: 92, w: 54, h: 90, img: 'p03-uhuru', fit: 'cover', caption: 'Marjorie Townsend and a colleague with the satellite, in Maryland.', credit: 'NASA · PUBLIC DOMAIN' } },
+    { add: { type: 'body', x: 260, y: 91, w: 44.5, h: 102, columns: 1, size: 10.7, leading: 1.34, justify: false, dropcap: false, text: UHURU } },
     ...sticker(12, 178, 68, 96, 'The bird that told on the bees', 21, 17, HONEY, 9.4),
     ...sticker(84, 178, 68, 96, '“But why\nLittle Rock?”', 21, 17, ROCK, 9.4),
     ...sticker(160, 178, 68, 96, 'The doctor\ncame by zebra', 21, 17, ZEBRA, 9.4),

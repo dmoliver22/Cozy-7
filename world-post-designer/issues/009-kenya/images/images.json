@@ -5,12 +5,6 @@
   "naturalH": 555,
   "bytes": 369408
  },
- "p12-months": {
-  "file": "p12-months.jpg",
-  "naturalW": 3685,
-  "naturalH": 390,
-  "bytes": 177309
- },
  "p12-mortar": {
   "file": "p12-mortar.jpg",
   "naturalW": 1102,
@@ -119,23 +113,11 @@
   "naturalH": 319,
   "bytes": 34370
  },
- "p14-hearth": {
-  "file": "p14-hearth.jpg",
-  "naturalW": 3685,
-  "naturalH": 3957,
-  "bytes": 380744
- },
  "p14-grain": {
   "file": "p14-grain.jpg",
   "naturalW": 1201,
   "naturalH": 886,
   "bytes": 471517
- },
- "p14-table": {
-  "file": "p14-table.jpg",
-  "naturalW": 973,
-  "naturalH": 329,
-  "bytes": 98021
  },
  "p15-kipchomber": {
   "file": "p15-kipchomber.jpg",
@@ -227,18 +209,6 @@
   "naturalH": 1011,
   "bytes": 468451
  },
- "p04-giraffe": {
-  "file": "p04-giraffe.jpg",
-  "naturalW": 2188,
-  "naturalH": 3101,
-  "bytes": 1543383
- },
- "p01-giraffe": {
-  "file": "p01-giraffe.jpg",
-  "naturalW": 353,
-  "naturalH": 487,
-  "bytes": 58763
- },
  "p01-lion": {
   "file": "p01-lion.jpg",
   "naturalW": 478,
@@ -257,41 +227,17 @@
   "naturalH": 874,
   "bytes": 100219
  },
- "p03-uhuru": {
-  "file": "p03-uhuru.jpg",
-  "naturalW": 707,
-  "naturalH": 876,
-  "bytes": 162846
- },
- "p01-cloth": {
-  "file": "p01-cloth.jpg",
-  "naturalW": 343,
-  "naturalH": 472,
-  "bytes": 41878
- },
  "p12-map": {
   "file": "p12-map.jpg",
   "naturalW": 1884,
   "naturalH": 1236,
   "bytes": 610713
  },
- "p10-mountain": {
-  "file": "p10-mountain.jpg",
-  "naturalW": 3685,
-  "naturalH": 1795,
-  "bytes": 987606
- },
  "p14-work": {
   "file": "p14-work.jpg",
   "naturalW": 945,
   "naturalH": 661,
   "bytes": 53779
- },
- "p15-cloth": {
-  "file": "p15-cloth.jpg",
-  "naturalW": 3685,
-  "naturalH": 5043,
-  "bytes": 1150504
  },
  "p15-shisima": {
   "file": "p15-shisima.jpg",
@@ -322,12 +268,6 @@
   "naturalW": 343,
   "naturalH": 472,
   "bytes": 38211
- },
- "p16-f009": {
-  "file": "p16-f009.jpg",
-  "naturalW": 338,
-  "naturalH": 484,
-  "bytes": 59402
  },
  "p05-lake": {
   "file": "p05-lake.jpg",
@@ -370,12 +310,6 @@
   "naturalW": 575,
   "naturalH": 4819,
   "bytes": 326661
- },
- "p14-noon": {
-  "file": "p14-noon.jpg",
-  "naturalW": 945,
-  "naturalH": 413,
-  "bytes": 35073
  },
  "p12-inside": {
   "file": "p12-inside.jpg",
@@ -424,5 +358,59 @@
   "naturalW": 3803,
   "naturalH": 5031,
   "bytes": 1402694
+ },
+ "p14-fares": {
+  "file": "p14-fares.jpg",
+  "naturalW": 945,
+  "naturalH": 373,
+  "bytes": 77335
+ },
+ "p14-hearth": {
+  "file": "p14-hearth.jpg",
+  "naturalW": 3685,
+  "naturalH": 3957,
+  "bytes": 375604
+ },
+ "p14-noon": {
+  "file": "p14-noon.jpg",
+  "naturalW": 945,
+  "naturalH": 413,
+  "bytes": 35073
+ },
+ "p04-giraffe": {
+  "file": "p04-giraffe.jpg",
+  "naturalW": 2188,
+  "naturalH": 3101,
+  "bytes": 1488027
+ },
+ "p03-uhuru": {
+  "file": "p03-uhuru.jpg",
+  "naturalW": 707,
+  "naturalH": 876,
+  "bytes": 162846
+ },
+ "p15-cloth": {
+  "file": "p15-cloth.jpg",
+  "naturalW": 3685,
+  "naturalH": 5043,
+  "bytes": 1149608
+ },
+ "p01-giraffe": {
+  "file": "p01-giraffe.jpg",
+  "naturalW": 353,
+  "naturalH": 487,
+  "bytes": 58695
+ },
+ "p01-cloth": {
+  "file": "p01-cloth.jpg",
+  "naturalW": 343,
+  "naturalH": 472,
+  "bytes": 41642
+ },
+ "p16-f009": {
+  "file": "p16-f009.jpg",
+  "naturalW": 338,
+  "naturalH": 484,
+  "bytes": 60289
  }
 }

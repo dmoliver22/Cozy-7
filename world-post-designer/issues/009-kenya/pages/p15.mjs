@@ -82,7 +82,7 @@ export default {
     head(A, 261, 20, 27, 'The jinn in\nthe lime tree'), body(A, 282, W, 67, 11, LIME),
     head(A, 349, 11, 25, 'Who said it?'), list(A, 361, W, 48, 10, LINES, { gap: 0.15 }), list(A, 410.5, W, 16, 10, PEOPLE, { columns: 2, gutter: 4, gap: 0 }),
     head(B, 261, 11, 27, 'Catch the water'),
-    body(B, 273, W, 21, 10, POOL),
+    body(B, 273, W, 21, 10, POOL, { hyphens: false }),
     { add: { type: 'image', x: B, y: 295, w: W, h: 72, img: 'p15-shisima', fit: 'cover', showCaption: false, caption: '', credit: '' } },
     list(B, 369.5, W, 46.5, 10, BUGS, { gap: 0.12 }), body(B, 416, W, 11, 10, FAST),
     head(C, 261, 11, 27, 'Whose cloth is it?'), body(C, 273, W, 50, 11.6, CLOTH),

@@ -1,5 +1,5 @@
 """Issue 009 page 14: a cooking pot on three stones, the answer to the riddle on its rim (Beech, 1918, no. 12). The recipe is set inside the pot and the
-regulars inside the stones. Usage: p14_hearth.py out.svg (SIZE=312x335); WHICH=noon the shadow of the metre stick from above, one third of its true length; WHICH=work the prices as hours."""
+regulars inside the stones. Usage: p14_hearth.py out.svg (SIZE=312x335); WHICH=noon the shadow of the metre stick from above, one third of its true length; WHICH=work the prices as hours; WHICH=fares the five single fares, Mombasa to Nairobi, 1906, as tickets."""
 import math, os, sys, random
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import start, finish, text, INK, RED, SOFT, PALE, SAND, CRUMB, CLAY, GRAVEL, PINK
@@ -20,10 +20,10 @@ if WHICH == 'hearth':
         for dx, h, w, l in ((-12, 104, 20, -4), (0, 150, 22, 1), (12, 116, 20, 4)): flame(x + dx * m, 330, h, w, RED, l * m)
         for dx, h, w, l in ((-2.4, 84, 5, -1), (2.4, 106, 5, 1)): flame(x + dx * m, 350, h, w, PINK, l * m)
     # the pot
-    pot = 'M38,15 C14,34 0,66 0,102 C0,158 44,207 156,207 C268,207 312,158 312,102 C312,66 298,34 274,15 Z'
+    pot = 'M38,14 C14,34 0,66 0,102 C0,158 44,207 156,207 C268,207 312,158 312,102 C312,66 298,34 274,15 Z'
     o.append(f'<path d="{pot}" fill="{INK}"/>')
-    o.append(f'<rect x="22" y="0" width="268" height="17" rx="8.5" fill="{INK}" stroke="{CRUMB}" stroke-width="1.2"/>')
-    for k in range(3): o.append(f'<path d="M{24-3*k},{36+7*k} Q156,{27+7*k} {288+3*k},{36+7*k}" fill="none" stroke="{SOFT}" stroke-width="0.5" stroke-dasharray="{(0.1, 3.0, 0.1)[k]} {(2.6, 2.2, 2.6)[k]}"/>')
+    o.append(f'<rect x="22" y="0" width="268" height="17" rx="8.5" fill="{INK}"/><path d="M41,17.4 Q156,18.6 271,17.4" fill="none" stroke="{SOFT}" stroke-width="0.7"/>')
+    for k in range(2): o.append(f'<path d="M{24-3*k},{36+7*k} Q156,{27+7*k} {288+3*k},{36+7*k}" fill="none" stroke="{SOFT}" stroke-width="0.5" stroke-dasharray="{(0.1, 3.0, 0.1)[k]} {(2.6, 2.2, 2.6)[k]}"/>')
     # the three stones
     for i, (x0, top, seed) in enumerate(((1, 184, 3), (108, 194, 5), (215, 184, 8))):
         g = random.Random(seed); w = 96; b = 335; cx, cy, rx, ry = x0 + w / 2, (top + b) / 2, w / 2, (b - top) / 2; pts = []
@@ -38,6 +38,17 @@ if WHICH == 'hearth':
             o.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{g.uniform(0.15, 0.5):.2f}" fill="{g.choice((PALE, SOFT, PALE))}"/>')
         o.append('</g>')
     finish(o, sys.argv[1], 'hearth')
+elif WHICH == 'fares':
+    W, H, o = start('80x31.6'); del o[2]; o[1] = f'<rect width="{W}" height="{H}" fill="{SAND}"/>'
+    def ticket(x, y, w, h, kind, rs, an, fill, ink, big=7.6):
+        r = 1.5                                            # a card ticket, with a bite out of each side
+        o.append(f'<path d="M{x},{y} H{x+w} V{y+h/2-r} A{r},{r} 0 0 0 {x+w},{y+h/2+r} V{y+h} H{x} V{y+h/2+r} A{r},{r} 0 0 0 {x},{y+h/2-r} Z" fill="{fill}" stroke="{INK}" stroke-width="0.35"/>')
+        text(o, x + w / 2, y + 4.7, kind.upper(), 2.9, 'middle', 'Oswald', 600, ink, ls=0.25)
+        text(o, x + w / 2, y + 10.4, f'{rs}', big * 0.75, 'middle', 'Fraunces', 700, ink)
+        text(o, x + w / 2, y + 13.7, f'rupees {an} annas', 2.6, 'middle', 'Newsreader', 400, ink)
+    for i, a in enumerate((('First class', 61, 5), ('Second class', 30, 11), ('Inter class', 20, 7))): ticket(0.3 + 26.95 * i, 0.3, 25.5, 14.8, *a, CRUMB, INK)
+    ticket(0.3, 16.5, 25.5, 14.8, 'Third class', 10, 4, CRUMB, INK); ticket(27.25, 16.5, 52.45, 14.8, 'Horse or mule, in a horse box', 81, 12, RED, '#fff')
+    finish(o, sys.argv[1], 'fares')
 elif WHICH == 'noon':
     # the shadow alone, seen from straight above, at a third of its real length; the red dot is the top of the stick
     W, H, o = start('80x35'); del o[2]; o[1] = f'<rect width="{W}" height="{H}" fill="{SAND}"/>'

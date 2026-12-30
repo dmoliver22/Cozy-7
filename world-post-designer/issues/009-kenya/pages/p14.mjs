@@ -33,8 +33,8 @@ Add the beans and the maize, and cook for ten minutes more. Stir in the greens f
 In the old way, dried maize and beans cook together for hours, and that is all there is in the pot. The rest is how it is made in town. Like most stews, it is better tomorrow.`;
 const TEA = `Boil 500 ml of water with four teaspoons of black tea and a crushed thumb of ginger. After three minutes add 500 ml of milk and four teaspoons of sugar. Bring it back to the boil, and watch it, because it climbs. Strain.
 The milk is boiled with the tea, not added after. The first tea came to Kenya from India in 1903.`;
-const TRAIN = `The train left Mombasa at eleven, three days a week, and reached Nairobi at a quarter past eleven the next morning. The best seat was 61 rupees 5 annas. In the last column are horses and mules, in horse boxes: 81 rupees 12 annas.
-Third class was 10 rupees 4 annas. That was about two-thirds of what a porter earned in a month.
+const TRAIN = `One way, Mombasa to Nairobi. The train left at eleven, three days a week, and got in at a quarter past eleven the next morning. There were sixteen annas in a rupee.
+Third class cost about two-thirds of what a porter earned in a month.
 “The Railway does not guarantee punctuality,” says the foot of the page, “but every endeavour will be made to ensure it.”`;
 const NOON = `Stand a metre stick in the sun in Nairobi and watch its shadow at midday. On Sunday 26 September, at 12.24, it is one millimetre long. On the equator, at Nanyuki, that happens on Thursday the 23rd, also at 12.24.
 Why not at twelve? Because Kenya keeps the time of a line farther east.
@@ -55,17 +55,18 @@ export default {
     { add: { type: 'body', x: 115.33, y: 60, w: 206.67, h: 66, columns: 4, gutter: 4, size: 12, leading: 1.36, justify: false, dropcap: true, text: STORY } },
     { add: { type: 'image', x: X, y: Y, w: 312, h: 335, img: 'p14-hearth', fit: 'cover', showCaption: false, caption: '', credit: '' } },
     { add: { type: 'headline', x: 40, y: Y + 4, w: 252, h: 10, size: 20, leading: 1, align: 'center', color: W, text: '“My children are three: if one goes away the other two are no use.”' } },
-    { add: { type: 'body', x: 99, y: Y + 19, w: 160, h: 7, columns: 1, size: 10, leading: 1.3, justify: false, dropcap: false, color: L, text: 'A riddle from Mombasa, written down in 1918. The answer is holding up this pot.' } },
+    { add: { type: 'body', x: 99, y: Y + 20.6, w: 160, h: 7, columns: 1, size: 10, leading: 1.3, justify: false, dropcap: false, color: L, text: 'A riddle from Mombasa, written down in 1918. The answer is holding up this pot.' } },
     { add: { type: 'headline', x: 60, y: Y + 43, w: 212, h: 26, size: 58, leading: 1, align: 'center', color: W, text: 'Githeri for four' } },
     { add: { type: 'body', x: 31, y: Y + 73, w: 60, h: 96, columns: 1, size: 11.6, leading: 1.3, justify: false, dropcap: false, indent: false, gap: 0.28, hang: 1.1, hyphens: false, color: W, text: NEED } },
     { add: { type: 'body', x: 97, y: Y + 73, w: 126, h: 96, columns: 2, gutter: 6, size: 11.6, leading: 1.36, justify: false, dropcap: false, hyphens: false, color: W, text: METHOD } },
     { add: { type: 'headline', x: 231, y: Y + 72, w: 66, h: 19, size: 24, leading: 1.04, color: W, text: 'And tea, all\nin one pot' } },
     { add: { type: 'body', x: 231, y: Y + 93, w: 60, h: 76, columns: 1, size: 11.6, leading: 1.36, justify: false, dropcap: false, color: W, text: TEA } },
     ...stone(19, 327, 'THE FARES OF 1906', 'A horse paid more\nthan first class', 17),
-    { add: { type: 'image', x: 19, y: 351, w: 80, h: 31.6, img: 'p14-table', fit: 'cover', caption: 'Cut from the timetable: heading, Mombasa, Nairobi.', credit: '' } },
-    { add: { type: 'body', x: 19, y: 388, w: 80, h: 73, columns: 2, gutter: 4, size: 10, leading: 1.34, justify: false, dropcap: false, text: TRAIN } },
+    { add: { type: 'image', x: 19, y: 351, w: 80, h: 31.6, img: 'p14-fares', fit: 'cover', showCaption: false, caption: '', credit: '' } },
+    { add: { type: 'body', x: 19, y: 388, w: 80, h: 73, columns: 2, gutter: 4, size: 10, leading: 1.34, justify: false, dropcap: false, hyphens: false, text: TRAIN } },
     ...stone(126, 337, 'THE MONTH AHEAD: SEPTEMBER 2027', 'Noon without a shadow', 9.5),
-    { add: { type: 'image', x: 126, y: 351, w: 80, h: 41, img: 'p14-noon', fit: 'cover', caption: 'The shadow from above, a third of true size. Red: the stick.', credit: '' } },
+    { add: { type: 'image', x: 126, y: 351, w: 80, h: 35, img: 'p14-noon', fit: 'cover', showCaption: false, caption: '', credit: '' } },
+    { add: { type: 'body', x: 126, y: 387, w: 80, h: 5, columns: 1, size: 8.4, leading: 1.33, justify: false, dropcap: false, text: 'Seen from above, a third of true size. Red: the stick.' } },
     { add: { type: 'body', x: 126, y: 394, w: 80, h: 67, columns: 2, gutter: 4, size: 10, leading: 1.34, justify: false, dropcap: false, text: NOON } },
     ...stone(233, 327, 'WHAT THINGS COST, IN SHILLINGS', 'A kilo of sugar is\nan hour’s work', 17),
     { add: { type: 'image', x: 233, y: 353, w: 80, h: 56, img: 'p14-work', fit: 'cover', showCaption: false, caption: '', credit: '' } },
