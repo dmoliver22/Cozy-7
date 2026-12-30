@@ -70,7 +70,7 @@ window.WP = window.WP || {};
   R.edition = (b, issue, pi) => {
     const col = WP.colorOf(b.color, issue);
     return `<div class="edition ed-${esc(b.style || 'inline')}" style="text-align:${b.align};--ed:${col}">
-      <span class="ed-num" style="font-family:${WP.fontOf(b.font, issue)};font-size:${b.size}pt;color:${col}">${inlineHTML(b.number, issue, pi)}</span><span class="ed-text" style="font-size:${(b.size * 0.3).toFixed(1)}pt">${inlineHTML(b.text, issue, pi)}</span>${EOT}</div>`;
+      <span class="ed-num" style="${b.nudge ? `margin-left:${+b.nudge}em;` : ''}font-family:${WP.fontOf(b.font, issue)};font-size:${b.size}pt;color:${col}">${inlineHTML(b.number, issue, pi)}</span><span class="ed-text" style="font-size:${(b.size * 0.3).toFixed(1)}pt">${inlineHTML(b.text, issue, pi)}</span>${EOT}</div>`;
   };
 
   R.headline = (b, issue, pi) => `<div class="headline text-content" style="${styleText(b, issue)}">${inlineHTML(b.text, issue, pi)}${EOT}</div>`;

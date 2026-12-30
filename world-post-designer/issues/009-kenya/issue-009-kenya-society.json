@@ -14,26 +14,10 @@
  "accent": "#0E7C7B",
  "pages": [
   {
-   "id": "i7lujke0dxl",
+   "id": "wv7561ty8l4",
    "blocks": [
     {
-     "id": "qv973bqqdxm",
-     "type": "folio",
-     "x": 10,
-     "y": 10,
-     "w": 312,
-     "h": 7,
-     "locked": false,
-     "left": "{title}",
-     "center": "{destination} · ISSUE NO. {issue}",
-     "right": "PAGE {page}",
-     "size": 8,
-     "style": "caps",
-     "rule": "bottom",
-     "color": "ink"
-    },
-    {
-     "id": "gcin9k7gdxm",
+     "id": "2da8ifb48l5",
      "type": "masthead",
      "x": 10,
      "y": 10,
@@ -46,28 +30,29 @@
      "left": "ISSUE NO. {issue} · {destination}",
      "right": "{date} · {price}",
      "style": "wordmark",
-     "titleSize": 96,
+     "titleSize": 103,
      "invert": false,
      "color": "ink"
     },
     {
-     "id": "tkx5wef3dxm",
+     "id": "kujr78s08l5",
      "type": "edition",
      "x": 10,
      "y": 58,
-     "w": 154,
-     "h": 56,
+     "w": 157,
+     "h": 57,
      "locked": false,
      "number": "KENYA",
      "text": "",
-     "size": 171,
+     "size": 176,
      "style": "inline",
      "color": "accent",
      "font": "label",
-     "align": "left"
+     "align": "left",
+     "nudge": -0.052
     },
     {
-     "id": "fjs8xkc3dxm",
+     "id": "fb00y93s8l5",
      "type": "dateline",
      "x": 10,
      "y": 116,
@@ -82,7 +67,7 @@
      "align": "left"
     },
     {
-     "id": "zfnb7glldxm",
+     "id": "cz7yk6u48l5",
      "type": "headline",
      "x": 10,
      "y": 123.5,
@@ -100,14 +85,14 @@
      "color": "ink"
     },
     {
-     "id": "6r8jntendxm",
+     "id": "s0d4t86t8l5",
      "type": "deck",
      "x": 10,
      "y": 185,
      "w": 154,
      "h": 13,
      "locked": false,
-     "text": "They sat down in a park, lit a candle for every prisoner and refused to eat. Then the riot police came, and one of them began to sing.",
+     "text": "They sat down in a park, lit a candle for every prisoner and stopped eating. When the riot police came, one of the mothers began to sing.",
      "size": 12.5,
      "align": "left",
      "font": "deck",
@@ -116,14 +101,14 @@
      "color": "ink"
     },
     {
-     "id": "x21jnh0cdxm",
+     "id": "ueyjqlpu8l5",
      "type": "body",
      "x": 10,
      "y": 202,
      "w": 154,
      "h": 178,
      "locked": false,
-     "text": "Monica Wamwere began to sing. She was standing under a canopy in Uhuru Park, in the middle of Nairobi, with a dozen or so other women. Round them sat a ring of young men with their arms locked together. Round the men stood the riot police, with shields and clubs. When Monica Wamwere smiled you could see that most of her front teeth were gone. The song was an old one, in Kikuyu. It was Tuesday 3 March 1992, and some of the women had not eaten since Friday.\nThey wanted their sons back. The sons were political prisoners. They had asked for reform in a country where, until three months before, the president’s party was the only one allowed. Some had been tortured in the basement of a government building across the street. Now there was a rumour that they would be put to death.\nThree of the mothers had found one another first. On the Friday they had taken the Attorney General a list of fifty-two names. He told them to go home and wait. They walked to the park and stopped eating. A stranger lent them the canopy, the kind that is put up for garden parties. When it got dark they lit candles, one for each prisoner.\nWangari Maathai was with them. She was a scientist who was famous for planting trees, and for standing up to the president; page 2 tells how. People came just to stare, she said later: “Look at this bunch of crazy women who are sleeping outside!” By the third day they were staying to talk. Strangers stood in the park and told what had been done to them in the cells.\nOn the Tuesday, at lunchtime, police closed off the corner. The people round the canopy sang hymns, and officers told them to shut up. Even the government’s own news agency reported that journalists had seen the birds “flying away from the charging policemen”.\nThen the police charged the ring of men, who fell back on top of the women. A tear-gas canister bounced off the head of a reporter, Robert Press, and exploded. Maathai was taken to hospital; one news agency said that she had been beaten unconscious. And some of the mothers did the most terrible thing they knew. They took off their clothes in front of the police.\nA clergyman told the papers that it was “immoral and shameful”. The women knew exactly what it was. “That is a curse,” said Margaret Wangui Kinuthia, whose brother was one of the prisoners, “a way of cursing those people – the president and the people who had imprisoned our sons unfairly.”\nAt half past ten that night armed policewomen took the women away. The police drove them home, to towns and villages far from the city, and that should have been the end of it.\nThey came straight back.",
+     "text": "Monica Wamwere began to sing. She was standing under a canopy in Uhuru Park, in the middle of Nairobi, with a dozen or so other women. Round them sat a ring of young men with their arms locked together. Round the men stood the riot police, with shields and clubs. When Monica Wamwere smiled you could see that most of her front teeth were gone. The song was an old one, in Kikuyu. It was Tuesday 3 March 1992, and some of the women had not eaten since Friday.\nThey wanted their sons back. The sons were political prisoners. They had asked for reform in a country where, until three months before, the president’s party was the only one allowed. Some had been tortured in the basement of a government building across the street. Now there was a rumour that they would be put to death.\nThree of the mothers had found one another first. On the Friday they had taken the Attorney General a list of fifty-two names. He told them to go home and wait. They walked to the park and stopped eating. A stranger lent them the canopy, the kind that is put up for garden parties. When it got dark they lit candles, one for each prisoner.\nWangari Maathai was with them. She was a scientist who was famous for planting trees, and for standing up to the president; page 2 tells how. People came just to stare, she said later: “Look at this bunch of crazy women who are sleeping outside!” By the third day they were staying to talk. Strangers stood in the park and told what had been done to them in the cells.\nOn the Tuesday, at lunchtime, police closed off the corner. The people round the canopy sang hymns, and officers told them to shut up. Even the government’s own news agency reported that journalists had seen the birds “flying away from the charging policemen”.\nThen the police charged the ring of men, who fell back on top of the women. A tear-gas canister bounced off the head of a reporter, Robert Press, and exploded. Maathai was taken to hospital; one news agency said that she had been beaten unconscious. And some of the mothers did the most terrible thing they knew. They took off their clothes in front of the police.\nA clergyman told the papers that it was “immoral and shameful”. The women knew exactly what it was. “That is a curse,” said Margaret Wangui Kinuthia, whose brother was one of the prisoners, “a way of cursing those people – the president and the people who had imprisoned our sons unfairly.”\nAt half past ten that night armed policewomen took the women away. The police drove them home, to towns and villages far from the city, and that should have been the end of it.\nWithin a week they were back.",
      "size": 10.1,
      "leading": 1.38,
      "columns": 3,
@@ -138,12 +123,12 @@
      "color": "ink"
     },
     {
-     "id": "203hnp36dxm",
+     "id": "lio11gqv8l5",
      "type": "image",
      "x": 168,
      "y": 60,
      "w": 154,
-     "h": 256,
+     "h": 249,
      "locked": false,
      "src": null,
      "fit": "cover",
@@ -160,33 +145,33 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p01-maathai. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "tz1v3je9dxm",
+     "id": "s4smghnp8l5",
      "type": "headline",
      "x": 168,
-     "y": 322,
+     "y": 313,
      "w": 154,
-     "h": 47,
+     "h": 54,
      "locked": false,
-     "text": "“What can I be afraid of when my son had been locked up?”",
-     "size": 40,
+     "text": "“Don’t come talking to me about my womanhood, because I’m not interested in your manhood.”",
+     "size": 35,
      "align": "left",
      "font": "headline",
      "weight": 900,
      "italic": false,
      "upper": false,
-     "leading": 1.06,
+     "leading": 1.05,
      "color": "#B5121B"
     },
     {
-     "id": "3qxabpshdxm",
+     "id": "mfdwps2d8l5",
      "type": "body",
      "x": 168,
-     "y": 370.5,
+     "y": 368.5,
      "w": 154,
-     "h": 6,
+     "h": 7,
      "locked": false,
-     "text": "Milcah Wanjiku Kinuthia, one of the first three mothers",
-     "size": 9.6,
+     "text": "Wangari Maathai, on what she told the men who mocked her",
+     "size": 11,
      "leading": 1.3,
      "columns": 1,
      "gutter": 5,
@@ -200,7 +185,7 @@
      "color": "ink"
     },
     {
-     "id": "7w49sg2ndxm",
+     "id": "uqj9q3018l5",
      "type": "image",
      "x": 10,
      "y": 381,
@@ -221,7 +206,7 @@
      "naturalH": 236
     },
     {
-     "id": "lqcnu7kfdxm",
+     "id": "sqf7vxdj8l5",
      "type": "rule",
      "x": 10,
      "y": 401,
@@ -234,7 +219,7 @@
      "color": "ink"
     },
     {
-     "id": "xtumkaardxm",
+     "id": "934loop98l5",
      "type": "body",
      "x": 10,
      "y": 402.4,
@@ -256,14 +241,14 @@
      "color": "#6b665c"
     },
     {
-     "id": "kmai8izfdxm",
+     "id": "qz9nkop38l5",
      "type": "image",
      "x": 10,
      "y": 409,
      "w": 29,
      "h": 40,
      "locked": false,
-     "src": "issues/009-kenya/images/p01-keepers.jpg",
+     "src": "issues/009-kenya/images/p01-giraffe.jpg",
      "fit": "cover",
      "posX": 50,
      "posY": 50,
@@ -273,18 +258,18 @@
      "treatment": "none",
      "captionSize": 8,
      "showCaption": false,
-     "naturalW": 355,
+     "naturalW": 353,
      "naturalH": 487
     },
     {
-     "id": "n0089ixedxm",
+     "id": "xumtbt068l5",
      "type": "kicker",
      "x": 42,
      "y": 408.5,
      "w": 43,
      "h": 9,
      "locked": false,
-     "text": "TWO PRESENTS FROM MALINDI",
+     "text": "A GIRAFFE AND A PILOT",
      "size": 6.8,
      "align": "left",
      "color": "#B5121B",
@@ -292,14 +277,14 @@
      "font": "label"
     },
     {
-     "id": "8uhcu812dxm",
+     "id": "3duy8aur8l5",
      "type": "headline",
      "x": 42,
      "y": 418,
      "w": 43,
      "h": 26,
      "locked": false,
-     "text": "A giraffe from Kenya at the palace gate in China",
+     "text": "How do you thank a man for a giraffe?",
      "size": 14,
      "align": "left",
      "font": "headline",
@@ -310,7 +295,7 @@
      "color": "ink"
     },
     {
-     "id": "dlh9s7eudxm",
+     "id": "2m3lr5ya8l5",
      "type": "kicker",
      "x": 42,
      "y": 444.4,
@@ -325,14 +310,14 @@
      "font": "label"
     },
     {
-     "id": "lgx77ycqdxm",
+     "id": "e54l9w1r8l5",
      "type": "image",
      "x": 89,
      "y": 409,
      "w": 29,
      "h": 40,
      "locked": false,
-     "src": "issues/009-kenya/images/p01-stone.jpg",
+     "src": "issues/009-kenya/images/p01-cloth.jpg",
      "fit": "cover",
      "posX": 50,
      "posY": 50,
@@ -342,13 +327,82 @@
      "treatment": "none",
      "captionSize": 8,
      "showCaption": false,
-     "naturalW": 353,
+     "naturalW": 343,
+     "naturalH": 472
+    },
+    {
+     "id": "clhf0h2s8l5",
+     "type": "kicker",
+     "x": 121,
+     "y": 408.5,
+     "w": 43,
+     "h": 9,
+     "locked": false,
+     "text": "THE CLOTH THAT TALKS",
+     "size": 6.8,
+     "align": "left",
+     "color": "#B5121B",
+     "style": "plain",
+     "font": "label"
+    },
+    {
+     "id": "asob5qtd8l5",
+     "type": "headline",
+     "x": 121,
+     "y": 418,
+     "w": 43,
+     "h": 26,
+     "locked": false,
+     "text": "Don’t say it. Wear it",
+     "size": 14,
+     "align": "left",
+     "font": "headline",
+     "weight": 900,
+     "italic": false,
+     "upper": false,
+     "leading": 1.04,
+     "color": "ink"
+    },
+    {
+     "id": "nxylda2g8l5",
+     "type": "kicker",
+     "x": 121,
+     "y": 444.4,
+     "w": 43,
+     "h": 5,
+     "locked": false,
+     "text": "PAGE 6",
+     "size": 7.6,
+     "align": "left",
+     "color": "ink",
+     "style": "plain",
+     "font": "label"
+    },
+    {
+     "id": "h2rw0o818l5",
+     "type": "image",
+     "x": 168,
+     "y": 409,
+     "w": 29,
+     "h": 40,
+     "locked": false,
+     "src": "issues/009-kenya/images/p01-lion.jpg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 478,
      "naturalH": 487
     },
     {
-     "id": "o9iw50gudxm",
+     "id": "rj99jqvp8l5",
      "type": "kicker",
-     "x": 121,
+     "x": 200,
      "y": 408.5,
      "w": 43,
      "h": 9,
@@ -361,14 +415,14 @@
      "font": "label"
     },
     {
-     "id": "hgfj3zlmdxm",
+     "id": "wa1cn0dx8l5",
      "type": "headline",
-     "x": 121,
+     "x": 200,
      "y": 418,
      "w": 43,
      "h": 26,
      "locked": false,
-     "text": "They planned to kill him. Then they gave him a silver bowl",
+     "text": "Two lions, a murder plot and a silver bowl",
      "size": 14,
      "align": "left",
      "font": "headline",
@@ -379,9 +433,9 @@
      "color": "ink"
     },
     {
-     "id": "d4geyz47dxm",
+     "id": "4ez96j1g8l5",
      "type": "kicker",
-     "x": 121,
+     "x": 200,
      "y": 444.4,
      "w": 43,
      "h": 5,
@@ -394,76 +448,7 @@
      "font": "label"
     },
     {
-     "id": "9yjsvzaudxm",
-     "type": "image",
-     "x": 168,
-     "y": 409,
-     "w": 29,
-     "h": 40,
-     "locked": false,
-     "src": "issues/009-kenya/images/p01-mountain.jpg",
-     "fit": "cover",
-     "posX": 50,
-     "posY": 50,
-     "caption": "",
-     "credit": "",
-     "border": 0,
-     "treatment": "none",
-     "captionSize": 8,
-     "showCaption": false,
-     "naturalW": 354,
-     "naturalH": 487
-    },
-    {
-     "id": "raexc3uqdxm",
-     "type": "kicker",
-     "x": 200,
-     "y": 408.5,
-     "w": 43,
-     "h": 9,
-     "locked": false,
-     "text": "TWO FLAGS ON ONE MOUNTAIN",
-     "size": 6.8,
-     "align": "left",
-     "color": "#B5121B",
-     "style": "plain",
-     "font": "label"
-    },
-    {
-     "id": "khu09mozdxm",
-     "type": "headline",
-     "x": 200,
-     "y": 418,
-     "w": 43,
-     "h": 26,
-     "locked": false,
-     "text": "Out of prison to climb a mountain, then back in",
-     "size": 14,
-     "align": "left",
-     "font": "headline",
-     "weight": 900,
-     "italic": false,
-     "upper": false,
-     "leading": 1.04,
-     "color": "ink"
-    },
-    {
-     "id": "4dbep420dxm",
-     "type": "kicker",
-     "x": 200,
-     "y": 444.4,
-     "w": 43,
-     "h": 5,
-     "locked": false,
-     "text": "PAGE 10",
-     "size": 7.6,
-     "align": "left",
-     "color": "ink",
-     "style": "plain",
-     "font": "label"
-    },
-    {
-     "id": "iusdpmcfdxm",
+     "id": "oz0e1tuu8l5",
      "type": "image",
      "x": 247,
      "y": 409,
@@ -485,7 +470,7 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p01-keino. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "ms0yyzqtdxm",
+     "id": "k0nst5ug8l5",
      "type": "kicker",
      "x": 279,
      "y": 408.5,
@@ -500,7 +485,7 @@
      "font": "label"
     },
     {
-     "id": "kktr3phcdxm",
+     "id": "acyw10uz8l5",
      "type": "headline",
      "x": 279,
      "y": 418,
@@ -518,7 +503,7 @@
      "color": "ink"
     },
     {
-     "id": "hfjwec78dxm",
+     "id": "q7dl1gks8l5",
      "type": "kicker",
      "x": 279,
      "y": 444.4,
@@ -533,7 +518,7 @@
      "font": "label"
     },
     {
-     "id": "tzjk9x9kdxm",
+     "id": "p27243wq8l5",
      "type": "rule",
      "x": 10,
      "y": 453.5,
@@ -546,14 +531,14 @@
      "color": "ink"
     },
     {
-     "id": "nm5cp6zudxm",
+     "id": "396wikdo8l5",
      "type": "body",
      "x": 10,
      "y": 456,
      "w": 312,
      "h": 9,
      "locked": false,
-     "text": "ALSO INSIDE   The tower that was never built 2 · Strange but true 3 · Two children 5 · Snow on the equator 6 · The map of Kenya 8–9 · The hidden files 11 · The keys of Fort Jesus 12 · The table 14 · Games 15 · Next month 16",
+     "text": "ALSO INSIDE   The tower that was never built 2 · Strange but true 3 · Two children 5 · The map of Kenya 8–9 · Two flags on one mountain 10 · The hidden files 11 · The keys of Fort Jesus 12 · The table 14 · Games 15 · Next month 16",
      "size": 8.2,
      "leading": 1.2,
      "columns": 1,
@@ -570,10 +555,10 @@
    ]
   },
   {
-   "id": "bwnps8k3dxl",
+   "id": "lswgqxe98l4",
    "blocks": [
     {
-     "id": "fvku78wqdxm",
+     "id": "4wodaoou8l5",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -589,7 +574,7 @@
      "color": "ink"
     },
     {
-     "id": "lmng7yz5dxn",
+     "id": "zj2dmcod8l5",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -605,7 +590,7 @@
      "font": "label"
     },
     {
-     "id": "73adsv96dxn",
+     "id": "pgr2uunz8l5",
      "type": "headline",
      "x": 10,
      "y": 37,
@@ -623,14 +608,14 @@
      "color": "ink"
     },
     {
-     "id": "vp7tiowbdxn",
+     "id": "cnqy9h5s8l5",
      "type": "deck",
      "x": 10,
      "y": 96,
      "w": 206.67,
-     "h": 12,
+     "h": 7,
      "locked": false,
-     "text": "Before the mothers sat down in Uhuru Park, somebody had to save the park. She did it with polite letters, and she kept on writing them.",
+     "text": "Before the mothers could sit in Uhuru Park, somebody had to save the park. She did it by post.",
      "size": 13,
      "align": "left",
      "font": "deck",
@@ -639,16 +624,16 @@
      "color": "ink"
     },
     {
-     "id": "rh2ofwqodxn",
+     "id": "qtg9m4ff8l5",
      "type": "body",
      "x": 10,
-     "y": 111,
+     "y": 106,
      "w": 206.67,
-     "h": 151,
+     "h": 150,
      "locked": false,
-     "text": "In October 1989 Wangari Maathai heard that a tower was to be built in the middle of Uhuru Park, and she sat down and wrote a letter.\nThe tower would have some sixty storeys. It would belong to the ruling party, and the plan came with a statue of the president, Daniel arap Moi, four storeys high. The park was where Nairobi lay down on the grass at lunchtime. She wrote to the government. She wrote to the foreign lenders who would be asked to pay. She kept every letter polite.\nThe answers were not. Parliament stopped its work to talk about her, and members made crude jokes about her divorce. The president said that people who were against the tower had insects in their heads. Women of the ruling party marched against her, with police officers leading the way. She went to court and lost. Her organisation was given twenty-four hours to leave the office it had used for ten years.\nWhat her organisation did was plant trees. She was a scientist, the first woman in East and Central Africa to earn a doctorate. In 1977 she and some women from the National Council of Women planted seven trees in a small park. “At that time we had no tree nursery, no staff and no funds,” she wrote. Then she went to the villages. She called the women who joined her “foresters without diplomas”, and paid them a little for each seedling that lived three months.\n“If I didn’t react to their interfering with the central park,” she said, “I may as well not plant another tree.”\nSo the letters went on. In June 1990 Moi was still promising to build. But the money had to come from abroad, and the lenders had begun to ask why. By May 1991 the skyscraper had been given up. People had believed that the party was a rock, she said years later, and that nobody could move it. Now they told one another: “It has been cracked by this woman.”\nThat is why, in 1992, the mothers on page 1 came to her house. A week after the police took them out of the park they were back in the city, and so was she. On 10 March the High Court turned their sons down. The mothers chained their hands together, and hers with them, and led a huge procession through the streets. The judges could not free their sons, she told the crowd, because the judges were not free either.\nThey moved into the basement of All Saints’ Cathedral, beside the park, and stayed for eleven months. Drivers of matatus, the painted minibuses of Nairobi, changed their routes so that they could pass the mothers’ corner and sound their horns. By the end of the year all but one of some fifty prisoners had been let out. By most accounts the last of them came out in January 1993.\nOn 8 October 2004 Maathai was in the village of Ihururu, handing out food, when somebody rang from Oslo on a bad line. “My God, my God,” she said. She told the people round her, most of them women, that she had won the Nobel Peace Prize. They clapped politely. Then she told them that it came with so much money that she couldn’t even count it, and they laughed out loud.",
-     "size": 10.3,
-     "leading": 1.38,
+     "text": "The president of Kenya said that the people who were against his tower had insects in their heads.\nIt was to have some sixty storeys, with a statue of the president, Daniel arap Moi, four storeys high, and it was to stand in the middle of Uhuru Park, where Nairobi lay down on the grass at lunchtime. In October 1989 Wangari Maathai heard about it, and she sat down and wrote a letter.\nShe wrote to the government, and to the foreign lenders who would be asked to pay, and she kept every letter polite. The answers were not. Parliament stopped its work to talk about her, and members made crude jokes about her divorce. Women of the ruling party marched against her, with police officers leading the way. Her organisation was given twenty-four hours to leave the office it had used for ten years.\nWhat her organisation did was plant trees. She was a scientist, the first woman in East and Central Africa to earn a doctorate. In 1977 she and some other women planted seven trees in a small park, with “no tree nursery, no staff and no funds”. Then she went to the villages. She called the women who joined her “foresters without diplomas”, and paid them a little for each seedling that lived three months.\n“If I didn’t react to their interfering with the central park,” she said, “I may as well not plant another tree.”\nThe letters went on, and the lenders began to ask questions. By May 1991 the skyscraper had been given up. People had believed that the party was a rock, she said years later, and that nobody could move it. Now they told one another: “It has been cracked by this woman.”\nThat is why the mothers on page 1 came to her house. A week after the police took them out of the park they were back in the city, and so was she. They chained their hands together, and hers with them, and led a huge procession through the streets. They moved into the basement of All Saints’ Cathedral, beside the park, and stayed for eleven months. The drivers of matatus, the painted minibuses of Nairobi, changed their routes to pass the mothers’ corner and sound their horns. By the end of the year all but one of some fifty prisoners had been let out.\nOn 8 October 2004 Maathai was in the village of Ihururu, handing out food, when somebody rang from Oslo on a bad line. “My God, my God,” she said. She told the people round her, most of them women, that she had won the Nobel Peace Prize. They clapped politely. Then she told them that it came with so much money that she couldn’t even count it, and they laughed out loud.",
+     "size": 10.9,
+     "leading": 1.37,
      "columns": 4,
      "gutter": 4,
      "justify": false,
@@ -661,33 +646,33 @@
      "color": "ink"
     },
     {
-     "id": "j8wbp9hcdxn",
+     "id": "hc3xvzlp8l5",
      "type": "headline",
      "x": 10,
-     "y": 263,
+     "y": 259,
      "w": 206.67,
-     "h": 24,
+     "h": 27,
      "locked": false,
-     "text": "“Don’t come talking to me about my womanhood, because I’m not interested in your manhood.”",
-     "size": 29,
+     "text": "“What can I be afraid of when my son had been locked up?”",
+     "size": 34,
      "align": "left",
      "font": "headline",
      "weight": 900,
      "italic": false,
      "upper": false,
-     "leading": 1.08,
+     "leading": 1.06,
      "color": "#B5121B"
     },
     {
-     "id": "7uc71bz5dxn",
+     "id": "siu37vux8l5",
      "type": "body",
      "x": 10,
      "y": 286,
      "w": 206.67,
-     "h": 6,
+     "h": 6.5,
      "locked": false,
-     "text": "Wangari Maathai on what she told the men who mocked her, to the reporter Robert Press, 2002",
-     "size": 9.4,
+     "text": "Milcah Wanjiku Kinuthia, one of the first three mothers",
+     "size": 11,
      "leading": 1.3,
      "columns": 1,
      "gutter": 5,
@@ -701,7 +686,7 @@
      "color": "ink"
     },
     {
-     "id": "bcnq2vjedxn",
+     "id": "ch22gjoh8l5",
      "type": "box",
      "x": 10,
      "y": 294,
@@ -717,7 +702,7 @@
      "frame": "none"
     },
     {
-     "id": "xbtw77zidxn",
+     "id": "8yxmozex8l5",
      "type": "kicker",
      "x": 14,
      "y": 297,
@@ -732,7 +717,7 @@
      "font": "label"
     },
     {
-     "id": "7bn3l6updxn",
+     "id": "3magpik78l5",
      "type": "headline",
      "x": 14,
      "y": 303.5,
@@ -750,12 +735,12 @@
      "color": "ink"
     },
     {
-     "id": "elr41osydxn",
+     "id": "mufr0izp8l5",
      "type": "image",
-     "x": 62.67,
+     "x": 80,
      "y": 319,
-     "w": 150,
-     "h": 81,
+     "w": 132.67,
+     "h": 72.5,
      "locked": false,
      "src": "issues/009-kenya/images/p02-list.jpg",
      "fit": "cover",
@@ -767,19 +752,19 @@
      "treatment": "none",
      "captionSize": 8,
      "showCaption": true,
-     "naturalW": 1825,
-     "naturalH": 906
+     "naturalW": 1654,
+     "naturalH": 821
     },
     {
-     "id": "8wps33wzdxn",
+     "id": "7ge80sg58l5",
      "type": "body",
      "x": 14,
      "y": 318,
-     "w": 45,
-     "h": 82,
+     "w": 61,
+     "h": 76,
      "locked": false,
      "text": "On 16 March 1922 seven or eight thousand people stood outside the police lines in Nairobi and asked for Harry Thuku. He worked the telephone switchboard at the Treasury, he had spoken up against cuts in wages, and he was locked up inside.\nSoon after midday the crowd’s own delegates asked it to go home, and people got up to leave. Then some women called the men cowards. At about five to one there was a shot, and firing for a minute or two.",
-     "size": 9.4,
+     "size": 10.1,
      "leading": 1.36,
      "columns": 1,
      "gutter": 5,
@@ -793,15 +778,15 @@
      "color": "ink"
     },
     {
-     "id": "5hkzh9uodxn",
+     "id": "wexzcc328l5",
      "type": "body",
      "x": 14,
-     "y": 404,
+     "y": 395,
      "w": 198.67,
-     "h": 39,
+     "h": 49,
      "locked": false,
-     "text": "The list has twenty names, spelled as the clerk spelled them, and a boy whom nobody could name. The coroner found no evidence that anyone had ordered the police to fire. He thought the firing justified. He regretted “the unfortunate interference by the women of the crowd”.\nKenyans remember one of the women as Muthoni Nyanjiru. The story, handed down and printed long afterwards, is that she pulled up her dress and told the men to trade it for their trousers. The report does not name her, and her name is not on the list.",
-     "size": 10.6,
+     "text": "The list has twenty names, spelled as the clerk spelled them, and a boy whom nobody could name. Look for the women. Binti is Swahili for daughter: Njeri, daughter of Kamau, and Miriam, daughter of Gitura. The coroner found no evidence that anyone had ordered the police to fire. He thought the firing justified. He regretted “the unfortunate interference by the women of the crowd”.\nKenyans remember one of the women as Muthoni Nyanjiru. The story, handed down and printed long afterwards, is that she pulled up her dress and told the men to trade it for their trousers. The report does not name her, and her name is not on the list.",
+     "size": 10.1,
      "leading": 1.36,
      "columns": 4,
      "gutter": 4,
@@ -815,7 +800,7 @@
      "color": "ink"
     },
     {
-     "id": "8kawrd36dxn",
+     "id": "8a6bjkj08l5",
      "type": "image",
      "x": 220.67,
      "y": 37,
@@ -836,15 +821,15 @@
      "naturalH": 4819
     },
     {
-     "id": "emioio1cdxn",
+     "id": "w4qaxl978l5",
      "type": "headline",
      "x": 273.33,
      "y": 38,
      "w": 48.67,
-     "h": 22,
+     "h": 34,
      "locked": false,
      "text": "60",
-     "size": 54,
+     "size": 74,
      "align": "left",
      "font": "headline",
      "weight": 900,
@@ -854,15 +839,15 @@
      "color": "#B5121B"
     },
     {
-     "id": "pga1v034dxn",
+     "id": "hul34co98l5",
      "type": "body",
      "x": 273.33,
-     "y": 60,
+     "y": 68,
      "w": 48.67,
-     "h": 22,
+     "h": 24,
      "locked": false,
      "text": "storeys, or a few more: the reports do not agree",
-     "size": 10.4,
+     "size": 11,
      "leading": 1.32,
      "columns": 1,
      "gutter": 5,
@@ -876,55 +861,15 @@
      "color": "ink"
     },
     {
-     "id": "s7rlwnn7dxn",
+     "id": "4yxh5aeq8l5",
      "type": "headline",
      "x": 273.33,
-     "y": 108,
+     "y": 140,
      "w": 48.67,
-     "h": 22,
-     "locked": false,
-     "text": "4.3bn",
-     "size": 54,
-     "align": "left",
-     "font": "headline",
-     "weight": 900,
-     "italic": false,
-     "upper": false,
-     "leading": 1,
-     "color": "#B5121B"
-    },
-    {
-     "id": "069wgzh0dxn",
-     "type": "body",
-     "x": 273.33,
-     "y": 130,
-     "w": 48.67,
-     "h": 22,
-     "locked": false,
-     "text": "shillings: 7 per cent of Kenya’s budget for a year",
-     "size": 10.4,
-     "leading": 1.32,
-     "columns": 1,
-     "gutter": 5,
-     "justify": false,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "body",
-     "indent": true,
-     "gap": 0.9,
-     "color": "ink"
-    },
-    {
-     "id": "kfy07j6hdxn",
-     "type": "headline",
-     "x": 273.33,
-     "y": 178,
-     "w": 48.67,
-     "h": 22,
+     "h": 34,
      "locked": false,
      "text": "24",
-     "size": 54,
+     "size": 74,
      "align": "left",
      "font": "headline",
      "weight": 900,
@@ -934,15 +879,15 @@
      "color": "#B5121B"
     },
     {
-     "id": "2613shupdxn",
+     "id": "81z5t1yb8l5",
      "type": "body",
      "x": 273.33,
-     "y": 200,
+     "y": 170,
      "w": 48.67,
-     "h": 22,
+     "h": 24,
      "locked": false,
      "text": "hours for the tree planters to get out of their office",
-     "size": 10.4,
+     "size": 11,
      "leading": 1.32,
      "columns": 1,
      "gutter": 5,
@@ -956,95 +901,15 @@
      "color": "ink"
     },
     {
-     "id": "7cx3qo3ldxn",
+     "id": "333sa4ie8l5",
      "type": "headline",
      "x": 273.33,
-     "y": 248,
+     "y": 242,
      "w": 48.67,
-     "h": 22,
-     "locked": false,
-     "text": "4",
-     "size": 54,
-     "align": "left",
-     "font": "headline",
-     "weight": 900,
-     "italic": false,
-     "upper": false,
-     "leading": 1,
-     "color": "#B5121B"
-    },
-    {
-     "id": "jnk2g7s5dxn",
-     "type": "body",
-     "x": 273.33,
-     "y": 270,
-     "w": 48.67,
-     "h": 22,
-     "locked": false,
-     "text": "storeys of statue",
-     "size": 10.4,
-     "leading": 1.32,
-     "columns": 1,
-     "gutter": 5,
-     "justify": false,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "body",
-     "indent": true,
-     "gap": 0.9,
-     "color": "ink"
-    },
-    {
-     "id": "u8537iaddxn",
-     "type": "headline",
-     "x": 273.33,
-     "y": 318,
-     "w": 48.67,
-     "h": 22,
-     "locked": false,
-     "text": "30m",
-     "size": 54,
-     "align": "left",
-     "font": "headline",
-     "weight": 900,
-     "italic": false,
-     "upper": false,
-     "leading": 1,
-     "color": "#B5121B"
-    },
-    {
-     "id": "9i2oq6wqdxn",
-     "type": "body",
-     "x": 273.33,
-     "y": 340,
-     "w": 48.67,
-     "h": 22,
-     "locked": false,
-     "text": "trees planted by her movement by 2004",
-     "size": 10.4,
-     "leading": 1.32,
-     "columns": 1,
-     "gutter": 5,
-     "justify": false,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "body",
-     "indent": true,
-     "gap": 0.9,
-     "color": "ink"
-    },
-    {
-     "id": "pk2y25j1dxn",
-     "type": "headline",
-     "x": 273.33,
-     "y": 388,
-     "w": 48.67,
-     "h": 22,
+     "h": 34,
      "locked": false,
      "text": "7",
-     "size": 54,
+     "size": 74,
      "align": "left",
      "font": "headline",
      "weight": 900,
@@ -1054,15 +919,15 @@
      "color": "#B5121B"
     },
     {
-     "id": "jmkcnqaddxn",
+     "id": "nuptxplm8l5",
      "type": "body",
      "x": 273.33,
-     "y": 410,
+     "y": 272,
      "w": 48.67,
-     "h": 22,
+     "h": 24,
      "locked": false,
-     "text": "trees to begin with. Two were still standing in the early 1990s",
-     "size": 10.4,
+     "text": "trees, to begin with",
+     "size": 11,
      "leading": 1.32,
      "columns": 1,
      "gutter": 5,
@@ -1076,7 +941,47 @@
      "color": "ink"
     },
     {
-     "id": "320o4ch4dxn",
+     "id": "yo3n1t4i8l5",
+     "type": "headline",
+     "x": 273.33,
+     "y": 344,
+     "w": 48.67,
+     "h": 34,
+     "locked": false,
+     "text": "30m",
+     "size": 58,
+     "align": "left",
+     "font": "headline",
+     "weight": 900,
+     "italic": false,
+     "upper": false,
+     "leading": 1,
+     "color": "#B5121B"
+    },
+    {
+     "id": "f94meqq58l5",
+     "type": "body",
+     "x": 273.33,
+     "y": 369,
+     "w": 48.67,
+     "h": 24,
+     "locked": false,
+     "text": "trees planted by her movement by 2004",
+     "size": 11,
+     "leading": 1.32,
+     "columns": 1,
+     "gutter": 5,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "ink"
+    },
+    {
+     "id": "wxdrh1hb8l5",
      "type": "image",
      "x": 10,
      "y": 449,
@@ -1099,10 +1004,10 @@
    ]
   },
   {
-   "id": "v4vqlidadxl",
+   "id": "41doix458l4",
    "blocks": [
     {
-     "id": "u7xeuos7dxn",
+     "id": "t41p3hjr8l5",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1118,7 +1023,7 @@
      "color": "ink"
     },
     {
-     "id": "9wutr5emdxn",
+     "id": "kioz2gyo8l5",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -1134,7 +1039,7 @@
      "font": "label"
     },
     {
-     "id": "0h8g4dtjdxn",
+     "id": "6pw8odki8l5",
      "type": "image",
      "x": 10,
      "y": 38,
@@ -1155,7 +1060,7 @@
      "naturalH": 5043
     },
     {
-     "id": "3ttvz50cdxn",
+     "id": "4b4m1m1k8l5",
      "type": "kicker",
      "x": 30,
      "y": 77,
@@ -1170,7 +1075,7 @@
      "font": "label"
     },
     {
-     "id": "wsb1h4lkdxn",
+     "id": "hetci9zh8l5",
      "type": "headline",
      "x": 30,
      "y": 83,
@@ -1188,7 +1093,7 @@
      "color": "ink"
     },
     {
-     "id": "w8lvdq02dxn",
+     "id": "tkzjdsgi8l5",
      "type": "body",
      "x": 30,
      "y": 118,
@@ -1210,7 +1115,7 @@
      "color": "ink"
     },
     {
-     "id": "1rgevo6bdxn",
+     "id": "piemz5208l5",
      "type": "headline",
      "x": 202,
      "y": 77,
@@ -1228,7 +1133,7 @@
      "color": "ink"
     },
     {
-     "id": "pscs5yl6dxn",
+     "id": "2rrus81u8l5",
      "type": "image",
      "x": 202,
      "y": 92,
@@ -1249,7 +1154,7 @@
      "naturalH": 738
     },
     {
-     "id": "scdz566kdxn",
+     "id": "xyiobfa28l5",
      "type": "body",
      "x": 255,
      "y": 91,
@@ -1271,7 +1176,7 @@
      "color": "ink"
     },
     {
-     "id": "vu6ltzpjdxn",
+     "id": "2pbvg9v18l5",
      "type": "headline",
      "x": 26,
      "y": 220,
@@ -1289,7 +1194,7 @@
      "color": "ink"
     },
     {
-     "id": "5uq0b6h5dxn",
+     "id": "5dkk8wdq8l5",
      "type": "body",
      "x": 26,
      "y": 238,
@@ -1311,7 +1216,7 @@
      "color": "ink"
     },
     {
-     "id": "e2q1urf9dxn",
+     "id": "8hgbv98c8l5",
      "type": "headline",
      "x": 98,
      "y": 220,
@@ -1329,7 +1234,7 @@
      "color": "ink"
     },
     {
-     "id": "oft8d6oudxn",
+     "id": "lenev4t38l5",
      "type": "body",
      "x": 98,
      "y": 238,
@@ -1351,7 +1256,7 @@
      "color": "ink"
     },
     {
-     "id": "3iazh90ydxn",
+     "id": "gt5f8z8s8l5",
      "type": "headline",
      "x": 174,
      "y": 220,
@@ -1369,7 +1274,7 @@
      "color": "ink"
     },
     {
-     "id": "w9ti32badxn",
+     "id": "9otxbp1x8l5",
      "type": "body",
      "x": 174,
      "y": 238,
@@ -1391,7 +1296,7 @@
      "color": "ink"
     },
     {
-     "id": "08iyu1ppdxn",
+     "id": "ywvv4w1y8l5",
      "type": "headline",
      "x": 246,
      "y": 220,
@@ -1409,7 +1314,7 @@
      "color": "ink"
     },
     {
-     "id": "0tsfa2k7dxn",
+     "id": "k20iic638l5",
      "type": "body",
      "x": 246,
      "y": 238,
@@ -1431,7 +1336,7 @@
      "color": "ink"
     },
     {
-     "id": "4b76gc1fdxn",
+     "id": "4xi5kthv8l5",
      "type": "headline",
      "x": 26,
      "y": 321,
@@ -1449,7 +1354,7 @@
      "color": "ink"
     },
     {
-     "id": "e0s88fvxdxn",
+     "id": "ybj9y04z8l5",
      "type": "image",
      "x": 26,
      "y": 342,
@@ -1470,7 +1375,7 @@
      "naturalH": 449
     },
     {
-     "id": "8mb5d6zgdxn",
+     "id": "59td36fj8l5",
      "type": "body",
      "x": 67,
      "y": 340,
@@ -1492,7 +1397,7 @@
      "color": "ink"
     },
     {
-     "id": "yf3liup3dxn",
+     "id": "tvs1iz2g8l5",
      "type": "body",
      "x": 26,
      "y": 384,
@@ -1514,7 +1419,7 @@
      "color": "#6b665c"
     },
     {
-     "id": "trcp7tzqdxn",
+     "id": "h7qmvnln8l5",
      "type": "headline",
      "x": 122,
      "y": 321,
@@ -1532,7 +1437,7 @@
      "color": "ink"
     },
     {
-     "id": "bseyjwz1dxn",
+     "id": "fl9gqeaw8l5",
      "type": "image",
      "x": 136,
      "y": 333,
@@ -1553,7 +1458,7 @@
      "naturalH": 213
     },
     {
-     "id": "g3ezmqs5dxn",
+     "id": "wcro1r6e8l5",
      "type": "body",
      "x": 122,
      "y": 354,
@@ -1575,7 +1480,7 @@
      "color": "ink"
     },
     {
-     "id": "90dmnuf7dxn",
+     "id": "4udisf568l5",
      "type": "headline",
      "x": 222,
      "y": 321,
@@ -1593,7 +1498,7 @@
      "color": "ink"
     },
     {
-     "id": "ddpr0exudxn",
+     "id": "4t0yixcq8l5",
      "type": "image",
      "x": 222,
      "y": 334,
@@ -1614,7 +1519,7 @@
      "naturalH": 319
     },
     {
-     "id": "kl8tvwqndxn",
+     "id": "isjpd0zc8l5",
      "type": "body",
      "x": 222,
      "y": 363,
@@ -1638,10 +1543,10 @@
    ]
   },
   {
-   "id": "16yqykjpdxl",
+   "id": "rlxzzalo8l4",
    "blocks": [
     {
-     "id": "2n1f5r2xdxn",
+     "id": "d59g4tsp8l5",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1657,15 +1562,15 @@
      "color": "ink"
     },
     {
-     "id": "t86p0lh6dxn",
+     "id": "0d9xvyab8l5",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
      "w": 312,
      "h": 15,
      "locked": false,
-     "text": "TWO PRESENTS FROM MALINDI",
-     "sub": "One was for the emperor of China, and one was for the Portuguese",
+     "text": "A GIRAFFE AND A PILOT",
+     "sub": "What Malindi sent to China, and what the Portuguese took",
      "size": 20,
      "style": "underline",
      "align": "center",
@@ -1673,15 +1578,15 @@
      "font": "label"
     },
     {
-     "id": "x4l2g26fdxn",
+     "id": "wuq4zlsd8l5",
      "type": "headline",
      "x": 10,
      "y": 37,
      "w": 101.33,
-     "h": 74,
+     "h": 92,
      "locked": false,
      "text": "What\nuse is a\ngiraffe?",
-     "size": 66,
+     "size": 82,
      "align": "left",
      "font": "headline",
      "weight": 900,
@@ -1691,15 +1596,15 @@
      "color": "ink"
     },
     {
-     "id": "0decero0dxn",
+     "id": "6fmfgufp8l5",
      "type": "body",
      "x": 10,
-     "y": 114,
+     "y": 130,
      "w": 101.33,
-     "h": 143,
+     "h": 214,
      "locked": false,
      "text": "Lu Zhen, a minister of the emperor of China, had good news. It was 7 December 1415, and a present was on its way from the far side of the ocean. It came from a place that the Chinese wrote as Ma-lin. Scholars take that to be Malindi, on the coast of Kenya. The present was a giraffe.\nBengal had sent one the year before, and the court had called it a qilin. That is a magic beast, a kind of unicorn, which was said to appear when a ruler was good. Now there would be two. Lu Zhen asked if he might bring all the ministers to read out an address of congratulation.\nThe emperor did not see why. He had allowed an address for a new edition of the classics, he said, because the classics teach people how to rule. “What sort of disadvantages or benefits will the giraffe bring?” The matter was shelved.\nOn 20 December the giraffe came, and the emperor received it at the Feng-tian Gate. The officials bowed to the ground and congratulated him all the same. His goodness had reached the most distant peoples, they said, and here was the sign.\n“How could it be my virtuous power which brought this about?” said the emperor. It was thanks to his late father, and to them. In future they should try harder to be good. “When the distant peoples come to Court we must not become conceited.”\nNobody wrote down how you take a giraffe across an ocean. A year later the envoys of Ma-lin set out for home with a suit of patterned silk each, and the admiral Zheng He was sent with more silk for their king.",
-     "size": 10,
+     "size": 11.6,
      "leading": 1.38,
      "columns": 2,
      "gutter": 4,
@@ -1713,28 +1618,7 @@
      "color": "ink"
     },
     {
-     "id": "2xzxb7kpdxn",
-     "type": "image",
-     "x": 10,
-     "y": 259,
-     "w": 101.33,
-     "h": 85.5,
-     "locked": false,
-     "src": "issues/009-kenya/images/p04-keepers.jpg",
-     "fit": "cover",
-     "posX": 50,
-     "posY": 50,
-     "caption": "The keepers, in colour, from the same painting.",
-     "credit": "METROPOLITAN MUSEUM OF ART, NEW YORK · PUBLIC DOMAIN",
-     "border": 0,
-     "treatment": "none",
-     "captionSize": 8,
-     "showCaption": true,
-     "naturalW": 1233,
-     "naturalH": 986
-    },
-    {
-     "id": "74bhgnpbdxn",
+     "id": "fd1zh3n98l5",
      "type": "image",
      "x": 115.33,
      "y": 38,
@@ -1745,8 +1629,8 @@
      "fit": "cover",
      "posX": 50,
      "posY": 50,
-     "caption": "A giraffe and two keepers, painted in China between 1600 and 1800, after older pictures of the giraffe that came from Bengal in 1414. We know of no picture of the one from Malindi.",
-     "credit": "LAUFER, 1928 · PUBLIC DOMAIN",
+     "caption": "A giraffe and two keepers, painted in China between 1600 and 1800, after older pictures of the giraffe that came from Bengal in 1414. The plate is from 1928 and has no colour: the brown of the silk is ours.",
+     "credit": "METROPOLITAN MUSEUM OF ART · LAUFER, 1928 · PUBLIC DOMAIN",
      "border": 0,
      "treatment": "none",
      "captionSize": 8,
@@ -1755,7 +1639,7 @@
      "naturalH": 3101
     },
     {
-     "id": "r40v86h5dxn",
+     "id": "rksgfumo8l5",
      "type": "rule",
      "x": 10,
      "y": 349,
@@ -1768,7 +1652,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "l5djmoledxn",
+     "id": "jnwb8oo68l5",
      "type": "headline",
      "x": 10,
      "y": 352,
@@ -1786,14 +1670,14 @@
      "color": "ink"
     },
     {
-     "id": "24k772ctdxn",
+     "id": "j4zozqjl8l5",
      "type": "headline",
      "x": 10,
      "y": 416,
      "w": 100,
      "h": 30,
      "locked": false,
-     "text": "That is how Europe found the sea road to India. It asked somebody who used it.",
+     "text": "That is how Europe found the sea road to India. It took a hostage and asked the way.",
      "size": 19.5,
      "align": "left",
      "font": "headline",
@@ -1804,15 +1688,15 @@
      "color": "#B5121B"
     },
     {
-     "id": "2ne44d44dxn",
+     "id": "o99zffb18l5",
      "type": "body",
      "x": 115.33,
      "y": 354,
      "w": 206.67,
      "h": 91,
      "locked": false,
-     "text": "On 19 April 1498 the king of Malindi had himself carried down to the sea. It was the second time that he had asked Vasco da Gama ashore. He had a helpless father, he said, who wanted to see the stranger. He and his sons would sit in the Portuguese ships as hostages until da Gama was safely back. Da Gama sent his excuses.\nThe Portuguese had come round Africa, and they did not know the way to India. The king had promised them men who did. When two days went by without a visitor, da Gama seized one of the king’s servants and asked for his pilot. The pilot came.\nThe journal of the voyage does not name him. Later writers say that he was a man from Gujarat, in India. (You may read that he was Ahmad ibn Majid, the great Arab navigator. Historians do not think so.)\nThey sailed on 24 April. For twenty-three days they saw no land. Then there were mountains. When the ships were nearer the pilot told them that the mountains stood above Calicut, and “that this was the country we desired to go to”.\nIn January 1499 they were back at Malindi, with many men sick. The king sent out sheep. They asked him for oranges, and for an elephant’s tusk, and he had a tusk fetched at once. When they left there was a young man of Malindi on board, who wanted to see Portugal. Nobody wrote down his name either. He saw it, and in 1501 he came home.",
-     "size": 11.2,
+     "text": "Nobody had come to the ships for two days, so Vasco da Gama seized one of the king’s servants and sent word that he wanted his pilot.\nIt was April 1498, at Malindi. The Portuguese had sailed round Africa, and they did not know the way to India. The king had promised them men who did. He had had himself carried down to the sea to ask da Gama ashore, for the second time. He had a helpless father, he said, who wanted to see the stranger. He and his sons would sit in the Portuguese ships as hostages until da Gama was safely back. Da Gama sent his excuses.\nNow the pilot came. The journal of the voyage does not name him. Later writers say that he was a man from Gujarat, in India, and historians no longer think that he was the great Arab navigator Ahmad ibn Majid.\nThey sailed on 24 April. For twenty-three days they saw no land. Then there were mountains. When the ships were nearer the pilot told them that the mountains stood above Calicut, and “that this was the country we desired to go to”.\nIn January 1499 they were back at Malindi, with many men sick. The king sent out sheep. They asked him for oranges, and for an elephant’s tusk, and he had a tusk fetched at once. When they left there was a young man of Malindi on board, who wanted to see Portugal. Nobody wrote down his name either. He saw it, and in 1501 he came home.",
+     "size": 11,
      "leading": 1.38,
      "columns": 4,
      "gutter": 4,
@@ -1826,7 +1710,7 @@
      "color": "ink"
     },
     {
-     "id": "osfjbq1ndxn",
+     "id": "igzl3yfm8l5",
      "type": "image",
      "x": 10,
      "y": 449,
@@ -1849,10 +1733,10 @@
    ]
   },
   {
-   "id": "ljwghgyfdxl",
+   "id": "oxvi6tda8l4",
    "blocks": [
     {
-     "id": "2iildsh7dxn",
+     "id": "4wkvz4vl8l5",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1868,7 +1752,7 @@
      "color": "ink"
     },
     {
-     "id": "bqqw8m8qdxn",
+     "id": "zsqn2kmt8l5",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -1884,7 +1768,7 @@
      "font": "label"
     },
     {
-     "id": "w64prua2dxn",
+     "id": "juvew4om8l5",
      "type": "kicker",
      "x": 10,
      "y": 38,
@@ -1899,7 +1783,7 @@
      "font": "label"
     },
     {
-     "id": "2l26qh9ddxn",
+     "id": "z3ubcsfw8l5",
      "type": "headline",
      "x": 10,
      "y": 44,
@@ -1917,7 +1801,7 @@
      "color": "ink"
     },
     {
-     "id": "ohhjjytddxn",
+     "id": "myifpvoh8l5",
      "type": "image",
      "x": 10,
      "y": 90,
@@ -1938,7 +1822,7 @@
      "naturalH": 1800
     },
     {
-     "id": "g898kwubdxn",
+     "id": "hascfuo98l5",
      "type": "body",
      "x": 10,
      "y": 243,
@@ -1960,7 +1844,7 @@
      "color": "ink"
     },
     {
-     "id": "be1884nbdxn",
+     "id": "wckwonlg8l5",
      "type": "headline",
      "x": 10,
      "y": 405,
@@ -1978,7 +1862,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "n9do0op6dxn",
+     "id": "vtjcrsgp8l5",
      "type": "image",
      "x": 150,
      "y": 37,
@@ -1999,7 +1883,7 @@
      "naturalH": 4819
     },
     {
-     "id": "1g3eb98udxn",
+     "id": "t9ljcwvy8l5",
      "type": "kicker",
      "x": 186,
      "y": 38,
@@ -2014,7 +1898,7 @@
      "font": "label"
     },
     {
-     "id": "dnoowayzdxn",
+     "id": "inhzxxqd8l5",
      "type": "headline",
      "x": 186,
      "y": 44,
@@ -2032,7 +1916,7 @@
      "color": "ink"
     },
     {
-     "id": "r95cesujdxn",
+     "id": "92ifp89a8l5",
      "type": "body",
      "x": 186,
      "y": 90,
@@ -2054,7 +1938,7 @@
      "color": "ink"
     },
     {
-     "id": "y0o1kak4dxn",
+     "id": "9tywbs4o8l5",
      "type": "image",
      "x": 186,
      "y": 247,
@@ -2075,7 +1959,7 @@
      "naturalH": 2339
     },
     {
-     "id": "4ueadlmydxn",
+     "id": "4lkstuaz8l5",
      "type": "image",
      "x": 10,
      "y": 449,
@@ -2098,10 +1982,10 @@
    ]
   },
   {
-   "id": "zlgipkwhdxl",
+   "id": "q5qc1zb38l4",
    "blocks": [
     {
-     "id": "a36hwddddxn",
+     "id": "7dkbb01t8l5",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2117,7 +2001,7 @@
      "color": "ink"
     },
     {
-     "id": "b14gjhkvdxn",
+     "id": "2n5649c98l5",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -2133,7 +2017,7 @@
      "font": "label"
     },
     {
-     "id": "9chuc2r2dxn",
+     "id": "7u0ibiz38l5",
      "type": "headline",
      "x": 10,
      "y": 34.5,
@@ -2151,7 +2035,7 @@
      "color": "ink"
     },
     {
-     "id": "5vi4up2xdxn",
+     "id": "uiilkqw88l5",
      "type": "image",
      "x": 10,
      "y": 77,
@@ -2172,7 +2056,7 @@
      "naturalH": 2587
     },
     {
-     "id": "98ojop73dxn",
+     "id": "7s4eccjg8l5",
      "type": "body",
      "x": 10,
      "y": 305,
@@ -2194,7 +2078,7 @@
      "color": "ink"
     },
     {
-     "id": "m3h10ukldxn",
+     "id": "nm5n1txs8l5",
      "type": "headline",
      "x": 220.67,
      "y": 306,
@@ -2212,7 +2096,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "dd7xla6edxn",
+     "id": "scl4xa0p8l5",
      "type": "body",
      "x": 220.67,
      "y": 343,
@@ -2234,7 +2118,7 @@
      "color": "#6b665c"
     },
     {
-     "id": "7keiuw4jdxn",
+     "id": "w83dm4h48l5",
      "type": "image",
      "x": 220.67,
      "y": 357,
@@ -2255,7 +2139,7 @@
      "naturalH": 827
     },
     {
-     "id": "sg0l57bgdxn",
+     "id": "l9ejtkab8l5",
      "type": "body",
      "x": 220.67,
      "y": 429,
@@ -2277,7 +2161,7 @@
      "color": "ink"
     },
     {
-     "id": "4lmweb8jdxn",
+     "id": "iyd5my2n8l5",
      "type": "image",
      "x": 10,
      "y": 449,
@@ -2300,10 +2184,10 @@
    ]
   },
   {
-   "id": "d8yoocrwdxm",
+   "id": "tt0ujicy8l4",
    "blocks": [
     {
-     "id": "15ctflh4dxn",
+     "id": "z0vu5tv68l6",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2319,7 +2203,7 @@
      "color": "ink"
     },
     {
-     "id": "jxx9x3u9dxn",
+     "id": "hfltuare8l6",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -2335,14 +2219,14 @@
      "font": "label"
     },
     {
-     "id": "mn5j8lxqdxn",
+     "id": "zoafpi2c8l6",
      "type": "headline",
      "x": 10,
      "y": 36.5,
      "w": 206.67,
      "h": 45,
      "locked": false,
-     "text": "They planned to kill him.\nThen they gave him a bowl",
+     "text": "First the murder plot.\nThen the silver bowl",
      "size": 55,
      "align": "left",
      "font": "headline",
@@ -2353,16 +2237,16 @@
      "color": "ink"
     },
     {
-     "id": "j115gdg3dxn",
+     "id": "9hxt0mlm8l6",
      "type": "body",
      "x": 10,
-     "y": 85,
+     "y": 84,
      "w": 206.67,
-     "h": 126,
+     "h": 137,
      "locked": false,
-     "text": "On the morning of 6 September 1898 J. H. Patterson was walking to a quarry when his head mason crept out of the bushes and told him to go back. The mason’s name was Heera Singh. He said that it was not safe.\nPatterson was an engineer, and he was building a railway bridge over the river Tsavo. His men had been brought from India, many of them from the Punjab, to lay a line from the sea to Lake Victoria. He had put the masons on piecework and fined them heavily. The night before, some of them had met in secret. He was to be murdered at the quarry and thrown into the bush, and everybody would say that a lion had eaten him. Each man put his finger-mark on a strip of paper.\nNobody would have doubted it. Two lions were coming into the camp at night, through the thorn fences and past the fires, and carrying men off.\nPatterson went on to the quarry. More than a hundred men closed in on him with crowbars and hammers. One took him by the wrists and shouted that he was going to “be hung and shot for me”. Patterson jumped on a rock and made a speech in Hindustani. Then he asked everyone who would go back to work to put up a hand, and every hand went up. There was a second plot that night. The police came, and the leaders went to prison.\nThe lions stayed. By December hundreds of men had lain down on the rails to stop a train, climbed on to it and gone. The lions had eaten at least twenty-eight of the workmen from India, and Africans whom nobody had counted. Patterson sat up for them night after night, and before the month was out he had shot them both.\nThe men collected hundreds of rupees and brought them to him. He would not take a pice, says a poem that one of them wrote, a foreman mason called Roshan. So they talked it over, and sent the money to England for a present that he could not refuse. It must be the colour, says the poem, of “moon and sun”.\nLess than five months after the morning at the quarry they gave him a silver bowl. He won other trophies in his life. That one, he wrote, was “my most highly prized and hardest won”.",
-     "size": 10.5,
-     "leading": 1.38,
+     "text": "On the morning of 6 September 1898 an engineer called J. H. Patterson was walking to a quarry when his head mason crept out of the bushes and told him to go back. The mason’s name was Heera Singh. He said that it was not safe.\nPatterson was building a railway bridge over the river Tsavo. His men had been brought from India, many of them from the Punjab, to lay a line from the sea to Lake Victoria. He had put the masons on piecework and fined them heavily. The night before, some of them had met in secret. He was to be murdered at the quarry and thrown into the bush, and everybody would say that a lion had eaten him.\nNobody would have doubted it. Two lions had been coming into the camp since the spring. A foreman called Ungan Singh shared a tent with half a dozen other men, and he slept nearest to the door. At about midnight a lion put its head in and took him by the throat. “Choro!” he cried: let go! He threw his arms round the lion’s neck, and the next moment he was gone. The others lay and listened to the fight outside. What chance did he have? “Was he not fighting with a lion?” said one of the workmen.\nPatterson went on to the quarry. More than a hundred men closed in on him with crowbars and hammers. He jumped on a rock and made them a speech. Then he asked everyone who would go back to work to put up a hand, and every hand went up. The leaders of the plot went to prison.\nThe lions stayed. By December hundreds of men had lain down on the rails to stop a train, climbed on to it and gone. The lions had eaten at least twenty-eight of the workmen from India, and Africans whom nobody had counted. Patterson sat up for them night after night. Before the month was out he had shot them both.\n“Instead of wishing to murder me, as they once did,” he wrote of the men, “they could not now do enough for me.” They collected hundreds of rupees and brought them to him. He would not take a copper, says a poem that one of them wrote, a foreman mason called Roshan. So they sent the money to England for a present that he could not refuse. It must be the colour, says the poem, of “moon and sun”.\nLess than five months after the morning at the quarry they gave him a silver bowl. He won other trophies in his life. That one, he wrote, was “my most highly prized and hardest won”.",
+     "size": 10.9,
+     "leading": 1.37,
      "columns": 4,
      "gutter": 4,
      "justify": false,
@@ -2375,7 +2259,7 @@
      "color": "ink"
     },
     {
-     "id": "e46e0j0odxn",
+     "id": "594dvmva8l6",
      "type": "image",
      "x": 220.67,
      "y": 37,
@@ -2396,15 +2280,15 @@
      "naturalH": 1197
     },
     {
-     "id": "7xpyrg6zdxn",
+     "id": "luwqg0fn8l6",
      "type": "body",
      "x": 220.67,
-     "y": 139.5,
+     "y": 140,
      "w": 101.33,
-     "h": 9,
+     "h": 11,
      "locked": false,
-     "text": "What the bowl says, read from the rim inwards. Turn the page as you go. The words are the men’s. The shape is ours: we have not seen the bowl.",
-     "size": 8.4,
+     "text": "What the men had written on it. Start at the rim and turn the paper round as you go. The words are theirs; the shape is ours.",
+     "size": 9.4,
      "leading": 1.3,
      "columns": 1,
      "gutter": 5,
@@ -2418,40 +2302,61 @@
      "color": "#6b665c"
     },
     {
-     "id": "s6ywxywxdxn",
+     "id": "kgxwfaiu8l6",
      "type": "image",
      "x": 220.67,
-     "y": 150,
+     "y": 153,
      "w": 101.33,
-     "h": 60,
+     "h": 68,
      "locked": false,
      "src": "issues/009-kenya/images/p07-stone.jpg",
      "fit": "cover",
      "posX": 50,
      "posY": 50,
-     "caption": "The instant before the splash. Heera Singh, the mason who gave the warning, on a block of stone that is about to fall into the river. About 1898.",
-     "credit": "J. H. PATTERSON, 1907",
+     "caption": "Heera Singh, who gave the warning, an instant before the stone he is standing on falls into the river.",
+     "credit": "PATTERSON, 1907",
      "border": 0,
      "treatment": "none",
      "captionSize": 8,
      "showCaption": true,
-     "naturalW": 1233,
-     "naturalH": 634
+     "naturalW": 1477,
+     "naturalH": 760
     },
     {
-     "id": "cxrsxatndxn",
+     "id": "usd4kox38l6",
      "type": "image",
      "x": 10,
-     "y": 214,
-     "w": 312,
-     "h": 128,
+     "y": 224,
+     "w": 154,
+     "h": 114,
+     "locked": false,
+     "src": "issues/009-kenya/images/p07-lion.jpg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "The second lion, propped up for the camera: “nine feet six inches from tip of nose to tip of tail”. The man is not named.",
+     "credit": "PATTERSON, 1907",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": true,
+     "naturalW": 1412,
+     "naturalH": 986
+    },
+    {
+     "id": "gbx5cz2x8l6",
+     "type": "image",
+     "x": 168,
+     "y": 224,
+     "w": 154,
+     "h": 114,
      "locked": false,
      "src": "issues/009-kenya/images/p07-camp.jpg",
      "fit": "cover",
      "posX": 50,
      "posY": 50,
-     "caption": "“Railhead Camp, with its two or three thousand workmen.” That is all that Patterson’s book says about this picture. It names none of the men.",
-     "credit": "THE MAN-EATERS OF TSAVO, LONDON, 1907 · PUBLIC DOMAIN",
+     "caption": "“Railhead Camp, with its two or three thousand workmen.” The book names none of them either.",
+     "credit": "PATTERSON, 1907 · PUBLIC DOMAIN",
      "border": 0,
      "treatment": "none",
      "captionSize": 8,
@@ -2460,10 +2365,10 @@
      "naturalH": 1011
     },
     {
-     "id": "6vfjjlxhdxn",
+     "id": "c1lsjqbe8l6",
      "type": "kicker",
      "x": 10,
-     "y": 347,
+     "y": 344,
      "w": 206.67,
      "h": 5,
      "locked": false,
@@ -2475,10 +2380,10 @@
      "font": "label"
     },
     {
-     "id": "hlhv8rqtdxn",
+     "id": "91a9b2tj8l6",
      "type": "headline",
      "x": 10,
-     "y": 353,
+     "y": 350,
      "w": 206.67,
      "h": 13,
      "locked": false,
@@ -2493,12 +2398,12 @@
      "color": "ink"
     },
     {
-     "id": "zukrcghudxn",
+     "id": "8q2mo4118l6",
      "type": "image",
      "x": 10,
-     "y": 369,
+     "y": 366,
      "w": 48.67,
-     "h": 76,
+     "h": 79,
      "locked": false,
      "src": "issues/009-kenya/images/p07-turere.jpg",
      "fit": "cover",
@@ -2514,15 +2419,15 @@
      "naturalH": 475
     },
     {
-     "id": "alvfpjxzdxn",
+     "id": "tw44j3bz8l6",
      "type": "body",
      "x": 62.67,
-     "y": 369,
+     "y": 365,
      "w": 154,
-     "h": 77,
+     "h": 81,
      "locked": false,
-     "text": "Richard Turere had the same trouble, more than a hundred years later. He was eleven. He looked after his father’s cows, and home was beside Nairobi National Park, where the lions live.\nHe tried fire. It only helped the lions to see the cows. He tried a scarecrow. By the second night they had understood that “this thing is not moving here, it’s always here”. Then he walked round the cowshed one night with a torch, and no lions came. They were afraid, he worked out, of a light that moved.\nHe knew some electronics, because he had taken his mother’s new radio to pieces (“that day she almost killed me”). He found an old car battery, some torch bulbs, and the box that makes a motorcycle’s indicators blink. He wired them round the pen. Now the lions saw somebody walking about all night with a torch. “But I was sleeping in my bed.”\nOther families asked for the lights. A study published in 2018 looked at forty-three pens near the park. Before the lights, lions had attacked them 184 times. Afterwards, seven. The lions did not give up. They went to pens with no lights, and they began to come by day.\nIn 2013 he told all this to an audience in California, and was asked what he would invent next. An electric fence, he said. “I know electric fences are already invented, but I want to make mine.” He had tried once already. “I stopped because it gave me a shock.”",
-     "size": 9.4,
+     "text": "Richard Turere had the same trouble, more than a hundred years later. He was eleven. He looked after his father’s cows, and home was beside Nairobi National Park, where the lions live.\nHe tried fire. It only helped the lions to see the cows. He tried a scarecrow. By the second night they had seen through it. Then he walked round the cowshed one night with a torch, and no lions came. They were afraid, he worked out, of a light that moved.\nHe knew some electronics, because he had taken his mother’s new radio to pieces (“that day she almost killed me”). He found an old car battery, some torch bulbs, and the box that makes a motorcycle’s indicators blink. He wired them round the pen, facing out, with a solar panel to charge the battery. Now the lions saw somebody walking about all night with a torch. “But I was sleeping in my bed.”\nA study published in 2018 looked at forty-three pens near the park. Before the lights, lions had attacked them 184 times. Afterwards, seven. The lions did not give up. They went to pens with no lights, and they began to come by day.\nIn 2013 he told all this to an audience in California. What would he invent next? An electric fence, he said. “I know electric fences are already invented, but I want to make mine.” He had tried once already. “I stopped because it gave me a shock.”",
+     "size": 9.9,
      "leading": 1.35,
      "columns": 3,
      "gutter": 4,
@@ -2536,10 +2441,10 @@
      "color": "ink"
     },
     {
-     "id": "5yfavr5wdxn",
+     "id": "zmb25yzw8l6",
      "type": "image",
      "x": 220.67,
-     "y": 347,
+     "y": 344,
      "w": 101.33,
      "h": 74,
      "locked": false,
@@ -2557,12 +2462,12 @@
      "naturalH": 874
     },
     {
-     "id": "9jnv5n8ydxn",
+     "id": "fsqyfxsb8l6",
      "type": "headline",
      "x": 220.67,
-     "y": 424,
+     "y": 421,
      "w": 101.33,
-     "h": 21,
+     "h": 18,
      "locked": false,
      "text": "“I know electric fences are already invented, but I want to make mine.”",
      "size": 19,
@@ -2575,7 +2480,29 @@
      "color": "#B5121B"
     },
     {
-     "id": "cgxtt9yadxn",
+     "id": "jk9iznbk8l6",
+     "type": "body",
+     "x": 220.67,
+     "y": 438.5,
+     "w": 101.33,
+     "h": 6.5,
+     "locked": false,
+     "text": "Richard Turere, in California, 2013",
+     "size": 9.4,
+     "leading": 1.3,
+     "columns": 1,
+     "gutter": 5,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "#6b665c"
+    },
+    {
+     "id": "jba3o03p8l6",
      "type": "image",
      "x": 10,
      "y": 449,
@@ -2598,10 +2525,10 @@
    ]
   },
   {
-   "id": "ydzob8e4dxm",
+   "id": "mdq6p1fk8l4",
    "blocks": [
     {
-     "id": "dfuxkzk2dxn",
+     "id": "rbvubht08l6",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2617,7 +2544,7 @@
      "color": "ink"
     },
     {
-     "id": "3g0w9wfndxn",
+     "id": "yknxqrz78l6",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -2633,7 +2560,7 @@
      "font": "label"
     },
     {
-     "id": "et5sotcmdxn",
+     "id": "xk6gv54z8l6",
      "type": "image",
      "x": 10,
      "y": 38,
@@ -2656,10 +2583,10 @@
    ]
   },
   {
-   "id": "07hyhy48dxm",
+   "id": "e4vqjdv58l4",
    "blocks": [
     {
-     "id": "7elcf6bzdxn",
+     "id": "y384k0oi8l6",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2675,7 +2602,7 @@
      "color": "ink"
     },
     {
-     "id": "k2rl3mvldxn",
+     "id": "6o8hgayg8l6",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -2691,7 +2618,7 @@
      "font": "label"
     },
     {
-     "id": "xm4zre2ndxn",
+     "id": "5vlloc3p8l6",
      "type": "image",
      "x": 10,
      "y": 38,
@@ -2714,10 +2641,10 @@
    ]
   },
   {
-   "id": "nf08seaqdxm",
+   "id": "iir8ppky8l4",
    "blocks": [
     {
-     "id": "6vj8b7w8dxn",
+     "id": "y6pu6tql8l6",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2733,7 +2660,7 @@
      "color": "ink"
     },
     {
-     "id": "fhlxas1ndxn",
+     "id": "kumxik178l6",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -2749,7 +2676,7 @@
      "font": "label"
     },
     {
-     "id": "0scrrfoadxn",
+     "id": "oh46jxcy8l6",
      "type": "image",
      "x": 10,
      "y": 37,
@@ -2770,7 +2697,7 @@
      "naturalH": 1795
     },
     {
-     "id": "h27n7vwsdxn",
+     "id": "j9p7rhga8l6",
      "type": "headline",
      "x": 15,
      "y": 42,
@@ -2788,7 +2715,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "xmesihmrdxn",
+     "id": "uwj8uw2g8l6",
      "type": "headline",
      "x": 219,
      "y": 42,
@@ -2806,7 +2733,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "jl24hiyydxn",
+     "id": "8g6p7n138l6",
      "type": "body",
      "x": 10,
      "y": 190.2,
@@ -2828,7 +2755,7 @@
      "color": "#6b665c"
     },
     {
-     "id": "gspuqf66dxn",
+     "id": "o7adq4748l6",
      "type": "body",
      "x": 10,
      "y": 198,
@@ -2850,7 +2777,7 @@
      "color": "ink"
     },
     {
-     "id": "kpdjypi6dxn",
+     "id": "bcgyi1vk8l6",
      "type": "image",
      "x": 115.33,
      "y": 198,
@@ -2871,7 +2798,7 @@
      "naturalH": 1692
     },
     {
-     "id": "3sty7nlzdxn",
+     "id": "2g4b0qeg8l6",
      "type": "box",
      "x": 115.33,
      "y": 348,
@@ -2887,7 +2814,7 @@
      "frame": "none"
     },
     {
-     "id": "n3vxi6y1dxn",
+     "id": "pcmppxv78l6",
      "type": "kicker",
      "x": 119.33,
      "y": 351,
@@ -2902,7 +2829,7 @@
      "font": "label"
     },
     {
-     "id": "jnbzhtj3dxn",
+     "id": "qgnfy3am8l6",
      "type": "headline",
      "x": 119.33,
      "y": 357.5,
@@ -2920,7 +2847,7 @@
      "color": "ink"
     },
     {
-     "id": "gscskltqdxn",
+     "id": "icjn9zo08l6",
      "type": "body",
      "x": 119.33,
      "y": 380,
@@ -2942,7 +2869,7 @@
      "color": "ink"
     },
     {
-     "id": "oteufvzhdxn",
+     "id": "lf0u3o9j8l6",
      "type": "body",
      "x": 220.67,
      "y": 198,
@@ -2964,7 +2891,7 @@
      "color": "ink"
     },
     {
-     "id": "mhf8j0r8dxn",
+     "id": "9jb255pv8l6",
      "type": "headline",
      "x": 220.67,
      "y": 389,
@@ -2982,7 +2909,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "lzb5va5vdxn",
+     "id": "spakv2898l6",
      "type": "image",
      "x": 10,
      "y": 449,
@@ -3005,10 +2932,10 @@
    ]
   },
   {
-   "id": "ne9sbu9wdxm",
+   "id": "4q26cly08l4",
    "blocks": [
     {
-     "id": "chwd3kwkdxn",
+     "id": "581vmsxi8l6",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3024,7 +2951,7 @@
      "color": "ink"
     },
     {
-     "id": "q5k0yp8zdxn",
+     "id": "fsukbj8a8l6",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -3040,7 +2967,7 @@
      "font": "label"
     },
     {
-     "id": "yx9ez2z4dxn",
+     "id": "j531clcm8l6",
      "type": "headline",
      "x": 10,
      "y": 35.5,
@@ -3058,7 +2985,7 @@
      "color": "ink"
     },
     {
-     "id": "tfatyjdfdxn",
+     "id": "xy1mwlfq8l6",
      "type": "deck",
      "x": 10,
      "y": 61.8,
@@ -3074,7 +3001,7 @@
      "color": "ink"
     },
     {
-     "id": "uak0jv1idxn",
+     "id": "x4ycr1n48l6",
      "type": "body",
      "x": 10,
      "y": 70.5,
@@ -3096,7 +3023,7 @@
      "color": "ink"
     },
     {
-     "id": "rq1luirydxn",
+     "id": "0d2094dg8l6",
      "type": "image",
      "x": 10,
      "y": 128,
@@ -3117,7 +3044,7 @@
      "naturalH": 3709
     },
     {
-     "id": "ghhjwudfdxn",
+     "id": "7oeho4ra8l6",
      "type": "kicker",
      "x": 15,
      "y": 138.9,
@@ -3132,7 +3059,7 @@
      "font": "label"
     },
     {
-     "id": "sna3ad7jdxn",
+     "id": "ak7bj67m8l6",
      "type": "headline",
      "x": 15,
      "y": 144.9,
@@ -3150,7 +3077,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "8juggs9pdxn",
+     "id": "csptnvve8l6",
      "type": "body",
      "x": 216,
      "y": 138.9,
@@ -3172,7 +3099,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "r0xqfgrqdxn",
+     "id": "vpbbdq5p8l6",
      "type": "kicker",
      "x": 15,
      "y": 171.9,
@@ -3187,7 +3114,7 @@
      "font": "label"
     },
     {
-     "id": "49z1pl2vdxn",
+     "id": "mi0f8adn8l6",
      "type": "headline",
      "x": 15,
      "y": 177.9,
@@ -3205,7 +3132,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "5yv3q7o3dxn",
+     "id": "anaeardc8l6",
      "type": "body",
      "x": 216,
      "y": 171.9,
@@ -3227,7 +3154,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "5qqt7tqwdxn",
+     "id": "zgb1tmoz8l6",
      "type": "kicker",
      "x": 15,
      "y": 215.9,
@@ -3242,7 +3169,7 @@
      "font": "label"
     },
     {
-     "id": "t01f9jkudxn",
+     "id": "hf9zckz18l6",
      "type": "headline",
      "x": 15,
      "y": 221.9,
@@ -3260,7 +3187,7 @@
      "color": "ink"
     },
     {
-     "id": "2z3cxfsldxn",
+     "id": "e3eudpqu8l6",
      "type": "body",
      "x": 216,
      "y": 215.9,
@@ -3282,7 +3209,7 @@
      "color": "ink"
     },
     {
-     "id": "c62y4o7mdxn",
+     "id": "lxlnpiy58l6",
      "type": "image",
      "x": 15,
      "y": 233,
@@ -3303,7 +3230,7 @@
      "naturalH": 555
     },
     {
-     "id": "bg5m1xokdxn",
+     "id": "k34z2ttn8l6",
      "type": "kicker",
      "x": 15,
      "y": 290.9,
@@ -3318,7 +3245,7 @@
      "font": "label"
     },
     {
-     "id": "uffzxmi4dxn",
+     "id": "ijsoffzw8l6",
      "type": "headline",
      "x": 15,
      "y": 296.9,
@@ -3336,7 +3263,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "b7er4lx7dxn",
+     "id": "6vij02fw8l6",
      "type": "body",
      "x": 216,
      "y": 290.9,
@@ -3358,7 +3285,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "vmcop12ldxn",
+     "id": "4p2b5f728l6",
      "type": "kicker",
      "x": 15,
      "y": 326.9,
@@ -3373,7 +3300,7 @@
      "font": "label"
     },
     {
-     "id": "snrouomxdxn",
+     "id": "g0s0o8548l6",
      "type": "headline",
      "x": 15,
      "y": 332.9,
@@ -3391,7 +3318,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "s4xatkgpdxn",
+     "id": "6b7j8krm8l6",
      "type": "body",
      "x": 216,
      "y": 326.9,
@@ -3413,7 +3340,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "odw0xqtgdxn",
+     "id": "tdhg1awb8l6",
      "type": "kicker",
      "x": 15,
      "y": 362.9,
@@ -3428,7 +3355,7 @@
      "font": "label"
     },
     {
-     "id": "w8ppr5ogdxn",
+     "id": "8s5yvglt8l6",
      "type": "headline",
      "x": 15,
      "y": 368.9,
@@ -3446,7 +3373,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "q2c1nsupdxn",
+     "id": "0q0f1is88l6",
      "type": "body",
      "x": 216,
      "y": 362.9,
@@ -3468,7 +3395,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "dd63h7g7dxn",
+     "id": "53a5im3i8l6",
      "type": "kicker",
      "x": 15,
      "y": 398.9,
@@ -3483,7 +3410,7 @@
      "font": "label"
     },
     {
-     "id": "kef1wtoydxn",
+     "id": "tz3264968l6",
      "type": "headline",
      "x": 15,
      "y": 404.9,
@@ -3501,7 +3428,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "di0a0aehdxn",
+     "id": "q79j16w98l6",
      "type": "body",
      "x": 216,
      "y": 398.9,
@@ -3523,7 +3450,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "ujrazy88dxn",
+     "id": "3jy0pfyb8l6",
      "type": "image",
      "x": 10,
      "y": 449,
@@ -3546,10 +3473,10 @@
    ]
   },
   {
-   "id": "hpv4bzi3dxm",
+   "id": "9j3viw7t8l4",
    "blocks": [
     {
-     "id": "hn20477ndxn",
+     "id": "alx8bc1c8l6",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3565,7 +3492,7 @@
      "color": "ink"
     },
     {
-     "id": "e15bg0ssdxn",
+     "id": "e2kaf3tm8l6",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -3581,7 +3508,7 @@
      "font": "label"
     },
     {
-     "id": "pq6u7unvdxn",
+     "id": "ts82hgwm8l6",
      "type": "headline",
      "x": 10,
      "y": 36.5,
@@ -3599,7 +3526,7 @@
      "color": "ink"
     },
     {
-     "id": "ltrcnfu8dxn",
+     "id": "cj64n9b88l6",
      "type": "deck",
      "x": 10,
      "y": 55,
@@ -3615,7 +3542,7 @@
      "color": "ink"
     },
     {
-     "id": "z8d7tp97dxn",
+     "id": "khsisysm8l6",
      "type": "body",
      "x": 10,
      "y": 70,
@@ -3637,7 +3564,7 @@
      "color": "ink"
     },
     {
-     "id": "x7kma8opdxn",
+     "id": "9befhthh8l6",
      "type": "box",
      "x": 220.67,
      "y": 37,
@@ -3653,7 +3580,7 @@
      "frame": "none"
     },
     {
-     "id": "yb0qkbnodxn",
+     "id": "gbmdtw938l6",
      "type": "kicker",
      "x": 224.67,
      "y": 40,
@@ -3668,7 +3595,7 @@
      "font": "label"
     },
     {
-     "id": "omcilovodxn",
+     "id": "2pdviptd8l6",
      "type": "headline",
      "x": 224.67,
      "y": 46.5,
@@ -3686,7 +3613,7 @@
      "color": "ink"
     },
     {
-     "id": "8bgy9f7wdxn",
+     "id": "25owljxy8l6",
      "type": "image",
      "x": 224.67,
      "y": 68.5,
@@ -3707,7 +3634,7 @@
      "naturalH": 472
     },
     {
-     "id": "bdaqm45udxn",
+     "id": "e3n7w1zt8l6",
      "type": "body",
      "x": 224.67,
      "y": 110.5,
@@ -3729,7 +3656,7 @@
      "color": "ink"
     },
     {
-     "id": "r40fb69kdxn",
+     "id": "dmfh21q48l6",
      "type": "kicker",
      "x": 10,
      "y": 217,
@@ -3744,7 +3671,7 @@
      "font": "label"
     },
     {
-     "id": "s3pn2ny8dxn",
+     "id": "87il0v678l6",
      "type": "image",
      "x": 10,
      "y": 225,
@@ -3765,7 +3692,7 @@
      "naturalH": 390
     },
     {
-     "id": "8gv0a03edxn",
+     "id": "09u2dhpg8l6",
      "type": "image",
      "x": 10,
      "y": 261,
@@ -3786,7 +3713,7 @@
      "naturalH": 1924
     },
     {
-     "id": "tx7465itdxn",
+     "id": "hc1gu37j8l6",
      "type": "headline",
      "x": 16,
      "y": 407.5,
@@ -3804,7 +3731,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "uwmod5fydxn",
+     "id": "hccyfo1r8l6",
      "type": "body",
      "x": 16,
      "y": 426.5,
@@ -3826,7 +3753,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "0tun4v25dxn",
+     "id": "ogi5o9jp8l6",
      "type": "image",
      "x": 10,
      "y": 449,
@@ -3849,10 +3776,10 @@
    ]
   },
   {
-   "id": "gpxkco2zdxm",
+   "id": "gozf16aq8l4",
    "blocks": [
     {
-     "id": "5ed5cvtxdxn",
+     "id": "u6dvytdi8l6",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3868,7 +3795,7 @@
      "color": "ink"
     },
     {
-     "id": "men47s9sdxn",
+     "id": "40rfet808l6",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -3884,7 +3811,7 @@
      "font": "label"
     },
     {
-     "id": "qc4dy378dxn",
+     "id": "wyshje6e8l6",
      "type": "headline",
      "x": 10,
      "y": 36.5,
@@ -3902,7 +3829,7 @@
      "color": "ink"
     },
     {
-     "id": "hdqh9hk2dxn",
+     "id": "umcx8jy38l6",
      "type": "deck",
      "x": 168,
      "y": 43,
@@ -3918,7 +3845,7 @@
      "color": "ink"
     },
     {
-     "id": "i4hv0yffdxn",
+     "id": "sw4d1vb68l6",
      "type": "image",
      "x": 10,
      "y": 67,
@@ -3939,7 +3866,7 @@
      "naturalH": 1928
     },
     {
-     "id": "zf4rjgjpdxn",
+     "id": "dbu969se8l6",
      "type": "body",
      "x": 95,
      "y": 90,
@@ -3961,7 +3888,7 @@
      "color": "ink"
     },
     {
-     "id": "933ldrmidxn",
+     "id": "faggbm9e8l6",
      "type": "headline",
      "x": 32,
      "y": 122,
@@ -3979,7 +3906,7 @@
      "color": "ink"
     },
     {
-     "id": "k06r9uxxdxn",
+     "id": "6xo1zsoa8l6",
      "type": "body",
      "x": 32,
      "y": 167,
@@ -4001,7 +3928,7 @@
      "color": "ink"
     },
     {
-     "id": "xyf7h8mfdxn",
+     "id": "98xzz9jc8l6",
      "type": "headline",
      "x": 245,
      "y": 113,
@@ -4019,7 +3946,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "qnvq5mh2dxn",
+     "id": "by80jcee8l6",
      "type": "body",
      "x": 245,
      "y": 125.6,
@@ -4041,7 +3968,7 @@
      "color": "ink"
     },
     {
-     "id": "ozeoc1bbdxn",
+     "id": "lpvdynzn8l6",
      "type": "headline",
      "x": 245,
      "y": 136,
@@ -4059,7 +3986,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "87artt40dxn",
+     "id": "6dtrjobi8l6",
      "type": "body",
      "x": 245,
      "y": 148.6,
@@ -4081,7 +4008,7 @@
      "color": "ink"
     },
     {
-     "id": "w184znrvdxn",
+     "id": "fnnajr6k8l6",
      "type": "headline",
      "x": 245,
      "y": 159,
@@ -4099,7 +4026,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "ideg7pp2dxn",
+     "id": "8lckz19k8l6",
      "type": "body",
      "x": 245,
      "y": 171.6,
@@ -4121,7 +4048,7 @@
      "color": "ink"
     },
     {
-     "id": "6j7d8knidxn",
+     "id": "1x0jcxwx8l6",
      "type": "body",
      "x": 10,
      "y": 231.5,
@@ -4143,7 +4070,7 @@
      "color": "#6b665c"
     },
     {
-     "id": "1o90jik6dxn",
+     "id": "qxvwedn58l6",
      "type": "kicker",
      "x": 10,
      "y": 240,
@@ -4158,7 +4085,7 @@
      "font": "label"
     },
     {
-     "id": "jm0ifpiydxn",
+     "id": "sroylyf58l6",
      "type": "image",
      "x": 10,
      "y": 248,
@@ -4179,7 +4106,7 @@
      "naturalH": 496
     },
     {
-     "id": "cyr2mtxxdxn",
+     "id": "hy4e7guq8l6",
      "type": "body",
      "x": 10,
      "y": 297,
@@ -4201,7 +4128,7 @@
      "color": "ink"
     },
     {
-     "id": "uv7dfq57dxn",
+     "id": "5q5cqx4x8l6",
      "type": "pullquote",
      "x": 10,
      "y": 396,
@@ -4217,7 +4144,7 @@
      "align": "center"
     },
     {
-     "id": "edzvkxm9dxn",
+     "id": "e28yerkp8l6",
      "type": "image",
      "x": 220.67,
      "y": 297,
@@ -4239,7 +4166,7 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p13-keino. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "ftr4mdq4dxn",
+     "id": "2dmmz5dq8l6",
      "type": "image",
      "x": 10,
      "y": 449,
@@ -4262,10 +4189,10 @@
    ]
   },
   {
-   "id": "7yfgb8gvdxm",
+   "id": "ykqlximd8l5",
    "blocks": [
     {
-     "id": "3g4hpa8ndxn",
+     "id": "8ey4juz98l6",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -4281,7 +4208,7 @@
      "color": "ink"
     },
     {
-     "id": "rj7zi4x2dxn",
+     "id": "gkm2j34g8l6",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -4297,7 +4224,7 @@
      "font": "label"
     },
     {
-     "id": "de7t25pmdxn",
+     "id": "mc1g0p9b8l6",
      "type": "image",
      "x": 10,
      "y": 38,
@@ -4318,7 +4245,7 @@
      "naturalH": 886
     },
     {
-     "id": "w1p3gzkvdxn",
+     "id": "xx4p5wxx8l6",
      "type": "headline",
      "x": 115.33,
      "y": 38,
@@ -4336,7 +4263,7 @@
      "color": "ink"
     },
     {
-     "id": "lll48gg0dxn",
+     "id": "1gztl2fl8l6",
      "type": "body",
      "x": 115.33,
      "y": 60,
@@ -4358,7 +4285,7 @@
      "color": "ink"
     },
     {
-     "id": "lymytzj4dxn",
+     "id": "0l0mhxee8l6",
      "type": "image",
      "x": 10,
      "y": 130,
@@ -4379,7 +4306,7 @@
      "naturalH": 3957
     },
     {
-     "id": "xnwm8ha3dxn",
+     "id": "c7s4bvh28l6",
      "type": "headline",
      "x": 40,
      "y": 134,
@@ -4397,7 +4324,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "s6x9xt8xdxn",
+     "id": "92llfp3m8l6",
      "type": "body",
      "x": 99,
      "y": 149,
@@ -4419,7 +4346,7 @@
      "color": "#f2d7d3"
     },
     {
-     "id": "k7dklheydxn",
+     "id": "gcu9geza8l6",
      "type": "headline",
      "x": 60,
      "y": 173,
@@ -4437,7 +4364,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "r7goojwidxn",
+     "id": "vpy3td9z8l6",
      "type": "body",
      "x": 31,
      "y": 203,
@@ -4459,7 +4386,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "cos7ypisdxn",
+     "id": "rnhz4kfr8l6",
      "type": "body",
      "x": 97,
      "y": 203,
@@ -4481,7 +4408,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "irtirqb3dxn",
+     "id": "vqwpakt18l6",
      "type": "headline",
      "x": 231,
      "y": 202,
@@ -4499,7 +4426,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "rmrx5uygdxn",
+     "id": "08tyv6xz8l6",
      "type": "body",
      "x": 231,
      "y": 223,
@@ -4521,7 +4448,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "oubejr4ndxn",
+     "id": "qg9rk1468l6",
      "type": "kicker",
      "x": 19,
      "y": 327,
@@ -4536,7 +4463,7 @@
      "font": "label"
     },
     {
-     "id": "24otqu40dxn",
+     "id": "f1cdy4d58l6",
      "type": "headline",
      "x": 19,
      "y": 332.5,
@@ -4554,7 +4481,7 @@
      "color": "ink"
     },
     {
-     "id": "v3bximozdxn",
+     "id": "pub0902i8l6",
      "type": "image",
      "x": 19,
      "y": 351,
@@ -4575,7 +4502,7 @@
      "naturalH": 329
     },
     {
-     "id": "jis000q0dxn",
+     "id": "jww9c8sv8l6",
      "type": "body",
      "x": 19,
      "y": 388,
@@ -4597,7 +4524,7 @@
      "color": "ink"
     },
     {
-     "id": "r14kf2ltdxn",
+     "id": "taxg1yks8l6",
      "type": "kicker",
      "x": 126,
      "y": 337,
@@ -4612,7 +4539,7 @@
      "font": "label"
     },
     {
-     "id": "jyq61t8pdxn",
+     "id": "gyi1iyr18l6",
      "type": "headline",
      "x": 126,
      "y": 342.5,
@@ -4630,7 +4557,7 @@
      "color": "ink"
     },
     {
-     "id": "kkk7p0c6dxn",
+     "id": "hln7s1nt8l6",
      "type": "image",
      "x": 126,
      "y": 353,
@@ -4651,7 +4578,7 @@
      "naturalH": 413
     },
     {
-     "id": "84qqq95odxn",
+     "id": "7t3b00b48l6",
      "type": "body",
      "x": 126,
      "y": 391,
@@ -4673,7 +4600,7 @@
      "color": "ink"
     },
     {
-     "id": "msee8u5mdxn",
+     "id": "eut96t628l6",
      "type": "kicker",
      "x": 233,
      "y": 327,
@@ -4688,7 +4615,7 @@
      "font": "label"
     },
     {
-     "id": "017pdlxhdxn",
+     "id": "qgh12wkr8l6",
      "type": "headline",
      "x": 233,
      "y": 332.5,
@@ -4706,7 +4633,7 @@
      "color": "ink"
     },
     {
-     "id": "5djsjgwqdxn",
+     "id": "4f8nhns68l6",
      "type": "image",
      "x": 233,
      "y": 353,
@@ -4727,7 +4654,7 @@
      "naturalH": 520
     },
     {
-     "id": "clfw4kk0dxn",
+     "id": "ipb5n3ca8l6",
      "type": "body",
      "x": 233,
      "y": 400,
@@ -4751,10 +4678,10 @@
    ]
   },
   {
-   "id": "z6xcaqo6dxm",
+   "id": "amiciw128l5",
    "blocks": [
     {
-     "id": "3nt691m3dxn",
+     "id": "qh3hswx78l6",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -4770,7 +4697,7 @@
      "color": "ink"
     },
     {
-     "id": "cfq02w69dxn",
+     "id": "hmwka8518l6",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -4786,7 +4713,7 @@
      "font": "label"
     },
     {
-     "id": "epsgmivpdxn",
+     "id": "jsyw19v18l6",
      "type": "image",
      "x": 10,
      "y": 38,
@@ -4807,7 +4734,7 @@
      "naturalH": 5043
     },
     {
-     "id": "81glaqxtdxn",
+     "id": "wcgsb15w8l6",
      "type": "image",
      "x": 34,
      "y": 61,
@@ -4828,7 +4755,7 @@
      "naturalH": 1177
     },
     {
-     "id": "uzvrga1idxn",
+     "id": "7134yng38l6",
      "type": "headline",
      "x": 211,
      "y": 60,
@@ -4846,7 +4773,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "ykunbzzfdxn",
+     "id": "2lp4w22n8l6",
      "type": "body",
      "x": 211,
      "y": 93,
@@ -4868,7 +4795,7 @@
      "color": "ink"
     },
     {
-     "id": "enoo2vzedxn",
+     "id": "wktxayo78l6",
      "type": "body",
      "x": 34,
      "y": 180,
@@ -4890,7 +4817,7 @@
      "color": "ink"
     },
     {
-     "id": "yfulhspbdxn",
+     "id": "hsstugek8l6",
      "type": "headline",
      "x": 34,
      "y": 261,
@@ -4908,7 +4835,7 @@
      "color": "ink"
     },
     {
-     "id": "s8d2tsuidxn",
+     "id": "vgtk2utz8l6",
      "type": "body",
      "x": 34,
      "y": 283,
@@ -4930,7 +4857,7 @@
      "color": "ink"
     },
     {
-     "id": "esdbfqbvdxn",
+     "id": "s4p5t0wr8l6",
      "type": "headline",
      "x": 34,
      "y": 363,
@@ -4948,7 +4875,7 @@
      "color": "ink"
     },
     {
-     "id": "lm1ykbl3dxn",
+     "id": "w69rrhqc8l6",
      "type": "body",
      "x": 34,
      "y": 376,
@@ -4970,7 +4897,7 @@
      "color": "ink"
     },
     {
-     "id": "nmq2g8rxdxn",
+     "id": "ov95ofmx8l6",
      "type": "headline",
      "x": 125,
      "y": 261,
@@ -4988,7 +4915,7 @@
      "color": "ink"
     },
     {
-     "id": "fy93zmucdxn",
+     "id": "mu7k7x638l6",
      "type": "image",
      "x": 125,
      "y": 283,
@@ -5009,7 +4936,7 @@
      "naturalH": 461
     },
     {
-     "id": "wpr2v223dxn",
+     "id": "n1he0tpg8l6",
      "type": "body",
      "x": 125,
      "y": 325,
@@ -5031,7 +4958,7 @@
      "color": "ink"
     },
     {
-     "id": "eb2bpfswdxn",
+     "id": "v2i3zra78l6",
      "type": "headline",
      "x": 216,
      "y": 261,
@@ -5049,7 +4976,7 @@
      "color": "ink"
     },
     {
-     "id": "08xubis1dxn",
+     "id": "rc356vss8l6",
      "type": "body",
      "x": 216,
      "y": 274,
@@ -5071,7 +4998,7 @@
      "color": "ink"
     },
     {
-     "id": "hbvedobbdxn",
+     "id": "47bac41r8l6",
      "type": "headline",
      "x": 216,
      "y": 345,
@@ -5089,7 +5016,7 @@
      "color": "ink"
     },
     {
-     "id": "668ziinddxn",
+     "id": "h73lq1vf8l6",
      "type": "body",
      "x": 216,
      "y": 357,
@@ -5111,7 +5038,7 @@
      "color": "ink"
     },
     {
-     "id": "x3e4hdqtdxn",
+     "id": "l69cxtql8l6",
      "type": "body",
      "x": 259,
      "y": 357,
@@ -5135,10 +5062,10 @@
    ]
   },
   {
-   "id": "j06x7wevdxm",
+   "id": "nmruo3vy8l5",
    "blocks": [
     {
-     "id": "iyhal1i6dxn",
+     "id": "2cao5alk8l6",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -5154,7 +5081,7 @@
      "color": "ink"
     },
     {
-     "id": "nl8c3mphdxo",
+     "id": "u9fifwb68l6",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -5170,7 +5097,7 @@
      "font": "label"
     },
     {
-     "id": "0kbog3mmdxo",
+     "id": "6y7n9n4j8l6",
      "type": "image",
      "x": 10,
      "y": 38,
@@ -5191,7 +5118,7 @@
      "naturalH": 811
     },
     {
-     "id": "nbu8ueu9dxo",
+     "id": "dwaqiacg8l6",
      "type": "headline",
      "x": 10,
      "y": 128,
@@ -5209,7 +5136,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "7eobjb8gdxo",
+     "id": "be972fta8l6",
      "type": "deck",
      "x": 10,
      "y": 165,
@@ -5225,7 +5152,7 @@
      "color": "ink"
     },
     {
-     "id": "gfa0zu23dxo",
+     "id": "wo17et7r8l6",
      "type": "image",
      "x": 10,
      "y": 176,
@@ -5246,7 +5173,7 @@
      "naturalH": 1488
     },
     {
-     "id": "o2xrrv0adxo",
+     "id": "j9g0eief8l6",
      "type": "headline",
      "x": 26,
      "y": 186.5,
@@ -5264,7 +5191,7 @@
      "color": "ink"
     },
     {
-     "id": "pwwtgw7sdxo",
+     "id": "ghhobfbp8l6",
      "type": "body",
      "x": 26,
      "y": 205,
@@ -5286,7 +5213,7 @@
      "color": "ink"
     },
     {
-     "id": "re4hcjuvdxo",
+     "id": "1rbmyft78l6",
      "type": "headline",
      "x": 84.6,
      "y": 186.5,
@@ -5304,7 +5231,7 @@
      "color": "ink"
     },
     {
-     "id": "2jbkzbvrdxo",
+     "id": "hzmu52ws8l6",
      "type": "body",
      "x": 84.6,
      "y": 205,
@@ -5326,7 +5253,7 @@
      "color": "ink"
     },
     {
-     "id": "tu2fffw5dxo",
+     "id": "h36hijra8l6",
      "type": "headline",
      "x": 143.2,
      "y": 186.5,
@@ -5344,7 +5271,7 @@
      "color": "ink"
     },
     {
-     "id": "86l2dx45dxo",
+     "id": "lk5scd5m8l6",
      "type": "body",
      "x": 143.2,
      "y": 205,
@@ -5366,7 +5293,7 @@
      "color": "ink"
     },
     {
-     "id": "rxfkdmr0dxo",
+     "id": "g61z2oxm8l6",
      "type": "headline",
      "x": 201.8,
      "y": 186.5,
@@ -5384,7 +5311,7 @@
      "color": "ink"
     },
     {
-     "id": "p6nya9endxo",
+     "id": "tkseqw788l6",
      "type": "body",
      "x": 201.8,
      "y": 205,
@@ -5406,7 +5333,7 @@
      "color": "ink"
     },
     {
-     "id": "gwwowezddxo",
+     "id": "5iw15kvh8l6",
      "type": "image",
      "x": 260.4,
      "y": 187,
@@ -5427,7 +5354,7 @@
      "naturalH": 749
     },
     {
-     "id": "nbt998uydxo",
+     "id": "p8ad83sa8l6",
      "type": "box",
      "x": 10,
      "y": 307,
@@ -5443,7 +5370,7 @@
      "frame": "none"
     },
     {
-     "id": "zdrs8cupdxo",
+     "id": "q20xi57h8l6",
      "type": "kicker",
      "x": 13,
      "y": 311,
@@ -5458,7 +5385,7 @@
      "font": "label"
     },
     {
-     "id": "yxo5w6godxo",
+     "id": "1nkf7olt8l6",
      "type": "image",
      "x": 13.5,
      "y": 318.5,
@@ -5479,7 +5406,7 @@
      "naturalH": 484
     },
     {
-     "id": "cv3izr90dxo",
+     "id": "5ivhzjv48l6",
      "type": "kicker",
      "x": 13.5,
      "y": 359.27,
@@ -5494,7 +5421,7 @@
      "font": "label"
     },
     {
-     "id": "0643o2qddxo",
+     "id": "u1c9xle98l6",
      "type": "image",
      "x": 44.3,
      "y": 318.5,
@@ -5515,7 +5442,7 @@
      "naturalH": 484
     },
     {
-     "id": "ayfk8jz1dxo",
+     "id": "3wsrdyld8l6",
      "type": "kicker",
      "x": 44.3,
      "y": 359.27,
@@ -5530,7 +5457,7 @@
      "font": "label"
     },
     {
-     "id": "w1z5gkb9dxo",
+     "id": "sysd5zw18l6",
      "type": "image",
      "x": 75.1,
      "y": 318.5,
@@ -5551,7 +5478,7 @@
      "naturalH": 484
     },
     {
-     "id": "07rdt6pldxo",
+     "id": "oih8dzip8l6",
      "type": "kicker",
      "x": 75.1,
      "y": 359.27,
@@ -5566,7 +5493,7 @@
      "font": "label"
     },
     {
-     "id": "evjka6sfdxo",
+     "id": "eoszkqil8l6",
      "type": "image",
      "x": 105.9,
      "y": 318.5,
@@ -5587,7 +5514,7 @@
      "naturalH": 484
     },
     {
-     "id": "xl4zyw6mdxo",
+     "id": "xxwjix968l6",
      "type": "kicker",
      "x": 105.9,
      "y": 359.27,
@@ -5602,7 +5529,7 @@
      "font": "label"
     },
     {
-     "id": "23rp2183dxo",
+     "id": "m7txw3ay8l6",
      "type": "image",
      "x": 136.7,
      "y": 318.5,
@@ -5623,7 +5550,7 @@
      "naturalH": 484
     },
     {
-     "id": "b4978du5dxo",
+     "id": "i5izd8b78l6",
      "type": "kicker",
      "x": 136.7,
      "y": 359.27,
@@ -5638,7 +5565,7 @@
      "font": "label"
     },
     {
-     "id": "qban7nb0dxo",
+     "id": "1b5qgqbv8l6",
      "type": "image",
      "x": 167.5,
      "y": 318.5,
@@ -5659,7 +5586,7 @@
      "naturalH": 484
     },
     {
-     "id": "4xkvz2jrdxo",
+     "id": "18jk2k718l6",
      "type": "kicker",
      "x": 167.5,
      "y": 359.27,
@@ -5674,7 +5601,7 @@
      "font": "label"
     },
     {
-     "id": "0txxhja9dxo",
+     "id": "gu1ossio8l6",
      "type": "image",
      "x": 198.3,
      "y": 318.5,
@@ -5695,7 +5622,7 @@
      "naturalH": 484
     },
     {
-     "id": "vxi1o0zzdxo",
+     "id": "ovz980d88l6",
      "type": "kicker",
      "x": 198.3,
      "y": 359.27,
@@ -5710,7 +5637,7 @@
      "font": "label"
     },
     {
-     "id": "c6ao2kw5dxo",
+     "id": "uro97kx08l6",
      "type": "image",
      "x": 229.1,
      "y": 318.5,
@@ -5731,7 +5658,7 @@
      "naturalH": 484
     },
     {
-     "id": "hhtu28mldxo",
+     "id": "g2lq9c2u8l6",
      "type": "kicker",
      "x": 229.1,
      "y": 359.27,
@@ -5746,7 +5673,7 @@
      "font": "label"
     },
     {
-     "id": "5auk4vcvdxo",
+     "id": "1xj78c848l6",
      "type": "image",
      "x": 259.9,
      "y": 318.5,
@@ -5767,7 +5694,7 @@
      "naturalH": 484
     },
     {
-     "id": "qv7qd77mdxo",
+     "id": "3jfaaryc8l6",
      "type": "kicker",
      "x": 259.9,
      "y": 359.27,
@@ -5782,7 +5709,7 @@
      "font": "label"
     },
     {
-     "id": "9dpkujghdxo",
+     "id": "dvmhnnm58l6",
      "type": "box",
      "x": 290.7,
      "y": 318.5,
@@ -5798,7 +5725,7 @@
      "frame": "none"
     },
     {
-     "id": "77fw83gqdxo",
+     "id": "cerf3ao38l6",
      "type": "kicker",
      "x": 290.7,
      "y": 331.5,
@@ -5813,7 +5740,7 @@
      "font": "label"
     },
     {
-     "id": "zon00ufrdxo",
+     "id": "or0hi9y88l6",
      "type": "kicker",
      "x": 290.7,
      "y": 341.5,
@@ -5828,7 +5755,7 @@
      "font": "label"
     },
     {
-     "id": "tdumlo8idxo",
+     "id": "lt5mpho88l6",
      "type": "kicker",
      "x": 290.7,
      "y": 359.27,
@@ -5843,7 +5770,7 @@
      "font": "label"
     },
     {
-     "id": "1h4rguoydxo",
+     "id": "8igqmypc8l6",
      "type": "body",
      "x": 13.5,
      "y": 367,
@@ -5865,7 +5792,7 @@
      "color": "ink"
     },
     {
-     "id": "nvp07s4vdxo",
+     "id": "hhzekjxp8l6",
      "type": "kicker",
      "x": 10,
      "y": 388,
@@ -5880,7 +5807,7 @@
      "font": "label"
     },
     {
-     "id": "myt0olt5dxo",
+     "id": "u8ydpqv98l6",
      "type": "body",
      "x": 10,
      "y": 395,
@@ -5902,7 +5829,7 @@
      "color": "ink"
     },
     {
-     "id": "ujetf7ohdxo",
+     "id": "rd73nqbz8l6",
      "type": "kicker",
      "x": 115.33,
      "y": 388,
@@ -5917,7 +5844,7 @@
      "font": "label"
     },
     {
-     "id": "o3pstzypdxo",
+     "id": "7ok698tw8l6",
      "type": "body",
      "x": 115.33,
      "y": 395,
@@ -5939,7 +5866,7 @@
      "color": "ink"
     },
     {
-     "id": "eu0rcztbdxo",
+     "id": "1m2xadni8l6",
      "type": "kicker",
      "x": 168,
      "y": 388,
@@ -5954,7 +5881,7 @@
      "font": "label"
     },
     {
-     "id": "9kkzigk8dxo",
+     "id": "ttmkorx88l6",
      "type": "body",
      "x": 168,
      "y": 395,
@@ -5980,6 +5907,6 @@
  ],
  "library": {
   "key": "009-kenya",
-  "revision": "2026-12-30T13:35:58Z"
+  "revision": "2026-12-30T13:41:18Z"
  }
 }

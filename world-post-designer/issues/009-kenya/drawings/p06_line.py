@@ -1,5 +1,5 @@
 """Issue 009 page 6: a washing line of nine kangas. Every saying is one that Rose Marie Beck (Mombasa) or Saida Yahya-Othman (Zanzibar) recorded on a real
-cloth; every pattern is the paper's own. Border (pindo), field (mji) and the saying (jina) in its panel low in the field, as on a real one. WHICH=blank: an empty one for the reader. Usage: p06_line.py out.svg (SIZE=312x219)."""
+cloth; every pattern is the paper's own. Border (pindo), field (mji) and the saying (jina) in its panel low in the field, as on a real one. WHICH=blank: an empty one for the reader; teaser: page 1's. Usage: p06_line.py out.svg (SIZE=312x219)."""
 import math, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import start, finish, text, INK, RED, SOFT, PALE, SAND, CRUMB, CLAY, GRAVEL, PINK
@@ -124,4 +124,11 @@ if os.environ.get('WHICH') == 'blank':                      # one for the reader
     border('diamond', 0.3, 0.3, 100.7, 69.4, 9.2, RED, WH, INK)
     o.append(f'<rect x="9.5" y="9.5" width="82.3" height="51" fill="#fff" stroke="{INK}" stroke-width="0.5"/><rect x="15" y="43.5" width="71.3" height="11.5" fill="#fff" stroke="{INK}" stroke-width="0.5"/>')
     o.append(f'<line x1="19" y1="51.6" x2="82.3" y2="51.6" stroke="{PALE}" stroke-width="0.3"/>')
+if os.environ.get('WHICH') == 'teaser':                     # page 1: a folded one, 29 x 40
+    W, H, o = 29, 40, ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 29 40" font-family="Newsreader" stroke-linecap="round" stroke-linejoin="round">']
+    border('waves', 0, 0, 29, 40, 4.4, INK, PINK, RED); o.append(f'<rect x="4.4" y="4.4" width="20.2" height="31.2" fill="{INK}"/>')
+    for k, (cx, cy, r, c) in enumerate(((14.5, 9.6, 3.0, RED), (9.9, 16.4, 2.3, WH), (19.1, 16.4, 2.3, WH))):
+        o.append(f'<path d="M{cx},{cy+r*1.5:.2f} C{cx-r*2.3:.2f},{cy:.2f} {cx-r*1.1:.2f},{cy-r*1.7:.2f} {cx},{cy-r*0.5:.2f} C{cx+r*1.1:.2f},{cy-r*1.7:.2f} {cx+r*2.3:.2f},{cy:.2f} {cx},{cy+r*1.5:.2f} Z" fill="{c}"/>')
+    o.append(f'<rect x="5.4" y="22.4" width="18.2" height="11.6" fill="{CRUMB}"/>')
+    text(o, 14.5, 27.2, 'PENZI LAKE', 3.6, 'middle', 'Oswald', 600, INK, ls=0.15); text(o, 14.5, 31.7, 'KWANGU DAWA', 2.6, 'middle', 'Oswald', 600, INK, ls=0.1)
 finish(o, sys.argv[1], 'washing line')

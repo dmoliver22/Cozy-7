@@ -41,18 +41,6 @@
   "naturalH": 496,
   "bytes": 170696
  },
- "p01-candles": {
-  "file": "p01-candles.jpg",
-  "naturalW": 3685,
-  "naturalH": 236,
-  "bytes": 82990
- },
- "p02-tower": {
-  "file": "p02-tower.jpg",
-  "naturalW": 575,
-  "naturalH": 4819,
-  "bytes": 265059
- },
  "p02-kanga": {
   "file": "p02-kanga.jpg",
   "naturalW": 3685,
@@ -107,24 +95,6 @@
   "naturalH": 1197,
   "bytes": 360619
  },
- "p07-lights": {
-  "file": "p07-lights.jpg",
-  "naturalW": 1197,
-  "naturalH": 874,
-  "bytes": 94342
- },
- "p07-stone": {
-  "file": "p07-stone.jpg",
-  "naturalW": 1233,
-  "naturalH": 634,
-  "bytes": 148143
- },
- "p07-camp": {
-  "file": "p07-camp.jpg",
-  "naturalW": 2408,
-  "naturalH": 1011,
-  "bytes": 468451
- },
  "p07-turere": {
   "file": "p07-turere.jpg",
   "naturalW": 338,
@@ -142,12 +112,6 @@
   "naturalW": 354,
   "naturalH": 487,
   "bytes": 62284
- },
- "p02-list": {
-  "file": "p02-list.jpg",
-  "naturalW": 1825,
-  "naturalH": 906,
-  "bytes": 329932
  },
  "p01-keepers": {
   "file": "p01-keepers.jpg",
@@ -202,12 +166,6 @@
   "naturalW": 1606,
   "naturalH": 2339,
   "bytes": 284904
- },
- "p04-giraffe": {
-  "file": "p04-giraffe.jpg",
-  "naturalW": 2188,
-  "naturalH": 3101,
-  "bytes": 1482497
  },
  "p04-keepers": {
   "file": "p04-keepers.jpg",
@@ -394,5 +352,71 @@
   "naturalW": 3685,
   "naturalH": 2587,
   "bytes": 1408697
+ },
+ "p01-candles": {
+  "file": "p01-candles.jpg",
+  "naturalW": 3685,
+  "naturalH": 236,
+  "bytes": 85876
+ },
+ "p02-list": {
+  "file": "p02-list.jpg",
+  "naturalW": 1654,
+  "naturalH": 821,
+  "bytes": 285977
+ },
+ "p02-tower": {
+  "file": "p02-tower.jpg",
+  "naturalW": 575,
+  "naturalH": 4819,
+  "bytes": 309225
+ },
+ "p07-stone": {
+  "file": "p07-stone.jpg",
+  "naturalW": 1477,
+  "naturalH": 760,
+  "bytes": 189751
+ },
+ "p07-camp": {
+  "file": "p07-camp.jpg",
+  "naturalW": 2408,
+  "naturalH": 1011,
+  "bytes": 468451
+ },
+ "p04-giraffe": {
+  "file": "p04-giraffe.jpg",
+  "naturalW": 2188,
+  "naturalH": 3101,
+  "bytes": 1543383
+ },
+ "p01-giraffe": {
+  "file": "p01-giraffe.jpg",
+  "naturalW": 353,
+  "naturalH": 487,
+  "bytes": 58763
+ },
+ "p01-cloth": {
+  "file": "p01-cloth.jpg",
+  "naturalW": 343,
+  "naturalH": 472,
+  "bytes": 41904
+ },
+ "p01-lion": {
+  "file": "p01-lion.jpg",
+  "naturalW": 478,
+  "naturalH": 487,
+  "bytes": 54368
+ },
+ "p07-lion": {
+  "file": "p07-lion.jpg",
+  "naturalW": 1412,
+  "naturalH": 986,
+  "bytes": 264298
+ },
+ "p07-lights": {
+  "file": "p07-lights.jpg",
+  "naturalW": 1197,
+  "naturalH": 874,
+  "bytes": 100219
  }
 }
