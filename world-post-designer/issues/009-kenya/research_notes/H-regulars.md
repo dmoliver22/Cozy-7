@@ -145,6 +145,7 @@ Also used from researcher E's and F's downloads: W. McGregor Ross, *Kenya from W
 | Gede | Ruined stone town in the forest, with a Ming bowl and flush drains [from memory; J. Kirkman 1954 on archive.org, unread]. Researcher C is nearer to it. |
 | Crocodile- and hyena-men | Folklore presented as fact, and often an insult to a named people. **Leave out.** |
 | The honeyguide | Researcher G has it. |
+| First African to win … | Sport and "firsts" belong to researcher A; not tested here. |
 
 ### Emotion
 Surprise and laughter.
