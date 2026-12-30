@@ -3,7 +3,7 @@ export default [
   fol('Four minutes. Read it slowly.'),
   flood(10, 18, 312, 348),
   pic('n05-child', 10, 64, 312, 300),
-  head(['Someone tucked this child', '=in 78,000 years ago.'], 18, 21, 296, 66, { color: CREAM }),
+  head(['Someone tucked this child in', '=78,000 years ago.'], 18, 21, 296, 66, { color: CREAM }),
   text([
     'In 2017 Emmanuel Ndiema’s team came to a small round patch of earth that was the wrong colour. It was three metres down in Panga ya Saidi, a cave fifteen kilometres from the sea. The Mijikenda, who live there, hold the cave sacred, and the people of the place had said that the team might dig.',
     'There were bones in the patch, and they were too soft to lift. “We weren’t sure what we had found,” says Ndiema, who is at the National Museums of Kenya. “The bones were just too delicate to study in the field.”',

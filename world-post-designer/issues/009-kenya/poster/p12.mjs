@@ -1,7 +1,8 @@
-import { fol, flood, head, set, text, note, pic, INK, RED, CREAM, WHITE } from '../../../scripts/poster-kit.mjs';
+import { deck, fol, flood, head, set, text, note, pic, INK, RED, CREAM, WHITE } from '../../../scripts/poster-kit.mjs';
 export default [
   fol('Four minutes. One siege, one practical joke.'),
-  head(['The Portuguese lost this fort twice.', 'The second time, it was the rice.'], 10, 17, 312, 66),
+  head('How to take a fort with rice', 10, 17, 312, 46),
+  deck('Offer to husk it. Be very helpful. Wait for a holiday.', 11, 60, 300, 16, 33),
   flood(92, 84, 230, 246),
   pic('n12-rice', 92, 84, 230, 246),
   set('“If they are coming tomorrow, they may as well come today.”', 163, 139, 92, 88, 40, { color: CREAM, leading: 0.96 }),

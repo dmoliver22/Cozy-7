@@ -5,7 +5,7 @@ const rows = [['A passage to Britain', '£278'], ['Two years at university', '£
 const Y = 93, H = 30;
 export default [
   fol('Four minutes. Read the last line twice.'),
-  head(['He swore he was bribed to lie.', 'They jailed him for swearing it.'], 10, 17, 312, 80),
+  head(['His word put a future president', 'in prison. This is what he was offered.'], 10, 17, 312, 80),
   ...rows.flatMap(([a, b], i) => [
     rule(10, Y + i * H, 312, { thickness: i ? 0.25 : 1 }),
     set(a, 10, Y + 2.5 + i * H, 225, H - 2, 63, { weight: 400 }),
@@ -19,9 +19,9 @@ export default [
     'In November 1958 Macharia swore again. This time he swore that there had been no oath, and that he had made it up. He had been promised things, he said, and he had the letter. Its terms are printed above. If he were murdered for his evidence, the government would keep his family, and educate his two sons.',
     'There was no inquiry. They arrested him, for swearing that he had been bribed.',
     'In March the court moved to Kitale, in the north, so that a prisoner could be brought in from the desert to speak. It was Kenyatta. Had this man lied about him? He was “definite about that”, he said. As they drove him away, the people outside clapped. The lawyer who had defended Kenyatta was now defending the man who had put him in prison.',
-    'The magistrate gave his answer on 4 April. Yes, Macharia had lied at Kenyatta’s trial. No, he had not been bribed to do it. Two years.',
+    'The magistrate gave his answer on 4 April 1959. Yes, Macharia had lied at Kenyatta’s trial. No, he had not been bribed to do it. Two years.',
     'In June a minister told Parliament what the witness and his family had cost: £426 in Kenya and £1,644 in Britain. It was for their protection, he said.',
     'Kenyatta was free by 1961, and Kenya’s first president by the end of 1964. Macharia lived quietly, always in a suit, until he was 96.',
   ], 10, 259, 312, 148, 3, { size: 16.3, leading: 1.32, gutter: 8 }),
-  head(['He went to prison for swearing that he had lied.', '[red]The court agreed that he had lied.[/]'], 10, 411, 312, 54),
+  head(['Then he swore that he had lied.', '[red]This time they sent him to prison.[/]'], 10, 411, 312, 54),
 ];

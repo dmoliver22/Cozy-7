@@ -335,18 +335,6 @@
   "naturalH": 1984,
   "bytes": 1221382
  },
- "p16-mombasa": {
-  "file": "p16-mombasa.jpg",
-  "naturalW": 2514,
-  "naturalH": 1617,
-  "bytes": 1131076
- },
- "p16-tent": {
-  "file": "p16-tent.jpg",
-  "naturalW": 804,
-  "naturalH": 490,
-  "bytes": 86166
- },
  "p09-sunrise": {
   "file": "p09-sunrise.jpg",
   "naturalW": 1772,
@@ -364,12 +352,6 @@
   "naturalW": 1221,
   "naturalH": 591,
   "bytes": 68777
- },
- "p16-crossing": {
-  "file": "p16-crossing.jpg",
-  "naturalW": 1441,
-  "naturalH": 904,
-  "bytes": 126557
  },
  "p02-crowd": {
   "file": "p02-crowd.jpg",
@@ -419,16 +401,34 @@
   "naturalH": 1394,
   "bytes": 224167
  },
- "p16-kanga": {
-  "file": "p16-kanga.jpg",
+ "p16-candles": {
+  "file": "p16-candles.jpg",
+  "naturalW": 2514,
+  "naturalH": 1509,
+  "bytes": 234602
+ },
+ "p16-island": {
+  "file": "p16-island.jpg",
+  "naturalW": 1484,
+  "naturalH": 931,
+  "bytes": 293442
+ },
+ "p16-rice": {
+  "file": "p16-rice.jpg",
   "naturalW": 798,
   "naturalH": 490,
-  "bytes": 112830
+  "bytes": 64702
  },
- "p16-fort": {
-  "file": "p16-fort.jpg",
+ "p16-beans": {
+  "file": "p16-beans.jpg",
   "naturalW": 798,
-  "naturalH": 523,
-  "bytes": 162418
+  "naturalH": 491,
+  "bytes": 87381
+ },
+ "p16-hola": {
+  "file": "p16-hola.jpg",
+  "naturalW": 798,
+  "naturalH": 490,
+  "bytes": 17115
  }
 }

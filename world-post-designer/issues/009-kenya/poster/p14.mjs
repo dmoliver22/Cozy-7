@@ -3,7 +3,7 @@ const list = { indent: false, gap: 0.2, hang: 1.0, hyphens: false };
 export default [
   fol('Three minutes to read. Forty to cook.'),
   pic('n14-beans', 10, 66, 312, 172),
-  head(['He took a bag of beans to vote.', 'The whole country fell in love.'], 10, 17, 312, 72),
+  head(['He was holding a bag of beans.', 'The whole country fell in love.'], 10, 17, 312, 72),
   text([
     'Martin Kamotho got up at midnight. It was 8 August 2017, election day, and he wanted to be one of the first to vote at Imara Primary School in Dandora, Nairobi. He was 41, and he cleaned the city’s streets.',
     'It is a long wait for the doors to open, and he had brought something to eat: githeri, which is maize and beans boiled together, in a bag. Somebody took a picture of him holding it.',

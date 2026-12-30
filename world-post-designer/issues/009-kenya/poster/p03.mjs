@@ -15,16 +15,16 @@ const items = [
   [272, 62, 'The doctor will see you now. He came by zebra.', [
     'Dr Rosendo Ayres Ribeiro came from India in 1899 and began with a surgery in a tent. In 1907, says The Standard of Nairobi, he bought a tame zebra and rode it to see his patients. Later he sold it to a zoo in India, for 800 rupees.',
     'There was another that followed its owner into the house and jumped on the bed. It showed you, wrote the governor, “what horse-play means”.']],
-  [335, 74, 'Her satellite was called Freedom. It found a black hole.', [
+  [335, 74, 'Her satellite took off from the sea. It found a black hole.', [
     'Marjorie Townsend ran a project for NASA. On 12 December 1970 an Italian team launched her satellite from a platform off the coast of Kenya. It was the country’s seventh independence day, so she named it Uhuru, the Swahili for freedom.',
     'It was the first satellite sent up only to look at the sky in X-rays. It counted 339 sources. One of them, its team said, was “probably the first black hole”.']],
-  [410, 56, 'She never went for a walk without her tent.', [
+  [410, 56, 'Whenever she went for a walk, so did her tent.', [
     'In Lamu, about 1910, a lady of rank did not go out in a veil. She went out in a tent: two cloths on four sticks, with a slave in front, a slave behind, and the lady walking in the middle, where nobody could see her.',
     'C. H. Stigand, an Englishman, thought that it looked like “a party of children playing at elephants under the tablecloth”.']],
 ];
 export default [
-  fol('Six things. All true.'),
-  head('You will tell someone one of these tonight.', 10, 17, 312, 28, { color: RED }),
+  fol('Six things to tell somebody tonight.'),
+  head('One lion, one zebra, one rocket. All true.', 10, 17, 312, 28, { color: RED }),
   ...items.flatMap(([y, h, t, b, dy = 0], i) => [
     rule(10, y - 2, 312), set(t, 10, y, 198, h - 3, 60, { weight: i % 2 ? 400 : 700, leading: 0.94 }),
     text(b, X, y + 1 + dy, W, h - 5 - dy, 1, T)]),

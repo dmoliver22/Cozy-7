@@ -2,7 +2,7 @@ import { fol, head, set, text, note, pic, RED, WHITE } from '../../../scripts/po
 export default [
   fol('Three minutes. Best read standing up.'),
   pic('n13-shirt', 10, 18, 312, 447),
-  head(['They reached the top of Kenya', 'with no flag. So they flew a T-shirt.'], 62, 283, 252, 56, { color: WHITE }),
+  head(['A cook climbed Kenya’s highest peak.', 'This was the flag he flew.'], 62, 283, 252, 56, { color: WHITE }),
   text([
     'It was early in 1959, and Kisoi Munyao was standing on Batian, the highest point in Kenya. No African is known to have stood there before him. He had come up with two friends, and nobody had thought of bringing a flag. But a piece of bamboo was lying on the top, and so was an old T-shirt. Up it went. “Tumeshinda!” they shouted. We have won.',
     'Munyao was a cook. Arthur Firmin of Nairobi, whom he cooked for, had taught him to climb. Now Firmin was dead, after an accident in the Himalaya, and this climb was in his memory. Munyao had never been on ice until that day. The leader cut steps, and he put his feet in them. From the top he could see Machakos, his home district, with all its hills and valleys ironed flat by the distance.',
