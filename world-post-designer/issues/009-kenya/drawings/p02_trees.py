@@ -15,7 +15,7 @@ def tree(x, y, h, col):                                     # x the foot, y the 
     else: r = [(0, 1.1, 1.0), (-0.45, 2.1, 1.2), (0.5, 2.2, 1.25), (0, 3.3, 1.45), (-0.8, 3.2, 1.0), (0.85, 3.3, 1.0)]                    # tall
     for dx, dy, rr in r: o.append(f'<circle cx="{x+(dx*1.25+q.uniform(-0.15,0.15))*s:.2f}" cy="{top+(dy+q.uniform(-0.15,0.15))*s:.2f}" r="{rr*s*q.uniform(1.0,1.14):.2f}" fill="{col}"/>')
 if seven:
-    for i in range(7): tree(3.4 + i * (W - 6.8) / 6, H - 0.3, 7.6, RED)
+    for i in range(7): tree(3.6 + i * (W - 7.2) / 6, H - 0.3, 6.6, RED)
 else:
     C = int(os.environ.get('COLS', 6)); R = 300 // C; assert C * R == 300
     cw, ch = W / C, H / R; h = min(ch * 0.93, cw * 0.86)

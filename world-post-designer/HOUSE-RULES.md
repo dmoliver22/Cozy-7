@@ -51,6 +51,7 @@ An issue moves through these in order. It does not move on until each is passed,
 - **The map is one poster** across pages 8 and 9, with each place's line and small drawings on the map itself, not in a list beside it. Nothing that matters sits on the fold.
 - **Text is set one way.** Body columns are ragged-right in the whole issue; an exception is one deliberate page, not an accident.
 - **One of each.** One red (#B5121B) in type and drawings, one style of quotation mark (double, curly), one style of credit line.
+- **No figure 3 or 5 in the headline face.** Fraunces draws a flat-topped 3 that reads as a 5: in Issue 009 "30 million" looked like "50 million". Write the number in words, or set it in Oswald.
 - **Few sizes of text.** Eight in the whole paper: 8.4 and 9.4 for notes, 10 and 10.7 for second stories, 11, 11.6, 12 and 13 for main ones.
 - **Every large quotation is signed**, and stands beside the face of the person who said it or beside no face at all.
 - **Lists hang.** The first line stands out and the rest is indented (`hang` on a body block), without broken words.

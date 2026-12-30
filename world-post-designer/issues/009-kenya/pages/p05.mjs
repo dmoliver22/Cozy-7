@@ -30,7 +30,7 @@ export default {
     { add: { type: 'headline', x: 10, y: 44, w: 136, h: 43, size: 51, leading: 1.0, text: 'He went for a walk on washing day' } },
     { add: { type: 'image', x: 10, y: 90, w: 76, h: 148, img: 'p05-lake', fit: 'cover',
       caption: 'Lake Turkana from NASA’s Terra satellite on 3 January 2025.', credit: 'NASA GIBS · PUBLIC DOMAIN' } },
-    { add: { type: 'body', x: 14, y: 116, w: 18, h: 13.5, columns: 1, size: 11, leading: 1.15, justify: false, dropcap: false, indent: false, text: 'The boy lay here' } },
+    { add: { type: 'body', x: 14, y: 116, w: 18, h: 13.5, columns: 1, size: 11, leading: 1.15, justify: false, dropcap: false, indent: false, color: '#ffffff', text: 'The boy lay here' } },
     { add: { type: 'image', x: 90, y: 90, w: 56, h: 148, img: 'p05-door', fit: 'cover',
       caption: 'To scale. Heights of today: World Health Organization.', credit: 'DRAWN BY THE WORLD POST' } },
     { add: { type: 'body', x: 10, y: 242, w: 136, h: 159, columns: 2, gutter: 4, size: 11, leading: 1.38, justify: false, dropcap: true, text: BOY } },

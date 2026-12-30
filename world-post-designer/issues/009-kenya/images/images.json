@@ -17,12 +17,6 @@
   "naturalH": 1928,
   "bytes": 571000
  },
- "p13-week": {
-  "file": "p13-week.jpg",
-  "naturalW": 3685,
-  "naturalH": 496,
-  "bytes": 170696
- },
  "p02-kanga": {
   "file": "p02-kanga.jpg",
   "naturalW": 3685,
@@ -341,12 +335,6 @@
   "naturalH": 3957,
   "bytes": 379708
  },
- "p02-seven": {
-  "file": "p02-seven.jpg",
-  "naturalW": 575,
-  "naturalH": 106,
-  "bytes": 14195
- },
  "p08-map": {
   "file": "p08-map.jpg",
   "naturalW": 3803,
@@ -358,12 +346,6 @@
   "naturalW": 3803,
   "naturalH": 5031,
   "bytes": 1402694
- },
- "p14-fares": {
-  "file": "p14-fares.jpg",
-  "naturalW": 945,
-  "naturalH": 373,
-  "bytes": 77335
  },
  "p14-hearth": {
   "file": "p14-hearth.jpg",
@@ -412,5 +394,23 @@
   "naturalW": 338,
   "naturalH": 484,
   "bytes": 60289
+ },
+ "p13-week": {
+  "file": "p13-week.jpg",
+  "naturalW": 3685,
+  "naturalH": 496,
+  "bytes": 73227
+ },
+ "p14-fares": {
+  "file": "p14-fares.jpg",
+  "naturalW": 945,
+  "naturalH": 373,
+  "bytes": 77544
+ },
+ "p02-seven": {
+  "file": "p02-seven.jpg",
+  "naturalW": 575,
+  "naturalH": 106,
+  "bytes": 13129
  }
 }

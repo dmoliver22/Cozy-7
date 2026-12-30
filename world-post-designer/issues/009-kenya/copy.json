@@ -572,7 +572,7 @@
       "y": 43,
       "w": 48.67,
       "h": 12,
-      "size": 28.5,
+      "size": 24,
       "leading": 1,
       "text": "Seven trees"
      }
@@ -611,9 +611,9 @@
       "y": 80,
       "w": 48.67,
       "h": 12,
-      "size": 31,
+      "size": 24,
       "leading": 1,
-      "text": "30 million"
+      "text": "Thirty million"
      }
     },
     {
@@ -1225,6 +1225,7 @@
       "justify": false,
       "dropcap": false,
       "indent": false,
+      "color": "#ffffff",
       "text": "The boy lay here"
      }
     },

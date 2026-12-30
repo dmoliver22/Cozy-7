@@ -50,7 +50,7 @@ else:
             for k in range(1, d['m'] // 400 + 1):
                 q = x + 3 + k * 400 / 10000 * (cw - 6)
                 if q < x + 3 + L - 0.1: o.append(f'<line x1="{q:.2f}" y1="9.6" x2="{q:.2f}" y2="14.2" stroke="#fff" stroke-width="0.2"/>')
-            text(o, x + 3, 21.0, d['race'], 4.4, 'start', 'Fraunces', 600, INK)
+            text(o, x + 3, 21.0, d['race'], 4.2, 'start', 'Newsreader', 700, INK)
             text(o, x + 3, 27.6, d['round'], 3.0, 'start', 'Oswald', 500, RED, ls=0.3)
             for k, s in enumerate(d['lines']): text(o, x + 3, 33.6 + k * 4.1, s, 3.15, 'start', 'Newsreader', 400, INK)
         else: text(o, x + 3, 21.0, 'no race', 4.0, 'start', 'Newsreader', 400, PALE, True)

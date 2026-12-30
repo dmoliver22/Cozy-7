@@ -44,7 +44,7 @@ elif WHICH == 'fares':
         r = 1.5                                            # a card ticket, with a bite out of each side
         o.append(f'<path d="M{x},{y} H{x+w} V{y+h/2-r} A{r},{r} 0 0 0 {x+w},{y+h/2+r} V{y+h} H{x} V{y+h/2+r} A{r},{r} 0 0 0 {x},{y+h/2-r} Z" fill="{fill}" stroke="{INK}" stroke-width="0.35"/>')
         text(o, x + w / 2, y + 4.7, kind.upper(), 2.9, 'middle', 'Oswald', 600, ink, ls=0.25)
-        text(o, x + w / 2, y + 10.4, f'{rs}', big * 0.75, 'middle', 'Fraunces', 700, ink)
+        text(o, x + w / 2, y + 10.4, f'{rs}', big * 0.8, 'middle', 'Oswald', 700, ink)
         text(o, x + w / 2, y + 13.7, f'rupees {an} annas', 2.6, 'middle', 'Newsreader', 400, ink)
     for i, a in enumerate((('First class', 61, 5), ('Second class', 30, 11), ('Inter class', 20, 7))): ticket(0.3 + 26.95 * i, 0.3, 25.5, 14.8, *a, CRUMB, INK)
     ticket(0.3, 16.5, 25.5, 14.8, 'Third class', 10, 4, CRUMB, INK); ticket(27.25, 16.5, 52.45, 14.8, 'Horse or mule, in a horse box', 81, 12, RED, '#fff')
