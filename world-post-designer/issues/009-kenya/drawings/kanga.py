@@ -1,6 +1,6 @@
 """Issue 009: the strip of kanga along the foot of the nine story pages. PAT chooses the pattern, SAY the Swahili saying, ENG
 its meaning. Every pattern is the paper's own and is made from something on its page: a chain (2), a giraffe's six-sided
-patches (4), ripples on a lake (5), snow that thins out (6), lamps lit and unlit (7), a mountain ridge (10), papers (11),
+patches (4), ripples on a lake (5), washing on a line (6), lamps lit and unlit (7), a mountain ridge (10), papers (11),
 grains of rice (12), the lanes of a track (13). No design here is copied from a real cloth.
 A kanga has a border (pindo), a field (mji) and a saying (jina) in a panel; the strip keeps the border and the panel.
 Usage: PAT=chain SAY="..." ENG="..." kanga.py out.svg (SIZE=312x16)."""
@@ -41,12 +41,12 @@ elif PAT == 'ripple':
     for i, x in enumerate(both(15.6, 3)):
         for r in (1.0, 2.5, 4.0, 5.5, 7.0):
             o.append(f'<circle cx="{x}" cy="{cy + (2.4 if i%2 else -2.4)}" r="{r}" fill="{INK if r == 1.0 else "none"}" stroke="{C}" stroke-width="0.6"/>')
-elif PAT == 'snow':                                        # thick at the left, nearly gone at the right
-    import random; rnd = random.Random(1899)
-    for x in both(2.6, 1.2):
-        for j in range(5):
-            if rnd.random() < 1.05 * (1 - x / W) ** 1.15 + 0.02:
-                o.append(f'<circle cx="{x + (1.3 if j%2 else 0):.2f}" cy="{Y0 + 1.0 + j * (h-2)/4:.2f}" r="0.82" fill="{C}"/>')
+elif PAT == 'line':                                        # washing: small cloths, white and black, pegged on a line
+    for i, x in enumerate(both(8.6, 1.2)):
+        y = cy - 2.7; f, g = (C, INK) if i % 2 == 0 else (INK, C)
+        o.append(f'<path d="M{x},{y} h6.8 v5.9 q-0.85,0.9 -1.7,0 t-1.7,0 t-1.7,0 t-1.7,0 Z" fill="{f}"/><rect x="{x+1.2}" y="{y+1.2}" width="4.4" height="2.9" fill="none" stroke="{g}" stroke-width="0.6"/>')
+        for q in (0.9, 5.9): o.append(f'<line x1="{x+q}" y1="{y-1.2}" x2="{x+q}" y2="{y+0.9}" stroke="{C}" stroke-width="0.8"/>')
+    o.append(f'<line x1="0" y1="{cy-2.9}" x2="{W}" y2="{cy-2.9}" stroke="{C}" stroke-width="0.35"/>')
 elif PAT == 'lamps':
     for i, x in enumerate(both(11.0, 4)):
         lit = i % 2 == 0

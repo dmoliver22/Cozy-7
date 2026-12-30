@@ -14,10 +14,10 @@
  "accent": "#0E7C7B",
  "pages": [
   {
-   "id": "60uawcgvdq6",
+   "id": "i7lujke0dxl",
    "blocks": [
     {
-     "id": "5s5m07iudq8",
+     "id": "qv973bqqdxm",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -33,7 +33,7 @@
      "color": "ink"
     },
     {
-     "id": "ooj6sgbwdq8",
+     "id": "gcin9k7gdxm",
      "type": "masthead",
      "x": 10,
      "y": 10,
@@ -51,7 +51,7 @@
      "color": "ink"
     },
     {
-     "id": "7bxn2hy3dq8",
+     "id": "tkx5wef3dxm",
      "type": "edition",
      "x": 10,
      "y": 58,
@@ -67,7 +67,7 @@
      "align": "left"
     },
     {
-     "id": "i60mtn6bdq8",
+     "id": "fjs8xkc3dxm",
      "type": "dateline",
      "x": 10,
      "y": 116,
@@ -82,7 +82,7 @@
      "align": "left"
     },
     {
-     "id": "yhie15f2dq8",
+     "id": "zfnb7glldxm",
      "type": "headline",
      "x": 10,
      "y": 123.5,
@@ -100,7 +100,7 @@
      "color": "ink"
     },
     {
-     "id": "ltdfvc6xdq8",
+     "id": "6r8jntendxm",
      "type": "deck",
      "x": 10,
      "y": 185,
@@ -116,7 +116,7 @@
      "color": "ink"
     },
     {
-     "id": "at1dcep9dq8",
+     "id": "x21jnh0cdxm",
      "type": "body",
      "x": 10,
      "y": 202,
@@ -138,7 +138,7 @@
      "color": "ink"
     },
     {
-     "id": "xbv75zpidq8",
+     "id": "203hnp36dxm",
      "type": "image",
      "x": 168,
      "y": 60,
@@ -160,7 +160,7 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p01-maathai. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "iuheoxbtdq8",
+     "id": "tz1v3je9dxm",
      "type": "headline",
      "x": 168,
      "y": 322,
@@ -178,7 +178,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "5svl61pudq8",
+     "id": "3qxabpshdxm",
      "type": "body",
      "x": 168,
      "y": 370.5,
@@ -200,7 +200,7 @@
      "color": "ink"
     },
     {
-     "id": "3gnirmq6dq8",
+     "id": "7w49sg2ndxm",
      "type": "image",
      "x": 10,
      "y": 381,
@@ -221,7 +221,7 @@
      "naturalH": 236
     },
     {
-     "id": "6z6aqqaodq8",
+     "id": "lqcnu7kfdxm",
      "type": "rule",
      "x": 10,
      "y": 401,
@@ -234,7 +234,7 @@
      "color": "ink"
     },
     {
-     "id": "tn106oegdq8",
+     "id": "xtumkaardxm",
      "type": "body",
      "x": 10,
      "y": 402.4,
@@ -256,7 +256,7 @@
      "color": "#6b665c"
     },
     {
-     "id": "bou9ly5gdq8",
+     "id": "kmai8izfdxm",
      "type": "image",
      "x": 10,
      "y": 409,
@@ -277,7 +277,7 @@
      "naturalH": 487
     },
     {
-     "id": "ps6yub9vdq8",
+     "id": "n0089ixedxm",
      "type": "kicker",
      "x": 42,
      "y": 408.5,
@@ -292,7 +292,7 @@
      "font": "label"
     },
     {
-     "id": "o3limayddq8",
+     "id": "8uhcu812dxm",
      "type": "headline",
      "x": 42,
      "y": 418,
@@ -310,7 +310,7 @@
      "color": "ink"
     },
     {
-     "id": "bd59vn5edq8",
+     "id": "dlh9s7eudxm",
      "type": "kicker",
      "x": 42,
      "y": 444.4,
@@ -325,7 +325,7 @@
      "font": "label"
     },
     {
-     "id": "a7a04mosdq8",
+     "id": "lgx77ycqdxm",
      "type": "image",
      "x": 89,
      "y": 409,
@@ -346,7 +346,7 @@
      "naturalH": 487
     },
     {
-     "id": "zomqkxrqdq8",
+     "id": "o9iw50gudxm",
      "type": "kicker",
      "x": 121,
      "y": 408.5,
@@ -361,7 +361,7 @@
      "font": "label"
     },
     {
-     "id": "cnq0v85wdq8",
+     "id": "hgfj3zlmdxm",
      "type": "headline",
      "x": 121,
      "y": 418,
@@ -379,7 +379,7 @@
      "color": "ink"
     },
     {
-     "id": "cj6epk4idq8",
+     "id": "d4geyz47dxm",
      "type": "kicker",
      "x": 121,
      "y": 444.4,
@@ -394,7 +394,7 @@
      "font": "label"
     },
     {
-     "id": "m91jr3ivdq8",
+     "id": "9yjsvzaudxm",
      "type": "image",
      "x": 168,
      "y": 409,
@@ -415,7 +415,7 @@
      "naturalH": 487
     },
     {
-     "id": "7wpt23nddq8",
+     "id": "raexc3uqdxm",
      "type": "kicker",
      "x": 200,
      "y": 408.5,
@@ -430,7 +430,7 @@
      "font": "label"
     },
     {
-     "id": "t9nhp3asdq8",
+     "id": "khu09mozdxm",
      "type": "headline",
      "x": 200,
      "y": 418,
@@ -448,7 +448,7 @@
      "color": "ink"
     },
     {
-     "id": "g0u5uqjddq8",
+     "id": "4dbep420dxm",
      "type": "kicker",
      "x": 200,
      "y": 444.4,
@@ -463,7 +463,7 @@
      "font": "label"
     },
     {
-     "id": "yoc0m479dq8",
+     "id": "iusdpmcfdxm",
      "type": "image",
      "x": 247,
      "y": 409,
@@ -485,7 +485,7 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p01-keino. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "34h4x4hwdq8",
+     "id": "ms0yyzqtdxm",
      "type": "kicker",
      "x": 279,
      "y": 408.5,
@@ -500,7 +500,7 @@
      "font": "label"
     },
     {
-     "id": "ny24a7uhdq8",
+     "id": "kktr3phcdxm",
      "type": "headline",
      "x": 279,
      "y": 418,
@@ -518,7 +518,7 @@
      "color": "ink"
     },
     {
-     "id": "5bh7ni1bdq8",
+     "id": "hfjwec78dxm",
      "type": "kicker",
      "x": 279,
      "y": 444.4,
@@ -533,7 +533,7 @@
      "font": "label"
     },
     {
-     "id": "jjz7wnardq8",
+     "id": "tzjk9x9kdxm",
      "type": "rule",
      "x": 10,
      "y": 453.5,
@@ -546,7 +546,7 @@
      "color": "ink"
     },
     {
-     "id": "l1u6srn0dq8",
+     "id": "nm5cp6zudxm",
      "type": "body",
      "x": 10,
      "y": 456,
@@ -570,10 +570,10 @@
    ]
   },
   {
-   "id": "z03vyki2dq7",
+   "id": "bwnps8k3dxl",
    "blocks": [
     {
-     "id": "iego2i3ldq8",
+     "id": "fvku78wqdxm",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -589,7 +589,7 @@
      "color": "ink"
     },
     {
-     "id": "pjq9w4bqdq8",
+     "id": "lmng7yz5dxn",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -605,7 +605,7 @@
      "font": "label"
     },
     {
-     "id": "m9khtpgsdq8",
+     "id": "73adsv96dxn",
      "type": "headline",
      "x": 10,
      "y": 37,
@@ -623,7 +623,7 @@
      "color": "ink"
     },
     {
-     "id": "f8aha8qtdq8",
+     "id": "vp7tiowbdxn",
      "type": "deck",
      "x": 10,
      "y": 96,
@@ -639,7 +639,7 @@
      "color": "ink"
     },
     {
-     "id": "12trfqdkdq8",
+     "id": "rh2ofwqodxn",
      "type": "body",
      "x": 10,
      "y": 111,
@@ -661,7 +661,7 @@
      "color": "ink"
     },
     {
-     "id": "ifr55enjdq8",
+     "id": "j8wbp9hcdxn",
      "type": "headline",
      "x": 10,
      "y": 263,
@@ -679,7 +679,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "5tgedbyidq8",
+     "id": "7uc71bz5dxn",
      "type": "body",
      "x": 10,
      "y": 286,
@@ -701,7 +701,7 @@
      "color": "ink"
     },
     {
-     "id": "9iflhauhdq8",
+     "id": "bcnq2vjedxn",
      "type": "box",
      "x": 10,
      "y": 294,
@@ -717,7 +717,7 @@
      "frame": "none"
     },
     {
-     "id": "2omz2rn0dq8",
+     "id": "xbtw77zidxn",
      "type": "kicker",
      "x": 14,
      "y": 297,
@@ -732,7 +732,7 @@
      "font": "label"
     },
     {
-     "id": "zv977kegdq8",
+     "id": "7bn3l6updxn",
      "type": "headline",
      "x": 14,
      "y": 303.5,
@@ -750,7 +750,7 @@
      "color": "ink"
     },
     {
-     "id": "tnqsorfhdq8",
+     "id": "elr41osydxn",
      "type": "image",
      "x": 62.67,
      "y": 319,
@@ -771,7 +771,7 @@
      "naturalH": 906
     },
     {
-     "id": "ki1q1y95dq8",
+     "id": "8wps33wzdxn",
      "type": "body",
      "x": 14,
      "y": 318,
@@ -793,7 +793,7 @@
      "color": "ink"
     },
     {
-     "id": "6e44p5bedq8",
+     "id": "5hkzh9uodxn",
      "type": "body",
      "x": 14,
      "y": 404,
@@ -815,7 +815,7 @@
      "color": "ink"
     },
     {
-     "id": "rm2b19scdq8",
+     "id": "8kawrd36dxn",
      "type": "image",
      "x": 220.67,
      "y": 37,
@@ -836,7 +836,7 @@
      "naturalH": 4819
     },
     {
-     "id": "ycnw26sadq8",
+     "id": "emioio1cdxn",
      "type": "headline",
      "x": 273.33,
      "y": 38,
@@ -854,7 +854,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "atbd2bv0dq8",
+     "id": "pga1v034dxn",
      "type": "body",
      "x": 273.33,
      "y": 60,
@@ -876,7 +876,7 @@
      "color": "ink"
     },
     {
-     "id": "c3ikfrw1dq8",
+     "id": "s7rlwnn7dxn",
      "type": "headline",
      "x": 273.33,
      "y": 108,
@@ -894,7 +894,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "xumb7298dq8",
+     "id": "069wgzh0dxn",
      "type": "body",
      "x": 273.33,
      "y": 130,
@@ -916,7 +916,7 @@
      "color": "ink"
     },
     {
-     "id": "b9xk0jhgdq8",
+     "id": "kfy07j6hdxn",
      "type": "headline",
      "x": 273.33,
      "y": 178,
@@ -934,7 +934,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "z0ccleh5dq8",
+     "id": "2613shupdxn",
      "type": "body",
      "x": 273.33,
      "y": 200,
@@ -956,7 +956,7 @@
      "color": "ink"
     },
     {
-     "id": "e9z86l70dq8",
+     "id": "7cx3qo3ldxn",
      "type": "headline",
      "x": 273.33,
      "y": 248,
@@ -974,7 +974,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "vmghgtvcdq8",
+     "id": "jnk2g7s5dxn",
      "type": "body",
      "x": 273.33,
      "y": 270,
@@ -996,7 +996,7 @@
      "color": "ink"
     },
     {
-     "id": "swhh7m4ydq8",
+     "id": "u8537iaddxn",
      "type": "headline",
      "x": 273.33,
      "y": 318,
@@ -1014,7 +1014,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "76mem7f6dq8",
+     "id": "9i2oq6wqdxn",
      "type": "body",
      "x": 273.33,
      "y": 340,
@@ -1036,7 +1036,7 @@
      "color": "ink"
     },
     {
-     "id": "uy7kmrnydq8",
+     "id": "pk2y25j1dxn",
      "type": "headline",
      "x": 273.33,
      "y": 388,
@@ -1054,7 +1054,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "i6pgxxnldq8",
+     "id": "jmkcnqaddxn",
      "type": "body",
      "x": 273.33,
      "y": 410,
@@ -1076,7 +1076,7 @@
      "color": "ink"
     },
     {
-     "id": "ozf1p67adq8",
+     "id": "320o4ch4dxn",
      "type": "image",
      "x": 10,
      "y": 449,
@@ -1099,10 +1099,10 @@
    ]
   },
   {
-   "id": "nwal3g3wdq7",
+   "id": "v4vqlidadxl",
    "blocks": [
     {
-     "id": "034d6dcldq8",
+     "id": "u7xeuos7dxn",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1118,7 +1118,7 @@
      "color": "ink"
     },
     {
-     "id": "ca3scdtxdq8",
+     "id": "9wutr5emdxn",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -1134,7 +1134,7 @@
      "font": "label"
     },
     {
-     "id": "ljwls6nudq8",
+     "id": "0h8g4dtjdxn",
      "type": "image",
      "x": 10,
      "y": 38,
@@ -1155,7 +1155,7 @@
      "naturalH": 5043
     },
     {
-     "id": "se4objg2dq8",
+     "id": "3ttvz50cdxn",
      "type": "kicker",
      "x": 30,
      "y": 77,
@@ -1170,7 +1170,7 @@
      "font": "label"
     },
     {
-     "id": "8dx2zioedq8",
+     "id": "wsb1h4lkdxn",
      "type": "headline",
      "x": 30,
      "y": 83,
@@ -1188,7 +1188,7 @@
      "color": "ink"
     },
     {
-     "id": "pyc6e2z6dq8",
+     "id": "w8lvdq02dxn",
      "type": "body",
      "x": 30,
      "y": 118,
@@ -1210,7 +1210,7 @@
      "color": "ink"
     },
     {
-     "id": "nwq829zfdq8",
+     "id": "1rgevo6bdxn",
      "type": "headline",
      "x": 202,
      "y": 77,
@@ -1228,7 +1228,7 @@
      "color": "ink"
     },
     {
-     "id": "5i3ef53adq8",
+     "id": "pscs5yl6dxn",
      "type": "image",
      "x": 202,
      "y": 92,
@@ -1249,7 +1249,7 @@
      "naturalH": 738
     },
     {
-     "id": "b7gxd0wadq8",
+     "id": "scdz566kdxn",
      "type": "body",
      "x": 255,
      "y": 91,
@@ -1271,7 +1271,7 @@
      "color": "ink"
     },
     {
-     "id": "hemmub5qdq8",
+     "id": "vu6ltzpjdxn",
      "type": "headline",
      "x": 26,
      "y": 220,
@@ -1289,7 +1289,7 @@
      "color": "ink"
     },
     {
-     "id": "5ibo4bzadq8",
+     "id": "5uq0b6h5dxn",
      "type": "body",
      "x": 26,
      "y": 238,
@@ -1311,7 +1311,7 @@
      "color": "ink"
     },
     {
-     "id": "33d9b10hdq8",
+     "id": "e2q1urf9dxn",
      "type": "headline",
      "x": 98,
      "y": 220,
@@ -1329,7 +1329,7 @@
      "color": "ink"
     },
     {
-     "id": "trw8gogndq8",
+     "id": "oft8d6oudxn",
      "type": "body",
      "x": 98,
      "y": 238,
@@ -1351,7 +1351,7 @@
      "color": "ink"
     },
     {
-     "id": "4newiy4qdq8",
+     "id": "3iazh90ydxn",
      "type": "headline",
      "x": 174,
      "y": 220,
@@ -1369,7 +1369,7 @@
      "color": "ink"
     },
     {
-     "id": "kxe0rld8dq8",
+     "id": "w9ti32badxn",
      "type": "body",
      "x": 174,
      "y": 238,
@@ -1391,7 +1391,7 @@
      "color": "ink"
     },
     {
-     "id": "igtpus1jdq8",
+     "id": "08iyu1ppdxn",
      "type": "headline",
      "x": 246,
      "y": 220,
@@ -1409,7 +1409,7 @@
      "color": "ink"
     },
     {
-     "id": "dsibvc20dq8",
+     "id": "0tsfa2k7dxn",
      "type": "body",
      "x": 246,
      "y": 238,
@@ -1431,7 +1431,7 @@
      "color": "ink"
     },
     {
-     "id": "1qml5ivndq8",
+     "id": "4b76gc1fdxn",
      "type": "headline",
      "x": 26,
      "y": 321,
@@ -1449,7 +1449,7 @@
      "color": "ink"
     },
     {
-     "id": "7jsxgq90dq8",
+     "id": "e0s88fvxdxn",
      "type": "image",
      "x": 26,
      "y": 342,
@@ -1470,7 +1470,7 @@
      "naturalH": 449
     },
     {
-     "id": "2y4w3cmedq8",
+     "id": "8mb5d6zgdxn",
      "type": "body",
      "x": 67,
      "y": 340,
@@ -1492,7 +1492,7 @@
      "color": "ink"
     },
     {
-     "id": "k0olnmosdq8",
+     "id": "yf3liup3dxn",
      "type": "body",
      "x": 26,
      "y": 384,
@@ -1514,7 +1514,7 @@
      "color": "#6b665c"
     },
     {
-     "id": "8aqc09ukdq8",
+     "id": "trcp7tzqdxn",
      "type": "headline",
      "x": 122,
      "y": 321,
@@ -1532,7 +1532,7 @@
      "color": "ink"
     },
     {
-     "id": "hpjsp8hjdq8",
+     "id": "bseyjwz1dxn",
      "type": "image",
      "x": 136,
      "y": 333,
@@ -1553,7 +1553,7 @@
      "naturalH": 213
     },
     {
-     "id": "hducrlbqdq8",
+     "id": "g3ezmqs5dxn",
      "type": "body",
      "x": 122,
      "y": 354,
@@ -1575,7 +1575,7 @@
      "color": "ink"
     },
     {
-     "id": "4y5xiklndq8",
+     "id": "90dmnuf7dxn",
      "type": "headline",
      "x": 222,
      "y": 321,
@@ -1593,7 +1593,7 @@
      "color": "ink"
     },
     {
-     "id": "vm7mo6rodq8",
+     "id": "ddpr0exudxn",
      "type": "image",
      "x": 222,
      "y": 334,
@@ -1614,7 +1614,7 @@
      "naturalH": 319
     },
     {
-     "id": "1y3p9c8odq8",
+     "id": "kl8tvwqndxn",
      "type": "body",
      "x": 222,
      "y": 363,
@@ -1638,10 +1638,10 @@
    ]
   },
   {
-   "id": "sftfz7jodq7",
+   "id": "16yqykjpdxl",
    "blocks": [
     {
-     "id": "qohld6yfdq8",
+     "id": "2n1f5r2xdxn",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1657,7 +1657,7 @@
      "color": "ink"
     },
     {
-     "id": "r14ucnohdq8",
+     "id": "t86p0lh6dxn",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -1673,7 +1673,7 @@
      "font": "label"
     },
     {
-     "id": "1o4fyw55dq8",
+     "id": "x4l2g26fdxn",
      "type": "headline",
      "x": 10,
      "y": 37,
@@ -1691,7 +1691,7 @@
      "color": "ink"
     },
     {
-     "id": "rpnj5ijjdq8",
+     "id": "0decero0dxn",
      "type": "body",
      "x": 10,
      "y": 114,
@@ -1713,7 +1713,7 @@
      "color": "ink"
     },
     {
-     "id": "c6gqrjuzdq8",
+     "id": "2xzxb7kpdxn",
      "type": "image",
      "x": 10,
      "y": 259,
@@ -1734,7 +1734,7 @@
      "naturalH": 986
     },
     {
-     "id": "u7hlrdhjdq8",
+     "id": "74bhgnpbdxn",
      "type": "image",
      "x": 115.33,
      "y": 38,
@@ -1755,7 +1755,7 @@
      "naturalH": 3101
     },
     {
-     "id": "szvgaz0wdq8",
+     "id": "r40v86h5dxn",
      "type": "rule",
      "x": 10,
      "y": 349,
@@ -1768,7 +1768,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "p7qk2orudq8",
+     "id": "l5djmoledxn",
      "type": "headline",
      "x": 10,
      "y": 352,
@@ -1786,7 +1786,7 @@
      "color": "ink"
     },
     {
-     "id": "74n814dvdq8",
+     "id": "24k772ctdxn",
      "type": "headline",
      "x": 10,
      "y": 416,
@@ -1804,7 +1804,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "v9z42ezwdq8",
+     "id": "2ne44d44dxn",
      "type": "body",
      "x": 115.33,
      "y": 354,
@@ -1826,7 +1826,7 @@
      "color": "ink"
     },
     {
-     "id": "3kuvl3nrdq8",
+     "id": "osfjbq1ndxn",
      "type": "image",
      "x": 10,
      "y": 449,
@@ -1849,10 +1849,10 @@
    ]
   },
   {
-   "id": "ik9h2u8ydq7",
+   "id": "ljwghgyfdxl",
    "blocks": [
     {
-     "id": "8fbjfgj0dq8",
+     "id": "2iildsh7dxn",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1868,7 +1868,7 @@
      "color": "ink"
     },
     {
-     "id": "h8th7ixydq8",
+     "id": "bqqw8m8qdxn",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -1884,7 +1884,7 @@
      "font": "label"
     },
     {
-     "id": "yrr4dyotdq8",
+     "id": "w64prua2dxn",
      "type": "kicker",
      "x": 10,
      "y": 38,
@@ -1899,7 +1899,7 @@
      "font": "label"
     },
     {
-     "id": "wqdjkrqqdq8",
+     "id": "2l26qh9ddxn",
      "type": "headline",
      "x": 10,
      "y": 44,
@@ -1917,7 +1917,7 @@
      "color": "ink"
     },
     {
-     "id": "md8jedb8dq8",
+     "id": "ohhjjytddxn",
      "type": "image",
      "x": 10,
      "y": 90,
@@ -1938,7 +1938,7 @@
      "naturalH": 1800
     },
     {
-     "id": "67aboh6kdq8",
+     "id": "g898kwubdxn",
      "type": "body",
      "x": 10,
      "y": 243,
@@ -1960,7 +1960,7 @@
      "color": "ink"
     },
     {
-     "id": "d9rcdtu2dq8",
+     "id": "be1884nbdxn",
      "type": "headline",
      "x": 10,
      "y": 405,
@@ -1978,7 +1978,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "o89icbkbdq8",
+     "id": "n9do0op6dxn",
      "type": "image",
      "x": 150,
      "y": 37,
@@ -1999,7 +1999,7 @@
      "naturalH": 4819
     },
     {
-     "id": "fxj9thwjdq8",
+     "id": "1g3eb98udxn",
      "type": "kicker",
      "x": 186,
      "y": 38,
@@ -2014,7 +2014,7 @@
      "font": "label"
     },
     {
-     "id": "ex1e4wjpdq8",
+     "id": "dnoowayzdxn",
      "type": "headline",
      "x": 186,
      "y": 44,
@@ -2032,7 +2032,7 @@
      "color": "ink"
     },
     {
-     "id": "f600m5p3dq8",
+     "id": "r95cesujdxn",
      "type": "body",
      "x": 186,
      "y": 90,
@@ -2054,7 +2054,7 @@
      "color": "ink"
     },
     {
-     "id": "nw0npui0dq8",
+     "id": "y0o1kak4dxn",
      "type": "image",
      "x": 186,
      "y": 247,
@@ -2075,7 +2075,7 @@
      "naturalH": 2339
     },
     {
-     "id": "o5shz082dq8",
+     "id": "4ueadlmydxn",
      "type": "image",
      "x": 10,
      "y": 449,
@@ -2098,10 +2098,10 @@
    ]
   },
   {
-   "id": "izf7m2fjdq7",
+   "id": "zlgipkwhdxl",
    "blocks": [
     {
-     "id": "3vzlugfndq8",
+     "id": "a36hwddddxn",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2117,15 +2117,15 @@
      "color": "ink"
     },
     {
-     "id": "bh0c9fpydq8",
+     "id": "b14gjhkvdxn",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
      "w": 312,
      "h": 15,
      "locked": false,
-     "text": "SNOW ON THE EQUATOR",
-     "sub": "Mount Kenya, 1849 to 1987",
+     "text": "THE CLOTH THAT TALKS",
+     "sub": "What a kanga says, so that nobody has to",
      "size": 20,
      "style": "underline",
      "align": "center",
@@ -2133,16 +2133,16 @@
      "font": "label"
     },
     {
-     "id": "yrq2sez9dq8",
+     "id": "9chuc2r2dxn",
      "type": "headline",
      "x": 10,
-     "y": 36.5,
+     "y": 34.5,
      "w": 312,
-     "h": 36,
+     "h": 42,
      "locked": false,
-     "text": "Everybody knew but London",
-     "size": 75,
-     "align": "left",
+     "text": "Don’t say it. Wear it.",
+     "size": 96,
+     "align": "center",
      "font": "headline",
      "weight": 900,
      "italic": false,
@@ -2151,269 +2151,39 @@
      "color": "ink"
     },
     {
-     "id": "xolhdkpldq8",
-     "type": "kicker",
-     "x": 10,
-     "y": 76,
-     "w": 48.67,
-     "h": 5,
-     "locked": false,
-     "text": "SAID IN KENYA",
-     "size": 10,
-     "align": "left",
-     "color": "#B5121B",
-     "style": "rule",
-     "font": "label"
-    },
-    {
-     "id": "jshqvpjxdq8",
-     "type": "headline",
-     "x": 10,
-     "y": 83,
-     "w": 48.67,
-     "h": 46,
-     "locked": false,
-     "text": "“A white substance, producing very great cold”",
-     "size": 24,
-     "align": "left",
-     "font": "headline",
-     "weight": 900,
-     "italic": false,
-     "upper": false,
-     "leading": 1.06,
-     "color": "ink"
-    },
-    {
-     "id": "28izx1hndq8",
-     "type": "body",
-     "x": 10,
-     "y": 129,
-     "w": 48.67,
-     "h": 17,
-     "locked": false,
-     "text": "Rumu wa Kikandi of Embu, 1851. His people called it kirira.",
-     "size": 9.4,
-     "leading": 1.32,
-     "columns": 1,
-     "gutter": 5,
-     "justify": false,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "body",
-     "indent": true,
-     "gap": 0.9,
-     "color": "#6b665c"
-    },
-    {
-     "id": "cbqaadbmdq8",
-     "type": "headline",
-     "x": 10,
-     "y": 147,
-     "w": 48.67,
-     "h": 11,
-     "locked": false,
-     "text": "“White flour”",
-     "size": 24,
-     "align": "left",
-     "font": "headline",
-     "weight": 900,
-     "italic": false,
-     "upper": false,
-     "leading": 1.06,
-     "color": "ink"
-    },
-    {
-     "id": "h7h0l55adq8",
-     "type": "body",
-     "x": 10,
-     "y": 158,
-     "w": 48.67,
-     "h": 17,
-     "locked": false,
-     "text": "What a man from Rabai, near the coast, thought that it looked like",
-     "size": 9.4,
-     "leading": 1.32,
-     "columns": 1,
-     "gutter": 5,
-     "justify": false,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "body",
-     "indent": true,
-     "gap": 0.9,
-     "color": "#6b665c"
-    },
-    {
-     "id": "ncq9f26bdq8",
-     "type": "headline",
-     "x": 10,
-     "y": 180,
-     "w": 48.67,
-     "h": 20,
-     "locked": false,
-     "text": "“Possessor of Whiteness”",
-     "size": 24,
-     "align": "left",
-     "font": "headline",
-     "weight": 900,
-     "italic": false,
-     "upper": false,
-     "leading": 1.06,
-     "color": "ink"
-    },
-    {
-     "id": "m2mkda78dq8",
-     "type": "body",
-     "x": 10,
-     "y": 200,
-     "w": 48.67,
-     "h": 17,
-     "locked": false,
-     "text": "A name for God in Kikuyu prayers, written down before 1910",
-     "size": 9.4,
-     "leading": 1.32,
-     "columns": 1,
-     "gutter": 5,
-     "justify": false,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "body",
-     "indent": true,
-     "gap": 0.9,
-     "color": "#6b665c"
-    },
-    {
-     "id": "goqvmz2ldq8",
+     "id": "5vi4up2xdxn",
      "type": "image",
-     "x": 62.67,
-     "y": 76,
-     "w": 206.67,
-     "h": 154,
+     "x": 10,
+     "y": 77,
+     "w": 312,
+     "h": 224.5,
      "locked": false,
-     "src": "issues/009-kenya/images/p06-sketch.jpg",
+     "src": "issues/009-kenya/images/p06-line.jpg",
      "fit": "cover",
      "posX": 50,
      "posY": 50,
-     "caption": "Mount Kenya, from the homestead of Katherine and Scoresby Routledge at Nyeri. The sketch is hers.",
-     "credit": "WITH A PREHISTORIC PEOPLE, 1910 · PUBLIC DOMAIN",
+     "caption": "Every line here was printed on a real cloth, the big one in Mombasa and the rest in Zanzibar. The patterns are ours. Ms Yasmin, Ms Hafswa, Hawa and Salama are not their real names.",
+     "credit": "DRAWN BY THE WORLD POST",
      "border": 0,
      "treatment": "none",
      "captionSize": 8,
      "showCaption": true,
-     "naturalW": 2187,
-     "naturalH": 1551
+     "naturalW": 3685,
+     "naturalH": 2587
     },
     {
-     "id": "jvvqdxf4dq8",
-     "type": "kicker",
-     "x": 273.33,
-     "y": 76,
-     "w": 48.67,
-     "h": 5,
-     "locked": false,
-     "text": "SAID IN LONDON",
-     "size": 10,
-     "align": "left",
-     "color": "#B5121B",
-     "style": "rule",
-     "font": "label"
-    },
-    {
-     "id": "58h2s58ydq9",
-     "type": "headline",
-     "x": 273.33,
-     "y": 83,
-     "w": 48.67,
-     "h": 20,
-     "locked": false,
-     "text": "“Wretchedly jejune”",
-     "size": 24,
-     "align": "left",
-     "font": "headline",
-     "weight": 900,
-     "italic": false,
-     "upper": false,
-     "leading": 1.06,
-     "color": "ink"
-    },
-    {
-     "id": "nnbd37zgdq9",
-     "type": "body",
-     "x": 273.33,
-     "y": 103,
-     "w": 48.67,
-     "h": 17,
-     "locked": false,
-     "text": "W. D. Cooley on Krapf’s report, 1852. Jejune means thin, or childish.",
-     "size": 9.4,
-     "leading": 1.32,
-     "columns": 1,
-     "gutter": 5,
-     "justify": false,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "body",
-     "indent": true,
-     "gap": 0.9,
-     "color": "#6b665c"
-    },
-    {
-     "id": "wlhfde2qdq9",
-     "type": "headline",
-     "x": 273.33,
-     "y": 140,
-     "w": 48.67,
-     "h": 29,
-     "locked": false,
-     "text": "“A delightful mental recognition”",
-     "size": 24,
-     "align": "left",
-     "font": "headline",
-     "weight": 900,
-     "italic": false,
-     "upper": false,
-     "leading": 1.06,
-     "color": "ink"
-    },
-    {
-     "id": "pc02fkz4dq9",
-     "type": "body",
-     "x": 273.33,
-     "y": 169,
-     "w": 48.67,
-     "h": 30,
-     "locked": false,
-     "text": "Another missionary said that he had seen snow on Kilimanjaro. Cooley wrote that he had only felt that he knew it. That was not, he said, “the evidence of the senses”.",
-     "size": 9.4,
-     "leading": 1.32,
-     "columns": 1,
-     "gutter": 5,
-     "justify": false,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "body",
-     "indent": true,
-     "gap": 0.9,
-     "color": "#6b665c"
-    },
-    {
-     "id": "y87cte43dq9",
+     "id": "98ojop73dxn",
      "type": "body",
      "x": 10,
-     "y": 235,
+     "y": 305,
      "w": 206.67,
-     "h": 145,
+     "h": 141,
      "locked": false,
-     "text": "On 26 November 1849 a chief called Kivoi came out of his village at Kitui to meet a man who was sitting under a tree. Kivoi’s chief wife walked with him, carrying a black staff. The visitor was a German missionary, Ludwig Krapf. He had said that he would come, and Kivoi had not believed him, because it was so far.\nKivoi traded in ivory and kept slaves, and he had travelled. He had seen the white mountain called Kilimanjaro. There was a greater one, he said, six days’ walk away. If Krapf climbed the hill behind the village, and if the sky was clear, he would see it.\nThe sky was not clear. There was cloud for a week. On 3 December Krapf said goodbye, and as he was leaving Kitui the cloud lifted. He saw “two large horns or pillars” on an enormous mountain, “covered with a white substance”. It was almost on the equator.\nHe was the first European to report it, and in London a geographer called W. D. Cooley was not having it. You can read Cooley at the right-hand edge of the page. What the mountain’s own neighbours said is at the left.\nKrapf came back in 1851 and asked them. A man from Embu, Rumu wa Kikandi, told him that he had often been to the mountain. He had not gone far up it, because of the cold, and because of “the white matter which rolled down the mountain with a great noise”.\nOn that second journey Kivoi was taking Krapf to the river Tana when armed men came out of the forest. Kivoi told one of his wives to open Krapf’s umbrella at them. At the sight of it they slowed down. Farther on they attacked, and Kivoi was killed.\nIn 1899 Halford Mackinder, who taught geography at Oxford, got to the top. He sat there for forty minutes. “There was no snow there,” he told an audience in London.\nThere was something that he did not tell them. In the expedition’s papers at Oxford is a list of the porters it had hired in Zanzibar. Beside eight of the names, says the geographer Gerry Kearns, somebody has written three words: “shot by orders”. One of the eight was Musa Wadi Shabani. He is “the trusted Musa” in Mackinder’s diary. He had been flogged for throwing away some of the plants that the party had collected.\nWhose orders they were is disputed. Mackinder never mentioned the eight in his lectures. He did say that they had been “unfortunate enough to lose a portion of our plants on the homeward journey”.",
-     "size": 10.7,
+     "text": "In about 1981 a neighbour gave a woman in Mombasa a new kanga, the printed cotton cloth that women wear all along this coast. She unfolded it. Low down in the middle, where a kanga usually has a line of writing, it said: Who wants all, usually loses all.\nHer marriage to a distinguished man was coming to an end, and she knew what she was being told. It was her own fault, everybody was talking about it, and the neighbour was delighted. She went round to ask why she had been given this cloth and not some other.\nThe neighbour said that she had no idea what it said. She couldn’t read.\nThere is no answer to that. Women who can’t read know the sayings as well as anybody, hundreds of them, by heart, and both women knew it. But nobody can prove what a present means. She had to go home again, fuming.\nFifteen years later she told the story to Rose Marie Beck, who was studying the cloths, and who changed the names. The one who got the present is Ms Hafswa. The one who gave it is Ms Yasmin.\nThis is what a kanga can do. There are things that a respectable woman may not say out loud: that she is jealous, that she has been cheated, that she knows. The cloth says it, and all she did was put it on. If anyone asks, she bought it for the colours.\nSome enjoy it more than others. In Zanzibar, farther down the coast, the linguist Saida Yahya-Othman met a woman whom she calls Hawa. Hawa was a second wife, and her husband still had his first. She sent for her kangas to Kenya and the Emirates, for the words, and wore them as “missiles”. His love is my medicine. It’s not witchcraft, I’m just lucky.\nThe first wife was fifteen years older, quiet and religious. She hardly ever went to parties, and so she hardly ever saw one. That didn’t matter, said Hawa. Her friends were always there, and the news would get home. The cloths were meant for her husband too, in case he had thoughts of a third.\nAt one wedding in Zanzibar the bride’s whole party came in the same kanga: You’ve already started gossiping so early in the morning. The bridegroom’s family had been against the match. They arrived later, dancing, and all in another: What you don’t know will nag at you. Everybody kept their distance, and everybody could say that it was meant for nobody. The wedding went well.\nAnd if a woman wants it to be quite clear that she is saying nothing at all? She wears her kanga inside out. People notice that at once.",
+     "size": 10.9,
      "leading": 1.37,
-     "columns": 4,
-     "gutter": 4,
+     "columns": 3,
+     "gutter": 5,
      "justify": false,
      "dropcap": true,
      "columnRules": false,
@@ -2424,50 +2194,54 @@
      "color": "ink"
     },
     {
-     "id": "jtz5bczpdq9",
-     "type": "image",
+     "id": "m3h10ukldxn",
+     "type": "headline",
      "x": 220.67,
-     "y": 235,
+     "y": 306,
      "w": 101.33,
-     "h": 66,
+     "h": 42,
      "locked": false,
-     "src": "issues/009-kenya/images/p06-glacier.jpg",
-     "fit": "cover",
-     "posX": 50,
-     "posY": 50,
-     "caption": "Five people with loads on the Lewis Glacier, before 1921. The book does not name them.",
-     "credit": "J. D. MELHUISH · PUBLIC DOMAIN",
-     "border": 0,
-     "treatment": "none",
-     "captionSize": 8,
-     "showCaption": true,
-     "naturalW": 1233,
-     "naturalH": 739
-    },
-    {
-     "id": "vitvd453dq9",
-     "type": "kicker",
-     "x": 220.67,
-     "y": 303.5,
-     "w": 101.33,
-     "h": 5,
-     "locked": false,
-     "text": "THE SAME GLACIER, MEASURED THREE TIMES",
-     "size": 10,
+     "text": "“The message gets home without physical entanglement.”",
+     "size": 31,
      "align": "left",
-     "color": "#B5121B",
-     "style": "rule",
-     "font": "label"
+     "font": "headline",
+     "weight": 900,
+     "italic": false,
+     "upper": false,
+     "leading": 1.05,
+     "color": "#B5121B"
     },
     {
-     "id": "ozjzndkbdq9",
+     "id": "dd7xla6edxn",
+     "type": "body",
+     "x": 220.67,
+     "y": 343,
+     "w": 101.33,
+     "h": 10,
+     "locked": false,
+     "text": "A woman in Zanzibar, on the use of cloth in a quarrel",
+     "size": 10.9,
+     "leading": 1.3,
+     "columns": 1,
+     "gutter": 5,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "#6b665c"
+    },
+    {
+     "id": "7keiuw4jdxn",
      "type": "image",
      "x": 220.67,
-     "y": 310.5,
+     "y": 357,
      "w": 101.33,
-     "h": 47,
+     "h": 70,
      "locked": false,
-     "src": "issues/009-kenya/images/p06-ice.jpg",
+     "src": "issues/009-kenya/images/p06-blank.jpg",
      "fit": "cover",
      "posX": 50,
      "posY": 50,
@@ -2478,21 +2252,21 @@
      "captionSize": 8,
      "showCaption": false,
      "naturalW": 1197,
-     "naturalH": 555
+     "naturalH": 827
     },
     {
-     "id": "kszdqkpydq9",
+     "id": "sg0l57bgdxn",
      "type": "body",
      "x": 220.67,
-     "y": 359,
+     "y": 429,
      "w": 101.33,
-     "h": 22,
+     "h": 16,
      "locked": false,
-     "text": "This was the mountain’s largest glacier. The squares are to one scale. The ice began to go when the climate grew drier, late in the nineteenth century, and it went on going in a warmer one.",
-     "size": 9.2,
-     "leading": 1.34,
-     "columns": 2,
-     "gutter": 4,
+     "text": "This one is yours. Write in it what you have been wanting to say, and leave the paper open where somebody will see it.",
+     "size": 10.9,
+     "leading": 1.37,
+     "columns": 1,
+     "gutter": 5,
      "justify": false,
      "dropcap": false,
      "columnRules": false,
@@ -2503,63 +2277,7 @@
      "color": "ink"
     },
     {
-     "id": "agkxwpejdq9",
-     "type": "box",
-     "x": 10,
-     "y": 384,
-     "w": 312,
-     "h": 61,
-     "locked": false,
-     "fill": "#1d1b18",
-     "fillAccent": false,
-     "shape": "rect",
-     "border": 0,
-     "borderColor": "ink",
-     "pattern": "none",
-     "frame": "none"
-    },
-    {
-     "id": "4sv87qk8dq9",
-     "type": "headline",
-     "x": 16,
-     "y": 388,
-     "w": 196,
-     "h": 55,
-     "locked": false,
-     "text": "“God lives on Kenya. The Swahilis and the missionaries say that he lives in the sky, but they are wrong.”",
-     "size": 38,
-     "align": "left",
-     "font": "headline",
-     "weight": 900,
-     "italic": false,
-     "upper": false,
-     "leading": 1.04,
-     "color": "#ffffff"
-    },
-    {
-     "id": "4awbnimrdq9",
-     "type": "body",
-     "x": 220.67,
-     "y": 390,
-     "w": 95,
-     "h": 52,
-     "locked": false,
-     "text": "Wa-ma-heu said it (his friends the Routledges spelled the name so) as they rode home one evening, with the sunset on the summit. They asked him if the missionaries had taught him all this. “The Akikuyu,” he answered, “knew it before.”",
-     "size": 12,
-     "leading": 1.38,
-     "columns": 1,
-     "gutter": 5,
-     "justify": false,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "body",
-     "indent": true,
-     "gap": 0.9,
-     "color": "#ffffff"
-    },
-    {
-     "id": "mugm58e5dq9",
+     "id": "4lmweb8jdxn",
      "type": "image",
      "x": 10,
      "y": 449,
@@ -2582,10 +2300,10 @@
    ]
   },
   {
-   "id": "06tfdtdcdq7",
+   "id": "d8yoocrwdxm",
    "blocks": [
     {
-     "id": "le7maqy6dq9",
+     "id": "15ctflh4dxn",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2601,7 +2319,7 @@
      "color": "ink"
     },
     {
-     "id": "midbzfandq9",
+     "id": "jxx9x3u9dxn",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -2617,7 +2335,7 @@
      "font": "label"
     },
     {
-     "id": "8t8uo9yadq9",
+     "id": "mn5j8lxqdxn",
      "type": "headline",
      "x": 10,
      "y": 36.5,
@@ -2635,7 +2353,7 @@
      "color": "ink"
     },
     {
-     "id": "e8bh2eg7dq9",
+     "id": "j115gdg3dxn",
      "type": "body",
      "x": 10,
      "y": 85,
@@ -2657,7 +2375,7 @@
      "color": "ink"
     },
     {
-     "id": "dvs0aqr3dq9",
+     "id": "e46e0j0odxn",
      "type": "image",
      "x": 220.67,
      "y": 37,
@@ -2678,7 +2396,7 @@
      "naturalH": 1197
     },
     {
-     "id": "ywxbv9wvdq9",
+     "id": "7xpyrg6zdxn",
      "type": "body",
      "x": 220.67,
      "y": 139.5,
@@ -2700,7 +2418,7 @@
      "color": "#6b665c"
     },
     {
-     "id": "qjd3fxk2dq9",
+     "id": "s6ywxywxdxn",
      "type": "image",
      "x": 220.67,
      "y": 150,
@@ -2721,7 +2439,7 @@
      "naturalH": 634
     },
     {
-     "id": "t6wb13e5dq9",
+     "id": "cxrsxatndxn",
      "type": "image",
      "x": 10,
      "y": 214,
@@ -2742,7 +2460,7 @@
      "naturalH": 1011
     },
     {
-     "id": "wcag79s1dq9",
+     "id": "6vfjjlxhdxn",
      "type": "kicker",
      "x": 10,
      "y": 347,
@@ -2757,7 +2475,7 @@
      "font": "label"
     },
     {
-     "id": "hmv176xndq9",
+     "id": "hlhv8rqtdxn",
      "type": "headline",
      "x": 10,
      "y": 353,
@@ -2775,7 +2493,7 @@
      "color": "ink"
     },
     {
-     "id": "x44rfx3sdq9",
+     "id": "zukrcghudxn",
      "type": "image",
      "x": 10,
      "y": 369,
@@ -2796,7 +2514,7 @@
      "naturalH": 475
     },
     {
-     "id": "j9sjuiz6dq9",
+     "id": "alvfpjxzdxn",
      "type": "body",
      "x": 62.67,
      "y": 369,
@@ -2818,7 +2536,7 @@
      "color": "ink"
     },
     {
-     "id": "7i3cy2tudq9",
+     "id": "5yfavr5wdxn",
      "type": "image",
      "x": 220.67,
      "y": 347,
@@ -2839,7 +2557,7 @@
      "naturalH": 874
     },
     {
-     "id": "87buwg4odq9",
+     "id": "9jnv5n8ydxn",
      "type": "headline",
      "x": 220.67,
      "y": 424,
@@ -2857,7 +2575,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "v1fhn2ledq9",
+     "id": "cgxtt9yadxn",
      "type": "image",
      "x": 10,
      "y": 449,
@@ -2880,10 +2598,10 @@
    ]
   },
   {
-   "id": "zx7jqyu9dq7",
+   "id": "ydzob8e4dxm",
    "blocks": [
     {
-     "id": "m637zmhpdq9",
+     "id": "dfuxkzk2dxn",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2899,7 +2617,7 @@
      "color": "ink"
     },
     {
-     "id": "gsiiepaxdq9",
+     "id": "3g0w9wfndxn",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -2915,7 +2633,7 @@
      "font": "label"
     },
     {
-     "id": "ukqj7b9cdq9",
+     "id": "et5sotcmdxn",
      "type": "image",
      "x": 10,
      "y": 38,
@@ -2938,10 +2656,10 @@
    ]
   },
   {
-   "id": "g45xisbidq7",
+   "id": "07hyhy48dxm",
    "blocks": [
     {
-     "id": "qyunajexdq9",
+     "id": "7elcf6bzdxn",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2957,7 +2675,7 @@
      "color": "ink"
     },
     {
-     "id": "rr2r9r2edq9",
+     "id": "k2rl3mvldxn",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -2973,7 +2691,7 @@
      "font": "label"
     },
     {
-     "id": "nw3umxdodq9",
+     "id": "xm4zre2ndxn",
      "type": "image",
      "x": 10,
      "y": 38,
@@ -2996,10 +2714,10 @@
    ]
   },
   {
-   "id": "9f7mqqiodq7",
+   "id": "nf08seaqdxm",
    "blocks": [
     {
-     "id": "h8mxoghudq9",
+     "id": "6vj8b7w8dxn",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3015,7 +2733,7 @@
      "color": "ink"
     },
     {
-     "id": "s9cqfdhwdq9",
+     "id": "fhlxas1ndxn",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -3031,7 +2749,7 @@
      "font": "label"
     },
     {
-     "id": "f8zs1xd3dq9",
+     "id": "0scrrfoadxn",
      "type": "image",
      "x": 10,
      "y": 37,
@@ -3052,7 +2770,7 @@
      "naturalH": 1795
     },
     {
-     "id": "3oobacusdq9",
+     "id": "h27n7vwsdxn",
      "type": "headline",
      "x": 15,
      "y": 42,
@@ -3070,7 +2788,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "jo9uiyrwdq9",
+     "id": "xmesihmrdxn",
      "type": "headline",
      "x": 219,
      "y": 42,
@@ -3088,7 +2806,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "okhtmq5pdq9",
+     "id": "jl24hiyydxn",
      "type": "body",
      "x": 10,
      "y": 190.2,
@@ -3110,7 +2828,7 @@
      "color": "#6b665c"
     },
     {
-     "id": "rmlpiqxjdq9",
+     "id": "gspuqf66dxn",
      "type": "body",
      "x": 10,
      "y": 198,
@@ -3132,7 +2850,7 @@
      "color": "ink"
     },
     {
-     "id": "vm8h5zgpdq9",
+     "id": "kpdjypi6dxn",
      "type": "image",
      "x": 115.33,
      "y": 198,
@@ -3153,7 +2871,7 @@
      "naturalH": 1692
     },
     {
-     "id": "0n2sej17dq9",
+     "id": "3sty7nlzdxn",
      "type": "box",
      "x": 115.33,
      "y": 348,
@@ -3169,7 +2887,7 @@
      "frame": "none"
     },
     {
-     "id": "9h9z4alldq9",
+     "id": "n3vxi6y1dxn",
      "type": "kicker",
      "x": 119.33,
      "y": 351,
@@ -3184,7 +2902,7 @@
      "font": "label"
     },
     {
-     "id": "dlhdteg2dq9",
+     "id": "jnbzhtj3dxn",
      "type": "headline",
      "x": 119.33,
      "y": 357.5,
@@ -3202,7 +2920,7 @@
      "color": "ink"
     },
     {
-     "id": "sqmpps43dq9",
+     "id": "gscskltqdxn",
      "type": "body",
      "x": 119.33,
      "y": 380,
@@ -3224,7 +2942,7 @@
      "color": "ink"
     },
     {
-     "id": "jrndkhnhdq9",
+     "id": "oteufvzhdxn",
      "type": "body",
      "x": 220.67,
      "y": 198,
@@ -3246,7 +2964,7 @@
      "color": "ink"
     },
     {
-     "id": "mr4q9wwzdq9",
+     "id": "mhf8j0r8dxn",
      "type": "headline",
      "x": 220.67,
      "y": 389,
@@ -3264,7 +2982,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "m34jkwf0dq9",
+     "id": "lzb5va5vdxn",
      "type": "image",
      "x": 10,
      "y": 449,
@@ -3287,10 +3005,10 @@
    ]
   },
   {
-   "id": "fquq1ryhdq7",
+   "id": "ne9sbu9wdxm",
    "blocks": [
     {
-     "id": "l2eth9pgdq9",
+     "id": "chwd3kwkdxn",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3306,7 +3024,7 @@
      "color": "ink"
     },
     {
-     "id": "ocwhvd54dq9",
+     "id": "q5k0yp8zdxn",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -3322,7 +3040,7 @@
      "font": "label"
     },
     {
-     "id": "iouefc0hdq9",
+     "id": "yx9ez2z4dxn",
      "type": "headline",
      "x": 10,
      "y": 35.5,
@@ -3340,7 +3058,7 @@
      "color": "ink"
     },
     {
-     "id": "ctu910fvdq9",
+     "id": "tfatyjdfdxn",
      "type": "deck",
      "x": 10,
      "y": 61.8,
@@ -3356,7 +3074,7 @@
      "color": "ink"
     },
     {
-     "id": "ihkalephdq9",
+     "id": "uak0jv1idxn",
      "type": "body",
      "x": 10,
      "y": 70.5,
@@ -3378,7 +3096,7 @@
      "color": "ink"
     },
     {
-     "id": "cjne8p56dq9",
+     "id": "rq1luirydxn",
      "type": "image",
      "x": 10,
      "y": 128,
@@ -3399,7 +3117,7 @@
      "naturalH": 3709
     },
     {
-     "id": "huuucvb0dq9",
+     "id": "ghhjwudfdxn",
      "type": "kicker",
      "x": 15,
      "y": 138.9,
@@ -3414,7 +3132,7 @@
      "font": "label"
     },
     {
-     "id": "w6b22abudq9",
+     "id": "sna3ad7jdxn",
      "type": "headline",
      "x": 15,
      "y": 144.9,
@@ -3432,7 +3150,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "rmyk23prdq9",
+     "id": "8juggs9pdxn",
      "type": "body",
      "x": 216,
      "y": 138.9,
@@ -3454,7 +3172,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "qt3z2koydq9",
+     "id": "r0xqfgrqdxn",
      "type": "kicker",
      "x": 15,
      "y": 171.9,
@@ -3469,7 +3187,7 @@
      "font": "label"
     },
     {
-     "id": "l6c9pvpfdq9",
+     "id": "49z1pl2vdxn",
      "type": "headline",
      "x": 15,
      "y": 177.9,
@@ -3487,7 +3205,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "1xs9qx26dq9",
+     "id": "5yv3q7o3dxn",
      "type": "body",
      "x": 216,
      "y": 171.9,
@@ -3509,7 +3227,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "inmp74xqdq9",
+     "id": "5qqt7tqwdxn",
      "type": "kicker",
      "x": 15,
      "y": 215.9,
@@ -3524,7 +3242,7 @@
      "font": "label"
     },
     {
-     "id": "sje4ptlgdq9",
+     "id": "t01f9jkudxn",
      "type": "headline",
      "x": 15,
      "y": 221.9,
@@ -3542,7 +3260,7 @@
      "color": "ink"
     },
     {
-     "id": "k3u54jxddq9",
+     "id": "2z3cxfsldxn",
      "type": "body",
      "x": 216,
      "y": 215.9,
@@ -3564,7 +3282,7 @@
      "color": "ink"
     },
     {
-     "id": "0aac4sd1dq9",
+     "id": "c62y4o7mdxn",
      "type": "image",
      "x": 15,
      "y": 233,
@@ -3585,7 +3303,7 @@
      "naturalH": 555
     },
     {
-     "id": "2lh6lv7vdq9",
+     "id": "bg5m1xokdxn",
      "type": "kicker",
      "x": 15,
      "y": 290.9,
@@ -3600,7 +3318,7 @@
      "font": "label"
     },
     {
-     "id": "jhki6akxdq9",
+     "id": "uffzxmi4dxn",
      "type": "headline",
      "x": 15,
      "y": 296.9,
@@ -3618,7 +3336,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "mh204yyadq9",
+     "id": "b7er4lx7dxn",
      "type": "body",
      "x": 216,
      "y": 290.9,
@@ -3640,7 +3358,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "haafn9y4dq9",
+     "id": "vmcop12ldxn",
      "type": "kicker",
      "x": 15,
      "y": 326.9,
@@ -3655,7 +3373,7 @@
      "font": "label"
     },
     {
-     "id": "752ewwofdq9",
+     "id": "snrouomxdxn",
      "type": "headline",
      "x": 15,
      "y": 332.9,
@@ -3673,7 +3391,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "y9n8khzodq9",
+     "id": "s4xatkgpdxn",
      "type": "body",
      "x": 216,
      "y": 326.9,
@@ -3695,7 +3413,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "u6iy3266dq9",
+     "id": "odw0xqtgdxn",
      "type": "kicker",
      "x": 15,
      "y": 362.9,
@@ -3710,7 +3428,7 @@
      "font": "label"
     },
     {
-     "id": "hyv06r6ndq9",
+     "id": "w8ppr5ogdxn",
      "type": "headline",
      "x": 15,
      "y": 368.9,
@@ -3728,7 +3446,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "8posykf4dq9",
+     "id": "q2c1nsupdxn",
      "type": "body",
      "x": 216,
      "y": 362.9,
@@ -3750,7 +3468,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "zd92q6m4dq9",
+     "id": "dd63h7g7dxn",
      "type": "kicker",
      "x": 15,
      "y": 398.9,
@@ -3765,7 +3483,7 @@
      "font": "label"
     },
     {
-     "id": "kvmhcv9rdq9",
+     "id": "kef1wtoydxn",
      "type": "headline",
      "x": 15,
      "y": 404.9,
@@ -3783,7 +3501,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "h2tx0i4adq9",
+     "id": "di0a0aehdxn",
      "type": "body",
      "x": 216,
      "y": 398.9,
@@ -3805,7 +3523,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "gms5kf1odq9",
+     "id": "ujrazy88dxn",
      "type": "image",
      "x": 10,
      "y": 449,
@@ -3828,10 +3546,10 @@
    ]
   },
   {
-   "id": "73zih4o6dq7",
+   "id": "hpv4bzi3dxm",
    "blocks": [
     {
-     "id": "hcqco3yfdq9",
+     "id": "hn20477ndxn",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3847,7 +3565,7 @@
      "color": "ink"
     },
     {
-     "id": "kkr4db2udq9",
+     "id": "e15bg0ssdxn",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -3863,7 +3581,7 @@
      "font": "label"
     },
     {
-     "id": "t88vdssxdq9",
+     "id": "pq6u7unvdxn",
      "type": "headline",
      "x": 10,
      "y": 36.5,
@@ -3881,7 +3599,7 @@
      "color": "ink"
     },
     {
-     "id": "f68bjqc1dq9",
+     "id": "ltrcnfu8dxn",
      "type": "deck",
      "x": 10,
      "y": 55,
@@ -3897,7 +3615,7 @@
      "color": "ink"
     },
     {
-     "id": "yxsz8govdq9",
+     "id": "z8d7tp97dxn",
      "type": "body",
      "x": 10,
      "y": 70,
@@ -3919,7 +3637,7 @@
      "color": "ink"
     },
     {
-     "id": "2z9r4xvmdq9",
+     "id": "x7kma8opdxn",
      "type": "box",
      "x": 220.67,
      "y": 37,
@@ -3935,7 +3653,7 @@
      "frame": "none"
     },
     {
-     "id": "dol8odtpdq9",
+     "id": "yb0qkbnodxn",
      "type": "kicker",
      "x": 224.67,
      "y": 40,
@@ -3950,7 +3668,7 @@
      "font": "label"
     },
     {
-     "id": "damciqwhdq9",
+     "id": "omcilovodxn",
      "type": "headline",
      "x": 224.67,
      "y": 46.5,
@@ -3968,7 +3686,7 @@
      "color": "ink"
     },
     {
-     "id": "s5v1hfjddq9",
+     "id": "8bgy9f7wdxn",
      "type": "image",
      "x": 224.67,
      "y": 68.5,
@@ -3989,7 +3707,7 @@
      "naturalH": 472
     },
     {
-     "id": "t93tmcmodq9",
+     "id": "bdaqm45udxn",
      "type": "body",
      "x": 224.67,
      "y": 110.5,
@@ -4011,7 +3729,7 @@
      "color": "ink"
     },
     {
-     "id": "kcrlagifdq9",
+     "id": "r40fb69kdxn",
      "type": "kicker",
      "x": 10,
      "y": 217,
@@ -4026,7 +3744,7 @@
      "font": "label"
     },
     {
-     "id": "fabxej80dq9",
+     "id": "s3pn2ny8dxn",
      "type": "image",
      "x": 10,
      "y": 225,
@@ -4047,7 +3765,7 @@
      "naturalH": 390
     },
     {
-     "id": "wqrvxh9ndq9",
+     "id": "8gv0a03edxn",
      "type": "image",
      "x": 10,
      "y": 261,
@@ -4068,7 +3786,7 @@
      "naturalH": 1924
     },
     {
-     "id": "gcbtd5gidq9",
+     "id": "tx7465itdxn",
      "type": "headline",
      "x": 16,
      "y": 407.5,
@@ -4086,7 +3804,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "y5nuyxngdq9",
+     "id": "uwmod5fydxn",
      "type": "body",
      "x": 16,
      "y": 426.5,
@@ -4108,7 +3826,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "fmlrdzt9dq9",
+     "id": "0tun4v25dxn",
      "type": "image",
      "x": 10,
      "y": 449,
@@ -4131,10 +3849,10 @@
    ]
   },
   {
-   "id": "stqgknfpdq7",
+   "id": "gpxkco2zdxm",
    "blocks": [
     {
-     "id": "69un8ha3dq9",
+     "id": "5ed5cvtxdxn",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -4150,7 +3868,7 @@
      "color": "ink"
     },
     {
-     "id": "t468cf8ldq9",
+     "id": "men47s9sdxn",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -4166,7 +3884,7 @@
      "font": "label"
     },
     {
-     "id": "45f2a8rxdq9",
+     "id": "qc4dy378dxn",
      "type": "headline",
      "x": 10,
      "y": 36.5,
@@ -4184,7 +3902,7 @@
      "color": "ink"
     },
     {
-     "id": "b6ihybczdq9",
+     "id": "hdqh9hk2dxn",
      "type": "deck",
      "x": 168,
      "y": 43,
@@ -4200,7 +3918,7 @@
      "color": "ink"
     },
     {
-     "id": "klm5bguddq9",
+     "id": "i4hv0yffdxn",
      "type": "image",
      "x": 10,
      "y": 67,
@@ -4221,7 +3939,7 @@
      "naturalH": 1928
     },
     {
-     "id": "77txpdv0dq9",
+     "id": "zf4rjgjpdxn",
      "type": "body",
      "x": 95,
      "y": 90,
@@ -4243,7 +3961,7 @@
      "color": "ink"
     },
     {
-     "id": "qrfrwrledq9",
+     "id": "933ldrmidxn",
      "type": "headline",
      "x": 32,
      "y": 122,
@@ -4261,7 +3979,7 @@
      "color": "ink"
     },
     {
-     "id": "2bcy9cfrdq9",
+     "id": "k06r9uxxdxn",
      "type": "body",
      "x": 32,
      "y": 167,
@@ -4283,7 +4001,7 @@
      "color": "ink"
     },
     {
-     "id": "6vk9jtwfdq9",
+     "id": "xyf7h8mfdxn",
      "type": "headline",
      "x": 245,
      "y": 113,
@@ -4301,7 +4019,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "6xnjgjxqdq9",
+     "id": "qnvq5mh2dxn",
      "type": "body",
      "x": 245,
      "y": 125.6,
@@ -4323,7 +4041,7 @@
      "color": "ink"
     },
     {
-     "id": "z4a88lc9dq9",
+     "id": "ozeoc1bbdxn",
      "type": "headline",
      "x": 245,
      "y": 136,
@@ -4341,7 +4059,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "fcxgsu2vdq9",
+     "id": "87artt40dxn",
      "type": "body",
      "x": 245,
      "y": 148.6,
@@ -4363,7 +4081,7 @@
      "color": "ink"
     },
     {
-     "id": "fywzhsnldq9",
+     "id": "w184znrvdxn",
      "type": "headline",
      "x": 245,
      "y": 159,
@@ -4381,7 +4099,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "8nakgsegdq9",
+     "id": "ideg7pp2dxn",
      "type": "body",
      "x": 245,
      "y": 171.6,
@@ -4403,7 +4121,7 @@
      "color": "ink"
     },
     {
-     "id": "nzsqvro3dq9",
+     "id": "6j7d8knidxn",
      "type": "body",
      "x": 10,
      "y": 231.5,
@@ -4425,7 +4143,7 @@
      "color": "#6b665c"
     },
     {
-     "id": "4enfo235dq9",
+     "id": "1o90jik6dxn",
      "type": "kicker",
      "x": 10,
      "y": 240,
@@ -4440,7 +4158,7 @@
      "font": "label"
     },
     {
-     "id": "8igdl268dq9",
+     "id": "jm0ifpiydxn",
      "type": "image",
      "x": 10,
      "y": 248,
@@ -4461,7 +4179,7 @@
      "naturalH": 496
     },
     {
-     "id": "t2sp4swbdq9",
+     "id": "cyr2mtxxdxn",
      "type": "body",
      "x": 10,
      "y": 297,
@@ -4483,7 +4201,7 @@
      "color": "ink"
     },
     {
-     "id": "nyhkmdqgdq9",
+     "id": "uv7dfq57dxn",
      "type": "pullquote",
      "x": 10,
      "y": 396,
@@ -4499,7 +4217,7 @@
      "align": "center"
     },
     {
-     "id": "uspxo9ujdq9",
+     "id": "edzvkxm9dxn",
      "type": "image",
      "x": 220.67,
      "y": 297,
@@ -4521,7 +4239,7 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p13-keino. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "okvwzk9edq9",
+     "id": "ftr4mdq4dxn",
      "type": "image",
      "x": 10,
      "y": 449,
@@ -4544,10 +4262,10 @@
    ]
   },
   {
-   "id": "0vbp915ldq7",
+   "id": "7yfgb8gvdxm",
    "blocks": [
     {
-     "id": "xik1r45cdq9",
+     "id": "3g4hpa8ndxn",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -4563,7 +4281,7 @@
      "color": "ink"
     },
     {
-     "id": "vjkk549jdq9",
+     "id": "rj7zi4x2dxn",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -4579,7 +4297,7 @@
      "font": "label"
     },
     {
-     "id": "h1x2pwzddq9",
+     "id": "de7t25pmdxn",
      "type": "image",
      "x": 10,
      "y": 38,
@@ -4600,7 +4318,7 @@
      "naturalH": 886
     },
     {
-     "id": "b6jf5unsdq9",
+     "id": "w1p3gzkvdxn",
      "type": "headline",
      "x": 115.33,
      "y": 38,
@@ -4618,7 +4336,7 @@
      "color": "ink"
     },
     {
-     "id": "0w9660lxdq9",
+     "id": "lll48gg0dxn",
      "type": "body",
      "x": 115.33,
      "y": 60,
@@ -4640,7 +4358,7 @@
      "color": "ink"
     },
     {
-     "id": "jhrtdjtmdq9",
+     "id": "lymytzj4dxn",
      "type": "image",
      "x": 10,
      "y": 130,
@@ -4661,7 +4379,7 @@
      "naturalH": 3957
     },
     {
-     "id": "m5xz8g8mdq9",
+     "id": "xnwm8ha3dxn",
      "type": "headline",
      "x": 40,
      "y": 134,
@@ -4679,7 +4397,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "xys0dbrrdq9",
+     "id": "s6x9xt8xdxn",
      "type": "body",
      "x": 99,
      "y": 149,
@@ -4701,7 +4419,7 @@
      "color": "#f2d7d3"
     },
     {
-     "id": "1uysihwsdq9",
+     "id": "k7dklheydxn",
      "type": "headline",
      "x": 60,
      "y": 173,
@@ -4719,7 +4437,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "4be21d45dq9",
+     "id": "r7goojwidxn",
      "type": "body",
      "x": 31,
      "y": 203,
@@ -4741,7 +4459,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "w3c3s863dq9",
+     "id": "cos7ypisdxn",
      "type": "body",
      "x": 97,
      "y": 203,
@@ -4763,7 +4481,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "9xiw7745dq9",
+     "id": "irtirqb3dxn",
      "type": "headline",
      "x": 231,
      "y": 202,
@@ -4781,7 +4499,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "gr4v02crdq9",
+     "id": "rmrx5uygdxn",
      "type": "body",
      "x": 231,
      "y": 223,
@@ -4803,7 +4521,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "e0z7h9c2dq9",
+     "id": "oubejr4ndxn",
      "type": "kicker",
      "x": 19,
      "y": 327,
@@ -4818,7 +4536,7 @@
      "font": "label"
     },
     {
-     "id": "tsmvvkiedq9",
+     "id": "24otqu40dxn",
      "type": "headline",
      "x": 19,
      "y": 332.5,
@@ -4836,7 +4554,7 @@
      "color": "ink"
     },
     {
-     "id": "4anq4jr6dq9",
+     "id": "v3bximozdxn",
      "type": "image",
      "x": 19,
      "y": 351,
@@ -4857,7 +4575,7 @@
      "naturalH": 329
     },
     {
-     "id": "5z5bojnvdq9",
+     "id": "jis000q0dxn",
      "type": "body",
      "x": 19,
      "y": 388,
@@ -4879,7 +4597,7 @@
      "color": "ink"
     },
     {
-     "id": "bzahnjjqdq9",
+     "id": "r14kf2ltdxn",
      "type": "kicker",
      "x": 126,
      "y": 337,
@@ -4894,7 +4612,7 @@
      "font": "label"
     },
     {
-     "id": "2jjfcadzdq9",
+     "id": "jyq61t8pdxn",
      "type": "headline",
      "x": 126,
      "y": 342.5,
@@ -4912,7 +4630,7 @@
      "color": "ink"
     },
     {
-     "id": "uuwxpoludq9",
+     "id": "kkk7p0c6dxn",
      "type": "image",
      "x": 126,
      "y": 353,
@@ -4933,7 +4651,7 @@
      "naturalH": 413
     },
     {
-     "id": "d0lwqwzqdq9",
+     "id": "84qqq95odxn",
      "type": "body",
      "x": 126,
      "y": 391,
@@ -4955,7 +4673,7 @@
      "color": "ink"
     },
     {
-     "id": "ojogtk39dq9",
+     "id": "msee8u5mdxn",
      "type": "kicker",
      "x": 233,
      "y": 327,
@@ -4970,7 +4688,7 @@
      "font": "label"
     },
     {
-     "id": "h8e1807zdq9",
+     "id": "017pdlxhdxn",
      "type": "headline",
      "x": 233,
      "y": 332.5,
@@ -4988,7 +4706,7 @@
      "color": "ink"
     },
     {
-     "id": "4gfdrotadq9",
+     "id": "5djsjgwqdxn",
      "type": "image",
      "x": 233,
      "y": 353,
@@ -5009,7 +4727,7 @@
      "naturalH": 520
     },
     {
-     "id": "hm3vyqgfdq9",
+     "id": "clfw4kk0dxn",
      "type": "body",
      "x": 233,
      "y": 400,
@@ -5033,10 +4751,10 @@
    ]
   },
   {
-   "id": "dp0l7myvdq7",
+   "id": "z6xcaqo6dxm",
    "blocks": [
     {
-     "id": "1ons90afdq9",
+     "id": "3nt691m3dxn",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -5052,7 +4770,7 @@
      "color": "ink"
     },
     {
-     "id": "50d1zs04dq9",
+     "id": "cfq02w69dxn",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -5068,7 +4786,7 @@
      "font": "label"
     },
     {
-     "id": "z0igd1qrdq9",
+     "id": "epsgmivpdxn",
      "type": "image",
      "x": 10,
      "y": 38,
@@ -5089,7 +4807,7 @@
      "naturalH": 5043
     },
     {
-     "id": "3dclz2w0dq9",
+     "id": "81glaqxtdxn",
      "type": "image",
      "x": 34,
      "y": 61,
@@ -5110,7 +4828,7 @@
      "naturalH": 1177
     },
     {
-     "id": "6zt0p72sdq9",
+     "id": "uzvrga1idxn",
      "type": "headline",
      "x": 211,
      "y": 60,
@@ -5128,7 +4846,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "qu7mvnlxdq9",
+     "id": "ykunbzzfdxn",
      "type": "body",
      "x": 211,
      "y": 93,
@@ -5150,7 +4868,7 @@
      "color": "ink"
     },
     {
-     "id": "f4gqrgbedq9",
+     "id": "enoo2vzedxn",
      "type": "body",
      "x": 34,
      "y": 180,
@@ -5172,7 +4890,7 @@
      "color": "ink"
     },
     {
-     "id": "vubw8f7mdq9",
+     "id": "yfulhspbdxn",
      "type": "headline",
      "x": 34,
      "y": 261,
@@ -5190,7 +4908,7 @@
      "color": "ink"
     },
     {
-     "id": "xyvr3rhgdq9",
+     "id": "s8d2tsuidxn",
      "type": "body",
      "x": 34,
      "y": 283,
@@ -5212,7 +4930,7 @@
      "color": "ink"
     },
     {
-     "id": "5aku3sihdq9",
+     "id": "esdbfqbvdxn",
      "type": "headline",
      "x": 34,
      "y": 363,
@@ -5230,7 +4948,7 @@
      "color": "ink"
     },
     {
-     "id": "znl7bnvcdq9",
+     "id": "lm1ykbl3dxn",
      "type": "body",
      "x": 34,
      "y": 376,
@@ -5252,7 +4970,7 @@
      "color": "ink"
     },
     {
-     "id": "68wfqmhudq9",
+     "id": "nmq2g8rxdxn",
      "type": "headline",
      "x": 125,
      "y": 261,
@@ -5270,7 +4988,7 @@
      "color": "ink"
     },
     {
-     "id": "ia0ek21sdq9",
+     "id": "fy93zmucdxn",
      "type": "image",
      "x": 125,
      "y": 283,
@@ -5291,7 +5009,7 @@
      "naturalH": 461
     },
     {
-     "id": "dfg04vf5dq9",
+     "id": "wpr2v223dxn",
      "type": "body",
      "x": 125,
      "y": 325,
@@ -5313,7 +5031,7 @@
      "color": "ink"
     },
     {
-     "id": "hdah4v5wdq9",
+     "id": "eb2bpfswdxn",
      "type": "headline",
      "x": 216,
      "y": 261,
@@ -5331,7 +5049,7 @@
      "color": "ink"
     },
     {
-     "id": "pns60xjqdq9",
+     "id": "08xubis1dxn",
      "type": "body",
      "x": 216,
      "y": 274,
@@ -5353,7 +5071,7 @@
      "color": "ink"
     },
     {
-     "id": "moi251rwdq9",
+     "id": "hbvedobbdxn",
      "type": "headline",
      "x": 216,
      "y": 345,
@@ -5371,7 +5089,7 @@
      "color": "ink"
     },
     {
-     "id": "dzpvj68mdq9",
+     "id": "668ziinddxn",
      "type": "body",
      "x": 216,
      "y": 357,
@@ -5393,7 +5111,7 @@
      "color": "ink"
     },
     {
-     "id": "bpz9kyendq9",
+     "id": "x3e4hdqtdxn",
      "type": "body",
      "x": 259,
      "y": 357,
@@ -5417,10 +5135,10 @@
    ]
   },
   {
-   "id": "wessxj80dq7",
+   "id": "j06x7wevdxm",
    "blocks": [
     {
-     "id": "odujr0rzdq9",
+     "id": "iyhal1i6dxn",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -5436,7 +5154,7 @@
      "color": "ink"
     },
     {
-     "id": "1f2359vsdq9",
+     "id": "nl8c3mphdxo",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -5452,7 +5170,7 @@
      "font": "label"
     },
     {
-     "id": "i790w85fdq9",
+     "id": "0kbog3mmdxo",
      "type": "image",
      "x": 10,
      "y": 38,
@@ -5473,7 +5191,7 @@
      "naturalH": 811
     },
     {
-     "id": "wkuwvm7ddq9",
+     "id": "nbu8ueu9dxo",
      "type": "headline",
      "x": 10,
      "y": 128,
@@ -5491,7 +5209,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "uxcwen9ddq9",
+     "id": "7eobjb8gdxo",
      "type": "deck",
      "x": 10,
      "y": 165,
@@ -5507,7 +5225,7 @@
      "color": "ink"
     },
     {
-     "id": "ck8wngojdq9",
+     "id": "gfa0zu23dxo",
      "type": "image",
      "x": 10,
      "y": 176,
@@ -5528,7 +5246,7 @@
      "naturalH": 1488
     },
     {
-     "id": "dwv9aigzdq9",
+     "id": "o2xrrv0adxo",
      "type": "headline",
      "x": 26,
      "y": 186.5,
@@ -5546,7 +5264,7 @@
      "color": "ink"
     },
     {
-     "id": "287c77xidq9",
+     "id": "pwwtgw7sdxo",
      "type": "body",
      "x": 26,
      "y": 205,
@@ -5568,7 +5286,7 @@
      "color": "ink"
     },
     {
-     "id": "r82ke2iadq9",
+     "id": "re4hcjuvdxo",
      "type": "headline",
      "x": 84.6,
      "y": 186.5,
@@ -5586,7 +5304,7 @@
      "color": "ink"
     },
     {
-     "id": "ctnefhwudq9",
+     "id": "2jbkzbvrdxo",
      "type": "body",
      "x": 84.6,
      "y": 205,
@@ -5608,7 +5326,7 @@
      "color": "ink"
     },
     {
-     "id": "p2rer63pdq9",
+     "id": "tu2fffw5dxo",
      "type": "headline",
      "x": 143.2,
      "y": 186.5,
@@ -5626,7 +5344,7 @@
      "color": "ink"
     },
     {
-     "id": "e7e35qajdq9",
+     "id": "86l2dx45dxo",
      "type": "body",
      "x": 143.2,
      "y": 205,
@@ -5648,7 +5366,7 @@
      "color": "ink"
     },
     {
-     "id": "mu3ve4l2dq9",
+     "id": "rxfkdmr0dxo",
      "type": "headline",
      "x": 201.8,
      "y": 186.5,
@@ -5666,7 +5384,7 @@
      "color": "ink"
     },
     {
-     "id": "iq1q0dhbdq9",
+     "id": "p6nya9endxo",
      "type": "body",
      "x": 201.8,
      "y": 205,
@@ -5688,7 +5406,7 @@
      "color": "ink"
     },
     {
-     "id": "cvrl7wj8dq9",
+     "id": "gwwowezddxo",
      "type": "image",
      "x": 260.4,
      "y": 187,
@@ -5709,7 +5427,7 @@
      "naturalH": 749
     },
     {
-     "id": "nr7mqwiadq9",
+     "id": "nbt998uydxo",
      "type": "box",
      "x": 10,
      "y": 307,
@@ -5725,7 +5443,7 @@
      "frame": "none"
     },
     {
-     "id": "vw2z6597dq9",
+     "id": "zdrs8cupdxo",
      "type": "kicker",
      "x": 13,
      "y": 311,
@@ -5740,7 +5458,7 @@
      "font": "label"
     },
     {
-     "id": "nno0o5acdq9",
+     "id": "yxo5w6godxo",
      "type": "image",
      "x": 13.5,
      "y": 318.5,
@@ -5761,7 +5479,7 @@
      "naturalH": 484
     },
     {
-     "id": "uel48pucdq9",
+     "id": "cv3izr90dxo",
      "type": "kicker",
      "x": 13.5,
      "y": 359.27,
@@ -5776,7 +5494,7 @@
      "font": "label"
     },
     {
-     "id": "8ojd1lhndq9",
+     "id": "0643o2qddxo",
      "type": "image",
      "x": 44.3,
      "y": 318.5,
@@ -5797,7 +5515,7 @@
      "naturalH": 484
     },
     {
-     "id": "nx8z9zawdq9",
+     "id": "ayfk8jz1dxo",
      "type": "kicker",
      "x": 44.3,
      "y": 359.27,
@@ -5812,7 +5530,7 @@
      "font": "label"
     },
     {
-     "id": "4s746fiidq9",
+     "id": "w1z5gkb9dxo",
      "type": "image",
      "x": 75.1,
      "y": 318.5,
@@ -5833,7 +5551,7 @@
      "naturalH": 484
     },
     {
-     "id": "5tdkubcjdq9",
+     "id": "07rdt6pldxo",
      "type": "kicker",
      "x": 75.1,
      "y": 359.27,
@@ -5848,7 +5566,7 @@
      "font": "label"
     },
     {
-     "id": "f6uxfoygdq9",
+     "id": "evjka6sfdxo",
      "type": "image",
      "x": 105.9,
      "y": 318.5,
@@ -5869,7 +5587,7 @@
      "naturalH": 484
     },
     {
-     "id": "ce0h1i3pdq9",
+     "id": "xl4zyw6mdxo",
      "type": "kicker",
      "x": 105.9,
      "y": 359.27,
@@ -5884,7 +5602,7 @@
      "font": "label"
     },
     {
-     "id": "3nymr4bzdq9",
+     "id": "23rp2183dxo",
      "type": "image",
      "x": 136.7,
      "y": 318.5,
@@ -5905,7 +5623,7 @@
      "naturalH": 484
     },
     {
-     "id": "gy22xha7dq9",
+     "id": "b4978du5dxo",
      "type": "kicker",
      "x": 136.7,
      "y": 359.27,
@@ -5920,7 +5638,7 @@
      "font": "label"
     },
     {
-     "id": "6pfvu95udq9",
+     "id": "qban7nb0dxo",
      "type": "image",
      "x": 167.5,
      "y": 318.5,
@@ -5941,7 +5659,7 @@
      "naturalH": 484
     },
     {
-     "id": "rf48ff81dq9",
+     "id": "4xkvz2jrdxo",
      "type": "kicker",
      "x": 167.5,
      "y": 359.27,
@@ -5956,7 +5674,7 @@
      "font": "label"
     },
     {
-     "id": "zakke3b9dq9",
+     "id": "0txxhja9dxo",
      "type": "image",
      "x": 198.3,
      "y": 318.5,
@@ -5977,7 +5695,7 @@
      "naturalH": 484
     },
     {
-     "id": "mc9cj7o4dq9",
+     "id": "vxi1o0zzdxo",
      "type": "kicker",
      "x": 198.3,
      "y": 359.27,
@@ -5992,7 +5710,7 @@
      "font": "label"
     },
     {
-     "id": "c0ceqjnndq9",
+     "id": "c6ao2kw5dxo",
      "type": "image",
      "x": 229.1,
      "y": 318.5,
@@ -6013,7 +5731,7 @@
      "naturalH": 484
     },
     {
-     "id": "uxbw94u0dq9",
+     "id": "hhtu28mldxo",
      "type": "kicker",
      "x": 229.1,
      "y": 359.27,
@@ -6028,7 +5746,7 @@
      "font": "label"
     },
     {
-     "id": "cgifsva0dq9",
+     "id": "5auk4vcvdxo",
      "type": "image",
      "x": 259.9,
      "y": 318.5,
@@ -6049,7 +5767,7 @@
      "naturalH": 484
     },
     {
-     "id": "u6e2797mdq9",
+     "id": "qv7qd77mdxo",
      "type": "kicker",
      "x": 259.9,
      "y": 359.27,
@@ -6064,7 +5782,7 @@
      "font": "label"
     },
     {
-     "id": "in7d8uypdq9",
+     "id": "9dpkujghdxo",
      "type": "box",
      "x": 290.7,
      "y": 318.5,
@@ -6080,7 +5798,7 @@
      "frame": "none"
     },
     {
-     "id": "ptrc5bsedq9",
+     "id": "77fw83gqdxo",
      "type": "kicker",
      "x": 290.7,
      "y": 331.5,
@@ -6095,7 +5813,7 @@
      "font": "label"
     },
     {
-     "id": "l2sr5o3pdq9",
+     "id": "zon00ufrdxo",
      "type": "kicker",
      "x": 290.7,
      "y": 341.5,
@@ -6110,7 +5828,7 @@
      "font": "label"
     },
     {
-     "id": "eo44qeaadq9",
+     "id": "tdumlo8idxo",
      "type": "kicker",
      "x": 290.7,
      "y": 359.27,
@@ -6125,7 +5843,7 @@
      "font": "label"
     },
     {
-     "id": "tp0oq38sdq9",
+     "id": "1h4rguoydxo",
      "type": "body",
      "x": 13.5,
      "y": 367,
@@ -6147,7 +5865,7 @@
      "color": "ink"
     },
     {
-     "id": "15apsktbdq9",
+     "id": "nvp07s4vdxo",
      "type": "kicker",
      "x": 10,
      "y": 388,
@@ -6162,7 +5880,7 @@
      "font": "label"
     },
     {
-     "id": "q4leht5cdq9",
+     "id": "myt0olt5dxo",
      "type": "body",
      "x": 10,
      "y": 395,
@@ -6184,7 +5902,7 @@
      "color": "ink"
     },
     {
-     "id": "1jzb4enwdq9",
+     "id": "ujetf7ohdxo",
      "type": "kicker",
      "x": 115.33,
      "y": 388,
@@ -6199,7 +5917,7 @@
      "font": "label"
     },
     {
-     "id": "bjci83wfdq9",
+     "id": "o3pstzypdxo",
      "type": "body",
      "x": 115.33,
      "y": 395,
@@ -6221,7 +5939,7 @@
      "color": "ink"
     },
     {
-     "id": "mdxldy3rdq9",
+     "id": "eu0rcztbdxo",
      "type": "kicker",
      "x": 168,
      "y": 388,
@@ -6236,7 +5954,7 @@
      "font": "label"
     },
     {
-     "id": "st2cv18pdq9",
+     "id": "9kkzigk8dxo",
      "type": "body",
      "x": 168,
      "y": 395,
@@ -6262,6 +5980,6 @@
  ],
  "library": {
   "key": "009-kenya",
-  "revision": "2026-12-30T13:20:25Z"
+  "revision": "2026-12-30T13:35:58Z"
  }
 }

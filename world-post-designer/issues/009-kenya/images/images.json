@@ -71,12 +71,6 @@
   "naturalH": 189,
   "bytes": 221057
  },
- "p06-kanga": {
-  "file": "p06-kanga.jpg",
-  "naturalW": 3685,
-  "naturalH": 189,
-  "bytes": 160475
- },
  "p07-kanga": {
   "file": "p07-kanga.jpg",
   "naturalW": 3685,
@@ -382,5 +376,23 @@
   "naturalW": 3685,
   "naturalH": 5031,
   "bytes": 1151368
+ },
+ "p06-kanga": {
+  "file": "p06-kanga.jpg",
+  "naturalW": 3685,
+  "naturalH": 189,
+  "bytes": 130648
+ },
+ "p06-blank": {
+  "file": "p06-blank.jpg",
+  "naturalW": 1197,
+  "naturalH": 827,
+  "bytes": 117273
+ },
+ "p06-line": {
+  "file": "p06-line.jpg",
+  "naturalW": 3685,
+  "naturalH": 2587,
+  "bytes": 1408697
  }
 }
