@@ -2084,6 +2084,666 @@
      }
     }
    ]
+  },
+  null,
+  null,
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "SIX TOWERS",
+      "sub": "How the highest mountain on earth was found, by arithmetic"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 38,
+      "w": 312,
+      "h": 18,
+      "size": 40,
+      "text": "The highest mountain on earth was found at a desk"
+     }
+    },
+    {
+     "add": {
+      "type": "deck",
+      "x": 10,
+      "y": 57.5,
+      "w": 312,
+      "h": 12,
+      "size": 13,
+      "text": "In 1849 and 1850 surveyors on six towers took sights on a distant snow peak they knew only as XV. Nobody at the telescopes guessed what it was. In 1852 the sums gave the answer: higher than any mountain ever measured."
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 72,
+      "w": 206.67,
+      "h": 128,
+      "columns": 4,
+      "gutter": 4,
+      "size": 9.5,
+      "leading": 1.4,
+      "dropcap": true,
+      "text": "In 1849 and 1850 survey parties on six towers on the plains of northern India turned their telescopes north and took sights on a distant snow peak. They could get no nearer. Nepal would not let the surveyors in, and the mountain, the Survey’s Sidney Burrard wrote, “cannot be approached by surveyors from the side of India within 80 miles”. In the survey’s books it was simply peak XV.\nThe angles went to the survey’s computing office, where a staff of trained calculators turned them into positions and heights. It was slow, careful work. “The elevation of Mount Everest was first observed in 1849,” Burrard wrote, “but its height was not computed till 1852.” That year the chief computer told Andrew Waugh, who ran the survey, that peak XV had been found from the computations “to be higher than any other hitherto measured in the world”. Nobody at the towers had known. “On no occasion,” Burrard wrote, “had the observer suspected that he was viewing through his telescope the highest point of the earth.” Seen from the south, a survey colonel reported later, Everest “has all the appearance of a very moderate hill, not in the least imposing and hardly picturesque”.\nBurrard did not name the chief computer. The head of the computing office in those years was Radhanath Sikdar, a mathematician from Calcutta who had worked for the survey since the early 1830s, first measuring base lines in the field. Waugh himself, reporting to Parliament in 1851, praised him as a man “whose mathematical acquirements are of a high order”. The story that a computer rushed into Waugh’s room to announce the highest mountain on earth was first told, as far as we can find, in 1928, seventy-six years later.\nThe hardest part of the sum was the air. Light bends on its way through it, and the thick air of the plains lifts a distant peak above where it really stands. With no allowance for that, every one of the six towers would have put peak XV above 30,000 feet. Waugh made his allowance tower by tower, and the six answers came out between 28,990 and 29,026 feet. Their average, 29,002, was the height he published. Half a century later, Burrard noted, “no second peak of 29000 feet has been found”.\nHe thought the agreement “closer than could have been anticipated”. Fifty years on, Burrard was less impressed. Waugh had used a different allowance at different towers, and “by using selected values of refraction”, Burrard warned, “we can make all values of height identical”. Worked out again with one allowance for all six, the towers still agreed within 43 feet, at about 29,141. Burrard thought even that “still probably too small”, and kept the old figure on the survey’s maps all the same: “we do not propose to substitute 29141 for the long adopted and well-known value 29002”.\nYou may have heard that the surveyors added two feet to 29,000 so that it would not look like a guess. The six answers say otherwise: 29,002 is simply their average."
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 10,
+      "y": 203,
+      "w": 206.67,
+      "h": 1,
+      "thickness": 0.6
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 206,
+      "w": 206.67,
+      "h": 86,
+      "fit": "contain",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/008-india/images/p10-fan.jpg",
+      "naturalW": 2441,
+      "naturalH": 1016
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 296,
+      "w": 206.67,
+      "h": 110,
+      "fit": "cover",
+      "caption": "“Gaurisánkar, or Mount Everest”, from Hermann de Schlagintweit’s watercolour of June 1855, printed in colour in Berlin. Burrard wrote in 1907 that this well-known picture, painted from the Singalila ridge, shows another mountain: it “is clearly Makalu and not Mount Everest”.",
+      "credit": "HERMANN DE SCHLAGINTWEIT, 1855 · WELLCOME COLLECTION · PUBLIC DOMAIN",
+      "src": "issues/008-india/images/p10-schl.jpg",
+      "naturalW": 2519,
+      "naturalH": 1217
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 410,
+      "w": 206.67,
+      "h": 55,
+      "fit": "cover",
+      "caption": "A surveyor’s outline of the same two mountains, as seen from Sandakphu: Captain Harman’s drawing of 1882. From there Makalu, 27,790 feet, stands above Everest.",
+      "credit": "BURRARD AND HAYDEN, 1907, CHART VI · PUBLIC DOMAIN",
+      "src": "issues/008-india/images/p10-strip.jpg",
+      "naturalW": 2514,
+      "naturalH": 537
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 220.67,
+      "y": 72,
+      "w": 101.33,
+      "h": 128,
+      "fit": "contain",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/008-india/images/p10-answers.jpg",
+      "naturalW": 1197,
+      "naturalH": 1512
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 220.67,
+      "y": 203,
+      "w": 101.33,
+      "h": 1,
+      "thickness": 0.6
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 220.67,
+      "y": 206,
+      "w": 101.33,
+      "h": 112,
+      "fill": "#f3eee2",
+      "border": 0
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 224.67,
+      "y": 209,
+      "w": 93.33,
+      "h": 5,
+      "color": "red",
+      "text": "THE LETTER · DEHRA, 1 MARCH 1856"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 224.67,
+      "y": 215,
+      "w": 93.33,
+      "h": 8,
+      "size": 18,
+      "text": "A name for a mountain"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 224.67,
+      "y": 225,
+      "w": 93.33,
+      "h": 90,
+      "columns": 2,
+      "gutter": 4,
+      "size": 9,
+      "leading": 1.38,
+      "justify": false,
+      "dropcap": false,
+      "text": "“I am now in possession of the final values for the peak designated XV,” Andrew Waugh, the Surveyor General of India, wrote from Dehra on 1 March 1856. “Most probably it is the highest in the whole world.”\nThe survey’s rule, which he had learned from his old chief George Everest, was to give every place its local name. But here was a mountain “without any local name that we can discover”. So Waugh chose one, “in testimony of my affectionate respect for a revered chief”: “I have determined to name this noble peak of the Himalayas ‘Mont Everest.’”\nBrian Hodgson, who had been the British political officer in Nepal, insisted it was called Devadhunga; the traveller Hermann de Schlagintweit called it Gaurisankar. Both, Burrard concluded in 1907, had the wrong peak: an officer sent in 1903 found Gaurisankar to be a different mountain, 36 miles away. Waugh’s “Mont” never caught on; “Mount” did. Today the mountain also goes by Chomolungma in Tibet and Sagarmatha in Nepal."
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 220.67,
+      "y": 322,
+      "w": 101.33,
+      "h": 5,
+      "color": "red",
+      "text": "BEFORE THE MOUNTAIN"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 220.67,
+      "y": 328,
+      "w": 101.33,
+      "h": 8,
+      "size": 17,
+      "text": "The theodolite that hit a temple"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 220.67,
+      "y": 338,
+      "w": 101.33,
+      "h": 60,
+      "fit": "cover",
+      "caption": "The great circle of a theodolite of the kind Lambton used, by Ramsden, engraved in 1819. It was a circle like this that he bent back.",
+      "credit": "FAREY AND LOWRY, 1819 · WELLCOME COLLECTION · PUBLIC DOMAIN",
+      "src": "issues/008-india/images/p10-theo.jpg",
+      "naturalW": 1306,
+      "naturalH": 611
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 220.67,
+      "y": 402,
+      "w": 101.33,
+      "h": 63,
+      "columns": 2,
+      "gutter": 4,
+      "size": 9,
+      "leading": 1.38,
+      "justify": false,
+      "dropcap": false,
+      "text": "Every height on this page rested on a chain of triangles that William Lambton began near Madras in 1802. On its way out, his three-foot theodolite was captured at sea by a French frigate; the French governor of Mauritius sent it on “with a complimentary letter”. His measuring chain had been sent as a present to the Emperor of China, who refused it. In 1808, as it was hoisted up a temple tower at Tanjore, “one of the guys carried away” and it was “dashed with great force against the wall”. Lambton “shut himself up in his tent” at Bangalore and in six weeks drew the bent circle back into shape “by using wedges, screws, and pullies”. It was used until 1830. Lambton died on the road in 1823, still at work, with “three generations” of his assistants and servants in his camp."
+     }
+    }
+   ]
+  },
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "THE PUNDIT’S ROSARY",
+      "sub": "A schoolmaster walks to Lhasa, counting his steps"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 38,
+      "w": 312,
+      "h": 18,
+      "size": 40,
+      "text": "He walked to Lhasa and counted every step"
+     }
+    },
+    {
+     "add": {
+      "type": "deck",
+      "x": 10,
+      "y": 57.5,
+      "w": 312,
+      "h": 12,
+      "size": 13,
+      "text": "In 1865 a schoolmaster from the Himalaya set out for Lhasa disguised as a trader, with a rosary of 100 beads in his sleeve and his notes rolled up inside his prayer-wheel. His sums put the city on the map."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 72,
+      "w": 101.33,
+      "h": 150,
+      "fit": "cover",
+      "caption": "A lama in Darjeeling about 1900, with a hand prayer-wheel and a long rosary: “Mongal Lama She-rab”, numbered 28 by the photographer Thomas Paar. He is not Nain Singh; the pundit’s wheel and beads were of this kind.",
+      "credit": "THOMAS PAAR, ABOUT 1900 · WELLCOME COLLECTION · PUBLIC DOMAIN",
+      "src": "issues/008-india/images/p11-paar.jpg",
+      "naturalW": 1233,
+      "naturalH": 1605
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 10,
+      "y": 226,
+      "w": 101.33,
+      "h": 76,
+      "fill": "#f3eee2",
+      "border": 0
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 14,
+      "y": 229,
+      "w": 93.33,
+      "h": 5,
+      "color": "red",
+      "text": "ANOTHER PUNDIT · 1878–82"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 14,
+      "y": 235,
+      "w": 93.33,
+      "h": 8,
+      "size": 17,
+      "text": "The horse that kept count"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 14,
+      "y": 245,
+      "w": 93.33,
+      "h": 55,
+      "columns": 2,
+      "gutter": 4,
+      "size": 9,
+      "leading": 1.38,
+      "justify": false,
+      "dropcap": false,
+      "text": "Another of the survey’s explorers, named in its report only as A——k, left Darjeeling in April 1878 and came back at the end of 1882 from a circuit of “full 2,400 miles” across Tibet to the edge of the Gobi. He measured it with his own steps, though in Mongolia he was looked down upon “because unlike the Mongols he persisted in walking”. At last the lama he travelled with made him ride, to outrun robbers. So he counted the horse instead, “as indicated by his stepping with the right foreleg”, for nearly 230 miles. The results, the report says, “do credit alike to the explorer’s ingenuity and to the horse’s equability of pace”."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 115.33,
+      "y": 72,
+      "w": 206.67,
+      "h": 228,
+      "fit": "contain",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/008-india/images/p11-frame.jpg",
+      "naturalW": 2441,
+      "naturalH": 2693
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 126,
+      "y": 91,
+      "w": 185.33,
+      "h": 187,
+      "columns": 3,
+      "gutter": 5,
+      "size": 9.5,
+      "leading": 1.4,
+      "dropcap": true,
+      "text": "Whenever anyone came towards him on the road to Lhasa, the Ladakhi trader began to whirl his prayer-wheel. All good Buddhists doing that, the report explains, “are supposed to be absorbed in religious contemplation”, and so “he was very seldom interrupted”. He needed the quiet. The trader was a schoolmaster from the Himalaya, and he was counting his steps.\nHis name was Nain Singh. Born at Milam in Kumaon, under the passes into Tibet, he had been headmaster of the government school there from 1858 to 1863, and had once worked for the Schlagintweit brothers, one of whose paintings is on page 10. In those years a European in Tibet, “even if disguised”, wrote Captain Thomas Montgomerie of the Great Trigonometrical Survey, “attracts attention”, so the survey trained men from the mountains instead and called them pundits. At Dehra, Nain Singh learnt the sextant and the compass and “before long recognized all the larger stars without any difficulty”. Montgomerie’s report of 1868 left out his name, “for obvious reasons”: he was still at work.\nMontgomerie had seen that Tibetans always carried a rosary and a prayer-wheel, and that both could be made into instruments. A Buddhist rosary “ought to have 108 beads”; the pundit’s had 100, “every tenth bead being much larger than the others”. He carried it in his left sleeve and slipped a bead at every hundredth pace. He had been trained to walk 2,000 paces to the mile, “a pace of 31½ inches, and he has certainly adhered very closely to it”. Inside the copper drum of the prayer-wheel, instead of the usual prayer, were “long slips of paper, for the purpose of recording the bearings and number of paces”. No customs officer ever looked inside it.\nHis sextants travelled in “a false compartment of a box”. To measure the height of a star he needed a level mirror of quicksilver, which he poured into his wooden drinking bowl, “as its deep sides prevented the wind from acting readily on the surface”. He carried the quicksilver in a coconut, with “a reserve in cowrie shells closed with wax”. At night he read his sextant by a bull’s-eye lantern, until monastery officials at Tadum admired it; he said he had brought it to sell, and had to part with it. After that it was “a common oil wick”.\nThe first try failed: officials stopped him at Kirong in March 1865. In June he set out again, this time in “the dress of a Ladaki”, and “to complete his disguise, added a pig-tail to his head”. At Tadum he joined a caravan of Ladakhi merchants, became “a great favourite” with the whole camp, and on 10 January 1866 walked into Lhasa.\nHe stayed more than three months, paying his way by teaching Nepalese merchants “the Hindee method of accounts”, mostly for “small presents of butter and food”. He paid homage to the Dalai Lama, whom his diary calls “a fair and handsome boy of about thirteen years, seated on a throne 6 feet high”. Only once was he found out. Two traders of Kashmiri descent “made him confess his secret. However they kept it faithfully, and assisted the poor Pundit with a small loan, on the security of his watch.”\nTwenty sights of the sun and stars put Lhasa at 29° 39′ 17″ north, “probably within half a minute of the correct value”. He crossed back over the Himalaya on 26 June 1866 with latitudes for thirty-one places, heights for thirty-three, found by boiling water, and a route survey “extending over 1200 miles”. Until then, the Royal Geographical Society’s president told its members in 1868, no one had brought them “the exact position or altitude of any place” in Tibet.\nIn 1877 the Society gave Nain Singh its Patron’s Medal. He was not there to receive it. Colonel Henry Yule took it for him and told the room: “He is not a topographical automaton … His observations have added a larger amount of important knowledge to the map of Asia than those of any other living man.”"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 306,
+      "w": 101.33,
+      "h": 103,
+      "fit": "cover",
+      "caption": "Lhasa in 1890, centred on its great temple, the Jokhang: a plan painted for L. A. Waddell by the lama artist Padma the Painter from sketches made on the spot. Each building was painted separately and pasted into place.",
+      "credit": "PA-DMA RI-MO-MKHAN, 1890 · WELLCOME COLLECTION · PUBLIC DOMAIN",
+      "src": "issues/008-india/images/p11-lhasa.jpg",
+      "naturalW": 1271,
+      "naturalH": 1022
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 115.33,
+      "y": 306,
+      "w": 206.67,
+      "h": 103,
+      "fit": "cover",
+      "caption": "The road to Lhasa as the Royal Geographical Society printed it in 1868, from the pundit’s paces and star sights. The red line is his route: from Shigatze on the left, past Gyangze and the Yamdok lake, to Lhasa at the top right.",
+      "credit": "T. G. MONTGOMERIE, JOURNAL OF THE ROYAL GEOGRAPHICAL SOCIETY, 1868 · PUBLIC DOMAIN",
+      "src": "issues/008-india/images/p11-map.jpg",
+      "naturalW": 2540,
+      "naturalH": 1119
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 10,
+      "y": 411,
+      "w": 312,
+      "h": 1,
+      "thickness": 0.6
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 413,
+      "w": 312,
+      "h": 52,
+      "fit": "contain",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/008-india/images/p11-strip.jpg",
+      "naturalW": 3685,
+      "naturalH": 614
+     }
+    }
+   ]
+  },
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "THE FIRST WOMEN",
+      "sub": "A doctor’s degree in Philadelphia, two degrees in Calcutta"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 38,
+      "w": 312,
+      "h": 18,
+      "size": 40,
+      "text": "Seventeen, alone, and going to be a doctor"
+     }
+    },
+    {
+     "add": {
+      "type": "deck",
+      "x": 10,
+      "y": 57.5,
+      "w": 312,
+      "h": 12,
+      "size": 13,
+      "text": "In 1883 a young wife from Poona answered her critics in a public hall, sold her bangles for the fare and sailed to America to study medicine. That same fortnight, Calcutta gave degrees to its first two women."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 72,
+      "w": 101.33,
+      "h": 160,
+      "fit": "cover",
+      "caption": "Anandibai Joshee in Maratha dress: the frontispiece of Caroline Dall’s Life of Dr. Anandabai Joshee, published in Boston in 1888, the year after her death. The photograph is not dated.",
+      "credit": "DALL, 1888 · PUBLIC DOMAIN",
+      "src": "issues/008-india/images/p12-joshee.jpg",
+      "naturalW": 1233,
+      "naturalH": 1742
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 10,
+      "y": 236,
+      "w": 101.33,
+      "h": 100,
+      "fill": "#f3eee2",
+      "border": 0
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 14,
+      "y": 239,
+      "w": 93.33,
+      "h": 5,
+      "color": "red",
+      "text": "MRS CARPENTER’S ALBUM · 3 SEPT. 1883"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 14,
+      "y": 245,
+      "w": 93.33,
+      "h": 8,
+      "size": 17,
+      "text": "A “mental photograph”"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 14,
+      "y": 255,
+      "w": 93.33,
+      "h": 78,
+      "columns": 2,
+      "gutter": 4,
+      "size": 9,
+      "leading": 1.34,
+      "justify": false,
+      "dropcap": false,
+      "indent": false,
+      "gap": 0.6,
+      "text": "Roselle, New Jersey, three months after she landed:\nColour? White.\nTree? The Mango.\nHour? Sunrise and set.\nPerfume? Jasmine.\nPiece of architecture? The Taj Mahal.\nPoet? Pope, Manu, and Kalidasa.\nBook to take up for an hour? The Bhagavat-Gita.\nWhat epoch would you prefer to live in? The Present.\nWhere would you prefer to live? In Roselle now, hereafter in Heaven.\nIf not yourself, whom would you like to be? No one.\nWhat is your bete noir? Slavery and Dependence.\nWhat is your distinguishing characteristic? I have not yet found out.\nWhat is your aim? To be useful.\nWhat is your motto? The Lord will provide."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 115.33,
+      "y": 72,
+      "w": 206.67,
+      "h": 84,
+      "fit": "contain",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/008-india/images/p12-questions.jpg",
+      "naturalW": 2441,
+      "naturalH": 992
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 115.33,
+      "y": 160,
+      "w": 206.67,
+      "h": 176,
+      "columns": 4,
+      "gutter": 4,
+      "size": 9.5,
+      "leading": 1.4,
+      "dropcap": true,
+      "text": "On Saturday 24 February 1883 a seventeen-year-old wife stood up in the College Hall at Serampore, a river town above Calcutta, to explain herself. Her husband was the postmaster, and they lived in the post office, which was now “thronged and surrounded” at all hours by people whose “noisy declamation and angry gestures” got in the way of the public business. Word had gone round that she meant to sail to America, alone, to study medicine. Christians would help her only if she was baptised first; “the Brahmins reviled her for even entertaining the intention”. Her husband offered to speak; he “was very much surprised to find that Anandabai preferred to make the statement herself”. “It is not likely,” her American biographer wrote, “that any woman, either native or European, had ever addressed a public audience in that place.” She had no notes. “I stand here to fail,” she began, “as I am not likely to succeed.” Then she answered six questions.\nAnandibai Joshee was born in Poona on 31 March 1865 and named Yamuna. She was married on her ninth birthday and given a new name, Anandibai: “joy of my heart”. At thirteen she had a child, who lived about ten days and died, she believed, because no competent doctor was there. “A child’s death does no harm to its father,” she once said, “but its mother does not want it to die.” At school in Bombay she had been jeered in the street, “Who is this lady who is going to school with boots and stockings on?”, and on her way to a relation’s house for meals people threw pebbles at her. She told the hall all of it, and ended with Manu: “those who begin, and persevere through failure and obstacle, are those who win. … I have done.” The head of the Indian post office sent her husband a cheque for a hundred rupees, “in recognition of her courage and public spirit”.\nHer bracelets and bangles, her father’s wedding gifts, were “quietly sold to provide her passage money”. She sailed from Calcutta on 7 April 1883, landed in New York on 4 June and went on to Philadelphia, to the Woman’s Medical College of Pennsylvania. She wrote to Mrs Carpenter, whose album is on this page: “Do not buy me anything for my graduation. Your presence will make me more happy than any gift.” And: “I had the misfortune to fall on the ice and break all the bangles on my right arm.” Her husband bought her a gold bracelet instead. “If every fall would bring as much gold, would you consider it a misfortune?” Her thesis, on Hindu obstetrics, ran to fifty pages, “just fitting, so that not another word could have gone in; the longest one they had.”\nShe graduated on 11 March 1886. “There was not a vacant seat in the Academy,” and she wore “a pure white saree richly bordered with gold”. Some papers said it was “trimmed with tinsel”; in fact it was part of her wedding outfit, “made to her father’s order”. “All eyes were on her.” Her cousin, the reformer Pandita Ramabai, sat in the audience in the plain white of a Maratha widow. When she went forward for her diploma, “not even the quiver of her lips betrayed her”. She was, her college said, the first Hindu woman to receive the degree of Doctor of Medicine in any country. Queen Victoria, sent an account of the day, “read it with much interest”.\nShe was to take charge of the women’s wards of the Albert Edward Hospital at Kolhapur. But she was already ill, and on the voyage home that autumn “her cough was severe”. In Bombay, those who had expected to see her cast out saw instead “the eyes of grave men filling with tears as they gazed upon her wasted form”. In Poona, where she lay ill, “the Brahmo, the Hindu, and the Christian came, regardless of their superstitions, forgetful of their caste, to pray for her”. She died of consumption at midnight on 26 February 1887, a month before her twenty-second birthday. “Her last audible words were, ‘I have done all that I could.’”\nHer husband sent her ashes to America, to be buried in a cemetery at Poughkeepsie, New York, “where a suitable stone will tell the short story of Anandabai’s life”."
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 10,
+      "y": 340,
+      "w": 312,
+      "h": 1,
+      "thickness": 0.6
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 10,
+      "y": 343,
+      "w": 154,
+      "h": 5,
+      "color": "red",
+      "text": "FOURTEEN DAYS LATER · CALCUTTA, 10 MARCH 1883"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 349,
+      "w": 154,
+      "h": 10,
+      "size": 22,
+      "text": "Two women in the Senate House"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 360,
+      "w": 154,
+      "h": 105,
+      "columns": 3,
+      "gutter": 4,
+      "size": 9.5,
+      "leading": 1.4,
+      "dropcap": false,
+      "text": "“Another event has happened,” the University of Calcutta’s Vice-Chancellor told its convocation in March 1877, “which may prove an isolated accident, or may prove the harbinger of an important movement.” A pupil at a Christian girls’ school in Dehra, Chandramukhi Basu, had asked to sit the entrance examination, and “our rules did not contemplate such a thing”. She was set the same papers as the other candidates, to see whether she was qualified. “Well, she has come out from the ordeal triumphantly.” A few other girls, he had heard, would come forward if they were allowed. “I say,” he told the University, “let us encourage them; it is all we can do.” The next year the rules changed: “Female candidates shall be examined in a separate place under the superintendence of ladies.” In 1879 the Bethune School in Calcutta began college classes, “in consequence of the success of one of its pupils”.\nOn 10 March 1883, in the Senate House, Chandramukhi and Kadambini Ganguli took the degree of Bachelor of Arts. This, said the Vice-Chancellor, H. J. Reynolds, would make the day’s Convocation “a landmark in the educational history of India”. An examiner had told him their papers showed “an originality, a thoughtfulness, and a real comprehension of the subject”. Of the girls in Bengal who ought to be at school, he added, “only about one in a hundred” was. “Only one in a hundred!”\nChandramukhi took her M.A. the next year. Kadambini went on to the Calcutta Medical College. In 1888 she failed in medicine at the licentiate examination, and when she petitioned, the Syndicate replied that they “regret that they are unable to grant her petition”. She kept going. By the end of 1890 she could sign herself “B.A., G.M.C.B.”: a graduate of the Medical College of Bengal."
+     }
+    },
+    {
+     "add": {
+      "type": "pullquote",
+      "x": 168,
+      "y": 345,
+      "w": 154,
+      "h": 38,
+      "size": 17,
+      "text": "“I congratulate the women of India, of whom they are the representatives and the pioneers.”",
+      "attribution": "H. J. Reynolds, Vice-Chancellor of the University of Calcutta, 10 March 1883"
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 168,
+      "y": 387,
+      "w": 154,
+      "h": 78,
+      "fill": "#f3eee2",
+      "border": 0
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 172,
+      "y": 390,
+      "w": 146,
+      "h": 5,
+      "color": "red",
+      "text": "EIGHT YEARS ON · CALCUTTA, 1890–91"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 172,
+      "y": 397,
+      "w": 146,
+      "h": 65,
+      "columns": 2,
+      "gutter": 4,
+      "size": 9.5,
+      "leading": 1.4,
+      "justify": false,
+      "dropcap": false,
+      "text": "In December 1890 the Indian National Congress met in Calcutta. The year before, at Bombay, women delegates had been “very few”; now more than a hundred Indian women attended, and Kadambini addressed the assembly. “How delightful it was,” wrote a Bengali weekly, “to see one of India’s daughters addressing such an assembly in English!”\nA week later, on 1 January 1891, the University’s graduates voted for the first time, to recommend two Fellows, and “evinced a lively interest in the election”. Among the voters, the Vice-Chancellor announced, was “the distinguished lady graduate who is now the Superintendent of the Bethune College”: Chandramukhi. The University, he claimed, was “the first institution in the East where female suffrage has been recognised”.\nSo who was India’s first woman doctor? Anandibai is usually called the first Indian woman to earn a degree in Western medicine; she died before she could practise. Kadambini is remembered as one of the first to practise it. Each was first at something."
+     }
+    }
+   ]
   }
  ]
 }
