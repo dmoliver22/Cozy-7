@@ -6,7 +6,7 @@ export default [
   fol('Three minutes. For somebody you would dig for.'),
   pic('n11-snow', 10, 18, 312, 447),
   head(['“If you die, I will', 'see to your funeral.”'], 18, 21, 296, 70, { color: CREAM, leading: 1.03, maxSize: 96 }),
-  head('They were joking.', 18, 224, 206, 34, { color: RED }),
+  head('The two friends were joking.', 18, 224, 206, 34, { color: RED }),
   text(['Two friends were walking round a hero’s tomb beside the lake at Hangzhou. It was 17 March 1907, and nearly dark. “I suppose you would like to be buried in this spot when you die?” said Xu Zihua. That would be too much happiness, said Qiu Jin. “If you die,” said Xu, “I will see to your funeral.” But what if she went first? Would Qiu do it for her?',
     'Qiu Jin laughed. “If I find that it can be done cheaply, I will.”',
     'Xu was a widow who wrote poems. Qiu was planning an armed rising against the emperor’s government. That same day she had drawn a secret map of the roads.',
@@ -16,7 +16,7 @@ export default [
     'Before the year was out the government had the grave levelled, and wanted Xu under arrest. In 1912, when there was no emperor any more, she fetched the coffin back and did it again.',
     'Qiu Jin had left a daughter of six. In July 1927, when the girl was grown up and had finished her studies, Xu gave her the bracelets.'], 18, 262, 222, 124, 3, { size: 13.4, leading: 1.31, gutter: 7 }),
   pic('n11-bracelets', 18, 388, 107, 70.73),
-  set(['“To see the bracelets', 'is to see your mother.”'], 134, 397, 124, 34, 38, { color: RED, leading: 1.08 }),
+  set(['“To see them is like', 'seeing your mother.”'], 134, 397, 124, 34, 38, { color: RED, leading: 1.08 }),
   text('Xu Zihua died in 1935. Her grave looks across at Qiu Jin’s.', 134, 432, 116, 16, 1, { size: 15.5, leading: 1.3 }),
   note('The bracelets were of green jade, which this paper cannot print. Drawn by The World Post.', 134, 455, 112, 8),
 ];

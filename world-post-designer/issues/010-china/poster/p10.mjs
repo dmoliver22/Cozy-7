@@ -4,7 +4,7 @@ import { fol, head, deck, text, note, pic, INK, RED, CREAM } from '../../../scri
 export default [
   fol('Four minutes. It will stay with you.'),
   pic('n10-beam', 10, 18, 312, 447),
-  head(['The ambulance would not stop.', 'Not even at the driver’s own door.'], 18, 24, 296, 72, { color: INK, leading: .98 }),
+  head(['The ambulance drove past the wounded,', 'and past the driver’s own front door.'], 18, 24, 296, 72, { color: INK, leading: .98 }),
   deck('The night Tangshan fell, 28 July 1976, as it was told by the man in the next seat.', 18, 90, 296, 14, 22, { align: 'center' }),
   text(['At 03:42 the city fell down. Li Yulin, of the miners’ union, got out of his house alive, and ran for the mine in his underpants. At one place the way divided. Two hundred metres to the right was his parents’ house, and his eldest son was staying there. Li went left.',
     'The mine was flat too. There was no light and no telephone. Then a red ambulance came in at the gate. The driver, Cui Zhiliang, was about twenty-eight. He had been out on the night shift. Turn round, said Li, and come with me. They had to find a telephone that worked. Two more men got in.',

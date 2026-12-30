@@ -1,6 +1,6 @@
 """A paper man coming in through the roof and growing. Drawn by The World Post. python3 -I n04_paper.py out.svg"""
 import sys, math, random
-W, H = 312, 300
+W, H = 312, 285
 def rough(pts, amp, step, rnd):
     out = []
     for (x0, y0), (x1, y1) in zip(pts, pts[1:] + pts[:1]):
@@ -41,7 +41,7 @@ def man(seed):
     feet = [rough([(s * x, y) for x, y in legs], 0.15, 5, r) for s in (1, -1)]
     return P(body) + ''.join(P(rough(h, 0.12, 6, r)) for h in holes), ''.join(P(f) for f in feet)
 # down through the dark: x, y, height in mm, turn, lean
-fall = [(281, 28, 11, 38, 10), (252, 38, 17, -24, 8), (274, 66, 27, 28, -6), (222, 78, 42, -30, 9), (252, 131, 66, 16, -6), (120, 166, 250, -9, 3)]
+fall = [(286, 14, 11, 38, 10), (258, 24, 17, -24, 8), (280, 50, 27, 28, -6), (232, 62, 42, -30, 9), (262, 112, 64, 16, -6), (119, 142, 232, -16, 4)]
 defs = ('<linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e6dcc6"/><stop offset=".3" stop-color="#faf4e6"/><stop offset=".497" stop-color="#fffdf7"/><stop offset=".503" stop-color="#d3cbbb"/><stop offset=".72" stop-color="#f3eee2"/><stop offset="1" stop-color="#faf4e6"/></linearGradient>'
         '<filter id="s" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2.2"/></filter>')
 out = ''

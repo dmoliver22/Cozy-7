@@ -13,7 +13,7 @@ export default [
     'So she sent him one more. It begins on bended knee, as good manners required. It ends with the words at the top of this page.',
     'Then their daughter, Shayn, had her say, in the margin. She hoped that her father was well. She was minding animals, she told him. And Farnkhund had run away, and left his debts to the two of them. “We have become the servants of the Chinese,” she wrote, “I together with (my) mother.”',
     'The letter was folded, tied with string and addressed. It got ninety kilometres. In 1907 two men who were digging for the explorer Aurel Stein found it in the rubbish of a ruined watchtower.'], 18, 322, 158, 132, 2, { size: 13, leading: 1.3, gutter: 7, color: CREAM }),
-  head('He never got it.', 186, 324, 128, 26, { color: CREAM }),
+  head('The letter never reached him.', 186, 324, 128, 26, { color: CREAM }),
   pic('n12-packet', 180, 355, 142, 43.85),
   text('This is how they found it: still shut, with the string pulled tight. Nobody opened it for nearly sixteen hundred years. Nobody knows why the post stopped there, or what became of the three of them.', 186, 404, 128, 34, 1, { size: 15.5, leading: 1.3, color: CREAM }),
   note('The packet is shown at its real size, the open letter at about two thirds. It is in the British Library. The number on the end was put there by the diggers. From A. Stein, Serindia, 1921. English words by Nicholas Sims-Williams.', 186, 445, 128, 16, { color: CREAM }),

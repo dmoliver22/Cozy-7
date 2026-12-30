@@ -379,3 +379,7 @@ The most useful first. Reason: off the network list, except where stated.
   - She died in March 1981, he in February 1982. Both said: "We have quarrelled for fifty-five years, and lived most of a century in harmony" (our translation).
 - Also read: epaper.gmw.cn (Guangming Daily), 10 February 2023; chinanews.com.cn, 6 May 2011: the same facts, the same four dishes and forty cents. The Paper (forward_14374207) says that both guests were taken by surprise: Hu Shi's own memory says that he had guessed. Follow Hu Shi.
 - **The seventh egg** (americantable.org, first edition 1945): when two eggs collide only one breaks, so a seventh is needed to break the sixth. So **six are broken and the seventh is whole**.
+
+## The second translation (30 December 2026)
+Thirteen passages were translated again by a separate translator who had not seen ours. The two agree, except here, and the page now follows the second: 見釧尤見汝母也 is "like seeing your mother" (尤 for 猶); the cat is whipped only for running away, and the four sides are shut two by two; 也沒猜 is "has not guessed", not "could not"; 茱萸 is not called dogwood; Jia Huan is a half-brother. Quote 虽然什么也换不回我妻儿的生命 is Cui's, as page 10 has it. 曹先生 is a respectful title and is not printed.
+Also checked: the paper clothes of the first day of the tenth month, a custom of the north (thepaper.cn 29221545; paper.people.com.cn, 5 November 2016, seen in search). Double Ninth is older than Wang Wei's poem of the eighth century, so "well over a thousand years" is safe. The number trick: right for all of 1 to 105.

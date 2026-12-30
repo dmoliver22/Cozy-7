@@ -3,7 +3,7 @@ import { fol, head, text, note, pic, RED } from '../../../scripts/poster-kit.mjs
 // The numbers are counted from the file's own dates, 4th to 22nd. Do not write "speeding": he said the ox bolted.
 export default [
   fol('Three minutes. Nobody knows the end.'),
-  head(['He had run over two children.', 'He had fifty days to keep them alive.'], 10, 18, 312, 66),
+  head(['His cart ran over two children.', 'He had fifty days to keep them alive.'], 10, 18, 312, 66),
   pic('n05-wheel', 21, 172, 290, 290),
   text(['Two children of eight were sitting outside Zhang Youhe’s shop. It was the summer of 762, in a town on the Silk Road near Turfan. A cart was coming back from the brickfield, and its ox had bolted. It went over both of them.',
     '“From the waist down his bones are all broken,” the boy’s father wrote to the court. “I fear he will not live.” The boy was called Jin’er. The girl was Xiangzi, and her father’s letter said nearly the same.',

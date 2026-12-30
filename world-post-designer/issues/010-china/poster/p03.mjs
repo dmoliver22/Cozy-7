@@ -11,19 +11,19 @@ export default [
   ...s(158, 18, 164, 52, ['Seventy sickles lay', 'on the ground. The', 'flies chose one.'], 45, 32, 70, 66, [
     'A man was found dead beside a road, with a sickle’s wounds all over him. Nothing had been stolen. Had he an enemy? No, said his wife. But a neighbour had come to borrow money, and had been refused.',
     'The official told the whole neighbourhood to bring in their sickles, and had them laid on the ground, seventy or eighty of them. The day was hot. The flies flew about, and then they settled on one sickle. Whose is this? he asked. “The sickles of the others in the crowd had no flies.” It is in a handbook for coroners from about 1247.']),
-  ...s(158, 139, 164, 52, ['He gave them all', 'dinner. Then he', 'knew who did it.'], 45, 31, 191, 51, [
+  ...s(158, 139, 164, 52, ['To find the killer,', 'the coroner gave', 'them all dinner.'], 45, 31, 191, 51, [
     'Two boats’ crews had been in a fight, and a man was dead. The coroner made every one of them sit down and eat in front of him. When they had finished he let them all go, except for one.',
     '“You are the man!” he shouted. The dead man had been struck on his right side, “and you alone ate your rice with your left hand”. The man confessed.']),
-  ...s(10, 249, 153, 34, ['The guards did not dare', 'to look in her hat.'], 34.5, 30, 281, 74, [
+  ...s(10, 249, 153, 34, ['The guards were afraid', 'of the princess’s hat.'], 34.5, 30, 281, 74, [
     'Nobody was allowed to take silkworms out of China. So, says an old tale, when a Chinese princess was to marry the king of Khotan, he sent her a message. If she wanted silk robes in her new home, she had better bring the worms.',
     'She hid them in the lining of her headdress, which the chief of the frontier guards “did not dare to examine”. As queen she had a law cut in stone: no cocoon might be used until the moth had flown out of it. It is a legend. But somebody painted it on a board, and there a servant is still pointing at the hat.']),
-  ...s(169, 249, 153, 34, ['He killed the witch for', 'being wrong. Was she?'], 34.5, 30, 281, 74, [
+  ...s(169, 249, 153, 34, ['The duke killed the witch', 'for being wrong. Was she?'], 34.5, 30, 281, 74, [
     'In 581 BC the ruler of Jin dreamt of a demon, and sent for a witch. You will not live, she said, to taste the new wheat. In the sixth month they cooked him the new wheat. He called for the witch, showed her the bowl, and had her put to death.',
     'He was about to eat when “he felt it necessary to go to the privy, into which he fell, and so died”. That morning a servant had dreamt of carrying him up to heaven. At noon he carried him out of the privy. Then, says the chronicle, they buried the servant with him, alive.']),
   ...s(10, 360, 153, 34, ['Homework, AD 710:', '“Please let us go home.”'], 34.5, 30, 392, 73, [
     'In 710, in the desert oasis of Turfan, a boy of twelve called Bu Tianshou copied out five metres of Confucius. At the end he wrote a rhyme. My writing’s done today, sir, so do not say I’m slow. Tomorrow is a holiday. Please, sir, let us go.',
     'He could not spell all of it. For two of the words he put others that sound the same, so what the teacher read was this: sir, do not salt pond, tomorrow is merchant day. Scholars forgive him. The old notes that he copied with his Confucius had been lost for centuries.']),
-  ...s(169, 360, 153, 34, ['Mother, send money.', '“Urgent, urgent, urgent.”'], 34.5, 30, 392, 73, [
+  ...s(169, 360, 153, 34, ['Soldier to family, 223 BC:', '“Urgent, urgent, urgent.”'], 34.5, 30, 392, 73, [
     'Heifu and Jing were brothers, and soldiers in the army that was making the first empire of China. In about 223 BC they wrote home, on strips of wood. Was mother well? Then Jing came to the point. He needed good cloth, and five or six hundred coins. He had spent Yuan Bai’s money. “If the family sends nothing, I am dead.”',
     'The letters turned up in 1975, in a grave near their home. The man in it may have been the brother they wrote to. Whether Heifu and Jing ever came back, nobody knows.']),
 ];

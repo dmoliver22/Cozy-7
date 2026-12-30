@@ -1,10 +1,10 @@
-"""Page 6, step 1: a blind man with his arms round a wire recorder, as a smooth 3-D form (signed distances), lit from one side. Nobody's likeness. n06_man.py [width px] -> man_tone.npy, man_z.npy, man_tone.png in the current directory"""
+"""Page 6, step 1: two arms round a wire recorder, and a fiddle (an erhu) with its bow on the table in front, as smooth 3-D forms (signed distances), lit from one side. No face is shown. n06_man.py [width px] -> man_tone.npy, man_z.npy, man_tone.png in the current directory"""
 import numpy as np, sys, multiprocessing as mp
 from scipy.ndimage import gaussian_filter as gf, map_coordinates
 S = int(sys.argv[1]) if len(sys.argv) > 1 else 624
-W, H = 312.0, 264.0; nx, ny = S, int(S * H / W); mm = W / nx
+W, H = 312.0, 218.0; nx, ny = S, int(S * H / W); mm = W / nx
 X, Y = np.meshgrid((np.arange(nx) + .5) * mm, (np.arange(ny) + .5) * mm)
-U = 53.0; CX, CY = 156, 118; x = (X - CX) / U; vy = (Y - CY) / U
+U = 56.0; CX, CY = 156, -20; x = (X - CX) / U; vy = (Y - CY) / U
 TL = np.radians(24); ct, st = np.cos(TL), np.sin(TL)          # we look down on him a little
 def sc(z): return vy * ct + z * st * -1, vy * st + z * ct      # view -> scene (y down, z towards us)
 def smin(p, q, k): h = np.clip(.5 + .5 * (q - p) / k, 0, 1); return q * (1 - h) + p * h - k * h * (1 - h)
@@ -23,37 +23,29 @@ def box(p3, c, h, r):
 def cyl(p3, c, r, h):                                         # axis upright
     d = np.hypot(p3[0] - c[0], p3[2] - c[2]) - r; e = np.abs(p3[1] - c[1]) - h
     return np.minimum(np.maximum(d, e), 0) + np.hypot(np.maximum(d, 0), np.maximum(e, 0)) - .012
-# the head: its own axes: tipped to his left, chin forward and down on the machine
-HA, HP, HY = np.radians(20), np.radians(float(sys.argv[2]) if len(sys.argv) > 2 else 27), np.radians(8); HC = (0.06, -0.62, 0.30)
-def hp3(p3):
-    u, v, w = p3[0] - HC[0], p3[1] - HC[1], p3[2] - HC[2]
-    u, v = u * np.cos(HA) + v * np.sin(HA), -u * np.sin(HA) + v * np.cos(HA)
-    v, w = v * np.cos(HP) + w * np.sin(HP), -v * np.sin(HP) + w * np.cos(HP)
-    u, w = u * np.cos(HY) - w * np.sin(HY), u * np.sin(HY) + w * np.cos(HY)
-    return u, v, w
-def head(z):
-    y, zz = sc(z); p = hp3((x, y, zz)); u, v, w = p; a = np.abs(u); s = (a, v, w)
-    d = ell(p, (0, -0.28, -0.06), (0.80, 0.80, 0.86))                                   # skull
-    d = smin(d, ell(p, (0, 0.30, 0.14), (0.60, 0.70, 0.62)), .22)                       # face
-    d = smin(d, ell(s, (0.36, 0.20, 0.50), (0.25, 0.19, 0.22)), .16)                    # cheekbones, lifted by the smile
-    d = smin(d, ell(p, (0, 0.86, 0.46), (0.27, 0.20, 0.24)), .20)                       # chin
-    d = smin(d, cap(s, (0.05, -0.16, 0.76), (0.42, -0.13, 0.64), .10, .09), .12)        # brow
-    d = smin(d, cap(p, (0, -0.10, 0.76), (0, 0.30, 0.96), .075, .125), .10)             # nose
-    d = smin(d, ell(s, (0.10, 0.34, 0.86), (0.085, 0.07, 0.10)), .06)                   # wings of the nose
-    d = smax(d, -ell(p, (0, 0.56, 0.90), (0.31, 0.085, 0.17)), .05)                      # the open smile
-    d = smin(d, cap(s, (0.0, 0.70, 0.74), (0.18, 0.645, 0.68), .04, .025), .06)         # lower lip
-    d = smax(d, -cap(s, (0.16, 0.30, 0.86), (0.37, 0.56, 0.60), .018, .014), .06)       # the smile's two folds
-    e = ell(s, (0.80, 0.06, -0.02), (0.10, 0.25, 0.17)); d = smin(d, e, .05); d = smax(d, -ell(s, (0.87, 0.05, 0.05), (0.05, 0.14, 0.09)), .04)
-    d = smin(d, cap(p, (0, 0.62, -0.25), (0, 1.35, -0.50), .40, .46), .16)              # neck
-    return d
-def lens(z):
-    y, zz = sc(z); p = hp3((x, y, zz)); s = (np.abs(p[0]), p[1], p[2]); r = np.hypot(s[0] - .325, s[1] - .035)
-    return np.maximum(r - .235, np.abs(s[2] - .80 + .10 * (s[0] - .3)) - .035)
-def rim(z):
-    y, zz = sc(z); p = hp3((x, y, zz)); s = (np.abs(p[0]), p[1], p[2]); r = np.hypot(s[0] - .325, s[1] - .035)
-    d = np.hypot(r - .245, s[2] - .80 + .10 * (s[0] - .3)) - .033
-    d = np.minimum(d, cap(s, (0.0, -0.02, 0.86), (0.10, -0.01, 0.82), .026, .026))
-    return np.minimum(d, cap(s, (0.56, -0.02, 0.76), (0.84, -0.06, 0.02), .024, .024))
+# the fiddle lies along the table, its drum to the right, its two pegs pointing away from us. FY, FZ: height and depth of the neck
+FY, FZ = 2.36, 2.52; DX = 1.98
+def neck(z):
+    y, zz = sc(z); p = (x, y, zz)
+    d = cap(p, (-2.42, FY, FZ), (DX + .1, FY, FZ), .040, .058)
+    d = np.minimum(d, cap(p, (-2.42, FY, FZ), (-2.62, FY - .035, FZ - .10), .055, .030))                                   # the head of the neck, bent back
+    for px in (-1.98, -1.66): d = np.minimum(d, cap(p, (px, FY, FZ + .10), (px, FY, FZ - .80), .034, .062)); d = np.minimum(d, ell(p, (px, FY, FZ - .80), (.075, .075, .15)))   # the pegs
+    return np.minimum(d, box(p, (DX + .36, FY, FZ - .28), (.05, .30, .42), .04))                                            # the foot under the drum
+def drum(z):
+    y, zz = sc(z); a = np.arctan2(y - FY, x - DX); r = np.hypot(x - DX, y - FY); k = np.pi / 3; six = r * np.cos((a % k) - k / 2)
+    d = six - .345; e = np.abs(zz - (FZ - .28)) - .46
+    return np.minimum(np.maximum(d, e), 0) + np.hypot(np.maximum(d, 0), np.maximum(e, 0)) - .02
+def strings(z):
+    y, zz = sc(z); p = (x, y, zz); d = np.full_like(x, 9.)
+    for q in (-.026, .026): d = np.minimum(d, cap(p, (-1.98 if q < 0 else -1.66, FY + q, FZ + .11), (DX, FY + q, FZ + .245), .0075, .0075)); d = np.minimum(d, cap(p, (DX, FY + q, FZ + .245), (DX + .34, FY + q, FZ + .20), .0075, .0075))
+    d = np.minimum(d, box(p, (DX, FY, FZ + .215), (.018, .075, .03), .01))                                                  # the bridge
+    return np.minimum(d, cap(p, (-.98, FY - .06, FZ + .06), (-.98, FY + .06, FZ + .06), .02, .02))                          # the loop that ties the strings to the neck
+def bow(z):
+    y, zz = sc(z); t = np.clip((x + 1.95) / 4.25, 0, 1); lift = .10 * np.sin(np.pi * t); d = np.full_like(x, 9.); P = [(-1.95 + 4.25 * i / 12, FY + .22, FZ + .46 + .13 * np.sin(np.pi * i / 12)) for i in range(13)]
+    for a, b in zip(P, P[1:]): d = np.minimum(d, cap((x, y, zz), a, b, .030, .030))
+    return np.minimum(d, box((x, y, zz), (2.02, FY + .22, FZ + .43), (.13, .03, .05), .02))
+def hair(z):
+    y, zz = sc(z); return box((x, y, zz), (.08, FY + .24, FZ + .40), (1.96, .012, .045), .01)
 def gown(z):
     y, zz = sc(z); p = (x, y, zz); s = (np.abs(x), y, zz)
     d = cap(s, (0.0, 0.72, -0.55), (1.30, 0.98, -0.50), .62, .56)                       # shoulders
@@ -69,9 +61,9 @@ def hands(z):
     for q, dy in ((-1, 0.0), (1, 0.17)):
         s = (q * x, y - dy, zz); h = cap(s, (1.10, 1.86, 1.56), (0.62, 1.80, 1.70), .17, .20)
         h = smin(h, ell(s, (0.60, 1.79, 1.72), (0.27, 0.24, 0.13)), .10)
-        for k, (yy, l, r) in enumerate(((1.60, .40, .060), (1.72, .50, .064), (1.845, .47, .062), (1.96, .36, .054))):
+        for k, (yy, l, r) in enumerate(((1.585, .40, .058), (1.72, .50, .062), (1.855, .47, .060), (1.98, .36, .052))):
             x0 = 0.42 - .02 * abs(k - 1); f1 = cap(s, (x0, yy, 1.79), (x0 - l * .5, yy + .02 * (k - 1), 1.83), r, r * .98); f2 = cap(s, (x0 - l * .5, yy + .02 * (k - 1), 1.83), (x0 - l, yy + .045 * (k - 1), 1.78), r * .98, r * .82)
-            h = smin(h, smin(f1, f2, .03), .045)
+            h = smin(h, smin(f1, f2, .025), .022)
         h = smin(h, cap(s, (0.72, 1.64, 1.75), (0.44, 1.42, 1.79), .078, .062), .06)     # thumb
         d = np.minimum(d, h)
     return d
@@ -86,8 +78,10 @@ def spool(z):
         c = (q * .86, MC[1] - MH[1] - .02, 1.02); p = (x, y, zz)
         d = np.minimum(d, cyl(p, (c[0], c[1] - .03, c[2]), .50, .02)); d = np.minimum(d, cyl(p, (c[0], c[1] - .13, c[2]), .34, .09)); d = np.minimum(d, cyl(p, (c[0], c[1] - .22, c[2]), .50, .02)); d = np.minimum(d, cyl(p, (c[0], c[1] - .28, c[2]), .10, .06))
     return d
-F = [head, lens, rim, gown, cuff, hands, case, spool]
-def march(f, top=3.4, n=110):
+def table(z):
+    y, zz = sc(z); return y - (MC[1] + MH[1] + .01)
+F = [neck, drum, strings, bow, hair, table, gown, cuff, hands, case, spool]
+def march(f, top=4.6, n=150):
     z = np.full_like(x, top)
     for _ in range(n): z = np.maximum(z - np.clip(f(z), -.2, .5) * .82, -3.0)
     return np.where(np.abs(f(z)) < .03, z, -3.0)
@@ -95,7 +89,7 @@ def _r(i): return march(F[i])
 if __name__ == '__main__':
     with mp.get_context('fork').Pool(4) as P: Z = np.stack(P.map(_r, range(len(F)), chunksize=1))
     h = Z.max(0); who = Z.argmax(0); fig = h > -2.9
-    hd, ln, rm, gn, cf, hn, cs, sp = [(who == i) & fig for i in range(len(F))]
+    nk, dr, sg, bw, hr, tb, gn, cf, hn, cs, sp = [(who == i) & fig for i in range(len(F))]
     rng = np.random.default_rng(1950)
     def noise(sig):
         n = gf(rng.standard_normal((ny, nx)), sig / mm); return n / n.std()
@@ -115,21 +109,15 @@ if __name__ == '__main__':
     ao = np.clip(1 - 1.1 * np.clip(gf(hs, 5 / mm) - hs, 0, 1), .25, 1) * np.clip(1 - .7 * np.clip(gf(hs, 14 / mm) - hs, 0, 1), .3, 1)
     spec = np.clip((n * np.array([-.36, -.34, .87])[:, None, None]).sum(0), 0, 1)
     tone = (.17 + .95 * dif * (.18 + .82 * sh)) * ao
-    y0, z0 = sc(h); u, v, w = hp3((x, y0, z0))
-    hair = hd & ((v < -.58 - .10 * np.cos(u * 3.2) + .02 * w2) | ((np.abs(u) > .62) & (v < -.05) & (w < .30)))
-    hm = gf(hair.astype(float), .6 / mm); mat = np.where(hd | hn, 1.12, 1.0); mat = np.where(hd, mat * (1 - hm) + (.26 + .05 * np.sin(np.arctan2(u, -v + .2) * 90 + 1.5 * w2)) * hm, mat)
-    top = .500 + .02 * np.cos(u * 9); au = np.clip(np.abs(u) / .315, 0, 1); bot = .500 + .165 * (1 - au**2)**.8; mw = (np.abs(u) < .315) & (w > .2) & hd     # a wide smile: teeth above, dark below
-    ins = mw & (v > top - .035 * au**2) & (v < bot); teeth = ins & (v < top + .075 * (1 - au**3)) & (np.abs(u) < .27)
-    mat = np.where(ins, .10, mat); tone = np.where(teeth, 1.0 * (.55 + .45 * dif), tone); mat = np.where(teeth, 1.0, mat)
-    line = gf(ins.astype(float), .35 / mm); line = np.clip(1 - np.abs(line - .5) * 2.4, 0, 1); mat = mat * (1 - .6 * line * hd)
-    brow = hd & (np.abs(v + .345 - 1.1 * (np.abs(u) - .33)**2 - .06 * np.abs(u)) < .030) & (np.abs(np.abs(u) - .35) < .19) & (w > .3); mat = np.where(gf(brow.astype(float), .4 / mm) > .4, .35, mat)
-    mat = np.where(gn, .46, mat); mat = np.where(cf, .92, mat); mat = np.where(cs, .78, mat); mat = np.where(sp, .95, mat); mat = np.where(rm, .2, mat)
+    y0, z0 = sc(h); mat = np.where(hn, 1.12, 1.0)
+    skin = dr & (z0 > FZ + .175); q1, q2 = (x - DX) * 11 + (y0 - FY) * 6, (x - DX) * 11 - (y0 - FY) * 6; scale = np.abs(((q1 + .5) % 1) - .5) + np.abs(((q2 + .5) % 1) - .5); rd = np.hypot(x - DX, y0 - FY)
+    mat = np.where(nk, .34, mat); mat = np.where(dr, .40, mat); mat = np.where(skin, .62 + .50 * (scale > .42) + .16 * w2 * .3, mat); mat = np.where(sg, 1.3, mat); mat = np.where(bw, .80, mat); mat = np.where(hr, 1.05 + .15 * np.sin(z0 * 260), mat)
+    mat = np.where(tb, .84 + .035 * np.sin(z0 * 26 + 2.2 * np.sin(x * .9) + w1 * .5), mat)
+    mat = np.where(gn, .46, mat); mat = np.where(cf, .92, mat); mat = np.where(cs, .78, mat); mat = np.where(sp, .95, mat);
     tone = tone * mat
-    grille = cs & (np.abs(z0 - MC[2]) > MH[2] - .05) & (np.abs(y0 - 1.92) < .36) & (np.abs(x) < 1.35); tone = np.where(grille & (np.sin(y0 * 62) > .1), tone * .35, tone)
+    grille = cs & (np.abs(z0 - MC[2]) > MH[2] - .05) & (np.abs(y0 - 1.86) < .44) & (np.abs(x) < 1.35); tone = np.where(grille & (np.sin(y0 * 62) > .1), tone * .35, tone)
     rr = np.hypot(np.abs(x) - .86, z0 - 1.02); tone = np.where(sp & (rr < .5), tone * (.82 + .25 * np.sin(rr * 95)) + .25 * spec**8, tone)
-    wire = sp & (rr < .345) & (rr > .1); tone = np.where(wire, tone, tone)
-    tone = np.where(ln, .015 + .85 * ((np.abs((np.abs(u) - .325) * np.sign(u) + .55 * (v - .035) + .115) < .028) & (np.hypot(np.abs(u) - .325, v - .035) < .185) & (v < .06)), tone)
-    glow = np.clip(1 - np.hypot((X - 150) / 210, (Y - 118) / 175), 0, 1)
+    glow = np.clip(1 - np.hypot((X - 150) / 210, (Y - 90) / 175), 0, 1)
     tone = np.where(fig, tone, .93 + .05 * glow)
     tone = np.clip(gf(tone, .15 / mm), 0, 1); np.save('man_tone.npy', tone.astype(np.float32)); np.save('man_z.npy', gf(np.where(fig, h2, back), .5 / mm).astype(np.float32)); np.save('man_fig.npy', fig)
     from PIL import Image; Image.fromarray((np.clip(tone, 0, 1)**.85 * 255).astype('uint8')).save('man_tone.png')

@@ -14,10 +14,10 @@
  "accent": "#B5121B",
  "pages": [
   {
-   "id": "bcqu3sgv72u",
+   "id": "bwrt1zvjuko",
    "blocks": [
     {
-     "id": "dhpmcapj72t",
+     "id": "kyzqq1boukn",
      "type": "masthead",
      "x": 10,
      "y": 10,
@@ -35,7 +35,7 @@
      "color": "ink"
     },
     {
-     "id": "jq8rnc2072t",
+     "id": "0upht88uukn",
      "type": "box",
      "x": 10,
      "y": 55.5,
@@ -51,7 +51,7 @@
      "frame": "none"
     },
     {
-     "id": "zh7y7kxg72t",
+     "id": "tujvfyt3ukn",
      "type": "image",
      "x": 180,
      "y": 65,
@@ -72,7 +72,7 @@
      "naturalH": 17600
     },
     {
-     "id": "43y9k5d172u",
+     "id": "6g4oi5sxuko",
      "type": "headline",
      "x": 18,
      "y": 58,
@@ -91,14 +91,14 @@
      "fit": false
     },
     {
-     "id": "u01udkc972u",
+     "id": "5cryxobpuko",
      "type": "deck",
      "x": 19,
      "y": 318,
      "w": 146,
      "h": 80,
      "locked": false,
-     "text": "China, 1881. They were tying him up to cut his head off under this name. Then he began to shout.",
+     "text": "China, 1881. They had tied him up to be beheaded as a famous robber. Then he began to shout.",
      "size": 29,
      "align": "left",
      "font": "deck",
@@ -107,7 +107,7 @@
      "color": "#faf4e6"
     },
     {
-     "id": "6nmg697272u",
+     "id": "xq7qokevuko",
      "type": "body",
      "x": 19,
      "y": 424,
@@ -131,14 +131,14 @@
      "align": "left"
     },
     {
-     "id": "jn8rybgy72u",
+     "id": "1p8rl49xuko",
      "type": "headline",
      "x": 10,
      "y": 443,
      "w": 96,
      "h": 22,
      "locked": false,
-     "text": "The guests had finished supper. Then they were asked to sign something. [red]14[/]",
+     "text": "His cart ran over two children. The law gave him fifty days to keep them alive. [red]5[/]",
      "size": 19.5,
      "align": "left",
      "font": "headline",
@@ -150,14 +150,14 @@
      "fit": false
     },
     {
-     "id": "wn9cq20372u",
+     "id": "qn4wcxmkuko",
      "type": "headline",
      "x": 114,
      "y": 443,
      "w": 112,
      "h": 22,
      "locked": false,
-     "text": "An ambulance drove past the wounded, and past the driver’s own front door. [red]10[/]",
+     "text": "People ran to the ambulance with their wounded. It did not stop for them. [red]10[/]",
      "size": 19.5,
      "align": "left",
      "font": "headline",
@@ -169,14 +169,14 @@
      "fit": false
     },
     {
-     "id": "ebczpbgf72u",
+     "id": "vvnc7d7auko",
      "type": "headline",
      "x": 236,
      "y": 443,
      "w": 86,
      "h": 22,
      "locked": false,
-     "text": "Somebody wrote a contract for a cat. Two gods are the witnesses. [red]13[/]",
+     "text": "A contract that tells the cat what it must never steal. [red]13[/]",
      "size": 19.5,
      "align": "left",
      "font": "headline",
@@ -190,10 +190,10 @@
    ]
   },
   {
-   "id": "cfny022x72u",
+   "id": "6ce3w5hkukr",
    "blocks": [
     {
-     "id": "v1tjtr5n72u",
+     "id": "5l3b0scxuko",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -201,7 +201,7 @@
      "h": 7,
      "locked": false,
      "left": "The World Post",
-     "center": "Five minutes. Stay to the last line.",
+     "center": "Three minutes. Stay to the last line.",
      "right": "{Destination} {page}",
      "size": 8.4,
      "style": "poster",
@@ -209,33 +209,33 @@
      "color": "ink"
     },
     {
-     "id": "7qrp9wes72u",
+     "id": "cqairihyuko",
      "type": "headline",
      "x": 10,
      "y": 18,
      "w": 312,
-     "h": 74,
+     "h": 58,
      "locked": false,
-     "text": "Say this name, they told the boy,\nand you will walk free.",
+     "text": "Say you are the robber, they told\nthe boy, and you will walk free.",
      "size": 40,
      "align": "left",
      "font": "headline",
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 0.92,
+     "leading": 1.03,
      "color": "ink",
      "fit": true
     },
     {
-     "id": "hb3g6a7y72u",
+     "id": "l8gkk934uko",
      "type": "image",
      "x": 10,
-     "y": 92,
+     "y": 77,
      "w": 312,
-     "h": 196,
+     "h": 130,
      "locked": false,
-     "src": "issues/010-china/images/n02-cash.svg",
+     "src": "issues/010-china/images/n02-names.svg",
      "fit": "cover",
      "posX": 50,
      "posY": 50,
@@ -246,18 +246,18 @@
      "captionSize": 8,
      "showCaption": false,
      "naturalW": 14976,
-     "naturalH": 9399
+     "naturalH": 6240
     },
     {
-     "id": "c00q0d0r72u",
+     "id": "s7z0lal3uko",
      "type": "body",
-     "x": 10,
-     "y": 289,
-     "w": 312,
-     "h": 6,
+     "x": 90,
+     "y": 84,
+     "w": 110,
+     "h": 11,
      "locked": false,
-     "text": "“A few hundred cash.” The money that was in the boy’s sack, at actual size. There was a water pipe too, but that was his master’s. Three hundred coins, drawn by The World Post.",
-     "size": 8.4,
+     "text": "The robber’s name, Hu Ti’an.\nThey burnt the boy until he said that it was his.",
+     "size": 11,
      "leading": 1.35,
      "columns": 1,
      "gutter": 7,
@@ -272,17 +272,41 @@
      "hyphens": false
     },
     {
-     "id": "8yxbbz1572u",
+     "id": "3ew8ofduuko",
+     "type": "body",
+     "x": 212,
+     "y": 88.5,
+     "w": 110,
+     "h": 6,
+     "locked": false,
+     "text": "His own name, Wang Shuwen.",
+     "size": 11,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "ink",
+     "hyphens": false,
+     "align": "right"
+    },
+    {
+     "id": "x34zva3auko",
      "type": "body",
      "x": 10,
-     "y": 303,
-     "w": 312,
-     "h": 162,
+     "y": 216,
+     "w": 186,
+     "h": 249,
      "locked": false,
-     "text": "Late in the summer of 1881, in the city of Kaifeng, a robber chief called Hu Ti’an was being tied up to have his head cut off. He began to shout. He was not Hu Ti’an, he said. He never had been.\nHis name was Wang Shuwen. On 8 December 1879 he had run away from home, and a man had taken him on as a servant. His chief duty was to carry the man’s pipe. Two nights later some men took off their coats in a lonely place and told him to mind them. He was never told, he said, that they were off to rob a house.\nThe police waited until dawn. A heavy mist came down, and three men ran out of it. The last was “a lad”, with a sack on his back.\nThe same day another constable caught the real Hu Ti’an, with a great deal of loot on him. The constable wanted the loot, so he had to let the robber go, and then somebody would have to be the robber. His brother was guarding the boy. He saw that the boy “could be imposed upon”. Say you are Hu Ti’an when the magistrate asks, he told him, and you will get off without any trouble.\nThe boy agreed. Then they let the robber go.\nIn court he said the name. They beat him, and he said his own. That enraged the magistrate, who had him burnt along the spine with a stick of incense until he was Hu Ti’an again. The sentence was death.\nThe shouting stopped the execution. As the story was told later, he cried that they had promised he would not die, and why were they killing him? Now all the great men of the province had to be wrong, or the boy did. For a year and a half they tried to make him Hu Ti’an. He was kept kneeling on an instrument of torture day after day, until late in the evening.\nOne magistrate was ordered not to send the boy’s father to Kaifeng. He sent him.\nIn the end Peking took the case away. In April 1883 the emperor’s decree was printed for everyone to read. “The robber Hu Ti’an is a different person.” The governor of the province lost his post, and so did the director of the Yellow River. The magistrate was sent to hard labour on the post roads.\nAnd the boy? He had minded the robbers’ coats. A hundred blows, said the decree, and three years’ banishment. “No remission or reduction of the sentence will be allowed.” After that the file does not mention him.\nThe real Hu Ti’an was never caught. The police had heard where he was. He was living in the next county, under another name.",
-     "size": 13,
+     "text": "Late in the summer of 1881, in the city of Kaifeng, a robber called Hu Ti’an was being tied up to have his head cut off. He began to shout. He was not Hu Ti’an, he said. He never had been.\nHe was a farmer’s boy called Wang Shuwen, and he had run away from home. A man had taken him on as a servant. His chief duty was to carry the man’s pipe. Two nights later some men took off their coats in a lonely place and told him to mind them. Nobody told him, he said, that they were off to rob a house.\nThe police were waiting. At dawn, out of a heavy mist, came three men running. The last was “a lad”, with a sack on his back.\nThe same day another constable caught the real Hu Ti’an, loaded with loot. The constable wanted the loot. So the robber must go free, and somebody else must be the robber. The constable’s brother was guarding the boy, and saw that he “could be imposed upon”. When the magistrate asks, he told him, say you are Hu Ti’an, and you will get off without any trouble.\nThe boy agreed. Then they let the robber go.\nIn court he said the name. They beat him, and he said his own. That enraged the magistrate, who had him burnt along the spine with a stick of incense until he was Hu Ti’an again. The sentence was death.\nHis shouting stopped the execution. Now either the great men of the province were wrong, or the boy was. For a year and a half they tried to make him Hu Ti’an. They kept him kneeling on an instrument of torture, day after day, until late in the evening.\nHis father could tell them who he was. The magistrate of his home district, Zhu Guangdi, was told not to send him. It would cost him his post. “A life is the heaviest thing there is,” Zhu says in a later telling. He sent the father.\nIn April 1883 the emperor’s decree was printed for all to read. The governor lost his post, and so did the director of the Yellow River. The magistrate who had burnt the boy was sent to hard labour on the post roads.\nAnd the boy? He had minded the robbers’ coats. A hundred blows, said the decree, and three years’ banishment. “No remission or reduction of the sentence will be allowed.”\nThe real Hu Ti’an was never caught. The police had heard where he was. He was living in the next county, under another name.",
+     "size": 14.4,
      "leading": 1.33,
-     "columns": 4,
+     "columns": 3,
      "gutter": 7,
      "justify": false,
      "dropcap": false,
@@ -290,16 +314,139 @@
      "fill": "balance",
      "font": "body",
      "indent": true,
-     "gap": 7,
+     "gap": 6,
      "color": "ink"
+    },
+    {
+     "id": "w40qdgituko",
+     "type": "box",
+     "x": 202,
+     "y": 216,
+     "w": 120,
+     "h": 249,
+     "locked": false,
+     "fill": "#141211",
+     "fillAccent": false,
+     "shape": "rect",
+     "border": 0,
+     "borderColor": "ink",
+     "pattern": "none",
+     "frame": "none"
+    },
+    {
+     "id": "riyy2obvuko",
+     "type": "body",
+     "x": 209,
+     "y": 220.5,
+     "w": 106,
+     "h": 5,
+     "locked": false,
+     "text": "Peking Gazette, 3 September 1881",
+     "size": 9.6,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "#faf4e6",
+     "hyphens": false
+    },
+    {
+     "id": "xujh7e27uko",
+     "type": "image",
+     "x": 205,
+     "y": 225.5,
+     "w": 114,
+     "h": 76.94,
+     "locked": false,
+     "src": "issues/010-china/images/n02-shout.png",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 2427,
+     "naturalH": 1638
+    },
+    {
+     "id": "g03selk9ukq",
+     "type": "body",
+     "x": 209,
+     "y": 305.5,
+     "w": 106,
+     "h": 5,
+     "locked": false,
+     "text": "6 April 1883",
+     "size": 9.6,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "#faf4e6",
+     "hyphens": false
+    },
+    {
+     "id": "7t2fij11ukq",
+     "type": "image",
+     "x": 205,
+     "y": 310.5,
+     "w": 114,
+     "h": 78.59,
+     "locked": false,
+     "src": "issues/010-china/images/n02-different.png",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 2337,
+     "naturalH": 1611
+    },
+    {
+     "id": "898u9755ukr",
+     "type": "headline",
+     "x": 209,
+     "y": 395,
+     "w": 108,
+     "h": 66,
+     "locked": false,
+     "text": "“A life is the heaviest thing there is.”",
+     "size": 50,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 1.02,
+     "color": "#faf4e6",
+     "fit": false
     }
    ]
   },
   {
-   "id": "1wpv6l6672u",
+   "id": "slijnjlsukr",
    "blocks": [
     {
-     "id": "kvoupxlk72u",
+     "id": "rgteh4nuukr",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -315,7 +462,7 @@
      "color": "ink"
     },
     {
-     "id": "6bnrod9772u",
+     "id": "umvyhzasukr",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -331,7 +478,7 @@
      "frame": "none"
     },
     {
-     "id": "x8cq9ixo72u",
+     "id": "fzzy7hmjukr",
      "type": "image",
      "x": 14,
      "y": 22,
@@ -352,7 +499,7 @@
      "naturalH": 9946
     },
     {
-     "id": "86i79f8r72u",
+     "id": "peme03fqukr",
      "type": "body",
      "x": 14,
      "y": 231,
@@ -375,7 +522,7 @@
      "hyphens": false
     },
     {
-     "id": "7voa4jfb72u",
+     "id": "hjfcvarnukr",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -396,7 +543,7 @@
      "naturalH": 21394
     },
     {
-     "id": "4a0rx66172u",
+     "id": "euejpn3zukr",
      "type": "headline",
      "x": 190,
      "y": 18,
@@ -415,7 +562,7 @@
      "fit": false
     },
     {
-     "id": "9drns0sf72u",
+     "id": "fkcttdaqukr",
      "type": "body",
      "x": 158,
      "y": 70,
@@ -437,14 +584,14 @@
      "color": "ink"
     },
     {
-     "id": "7rss9vby72u",
+     "id": "cxiuqr6eukr",
      "type": "headline",
      "x": 189,
      "y": 139,
      "w": 133,
      "h": 52,
      "locked": false,
-     "text": "He gave them all\ndinner. Then he\nknew who did it.",
+     "text": "To find the killer,\nthe coroner gave\nthem all dinner.",
      "size": 45,
      "align": "left",
      "font": "headline",
@@ -456,7 +603,7 @@
      "fit": false
     },
     {
-     "id": "9a81k7th72u",
+     "id": "bmeqf10sukr",
      "type": "body",
      "x": 158,
      "y": 191,
@@ -478,14 +625,14 @@
      "color": "ink"
     },
     {
-     "id": "n3xhdoce72u",
+     "id": "302y1b36ukr",
      "type": "headline",
      "x": 40,
      "y": 249,
      "w": 123,
      "h": 34,
      "locked": false,
-     "text": "The guards did not dare\nto look in her hat.",
+     "text": "The guards were afraid\nof the princess’s hat.",
      "size": 34.5,
      "align": "left",
      "font": "headline",
@@ -497,7 +644,7 @@
      "fit": false
     },
     {
-     "id": "2o4klnq172u",
+     "id": "yuq8kzebukr",
      "type": "body",
      "x": 10,
      "y": 281,
@@ -519,14 +666,14 @@
      "color": "ink"
     },
     {
-     "id": "q4uunwbv72u",
+     "id": "mv4sy4pbukr",
      "type": "headline",
      "x": 199,
      "y": 249,
      "w": 123,
      "h": 34,
      "locked": false,
-     "text": "He killed the witch for\nbeing wrong. Was she?",
+     "text": "The duke killed the witch\nfor being wrong. Was she?",
      "size": 34.5,
      "align": "left",
      "font": "headline",
@@ -538,7 +685,7 @@
      "fit": false
     },
     {
-     "id": "7thcefq472u",
+     "id": "3nf7szekukr",
      "type": "body",
      "x": 169,
      "y": 281,
@@ -560,7 +707,7 @@
      "color": "ink"
     },
     {
-     "id": "k1ko086d72u",
+     "id": "qbddbij2ukr",
      "type": "headline",
      "x": 40,
      "y": 360,
@@ -579,7 +726,7 @@
      "fit": false
     },
     {
-     "id": "kuz3jghi72u",
+     "id": "4u238ao5ukr",
      "type": "body",
      "x": 10,
      "y": 392,
@@ -601,14 +748,14 @@
      "color": "ink"
     },
     {
-     "id": "soqvca2p72u",
+     "id": "2euy8dclukr",
      "type": "headline",
      "x": 199,
      "y": 360,
      "w": 123,
      "h": 34,
      "locked": false,
-     "text": "Mother, send money.\n“Urgent, urgent, urgent.”",
+     "text": "Soldier to family, 223 BC:\n“Urgent, urgent, urgent.”",
      "size": 34.5,
      "align": "left",
      "font": "headline",
@@ -620,7 +767,7 @@
      "fit": false
     },
     {
-     "id": "me3r1lj972u",
+     "id": "rwu7yp6eukr",
      "type": "body",
      "x": 169,
      "y": 392,
@@ -644,10 +791,10 @@
    ]
   },
   {
-   "id": "uaef6sjt72u",
+   "id": "p4ohrkcruld",
    "blocks": [
     {
-     "id": "4kyw6os172u",
+     "id": "bp4fwie4ukr",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -663,7 +810,7 @@
      "color": "ink"
     },
     {
-     "id": "nmwqebtk72u",
+     "id": "fy164b0qukr",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -679,12 +826,12 @@
      "frame": "none"
     },
     {
-     "id": "8m1hvygm72u",
+     "id": "76auehgnukr",
      "type": "image",
      "x": 10,
-     "y": 70,
+     "y": 62,
      "w": 312,
-     "h": 300,
+     "h": 285,
      "locked": false,
      "src": "issues/010-china/images/n04-paper.svg",
      "fit": "cover",
@@ -697,17 +844,17 @@
      "captionSize": 8,
      "showCaption": false,
      "naturalW": 14976,
-     "naturalH": 14400
+     "naturalH": 13698
     },
     {
-     "id": "ky2kpajk72u",
+     "id": "xg7oi50hukr",
      "type": "headline",
      "x": 18,
      "y": 22,
      "w": 296,
      "h": 62,
      "locked": false,
-     "text": "All night they beat gongs,\nto keep off men made of paper.",
+     "text": "Whole villages beat gongs all night\nto keep off men made of paper.",
      "size": 40,
      "align": "left",
      "font": "headline",
@@ -719,33 +866,54 @@
      "fit": true
     },
     {
-     "id": "oc7kh0ph72u",
+     "id": "f8oscc10ukr",
      "type": "headline",
-     "x": 236,
-     "y": 264,
-     "w": 84,
+     "x": 230,
+     "y": 232,
+     "w": 90,
      "h": 58,
      "locked": false,
      "text": "“It is\nnoted.”",
-     "size": 70,
+     "size": 74,
      "align": "left",
      "font": "headline",
      "weight": 700,
      "italic": false,
      "upper": false,
      "leading": 0.95,
-     "color": "#B5121B",
+     "color": "#faf4e6",
      "fit": false
     },
     {
-     "id": "bi02m2ex72u",
-     "type": "body",
-     "x": 237.5,
-     "y": 322,
-     "w": 62,
-     "h": 16,
+     "id": "uufdqi6zukr",
+     "type": "image",
+     "x": 228,
+     "y": 293,
+     "w": 88,
+     "h": 30.83,
      "locked": false,
-     "text": "The throne’s whole answer, when two people had been put to death for sending the paper men",
+     "src": "issues/010-china/images/n04-noted.png",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 2512,
+     "naturalH": 880
+    },
+    {
+     "id": "lq5v7r1fuld",
+     "type": "body",
+     "x": 231,
+     "y": 325.3,
+     "w": 82,
+     "h": 14,
+     "locked": false,
+     "text": "The throne’s whole answer, when two people had been put to death for sending the paper men. Peking Gazette, February 1877",
      "size": 9.4,
      "leading": 1.35,
      "columns": 1,
@@ -761,15 +929,15 @@
      "hyphens": false
     },
     {
-     "id": "1novz7fk72u",
+     "id": "s8zh80bmuld",
      "type": "body",
      "x": 18,
-     "y": 362,
+     "y": 352,
      "w": 296,
-     "h": 92,
+     "h": 102,
      "locked": false,
-     "text": "Everybody in the villages knew how it was done. A sorcerer cut a little man out of paper and sent him off in the dark. The paper man came in through the roof. Then he grew, some said to the size of a cow, and lay down on you as you slept.\nIt was the summer of 1876, along the lower Yangtze. An American missionary, Hampden Du Bose, wrote that farmers left their houses to sleep in the fields. The shops ran out of gongs. “All night long in every hamlet, was bang, bang, bang!” One night tens of thousands came out to catch the sorcerers on a temple roof. They were the shadows of trees in the moonlight.\nSomebody had to be sending the paper men. In Suzhou the governor’s officers seized a man called Feng and put him to death, and before he died he gave them two names, a husband and his wife.\nWe do not know her own name. The report calls her the wife of Hü, born Sü. At first, the governor wrote, the couple’s answers were “most stubbornly evasive”. So they were questioned again and again, “without intermission even by night”.\nIn the end she told them a story. She had met a man from far away. She did not know what he was called. He gave her some foreign money and taught her the words that send the paper men off to crush people. She told her husband, and her husband told Feng. They had told, she said, nobody else.\nSo the story ended with a stranger, and with one man who was dead already. She gave them no new name.\nThe two were put to death at once, and the husband’s head was set on a pole. The province, the governor reported, had its “accustomed tranquillity” again. The throne’s reply was printed under his report in February 1877. It is three words long: “It is noted.”\nThe viceroy at Nanjing had already sent out a notice about the paper men. “Everyone talks of it,” it said, “but no one has seen it with his own eyes.”",
-     "size": 12.4,
+     "text": "Everybody in the villages knew how it was done. A sorcerer cut a little man out of paper and sent him off in the dark. The paper man came in through the roof. Then he grew, some said to the size of a cow, and lay down on you as you slept.\nIt was the summer of 1876, along the lower Yangtze. Farmers left their houses to sleep in the fields. The shops ran out of gongs. “All night long in every hamlet, was bang, bang, bang!” wrote an American missionary.\nSomebody had to be sending them. In Suzhou the governor’s officers seized a man called Feng and put him to death. Before he died he gave them two names, a husband and his wife.\nWe do not know her own name. The report calls her the wife of Hü, born Sü. At first, wrote the governor, the couple were “most stubbornly evasive”. So they were questioned again and again, “without intermission even by night”.\nIn the end she gave them a stranger from far away. He had taught her the words that send the paper men to crush people, she said, and he had given her foreign money. What was he called? She did not know. Whom had she told? Her husband, and he had told Feng. Nobody else.\nThat was all they ever had from her: a man without a name, a man already dead, and the husband they were holding.\nThe two were put to death at once, and his head was set on a pole. The province, the governor reported, had its “accustomed tranquillity” again.\nThe viceroy at Nanjing had already sent out a notice about the paper men. “Everyone talks of it,” it said, “but no one has seen it with his own eyes.”",
+     "size": 14,
      "leading": 1.33,
      "columns": 4,
      "gutter": 7,
@@ -783,7 +951,7 @@
      "color": "#faf4e6"
     },
     {
-     "id": "iiyntxyn72u",
+     "id": "psg04l9vuld",
      "type": "body",
      "x": 18,
      "y": 456.5,
@@ -808,10 +976,10 @@
    ]
   },
   {
-   "id": "8amj3xw072u",
+   "id": "4wzp0o79uld",
    "blocks": [
     {
-     "id": "4v6kl4z572u",
+     "id": "dyl8pxq3uld",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -827,14 +995,14 @@
      "color": "ink"
     },
     {
-     "id": "iinw5pmc72u",
+     "id": "j7c1nurruld",
      "type": "headline",
      "x": 10,
      "y": 18,
      "w": 312,
      "h": 66,
      "locked": false,
-     "text": "He had run over two children.\nHe had fifty days to keep them alive.",
+     "text": "His cart ran over two children.\nHe had fifty days to keep them alive.",
      "size": 40,
      "align": "left",
      "font": "headline",
@@ -846,7 +1014,7 @@
      "fit": true
     },
     {
-     "id": "umtzhvz872u",
+     "id": "xnbqj9z2uld",
      "type": "image",
      "x": 21,
      "y": 172,
@@ -867,7 +1035,7 @@
      "naturalH": 13920
     },
     {
-     "id": "y6nmmlwj72u",
+     "id": "x2cy2ogculd",
      "type": "body",
      "x": 10,
      "y": 86,
@@ -889,7 +1057,7 @@
      "color": "ink"
     },
     {
-     "id": "c9ihgm3k72u",
+     "id": "il55o42ruld",
      "type": "body",
      "x": 10,
      "y": 440,
@@ -914,10 +1082,10 @@
    ]
   },
   {
-   "id": "g6gp7lkk72u",
+   "id": "ffqbwirduld",
    "blocks": [
     {
-     "id": "gmk58q7r72u",
+     "id": "j8kiw0hmuld",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -933,7 +1101,7 @@
      "color": "ink"
     },
     {
-     "id": "8e9sewob72u",
+     "id": "xwvuj1mxuld",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -954,7 +1122,7 @@
      "naturalH": 12677
     },
     {
-     "id": "caghmg5k72u",
+     "id": "3a89tqi7uld",
      "type": "body",
      "x": 10,
      "y": 284,
@@ -977,14 +1145,14 @@
      "hyphens": false
     },
     {
-     "id": "qas98vwv72u",
+     "id": "ja03wrt9uld",
      "type": "headline",
      "x": 10,
      "y": 291,
      "w": 312,
      "h": 22,
      "locked": false,
-     "text": "The blind man put his arms round the machine.",
+     "text": "A blind fiddler heard himself on a recorder, and hugged it.",
      "size": 40,
      "align": "left",
      "font": "headline",
@@ -996,7 +1164,7 @@
      "fit": true
     },
     {
-     "id": "jb90ov3p72u",
+     "id": "h3m4c3pguld",
      "type": "headline",
      "x": 10,
      "y": 311,
@@ -1015,7 +1183,7 @@
      "fit": true
     },
     {
-     "id": "dyzz0o7g72u",
+     "id": "s1vqwymculd",
      "type": "body",
      "x": 10,
      "y": 362,
@@ -1039,10 +1207,10 @@
    ]
   },
   {
-   "id": "5tnlhs4m75s",
+   "id": "hswyg0nfule",
    "blocks": [
     {
-     "id": "wbfp67y772u",
+     "id": "x53uf3qquld",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1058,7 +1226,7 @@
      "color": "ink"
     },
     {
-     "id": "h28vtzta72u",
+     "id": "d7agfujvuld",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -1074,7 +1242,7 @@
      "frame": "none"
     },
     {
-     "id": "svok0vyi72u",
+     "id": "36tm4w4ould",
      "type": "image",
      "x": 10,
      "y": 86,
@@ -1095,7 +1263,7 @@
      "naturalH": 3496
     },
     {
-     "id": "7tzf9hry75s",
+     "id": "aekc9exuule",
      "type": "headline",
      "x": 18,
      "y": 21,
@@ -1114,7 +1282,7 @@
      "fit": true
     },
     {
-     "id": "0j14ifo775s",
+     "id": "mggf2vawule",
      "type": "headline",
      "x": 234,
      "y": 378,
@@ -1133,7 +1301,7 @@
      "fit": false
     },
     {
-     "id": "d89ew4dq75s",
+     "id": "l7119gz5ule",
      "type": "body",
      "x": 18,
      "y": 271,
@@ -1155,7 +1323,7 @@
      "color": "#faf4e6"
     },
     {
-     "id": "vv1hvkfe75s",
+     "id": "nbqcvca2ule",
      "type": "body",
      "x": 18,
      "y": 457,
@@ -1180,10 +1348,10 @@
    ]
   },
   {
-   "id": "664vqz8i75t",
+   "id": "z0at6st6ule",
    "blocks": [
     {
-     "id": "buvovvwe75s",
+     "id": "wkqj4untule",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1199,7 +1367,7 @@
      "color": "ink"
     },
     {
-     "id": "lbspl42575s",
+     "id": "evi8bb0xule",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -1221,7 +1389,7 @@
      "fold": true
     },
     {
-     "id": "tmr0l75h75t",
+     "id": "y7gova6xule",
      "type": "headline",
      "x": 213,
      "y": 181.5,
@@ -1240,7 +1408,7 @@
      "fit": false
     },
     {
-     "id": "ct4ob0di75t",
+     "id": "sp53algpule",
      "type": "headline",
      "x": 213,
      "y": 193.1,
@@ -1259,7 +1427,7 @@
      "fit": false
     },
     {
-     "id": "2to8j91a75t",
+     "id": "x7r987saule",
      "type": "deck",
      "x": 213,
      "y": 208.89999999999998,
@@ -1275,7 +1443,7 @@
      "color": "#141211"
     },
     {
-     "id": "58vwf42875t",
+     "id": "hdbewvi9ule",
      "type": "headline",
      "x": 176,
      "y": 244,
@@ -1294,7 +1462,7 @@
      "fit": false
     },
     {
-     "id": "m1psj2p475t",
+     "id": "s1yfawp1ule",
      "type": "headline",
      "x": 176,
      "y": 255.6,
@@ -1313,7 +1481,7 @@
      "fit": false
     },
     {
-     "id": "3g6mflet75t",
+     "id": "dxbk00ebule",
      "type": "deck",
      "x": 176,
      "y": 271.4,
@@ -1329,7 +1497,7 @@
      "color": "#141211"
     },
     {
-     "id": "2xxeoh7x75t",
+     "id": "pmnp0z4oule",
      "type": "headline",
      "x": 265,
      "y": 102,
@@ -1348,7 +1516,7 @@
      "fit": false
     },
     {
-     "id": "i0peb8ol75t",
+     "id": "cvoapfijule",
      "type": "headline",
      "x": 265,
      "y": 113.6,
@@ -1367,7 +1535,7 @@
      "fit": false
     },
     {
-     "id": "7jf3vjz475t",
+     "id": "dxbaytw4ule",
      "type": "deck",
      "x": 265,
      "y": 129.4,
@@ -1383,7 +1551,7 @@
      "color": "#141211"
     },
     {
-     "id": "3rev6de275t",
+     "id": "pbuiw93jule",
      "type": "headline",
      "x": 16,
      "y": 18,
@@ -1402,7 +1570,7 @@
      "fit": false
     },
     {
-     "id": "6un44l1c75t",
+     "id": "cqzb35zkule",
      "type": "deck",
      "x": 18,
      "y": 76,
@@ -1418,7 +1586,7 @@
      "color": "#141211"
     },
     {
-     "id": "enjitxhs75t",
+     "id": "rck2rwdrule",
      "type": "body",
      "x": 32,
      "y": 372,
@@ -1444,10 +1612,10 @@
    ]
   },
   {
-   "id": "pz7oo0e575t",
+   "id": "un7kcv3wule",
    "blocks": [
     {
-     "id": "83u0xpvp75t",
+     "id": "1zcoucigule",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1463,7 +1631,7 @@
      "color": "ink"
     },
     {
-     "id": "dad25gh375t",
+     "id": "z3892ru1ule",
      "type": "image",
      "x": 0,
      "y": 18,
@@ -1485,7 +1653,7 @@
      "fold": true
     },
     {
-     "id": "vxs26hol75t",
+     "id": "7ffuv9xrule",
      "type": "headline",
      "x": 54,
      "y": 130,
@@ -1504,7 +1672,7 @@
      "fit": false
     },
     {
-     "id": "z0oo5lsz75t",
+     "id": "3ee0ffntule",
      "type": "headline",
      "x": 54,
      "y": 141.6,
@@ -1523,7 +1691,7 @@
      "fit": false
     },
     {
-     "id": "mlkkx4zj75t",
+     "id": "aoykclndule",
      "type": "deck",
      "x": 54,
      "y": 157.39999999999998,
@@ -1539,7 +1707,7 @@
      "color": "#141211"
     },
     {
-     "id": "j5yo2p6375t",
+     "id": "382910fhule",
      "type": "headline",
      "x": 212,
      "y": 38,
@@ -1558,7 +1726,7 @@
      "fit": false
     },
     {
-     "id": "ehld1u0j75t",
+     "id": "nfhskvj1ule",
      "type": "headline",
      "x": 212,
      "y": 49.6,
@@ -1577,7 +1745,7 @@
      "fit": false
     },
     {
-     "id": "k9u8i6py75t",
+     "id": "voe9uk2mule",
      "type": "deck",
      "x": 212,
      "y": 65.4,
@@ -1593,7 +1761,7 @@
      "color": "#141211"
     },
     {
-     "id": "1n40ngtg75t",
+     "id": "dl77ofyvule",
      "type": "headline",
      "x": 192,
      "y": 126,
@@ -1612,7 +1780,7 @@
      "fit": false
     },
     {
-     "id": "3hnso4j275t",
+     "id": "097al87mule",
      "type": "headline",
      "x": 192,
      "y": 137.6,
@@ -1631,7 +1799,7 @@
      "fit": false
     },
     {
-     "id": "s85ur8su75t",
+     "id": "lwpvw7ldule",
      "type": "deck",
      "x": 192,
      "y": 153.39999999999998,
@@ -1647,7 +1815,7 @@
      "color": "#141211"
     },
     {
-     "id": "r21yrazk75t",
+     "id": "fw82zhepule",
      "type": "headline",
      "x": 74,
      "y": 269,
@@ -1666,7 +1834,7 @@
      "fit": false
     },
     {
-     "id": "zeqhzb2y75t",
+     "id": "tb5hrzmmule",
      "type": "headline",
      "x": 74,
      "y": 280.6,
@@ -1685,7 +1853,7 @@
      "fit": false
     },
     {
-     "id": "hktj04ac75t",
+     "id": "4h1tg4uaule",
      "type": "deck",
      "x": 74,
      "y": 296.4,
@@ -1701,7 +1869,7 @@
      "color": "#141211"
     },
     {
-     "id": "6v006u4z75t",
+     "id": "wmhyj7lcule",
      "type": "headline",
      "x": 116,
      "y": 320,
@@ -1720,7 +1888,7 @@
      "fit": false
     },
     {
-     "id": "d5mvaagb75t",
+     "id": "nwkqx923ule",
      "type": "headline",
      "x": 116,
      "y": 331.6,
@@ -1739,7 +1907,7 @@
      "fit": false
     },
     {
-     "id": "plbgjndv75t",
+     "id": "mmax5utnule",
      "type": "deck",
      "x": 116,
      "y": 347.4,
@@ -1755,7 +1923,7 @@
      "color": "#141211"
     },
     {
-     "id": "0jva29qg75t",
+     "id": "qmjg638lule",
      "type": "headline",
      "x": 255,
      "y": 254,
@@ -1774,7 +1942,7 @@
      "fit": false
     },
     {
-     "id": "xx4p7cx075t",
+     "id": "q1tws94uule",
      "type": "headline",
      "x": 255,
      "y": 265.6,
@@ -1793,7 +1961,7 @@
      "fit": false
     },
     {
-     "id": "s17c1y3575t",
+     "id": "7bdr80aqule",
      "type": "deck",
      "x": 255,
      "y": 281.4,
@@ -1809,7 +1977,7 @@
      "color": "#faf4e6"
     },
     {
-     "id": "1vuo8h6375t",
+     "id": "rgg2mu60ule",
      "type": "headline",
      "x": 255,
      "y": 288,
@@ -1828,7 +1996,7 @@
      "fit": false
     },
     {
-     "id": "w4q2m2fj75t",
+     "id": "q3zhbs4kule",
      "type": "headline",
      "x": 255,
      "y": 299.6,
@@ -1847,7 +2015,7 @@
      "fit": false
     },
     {
-     "id": "kcgn87ez75t",
+     "id": "wgtogav6ule",
      "type": "deck",
      "x": 255,
      "y": 315.4,
@@ -1863,7 +2031,7 @@
      "color": "#faf4e6"
     },
     {
-     "id": "ookg5onc75t",
+     "id": "stltbfgcule",
      "type": "headline",
      "x": 255,
      "y": 322,
@@ -1882,7 +2050,7 @@
      "fit": false
     },
     {
-     "id": "s5mbiou375t",
+     "id": "n9zvnq1bule",
      "type": "headline",
      "x": 255,
      "y": 333.6,
@@ -1901,7 +2069,7 @@
      "fit": false
     },
     {
-     "id": "j9z4qx8k75t",
+     "id": "wqanmzdeule",
      "type": "deck",
      "x": 255,
      "y": 349.4,
@@ -1917,7 +2085,7 @@
      "color": "#faf4e6"
     },
     {
-     "id": "evwe2fv775t",
+     "id": "p052k2etule",
      "type": "headline",
      "x": 10,
      "y": 18,
@@ -1938,10 +2106,10 @@
    ]
   },
   {
-   "id": "786qyo5z771",
+   "id": "72zwoemnumh",
    "blocks": [
     {
-     "id": "x9xyqain75t",
+     "id": "4mqkpwa8ule",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1957,7 +2125,7 @@
      "color": "ink"
     },
     {
-     "id": "e0bmtvl675t",
+     "id": "3m35hqszule",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -1978,14 +2146,14 @@
      "naturalH": 3871
     },
     {
-     "id": "rz0sawoi771",
+     "id": "01t8i0ynumh",
      "type": "headline",
      "x": 18,
      "y": 24,
      "w": 296,
      "h": 72,
      "locked": false,
-     "text": "The ambulance would not stop.\nNot even at the driver’s own door.",
+     "text": "The ambulance drove past the wounded,\nand past the driver’s own front door.",
      "size": 40,
      "align": "left",
      "font": "headline",
@@ -1997,7 +2165,7 @@
      "fit": true
     },
     {
-     "id": "lc77jv73771",
+     "id": "76u6bn9sumh",
      "type": "deck",
      "x": 18,
      "y": 90,
@@ -2013,7 +2181,7 @@
      "color": "ink"
     },
     {
-     "id": "igelyex8771",
+     "id": "xify7klmumh",
      "type": "body",
      "x": 32,
      "y": 118,
@@ -2035,7 +2203,7 @@
      "color": "ink"
     },
     {
-     "id": "nbflyp63771",
+     "id": "nyb144ujumh",
      "type": "body",
      "x": 69,
      "y": 184,
@@ -2057,7 +2225,7 @@
      "color": "ink"
     },
     {
-     "id": "0u5b63xa771",
+     "id": "c09wywfiumh",
      "type": "body",
      "x": 107,
      "y": 257,
@@ -2079,7 +2247,7 @@
      "color": "ink"
     },
     {
-     "id": "pcfdcmcg771",
+     "id": "yvgqdvogumh",
      "type": "body",
      "x": 18,
      "y": 445,
@@ -2104,10 +2272,10 @@
    ]
   },
   {
-   "id": "iwzfyrtb771",
+   "id": "8kdln6v1umh",
    "blocks": [
     {
-     "id": "q3azds15771",
+     "id": "f0hxgibzumh",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2123,7 +2291,7 @@
      "color": "ink"
     },
     {
-     "id": "r4pr95jc771",
+     "id": "ieut11ufumh",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -2144,7 +2312,7 @@
      "naturalH": 21454
     },
     {
-     "id": "ngx9ygvf771",
+     "id": "7jqmus1zumh",
      "type": "headline",
      "x": 18,
      "y": 21,
@@ -2164,14 +2332,14 @@
      "maxSize": 96
     },
     {
-     "id": "phfstjsr771",
+     "id": "rni98v69umh",
      "type": "headline",
      "x": 18,
      "y": 224,
      "w": 206,
      "h": 34,
      "locked": false,
-     "text": "They were joking.",
+     "text": "The two friends were joking.",
      "size": 40,
      "align": "left",
      "font": "headline",
@@ -2183,7 +2351,7 @@
      "fit": true
     },
     {
-     "id": "gvfxjppc771",
+     "id": "twukc6ulumh",
      "type": "body",
      "x": 18,
      "y": 262,
@@ -2205,7 +2373,7 @@
      "color": "ink"
     },
     {
-     "id": "trjs3zcu771",
+     "id": "1ffcf9hmumh",
      "type": "image",
      "x": 18,
      "y": 388,
@@ -2226,14 +2394,14 @@
      "naturalH": 3397
     },
     {
-     "id": "51ahl79h771",
+     "id": "ujbpj1d7umh",
      "type": "headline",
      "x": 134,
      "y": 397,
      "w": 124,
      "h": 34,
      "locked": false,
-     "text": "“To see the bracelets\nis to see your mother.”",
+     "text": "“To see them is like\nseeing your mother.”",
      "size": 38,
      "align": "left",
      "font": "headline",
@@ -2245,7 +2413,7 @@
      "fit": false
     },
     {
-     "id": "at1dhj2g771",
+     "id": "2mlavh1sumh",
      "type": "body",
      "x": 134,
      "y": 432,
@@ -2267,7 +2435,7 @@
      "color": "ink"
     },
     {
-     "id": "sld4vvrb771",
+     "id": "a1c5of4kumh",
      "type": "body",
      "x": 134,
      "y": 455,
@@ -2292,10 +2460,10 @@
    ]
   },
   {
-   "id": "dtu6h9ji77t",
+   "id": "61rpsmbrun7",
    "blocks": [
     {
-     "id": "mcwx6de9771",
+     "id": "geygxmagumh",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2311,7 +2479,7 @@
      "color": "ink"
     },
     {
-     "id": "c565z454771",
+     "id": "uzx9evfoumh",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -2327,7 +2495,7 @@
      "frame": "none"
     },
     {
-     "id": "rbgdc85z771",
+     "id": "2035ysdvumh",
      "type": "headline",
      "x": 18,
      "y": 21,
@@ -2347,7 +2515,7 @@
      "maxSize": 108
     },
     {
-     "id": "6ur71bqd771",
+     "id": "vhobsmgfumh",
      "type": "image",
      "x": 18,
      "y": 143,
@@ -2368,7 +2536,7 @@
      "naturalH": 8393
     },
     {
-     "id": "h1win2bw771",
+     "id": "uoliykcfumh",
      "type": "body",
      "x": 18,
      "y": 322,
@@ -2390,14 +2558,14 @@
      "color": "#faf4e6"
     },
     {
-     "id": "jqg7u20u771",
+     "id": "g5ifz2duumh",
      "type": "headline",
      "x": 186,
      "y": 324,
      "w": 128,
      "h": 26,
      "locked": false,
-     "text": "He never got it.",
+     "text": "The letter never reached him.",
      "size": 40,
      "align": "left",
      "font": "headline",
@@ -2409,7 +2577,7 @@
      "fit": true
     },
     {
-     "id": "qdgfhf2z771",
+     "id": "a52ss7ebumh",
      "type": "image",
      "x": 180,
      "y": 355,
@@ -2430,7 +2598,7 @@
      "naturalH": 840
     },
     {
-     "id": "xskfkv4b77t",
+     "id": "10ejzhk9un6",
      "type": "body",
      "x": 186,
      "y": 404,
@@ -2452,7 +2620,7 @@
      "color": "#faf4e6"
     },
     {
-     "id": "vzwm9zjo77t",
+     "id": "1szawb6lun7",
      "type": "body",
      "x": 186,
      "y": 445,
@@ -2477,10 +2645,10 @@
    ]
   },
   {
-   "id": "szw0e5mn77t",
+   "id": "ja0nejp0un7",
    "blocks": [
     {
-     "id": "r8bjpjtk77t",
+     "id": "oaekw98dun7",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2496,14 +2664,14 @@
      "color": "ink"
     },
     {
-     "id": "90odevde77t",
+     "id": "vocenvqmun7",
      "type": "headline",
      "x": 18,
      "y": 20,
      "w": 296,
      "h": 56,
      "locked": false,
-     "text": "This is a contract with a cat.\nTwo gods are the witnesses.",
+     "text": "This is a contract for a cat.\nTwo gods are the witnesses.",
      "size": 40,
      "align": "left",
      "font": "headline",
@@ -2515,7 +2683,7 @@
      "fit": true
     },
     {
-     "id": "9bfxds4y77t",
+     "id": "6i076zj1un7",
      "type": "image",
      "x": 22,
      "y": 75,
@@ -2536,7 +2704,7 @@
      "naturalH": 13296
     },
     {
-     "id": "didi176e77t",
+     "id": "9dkg3n3sun7",
      "type": "image",
      "x": 12,
      "y": 360,
@@ -2557,7 +2725,7 @@
      "naturalH": 4736
     },
     {
-     "id": "kxj055ss77t",
+     "id": "w0kd9iimun7",
      "type": "image",
      "x": 308,
      "y": 360,
@@ -2578,7 +2746,7 @@
      "naturalH": 4736
     },
     {
-     "id": "naeyqqfa77t",
+     "id": "17m7piz5un7",
      "type": "headline",
      "x": 34,
      "y": 356,
@@ -2597,14 +2765,14 @@
      "fit": true
     },
     {
-     "id": "n8jxj3eb77t",
+     "id": "imkty043un7",
      "type": "body",
      "x": 34,
      "y": 381,
      "w": 264,
      "h": 74,
      "locked": false,
-     "text": "“One cat, black and spotted. It used to live in the West, in front of the buddhas. The monk Tripitaka brought it home and raised it, to guard the holy books. It is sold by So-and-so to a neighbour, and the money has been paid.\nFrom now on the cat shall patrol the grain and never tire. It shall catch the thieving rats and never rest. It shall not hurt the hens or the other animals. It shall not steal food of any kind. It shall stay at home day and night and look after things. It shall not wander off to the east side or the west. If it breaks these rules and runs away, it shall be brought into the hall and whipped.”\nThis was printed in a Chinese almanac about seven hundred years ago. There were contracts for buying other animals too. Only the cat’s had a portrait, a list of rules and two gods: the King Father of the East, to see that it did not go south, and the Queen Mother of the West, to see that it did not stray north.\nA later almanac explains how to get the cat home. Carry it in a bucket or a bag, and let nobody see. Have it bow to the hall and to the stove. Plant a chopstick in a heap of earth, so that it will not dirty the house. Then put it to bed.\nA few hundred years later the contract is hardly to be found in the almanacs. Perhaps, says the historian Li Renyuan, people had failed for so long that they gave up, and became the cat’s slaves.",
+     "text": "“One cat, black and spotted. It used to live in the West, in front of the buddhas. The monk Tripitaka brought it home and raised it, to guard the holy books. It is sold by So-and-so to a neighbour, and the money has been paid.\nFrom now on the cat shall patrol the grain and never tire. It shall catch the thieving rats and never rest. It shall not hurt the hens or the other animals. It shall not steal food of any kind. It shall stay at home day and night and look after things. It shall not wander off to the east side or the west. If for any reason it runs away, it shall own up in front of the hall and be whipped.”\nThis was printed in a Chinese almanac about seven hundred years ago. There were contracts for buying other animals too. Only the cat’s had a portrait, a list of rules and two gods: the King Father of the East, to see that it did not go south, and the Queen Mother of the West, to see that it did not stray north. That shut the last two sides.\nA later almanac explains how to get the cat home. Carry it in a bucket or a bag, and let nobody see. Have it bow to the hall and to the stove. Plant a chopstick in a heap of earth, so that it will not dirty the house. Then put it to bed.\nA few hundred years later the contract is hardly to be found in the almanacs. Perhaps, says the historian Li Renyuan, people had failed for so long that they gave up, and became the cat’s slaves.",
      "size": 13,
      "leading": 1.29,
      "columns": 4,
@@ -2619,7 +2787,7 @@
      "color": "ink"
     },
     {
-     "id": "ywewsfzl77t",
+     "id": "r6grti4bun7",
      "type": "body",
      "x": 34,
      "y": 456,
@@ -2644,10 +2812,10 @@
    ]
   },
   {
-   "id": "k9ey5h7f77t",
+   "id": "evnzfdkfun7",
    "blocks": [
     {
-     "id": "2g7cp7tc77t",
+     "id": "mus6iwf4un7",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2663,14 +2831,14 @@
      "color": "ink"
     },
     {
-     "id": "t4bof96g77t",
+     "id": "nvo6gl9vun7",
      "type": "headline",
      "x": 10,
      "y": 18,
      "w": 312,
      "h": 62,
      "locked": false,
-     "text": "Two friends came to supper.\nIt turned out to be the wedding.",
+     "text": "The guests had finished supper\nbefore they heard it was a wedding.",
      "size": 40,
      "align": "left",
      "font": "headline",
@@ -2682,7 +2850,7 @@
      "fit": true
     },
     {
-     "id": "ndmzw9p577t",
+     "id": "2vhs9n9kun7",
      "type": "body",
      "x": 10,
      "y": 84,
@@ -2704,7 +2872,7 @@
      "color": "ink"
     },
     {
-     "id": "i3ehkl5j77t",
+     "id": "pb9dd2raun7",
      "type": "image",
      "x": 10,
      "y": 167,
@@ -2725,14 +2893,14 @@
      "naturalH": 4027
     },
     {
-     "id": "m3tt43cr77t",
+     "id": "k4yw0ur9un7",
      "type": "headline",
      "x": 10,
      "y": 253.5,
      "w": 312,
      "h": 15,
      "locked": false,
-     "text": "He could cook one dish. For six eggs, he needed [red]seven.[/]",
+     "text": "He could cook one dish, and for six eggs he needed [red]seven.[/]",
      "size": 39.6,
      "align": "left",
      "font": "headline",
@@ -2744,7 +2912,7 @@
      "fit": false
     },
     {
-     "id": "49yo8t5p77t",
+     "id": "44mphz2run7",
      "type": "body",
      "x": 10,
      "y": 272,
@@ -2766,7 +2934,7 @@
      "color": "ink"
     },
     {
-     "id": "ixr4xxuf77t",
+     "id": "z30gxvt3un7",
      "type": "body",
      "x": 10,
      "y": 360,
@@ -2789,7 +2957,7 @@
      "hyphens": false
     },
     {
-     "id": "dujux00g77t",
+     "id": "or7sy9irun7",
      "type": "headline",
      "x": 172,
      "y": 271,
@@ -2808,7 +2976,7 @@
      "fit": false
     },
     {
-     "id": "vh3np44g77t",
+     "id": "jifo138pun7",
      "type": "body",
      "x": 172,
      "y": 283,
@@ -2830,7 +2998,7 @@
      "color": "ink"
     },
     {
-     "id": "53qsa7u377t",
+     "id": "nu7ezldgun7",
      "type": "box",
      "x": 10,
      "y": 367,
@@ -2846,14 +3014,14 @@
      "frame": "none"
     },
     {
-     "id": "7p6yupbe77t",
+     "id": "bdu3znh8un7",
      "type": "headline",
      "x": 15,
      "y": 370,
      "w": 302,
      "h": 14,
      "locked": false,
-     "text": "October. Please keep four Fridays free.",
+     "text": "Four reasons to go out on a Friday this October.",
      "size": 34,
      "align": "left",
      "font": "headline",
@@ -2865,7 +3033,7 @@
      "fit": false
     },
     {
-     "id": "kjate4z877t",
+     "id": "s48ayuowun7",
      "type": "headline",
      "x": 15,
      "y": 384.5,
@@ -2884,7 +3052,7 @@
      "fit": false
     },
     {
-     "id": "n2xem5u977t",
+     "id": "m0qu7mp4un7",
      "type": "body",
      "x": 31,
      "y": 391.5,
@@ -2908,14 +3076,14 @@
      "align": "left"
     },
     {
-     "id": "i29pul7q77t",
+     "id": "itosoyhfun7",
      "type": "body",
      "x": 15,
      "y": 415,
      "w": 69,
      "h": 48,
      "locked": false,
-     "text": "Climb a hill. China has done it on this day for well over a thousand years. Wang Wei, a homesick boy, once pictured his brothers up there, “each with his sprig of dogwood, and one too few”. So ring up the one who is missing.",
+     "text": "Climb a hill. China has done it on this day for well over a thousand years. Wang Wei, a homesick boy, once pictured his brothers up there, each wearing a scented sprig, and one brother short. So ring up the one who is missing.",
      "size": 13.2,
      "leading": 1.29,
      "columns": 1,
@@ -2930,7 +3098,7 @@
      "color": "#faf4e6"
     },
     {
-     "id": "qelv3b3n77t",
+     "id": "qzgxkiotun7",
      "type": "headline",
      "x": 91,
      "y": 384.5,
@@ -2949,7 +3117,7 @@
      "fit": false
     },
     {
-     "id": "vrcvhhy677t",
+     "id": "rq7ermjeun7",
      "type": "body",
      "x": 121,
      "y": 391.5,
@@ -2973,7 +3141,7 @@
      "align": "left"
     },
     {
-     "id": "30ve0tbc77t",
+     "id": "qu1ynzprun7",
      "type": "body",
      "x": 91,
      "y": 415,
@@ -2995,7 +3163,7 @@
      "color": "#faf4e6"
     },
     {
-     "id": "eb2b582c77t",
+     "id": "5qqkh8ynun7",
      "type": "headline",
      "x": 167,
      "y": 384.5,
@@ -3014,7 +3182,7 @@
      "fit": false
     },
     {
-     "id": "py5ozmvf77t",
+     "id": "bm59aabnun7",
      "type": "body",
      "x": 197,
      "y": 391.5,
@@ -3038,7 +3206,7 @@
      "align": "left"
     },
     {
-     "id": "gd7ojbyr77t",
+     "id": "l1ez116bun7",
      "type": "body",
      "x": 167,
      "y": 415,
@@ -3060,7 +3228,7 @@
      "color": "#faf4e6"
     },
     {
-     "id": "8xqcibhj77t",
+     "id": "nddj4jn0un7",
      "type": "headline",
      "x": 243,
      "y": 384.5,
@@ -3079,7 +3247,7 @@
      "fit": false
     },
     {
-     "id": "yhuj8dgj77t",
+     "id": "ix1h8xb9un7",
      "type": "body",
      "x": 273,
      "y": 391.5,
@@ -3103,7 +3271,7 @@
      "align": "left"
     },
     {
-     "id": "kx8eo66c77t",
+     "id": "6nzj67tgun7",
      "type": "body",
      "x": 243,
      "y": 415,
@@ -3127,10 +3295,10 @@
    ]
   },
   {
-   "id": "hbygmdt677x",
+   "id": "nvtevkmyuna",
    "blocks": [
     {
-     "id": "8lxgc4qb77t",
+     "id": "2spezk4xun7",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3146,7 +3314,7 @@
      "color": "ink"
     },
     {
-     "id": "hak8r6z777t",
+     "id": "juvvgoz8un7",
      "type": "image",
      "x": 214,
      "y": 18,
@@ -3167,14 +3335,14 @@
      "naturalH": 21460
     },
     {
-     "id": "rkqw192u77t",
+     "id": "p36mx6vhun7",
      "type": "headline",
      "x": 10,
      "y": 18,
      "w": 196,
      "h": 96,
      "locked": false,
-     "text": "How many came\nto dinner? Count\n=the bowls.",
+     "text": "She washed 65\nbowls. How many\n=came to dinner?",
      "size": 40,
      "align": "left",
      "font": "headline",
@@ -3186,7 +3354,7 @@
      "fit": true
     },
     {
-     "id": "28yq42ov77t",
+     "id": "o68gpr31un7",
      "type": "headline",
      "x": 10,
      "y": 114,
@@ -3205,14 +3373,14 @@
      "fit": false
     },
     {
-     "id": "vnrh4mp777t",
+     "id": "mv05s4o3un7",
      "type": "body",
      "x": 10,
      "y": 152,
      "w": 196,
      "h": 5,
      "locked": false,
-     "text": "From Master Sun’s Arithmetic, a Chinese schoolbook some sixteen hundred years old.",
+     "text": "From Master Sun’s Arithmetic, a Chinese book of sums some sixteen hundred years old.",
      "size": 8.4,
      "leading": 1.35,
      "columns": 1,
@@ -3228,7 +3396,7 @@
      "hyphens": false
     },
     {
-     "id": "zngac7ks77t",
+     "id": "x50faquyun7",
      "type": "rule",
      "x": 10,
      "y": 160,
@@ -3241,7 +3409,7 @@
      "color": "#141211"
     },
     {
-     "id": "nesd2yz577t",
+     "id": "5e820btaun7",
      "type": "image",
      "x": 10,
      "y": 166,
@@ -3262,14 +3430,14 @@
      "naturalH": 4512
     },
     {
-     "id": "0asepr5n77t",
+     "id": "1olm91yhun7",
      "type": "headline",
      "x": 110,
      "y": 165,
      "w": 96,
      "h": 28,
      "locked": false,
-     "text": "Four coins. One gap. Trap your friend.",
+     "text": "Can you trap a friend with two coins?",
      "size": 31,
      "align": "left",
      "font": "headline",
@@ -3281,7 +3449,7 @@
      "fit": false
     },
     {
-     "id": "kx4j00fv77t",
+     "id": "au69h6gjun7",
      "type": "body",
      "x": 110,
      "y": 194,
@@ -3303,7 +3471,7 @@
      "color": "ink"
     },
     {
-     "id": "fofclq4977t",
+     "id": "x05wv41gun7",
      "type": "rule",
      "x": 10,
      "y": 267,
@@ -3316,7 +3484,7 @@
      "color": "#141211"
     },
     {
-     "id": "1yhcy4rc77t",
+     "id": "d3hqwvrxun7",
      "type": "headline",
      "x": 10,
      "y": 272,
@@ -3335,14 +3503,14 @@
      "fit": false
     },
     {
-     "id": "p5o1b0vg77t",
+     "id": "ymd7srnnun7",
      "type": "body",
      "x": 10,
      "y": 308,
      "w": 94,
      "h": 74,
      "locked": false,
-     "text": "In one of China’s best-loved novels, The Dream of the Red Chamber, a boy called Jia Huan sends a riddle to his sister, the Emperor’s consort. Back comes a eunuch. This one makes no sense, he says. Her ladyship could not guess it, and she would like to know what it is.\n“Big Brother has only eight corners.\nSecond Brother has only two horns.\nBig Brother just sits on the bed.\nSecond Brother likes to squat on the roof.”",
+     "text": "In one of China’s best-loved novels, The Dream of the Red Chamber, a boy called Jia Huan sends a riddle to his half-sister, the Emperor’s consort. Back comes a eunuch. This one makes no sense, he says. Her ladyship has not guessed it, and she would like to know what it is.\n“Big Brother has only eight corners.\nSecond Brother has only two horns.\nBig Brother just sits on the bed.\nSecond Brother likes to squat on the roof.”",
      "size": 13.4,
      "leading": 1.3,
      "columns": 1,
@@ -3357,7 +3525,7 @@
      "color": "ink"
     },
     {
-     "id": "11u7jkyb77u",
+     "id": "2dyrg8avun7",
      "type": "headline",
      "x": 112,
      "y": 272,
@@ -3376,7 +3544,7 @@
      "fit": false
     },
     {
-     "id": "p1vu4tf877u",
+     "id": "coxw4gk1un7",
      "type": "body",
      "x": 112,
      "y": 299,
@@ -3398,7 +3566,7 @@
      "color": "ink"
     },
     {
-     "id": "ikbwroef77u",
+     "id": "8umbx5g9un7",
      "type": "rule",
      "x": 10,
      "y": 386,
@@ -3411,7 +3579,7 @@
      "color": "#141211"
     },
     {
-     "id": "qcipa5gd77u",
+     "id": "wmwc152pun7",
      "type": "headline",
      "x": 10,
      "y": 391,
@@ -3430,7 +3598,7 @@
      "fit": false
     },
     {
-     "id": "gu9tnrwy77u",
+     "id": "v2l448jvun7",
      "type": "body",
      "x": 10,
      "y": 406,
@@ -3452,7 +3620,7 @@
      "color": "ink"
     },
     {
-     "id": "nkmf3w7x77u",
+     "id": "phddhdc5un7",
      "type": "image",
      "x": 112,
      "y": 392,
@@ -3473,7 +3641,7 @@
      "naturalH": 778
     },
     {
-     "id": "himhx39d77x",
+     "id": "0dxbo173una",
      "type": "body",
      "x": 170,
      "y": 392,
@@ -3499,10 +3667,10 @@
    ]
   },
   {
-   "id": "3fndfz6y7aw",
+   "id": "6c19fg0vupt",
    "blocks": [
     {
-     "id": "bu83bwfz77x",
+     "id": "7nta00mkuna",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3518,7 +3686,7 @@
      "color": "ink"
     },
     {
-     "id": "1u7p4avg77x",
+     "id": "qwkuxk3quna",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -3534,14 +3702,14 @@
      "frame": "none"
     },
     {
-     "id": "7ty4ph8t77x",
+     "id": "cb7uan24una",
      "type": "headline",
      "x": 18,
      "y": 19,
      "w": 296,
      "h": 74,
      "locked": false,
-     "text": "They knocked nine times.\nTen knocks came back.",
+     "text": "Nine knocks went down the mine.\nTen knocks came back.",
      "size": 40,
      "align": "left",
      "font": "headline",
@@ -3553,7 +3721,7 @@
      "fit": true
     },
     {
-     "id": "tcj0nj7b77x",
+     "id": "95iqw6s2una",
      "type": "image",
      "x": 138,
      "y": 79,
@@ -3574,7 +3742,7 @@
      "naturalH": 5433
     },
     {
-     "id": "go0x207p7ar",
+     "id": "rh08w1fzupp",
      "type": "image",
      "x": 18,
      "y": 98,
@@ -3595,7 +3763,7 @@
      "naturalH": 1055
     },
     {
-     "id": "9325ayr97ar",
+     "id": "dotg26xzupp",
      "type": "headline",
      "x": 18,
      "y": 128,
@@ -3614,7 +3782,7 @@
      "fit": false
     },
     {
-     "id": "vu3aeeup7ar",
+     "id": "q00na6vxupp",
      "type": "headline",
      "x": 18,
      "y": 202,
@@ -3633,7 +3801,7 @@
      "fit": false
     },
     {
-     "id": "pdts58ul7ar",
+     "id": "fh41wmsvupp",
      "type": "headline",
      "x": 18,
      "y": 267,
@@ -3652,7 +3820,7 @@
      "fit": false
     },
     {
-     "id": "pz6lec5r7ar",
+     "id": "aqhekxhgupp",
      "type": "headline",
      "x": 18,
      "y": 290,
@@ -3671,7 +3839,7 @@
      "fit": true
     },
     {
-     "id": "1xxirbrs7ar",
+     "id": "64lj1qf1upp",
      "type": "headline",
      "x": 18,
      "y": 330,
@@ -3690,7 +3858,7 @@
      "fit": false
     },
     {
-     "id": "5zidq2rn7ar",
+     "id": "3tvp2h91upp",
      "type": "body",
      "x": 18,
      "y": 344,
@@ -3714,7 +3882,7 @@
      "align": "left"
     },
     {
-     "id": "t0b6bion7ar",
+     "id": "pttnlkvsupp",
      "type": "headline",
      "x": 10,
      "y": 362,
@@ -3733,14 +3901,14 @@
      "fit": false
     },
     {
-     "id": "3tp0g99a7ar",
+     "id": "hez5yk7lupp",
      "type": "headline",
      "x": 10,
      "y": 397,
      "w": 72,
      "h": 40,
      "locked": false,
-     "text": "The Devil sank through the stage. The audience had no idea.",
+     "text": "The Devil sank through the stage. The singer never sang again.",
      "size": 24,
      "align": "left",
      "font": "headline",
@@ -3752,14 +3920,14 @@
      "fit": false
     },
     {
-     "id": "wqg8ni617ar",
+     "id": "iionbnxlupp",
      "type": "headline",
      "x": 10,
      "y": 442,
      "w": 72,
      "h": 23,
      "locked": false,
-     "text": "The rope broke. They fetched another.",
+     "text": "The rope broke at his hanging. They fetched another.",
      "size": 24,
      "align": "left",
      "font": "headline",
@@ -3771,7 +3939,7 @@
      "fit": false
     },
     {
-     "id": "0b6ar31s7ar",
+     "id": "lzlmdudnupp",
      "type": "headline",
      "x": 90,
      "y": 362,
@@ -3790,7 +3958,7 @@
      "fit": false
     },
     {
-     "id": "m1t22wih7ar",
+     "id": "5nhwx27nupp",
      "type": "headline",
      "x": 170,
      "y": 362,
@@ -3809,7 +3977,7 @@
      "fit": false
     },
     {
-     "id": "95xajxoz7ar",
+     "id": "yiub4ar0upp",
      "type": "headline",
      "x": 250,
      "y": 362,
@@ -3828,7 +3996,7 @@
      "fit": false
     },
     {
-     "id": "e5j66q8l7ar",
+     "id": "49ttjis5upp",
      "type": "body",
      "x": 90,
      "y": 375,
@@ -3850,7 +4018,7 @@
      "color": "ink"
     },
     {
-     "id": "x5oli4c07ar",
+     "id": "9pv70vd7upp",
      "type": "body",
      "x": 170,
      "y": 375,
@@ -3872,7 +4040,7 @@
      "color": "ink"
     },
     {
-     "id": "qnmzolow7ar",
+     "id": "l1ekadw2upp",
      "type": "image",
      "x": 170,
      "y": 402,
@@ -3893,7 +4061,7 @@
      "naturalH": 566
     },
     {
-     "id": "07i098267aw",
+     "id": "9fmk2lbwupt",
      "type": "body",
      "x": 170,
      "y": 456.2,
@@ -3917,7 +4085,7 @@
      "align": "left"
     },
     {
-     "id": "ieqfyyv57aw",
+     "id": "bzkr12mjupt",
      "type": "body",
      "x": 250,
      "y": 375,
@@ -3943,6 +4111,6 @@
  ],
  "library": {
   "key": "010-china",
-  "revision": "2026-12-30T18:51:33Z"
+  "revision": "2026-12-30T19:27:50Z"
  }
 }

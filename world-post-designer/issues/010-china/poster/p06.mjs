@@ -5,7 +5,7 @@ export default [
   fol('Three minutes. Then go and find the tune.'),
   pic('n06-wire', 10, 18, 312, 264),
   note('This picture is one line. It never breaks. It is 183 metres long: about as much steel wire as ran through such a machine in five minutes. The man is nobody’s likeness. Drawn by The World Post.', 10, 284, 312, 6),
-  head('The blind man put his arms round the machine.', 10, 291, 312, 22),
+  head('A blind fiddler heard himself on a recorder, and hugged it.', 10, 291, 312, 22),
   head('“That’s me playing!”', 10, 311, 312, 50, { color: RED }),
   text(['At half past seven in the evening on 2 September 1950, in a room in the town of Wuxi, a professor was waiting to record a blind man on a steel wire. The man came in washed and neatly dressed, with a lute on his back. He did not own a fiddle. The one he was going to play came from a shop.',
     'His name was Hua Yanjun, but the town called him A Bing. He played in its streets at night, walking. There was one tune that Li Songshou, the boy next door, had learned just by listening. What was it called? Nothing, said A Bing. He was only scraping about.',
