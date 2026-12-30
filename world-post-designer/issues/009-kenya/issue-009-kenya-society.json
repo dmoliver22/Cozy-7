@@ -14,10 +14,10 @@
  "accent": "#0E7C7B",
  "pages": [
   {
-   "id": "056uqgdzkvx",
+   "id": "qc66yuwalpy",
    "blocks": [
     {
-     "id": "70z8trwjkvy",
+     "id": "rfnyw1iflq0",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -33,7 +33,7 @@
      "color": "ink"
     },
     {
-     "id": "w0a6n86ckvy",
+     "id": "jlnz2fxrlq0",
      "type": "masthead",
      "x": 10,
      "y": 10,
@@ -51,7 +51,7 @@
      "color": "ink"
     },
     {
-     "id": "irgvs8oykvy",
+     "id": "rq5vryiblq0",
      "type": "edition",
      "x": 10,
      "y": 58,
@@ -67,7 +67,7 @@
      "align": "left"
     },
     {
-     "id": "21ey7ckmkvy",
+     "id": "cr22sa1ilq0",
      "type": "dateline",
      "x": 10,
      "y": 116,
@@ -82,7 +82,7 @@
      "align": "left"
     },
     {
-     "id": "bmqy7elwkvy",
+     "id": "8xn3on04lq0",
      "type": "headline",
      "x": 10,
      "y": 123.5,
@@ -100,7 +100,7 @@
      "color": "ink"
     },
     {
-     "id": "tauh0ngskvy",
+     "id": "1z2fdqaxlq0",
      "type": "deck",
      "x": 10,
      "y": 185,
@@ -116,7 +116,7 @@
      "color": "ink"
     },
     {
-     "id": "kg4n9suokvy",
+     "id": "5cyrc0rblq0",
      "type": "body",
      "x": 10,
      "y": 202,
@@ -138,7 +138,7 @@
      "color": "ink"
     },
     {
-     "id": "amytl3r5kvy",
+     "id": "lan3guiblq0",
      "type": "image",
      "x": 168,
      "y": 60,
@@ -160,7 +160,7 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p01-maathai. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "guw67hc1kvy",
+     "id": "a3igam2jlq0",
      "type": "headline",
      "x": 168,
      "y": 322,
@@ -178,7 +178,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "5fdxuw8gkvy",
+     "id": "w8usmr92lq0",
      "type": "body",
      "x": 168,
      "y": 370.5,
@@ -200,7 +200,7 @@
      "color": "ink"
     },
     {
-     "id": "5sbjv5y1kvy",
+     "id": "szo8jkfglq0",
      "type": "image",
      "x": 10,
      "y": 381,
@@ -221,7 +221,7 @@
      "naturalH": 236
     },
     {
-     "id": "sddf2f91kvy",
+     "id": "akvwmvwqlq0",
      "type": "rule",
      "x": 10,
      "y": 401,
@@ -234,7 +234,7 @@
      "color": "ink"
     },
     {
-     "id": "gb0l6c44kvy",
+     "id": "4f4ifewklq0",
      "type": "body",
      "x": 10,
      "y": 402.4,
@@ -256,7 +256,7 @@
      "color": "#6b665c"
     },
     {
-     "id": "6b69pbhbkvy",
+     "id": "hv523upflq0",
      "type": "image",
      "x": 10,
      "y": 409,
@@ -277,7 +277,7 @@
      "naturalH": 487
     },
     {
-     "id": "bb8411afkvy",
+     "id": "iz6pfyq9lq1",
      "type": "kicker",
      "x": 42,
      "y": 408.5,
@@ -292,7 +292,7 @@
      "font": "label"
     },
     {
-     "id": "tt7ny8thkvy",
+     "id": "0oagsbi8lq1",
      "type": "headline",
      "x": 42,
      "y": 418,
@@ -310,7 +310,7 @@
      "color": "ink"
     },
     {
-     "id": "exwghacukvy",
+     "id": "h7z8xhdrlq1",
      "type": "kicker",
      "x": 42,
      "y": 444.4,
@@ -325,7 +325,7 @@
      "font": "label"
     },
     {
-     "id": "44ayg137kvy",
+     "id": "cxinf0grlq1",
      "type": "image",
      "x": 89,
      "y": 409,
@@ -346,7 +346,7 @@
      "naturalH": 487
     },
     {
-     "id": "w6wy938dkvy",
+     "id": "26mhsknilq1",
      "type": "kicker",
      "x": 121,
      "y": 408.5,
@@ -361,7 +361,7 @@
      "font": "label"
     },
     {
-     "id": "820bxuqykvy",
+     "id": "1nlzg9ozlq1",
      "type": "headline",
      "x": 121,
      "y": 418,
@@ -379,7 +379,7 @@
      "color": "ink"
     },
     {
-     "id": "ho9a173zkvy",
+     "id": "t9r77at5lq1",
      "type": "kicker",
      "x": 121,
      "y": 444.4,
@@ -394,7 +394,7 @@
      "font": "label"
     },
     {
-     "id": "4yiw3r39kvy",
+     "id": "b1m7qojilq1",
      "type": "image",
      "x": 168,
      "y": 409,
@@ -415,7 +415,7 @@
      "naturalH": 487
     },
     {
-     "id": "mian58h5kvy",
+     "id": "0lt13arqlq1",
      "type": "kicker",
      "x": 200,
      "y": 408.5,
@@ -430,7 +430,7 @@
      "font": "label"
     },
     {
-     "id": "8gkwfxv1kvy",
+     "id": "zhup1ss5lq1",
      "type": "headline",
      "x": 200,
      "y": 418,
@@ -448,7 +448,7 @@
      "color": "ink"
     },
     {
-     "id": "0pvlfiffkvy",
+     "id": "umzfw1v4lq1",
      "type": "kicker",
      "x": 200,
      "y": 444.4,
@@ -463,7 +463,7 @@
      "font": "label"
     },
     {
-     "id": "n225z0jfkvy",
+     "id": "qwl3kfp1lq1",
      "type": "image",
      "x": 247,
      "y": 409,
@@ -485,7 +485,7 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p01-keino. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "mlkq705zkvy",
+     "id": "9handebplq1",
      "type": "kicker",
      "x": 279,
      "y": 408.5,
@@ -500,7 +500,7 @@
      "font": "label"
     },
     {
-     "id": "qkz7nnv6kvy",
+     "id": "86jih1a7lq1",
      "type": "headline",
      "x": 279,
      "y": 418,
@@ -518,7 +518,7 @@
      "color": "ink"
     },
     {
-     "id": "c18vcg65kvy",
+     "id": "5onra6ltlq1",
      "type": "kicker",
      "x": 279,
      "y": 444.4,
@@ -533,7 +533,7 @@
      "font": "label"
     },
     {
-     "id": "xhu2lrtzkvy",
+     "id": "ku5j1nshlq1",
      "type": "rule",
      "x": 10,
      "y": 453.5,
@@ -546,7 +546,7 @@
      "color": "ink"
     },
     {
-     "id": "0gw2z3i0kvy",
+     "id": "shg16w4alq1",
      "type": "body",
      "x": 10,
      "y": 456,
@@ -570,10 +570,10 @@
    ]
   },
   {
-   "id": "2i679fiakvx",
+   "id": "89sk9xgelpy",
    "blocks": [
     {
-     "id": "31f65uofkvy",
+     "id": "l8r42n4qlq1",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -589,7 +589,7 @@
      "color": "ink"
     },
     {
-     "id": "huy2abmqkvy",
+     "id": "9m79we9hlq1",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -605,7 +605,7 @@
      "font": "label"
     },
     {
-     "id": "btxcyaaikvy",
+     "id": "m8tsr88vlq1",
      "type": "headline",
      "x": 10,
      "y": 37,
@@ -623,7 +623,7 @@
      "color": "ink"
     },
     {
-     "id": "yksbg0ehkvy",
+     "id": "39xqokqulq1",
      "type": "deck",
      "x": 10,
      "y": 96,
@@ -639,7 +639,7 @@
      "color": "ink"
     },
     {
-     "id": "xuq9gte3kvy",
+     "id": "shxfr6vrlq1",
      "type": "body",
      "x": 10,
      "y": 111,
@@ -661,7 +661,7 @@
      "color": "ink"
     },
     {
-     "id": "h1c531fjkvy",
+     "id": "xmiqzumulq1",
      "type": "headline",
      "x": 10,
      "y": 263,
@@ -679,7 +679,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "im4y1235kvy",
+     "id": "rigtlyhtlq1",
      "type": "body",
      "x": 10,
      "y": 286,
@@ -701,7 +701,7 @@
      "color": "ink"
     },
     {
-     "id": "93noz9y6kvy",
+     "id": "m1855rkulq1",
      "type": "box",
      "x": 10,
      "y": 294,
@@ -717,7 +717,7 @@
      "frame": "none"
     },
     {
-     "id": "dvegou8hkvy",
+     "id": "jtlos7xxlq1",
      "type": "kicker",
      "x": 14,
      "y": 297,
@@ -732,7 +732,7 @@
      "font": "label"
     },
     {
-     "id": "g99o44h6kvy",
+     "id": "kzpitni4lq1",
      "type": "headline",
      "x": 14,
      "y": 303.5,
@@ -750,7 +750,7 @@
      "color": "ink"
     },
     {
-     "id": "j18oqqlekvy",
+     "id": "qeadsgxilq1",
      "type": "image",
      "x": 62.67,
      "y": 319,
@@ -771,7 +771,7 @@
      "naturalH": 906
     },
     {
-     "id": "5ad7q49zkvy",
+     "id": "32yv3yh4lq1",
      "type": "body",
      "x": 14,
      "y": 318,
@@ -793,7 +793,7 @@
      "color": "ink"
     },
     {
-     "id": "4wwpebt4kvy",
+     "id": "qwfgeqbglq1",
      "type": "body",
      "x": 14,
      "y": 404,
@@ -815,7 +815,7 @@
      "color": "ink"
     },
     {
-     "id": "adztd8amkvy",
+     "id": "6klwt674lq1",
      "type": "image",
      "x": 220.67,
      "y": 37,
@@ -836,7 +836,7 @@
      "naturalH": 4819
     },
     {
-     "id": "3yq4zvqwkvy",
+     "id": "bxrlhniwlq1",
      "type": "headline",
      "x": 273.33,
      "y": 38,
@@ -854,7 +854,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "dmr44u8ekvy",
+     "id": "ezfzeq2wlq1",
      "type": "body",
      "x": 273.33,
      "y": 60,
@@ -876,7 +876,7 @@
      "color": "ink"
     },
     {
-     "id": "5ht0tdk8kvy",
+     "id": "eggtxjnblq1",
      "type": "headline",
      "x": 273.33,
      "y": 108,
@@ -894,7 +894,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "2y2olccukvy",
+     "id": "ajg3sfm2lq1",
      "type": "body",
      "x": 273.33,
      "y": 130,
@@ -916,7 +916,7 @@
      "color": "ink"
     },
     {
-     "id": "t49ahlwfkvz",
+     "id": "54hc1kx2lq1",
      "type": "headline",
      "x": 273.33,
      "y": 178,
@@ -934,7 +934,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "edmbgnazkvz",
+     "id": "juxrfn9slq1",
      "type": "body",
      "x": 273.33,
      "y": 200,
@@ -956,7 +956,7 @@
      "color": "ink"
     },
     {
-     "id": "fyalmxewkvz",
+     "id": "8oyjmhbulq1",
      "type": "headline",
      "x": 273.33,
      "y": 248,
@@ -974,7 +974,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "p9tayfpnkvz",
+     "id": "qlllj2pilq1",
      "type": "body",
      "x": 273.33,
      "y": 270,
@@ -996,7 +996,7 @@
      "color": "ink"
     },
     {
-     "id": "vv42sk17kvz",
+     "id": "6o5fqienlq1",
      "type": "headline",
      "x": 273.33,
      "y": 318,
@@ -1014,7 +1014,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "w8285xg7kvz",
+     "id": "1r97i891lq1",
      "type": "body",
      "x": 273.33,
      "y": 340,
@@ -1036,7 +1036,7 @@
      "color": "ink"
     },
     {
-     "id": "mw8j15sbkvz",
+     "id": "d7rduvanlq1",
      "type": "headline",
      "x": 273.33,
      "y": 388,
@@ -1054,7 +1054,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "7nejgo9mkvz",
+     "id": "1d3ttkhslq1",
      "type": "body",
      "x": 273.33,
      "y": 410,
@@ -1076,7 +1076,7 @@
      "color": "ink"
     },
     {
-     "id": "oo6q5ghdkvz",
+     "id": "jl237r4klq1",
      "type": "image",
      "x": 10,
      "y": 449,
@@ -1099,10 +1099,10 @@
    ]
   },
   {
-   "id": "2e3ooadrkvx",
+   "id": "sjo5wziglpy",
    "blocks": [
     {
-     "id": "i8cea8ytkvx",
+     "id": "4jsxj0kslpy",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1118,7 +1118,7 @@
      "color": "ink"
     },
     {
-     "id": "cbqw4eybkvx",
+     "id": "4pyfpc29lpz",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -1134,7 +1134,7 @@
      "font": "label"
     },
     {
-     "id": "9vwbwcrckvx",
+     "id": "ixvpsxw0lpz",
      "type": "dateline",
      "x": 10,
      "y": 41,
@@ -1149,7 +1149,7 @@
      "align": "left"
     },
     {
-     "id": "kglz8utdkvx",
+     "id": "1061olmclpz",
      "type": "headline",
      "x": 10,
      "y": 50,
@@ -1167,7 +1167,7 @@
      "color": "ink"
     },
     {
-     "id": "5p51hucjkvx",
+     "id": "65aflxeqlpz",
      "type": "body",
      "x": 10,
      "y": 70,
@@ -1189,7 +1189,7 @@
      "color": "ink"
     },
     {
-     "id": "1rat11eekvx",
+     "id": "7y9qzxl3lpz",
      "type": "dateline",
      "x": 168.5,
      "y": 41,
@@ -1204,7 +1204,7 @@
      "align": "left"
     },
     {
-     "id": "ohf4yba4kvx",
+     "id": "rlucw5k9lpz",
      "type": "headline",
      "x": 168.5,
      "y": 50,
@@ -1222,7 +1222,7 @@
      "color": "ink"
     },
     {
-     "id": "580zo12skvx",
+     "id": "ayfbnmjrlpz",
      "type": "body",
      "x": 168.5,
      "y": 70,
@@ -1244,7 +1244,7 @@
      "color": "ink"
     },
     {
-     "id": "8rtixu2lkvx",
+     "id": "b5ha5xwplpz",
      "type": "dateline",
      "x": 10,
      "y": 147,
@@ -1259,7 +1259,7 @@
      "align": "left"
     },
     {
-     "id": "gjm19r8bkvx",
+     "id": "kmu8s48glpz",
      "type": "headline",
      "x": 10,
      "y": 156,
@@ -1277,7 +1277,7 @@
      "color": "ink"
     },
     {
-     "id": "p4gyieerkvx",
+     "id": "up3kl0dylpz",
      "type": "body",
      "x": 10,
      "y": 176,
@@ -1299,7 +1299,7 @@
      "color": "ink"
     },
     {
-     "id": "00juqus7kvx",
+     "id": "1kr3os1vlpz",
      "type": "dateline",
      "x": 168.5,
      "y": 147,
@@ -1314,7 +1314,7 @@
      "align": "left"
     },
     {
-     "id": "7bavbfjekvx",
+     "id": "4bdosxc5lpz",
      "type": "headline",
      "x": 168.5,
      "y": 156,
@@ -1332,7 +1332,7 @@
      "color": "ink"
     },
     {
-     "id": "5rahjn1pkvx",
+     "id": "hbn2ztcblpz",
      "type": "body",
      "x": 168.5,
      "y": 176,
@@ -1354,7 +1354,7 @@
      "color": "ink"
     },
     {
-     "id": "ho39w8dqkvx",
+     "id": "ryu1z5qelpz",
      "type": "dateline",
      "x": 10,
      "y": 253,
@@ -1369,7 +1369,7 @@
      "align": "left"
     },
     {
-     "id": "muchuo1ykvx",
+     "id": "cgqs8jfalpz",
      "type": "headline",
      "x": 10,
      "y": 262,
@@ -1387,7 +1387,7 @@
      "color": "ink"
     },
     {
-     "id": "nqibs3hnkvx",
+     "id": "dytd2whslpz",
      "type": "body",
      "x": 10,
      "y": 282,
@@ -1409,7 +1409,7 @@
      "color": "ink"
     },
     {
-     "id": "slw6izidkvx",
+     "id": "j8c8dp4flpz",
      "type": "dateline",
      "x": 168.5,
      "y": 253,
@@ -1424,7 +1424,7 @@
      "align": "left"
     },
     {
-     "id": "r3jdu2jokvx",
+     "id": "p3tzmrs2lpz",
      "type": "headline",
      "x": 168.5,
      "y": 262,
@@ -1442,7 +1442,7 @@
      "color": "ink"
     },
     {
-     "id": "g9k0521tkvx",
+     "id": "g14cpx64lpz",
      "type": "body",
      "x": 168.5,
      "y": 282,
@@ -1464,7 +1464,7 @@
      "color": "ink"
     },
     {
-     "id": "0g5jb7k9kvx",
+     "id": "4l19qy04lpz",
      "type": "dateline",
      "x": 10,
      "y": 359,
@@ -1479,7 +1479,7 @@
      "align": "left"
     },
     {
-     "id": "hogzmf1wkvx",
+     "id": "1o3weukslpz",
      "type": "headline",
      "x": 10,
      "y": 368,
@@ -1497,7 +1497,7 @@
      "color": "ink"
     },
     {
-     "id": "zco6c3nbkvx",
+     "id": "cy52wzsvlpz",
      "type": "body",
      "x": 10,
      "y": 388,
@@ -1519,7 +1519,7 @@
      "color": "ink"
     },
     {
-     "id": "4hlla2w9kvx",
+     "id": "27j5yyuclpz",
      "type": "dateline",
      "x": 168.5,
      "y": 359,
@@ -1534,7 +1534,7 @@
      "align": "left"
     },
     {
-     "id": "go4ty48zkvx",
+     "id": "zjwod3aqlpz",
      "type": "headline",
      "x": 168.5,
      "y": 368,
@@ -1552,7 +1552,7 @@
      "color": "ink"
     },
     {
-     "id": "qcecr3l7kvx",
+     "id": "djpexgmqlpz",
      "type": "body",
      "x": 168.5,
      "y": 388,
@@ -1574,7 +1574,7 @@
      "color": "ink"
     },
     {
-     "id": "uawhcnmikvx",
+     "id": "yha0wp5wlpz",
      "type": "rule",
      "x": 166,
      "y": 41,
@@ -1589,10 +1589,10 @@
    ]
   },
   {
-   "id": "d8y5q72rkvx",
+   "id": "ry2ufwwqlpz",
    "blocks": [
     {
-     "id": "a3q1o4k9kvx",
+     "id": "gs02qctqlq1",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1608,15 +1608,15 @@
      "color": "ink"
     },
     {
-     "id": "oo17wgz3kvx",
+     "id": "zbfg2t1qlq1",
      "type": "sectionhead",
      "x": 10,
-     "y": 21,
+     "y": 19,
      "w": 312,
      "h": 15,
      "locked": false,
-     "text": "HISTORY",
-     "sub": "Remarkable events, forgotten people and extraordinary episodes from the past",
+     "text": "TWO PRESENTS FROM MALINDI",
+     "sub": "One was for the emperor of China, and one was for the Portuguese",
      "size": 20,
      "style": "underline",
      "align": "center",
@@ -1624,88 +1624,37 @@
      "font": "label"
     },
     {
-     "id": "db6v0fzjkvx",
-     "type": "kicker",
-     "x": 10,
-     "y": 41,
-     "w": 206.3,
-     "h": 7,
-     "locked": false,
-     "text": "HISTORY",
-     "size": 10,
-     "align": "left",
-     "color": "accent",
-     "style": "rule",
-     "font": "label"
-    },
-    {
-     "id": "qx1t74wbkvx",
+     "id": "8iisemgzlq1",
      "type": "headline",
      "x": 10,
-     "y": 49,
-     "w": 206.3,
-     "h": 28,
+     "y": 37,
+     "w": 101.33,
+     "h": 74,
      "locked": false,
-     "text": "First story headline, two lines long",
-     "size": 34,
+     "text": "What\nuse is a\ngiraffe?",
+     "size": 66,
      "align": "left",
      "font": "headline",
      "weight": 900,
      "italic": false,
      "upper": false,
-     "leading": 0.94,
+     "leading": 0.98,
      "color": "ink"
     },
     {
-     "id": "1wiexcq8kvx",
-     "type": "dateline",
-     "x": 10,
-     "y": 79,
-     "w": 100.7,
-     "h": 8,
-     "locked": false,
-     "place": "NAIROBI, KENYA",
-     "date": "SEPTEMBER 1923",
-     "size": 9.5,
-     "style": "tag",
-     "color": "ink",
-     "align": "left"
-    },
-    {
-     "id": "shdcch0gkvx",
-     "type": "image",
-     "x": 221.3,
-     "y": 41,
-     "w": 100.7,
-     "h": 100,
-     "locked": false,
-     "src": null,
-     "fit": "cover",
-     "posX": 50,
-     "posY": 50,
-     "caption": "Caption describing the picture, with the date and place it shows.",
-     "credit": "ILLUSTRATION: ARTIST / SOURCE",
-     "border": 0,
-     "treatment": "engraving",
-     "captionSize": 8,
-     "showCaption": true,
-     "naturalW": 0,
-     "naturalH": 0
-    },
-    {
-     "id": "n7k81zjrkvx",
+     "id": "846zpe4elq1",
      "type": "body",
      "x": 10,
-     "y": 90,
-     "w": 206.3,
-     "h": 148,
+     "y": 114,
+     "w": 101.33,
+     "h": 143,
      "locked": false,
-     "text": "Replace this text with your story. Every article in The World Post must earn its place through genuine fascination, so open with the single most surprising fact and let the reader catch up.\nPress Enter once to start a new paragraph. The text flows automatically across the number of columns you choose in the panel on the right, and a red marker appears on the box if the story runs longer than the space.\nLabel every story with the original date and place of the event using the Date & place block, so a tale from 1600 can sit beside a discovery from last year without confusing anyone.\nKeep sensational headlines truthful, separate confirmed facts from legends and open mysteries, and keep your sources in the research notes outside the paper.",
-     "size": 9.5,
-     "leading": 1.34,
-     "columns": 4,
-     "gutter": 5,
-     "justify": true,
+     "text": "Lu Zhen, a minister of the emperor of China, had good news. It was 7 December 1415, and a present was on its way from the far side of the ocean. It came from a place that the Chinese wrote as Ma-lin. Scholars take that to be Malindi, on the coast of Kenya. The present was a giraffe.\nBengal had sent one the year before, and the court had called it a qilin. That is a magic beast, a kind of unicorn, which was said to appear when a ruler was good. Now there would be two. Lu Zhen asked if he might bring all the ministers to read out an address of congratulation.\nThe emperor did not see why. He had allowed an address for a new edition of the classics, he said, because the classics teach people how to rule. “What sort of disadvantages or benefits will the giraffe bring?” The matter was shelved.\nOn 20 December the giraffe came, and the emperor received it at the Feng-tian Gate. The officials bowed to the ground and congratulated him all the same. His goodness had reached the most distant peoples, they said, and here was the sign.\n“How could it be my virtuous power which brought this about?” said the emperor. It was thanks to his late father, and to them. In future they should try harder to be good. “When the distant peoples come to Court we must not become conceited.”\nNobody wrote down how you take a giraffe across an ocean. A year later the envoys of Ma-lin set out for home with a suit of patterned silk each, and the admiral Zheng He was sent with more silk for their king.",
+     "size": 10,
+     "leading": 1.38,
+     "columns": 2,
+     "gutter": 4,
+     "justify": false,
      "dropcap": true,
      "columnRules": false,
      "fill": "balance",
@@ -1715,160 +1664,110 @@
      "color": "ink"
     },
     {
-     "id": "ed0ujoojkvx",
-     "type": "body",
-     "x": 221.3,
-     "y": 144,
-     "w": 100.7,
-     "h": 94,
+     "id": "rclqpud1lq1",
+     "type": "image",
+     "x": 10,
+     "y": 259,
+     "w": 101.33,
+     "h": 85.5,
      "locked": false,
-     "text": "Replace this text with your story. Every article in The World Post must earn its place through genuine fascination, so open with the single most surprising fact and let the reader catch up.\nPress Enter once to start a new paragraph. The text flows automatically across the number of columns you choose in the panel on the right, and a red marker appears on the box if the story runs longer than the space.\nLabel every story with the original date and place of the event using the Date & place block, so a tale from 1600 can sit beside a discovery from last year without confusing anyone.\nKeep sensational headlines truthful, separate confirmed facts from legends and open mysteries, and keep your sources in the research notes outside the paper.",
-     "size": 9.5,
-     "leading": 1.34,
-     "columns": 2,
-     "gutter": 5,
-     "justify": true,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "body",
-     "indent": true,
-     "gap": 0.9,
-     "color": "ink"
+     "src": "issues/009-kenya/images/p04-keepers.jpg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "The keepers, in colour, from the same painting.",
+     "credit": "METROPOLITAN MUSEUM OF ART, NEW YORK · PUBLIC DOMAIN",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": true,
+     "naturalW": 1233,
+     "naturalH": 986
     },
     {
-     "id": "8jrrewczkvx",
+     "id": "n6p4mkbdlq1",
+     "type": "image",
+     "x": 115.33,
+     "y": 38,
+     "w": 206.67,
+     "h": 306,
+     "locked": false,
+     "src": "issues/009-kenya/images/p04-giraffe.jpg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "A giraffe and two keepers, painted in China between 1600 and 1800, after older pictures of the giraffe that came from Bengal in 1414. We know of no picture of the one from Malindi.",
+     "credit": "LAUFER, 1928 · PUBLIC DOMAIN",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": true,
+     "naturalW": 2188,
+     "naturalH": 3101
+    },
+    {
+     "id": "hdypuzjrlq1",
      "type": "rule",
      "x": 10,
-     "y": 244,
+     "y": 349,
      "w": 312,
      "h": 1,
      "locked": false,
      "orientation": "h",
-     "thickness": 0.6,
+     "thickness": 0.4,
      "style": "solid",
-     "color": "ink"
+     "color": "#1d1b18"
     },
     {
-     "id": "tyxr6ocdkvx",
-     "type": "image",
-     "x": 10,
-     "y": 250,
-     "w": 100.7,
-     "h": 110,
-     "locked": false,
-     "src": null,
-     "fit": "cover",
-     "posX": 50,
-     "posY": 50,
-     "caption": "Caption for the second story picture.",
-     "credit": "ILLUSTRATION: ARTIST / SOURCE",
-     "border": 0,
-     "treatment": "engraving",
-     "captionSize": 8,
-     "showCaption": true,
-     "naturalW": 0,
-     "naturalH": 0
-    },
-    {
-     "id": "5epx0idikvx",
-     "type": "kicker",
-     "x": 115.7,
-     "y": 250,
-     "w": 206.3,
-     "h": 7,
-     "locked": false,
-     "text": "HISTORY",
-     "size": 10,
-     "align": "left",
-     "color": "accent",
-     "style": "rule",
-     "font": "label"
-    },
-    {
-     "id": "ggn6dz8qkvx",
+     "id": "gp9zln10lq1",
      "type": "headline",
-     "x": 115.7,
-     "y": 258,
-     "w": 206.3,
-     "h": 28,
+     "x": 10,
+     "y": 352,
+     "w": 101.33,
+     "h": 60,
      "locked": false,
-     "text": "Second story headline sits beside its picture",
-     "size": 32,
+     "text": "The pilot who already knew the way",
+     "size": 47,
      "align": "left",
      "font": "headline",
      "weight": 900,
      "italic": false,
      "upper": false,
-     "leading": 0.94,
+     "leading": 1,
      "color": "ink"
     },
     {
-     "id": "8pnwgfrjkvx",
-     "type": "dateline",
-     "x": 115.7,
-     "y": 288,
-     "w": 100.7,
-     "h": 8,
+     "id": "ea0aefpslq1",
+     "type": "headline",
+     "x": 10,
+     "y": 416,
+     "w": 100,
+     "h": 30,
      "locked": false,
-     "place": "MOMBASA, KENYA",
-     "date": "CIRCA 1600",
-     "size": 9.5,
-     "style": "tag",
-     "color": "ink",
-     "align": "left"
+     "text": "That is how Europe found the sea road to India. It asked somebody who used it.",
+     "size": 19.5,
+     "align": "left",
+     "font": "headline",
+     "weight": 900,
+     "italic": false,
+     "upper": false,
+     "leading": 1.12,
+     "color": "#B5121B"
     },
     {
-     "id": "k93w9c4mkvx",
+     "id": "halq8y23lq1",
      "type": "body",
-     "x": 115.7,
-     "y": 299,
-     "w": 206.3,
-     "h": 166,
+     "x": 115.33,
+     "y": 354,
+     "w": 206.67,
+     "h": 91,
      "locked": false,
-     "text": "Replace this text with your story. Every article in The World Post must earn its place through genuine fascination, so open with the single most surprising fact and let the reader catch up.\nPress Enter once to start a new paragraph. The text flows automatically across the number of columns you choose in the panel on the right, and a red marker appears on the box if the story runs longer than the space.\nLabel every story with the original date and place of the event using the Date & place block, so a tale from 1600 can sit beside a discovery from last year without confusing anyone.\nKeep sensational headlines truthful, separate confirmed facts from legends and open mysteries, and keep your sources in the research notes outside the paper.",
-     "size": 9.5,
-     "leading": 1.34,
+     "text": "On 19 April 1498 the king of Malindi had himself carried down to the sea. It was the second time that he had asked Vasco da Gama ashore. He had a helpless father, he said, who wanted to see the stranger. He and his sons would sit in the Portuguese ships as hostages until da Gama was safely back. Da Gama sent his excuses.\nThe Portuguese had come round Africa, and they did not know the way to India. The king had promised them men who did. When two days went by without a visitor, da Gama seized one of the king’s servants and asked for his pilot. The pilot came.\nThe journal of the voyage does not name him. Later writers say that he was a man from Gujarat, in India. (You may read that he was Ahmad ibn Majid, the great Arab navigator. Historians do not think so.)\nThey sailed on 24 April. For twenty-three days they saw no land. Then there were mountains. When the ships were nearer the pilot told them that the mountains stood above Calicut, and “that this was the country we desired to go to”.\nIn January 1499 they were back at Malindi, with many men sick. The king sent out sheep. They asked him for oranges, and for an elephant’s tusk, and he had a tusk fetched at once. When they left there was a young man of Malindi on board, who wanted to see Portugal. Nobody wrote down his name either. He saw it, and in 1501 he came home.",
+     "size": 11.2,
+     "leading": 1.38,
      "columns": 4,
-     "gutter": 5,
-     "justify": true,
-     "dropcap": true,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "body",
-     "indent": true,
-     "gap": 0.9,
-     "color": "ink"
-    },
-    {
-     "id": "8t8w2ndrkvx",
-     "type": "stat",
-     "x": 10,
-     "y": 366,
-     "w": 100.7,
-     "h": 40,
-     "locked": false,
-     "number": "47",
-     "unit": "",
-     "label": "Prefectures in the country",
-     "size": 44,
-     "color": "accent",
-     "align": "left"
-    },
-    {
-     "id": "6mnf0q4jkvx",
-     "type": "body",
-     "x": 10,
-     "y": 410,
-     "w": 100.7,
-     "h": 55,
-     "locked": false,
-     "text": "A short sidebar note, a timeline, or a \"did you know\" fact belongs here.",
-     "size": 9,
-     "leading": 1.34,
-     "columns": 1,
-     "gutter": 5,
-     "justify": true,
+     "gutter": 4,
+     "justify": false,
      "dropcap": false,
      "columnRules": false,
      "fill": "balance",
@@ -1876,14 +1775,35 @@
      "indent": true,
      "gap": 0.9,
      "color": "ink"
+    },
+    {
+     "id": "w0fk26dqlq1",
+     "type": "image",
+     "x": 10,
+     "y": 449,
+     "w": 312,
+     "h": 16,
+     "locked": false,
+     "src": "issues/009-kenya/images/p04-kanga.jpg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 3685,
+     "naturalH": 189
     }
    ]
   },
   {
-   "id": "lbufr4upkvx",
+   "id": "hpspfgr2lpz",
    "blocks": [
     {
-     "id": "yhqcax33kvz",
+     "id": "tzy1wgwrlq1",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1899,7 +1819,7 @@
      "color": "ink"
     },
     {
-     "id": "ys4adhfmkvz",
+     "id": "cpqryju7lq1",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -1915,7 +1835,7 @@
      "font": "label"
     },
     {
-     "id": "vco1lc26kvz",
+     "id": "384gmykulq1",
      "type": "kicker",
      "x": 10,
      "y": 38,
@@ -1930,7 +1850,7 @@
      "font": "label"
     },
     {
-     "id": "bucnipu2kvz",
+     "id": "jr21x90slq1",
      "type": "headline",
      "x": 10,
      "y": 44,
@@ -1948,7 +1868,7 @@
      "color": "ink"
     },
     {
-     "id": "djcl6plfkvz",
+     "id": "y3wjaju0lq1",
      "type": "image",
      "x": 10,
      "y": 90,
@@ -1969,7 +1889,7 @@
      "naturalH": 1800
     },
     {
-     "id": "i24734ajkvz",
+     "id": "nt9mati9lq1",
      "type": "body",
      "x": 10,
      "y": 243,
@@ -1991,7 +1911,7 @@
      "color": "ink"
     },
     {
-     "id": "2d3al4m7kvz",
+     "id": "mc1s4dculq1",
      "type": "headline",
      "x": 10,
      "y": 405,
@@ -2009,7 +1929,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "h3prvmq7kvz",
+     "id": "vrnr5e3flq1",
      "type": "image",
      "x": 150,
      "y": 37,
@@ -2030,7 +1950,7 @@
      "naturalH": 4819
     },
     {
-     "id": "ftvqtrajkvz",
+     "id": "6h1i12edlq1",
      "type": "kicker",
      "x": 186,
      "y": 38,
@@ -2045,7 +1965,7 @@
      "font": "label"
     },
     {
-     "id": "r2c87x24kvz",
+     "id": "71ycmde0lq1",
      "type": "headline",
      "x": 186,
      "y": 44,
@@ -2063,7 +1983,7 @@
      "color": "ink"
     },
     {
-     "id": "8o6jk4d3kvz",
+     "id": "z6iy9c9jlq1",
      "type": "body",
      "x": 186,
      "y": 90,
@@ -2085,7 +2005,7 @@
      "color": "ink"
     },
     {
-     "id": "hln7qwxhkvz",
+     "id": "jood04i7lq1",
      "type": "image",
      "x": 186,
      "y": 247,
@@ -2106,7 +2026,7 @@
      "naturalH": 2339
     },
     {
-     "id": "1ootn1vqkvz",
+     "id": "uzed3ydxlq1",
      "type": "image",
      "x": 10,
      "y": 449,
@@ -2129,10 +2049,10 @@
    ]
   },
   {
-   "id": "slbtfxg8kvx",
+   "id": "dogr6oiilpz",
    "blocks": [
     {
-     "id": "s08azuwqkvz",
+     "id": "ra3wtcualq1",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2148,7 +2068,7 @@
      "color": "ink"
     },
     {
-     "id": "ldc2sofnkvz",
+     "id": "edlg9jjnlq1",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -2164,7 +2084,7 @@
      "font": "label"
     },
     {
-     "id": "p0taf5wkkvz",
+     "id": "ew0p8afplq1",
      "type": "headline",
      "x": 10,
      "y": 36.5,
@@ -2182,7 +2102,7 @@
      "color": "ink"
     },
     {
-     "id": "sgfklevekvz",
+     "id": "ahu78lnjlq1",
      "type": "kicker",
      "x": 10,
      "y": 76,
@@ -2197,7 +2117,7 @@
      "font": "label"
     },
     {
-     "id": "shyzgzjnkvz",
+     "id": "ggm6v7cplq1",
      "type": "headline",
      "x": 10,
      "y": 83,
@@ -2215,7 +2135,7 @@
      "color": "ink"
     },
     {
-     "id": "tg62sqggkvz",
+     "id": "guprqpgllq1",
      "type": "body",
      "x": 10,
      "y": 129,
@@ -2237,7 +2157,7 @@
      "color": "#6b665c"
     },
     {
-     "id": "o9mudky5kvz",
+     "id": "u2yvgh76lq1",
      "type": "headline",
      "x": 10,
      "y": 147,
@@ -2255,7 +2175,7 @@
      "color": "ink"
     },
     {
-     "id": "hjvnwaumkvz",
+     "id": "xaz9s2tllq1",
      "type": "body",
      "x": 10,
      "y": 158,
@@ -2277,7 +2197,7 @@
      "color": "#6b665c"
     },
     {
-     "id": "zqg86t4ikvz",
+     "id": "uia0vt54lq1",
      "type": "headline",
      "x": 10,
      "y": 180,
@@ -2295,7 +2215,7 @@
      "color": "ink"
     },
     {
-     "id": "6n686to3kvz",
+     "id": "vgl7m167lq1",
      "type": "body",
      "x": 10,
      "y": 200,
@@ -2317,7 +2237,7 @@
      "color": "#6b665c"
     },
     {
-     "id": "xku3ttf2kvz",
+     "id": "j5ixss0clq1",
      "type": "image",
      "x": 62.67,
      "y": 76,
@@ -2338,7 +2258,7 @@
      "naturalH": 1551
     },
     {
-     "id": "pe48serokvz",
+     "id": "j1x0tkgmlq1",
      "type": "kicker",
      "x": 273.33,
      "y": 76,
@@ -2353,7 +2273,7 @@
      "font": "label"
     },
     {
-     "id": "yn42p1ukkvz",
+     "id": "hu3d6ps4lq1",
      "type": "headline",
      "x": 273.33,
      "y": 83,
@@ -2371,7 +2291,7 @@
      "color": "ink"
     },
     {
-     "id": "6h6bcfh6kvz",
+     "id": "z9qry0x2lq1",
      "type": "body",
      "x": 273.33,
      "y": 103,
@@ -2393,7 +2313,7 @@
      "color": "#6b665c"
     },
     {
-     "id": "06mpqawokvz",
+     "id": "ki6tbhhqlq1",
      "type": "headline",
      "x": 273.33,
      "y": 140,
@@ -2411,7 +2331,7 @@
      "color": "ink"
     },
     {
-     "id": "aker6tupkvz",
+     "id": "ynwjt123lq1",
      "type": "body",
      "x": 273.33,
      "y": 169,
@@ -2433,7 +2353,7 @@
      "color": "#6b665c"
     },
     {
-     "id": "h2qherphkvz",
+     "id": "ye507qn5lq1",
      "type": "body",
      "x": 10,
      "y": 235,
@@ -2455,7 +2375,7 @@
      "color": "ink"
     },
     {
-     "id": "hdd72x73kvz",
+     "id": "f109jhshlq1",
      "type": "image",
      "x": 220.67,
      "y": 235,
@@ -2476,7 +2396,7 @@
      "naturalH": 739
     },
     {
-     "id": "t3q9tel1kvz",
+     "id": "f6zw8nrolq1",
      "type": "kicker",
      "x": 220.67,
      "y": 303.5,
@@ -2491,7 +2411,7 @@
      "font": "label"
     },
     {
-     "id": "7m0m62mekvz",
+     "id": "pa7edodglq1",
      "type": "image",
      "x": 220.67,
      "y": 310.5,
@@ -2512,7 +2432,7 @@
      "naturalH": 555
     },
     {
-     "id": "93yqskuekvz",
+     "id": "4tu283n5lq1",
      "type": "body",
      "x": 220.67,
      "y": 359,
@@ -2534,7 +2454,7 @@
      "color": "ink"
     },
     {
-     "id": "eru2a0abkvz",
+     "id": "whmblqjplq1",
      "type": "box",
      "x": 10,
      "y": 384,
@@ -2550,7 +2470,7 @@
      "frame": "none"
     },
     {
-     "id": "46b3po40kvz",
+     "id": "52vj79bwlq1",
      "type": "headline",
      "x": 16,
      "y": 388,
@@ -2568,7 +2488,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "lonyjsmikvz",
+     "id": "xd8gv4ojlq1",
      "type": "body",
      "x": 220.67,
      "y": 390,
@@ -2590,7 +2510,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "h0ux9la6kvz",
+     "id": "865qgx1plq1",
      "type": "image",
      "x": 10,
      "y": 449,
@@ -2613,10 +2533,10 @@
    ]
   },
   {
-   "id": "cqrhigunkvx",
+   "id": "obde8q9slpz",
    "blocks": [
     {
-     "id": "s3z2qtj3kvz",
+     "id": "845zx15elq1",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2632,7 +2552,7 @@
      "color": "ink"
     },
     {
-     "id": "n4t9nkfgkvz",
+     "id": "fy5lidr6lq1",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -2648,7 +2568,7 @@
      "font": "label"
     },
     {
-     "id": "aw9vuc7akvz",
+     "id": "yn58qnudlq1",
      "type": "headline",
      "x": 10,
      "y": 36.5,
@@ -2666,7 +2586,7 @@
      "color": "ink"
     },
     {
-     "id": "6ymdeu19kvz",
+     "id": "9mybcblmlq1",
      "type": "body",
      "x": 10,
      "y": 85,
@@ -2688,7 +2608,7 @@
      "color": "ink"
     },
     {
-     "id": "1izuucxikvz",
+     "id": "1k0xfxcmlq1",
      "type": "image",
      "x": 220.67,
      "y": 37,
@@ -2709,7 +2629,7 @@
      "naturalH": 1197
     },
     {
-     "id": "57el8226kvz",
+     "id": "x6nb9801lq1",
      "type": "body",
      "x": 220.67,
      "y": 139.5,
@@ -2731,7 +2651,7 @@
      "color": "#6b665c"
     },
     {
-     "id": "c7puhwujkvz",
+     "id": "508y3qq9lq1",
      "type": "image",
      "x": 220.67,
      "y": 150,
@@ -2752,7 +2672,7 @@
      "naturalH": 634
     },
     {
-     "id": "huegtgdzkvz",
+     "id": "fkxtlx5blq1",
      "type": "image",
      "x": 10,
      "y": 214,
@@ -2773,7 +2693,7 @@
      "naturalH": 1011
     },
     {
-     "id": "efq46k6bkvz",
+     "id": "2fgh5b2ulq1",
      "type": "kicker",
      "x": 10,
      "y": 347,
@@ -2788,7 +2708,7 @@
      "font": "label"
     },
     {
-     "id": "w2u26tgukvz",
+     "id": "al9ix6wblq1",
      "type": "headline",
      "x": 10,
      "y": 353,
@@ -2806,7 +2726,7 @@
      "color": "ink"
     },
     {
-     "id": "wwhiodggkvz",
+     "id": "u523chtjlq1",
      "type": "image",
      "x": 10,
      "y": 369,
@@ -2827,7 +2747,7 @@
      "naturalH": 475
     },
     {
-     "id": "6gnuuqvkkvz",
+     "id": "lfn17w27lq1",
      "type": "body",
      "x": 62.67,
      "y": 369,
@@ -2849,7 +2769,7 @@
      "color": "ink"
     },
     {
-     "id": "nex0x96mkvz",
+     "id": "e88i959ylq1",
      "type": "image",
      "x": 220.67,
      "y": 347,
@@ -2870,7 +2790,7 @@
      "naturalH": 874
     },
     {
-     "id": "gqymieq3kvz",
+     "id": "diudfzdmlq1",
      "type": "headline",
      "x": 220.67,
      "y": 424,
@@ -2888,7 +2808,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "e7lgwnmbkvz",
+     "id": "gmlgqv55lq1",
      "type": "image",
      "x": 10,
      "y": 449,
@@ -2911,10 +2831,10 @@
    ]
   },
   {
-   "id": "c650ehirkvx",
+   "id": "u06cpk3tlpz",
    "blocks": [
     {
-     "id": "qxk1ow2kkvx",
+     "id": "qli4qjjxlpz",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2930,7 +2850,7 @@
      "color": "ink"
     },
     {
-     "id": "3cb2w7x4kvx",
+     "id": "gdv3lsxhlpz",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -2946,7 +2866,7 @@
      "font": "label"
     },
     {
-     "id": "s7ie2i0wkvx",
+     "id": "3wz2wd9ylpz",
      "type": "image",
      "x": 10,
      "y": 41,
@@ -2968,7 +2888,7 @@
      "placeholder": "Left half of the map"
     },
     {
-     "id": "vkynghzykvy",
+     "id": "p6z4hzedlpz",
      "type": "kicker",
      "x": 10,
      "y": 366,
@@ -2983,7 +2903,7 @@
      "font": "label"
     },
     {
-     "id": "hycn9prnkvy",
+     "id": "qmoxnk74lpz",
      "type": "body",
      "x": 10,
      "y": 376,
@@ -3005,7 +2925,7 @@
      "color": "ink"
     },
     {
-     "id": "zbwi4lkokvy",
+     "id": "t43dw6q1lpz",
      "type": "stat",
      "x": 221.3,
      "y": 366,
@@ -3020,7 +2940,7 @@
      "align": "left"
     },
     {
-     "id": "4m8ql3dwkvy",
+     "id": "nuqk1c47lpz",
      "type": "body",
      "x": 221.3,
      "y": 414,
@@ -3044,10 +2964,10 @@
    ]
   },
   {
-   "id": "edqpbtlnkvy",
+   "id": "p6nk0bs2lpz",
    "blocks": [
     {
-     "id": "2e2h868vkvy",
+     "id": "0vdgwcx8lpz",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3063,7 +2983,7 @@
      "color": "ink"
     },
     {
-     "id": "9sg9gh0skvy",
+     "id": "r6jaz46hlpz",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -3079,7 +2999,7 @@
      "font": "label"
     },
     {
-     "id": "b5s8tt4okvy",
+     "id": "0l63eqvllpz",
      "type": "image",
      "x": 10,
      "y": 41,
@@ -3101,7 +3021,7 @@
      "placeholder": "Right half of the map"
     },
     {
-     "id": "bl2mmylskvy",
+     "id": "4978eu8flpz",
      "type": "kicker",
      "x": 10,
      "y": 366,
@@ -3116,7 +3036,7 @@
      "font": "label"
     },
     {
-     "id": "mc6f8xwokvy",
+     "id": "ivpvsd58lpz",
      "type": "body",
      "x": 10,
      "y": 376,
@@ -3138,7 +3058,7 @@
      "color": "ink"
     },
     {
-     "id": "lghtyyzlkvy",
+     "id": "0xsnhd4ylpz",
      "type": "kicker",
      "x": 115.7,
      "y": 366,
@@ -3153,7 +3073,7 @@
      "font": "label"
     },
     {
-     "id": "7bdfvnw0kvy",
+     "id": "dayh7esvlpz",
      "type": "body",
      "x": 115.7,
      "y": 376,
@@ -3177,10 +3097,10 @@
    ]
   },
   {
-   "id": "o87it7dbkvy",
+   "id": "x0p52ah7lpz",
    "blocks": [
     {
-     "id": "5f1q8wlpkvz",
+     "id": "3x5qjqsxlq1",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3196,7 +3116,7 @@
      "color": "ink"
     },
     {
-     "id": "zcwqrv94kvz",
+     "id": "la9q3w0rlq1",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -3212,7 +3132,7 @@
      "font": "label"
     },
     {
-     "id": "5qgvirzokvz",
+     "id": "afbktbqylq1",
      "type": "image",
      "x": 10,
      "y": 37,
@@ -3233,7 +3153,7 @@
      "naturalH": 1795
     },
     {
-     "id": "sh89vut3kvz",
+     "id": "2kwyeaktlq1",
      "type": "headline",
      "x": 15,
      "y": 42,
@@ -3251,7 +3171,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "3w73tqlikvz",
+     "id": "svcow1zalq1",
      "type": "headline",
      "x": 219,
      "y": 42,
@@ -3269,7 +3189,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "yn9f53yikvz",
+     "id": "phmapp6mlq1",
      "type": "body",
      "x": 10,
      "y": 190.2,
@@ -3291,7 +3211,7 @@
      "color": "#6b665c"
     },
     {
-     "id": "egq85p39kvz",
+     "id": "497bgt3hlq1",
      "type": "body",
      "x": 10,
      "y": 198,
@@ -3313,7 +3233,7 @@
      "color": "ink"
     },
     {
-     "id": "ju9ipw70kvz",
+     "id": "d4j4mm7slq1",
      "type": "image",
      "x": 115.33,
      "y": 198,
@@ -3334,7 +3254,7 @@
      "naturalH": 1692
     },
     {
-     "id": "4ezrtbfxkvz",
+     "id": "dcp04634lq1",
      "type": "box",
      "x": 115.33,
      "y": 348,
@@ -3350,7 +3270,7 @@
      "frame": "none"
     },
     {
-     "id": "avw53ocxkvz",
+     "id": "6e2kg9fclq1",
      "type": "kicker",
      "x": 119.33,
      "y": 351,
@@ -3365,7 +3285,7 @@
      "font": "label"
     },
     {
-     "id": "9qvhglvhkvz",
+     "id": "7t6xtitblq1",
      "type": "headline",
      "x": 119.33,
      "y": 357.5,
@@ -3383,7 +3303,7 @@
      "color": "ink"
     },
     {
-     "id": "4pw0uiy3kvz",
+     "id": "sekwa3awlq1",
      "type": "body",
      "x": 119.33,
      "y": 380,
@@ -3405,7 +3325,7 @@
      "color": "ink"
     },
     {
-     "id": "r2tyr9bpkvz",
+     "id": "nlx9rk4ilq1",
      "type": "body",
      "x": 220.67,
      "y": 198,
@@ -3427,7 +3347,7 @@
      "color": "ink"
     },
     {
-     "id": "2p3wlg3wkvz",
+     "id": "5238rmxolq1",
      "type": "headline",
      "x": 220.67,
      "y": 389,
@@ -3445,7 +3365,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "54jiuv4qkvz",
+     "id": "f0rjzjiqlq1",
      "type": "image",
      "x": 10,
      "y": 449,
@@ -3468,10 +3388,10 @@
    ]
   },
   {
-   "id": "8bq5wguokvy",
+   "id": "d9mjpyoulpz",
    "blocks": [
     {
-     "id": "bclno54ikvz",
+     "id": "b58pzjc8lq1",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3487,7 +3407,7 @@
      "color": "ink"
     },
     {
-     "id": "r8ki14z7kvz",
+     "id": "3igsnx1rlq1",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -3503,7 +3423,7 @@
      "font": "label"
     },
     {
-     "id": "eq9jk5chkvz",
+     "id": "6o952q85lq1",
      "type": "headline",
      "x": 10,
      "y": 35.5,
@@ -3521,7 +3441,7 @@
      "color": "ink"
     },
     {
-     "id": "31lw032lkvz",
+     "id": "xu3qepnllq1",
      "type": "deck",
      "x": 10,
      "y": 61.8,
@@ -3537,7 +3457,7 @@
      "color": "ink"
     },
     {
-     "id": "inx3sdu8kvz",
+     "id": "6gkc4ye0lq1",
      "type": "body",
      "x": 10,
      "y": 70.5,
@@ -3559,7 +3479,7 @@
      "color": "ink"
     },
     {
-     "id": "i02gqokzkvz",
+     "id": "r6iyw76clq1",
      "type": "image",
      "x": 10,
      "y": 128,
@@ -3580,7 +3500,7 @@
      "naturalH": 3709
     },
     {
-     "id": "uxbpbnabkvz",
+     "id": "j5gl8v0alq1",
      "type": "kicker",
      "x": 15,
      "y": 138.9,
@@ -3595,7 +3515,7 @@
      "font": "label"
     },
     {
-     "id": "op025nkwkvz",
+     "id": "07kzw2e7lq1",
      "type": "headline",
      "x": 15,
      "y": 144.9,
@@ -3613,7 +3533,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "z89sqy69kvz",
+     "id": "8ut6ijkslq1",
      "type": "body",
      "x": 216,
      "y": 138.9,
@@ -3635,7 +3555,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "xm3uvjlakvz",
+     "id": "7jvoe8n3lq1",
      "type": "kicker",
      "x": 15,
      "y": 171.9,
@@ -3650,7 +3570,7 @@
      "font": "label"
     },
     {
-     "id": "jv8spw5mkvz",
+     "id": "giytb4bhlq1",
      "type": "headline",
      "x": 15,
      "y": 177.9,
@@ -3668,7 +3588,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "9ao5mmsbkvz",
+     "id": "a0vo8z62lq1",
      "type": "body",
      "x": 216,
      "y": 171.9,
@@ -3690,7 +3610,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "3b4ajtobkvz",
+     "id": "x7n2n53slq1",
      "type": "kicker",
      "x": 15,
      "y": 215.9,
@@ -3705,7 +3625,7 @@
      "font": "label"
     },
     {
-     "id": "o876icjbkvz",
+     "id": "u1al0l97lq1",
      "type": "headline",
      "x": 15,
      "y": 221.9,
@@ -3723,7 +3643,7 @@
      "color": "ink"
     },
     {
-     "id": "8q0mdlvakvz",
+     "id": "2w8w55jllq1",
      "type": "body",
      "x": 216,
      "y": 215.9,
@@ -3745,7 +3665,7 @@
      "color": "ink"
     },
     {
-     "id": "mpbuco88kvz",
+     "id": "i85emd7dlq1",
      "type": "image",
      "x": 15,
      "y": 233,
@@ -3766,7 +3686,7 @@
      "naturalH": 555
     },
     {
-     "id": "a9jihed0kvz",
+     "id": "m4b4v4gzlq1",
      "type": "kicker",
      "x": 15,
      "y": 290.9,
@@ -3781,7 +3701,7 @@
      "font": "label"
     },
     {
-     "id": "u14sriztkvz",
+     "id": "ke5zmjvslq1",
      "type": "headline",
      "x": 15,
      "y": 296.9,
@@ -3799,7 +3719,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "92npnmwskvz",
+     "id": "th8u0c6ilq1",
      "type": "body",
      "x": 216,
      "y": 290.9,
@@ -3821,7 +3741,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "pl5vfbqrkvz",
+     "id": "msoi0o6elq1",
      "type": "kicker",
      "x": 15,
      "y": 326.9,
@@ -3836,7 +3756,7 @@
      "font": "label"
     },
     {
-     "id": "alqvsdqxkvz",
+     "id": "1461m9sslq1",
      "type": "headline",
      "x": 15,
      "y": 332.9,
@@ -3854,7 +3774,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "0einms85kvz",
+     "id": "ava2yheclq1",
      "type": "body",
      "x": 216,
      "y": 326.9,
@@ -3876,7 +3796,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "uwa8ui1mkvz",
+     "id": "v0qv5u10lq1",
      "type": "kicker",
      "x": 15,
      "y": 362.9,
@@ -3891,7 +3811,7 @@
      "font": "label"
     },
     {
-     "id": "0fb5z3l0kvz",
+     "id": "hsnuw05olq1",
      "type": "headline",
      "x": 15,
      "y": 368.9,
@@ -3909,7 +3829,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "7j8myfqlkvz",
+     "id": "q7cmj1y0lq1",
      "type": "body",
      "x": 216,
      "y": 362.9,
@@ -3931,7 +3851,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "57k1tiyykvz",
+     "id": "6fgeywfslq1",
      "type": "kicker",
      "x": 15,
      "y": 398.9,
@@ -3946,7 +3866,7 @@
      "font": "label"
     },
     {
-     "id": "spi5pb76kvz",
+     "id": "it1db0ymlq1",
      "type": "headline",
      "x": 15,
      "y": 404.9,
@@ -3964,7 +3884,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "yo8i5b2nkvz",
+     "id": "278sguq9lq1",
      "type": "body",
      "x": 216,
      "y": 398.9,
@@ -3986,7 +3906,7 @@
      "color": "#1d1b18"
     },
     {
-     "id": "5rcz0qgtkvz",
+     "id": "cuqm2xx4lq1",
      "type": "image",
      "x": 10,
      "y": 449,
@@ -4009,10 +3929,10 @@
    ]
   },
   {
-   "id": "o1zs1tntkvy",
+   "id": "eke01ewhlpz",
    "blocks": [
     {
-     "id": "zv3t0s82kvz",
+     "id": "ecwjcbdalq1",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -4028,7 +3948,7 @@
      "color": "ink"
     },
     {
-     "id": "8ykpeq85kvz",
+     "id": "bvhne75dlq2",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -4044,7 +3964,7 @@
      "font": "label"
     },
     {
-     "id": "v9gzxanvkvz",
+     "id": "u7j3pzzplq2",
      "type": "headline",
      "x": 10,
      "y": 36.5,
@@ -4062,7 +3982,7 @@
      "color": "ink"
     },
     {
-     "id": "gh2ubovokvz",
+     "id": "649i78yjlq2",
      "type": "deck",
      "x": 10,
      "y": 55,
@@ -4078,7 +3998,7 @@
      "color": "ink"
     },
     {
-     "id": "slsygb5kkvz",
+     "id": "3cr4lkjjlq2",
      "type": "body",
      "x": 10,
      "y": 70,
@@ -4100,7 +4020,7 @@
      "color": "ink"
     },
     {
-     "id": "czsi5wegkvz",
+     "id": "menwre9wlq2",
      "type": "box",
      "x": 220.67,
      "y": 37,
@@ -4116,7 +4036,7 @@
      "frame": "none"
     },
     {
-     "id": "dbnjeuhrkvz",
+     "id": "3u42tndwlq2",
      "type": "kicker",
      "x": 224.67,
      "y": 40,
@@ -4131,7 +4051,7 @@
      "font": "label"
     },
     {
-     "id": "nvite8s9kvz",
+     "id": "mztercp3lq2",
      "type": "headline",
      "x": 224.67,
      "y": 46.5,
@@ -4149,7 +4069,7 @@
      "color": "ink"
     },
     {
-     "id": "wofl9f5dkvz",
+     "id": "3rk3bmcflq2",
      "type": "image",
      "x": 224.67,
      "y": 68.5,
@@ -4170,7 +4090,7 @@
      "naturalH": 472
     },
     {
-     "id": "yl3clkk7kvz",
+     "id": "33130y8flq2",
      "type": "body",
      "x": 224.67,
      "y": 110.5,
@@ -4192,7 +4112,7 @@
      "color": "ink"
     },
     {
-     "id": "qdcxtnphkvz",
+     "id": "v29019jhlq2",
      "type": "kicker",
      "x": 10,
      "y": 217,
@@ -4207,7 +4127,7 @@
      "font": "label"
     },
     {
-     "id": "pvyrutjckvz",
+     "id": "xpxwnbgtlq2",
      "type": "image",
      "x": 10,
      "y": 225,
@@ -4228,7 +4148,7 @@
      "naturalH": 390
     },
     {
-     "id": "byyvf82okvz",
+     "id": "sq4z4qd0lq2",
      "type": "image",
      "x": 10,
      "y": 261,
@@ -4249,7 +4169,7 @@
      "naturalH": 1924
     },
     {
-     "id": "zjfckqagkvz",
+     "id": "ihrlbq77lq2",
      "type": "headline",
      "x": 16,
      "y": 407.5,
@@ -4267,7 +4187,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "b1mkghj8kvz",
+     "id": "8haphelqlq2",
      "type": "body",
      "x": 16,
      "y": 426.5,
@@ -4289,7 +4209,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "9v38a9fekvz",
+     "id": "ftv1bgwtlq2",
      "type": "image",
      "x": 10,
      "y": 449,
@@ -4312,10 +4232,10 @@
    ]
   },
   {
-   "id": "7f6zjal8kvy",
+   "id": "gtriib90lpz",
    "blocks": [
     {
-     "id": "ec8gfl7vkvz",
+     "id": "7uhezaaulq2",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -4331,7 +4251,7 @@
      "color": "ink"
     },
     {
-     "id": "bu6t029mkvz",
+     "id": "lngw3tiylq2",
      "type": "sectionhead",
      "x": 10,
      "y": 19,
@@ -4347,7 +4267,7 @@
      "font": "label"
     },
     {
-     "id": "8o8lr9emkvz",
+     "id": "qqupnwndlq2",
      "type": "headline",
      "x": 10,
      "y": 36.5,
@@ -4365,7 +4285,7 @@
      "color": "ink"
     },
     {
-     "id": "9o17i72lkvz",
+     "id": "xemdflm8lq2",
      "type": "deck",
      "x": 168,
      "y": 43,
@@ -4381,7 +4301,7 @@
      "color": "ink"
     },
     {
-     "id": "rr2p2o9skvz",
+     "id": "uurkz0rnlq2",
      "type": "image",
      "x": 10,
      "y": 67,
@@ -4402,7 +4322,7 @@
      "naturalH": 1928
     },
     {
-     "id": "4kdrjm9nkvz",
+     "id": "2jdu6jfllq2",
      "type": "body",
      "x": 95,
      "y": 90,
@@ -4424,7 +4344,7 @@
      "color": "ink"
     },
     {
-     "id": "v5fq0tp9kvz",
+     "id": "tmkmuka0lq2",
      "type": "headline",
      "x": 32,
      "y": 122,
@@ -4442,7 +4362,7 @@
      "color": "ink"
     },
     {
-     "id": "6gji3pzrkvz",
+     "id": "rjbs8txplq2",
      "type": "body",
      "x": 32,
      "y": 167,
@@ -4464,7 +4384,7 @@
      "color": "ink"
     },
     {
-     "id": "9j0v6eqekvz",
+     "id": "xhr039ddlq2",
      "type": "headline",
      "x": 245,
      "y": 113,
@@ -4482,7 +4402,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "4s0fpx4ckvz",
+     "id": "4svaidztlq2",
      "type": "body",
      "x": 245,
      "y": 125.6,
@@ -4504,7 +4424,7 @@
      "color": "ink"
     },
     {
-     "id": "s7qr6bnskvz",
+     "id": "eur6klwplq2",
      "type": "headline",
      "x": 245,
      "y": 136,
@@ -4522,7 +4442,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "3x5wkvy2kvz",
+     "id": "fdmjpsi2lq2",
      "type": "body",
      "x": 245,
      "y": 148.6,
@@ -4544,7 +4464,7 @@
      "color": "ink"
     },
     {
-     "id": "m7rt5mo5kvz",
+     "id": "jp3qt665lq2",
      "type": "headline",
      "x": 245,
      "y": 159,
@@ -4562,7 +4482,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "u9166d2wkvz",
+     "id": "y8k8yw0mlq2",
      "type": "body",
      "x": 245,
      "y": 171.6,
@@ -4584,7 +4504,7 @@
      "color": "ink"
     },
     {
-     "id": "i605y0pdkvz",
+     "id": "b1qx03qwlq2",
      "type": "body",
      "x": 10,
      "y": 231.5,
@@ -4606,7 +4526,7 @@
      "color": "#6b665c"
     },
     {
-     "id": "3s6vnrpdkvz",
+     "id": "unmfly3zlq2",
      "type": "kicker",
      "x": 10,
      "y": 240,
@@ -4621,7 +4541,7 @@
      "font": "label"
     },
     {
-     "id": "i30rs1jjkvz",
+     "id": "rczkdupolq2",
      "type": "image",
      "x": 10,
      "y": 248,
@@ -4642,7 +4562,7 @@
      "naturalH": 496
     },
     {
-     "id": "g8zapkjzkvz",
+     "id": "chcrrdtelq2",
      "type": "body",
      "x": 10,
      "y": 297,
@@ -4664,7 +4584,7 @@
      "color": "ink"
     },
     {
-     "id": "9enaxebwkvz",
+     "id": "l5b4gm2olq2",
      "type": "pullquote",
      "x": 10,
      "y": 396,
@@ -4680,7 +4600,7 @@
      "align": "center"
     },
     {
-     "id": "5vwz6z7nkvz",
+     "id": "oqx5ydn0lq2",
      "type": "image",
      "x": 220.67,
      "y": 297,
@@ -4702,7 +4622,7 @@
      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p13-keino. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
     },
     {
-     "id": "yh129q55kvz",
+     "id": "aw2byb2olq2",
      "type": "image",
      "x": 10,
      "y": 449,
@@ -4725,10 +4645,10 @@
    ]
   },
   {
-   "id": "xowgktwakvy",
+   "id": "5bcixzhrlq0",
    "blocks": [
     {
-     "id": "jnzgfpqdkvy",
+     "id": "y4wximivlq0",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -4744,7 +4664,7 @@
      "color": "ink"
     },
     {
-     "id": "i9mqir56kvy",
+     "id": "g5wjsj2zlq0",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -4760,7 +4680,7 @@
      "font": "label"
     },
     {
-     "id": "8c9a5x2zkvy",
+     "id": "n11pv3wzlq0",
      "type": "dateline",
      "x": 10,
      "y": 41,
@@ -4775,7 +4695,7 @@
      "align": "left"
     },
     {
-     "id": "zci3ngn4kvy",
+     "id": "5lfiesa5lq0",
      "type": "headline",
      "x": 10,
      "y": 50,
@@ -4793,7 +4713,7 @@
      "color": "ink"
     },
     {
-     "id": "em8elm70kvy",
+     "id": "nmc28zpalq0",
      "type": "body",
      "x": 10,
      "y": 70,
@@ -4815,7 +4735,7 @@
      "color": "ink"
     },
     {
-     "id": "fl3zaii5kvy",
+     "id": "dobbdnr0lq0",
      "type": "dateline",
      "x": 168.5,
      "y": 41,
@@ -4830,7 +4750,7 @@
      "align": "left"
     },
     {
-     "id": "z6925ccxkvy",
+     "id": "0ucezhlklq0",
      "type": "headline",
      "x": 168.5,
      "y": 50,
@@ -4848,7 +4768,7 @@
      "color": "ink"
     },
     {
-     "id": "207brfyikvy",
+     "id": "e8q82u45lq0",
      "type": "body",
      "x": 168.5,
      "y": 70,
@@ -4870,7 +4790,7 @@
      "color": "ink"
     },
     {
-     "id": "6k3wnii0kvy",
+     "id": "19xoy0wolq0",
      "type": "dateline",
      "x": 10,
      "y": 147,
@@ -4885,7 +4805,7 @@
      "align": "left"
     },
     {
-     "id": "wze1w647kvy",
+     "id": "5otq66bblq0",
      "type": "headline",
      "x": 10,
      "y": 156,
@@ -4903,7 +4823,7 @@
      "color": "ink"
     },
     {
-     "id": "47602br0kvy",
+     "id": "4jb28gvvlq0",
      "type": "body",
      "x": 10,
      "y": 176,
@@ -4925,7 +4845,7 @@
      "color": "ink"
     },
     {
-     "id": "glzmd10tkvy",
+     "id": "uwenvtlrlq0",
      "type": "dateline",
      "x": 168.5,
      "y": 147,
@@ -4940,7 +4860,7 @@
      "align": "left"
     },
     {
-     "id": "ugiecyy7kvy",
+     "id": "3wpflhgzlq0",
      "type": "headline",
      "x": 168.5,
      "y": 156,
@@ -4958,7 +4878,7 @@
      "color": "ink"
     },
     {
-     "id": "hzzez7rvkvy",
+     "id": "8dxz6jm0lq0",
      "type": "body",
      "x": 168.5,
      "y": 176,
@@ -4980,7 +4900,7 @@
      "color": "ink"
     },
     {
-     "id": "uxra0x7mkvy",
+     "id": "qd0wq3m2lq0",
      "type": "dateline",
      "x": 10,
      "y": 253,
@@ -4995,7 +4915,7 @@
      "align": "left"
     },
     {
-     "id": "cla9bemakvy",
+     "id": "lw050wsilq0",
      "type": "headline",
      "x": 10,
      "y": 262,
@@ -5013,7 +4933,7 @@
      "color": "ink"
     },
     {
-     "id": "fson5ozrkvy",
+     "id": "eavere0alq0",
      "type": "body",
      "x": 10,
      "y": 282,
@@ -5035,7 +4955,7 @@
      "color": "ink"
     },
     {
-     "id": "iwnpzdpzkvy",
+     "id": "posawikelq0",
      "type": "dateline",
      "x": 168.5,
      "y": 253,
@@ -5050,7 +4970,7 @@
      "align": "left"
     },
     {
-     "id": "k651byt6kvy",
+     "id": "4ryt75hflq0",
      "type": "headline",
      "x": 168.5,
      "y": 262,
@@ -5068,7 +4988,7 @@
      "color": "ink"
     },
     {
-     "id": "tl196s0bkvy",
+     "id": "2gl5vuy5lq0",
      "type": "body",
      "x": 168.5,
      "y": 282,
@@ -5090,7 +5010,7 @@
      "color": "ink"
     },
     {
-     "id": "thj380fmkvy",
+     "id": "na6cb0ywlq0",
      "type": "dateline",
      "x": 10,
      "y": 359,
@@ -5105,7 +5025,7 @@
      "align": "left"
     },
     {
-     "id": "5ravqgeukvy",
+     "id": "jpkjv8jklq0",
      "type": "headline",
      "x": 10,
      "y": 368,
@@ -5123,7 +5043,7 @@
      "color": "ink"
     },
     {
-     "id": "lrvmh76lkvy",
+     "id": "jse8xrm7lq0",
      "type": "body",
      "x": 10,
      "y": 388,
@@ -5145,7 +5065,7 @@
      "color": "ink"
     },
     {
-     "id": "555s89glkvy",
+     "id": "vyy4uit3lq0",
      "type": "dateline",
      "x": 168.5,
      "y": 359,
@@ -5160,7 +5080,7 @@
      "align": "left"
     },
     {
-     "id": "gokydem2kvy",
+     "id": "94sfjv07lq0",
      "type": "headline",
      "x": 168.5,
      "y": 368,
@@ -5178,7 +5098,7 @@
      "color": "ink"
     },
     {
-     "id": "70vp24i7kvy",
+     "id": "02zd47uulq0",
      "type": "body",
      "x": 168.5,
      "y": 388,
@@ -5200,7 +5120,7 @@
      "color": "ink"
     },
     {
-     "id": "ni0zpy9zkvy",
+     "id": "zzyuu4cvlq0",
      "type": "rule",
      "x": 166,
      "y": 41,
@@ -5215,10 +5135,10 @@
    ]
   },
   {
-   "id": "ny151chlkvy",
+   "id": "7idt49kglq0",
    "blocks": [
     {
-     "id": "xveju6svkvy",
+     "id": "vmr39mf2lq0",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -5234,7 +5154,7 @@
      "color": "ink"
     },
     {
-     "id": "8svshzsrkvy",
+     "id": "ymmznwzglq0",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -5250,7 +5170,7 @@
      "font": "label"
     },
     {
-     "id": "ascalo9ikvy",
+     "id": "k7g6aew2lq0",
      "type": "wordsearch",
      "x": 10,
      "y": 41,
@@ -5267,7 +5187,7 @@
      "color": "accent"
     },
     {
-     "id": "if1jlc4ikvy",
+     "id": "mzkjp025lq0",
      "type": "box",
      "x": 168.5,
      "y": 41,
@@ -5283,7 +5203,7 @@
      "frame": "none"
     },
     {
-     "id": "z2l5cwlfkvy",
+     "id": "qbnibjnelq0",
      "type": "kicker",
      "x": 173.5,
      "y": 47,
@@ -5298,7 +5218,7 @@
      "font": "label"
     },
     {
-     "id": "ezddr95xkvy",
+     "id": "1cmwvqz7lq0",
      "type": "body",
      "x": 173.5,
      "y": 59,
@@ -5320,7 +5240,7 @@
      "color": "ink"
     },
     {
-     "id": "f6tqfc58kvy",
+     "id": "tld01atplq0",
      "type": "sectionhead",
      "x": 10,
      "y": 248,
@@ -5336,7 +5256,7 @@
      "font": "label"
     },
     {
-     "id": "ri9u8h1ckvy",
+     "id": "qc7fnjv7lq0",
      "type": "image",
      "x": 10,
      "y": 266,
@@ -5357,7 +5277,7 @@
      "naturalH": 0
     },
     {
-     "id": "5xnrjyffkvy",
+     "id": "0wviz8gjlq0",
      "type": "body",
      "x": 115.7,
      "y": 266,
@@ -5379,7 +5299,7 @@
      "color": "ink"
     },
     {
-     "id": "a6qzzpipkvy",
+     "id": "5h1135u0lq0",
      "type": "stat",
      "x": 10,
      "y": 372,
@@ -5394,7 +5314,7 @@
      "align": "left"
     },
     {
-     "id": "agy5lsj0kvy",
+     "id": "b1k56x60lq0",
      "type": "body",
      "x": 115.7,
      "y": 372,
@@ -5418,10 +5338,10 @@
    ]
   },
   {
-   "id": "hbfxn8fjkvy",
+   "id": "pgsu20talq0",
    "blocks": [
     {
-     "id": "6pm6qj4lkvy",
+     "id": "qoziipjnlq0",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -5437,7 +5357,7 @@
      "color": "ink"
     },
     {
-     "id": "dc1z99r4kvy",
+     "id": "vbho06eblq0",
      "type": "sectionhead",
      "x": 10,
      "y": 21,
@@ -5453,7 +5373,7 @@
      "font": "label"
     },
     {
-     "id": "3zko874skvy",
+     "id": "80rc0rz8lq0",
      "type": "headline",
      "x": 10,
      "y": 42,
@@ -5471,7 +5391,7 @@
      "color": "ink"
     },
     {
-     "id": "i1y25s8zkvy",
+     "id": "76yrxfuclq0",
      "type": "deck",
      "x": 10,
      "y": 88,
@@ -5487,7 +5407,7 @@
      "color": "ink"
     },
     {
-     "id": "l4iey04akvy",
+     "id": "rnvrzjg8lq0",
      "type": "image",
      "x": 10,
      "y": 108,
@@ -5508,7 +5428,7 @@
      "naturalH": 0
     },
     {
-     "id": "nyfh5hf5kvy",
+     "id": "iu882yculq0",
      "type": "box",
      "x": 10,
      "y": 326,
@@ -5524,7 +5444,7 @@
      "frame": "none"
     },
     {
-     "id": "zty7zbdikvy",
+     "id": "ef7wl99glq0",
      "type": "kicker",
      "x": 15,
      "y": 332,
@@ -5539,7 +5459,7 @@
      "font": "label"
     },
     {
-     "id": "wer9g5vbkvy",
+     "id": "cznxn1hwlq0",
      "type": "body",
      "x": 15,
      "y": 344,
@@ -5561,7 +5481,7 @@
      "color": "ink"
     },
     {
-     "id": "32q9plarkvy",
+     "id": "9htu8dtalq0",
      "type": "kicker",
      "x": 168.5,
      "y": 326,
@@ -5576,7 +5496,7 @@
      "font": "label"
     },
     {
-     "id": "ifebr15wkvy",
+     "id": "4v47ztmmlq0",
      "type": "body",
      "x": 168.5,
      "y": 338,
@@ -5602,6 +5522,6 @@
  ],
  "library": {
   "key": "009-kenya",
-  "revision": "2026-12-30T12:55:41Z"
+  "revision": "2026-12-30T12:58:49Z"
  }
 }
