@@ -1,0 +1,325 @@
+{
+ "_note": "Inputs for p08_map.py, passed as environment variables by the run script: PLACES (num, name, pages, GeoNames key or @lat,lon, label side, dx, dy, page-line side, flags), SKIP (towns not drawn) and PEAKS. Render: PLACES, SKIP, PEAKS set from this file, then draw.sh p08_map.py p08-map 312 414.",
+ "PLACES": [
+  [
+   1,
+   "New Delhi",
+   "pp. 1–3, 14",
+   "New Delhi",
+   "ne",
+   1.5,
+   -1.0,
+   "e"
+  ],
+  [
+   2,
+   "Kolkata (Calcutta)",
+   "pp. 2, 3, 10",
+   "Kolkata",
+   "sw",
+   -2.0,
+   1.0,
+   "w"
+  ],
+  [
+   3,
+   "Khulna",
+   "p. 2",
+   "Khulna",
+   "e",
+   0.0,
+   0.5,
+   "e"
+  ],
+  [
+   4,
+   "Lahore",
+   "pp. 2, 3",
+   "Lahore",
+   "w",
+   0.0,
+   0.0,
+   "w"
+  ],
+  [
+   5,
+   "Mysuru (Mysore)",
+   "p. 3",
+   "Mysuru",
+   "w",
+   -1.0,
+   0.0,
+   "w"
+  ],
+  [
+   6,
+   "Jaipur",
+   "p. 3",
+   "Jaipur",
+   "w",
+   0.0,
+   0.0,
+   "w"
+  ],
+  [
+   7,
+   "Lonar",
+   "p. 3",
+   "Lonar",
+   "e",
+   0.0,
+   0.0,
+   "e"
+  ],
+  [
+   8,
+   "Assam",
+   "p. 3",
+   "@27.0,94.45",
+   "c",
+   0,
+   0,
+   "e",
+   "region"
+  ],
+  [
+   9,
+   "Chennai (Madras)",
+   "pp. 4, 10",
+   "Chennai",
+   "e",
+   0.0,
+   0.0,
+   "e"
+  ],
+  [
+   10,
+   "Dhaka (Dacca)",
+   "p. 4",
+   "Dhaka",
+   "e",
+   0.0,
+   0.0,
+   "e"
+  ],
+  [
+   11,
+   "Cherrapunji",
+   "p. 5",
+   "Cherrapunjee",
+   "s",
+   0.0,
+   1.0,
+   "e"
+  ],
+  [
+   12,
+   "Gwalior",
+   "pp. 6, 14",
+   "Gwalior",
+   "se",
+   0.0,
+   1.2,
+   "e"
+  ],
+  [
+   13,
+   "Adalaj",
+   "p. 7",
+   "Adalaj",
+   "e",
+   0.0,
+   0.0,
+   "e"
+  ],
+  [
+   14,
+   "Patan",
+   "p. 7",
+   "Patan",
+   "w",
+   0.0,
+   0.0,
+   "w"
+  ],
+  [
+   15,
+   "Peak XV (Everest)",
+   "pp. 1, 10",
+   "Mount Everest",
+   "n",
+   0.0,
+   -0.5,
+   "n",
+   "nodot"
+  ],
+  [
+   16,
+   "Dehradun (Dehra)",
+   "pp. 10–12",
+   "Dehradun",
+   "w",
+   0.0,
+   0.0,
+   "w"
+  ],
+  [
+   17,
+   "Thanjavur (Tanjore)",
+   "pp. 10, 13",
+   "Thanjavur",
+   "e",
+   0.0,
+   0.0,
+   "e"
+  ],
+  [
+   18,
+   "Darjeeling",
+   "pp. 10, 11",
+   "Darjiling",
+   "s",
+   0.0,
+   1.5,
+   "s"
+  ],
+  [
+   19,
+   "Milam",
+   "p. 11",
+   "Milam",
+   "e",
+   0.0,
+   0.0,
+   "e"
+  ],
+  [
+   20,
+   "Lhasa",
+   "p. 11",
+   "Lhasa",
+   "e",
+   0.0,
+   0.0,
+   "e"
+  ],
+  [
+   21,
+   "Serampore",
+   "p. 12",
+   "Serampore",
+   "nw",
+   -0.8,
+   -1.5,
+   "w"
+  ],
+  [
+   22,
+   "Pune (Poona)",
+   "p. 12",
+   "Pune",
+   "e",
+   0.0,
+   0.0,
+   "e"
+  ],
+  [
+   23,
+   "Mumbai (Bombay)",
+   "pp. 12, 14",
+   "Mumbai",
+   "w",
+   0.0,
+   0.0,
+   "w"
+  ],
+  [
+   24,
+   "Surat",
+   "p. 13",
+   "Surat",
+   "w",
+   0.0,
+   0.0,
+   "w"
+  ],
+  [
+   25,
+   "Patna",
+   "p. 13",
+   "Patna",
+   "n",
+   0.0,
+   0.0,
+   "e"
+  ],
+  [
+   26,
+   "Bahraich",
+   "p. 14",
+   "Bahraich",
+   "n",
+   0.0,
+   0.0,
+   "e"
+  ],
+  [
+   27,
+   "Kanyakumari",
+   "p. 14",
+   "Kanniyakumari",
+   "s",
+   0.0,
+   0.5,
+   "e"
+  ],
+  [
+   28,
+   "Fatehpur Sikri",
+   "p. 15",
+   "Fatehpur Sikri",
+   "se",
+   0.5,
+   0.0,
+   "e"
+  ],
+  [
+   29,
+   "Kangra",
+   "p. 15",
+   "Kangra",
+   "ne",
+   0.5,
+   -0.5,
+   "e"
+  ],
+  [
+   30,
+   "Kozhikode (Calicut)",
+   "p. 16",
+   "Kozhikode",
+   "w",
+   1.6,
+   0.0,
+   "w"
+  ]
+ ],
+ "SKIP": [
+  "Mumbai",
+  "Pune",
+  "Jaipur",
+  "Lahore",
+  "Dhaka",
+  "Lhasa",
+  "Khulna",
+  "Kanpur"
+ ],
+ "PEAKS": [
+  [
+   "",
+   "Mount Everest",
+   "n",
+   null
+  ]
+ ]
+}

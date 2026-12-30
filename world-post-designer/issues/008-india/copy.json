@@ -2085,8 +2085,270 @@
     }
    ]
   },
-  null,
-  null,
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "THE MAP",
+      "sub": "India at 1:10,000,000, with every place in this issue numbered in the order of the pages"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 38,
+      "w": 312,
+      "h": 419.1,
+      "fit": "contain",
+      "treatment": "none",
+      "caption": "The numbers match the list on page 9. The frontier is the one India claims; the far north is enlarged on page 9.",
+      "credit": "MAP: THE WORLD POST · FRONTIERS, LINES, RIVERS: NATURAL EARTH · PLACES AND HEIGHTS: GEONAMES (CC BY 4.0)",
+      "src": "issues/008-india/images/p08-map.jpg",
+      "naturalW": 3685,
+      "naturalH": 4890
+     }
+    }
+   ]
+  },
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "THE MAP",
+      "sub": "The three lines in the north, the rains, one clock, and every place in this issue"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 10,
+      "y": 38,
+      "w": 206.67,
+      "h": 7,
+      "text": "THE FRONTIER ON OUR MAP",
+      "color": "red"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 45,
+      "w": 206.67,
+      "h": 14,
+      "size": 30,
+      "text": "Three lines in the north"
+     }
+    },
+    {
+     "add": {
+      "type": "deck",
+      "x": 10,
+      "y": 60,
+      "w": 206.67,
+      "h": 11,
+      "size": 12,
+      "text": "The black line round India on page 8 is the frontier India claims. In the far north it takes in ground India does not hold, and two more lines run inside it."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 72,
+      "w": 206.67,
+      "h": 153,
+      "fit": "contain",
+      "treatment": "none",
+      "caption": "The far north of the map opposite, nearly three times larger. Glaciers are white; the hatching shows who holds what.",
+      "credit": "MAP: THE WORLD POST · FRONTIERS, LINES, GLACIERS: NATURAL EARTH · PLACES: GEONAMES (CC BY 4.0)",
+      "src": "issues/008-india/images/p09-north.jpg",
+      "naturalW": 2441,
+      "naturalH": 1713
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 228,
+      "w": 206.67,
+      "h": 102,
+      "columns": 3,
+      "gutter": 5,
+      "size": 9.8,
+      "leading": 1.4,
+      "dropcap": false,
+      "indent": true,
+      "justify": true,
+      "text": "The Line of Control divides the part of Kashmir that India holds from the part held by Pakistan. It began as a ceasefire line. On 27 July 1949, at Karachi, officers of the two armies, meeting under a United Nations commission, signed an agreement. It traced the line across the mountains from place to place, by village, pass and numbered summit, as far as Chalunka, on the Shyok river, and Khor. After that it said only “thence north to the glaciers”. The line was to be drawn on a one-inch map, where there was one, and checked on the ground by the local commanders of both sides, “so as to eliminate any no-man’s-land”.\nAfter the fighting of December 1971 the two governments agreed at Simla on 2 July 1972 that “the line of control resulting from the cease-fire of December 17, 1971 shall be respected by both sides without prejudice to the recognized position of either side”. Neither would “seek to alter it unilaterally”.\nThe Siachen Glacier, beyond the line’s end, is claimed by both. Indian soldiers are posted on it. When trekking parties went up in 2007, Pakistan protested; India replied that such expeditions had been going for years. In 1986 India’s Parliament was told that the two countries had agreed to seek a settlement “in accordance with the Simla Agreement”.\nThe Line of Actual Control runs between the ground India holds and the ground China holds. On our map it parts from the frontier India claims only in Ladakh, around Aksai Chin; elsewhere, in the data we use, the two run together. Even its course is not agreed. In 2000 India’s government told Parliament that the two sides “have differences in perception of LAC”. Agreements of 1993 and 1996 were made to keep “peace and tranquillity” along it.\nA map of this frontier is also a matter of law. Under an Indian Act of 1961, anyone who questions “the territorial integrity or frontiers of India” in a way likely to harm its safety or security can be jailed for up to three years or fined, and every copy of a newspaper that does so can be declared forfeit. When India drafted a bill in 2016 against “wrong or false topographic information of India”, Pakistan’s representative at the United Nations wrote to object. Our lines are those of Natural Earth’s data of 2022."
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 10,
+      "y": 332,
+      "w": 206.67,
+      "h": 1,
+      "orientation": "h",
+      "style": "solid",
+      "thickness": 0.3
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 10,
+      "y": 334,
+      "w": 101.33,
+      "h": 7,
+      "text": "THE RAINS",
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 342,
+      "w": 101.33,
+      "h": 25.5,
+      "fit": "contain",
+      "treatment": "none",
+      "showCaption": false,
+      "credit": "DRAWING: THE WORLD POST",
+      "src": "issues/008-india/images/p09-rain.jpg",
+      "naturalW": 1197,
+      "naturalH": 301
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 370,
+      "w": 101.33,
+      "h": 95,
+      "columns": 1,
+      "size": 9.8,
+      "leading": 1.4,
+      "dropcap": false,
+      "indent": true,
+      "justify": true,
+      "text": "The arrows on the map opposite are the south-west monsoon, the wind that carries the summer rains in from the sea. It usually reaches Kerala, in the far south-west, around the start of June, and spreads north from there. By early July it has normally covered the whole country, and from mid-September it begins to withdraw from the north-west.\nIn those four months India gets about three-quarters of its rain for the year: “more than 75 %”, in the words of the government’s statistical year book. The same book calls a season “Normal” when the country’s rain from June to September comes within 10 per cent of the long-term average. Below 90 per cent it is “Deficient”; above 110, “Excess”.\nThe rains run all through this issue. Subandhu pictured them playing chess with frogs (page 3). At Cherrapunji, in August 1841, a rain gauge measured twenty-two feet of rain in the month (page 5)."
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 113.2,
+      "y": 334,
+      "w": 0.5,
+      "h": 131,
+      "orientation": "v",
+      "style": "solid",
+      "thickness": 0.3
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 115.33,
+      "y": 334,
+      "w": 101.33,
+      "h": 7,
+      "text": "ONE CLOCK FOR ALL INDIA",
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 115.33,
+      "y": 342,
+      "w": 101.33,
+      "h": 38,
+      "fit": "contain",
+      "treatment": "none",
+      "showCaption": false,
+      "credit": "DRAWING: THE WORLD POST",
+      "src": "issues/008-india/images/p09-clock.jpg",
+      "naturalW": 1197,
+      "naturalH": 449
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 115.33,
+      "y": 383,
+      "w": 101.33,
+      "h": 82,
+      "columns": 1,
+      "size": 9.8,
+      "leading": 1.4,
+      "dropcap": false,
+      "indent": true,
+      "justify": true,
+      "text": "All India keeps one time, Indian Standard Time, five and a half hours ahead of Greenwich: the clock of the meridian 82½ degrees east, which runs down the middle of the country. But the country spans almost thirty degrees of longitude, from 68° east in Kutch to 97° east in Arunachal Pradesh, and the Earth turns through a degree every four minutes. So the Sun keeps hours of its own. On Independence Day it rises over the eastern tip of India about two hours before it rises over the western one, and it sets there nearly two hours sooner. At the eastern tip it is highest in the sky at about five past eleven in the morning; in Kutch, at about two minutes past one. In Delhi it is up at about ten to six, and at Kanyakumari, in the far south, at about twelve minutes past six."
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 218.17,
+      "y": 38,
+      "w": 0.5,
+      "h": 427,
+      "orientation": "v",
+      "style": "solid",
+      "thickness": 0.3
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 220.67,
+      "y": 38,
+      "w": 101.33,
+      "h": 7,
+      "text": "PLACES IN THIS ISSUE",
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 220.67,
+      "y": 46,
+      "w": 101.33,
+      "h": 419,
+      "columns": 1,
+      "size": 9.6,
+      "leading": 1.36,
+      "gap": 1.6,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "The red numbers on the map follow the pages, in the order the stories are told. The figures at the end of each line are the pages to turn to.\n1 · New Delhi: the Assembly’s midnight sitting, the crowds next morning, the iron pillar, Jai Singh’s observatory, and the eclipse · 1–3, 14\n2 · Kolkata (Calcutta): Gandhi’s Independence Day, American ice at two annas, and the mathematician Radhanath Sikdar · 2, 3, 10\n3 · Khulna, now in Bangladesh: the district that raised India’s flag on the 15th, and was given to Pakistan · 2\n4 · Lahore, now in Pakistan: where “madness still raged”, and the ice came from mountains 45 kos away · 2, 3\n5 · Mysuru (Mysore): Tipu Sultan’s rockets, which bounced · 3\n6 · Jaipur: the giant sundial whose two halves disagree · 3\n7 · Lonar: a lake in a meteorite crater · 3\n8 · Assam: where tea grew wild · 3\n9 · Chennai (Madras): the clerk who wrote to Cambridge, and the start of Lambton’s triangles · 4, 10\n10 · Dhaka (Dacca), now in Bangladesh: the paper Satyendra Nath Bose sent to Einstein · 4\n11 · Cherrapunji: the living bridges of the Khasi hills, and the rain · 5\n12 · Gwalior: the zero cut in stone, and rice for Akbar’s kitchen · 6, 14\n13 · Adalaj: the stepwell that, its stone says, a queen built · 7\n14 · Patan: the Queen’s well · 7\n15 · Peak XV (Everest): measured from the plains of India · 1, 10\n16 · Dehradun (Dehra): the survey’s office, where Nain Singh learnt the stars, and Chandramukhi Basu’s school · 10–12\n17 · Thanjavur (Tanjore): the theodolite dashed against a temple tower, and the judge Burnell · 10, 13\n18 · Darjeeling, and Sandakphu to its west: where the explorer A——k set out, and Harman drew Peak XV · 10, 11\n19 · Milam: Nain Singh’s birthplace, under the passes into Tibet · 11\n20 · Lhasa: where Nain Singh walked in, counting his steps · 11\n21 · Serampore: where Anandibai Joshee explained herself, in 1883 · 12\n22 · Pune (Poona): where she was born · 12\n23 · Mumbai (Bombay): her school, and a household book of 1852 · 12, 14\n24 · Surat: the merchants who promised to stop writing Indian words, in 1617 · 13\n25 · Patna: where Sake Dean Mahomed came from · 13\n26 · Bahraich: rice for the emperor · 14\n27 · Kanyakumari: the eclipse of 2 August 2027, from the southern tip · 14\n28 · Fatehpur Sikri: Akbar’s city, and the story of a courtyard board · 15\n29 · Kangra: the school of the chaupar drawing · 15\n30 · Kozhikode (Calicut): where Vasco da Gama’s pilot steered, in 1498 · 16"
+     }
+    }
+   ]
+  },
   {
    "template": "blank",
    "_layout": [

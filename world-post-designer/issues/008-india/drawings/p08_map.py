@@ -175,6 +175,8 @@ GN = {  # GeoNames: India extract unless marked; (lat, lon)
     'Prayagraj': (25.44478, 81.84322), 'Kanpur': (26.46523, 80.34975), 'Almora': (29.59713, 79.65911),
     'Milam': (30.43547, 80.15036), 'Panjim': (15.49574, 73.82624), 'Surat': (21.19594, 72.83023),
     'Mount Everest': (27.98791, 86.92529), 'Kathmandu': (27.70169, 85.3206),  # Nepal extract
+    'Thanjavur': (10.78523, 79.13909), 'Bahraich': (27.57429, 81.59474), 'Kangra': (32.09135, 76.26267),
+    'Kozhikode': (11.24802, 75.7804), 'Serampore': (22.75278, 88.34222),  # GeoNames 1256422, Shrirampur
 }
 ppl = jload(f'{NE}/ne_10m_populated_places.geojson')['features']
 def ne_city(name, country):
@@ -191,19 +193,19 @@ FOREIGN['Kathmandu'] = GN['Kathmandu']
 
 # ---------- seas, neighbours, regions, rivers
 def spaced(s): return s.replace(' ', '\u2003')
-for s, la, lo, sz in (('ARABIAN', 18.0, 69.9, 4.6), ('SEA', 17.35, 69.75, 4.6), ('BAY OF BENGAL', 15.6, 88.0, 4.6), ('INDIAN OCEAN', 4.6, 86.0, 4.6)):
+for s, la, lo, sz in (('ARABIAN', 18.0, 69.9, 4.6), ('SEA', 17.35, 69.75, 4.6), ('BAY OF BENGAL', 15.6, 88.0, 4.6), ('INDIAN OCEAN', 5.2, 72.6, 4.6)):
     x, y = pr(la, lo); label(x, y, spaced(s), sz, 'Oswald', 400, PALE, ls=1.8)
 for c, la, lo, sz in (('PAKISTAN', 28.9, 69.3, 3.6), ('AFGHANISTAN', 33.6, 64.2, 3.2), ('CHINA', 33.0, 88.0, 4.2),
                       ('NEPAL', 28.65, 83.1, 3.0), ('BHUTAN', 27.75, 90.5, 2.4), ('BANGLADESH', 24.3, 90.0, 2.8),
                       ('MYANMAR', 21.5, 95.2, 3.2), ('SRI LANKA', 7.35, 80.75, 2.6)):
     x, y = pr(la, lo); label(x, y, c, sz, 'Oswald', 400, PALE, ls=1.2, halo=False)
-x, y = pr(30.75, 80.2); label(x, y, spaced('THE HIMALAYA'), 3.6, 'Oswald', 500, SOFT, ls=1.4, rotate=-30, halo=True, hw=0.9)
+x, y = pr(31.55, 78.35); label(x, y, spaced('THE HIMALAYA'), 3.6, 'Oswald', 500, SOFT, ls=1.4, rotate=-30, halo=True, hw=0.9)
 x, y = pr(18.2, 77.0); label(x, y, 'DECCAN', 4.0, 'Oswald', 500, SOFT, ls=2.2, halo=True, hw=0.9)
 x, y = pr(27.0, 71.2); label(x, y, 'THAR DESERT', 3.0, 'Oswald', 400, SOFT, ls=1.0, halo=True, hw=0.8)
 x, y = pr(13.8, 74.95); label(x, y, 'WESTERN GHATS', 2.5, 'Oswald', 400, SOFT, ls=0.8, rotate=-73, halo=True, hw=0.8)
-x, y = pr(26.15, 81.4); label(x, y, 'GANGES PLAIN', 2.6, 'Oswald', 400, SOFT, ls=1.0, rotate=-22, halo=True, hw=0.8)
+x, y = pr(26.45, 82.35); label(x, y, 'GANGES PLAIN', 2.6, 'Oswald', 400, SOFT, ls=1.0, rotate=-22, halo=True, hw=0.8)
 for nm, la, lo, rot, big in (('Ganges', 25.05, 86.6, 15, True), ('Brahmaputra', 26.55, 93.3, -20, True), ('Indus', 26.9, 68.4, -62, True),
-                              ('Yamuna', 26.75, 79.3, 30, False), ('Narmada', 22.45, 75.6, 10, False), ('Godavari', 18.7, 80.3, 38, False),
+                              ('Yamuna', 26.2, 80.1, 18, False), ('Narmada', 22.45, 75.6, 10, False), ('Godavari', 18.7, 80.3, 38, False),
                               ('Krishna', 16.4, 77.6, 10, False), ('Kaveri', 11.25, 78.15, 28, False), ('Mahanadi', 21.0, 84.0, 20, False),
                               ('Sutlej', 30.7, 75.5, -40, False)):
     x, y = pr(la, lo); text(o, x, y, nm, 2.7 if big else 2.25, 'middle', 'Newsreader', 400, SOFT, italic=True, rotate=rot)
@@ -270,7 +272,7 @@ def arrow(la, lo, ang, L=26.0, wdt=5.0):
 arrow(12.3, 69.2, 38)
 arrow(12.8, 84.2, 62)
 x, y = pr(12.3, 69.2)
-for i, s in enumerate(('THE MONSOON', 'The south-west wind brings', 'more than three-quarters of', 'India’s rain, June to September')):
+for i, s in enumerate(('THE MONSOON', 'The south-west wind brings', 'about three-quarters of', 'India’s rain, June to September')):
     if i == 0: text(o, 5.0, y + 6.5, s, 2.5, 'start', 'Oswald', 500, SOFT, ls=0.6)
     else: text(o, 5.0, y + 6.6 + i * 3.0, s, 2.3, 'start', 'Newsreader', 400, SOFT, italic=True)
 
@@ -281,10 +283,14 @@ def marker(x, y, num, r=2.3, fs=2.7):
     text(o, x, y + fs * 0.36, str(num), fs, 'middle', 'Oswald', 600, '#fff', halo=False)
 OFF = {'e': (4.4, 0), 'w': (-4.4, 0), 'n': (0, -4.4), 's': (0, 4.4), 'ne': (3.3, -3.3), 'nw': (-3.3, -3.3),
        'se': (3.3, 3.3), 'sw': (-3.3, 3.3)}
-def site(num, name, page, x, y, side='e', dx=0, dy=0, tside=None, r=2.3, fs=2.7, ns=3.0, ps=2.25):
-    o.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="0.9" fill="{RED}" stroke="#fff" stroke-width="0.2"/>')
-    mx_, my_ = x + OFF[side][0] + dx, y + OFF[side][1] + dy
-    o.append(f'<line x1="{x:.2f}" y1="{y:.2f}" x2="{mx_:.2f}" y2="{my_:.2f}" stroke="{RED}" stroke-width="0.3"/>')
+def site(num, name, page, x, y, side='e', dx=0, dy=0, tside=None, r=2.3, fs=2.7, ns=3.0, ps=2.25, flags=''):
+    if 'region' in flags:
+        mx_, my_ = x, y
+    else:
+        if 'nodot' not in flags:
+            o.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="0.9" fill="{RED}" stroke="#fff" stroke-width="0.2"/>')
+        mx_, my_ = x + OFF[side][0] + dx, y + OFF[side][1] + dy
+        o.append(f'<line x1="{x:.2f}" y1="{y:.2f}" x2="{mx_:.2f}" y2="{my_:.2f}" stroke="{RED}" stroke-width="0.3"/>')
     marker(mx_, my_, num, r, fs)
     ts = tside or ('w' if side in ('w', 'nw', 'sw') else 'e')
     if ts in ('e', 'w'):
@@ -301,15 +307,18 @@ def site(num, name, page, x, y, side='e', dx=0, dy=0, tside=None, r=2.3, fs=2.7,
             if page: text(o, mx_, ty + ps * 1.35, page, ps, 'middle', 'Newsreader', 400, SOFT, italic=True, halo=True, hw=0.6)
 ALL = dict(GN); ALL.update(FOREIGN)
 PLACES = json.loads(os.environ['PLACES']) if os.environ.get('PLACES') else []
-for num, name, page, key, side, dx, dy, ts in PLACES:
-    site(num, name, page, *pr(*ALL[key]), side, dx, dy, ts)
+for pl in PLACES:
+    num, name, page, key, side, dx, dy, ts = pl[:8]
+    flags = pl[8] if len(pl) > 8 else ''
+    ll = tuple(map(float, key[1:].split(','))) if key.startswith('@') else ALL[key]
+    site(num, name, page, *pr(*ll), side, dx, dy, ts, flags=flags)
 
 
 # ---------- the title, the key and the scale
 text(o, 4.0, 13.0, 'INDIA', 11.0, 'start', 'Oswald', 600, INK, ls=2.0)
 text(o, 4.2, 19.6, 'Every place in this issue, numbered in', 2.7, 'start', 'Newsreader', 400, SOFT, italic=True)
 text(o, 4.2, 23.0, 'the order of the pages. The list is opposite.', 2.7, 'start', 'Newsreader', 400, SOFT, italic=True)
-KX, KY, KW, KH = 2.0, 355.0, 112.0, 57.5
+KX, KY, KW, KH = 150.0, 352.0, 112.0, 57.5
 KX, KY, KW, KH = [float(v) for v in os.environ.get('KEYBOX', f'{KX},{KY},{KW},{KH}').split(',')]
 o.append(f'<rect x="{KX:.2f}" y="{KY:.2f}" width="{KW:.2f}" height="{KH:.2f}" fill="#fff" stroke="{INK}" stroke-width="0.35"/>')
 text(o, KX + 3, KY + 5.6, 'HOW TO READ THE MAP', 2.8, 'start', 'Oswald', 500, INK, ls=0.8)
