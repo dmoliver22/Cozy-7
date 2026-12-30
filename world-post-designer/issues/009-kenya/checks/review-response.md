@@ -67,3 +67,30 @@ All ten changes were made and the error table was cleared.
 | 13 | an old T-shirt | Two holes and a small one, two rips and a frayed hem; the dark sleeve is lighter |
 | 15 | an upright Moon | Two small Moons, as each rises: over Nairobi and over London |
 | 16 | a cleaner picture | The plate was cleaned again from the scan: the faces and the pointing hand are clear. **Address and price: from the owner** |
+
+
+# Answers to the fourth independent review (8.1 out of 10: it passes)
+
+The list of errors was cleared and nine of the ten changes were made. No fifth review was asked for.
+
+| Page | Asked for | Done |
+|---|---|---|
+| 1 | join the loose shoulder lines; both lines of the headline the same size; a second baton | Every sleeve now grows out of its shoulder and every hand out of its cuff. Both lines are the same size. The first policeman's baton is on the page |
+| 2 | the same size | Done. The rays are still cut where one candle stands before another: that is how a woodblock is cut, and it stays |
+| 3 | make the telegram the headline; Eliot | Done. "who had run the country": he was commissioner from December 1900 to May 1904 |
+| 4 | air round the deck; the date twice | Done |
+| 5 | the jaw, the mouth and the feet | The face was modelled again: a small nose, two lips, a rounded chin, and light on the lower half. The feet close in one curve. Still 78,000 dots, one red |
+| 6 | the dashes in the headline; the two fires; "nobody" | The arrow stops below the headline. The sentence is cut, and two of the five "nobody"s |
+| 7 | the band with two sums; hands of one size | Done. The £2,070 and "asked for protection" are in the story |
+| 8 | spikes; Kisumu | The shore lines have round corners. Kisumu is on the same side of the equator as its dot |
+| 10 | the right-hand third | The hole was a snow slope that the drawing had taken for sky. It now has its hair lines, and the two loose strokes are gone |
+| 11 | one more sentence; specks; text near the edge | "The judgment that tells us so gives it one sentence. It does not say how the doctor knew." The sheet was made again without specks; the text is clear of the burnt edge |
+| 12 | "once"; October; tell people what the rice is; stray grains | "The Portuguese had lost the fort before." October stays: Boxer gives October for the surrender and 26 November 1729 for the sailing. "This is the plan of the fort at Mombasa, in rice …" at 19.5 pt. No grain lies under a word; still 5,054 |
+| 13 | a wall | "In front of them a knife-edge of ice fell away on both sides." |
+| 14 | garlic; the method | Maize drawn again: as wide as it is long, a dent in the crown, one pale germ, cream; 23 beans and 30 grains in front. "Bring it to the boil, turn it down, and put on the lid for fifteen minutes." **Nobody has cooked it yet** |
+| 15 | the three slips | Done |
+| 16 | crop in on the hand | Done. The picture is a tenth taller and the broad stains are lifted to a middle grey |
+
+**For the owner to decide:** on the cover we see the backs of her hands. That is right for the scene, because the police see the palms. In Britain two fingers seen from the back are the rude sign.
+
+**Still open:** an address and a price; the recipe cooked once; a proof on real newsprint; a free portrait of Maathai (asked for), Kenyatta and Munyao.

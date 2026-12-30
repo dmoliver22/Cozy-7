@@ -151,4 +151,12 @@ Where this section and the older "Design" section disagree, this one wins; the o
 4. **Test every picture twice: at arm's length and at 20 cm.** No crumbs, no loose strokes, no grey edges where a white box covers a picture.
 5. **Place every famous name for a stranger in six words.** Who they became is often the best fact on the page.
 
+## Five rules from the review that passed Issue 009
+
+1. **The surprise gets the biggest type.** Fitting every line to the width gives the size to whichever line is shorter. Decide which line is the news, and check with a ruler.
+2. **A corrected sentence is a new fact.** Check it as one.
+3. **Cover the headline and ask what the picture is.** The maize was drawn four times: teeth, chickpeas, garlic, maize.
+4. **Do whatever you tell the reader to do.** Count the rice, find the dot, cook the pot, play the game.
+5. **One face looks at the reader, early.** If no photograph can be cleared, draw one.
+
 Every tone in a drawing is a mix of the ink and the cream, or the one red. Browns and tans are not on the press.

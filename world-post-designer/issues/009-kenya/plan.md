@@ -6,23 +6,25 @@ Status: rebuilt on 30 December 2026 in the Poster design, with a new cast. The f
 
 | Page | Headline | The picture | Feeling | Fresh? |
 |---|---|---|---|---|
-| 1 | The police had clubs. / The mothers had a curse. | 52 candles, one for each name on the mothers' list | dread | little known |
-| 2 | Their sons were in prison. / So they took off their clothes. | the same candles going out into smoke; one still red | anger, then joy | little known |
-| 3 | You will tell someone one of these tonight. | none: six true things in type, one telegram | laughter, one wrong | four of six new to nearly everybody |
-| 4 | The girls were too shy to sing. / Then they told a star to jump out of his clothes. | a ten-inch record at actual size, in its sleeve | delight, then a lump in the throat | known to music lovers |
-| 5 | Someone tucked this child in 78,000 years ago. | the grave in 78,000 dots, one a year | tenderness | in the news in 2021 |
-| 6 | Two men went to an empty island. / A hat came back. | South Island from the Space Station, in black | fear | new |
-| 7 | He swore he was bribed to lie. / They jailed him for swearing it. | the terms of the secret letter, as a price list | disbelief | new |
-| 8, 9 | This is where … | the map finishes the sentence, 17 times | a breath | |
-| 10 | They broke out of prison to climb a mountain. / Then they broke back in. | the mountain, and the ration at actual size | joy | known to climbers |
-| 11 | These files were meant to vanish. / 294 boxes survived. | the burnt edge of a file | anger, dignity | known in Britain, 2011 to 2013 |
-| 12 | The Portuguese lost this fort twice. / The second time, it was the rice. | the plan of the fort in rice at actual size | mischief | new |
-| 13 | They reached the top of Kenya with no flag. / So they flew a T-shirt. | the T-shirt on its bamboo | triumph | new |
-| 14 | He took a bag of beans to vote. / The whole country fell in love. | beans and maize, a bagful, at actual size | warmth | known in Kenya only |
-| 15 | Do not read this page before dark. | the full Moon as it rises on the equator, lying on its side | play | |
-| 16 | Nobody dared search the princess. / Look where her servant is pointing. | the painted board from Dandan-Uiliq | come back | |
+| 1 | The police had clubs. / The mothers had a curse. | a mother from behind, both hands in a victory sign; six policemen hide their eyes | dread, then a grin | little known |
+| 2 | When the police charged, / mothers took off their clothes. / "Shoot me so that you are happy." | fifty-two candles, one for each name on the mothers' list | anger, then joy | little known |
+| 3 | Lion fighting with station. / Send urgent succour. (six short stories) | the telegram, a portrait in dots, the Lamu tent | laughter, wonder, two slaps | five of six new to nearly everybody |
+| 4 | The girls who gave / a dead singer hooves. | a ten-inch record at actual size, in its sleeve | delight, then a lump in the throat | known to music lovers |
+| 5 | Someone tucked this child in 78,000 years ago. | the sleeping child in 78,000 dots, one a year, one of them red | tenderness | in the news in 2021 |
+| 6 | Two men set out for an island. / A hat came back. | the island from the Space Station | fear | new |
+| 7 | His first story was worth two years at university. / His second got him two years in prison. | one hand raised to swear, printed twice: 1952 and 1958 | disbelief | new |
+| 8, 9 | This is where … It all happened here. | one map through the fold; the pins finish the sentence | a breath | |
+| 10 | They broke out of prison to climb a mountain. / Then they broke back in. | the mountain, engraved from a photograph of 1921 | joy | known to climbers |
+| 11 | A doctor was examining the dead. / One of them was alive. | a burnt file | anger, dignity | known in Britain, 2011 to 2013 |
+| 12 | First they took the rice. / Then they took the fort. | the plan of the fort in 5,054 grains of rice at actual size | mischief | new |
+| 13 | Kenya's highest flag was an old T-shirt. | the T-shirt on its bamboo | triumph | new |
+| 14 | A whole country fell in love with a man and his bag of beans. | the bag | warmth | known in Kenya only |
+| 15 | Never ask a riddle before dark. | the full Moon as it rises over Kenya | play | |
+| 16 | Nobody dared to search one thing. / Look where her servant is pointing. | the painted board from Dandan-Uiliq | come back | |
 
-**Pacing.** Black 1, 6, 8 and 9, 15. Red 4, 11, 13, 16. White 2, 3, 5 (foot), 7, 10, 12, 14. Never two of the same loud colour in a row.
+**Reviews.** Four independent readers: 7.5, 7.7, 7.9 and 8.1. The fourth passes it, with no page under 7 (`checks/review-4.md`); their list of errors was cleared afterwards (`checks/review-response.md`).
+
+**Pacing.** Black 1, 5, 6, 8 and 9, 15. Red 4, 11, 13, 16. White 2, 3, 7, 10, 12, 14.
 
 **What may not be said** is listed in the notes and repeated at the top of each page file.
 
