@@ -1,0 +1,24 @@
+// Source: research_notes/M, story 1: V. E. Fuchs, The Geographical Journal, August 1935, pp. 114-142. Photograph: NASA iss072e421838, 3 January 2025 (public domain).
+// Not printed: that they drowned (nobody saw it), that Dyson reached the island, that fires were seen there, that they rowed (the boat had a motor), the size of the island by Fuchs.
+import { fol, flood, head, set, text, note, pic, INK, RED, CREAM, WHITE } from '../../../scripts/poster-kit.mjs';
+export default [
+  fol('Four minutes. Nobody has ever solved it.'),
+  pic('n06-island', 10, 18, 312, 447), pic('n06-marks', 10, 18, 312, 447),
+  head('Two men went to an empty island.', 18, 19, 296, 46, { color: CREAM }),
+  head(['A hat', 'came back.'], 18, 329, 184, 130, { color: CREAM }),
+  set(['The hat came ashore nearly', '70 miles up this way'], 181, 65, 80, 15, 17, { color: CREAM, leading: 1.06 }),
+  set('The island', 146, 205, 40, 9, 17, { color: CREAM }),
+  flood(216, 150, 98, 307, WHITE),
+  text([
+    'About midday on 28 July 1934 the wind dropped. Vivian Fuchs started the outboard motor and crossed the lake to the shore of Kenya. He left one man on South Island: an American surveyor called Martin, whom everybody knew as Snaffle.',
+    'Nobody lived there. The El Molo, the people of the lake, told Fuchs that neither they nor their ancestors had ever set foot on it, and that they had no wish to. But he and Martin had found thirteen goats near the top, as wild as antelope. They had also found some human bone.',
+    'Next morning the expedition’s doctor, Dyson, took the same boat back across with a load of food. The two men had until 13 August. They had agreed on a signal. One fire on the island, or two, might be somebody’s dinner. Three meant: help.',
+    'On 9, 10 and 11 August Fuchs signalled to the island at night. Nobody answered. The 13th came, and they did not. On the 18th he flew low over their first camp in an aeroplane. “There was nothing to be seen,” he wrote.',
+    'That day a message came by wireless. A hat had been found on the west shore of the lake, nearly 70 miles to the north. It was the doctor’s.',
+    'Four days later there was another. Two fires had been seen beside the lake, a long way off. The searchers took five days to reach them. Local people had lit them.',
+    'Fuchs tried once more. He sent for a boat from Lake Victoria and sailed south for eight days. Two miles from the island, half an hour before dark, the waves drowned his engine for the third time. The wind drove him off for five hours in the dark.',
+    'Two oars came ashore, and two tins. The boat had two big drums in it so that it could not sink. It was never found.',
+    'Nobody ever reported three fires.',
+  ], 221, 155, 88, 298, 1, { size: 13.7, leading: 1.31 }),
+  note('Lake Turkana, then called Lake Rudolf, from the International Space Station. Photograph: NASA, 2025.', 18, 457.5, 190, 5, { color: CREAM }),
+];

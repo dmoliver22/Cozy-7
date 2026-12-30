@@ -61,7 +61,7 @@ try {
     }));
     const box = []; // boxes cut: pictures whose frame changes their shape
     issue.pages.forEach((p, pi) => p.blocks.forEach((b) => { if (b.type === 'image' && b.src && b.fit !== 'contain' && !b.crop) { const k = (b.naturalW / b.naturalH) / (b.w / b.h); if (Math.abs(k - 1) > 0.015) box.push(`p${pi + 1} ${b.src.split('/').pop()} shape ${k.toFixed(2)}`); } }));
-    return { issue, pf: pf.filter((i) => i.level !== 'info').map((i) => `${i.level} p${(i.page ?? -1) + 1} ${i.msg}`), fills, box };
+    return { issue, pf: pf.filter((i) => i.level !== 'info').map((i) => `${i.level} p${(i.page ?? -1) + 1} ${i.msg}` + (i.blockId ? ` «${String((issue.pages[i.page]?.blocks.find((b) => b.id === i.blockId) || {}).text || '').slice(0, 44).replace(/\n/g, ' / ')}»` : '')), fills, box };
   }, [pages, meta, key, new Date().toISOString().replace(/\.\d{3}Z$/, 'Z')]);
   const out = path.join(dir, `issue-${key}-poster.json`);
   fs.writeFileSync(out, JSON.stringify(r.issue, null, 1));

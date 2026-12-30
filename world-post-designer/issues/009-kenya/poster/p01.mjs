@@ -8,5 +8,5 @@ export default [
   note(['The story starts on page 2.', 'Fifty-two candles, one for each name on the list the mothers carried.'], 255, 136, 58, 22, { color: CREAM, align: 'left' }),
   set('They broke out of prison to climb a mountain. Then they broke back in. [red]10[/]', 10, 443, 110, 22, 19.5, { leading: 1 }),
   set('Someone tucked this child in 78,000 years ago. [red]5[/]', 127, 443, 92, 22, 19.5, { leading: 1 }),
-  set('The boy who scared off lions while he slept. [red]7[/]', 226, 443, 96, 22, 19.5, { leading: 1 }),
+  set('Two men went to an empty island. A hat came back. [red]6[/]', 226, 443, 96, 22, 19.5, { leading: 1 }),
 ];
