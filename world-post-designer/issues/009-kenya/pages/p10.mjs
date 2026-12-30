@@ -39,7 +39,7 @@ export default {
       caption: 'The eastern face of Mount Kenya. J. D. Melhuish took the photograph. Benuzzi thanks him in his book.', credit: 'GREGORY, 1921 · PUBLIC DOMAIN' } },
     { add: { type: 'box', x: 115.33, y: 348, w: 101.33, h: 97, fill: '#f3eee2', border: 0 } },
     { add: { type: 'kicker', x: 119.33, y: 351, w: 93.33, h: 5, color: '#B5121B', text: 'THE MAN IN THE MIDDLE' } },
-    { add: { type: 'headline', x: 119.33, y: 357.5, w: 93.33, h: 20, size: 19.5, leading: 1.04, text: 'He helped bring one flag down, and\ntaught the man with the other' } },
+    { add: { type: 'headline', x: 119.33, y: 357.5, w: 93.33, h: 20, size: 18.4, leading: 1.04, text: 'He helped bring one flag down, and\ntaught the man with the other' } },
     { add: { type: 'body', x: 119.33, y: 380, w: 93.33, h: 63, columns: 2, gutter: 4, size: 10.3, leading: 1.37, justify: false, dropcap: false, text: MID } },
     { add: { type: 'body', x: 220.67, y: 198, w: 101.33, h: 195, columns: 2, gutter: 4, size: 10.7, leading: 1.38, justify: false, dropcap: true, text: UP } },
     { add: { type: 'headline', x: 220.67, y: 389, w: 101.33, h: 56, size: 47, leading: 1.02, color: '#B5121B', text: '“Kenya,\nKenyatta, the\nflag is flying”' } },
