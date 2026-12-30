@@ -1,0 +1,382 @@
+{
+ "edition": "kenya",
+ "issue": {
+  "price": "$14.99"
+ },
+ "pages": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "THE HIDDEN FILES",
+      "sub": "Kenya and Britain, 1952 to 2013"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 35.5,
+      "w": 312,
+      "h": 26,
+      "size": 66,
+      "leading": 1,
+      "text": "The files they did not burn"
+     }
+    },
+    {
+     "add": {
+      "type": "deck",
+      "x": 10,
+      "y": 61.8,
+      "w": 312,
+      "h": 7,
+      "size": 13,
+      "text": "Three elderly Kenyans said that they had been tortured under British rule. Much of the evidence lay in 294 boxes that Britain had mislaid."
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 70.5,
+      "w": 312,
+      "h": 57,
+      "columns": 6,
+      "gutter": 4,
+      "size": 9.6,
+      "leading": 1.38,
+      "justify": false,
+      "dropcap": true,
+      "text": "In July 2012 Wambugu wa Nyingi, who had once driven a tractor in Nyeri, went to the High Court in London to give evidence against the British government. He was 84 that year. Before he was cross-examined, the government’s own barrister told the court that one thing was not in dispute. Nyingi had been tortured, “at the hands of the Colonial Administration”.\nHe had waited fifty-three years. In 1952 Britain, which ruled Kenya, declared an emergency against the Mau Mau, a secret movement, mostly of Kikuyu people, fighting for land and freedom. Nyingi was arrested on Christmas Eve. He says he never took the Mau Mau oath. Nobody charged him with anything, and he was held for eight years. In March 1959, at a camp called Hola, he was beaten and “left for dead”, the judge wrote, “among the corpses of his companions”, until a doctor examining the bodies found that one of them was alive.\nPaulo Nzili, 85, and Jane Muthoni Mara, about 73, came to court with him. She had been about 15 when she was sexually assaulted at a camp for questioning suspects. The government did not dispute their evidence either.\nBut where was the paperwork? The historian David Anderson had said that some 300 boxes of papers brought back from Kenya seemed to be missing. An official at the Foreign Office, Edward Inglett, went looking. In 2011 the boxes turned up on the shelves of a secure government site in Buckinghamshire: 294 of them, holding about 1,500 files. Three times they had been offered to the public archives, and three times refused.\nThe killing was not all on one side. The Mau Mau killed more than 2,000 people, most of them Africans; at Lari, one night in March 1953, they set fire to huts with families inside. The government’s forces killed at least 11,503 Mau Mau suspects. Some historians say at least 20,000."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 128,
+      "w": 312,
+      "h": 314,
+      "fit": "cover",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/009-kenya/images/p11-file.jpg",
+      "naturalW": 3685,
+      "naturalH": 3709
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 15,
+      "y": 138.9,
+      "w": 190,
+      "h": 5,
+      "color": "#B5121B",
+      "text": "THE GENERAL"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 15,
+      "y": 144.9,
+      "w": 190,
+      "h": 16,
+      "size": 29,
+      "leading": 1.1,
+      "color": "#1d1b18",
+      "text": "“I think the revelation would be shattering.”"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 216,
+      "y": 138.9,
+      "w": 101,
+      "h": 29,
+      "columns": 1,
+      "size": 9.4,
+      "leading": 1.36,
+      "justify": false,
+      "dropcap": false,
+      "color": "#1d1b18",
+      "text": "Sir George Erskine, who commanded the troops in Kenya, had learned that some teams of interrogators were using torture. He hoped that London would not send an independent inquiry, and this was why. Two months later he wrote to his wife: “I simply won’t have British officers torturing prisoners.” Both sentences are his."
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 15,
+      "y": 171.9,
+      "w": 190,
+      "h": 5,
+      "color": "#ffffff",
+      "text": "THE ATTORNEY GENERAL"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 15,
+      "y": 177.9,
+      "w": 190,
+      "h": 27,
+      "size": 32,
+      "leading": 1.1,
+      "color": "#ffffff",
+      "text": "“If, therefore, we are going to sin,\nwe must sin quietly.”"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 216,
+      "y": 171.9,
+      "w": 101,
+      "h": 40,
+      "columns": 1,
+      "size": 9.4,
+      "leading": 1.36,
+      "justify": false,
+      "dropcap": false,
+      "color": "#ffffff",
+      "text": "Kenya’s chief lawyer, Eric Griffith-Jones, to the Governor, Sir Evelyn Baring. This one was in the boxes. The letter has been quoted with more than one date, so we print none."
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 15,
+      "y": 215.9,
+      "w": 190,
+      "h": 5,
+      "color": "#B5121B",
+      "text": "A TABLE FOR PARLIAMENT"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 15,
+      "y": 221.9,
+      "w": 196,
+      "h": 9,
+      "size": 21,
+      "text": "Hanged in three and a half years: 1,015"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 216,
+      "y": 215.9,
+      "w": 101,
+      "h": 16,
+      "columns": 1,
+      "size": 9.4,
+      "leading": 1.36,
+      "justify": false,
+      "dropcap": false,
+      "text": "Each mark is one person, hanged under the emergency laws up to March 1956. Fewer than a third were hanged for murder. The minister did not read the table aloud."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 15,
+      "y": 233,
+      "w": 302,
+      "h": 47,
+      "fit": "cover",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/009-kenya/images/p11-marks.jpg",
+      "naturalW": 3567,
+      "naturalH": 555
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 15,
+      "y": 290.9,
+      "w": 190,
+      "h": 5,
+      "color": "#B5121B",
+      "text": "A NOTE TO THE PRESS"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 15,
+      "y": 296.9,
+      "w": 190,
+      "h": 19,
+      "size": 24,
+      "leading": 1.1,
+      "color": "#1d1b18",
+      "text": "“The deaths occurred after they had drunk\nwater from a water cart.”"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 216,
+      "y": 290.9,
+      "w": 101,
+      "h": 25.5,
+      "columns": 1,
+      "size": 9.4,
+      "leading": 1.36,
+      "justify": false,
+      "dropcap": false,
+      "color": "#1d1b18",
+      "text": "The day before, eighty-five prisoners at Hola had been marched out to dig a trench, and were to be made to work by force. Guards beat eleven of them to death. The doctors found fractured skulls. The minister in London later called the note “a grave mistake”, made in good faith."
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 15,
+      "y": 326.9,
+      "w": 190,
+      "h": 5,
+      "color": "#B5121B",
+      "text": "HOW TO DESTROY A FILE"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 15,
+      "y": 332.9,
+      "w": 190,
+      "h": 19,
+      "size": 24,
+      "leading": 1.1,
+      "color": "#1d1b18",
+      "text": "“The waste should be reduced to ash\nand the ashes broken up.”"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 216,
+      "y": 326.9,
+      "w": 101,
+      "h": 25.5,
+      "columns": 1,
+      "size": 9.4,
+      "leading": 1.36,
+      "justify": false,
+      "dropcap": false,
+      "color": "#1d1b18",
+      "text": "With independence coming, new governments were to be handed nothing that “might embarrass Her Majesty’s government”. Papers could be burned, or sunk at sea in weighted crates. Some of Kenya’s were destroyed, the judge found. Many others were packed, and sent to Britain."
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 15,
+      "y": 362.9,
+      "w": 190,
+      "h": 5,
+      "color": "#B5121B",
+      "text": "THE WITNESS"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 15,
+      "y": 368.9,
+      "w": 190,
+      "h": 19,
+      "size": 36,
+      "leading": 1.1,
+      "color": "#1d1b18",
+      "text": "“You cannot repay a sin with a sin.”"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 216,
+      "y": 362.9,
+      "w": 101,
+      "h": 25.5,
+      "columns": 1,
+      "size": 9.4,
+      "leading": 1.36,
+      "justify": false,
+      "dropcap": false,
+      "color": "#1d1b18",
+      "text": "Paulo Nzili was castrated in detention in 1957. Of the man who did it, his statement says: “I forgive him.” That October the judge let all three cases go to trial, fifty years on. (In independent Kenya, too, Mau Mau supporters were forbidden to meet until about 2003.)"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 15,
+      "y": 398.9,
+      "w": 190,
+      "h": 5,
+      "color": "#B5121B",
+      "text": "THE FOREIGN SECRETARY"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 15,
+      "y": 404.9,
+      "w": 190,
+      "h": 29,
+      "size": 27,
+      "leading": 1.1,
+      "color": "#1d1b18",
+      "text": "“The British Government recognises that Kenyans were subject to torture.”"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 216,
+      "y": 398.9,
+      "w": 101,
+      "h": 42,
+      "columns": 1,
+      "size": 9.4,
+      "leading": 1.36,
+      "justify": false,
+      "dropcap": false,
+      "color": "#1d1b18",
+      "text": "So William Hague told Parliament. The government “sincerely regrets” it, he went on. It paid £19.9 million, for 5,228 people and their lawyers: about £2,600 each, newspapers reported. It did not accept that it was liable, and the statement does not contain the word “sorry”.\nWambugu wa Nyingi had asked for one thing in his own statement: that the wrongs be “recognised by the British Government so that I can die in peace”."
+     }
+    }
+   ]
+  }
+ ]
+}
