@@ -6,7 +6,7 @@ export default [
   pic('n11-burn', 10, 18, 312, 447),
   head(['A doctor was examining the dead.', 'One of them was alive.'], 18, 21, 296, 82, { color: WHITE, leading: .97 }),
   set(['“If, therefore, we are going to sin,', 'we must sin quietly.”'], 19, 98, 292, 40, 42, { color: WHITE, weight: 400, leading: 1.04 }),
-  note('Kenya’s Attorney General to its British Governor', 19.5, 137, 200, 6, { color: WHITE, size: 10.5 }),
+  note('Kenya’s Attorney General, Eric Griffith-Jones, to its British Governor', 19.5, 137, 200, 6, { color: WHITE, size: 10.5 }),
   head('Somebody had kept the files.', 58, 194, 210, 44),
   text([
     'In March 1959, at a prison camp in Kenya called Hola, a European doctor was examining the bodies of men whom the guards had beaten to death. There were eleven dead. Among them lay a man who had been taken for dead too, and the doctor found that he was alive.',

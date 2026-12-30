@@ -84,6 +84,32 @@ A reader who had not seen the stories scored 290 of our headlines: 71 would have
 - **The six regulars stay where readers expect them:** front p1, STRANGE BUT TRUE p3, THE MAP pp8–9, THE TABLE p14, GAMES p15, NEXT MONTH p16.
 - **The colour rule** for drawings: INK, RED, SOFT, PALE, SAND, CRUMB, CLAY, GRAVEL, PINK, white. No drawn animals.
 
+## Lessons of Issue 009, both looks (they hold for every issue)
+
+- **Every noun in a cover line or a headline is in the story, and early.** "The police had clubs" needs a club on page 2.
+- **No more than half the headlines in one shape.** Lay them all out in one list before a page is drawn. "X. Then Y." wears out by page 12. At least three carry a proper name or a number.
+- **A story tells what happened next.** After the turn, one sentence says what it cost or changed.
+- **The picture works without its caption**, and every arrow, pin and label is measured against the sentence it illustrates.
+- **Nothing runs through type:** no dots, rivers, coasts, leader lines or equator. Every caption is looked at at 200%.
+- **A caption says who, where and when, and only then who owns the picture.** If the picture was made years after the story, it says so.
+- **At least three real, named faces an issue, one of them before page 6.** Where no free portrait exists, a person is drawn.
+- **A page that asks the reader to do something makes it possible there and then:** the address is printed, the stick can be laid out in the sun.
+- **Quotations are exact, commas included.** A translation says that it is one. A summary of a minister's answer has no quotation marks.
+- **The fact check comes after the last rewrite, not before it.** The rewrite that answers a reviewer is where the new errors come in: 45 points, nine of them wrong, on pages that had already been reviewed twice.
+
+## The Poster design, the house design from Issue 009
+
+Where this section and the older "Design" section disagree, this one wins; the older one describes Issues 001 to 008.
+
+- **Every page is a poster first:** one story, one picture, one line, seen from across a room. Headlines run the full measure.
+- **Loud, then quiet.** A black or red page is followed by a white one. No two neighbours are flooded.
+- **One red (#B5121B), black, cream and white, for every country.**
+- **No bleed.** Floods are panels inside the 10 mm margin; only the map and a picture made for it run through the fold.
+- **Three voices of type:** WP Poster for headlines, WP Read for stories, WP Label for the small print. A thin line at the head of the page gives the paper, the mood or the minutes, and the page.
+- **Small stories run at 12.6 pt or more, main ones at 13 to 17 pt.** Nothing under 8 pt but credits and answers.
+- **A picture has an idea that can be counted, measured or found:** 78,000 dots for 78,000 years, fifty-two candles, a record at actual size.
+- **Large black and red areas and fine white dots are proved on real newsprint before anything is sold.**
+
 ## Pictures
 
 - Public domain, CC0, CC BY or CC BY-SA, or drawn for the paper. Never NC or ND. Free in the country and in the US for the month of sale.

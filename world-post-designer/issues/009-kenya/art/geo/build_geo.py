@@ -42,8 +42,8 @@ geo=[(A[0]+(Z[0]-A[0])*t,A[1]+(Z[1]-A[1])*t) for t in np.linspace(0,1,41)]
 az0=inv(A[1],A[0],Z[1],Z[0])[1]; m=geo[20]; d,az=inv(A[1],A[0],m[1],m[0]); print('mid-chord offset m',round(d*math.sin(math.radians(az-az0)),1))
 lines=[(LineString(lo),{'kind':'dashed','name':'1914 line','note':'straight line, about 4.62 N; the line South Sudan claims'}),
  (LineString(hi),{'kind':'dashed','name':'1938 line [inference]','note':'northern edge of Natural Earth B17'}),
- (LineString([S,A]),{'kind':'dotted','name':'ICJ 2021, territorial sea','note':'straight stand-in for the median line; coordinates FROM MEMORY, check para. 214'}),
- (LineString(geo),{'kind':'dotted','name':'ICJ 2021, geodetic line azimuth 114','note':'coordinates FROM MEMORY, check para. 214'}),
+ (LineString([S,A]),{'kind':'dotted','name':'ICJ 2021, territorial sea','note':'straight stand-in for the median line; coordinates and azimuth agree with reports of the judgment of 12 October 2021, seen in search on 30 December 2026'}),
+ (LineString(geo),{'kind':'dotted','name':'ICJ 2021, geodetic line azimuth 114','note':'coordinates and azimuth agree with reports of the judgment of 12 October 2021, seen in search on 30 December 2026'}),
  (LineString(ORD),{'kind':'solid','name':'Lake Victoria, 1926 Order','note':'through island points from GeoNames; good to about 1 km'})]
 dump('lines.geojson',lines)
 pts,h=[],[]

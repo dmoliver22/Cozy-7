@@ -1,14 +1,22 @@
 """Page 1. A mother seen from behind, both hands up in a victory sign, and the riot police covering their faces ("The police shielded their faces at the sight of the naked women, the report says,
 as they retreated"; "a 70-year-old mother raised her hands in a victory sign": Ukombozi Review, 26 January 2023, from the newspapers of March 1992). Nobody's likeness. n01_mothers.py out.svg"""
-import sys
-W, H = 312, 264; INK, RED, CREAM = '#141211', '#B5121B', '#faf4e6'; o = []; a = o.append
+import re, sys
+import numpy as np
+W, H = 312, 282; INK, RED, CREAM = '#141211', '#B5121B', '#faf4e6'; o = []; a = o.append
 def stroke(p, w, c, extra=''): a(f'<path d="{p}" fill="none" stroke="{c}" stroke-width="{w}" stroke-linecap="round" stroke-linejoin="round" {extra}/>')
 def shape(p, c, line=None, w=1): a(f'<path d="{p}" fill="{c}"' + (f' stroke="{line}" stroke-width="{w}" stroke-linejoin="round"' if line else '') + '/>')
+def bez(p):
+    c = [float(v) for v in re.findall(r'-?\d*\.?\d+', p)]; q = np.array(c).reshape(-1, 2); out = []; t = np.linspace(0, 1, 40)[:, None]
+    for k in range(0, len(q) - 1, 3): out.append((1 - t) ** 3 * q[k] + 3 * (1 - t) ** 2 * t * q[k + 1] + 3 * (1 - t) * t ** 2 * q[k + 2] + t ** 3 * q[k + 3])
+    return np.vstack([out[0]] + [z[1:] for z in out[1:]])
+COAT = np.vstack([bez('M-6,-2 C-14,1 -20,4 -21,13'), [[-23, 48], [-20, 230], [20, 230], [23, 48]], bez('M21,13 C20,4 14,1 6,-2')])
+def inside(q):                                                    # which points lie on the coat
+    u, v = COAT, np.roll(COAT, -1, 0); x, y = q[:, :1], q[:, 1:]; hit = ((u[:, 1] > y) != (v[:, 1] > y)) & (x < (v[:, 0] - u[:, 0]) * (y - u[:, 1]) / (v[:, 1] - u[:, 1] + 1e-9) + u[:, 0]); return hit.sum(1) % 2 == 1
 def police(x, y, s, pose, f=1):
     a(f'<g transform="translate({x} {y}) scale({s*f} {s})">')
     # the coat
-    shape('M-6,-2 C-14,1 -20,4 -21,13 L-23,48 L-20,200 L20,200 L23,48 L21,13 C20,4 14,1 6,-2 Z', INK, CREAM, 1.1)
-    for p in ('M0,4V200', 'M-20.5,50H20.5', 'M-20.5,55.5H20.5'): stroke(p, .7, CREAM)
+    shape('M-6,-2 C-14,1 -20,4 -21,13 L-23,48 L-20,230 L20,230 L23,48 L21,13 C20,4 14,1 6,-2 Z', INK, CREAM, 1.1)
+    for p in ('M0,4V230', 'M-20.5,50H20.5', 'M-20.5,55.5H20.5'): stroke(p, .7, CREAM)
     shape('M-3.4,49.2h6.8v7h-6.8z', CREAM); shape('M-1.6,50.8h3.2v3.8h-3.2z', INK)
     for v in (14, 24, 34, 44): a(f'<circle cx="3" cy="{v}" r=".8" fill="{CREAM}"/>')
     for q in (-1, 1): stroke(f'M{q*7},18h{q*8}M{q*7},18v9h{q*8}v-9M{q*7},21.4l{q*4},2.2l{q*4},-2.2', .6, CREAM)
@@ -17,8 +25,11 @@ def police(x, y, s, pose, f=1):
     helmet = 'M-12.4,-17.5 C-13.6,-38 -6,-42.5 0,-42.5 C6,-42.5 13.6,-38 12.4,-17.5 C6,-20.5 -6,-20.5 -12.4,-17.5 Z'
     if pose != 'turn': shape(helmet, INK, CREAM, 1.1); stroke('M-12.6,-22.5C-6,-25.4 6,-25.4 12.6,-22.5', .8, CREAM); stroke('M-7,-36C-5,-38.6 -2.4,-39.6 .4,-39.6', 1.2, CREAM); stroke('M-11.4,-17C-10,-6 -5,.6 0,.8M11.4,-17C10,-6 5,.6 0,.8', .7, CREAM)
     else: a('<g transform="rotate(16 0 -14)">'); shape(helmet, INK, CREAM, 1.1); stroke('M-12.6,-22.5C-6,-19.8 6,-19.8 12.6,-22.5', .8, CREAM); stroke('M-7,-36C-5,-38.6 -2.4,-39.6 .4,-39.6', 1.2, CREAM); a('</g>')
-    def arm(p, hand, w=9.6):
-        stroke(p, w + 2.2, CREAM); stroke(p, w, INK); hx, hy, r = hand; sx = -1 if p.startswith('M-') else 1; stroke(f'M{sx*17},11L{sx*11},15.4', 8.6, INK)
+    def arm(p, hand, w=9.6):                                    # a sleeve: its two edges begin at the edge of the coat, so that it grows out of the shoulder
+        B = bez(p); d = np.gradient(B, axis=0); d /= np.linalg.norm(d, axis=1)[:, None]; n = np.stack([-d[:, 1], d[:, 0]], 1) * w / 2; hx, hy, r = hand
+        L, R = B + n, B - n; line = lambda q: 'M' + 'L'.join(f'{u:.2f},{v:.2f}' for u, v in q); shape(line(np.vstack([L, R[::-1]])) + 'Z', INK)
+        for q in (L, R):
+            out = np.nonzero(~inside(q))[0]; k = max(out[0] - 1, 0) if len(out) and out[0] < len(q) * .5 else int(len(q) * .16); stroke(line(q[k:]), 1.1, CREAM)
         a(f'<g transform="translate({hx} {hy}) rotate({r})">'); shape('M-4.6,-4.2 C-1,-5.6 6,-5 9.4,-3.6 C11,-3 11,-1.4 9.6,-1.2 L11,-.6 C12,.4 11.4,1.8 10,1.8 L10.4,2.4 C11,3.8 9.6,4.6 8.4,4.4 C4,5.4 -1,5.4 -4.6,4.2 Z', INK, CREAM, 1); stroke('M4.6,-1.4H9.6M4.6,1.6H10', .6, CREAM); a('</g>')
     baton = lambda x0, y0, x1, y1: (stroke(f'M{x0},{y0}L{x1},{y1}', 5.2, CREAM), stroke(f'M{x0},{y0}L{x1},{y1}', 3.4, INK))
     if pose == 'one':                                          # one arm across the eyes, the club hanging
@@ -41,15 +52,18 @@ def hand(x, y, r, f):
     shape('M-9,8 C-11,0 -10,-8 -6,-10 C0,-12.6 8,-11 10.4,-6 C12.4,-1 10,8 7,13 L-6,13 Z', INK)
     for p in ('M-9.6,-24.6l2.4,-.6M9,-23.6l2.2,.7', 'M-1.2,-9C-.6,-6 -.8,-4 -1.4,-2', 'M9.6,-4C7,-1 4,1 .6,1.6M8.6,1C6.4,3.4 4,4.6 1.4,5'): stroke(p, .8, CREAM)
     a('</g>')
-limb('M118,150C100,138 88,124 84,110C81,98 80,84 79,62', 19); limb('M196,150C214,138 226,122 229,106C231,94 232,80 232,56', 19)
+ARMS = ('M122,152C102,138 88,124 84,110C81,98 80,84 79,62', 'M192,152C212,138 226,122 229,106C231,94 232,80 232,56')
+BACK = 'M157,116 C147,120 143,124 141,130 C130,134 118,137 110,146 C101,158 99,184 98,284 L216,284 C215,184 213,158 204,146 C196,137 184,134 173,130 C171,124 167,120 157,116 Z'
+for p in ARMS: stroke(p, 24.4, CREAM)                                     # first the light edge of the whole figure, then the figure
+stroke(BACK, 5.4, CREAM)
+for p in ARMS: stroke(p, 19, INK)
+shape(BACK, INK)
 hand(78.5, 46, -5, 1); hand(232.5, 40, 6, -1)
-shape('M157,116 C147,120 143,124 141,130 C128,134 112,138 104,150 C98,162 99,184 98,266 L216,266 C215,184 216,162 210,150 C202,138 186,134 173,130 C171,124 167,120 157,116 Z', INK, CREAM, 3.4)
-stroke('M118,150C108,142 100,134 95,128', 17, INK); stroke('M196,150C206,142 214,133 219,126', 17, INK)
-shape('M97,176 C116,168 138,171 157,172 C176,171 198,167 217,175 C221,200 226,230 229,266 L85,266 C88,230 93,200 97,176 Z', RED, CREAM, 2)     # the cloth
-for p in ('M108,176C113,196 109,226 103,266', 'M126,173C132,196 129,226 123,266', 'M146,173C150,196 149,226 146,266', 'M171,173C167,196 168,226 172,266', 'M191,172C185,196 190,226 195,266', 'M208,174C203,196 208,226 214,266'): stroke(p, 1, CREAM)
-stroke('M157,140C156.4,150 156.4,160 157,168', .9, CREAM); stroke('M130,146C136,150 140,157 141,164M184,146C178,150 174,157 173,164', .9, CREAM)
-shape('M157,74 C139,74 130,88 131,104 C132,117 142,128 157,128 C172,128 182,117 183,104 C184,88 175,74 157,74 Z', RED, CREAM, 3)     # the headscarf
-for p in ('M133.5,98C142,92 150,95 156,103', 'M134.5,108C142,103 149,103 155,107', 'M180.5,98C172,92 164,95 158,103', 'M179.5,108C172,103 165,103 159,107', 'M140,84C147,80 167,80 174,84'): stroke(p, 1.1, CREAM)
+shape('M97,176 C116,168 138,171 157,172 C176,171 198,167 217,175 C222,204 228,240 231,286 L83,286 C86,240 92,204 97,176 Z', RED, CREAM, 2.8)     # the cloth
+for p in ('M108,176C113,200 108,236 101,284', 'M126,173C132,200 128,236 121,284', 'M146,173C150,200 149,236 145,284', 'M171,173C167,200 168,236 173,284', 'M191,172C185,200 191,236 197,284', 'M208,174C203,200 209,236 216,284'): stroke(p, 1.7, CREAM)
+stroke('M157,140C156.4,150 156.4,160 157,167', 1.5, CREAM); stroke('M130,146C136,150 140,157 141,164M184,146C178,150 174,157 173,164', 1.5, CREAM)
+shape('M157,74 C139,74 130,88 131,104 C132,117 142,128 157,128 C172,128 182,117 183,104 C184,88 175,74 157,74 Z', RED, CREAM, 3.4)     # the headscarf
+for p in ('M133.5,98C142,92 150,95 156,103', 'M134.5,108C142,103 149,103 155,107', 'M180.5,98C172,92 164,95 158,103', 'M179.5,108C172,103 165,103 159,107', 'M140,84C147,80 167,80 174,84'): stroke(p, 1.6, CREAM)
 shape('M151,103 C154,100 160,100 163,103 C165,106 163,111 157,111 C151,111 149,106 151,103 Z', RED, CREAM, 1.2)
 shape('M153,110 C149,118 143,127 139,137 C145,138 151,135 155,130 C157,124 157,116 157,111 Z', RED, CREAM, 1.4); shape('M160,110 C164,118 169,126 175,133 C169,136 163,135 159,129 C157,123 157,116 158,111 Z', RED, CREAM, 1.4)
 open(sys.argv[1], 'w').write(f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}mm" height="{H}mm" viewBox="0 0 {W} {H}">' + ''.join(o) + '</svg>')
