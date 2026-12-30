@@ -23,7 +23,7 @@ Researcher F for Issue 009 · Kenya. Read on 30 December 2026. Research only; no
 
 **Not read:** Maathai's *Unbowed* (in copyright; archive.org's scan refuses text to the public), nobelprize.org, the Goldman and Green Belt Movement sites, the Nation and the Standard, the TED transcript, Hughes and Lonie's paper, the PLOS ONE lion-lights study, the JFK Library page. None is on the allowlist, so I requested none; what I give from them is via search.
 
-**Requests:** 60 curl (log: `/tmp/claude-0/s/504754327388/scratchpad/issue009/dl-F/_requests.log`), one refused by archive.org (a restricted book), three empty or malformed searches, one 503. **23 web searches, over the budget of about 14**: five stories plus three searches for picture names.
+**Requests:** 60 curl (log: `/tmp/claude-0/s/504754327388/scratchpad/issue009/dl-F/_requests.log`), one refused by archive.org (403, a restricted book), two malformed searches (400), one 503. **20 web searches by the session record, over the budget of about 14.**
 
 **OCR:** the Tuskegee file and FBIS microfiche are rough scans. Quotations below are corrected only where the sense is certain. Those marked "page seen" I checked on the image.
 
@@ -33,15 +33,15 @@ Researcher F for Issue 009 · Kenya. Read on 30 December 2026. Research only; no
 
 ### The opening moment
 
-**First choice: Tuesday 3 March 1992, the lunch hour, Freedom Corner, Uhuru Park, Nairobi.** Women who have not eaten since Friday are in a tent. Riot police ring the corner. The small crowd round the tent sings Christian hymns; some officers tell them to shut up. A German missionary priest from a church in Makadara asks everyone to calm down so that he can pray, and he prays that the police be "guided by reason and not force". The crowd interrupts him to shout at a plain-clothes policeman. Then the batons. Even the government's own news agency reported that reporters on the spot remarked that "even the birds were flying away from the charging policemen". Source: KNA (Kenya News Agency) in English, 1547 GMT, 3 March 1992, in FBIS-AFR-92-043, 4 March 1992, pp. 4–5 [primary].
+**First choice: Tuesday 3 March 1992, the lunch hour, Freedom Corner, Uhuru Park, Nairobi.** Women who have not eaten since Friday are in a tent. Riot police ring the corner and chase the crowds that keep coming; one of the striking relatives is hit on the shoulder with a baton. The small crowd round the tent sings Christian hymns; some officers tell them to shut up. A German missionary priest from a church in Makadara asks the crowd to calm down so that they can pray, and appeals to the police to be "guided by reason and not force". The crowd interrupts him to shout at a plain-clothes policeman. (The priest's name is garbled in the scan, "Rack!", perhaps Rackl: leave it out.) Even the government's own news agency reported that reporters on the spot remarked that "even the birds were flying away from the charging policemen". Source: KNA (Kenya News Agency) in English, 1547 GMT, 3 March 1992, in FBIS-AFR-92-043, 4 March 1992, pp. 4–5 [primary].
 
-**Second choice (joy):** Friday 8 October 2004, near Nyeri, a bad line, "My God, my God", and a tree planted with bare hands. All details via search or from memory (1.30–1.33 below): fix at source before printing.
+**Second choice (joy):** Friday 8 October 2004, near Nyeri, a bad line, "My God, my God", and Maathai kneeling in the dirt to plant. All details via search or from memory (1.30–1.33 below): fix at source before printing.
 
 ### The line they will repeat
 
 "If I didn't react to their interfering with the central park, I may as well not plant another tree." Maathai, quoted in *Defending the Earth* (1992), p. 45, from Jane Perlez, *New York Times*, 3 December 1989 [primary quotation at second hand; read in the 1992 book].
 
-Or: the police said they had cleared the mothers; the matatu drivers changed their routes to pass the corner and sound their horns (1.27).
+Or: the matatu drivers changed their routes so that they could pass the mothers' tents and sound their horns (1.27).
 
 ### Facts
 
@@ -135,7 +135,7 @@ The reporter who wrote it down was **Gay Talese**, then a young man on *The New 
 
 ### The line they will repeat
 
-"I have killed four cobras, two antelopes and a rhinoceros, but my father does not wish that I participate in the tribe's Eunoto ceremony." Geoffrey M. Ole Maloy, on his way to study in Pella, Iowa, planning to be a veterinary surgeon (same page).
+"I have killed four cobras, two antelopes and a rhinoceros, but my father does not wish that I participate in the tribe's Eunoto ceremony." Geoffrey M. Ole Maloy, on his way to study in Pella, Iowa, planning to be a veterinary surgeon (same page; page seen). The same column says that status-seekers in his tribe tried to kill lions: "This is how one becomes an elder." Fifty years later another Maasai boy keeps lions off with a blinker (Story 3).
 
 Or Tabitha Warui, a schoolgirl from Kabete, asked in Oklahoma City in 1960 why she had come 7,000 miles: **"I wanted to learn to be clever."** (2.20)
 
@@ -146,6 +146,7 @@ Or Tabitha Warui, a schoolgirl from Kabete, asked in Oklahoma City in 1960 why s
 2. **The date is in dispute.** The article is Thursday 10 September, so "yesterday" is **Wednesday 9 September 1959**. The JFK Library and most accounts give 11 September [institutional via search: https://www.jfklibrary.org/learn/about-jfk/jfk-in-history/jfk-and-the-student-airlift ]. The newspaper was printed the day before that. Print "in the second week of September 1959", or 9 September with the source.
 3. The three for Little Rock: Frank H. Nabutete, 24; Samuel Mutisya, 24; Ellistone Kiwinda, 21, bound for Philander Smith College, "a Methodist institution for Negroes". Nabutete: "When I told my friends I was going to Little Rock to study, I got quite a bit of criticism. They all said I might fall in danger there. But there is not really much difference between Little Rock and Kenya. In schools in Kenya we do not have Africans learning together with Europeans. And the average African in Kenya would not go into a European hotel." (Page seen.)
 4. The rest were going to thirty-nine other colleges; eight were pre-medical students, twenty-eight in liberal arts. "The Kenyans' special plane and scholarships were arranged by the nationalist leader, Tom Mboya, through the African-American Students Foundation." (Page seen.)
+4a. **The link to Story 3.** Ole Maloy on the Eunoto ceremony: a dozen or so boys try to kill a lion, and the one who hits it first and hangs on to its tail while it is still alive may wear the skin as a headdress. His father had killed a lion in his youth, but "he has become somewhat involved in Western civilization, and no longer takes part in the Eunoto" (Talese; page seen). His account in a newspaper of 1959, not ethnography.
 5. Mboya had toured the United States that spring; he was 28 [clippings of 1959 in the same file; ages 28 and 29 both printed].
 6. The US government refused an Air Force plane in August 1959 "for the approximately 80 students" [Assistant Secretary Macomber to Senator Fulbright, 22 August 1960, *Congressional Record*, p. 17150 [primary]]. The foundation raised the fare itself. Senator Scott: "Last year Mr. [Jackie] Robinson and others raised enough money to bring about 80 African students to this country" (17 August 1960, p. 16629–30 [primary]).
 7. Harry Belafonte and Sidney Poitier signed the 1959 appeal with Robinson [from memory; in the lead's brief; not found in anything I read].
@@ -159,7 +160,7 @@ Or Tabitha Warui, a schoolgirl from Kabete, asked in Oklahoma City in 1960 why s
 11. The foundation wanted to bring about 250 students in September 1960, from Kenya, Uganda, Tanganyika, Zanzibar, Nyasaland and the Rhodesias, on scholarships already promised by American colleges. It lacked the fares, about $100,000. The State Department said no in December 1959, on 7 July 1960 and on 14 July 1960 [*Congressional Record*, 23 August 1960, pp. 17150–52 [primary]].
 12. 9 June 1960: Jackie Robinson writes to Vice President Nixon to ask for Air Force planes (p. 17150).
 13. **Tuesday 26 July 1960:** "Mr. Mboya, Mr. Montero, and myself went to visit Senator Kennedy at Hyannisport. On that very day Senator Kennedy agreed to help with a partial commitment" [telegram of William X. Scheinman, 20 August 1960, p. 17152 [primary]]. By 10 August the Joseph P. Kennedy Jr. Foundation had agreed to pay it all, on condition of no publicity.
-14. **The comedy of Monday 15 August.** Nixon's man, James Shepley, rang the foundation at about 12.30 p.m.: not yet able to commit, please wait. At about 1.15 he rang again: the US Government would pay. The appointment with the Kennedys was at 2.30. After a year of no, "State Department decision must have been made during that 45-minute period" (Scheinman, p. 17152). The students' men said no, thank you, and went to the Kennedys.
+14. **The comedy of Monday 15 August.** Nixon's man, James Shepley, rang the foundation at about 12.30 p.m.: not yet able to commit, please wait. At about 1.15 he rang again: the US Government would pay. The appointment with the Kennedys was at 2.30. After a year of no, "State Department decision must have been made during that 45-minute period" (Scheinman, p. 17152). The students' men declined the same day and stayed with the Kennedys, whose foundation had agreed on 10 August.
 15. **17 August 1960, the Senate.** Senator Hugh Scott accuses the Kennedys of using a charity to "outbid the Government of the United States". Kennedy: "I regard the statement made by the Senator from Pennsylvania as **the most unfair, distorted, and malignant attack I have heard in 14 years in politics**" (p. 16630 [primary]).
 16. Kennedy on why: "To waste 250 scholarships in this country, to waste $200,000 these people had raised, to disappoint 250 students who hoped to come to this country, it certainly seemed to me, would be most unfortunate, and so we went ahead" (pp. 16630–31 [primary]).
 17. Fulbright, 23 August: "The objections which the Department had held for a year quickly evaporated, and $100,000 was found" (p. 17152 [primary]).
@@ -169,7 +170,7 @@ Or Tabitha Warui, a schoolgirl from Kabete, asked in Oklahoma City in 1960 why s
 21. **Mary Gichuru**, 21, daughter of James Gichuru, president of the Kenya African National Union, at Boston University in 1960: she would go home to teach, because "teaching is the best way for me to contribute something" [press, same file, rough OCR].
 22. **Wangari Muta (Maathai)** flew in September 1960 to Mount St Scholastica College, Atchison, Kansas [from memory; also in the lead's brief]. The link to Story 1.
 23. In all, about 800 students to the United States and Canada between 1959 and 1963 [scholarly: Mutongi 2023, abstract, read directly]; "over 1,000" elsewhere [via search].
-24. Tom Mboya was shot dead in a Nairobi street on 5 July 1969, aged 38 [date from memory; his killing is noted in US papers of 7–8 July 1969 whose titles I saw].
+24. Tom Mboya was shot dead in a Nairobi street on 5 July 1969, aged 38 [from memory; check].
 
 ### Myth check
 - **"Kennedy paid for the first plane."** No. The first plane, 1959, was paid for by Robinson's circle and small gifts. Kennedy came in for 1960, and the Kenyans had already raised more than he gave.
@@ -189,7 +190,7 @@ Hope, with a grin.
 
 ### Five tests
 (1) Yes. (2) Laugh, and a catch in the throat at "I wanted to learn to be clever". (3) Yes, 750 words with ease. (4) Real documents, yes; a free picture, not yet. (5) Evergreen.
-**Retelling:** In 1959 eighty-one young Kenyans flew to America to go to college because the British had built them almost no university places, and when reporters asked one why he had chosen Little Rock, he said that he wanted to see what was there. A year later the White House candidates fought in the Senate over who should pay for the next plane, though the villages at home had already paid more than either. *(The clause on university places is [from memory]; check.)*
+**Retelling:** In 1959 eighty-one young Kenyans flew to America to go to college because the British had built them almost no university places, and when reporters asked one why he had chosen Little Rock, he said that he wanted to see what was there. A year later the two campaigns for the White House quarrelled in the Senate over who should pay for the next plane, though the students' own people had already raised twice as much. *(The clause on university places is [from memory]; check.)*
 
 ### Pictures
 No free photograph found.
@@ -231,7 +232,7 @@ The lights make the lions think that he is walking round the cowshed; he is asle
 
 **What became of him**
 14. The invention took him to Brookhouse, a Nairobi international school, on a scholarship; later a degree in conservation [via search].
-15. The Lion Lights Foundation (2013, WIPO); "over 2,300 smallholdings across Kenya", also Botswana, Namibia, Tanzania and Zimbabwe, and trials against pumas in Argentina (WIPO, 2023: his own figures). WIPO's "no predator-related incidents" is his claim and disagrees with 12: do not print it.
+15. The Lion Lights Foundation (2013, WIPO); "over 2,300 smallholdings across Kenya", also Botswana, Namibia, Tanzania and Zimbabwe, and use against pumas, hyenas and other predators "in Argentina and India" (WIPO, 2023: his own account). WIPO's "no predator-related incidents" is his claim and disagrees with 12: do not print it.
 16. July 2023: won the Young Inventors Prize at the European Inventor Award (WIPO, read directly). The search summary says "finalist" and "final three"; WIPO says won. Get the placing from the European Patent Office before writing "first".
 17. The lights are protected as a utility model (WIPO).
 18. A 2026 report gives his age as 23 [press via search]. That does not fit 12 or 13 in 2013 (he would be about 25 or 26). Print no birth year.
@@ -328,9 +329,9 @@ Page numbers are Mutongi 2017. Open access: https://library.oapen.org/handle/20.
 6. After that anything could be a matatu: former police cars, post vans, "a Kenyan prison van, still bearing its green color", "a Hare Krishna sect van" (p. 89, quoting *The Standard*).
 7. **The slogans.** 1970s: "See You in Heaven", "Coming for to Carry Me Home" (p. 6). Then piety: "Psalm 23", "Exodus" (p. 217). 1990s: "Public Enemy", "Tupac" (p. 218). 2000s: "Anti-virus", "SMS only!". By Christmas 2008, "almost every matatu had Obama's name": "Daddy Barack", "Obama Wetu" (p. 219). Fifty years of a city's mind, on the side of a bus.
 8. Ngũgĩ wa Thiong'o's fictional one, a Model T Ford in *Devil on the Cross*: "IF YOU WANT GOSSIP OR RUMOURS, RIDE MWAURA'S MATATU MATATA MATAMU … CRAWL BUT ARRIVE SAFELY" (p. 90; copyright; the OCR drops a word: check).
-9. Stickers inside: "if you throw up in this car you must pay 200 shillings for cleaning"; "Even if I drive at 200 kph, this world is not mine" (pp. 223 ff.). Many others are ugly about women; she says so plainly.
+9. Stickers inside: "if you throw up in this car you must pay 200 shillings for cleaning"; "Even if I drive [at] 200 kph, this world is not mine" (pp. 223, 224; the first is her translation of *Tapika ulipe 200 ya car wash*). Many others are ugly about women; she says so plainly.
 10. **The painter: Matt Gichuru, "Toxic".** Born in 1979 in Buruburu, youngest of six; suspended from school several times; diploma in painting from the Buruburu Institute of Fine Arts, where graffiti art was taught; painted kiosks; in 2007 founded a matatu-painting crew, the **Cream Team**, about 80,000 shillings (then $1,000) a job (pp. 215, 221–22). "Although a perfectly nice guy, he goes by the ominous nickname of 'Toxic.'" June 2009, Catskill garage: a 24-seater being finished for James Macharia, with **George Bush and Osama bin Laden together on one side, and Barack Obama kissing Michelle on the other** (p. 215).
-11. The rules: 2003, the transport minister John Michuki orders belts, uniforms, and one yellow line so that all matatus look alike (pp. 234–35). The President later lifted the ban on matatu art, about 2014–15 [press via search, NPR, 15 March 2015].
+11. The rules: 2003, the transport minister John Michuki orders belts, uniforms, and a yellow line round the body so that all matatus look alike (pp. 234–35). The President later lifted the ban on matatu art, about 2014–15 [press via search, NPR, 15 March 2015].
 12. The drivers and the mothers at Freedom Corner, 1992: see 1.27. **The best link between two pages of this issue.**
 
 ### Myth check

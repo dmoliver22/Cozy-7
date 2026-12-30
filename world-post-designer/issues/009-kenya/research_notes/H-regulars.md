@@ -48,7 +48,7 @@ Also used from researcher E's and F's downloads: W. McGregor Ross, *Kenya from W
 **My nine, in order: A, B, C, D, E, F, G, H, I.** J, K and L are the substitutes. Every item says what is firm and what is myth.
 
 ### The opening moment for the page
-**Kimaa station, on the Uganda Railway, 1899–1900.** An Indian telegraph clerk is alone in a tin-roofed station. A lion is on the roof, tearing at the iron. The clerk taps out a wire to the Traffic Manager.
+**Kimaa station, on the Uganda Railway, some 250 miles from Mombasa, one night before June 1900.** An Indian telegraph clerk is at his instrument in a small station with an iron roof. A lion is on the roof, tearing at the iron. The clerk taps out a wire to the Traffic Manager.
 
 ### The line they will repeat
 "Lion fighting with station. Send urgent succour."
@@ -56,10 +56,10 @@ Also used from researcher E's and F's downloads: W. McGregor Ross, *Kenya from W
 ---
 
 ### A. The most urgent telegram in Africa ★ strongest
-- A lion that had taken to eating railway staff climbed onto the **roof** of Kimaa station one night and tried to tear off the corrugated-iron sheets. The telegraph clerk, "in the greatest terror", wired the Traffic Manager: **"Lion fighting with station. Send urgent succour."** The lion cut its feet on the iron and went away. [primary; Patterson 1907, ch. XXV, pp. 282 ff.]
-- Later an engine-driver sat up in an iron **water-tank** with a hole cut in the side to shoot from. The lion found him, overturned the tank and tried to hook him out through the hole. He fired and missed; the noise drove the lion off. [primary; same chapter]
+- A lion that had taken to eating railway staff climbed onto the **roof** of Kimaa station one night and tried to tear off the corrugated-iron sheets. Patterson: "the terrified baboo in charge of the telegraph instrument below sent the following laconic message to the Traffic Manager: **'Lion fighting with station. Send urgent succour.'**" The lion "was not victorious in his 'fight with the station'", but cut its feet badly and left blood on the roof. [primary; Patterson 1907, ch. XXV, pp. 282–283]
+- Later an engine-driver sat up all night in an iron **water-tank**, with a loop-hole cut in the side to shoot from. "The hunter became the hunted": the lion "overthrew the tank and actually tried to drag the driver out through the narrow circular hole in the top". The tank was just too deep. The driver fired and frightened it away. [primary; p. 283]
 - **Then the tone changes.** On 6 June 1900 the superintendent of police, C. H. Ryall, sat up for this lion in an inspection carriage with two friends, Huebner and Parenti. All fell asleep. The lion came in by the sliding door, the door slid shut behind it, and it left through the window with Ryall. [primary; Patterson pp. 284–288]
-- **Myth check.** The brief gives 1908 for Ryall; Patterson's date is **6 June 1900**. This is not one of the two Tsavo lions of 1898. The clerk is not named. "Succour" is Patterson's spelling.
+- **Myth check.** The brief gives 1908 for Ryall; Patterson's date is **6 June 1900**. This is not one of the two Tsavo lions of 1898. The clerk is not named; "baboo" (an Indian clerk) is Patterson's word. By then the lion had already killed: it had carried off the driver of the pumping-engine and "several other victims". So even the funny part is not harmless. The roof has no exact date: before June 1900.
 - **Choice for the editor:** stop at the telegram (funny), or tell the carriage too (horror). I would stop at the water-tank and say in one line that the lion went on to kill.
 
 ### B. Thoughtless giraffes
@@ -94,7 +94,7 @@ Also used from researcher E's and F's downloads: W. McGregor Ross, *Kenya from W
 - Treetops, near Nyeri, 5–6 February 1952. Princess Elizabeth, 25, spent the night in a hut in a giant fig tree above a salt-lick, reached by a steep 30-foot ladder. Forty-seven elephants came. While she sat there her father, King George VI, died in his sleep in England. [primary; Corbett 1955, OCR; her age from memory]
 - The tiger-hunter Jim Corbett sat on the top step all night, guarding the ladder. Next day the visitors' book was brought to him and he wrote: **"For the first time in the history of the world a young girl climbed into a tree one day a Princess, and after having what she described as her most thrilling experience she climbed down from the tree the next day a Queen—God bless her."** [primary; Corbett 1955, OCR]
 - **Myth check.** (1) She was **not told in the tree**: the news reached her after she had returned to the Royal Lodge at Sagana. (2) Nobody knows the hour: the King died asleep. "Became Queen in the tree" is likely, not proved. (3) The present Treetops is not that tree: it was burnt, and Corbett found "a dead and blackened stump standing in a bed of ashes".
-- **A Kenyan in the scene.** At dinner the spirit lamp set the tablecloth area alight, and "the African boy who had served dinner unhurriedly came forward, extinguished the flames with a wet cloth". Corbett does not name him. [primary, same]
+- **A Kenyan in the scene.** At dinner the spirit lamp caught fire and was swept onto the grass matting. While the guests made "frantic efforts" to stamp it out, "the African boy who had served dinner unhurriedly came forward, extinguished the flames with a wet cloth", and a minute later put the lamp back, refilled and lit. Corbett does not name him. [primary, same]
 - **Rights.** Corbett died in 1955. Kenya: life + 50, expired. Britain and the US: uncertain. Quote the register entry only, with credit.
 - **Editor:** this is the best-known fact on the page, and its hero is not Kenyan. It earns its place only for the exact words.
 
@@ -156,7 +156,7 @@ Surprise and laughter.
 ### Pictures (ranked)
 1. **The timetable page, "Mombasa to [Entebbe]", 1906** (Handbook 1906, p. 168): for D or G. PD. See Story 4, pictures.
 2. **Kipeles, chief medicine man of the Nandi, and his advisers** (Hollis, Nandi 1909, plate I, photograph by Henderson): six men facing the camera. Full page 1,532 × 2,485 px. PD. Researcher E holds it and may want it.
-3. **Drawn by the paper:** a clock face with two rings of numbers (C); a tent with four feet showing (E); a bowl, a funnel and the equator (H); a telegram form with the nine words (A). A telegram form is the best single picture for the page.
+3. **Drawn by the paper:** a clock face with two rings of numbers (C); a tent with four feet showing (E); a bowl, a funnel and the equator (H); a telegram form with the seven words (A). A telegram form is the best single picture for the page.
 - No picture of Ryall's carriage, the Lamu tents, Corbett or Ribeiro was found that I could clear.
 
 ---
@@ -304,7 +304,7 @@ Fondness.
 **Retelling.** *On election morning in 2017 a hungry cleaner stood in the queue eating maize and beans from a plastic bag, and overnight he was the most loved man in Kenya. The Kikuyu were already boiling that same dish to carry on journeys when two visitors wrote it down in 1910.*
 
 ### Pictures (ranked)
-1. **"Nandi women crushing grain"**, photograph by Rayne, Hollis 1909, plate XLII (upper), facing p. 138 or so. Nine women in a row at the grindstones on a white hide, two small children in front, a figure standing behind. Item https://archive.org/details/cu31924029888777 ; file https://ia903202.us.archive.org/BookReader/BookReaderImages.php?zip=/28/items/cu31924029888777/cu31924029888777_jp2.zip&file=cu31924029888777_jp2/cu31924029888777_0256.jp2&id=cu31924029888777&scale=1 . Page 1,532 px wide; the picture about **1,220 × 910 px** (103 mm at 300 dpi, 155 mm at 200). PD: published Oxford 1909 (US); photograph published more than 50 years ago (Kenya). [seen: faces bent down, good light, clear half-tone]
+1. **"Nandi women crushing grain"**, photograph by Rayne, Hollis 1909, plate XLII (upper), facing p. 138. Nine women in a row at the grindstones on a white hide, two small children in front, a figure standing behind. Item https://archive.org/details/cu31924029888777 ; file https://ia903202.us.archive.org/BookReader/BookReaderImages.php?zip=/28/items/cu31924029888777/cu31924029888777_jp2.zip&file=cu31924029888777_jp2/cu31924029888777_0256.jp2&id=cu31924029888777&scale=1 . Page 1,532 px wide; the picture about **1,220 × 910 px** (103 mm at 300 dpi, 155 mm at 200). PD: published Oxford 1909 (US); photograph published more than 50 years ago (Kenya). [seen: faces bent down, good light, clear half-tone]
 2. The lower picture on the same plate, "Nandi women going to market" (Henderson), about 1,250 × 1,120 px: five women with loads on their heads. One is bare-breasted; crop to the two at the right or do not use. [seen]
 3. **Drawn by the paper:** three stones and a pot; a clear bag of maize and beans.
 4. Routledge 1910 has plates of a woman making gruel and of the rubbing-stones; servers off the list (ia800806, ia600806). Not seen.
@@ -424,7 +424,7 @@ On the day of the equinox, at 24 minutes past noon, a metre stick at Nanyuki has
 - **Election.** A general election is due on Tuesday **10 August 2027** [from memory]. September 2027 may bring a court case, a swearing-in or unrest. **Print nothing in this box about it**; the paper goes to press without knowing.
 
 ### Pictures
-1. **Drawn by the paper:** a stick at noon on three dates, with its shadow (12 cm on 15 March-type days is not needed): 1 Sept at Nairobi 17 cm for a 1 m stick, 15 Sept 8 cm, 23 Sept 2 cm, 26 Sept 1 mm. [our calculation: heights 80.4°, 85.7°, 88.8°, 89.9°]
+1. **Drawn by the paper:** a one-metre stick in Nairobi at the Sun's highest, on four dates, with its shadow: 1 Sept 17 cm, 15 Sept 8 cm, 23 Sept 2 cm, 26 Sept 1 mm. [our calculation: Sun's heights 80.4°, 85.7°, 88.8°, 89.9°]
 2. Moon phases as five discs.
 
 ### Emotion · tests
@@ -461,7 +461,7 @@ For the board: **Mombasa, early 1800s**, the poet **Muyaka bin Haji**, who wrote
 | I have a child who is known to steal. | The rat | Nandi, Hollis p. 135 |
 | What goes from hill to hill? | The foot | Kikuyu, Routledge 1910 |
 
-Nice for one line: **three peoples made the same riddle about a road, and three about the hearth-stones** (Story 3).
+Nice for one line: **Mombasa and the Maasai each made a riddle of a road, and three peoples made one of the hearth-stones** (Story 3).
 All public domain (published 1870–1918). Translations are the collectors', lightly shortened by me: compare before calling them quotations.
 
 ### 6b. The lime and the jinn ★ (Mombasa, before 1918)
@@ -475,7 +475,7 @@ It is a joke, a puzzle and a story at once. I know of no modern reprint [not sea
 The puzzle is medieval European (Alcuin, about 800) as well as African [from memory]. "Who had it first is not known."
 
 ### 6d. Bao in an egg-box
-**History.** Bao is "a very common game on all the East African coast", played with seeds called komwe on a board with **thirty-two** hollows, "but … often played with pebbles in holes made in the ground". [primary; Steere 1870 p. 492 OCR] Inland: Maasai elders play en-geshei on a board with pebbles; the warriors "have no boards, and make holes in the earth" [primary; Hollis 1905 p. 321 OCR]; Nandi children play kechuiek with seeds in holes [primary; Hollis 1909 pp. 83–84 OCR]. The Luo call it ajua [from memory].
+**History.** Bao was a "very common game on all the East African coast", played with seeds called komwe on a board with **thirty-two** hollows, "but … often played with pebbles in holes made in the ground". [primary; Steere 1870 p. 492 OCR] Inland: Maasai elders play en-geshei on a board with pebbles; the warriors "have no boards, and make holes in the earth" [primary; Hollis 1905 p. 321 OCR]; Nandi children play kechuiek with seeds in holes [primary; Hollis 1909 pp. 83–84 OCR]. The Luo call it ajua [from memory].
 **Named players:** Muyaka bin Haji (above); **Ali Abdalla Ali "Skanda"**, Lamu woodcarver, who showed boards at the Smithsonian Folklife Festival of 2014 [institutional via search].
 **Honest note:** full Swahili bao has two rows each, captures that are re-sown and a long opening. It cannot be taught in a box. The rules below are a **simple cousin**: written down before 1896 by the Rev. A. C. Good among the Fang of Gabon. [primary; Culin 1896 p. 602 note 2 OCR] **Say so: "a simple game of the bao family".**
 
@@ -518,7 +518,7 @@ Swahili hours count from six. Say the hour **opposite** on the dial.
 1. The bus leaves at *saa mbili asubuhi* (two in the morning-time). When? **8 a.m.**
 2. Lunch is at *saa saba mchana* (seven in the day). When? **1 p.m.**
 3. The equinox is at 9.01 a.m. What does a Swahili clock say? **One minute past three.**
-4. Which hour has the same clock face for both, upside down? Trick: **none**; they are always opposite.
+4. The radio gives the evening news at *saa moja jioni* (one in the evening). When? **7 p.m.**
 Numbers: moja, mbili, tatu, nne, tano, sita, saba, nane, tisa, kumi, kumi na moja, kumi na mbili. (Steere gives kenda beside tisa for nine; six and seven are Arabic words.) [primary; Steere Handbook OCR, modern spelling mine]
 Swahili for the days: Saturday is Jumamosi, "first", so **Monday is Jumatatu, "third"**. [primary; Steere Handbook]
 
