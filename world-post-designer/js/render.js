@@ -30,10 +30,28 @@ window.WP = window.WP || {};
     return s.join(';');
   }
 
+  /** Fitted headlines: the size in points at which a line of type fills a width in mm. Measured on a canvas, so the typeface must have loaded (see WP.loadDesignFonts). */
+  let ruler = null;
+  WP.fitSize = function (line, mm, font, weight, italic, spacing) {
+    ruler = ruler || document.createElement('canvas').getContext('2d');
+    ruler.font = `${italic ? 'italic ' : ''}${weight || 700} 200px ${font}`;
+    const w = ruler.measureText(line).width / 200 + (spacing || 0) * Math.max(0, [...line].length - 1);
+    return w > 0 ? Math.floor(mm / WP.PT_TO_MM / w * 0.997 * 10) / 10 : 20;
+  };
+  /** Ask the browser for the faces that fitted lines are measured with. */
+  WP.loadDesignFonts = (issue) => Promise.all((WP.designOf(issue).load || []).map((f) => document.fonts.load(f).catch(() => null)));
+  const TIGHT = -0.018; // the letter-spacing of fitted lines, in em (paper.css: .fit-line)
+
   const EOT = '<div class="eot"></div>'; // zero-height end marker used to detect text overflow
   const R = {};
 
   R.masthead = (b, issue, pi) => {
+    if (b.style === 'poster') {
+      const font = WP.fontOf('masthead', issue), name = WP.tokens(b.title, issue, pi), land = WP.titleCase(issue.destination);
+      const size = WP.fitSize(`${name} ${land}`, b.w, font, 800, false, TIGHT);
+      return `<div class="masthead mh-poster" style="--mh-ink:${WP.colorOf(b.color || 'ink', issue)};--mh-bg:transparent"><div class="fit-line" style="font-family:${font};font-weight:800;font-size:${size}pt">${esc(name)} <span style="color:${WP.colorOf('accent', issue)}">${esc(land)}</span></div>
+        <div class="mh-line"><span>${inlineHTML(b.left, issue, pi)}</span><span>${inlineHTML(b.tagline, issue, pi)}</span><span>${inlineHTML(b.right, issue, pi)}</span></div>${EOT}</div>`;
+    }
     const accent = WP.colorOf('accent', issue);
     const ink = b.invert ? '#fff' : WP.colorOf(b.color || 'ink', issue);
     const style = b.style || 'classic';
@@ -63,7 +81,7 @@ window.WP = window.WP || {};
     const col = WP.colorOf(b.color, issue);
     const sc = b.style === 'smallcaps';
     const txt = sc ? smallcapsHTML : inlineHTML;
-    return `<div class="folio rule-${esc(b.rule)}${sc ? ' folio-smallcaps' : ''}" style="font-size:${b.size}pt;color:${col};--rule:${col}">
+    return `<div class="folio rule-${esc(b.rule)}${sc ? ' folio-smallcaps' : ''}${b.style === 'poster' ? ' folio-poster' : ''}" style="font-size:${b.size}pt;color:${col};--rule:${col}">
       <span class="f-left">${txt(b.left, issue, pi)}</span><span class="f-center">${txt(b.center, issue, pi)}</span><span class="f-right">${txt(b.right, issue, pi)}</span></div>`;
   };
 
@@ -73,7 +91,24 @@ window.WP = window.WP || {};
       <span class="ed-num" style="${b.nudge ? `margin-left:${+b.nudge}em;` : ''}font-family:${WP.fontOf(b.font, issue)};font-size:${b.size}pt;color:${col}">${inlineHTML(b.number, issue, pi)}</span><span class="ed-text" style="font-size:${(b.size * 0.3).toFixed(1)}pt">${inlineHTML(b.text, issue, pi)}</span>${EOT}</div>`;
   };
 
-  R.headline = (b, issue, pi) => `<div class="headline text-content" style="${styleText(b, issue)}">${inlineHTML(b.text, issue, pi)}${EOT}</div>`;
+  const redWords = (html, issue) => html.replace(/\[red\]/g, `<span style="color:${WP.colorOf('accent', issue)}">`).replace(/\[\/\]/g, '</span>');
+  R.fitted = (b, issue, pi) => {
+    const font = WP.fontOf(b.font, issue);
+    // a line that starts with = keeps the size of the line before it; [red]…[/] colours part of a line
+    let last = 0;
+    const lines = textLines(b.text, issue, pi).map((raw) => {
+      const same = raw.startsWith('='); const l = same ? raw.slice(1) : raw;
+      const plain = l.replace(/\[red\]|\[\/\]/g, '');
+      last = same && last ? last : WP.fitSize(plain, b.w, font, b.weight, b.italic, TIGHT);
+      if (b.maxSize && last > b.maxSize) last = b.maxSize;
+      const html = redWords(esc(l), issue);
+      return `<div class="fit-line" style="font-size:${last}pt">${html}</div>`;
+    }).join('');
+    const s = [`font-family:${font}`, `line-height:${b.leading || 0.92}`, `font-weight:${b.weight || 700}`, `text-align:${b.align || 'left'}`, `color:${WP.colorOf(b.color, issue)}`, b.italic ? 'font-style:italic' : ''].join(';');
+    return `<div class="headline text-content" style="${s}">${lines}${EOT}</div>`;
+  };
+  R.headline = (b, issue, pi) => b.fit ? R.fitted(b, issue, pi) : R.plainHeadline(b, issue, pi);
+  R.plainHeadline = (b, issue, pi) => `<div class="headline text-content" style="${styleText(b, issue)}">${redWords(inlineHTML(b.text, issue, pi), issue)}${EOT}</div>`;
   R.deck = (b, issue, pi) => `<div class="deck text-content" style="${styleText(b, issue)}">${inlineHTML(b.text, issue, pi)}${EOT}</div>`;
   R.byline = (b, issue, pi) => `<div class="byline text-content" style="${styleText(b, issue)}">${inlineHTML(b.text, issue, pi)}${EOT}</div>`;
   R.kicker = (b, issue, pi) => {

@@ -199,6 +199,18 @@
 
 .unknown { background: #fee; color: #900; font-size: 8pt; padding: 2mm; }
 
+/* ---------- Poster design ---------- */
+.sheet[data-design="poster"] { color: #141211; }
+.fit-line { white-space: nowrap; letter-spacing: -0.018em; margin-left: -0.012em; }
+.masthead.mh-poster { display: block; border: 0; padding: 0; line-height: 0.92; }
+.mh-poster .mh-line { display: flex; justify-content: space-between; font: 400 8.6pt/1.3 var(--f-label); margin-top: 2.2mm; }
+.sheet[data-design="poster"] .headline { font-weight: 700; letter-spacing: -0.012em; }
+.folio.folio-poster { align-items: flex-start; text-transform: none; letter-spacing: 0; font-weight: 400; border-top-width: 0.5mm; padding-top: 1.5mm; }
+.folio.folio-poster .f-left { font-weight: 700; }
+.sheet[data-design="poster"] .img-frame { background: none; }
+.sheet[data-design="poster"] .body-text.indent p + p { text-indent: 1.1em; }
+.sheet[data-design="poster"] .kicker .text-content { letter-spacing: 0; text-transform: none; }
+
 /* ---------- Print ---------- */
 @media print {
   html, body { margin: 0 !important; padding: 0 !important; background: #fff !important; }

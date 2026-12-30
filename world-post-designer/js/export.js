@@ -39,6 +39,7 @@ window.WP = window.WP || {};
     document.getElementById('print-root')?.remove();
     document.getElementById('print-page-style')?.remove();
     document.head.appendChild(pageStyle(issue));
+    if (WP.loadDesignFonts) await WP.loadDesignFonts(issue);   // fitted headlines are measured while the pages are built
     const root = WP.buildPrintRoot(issue);
     document.body.appendChild(root);
     document.body.classList.add('printing');

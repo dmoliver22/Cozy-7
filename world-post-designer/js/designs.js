@@ -15,10 +15,42 @@ window.WP = window.WP || {};
   const BLACKLETTER = "'UnifrakturCook', 'Old English Text MT', serif";
   const FRAUNCES = "'Fraunces', 'Playfair Display', Georgia, serif";
   const NEWSREADER = "'Newsreader', 'PT Serif', Georgia, serif";
+  const POSTER = "'WP Poster', 'Noto Serif Display ExtraCondensed', Georgia, serif";
+  const READ = "'WP Read', 'Newsreader', Georgia, serif";
+  const DECK = "'WP Deck', 'Newsreader', Georgia, serif";
+  const LABEL = "'WP Label', Arial, sans-serif";
   // A faint paper grain for the screen preview of the textured designs. Never printed.
   const GRAIN = "url(\"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='g'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.30 0 0 0 0 0.26 0 0 0 0 0.20 0 0 0 0.10 0'/></filter><rect width='100%25' height='100%25' filter='url(%23g)'/></svg>\")";
 
   WP.DESIGNS = {
+    poster: {
+      key: 'poster', order: 0,
+      name: 'Poster', line: 'The house design from Issue 009. Every page is a poster first and a story second',
+      desc: 'One story, one picture and one line to a page. Tall condensed headlines fitted to the full width of the sheet, black, red and white pages that take turns, and a masthead whose last word is the country. A thin line at the head of each page says how long the story takes and how it feels.',
+      fonts: { masthead: POSTER, headline: POSTER, deck: DECK, body: READ, label: LABEL, blackletter: BLACKLETTER },
+      fontNames: { masthead: 'Noto Serif Display Condensed', headline: 'Noto Serif Display Condensed', deck: 'Newsreader Display', body: 'Newsreader', label: 'Schibsted Grotesk', blackletter: 'UnifrakturCook' },
+      weights: [['400', 'Regular'], ['700', 'Bold'], ['800', 'Extra bold']],
+      load: ["400 20px 'WP Poster'", "700 20px 'WP Poster'", "800 20px 'WP Poster'"],
+      vars: { '--f-mast': POSTER, '--f-head': POSTER, '--f-deck': DECK, '--f-body': READ, '--f-label': LABEL, '--f-drop': POSTER, '--f-stat': POSTER, '--paper': '#f6f3ec', '--paper-grain': GRAIN },
+      smallcaps: false, front: 'monumental', map: 'spread',
+      sectionStyles: { default: 'underline', banner: 'banner', underline: 'underline' },
+      blocks: {
+        masthead: { style: 'poster', title: 'The World Post', titleSize: 110, left: 'True stories you will not have heard, from one country at a time', right: 'Issue {issueN}', tagline: '' },
+        sectionhead: { style: 'underline', font: 'label', color: 'ink' },
+        folio: { style: 'poster', rule: 'top', left: 'The World Post', center: '', right: '{Destination} {page}', size: 8.4 },
+        headline: { font: 'headline', weight: 700, leading: 0.92, fit: true },
+        deck: { font: 'deck', italic: true, size: 20, leading: 1.2 },
+        kicker: { style: 'plain', font: 'label' },
+        dateline: { style: 'plain' },
+        byline: { font: 'label' },
+        body: { font: 'body', size: 11.5, leading: 1.3, dropcap: false, justify: false, indent: true, gutter: 7 },
+        pullquote: { style: 'rules', font: 'headline' },
+        stat: { color: 'accent' },
+        image: { treatment: 'none', border: 0, showCaption: false },
+        box: { fill: '#141211', frame: 'none', shape: 'rect' },
+        edition: { color: 'accent', font: 'label', style: 'inline' }
+      }
+    },
     expedition: {
       key: 'expedition', order: 2,
       name: 'Expedition', line: 'An explorer’s field newspaper: vintage discovery meets modern editorial design',

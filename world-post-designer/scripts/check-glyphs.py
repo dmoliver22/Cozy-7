@@ -67,8 +67,33 @@ SKIP = {'id', 'type', 'img', 'src', 'fit', 'treatment', 'color', 'style', 'orien
         'font', 'align', 'frame', 'pattern', 'shape', 'edition', 'rule'}
 
 
+# The Poster design (Issue 009 on): each block names its own role
+ROLES = {'headline': [('WP Poster', 'normal')], 'body': [('WP Read', 'normal')], 'label': [('WP Label', 'normal')], 'deck': [('WP Deck', 'normal'), ('WP Deck', 'italic')]}
+
+
+def poster(issue):
+    bad = 0
+    for pi, page in enumerate(issue['pages'], 1):
+        for b in page.get('blocks', []):
+            t = b.get('type')
+            fields = {'headline': ['text'], 'deck': ['text'], 'body': ['text'], 'kicker': ['text'], 'folio': ['left', 'center', 'right'], 'image': ['caption', 'credit'], 'masthead': ['left', 'right', 'tagline']}.get(t, [])
+            role = b.get('font') if t in ('headline', 'deck', 'body', 'kicker') else 'body' if t == 'image' else 'label'
+            for k in fields:
+                for i, ch in enumerate(b.get(k) or ''):
+                    if ord(ch) < 32:
+                        continue
+                    miss = [f'{f} {st}' for f, st in ROLES[role] if not prints(f, st, ch)]
+                    if miss:
+                        bad += 1
+                        print(f"GLYPH p{pi} {t}.{k}: {ch!r} U+{ord(ch):04X} not in {', '.join(miss)} … {b[k][max(0, i - 25):i + 15]!r} …")
+    print(f'glyphs: {bad} character(s) the paper\'s fonts cannot print')
+    return 1 if bad else 0
+
+
 def main(path):
     issue = json.load(open(path, encoding='utf-8'))
+    if issue.get('design') == 'poster':
+        return poster(issue)
     bad = 0
     for pi, page in enumerate(issue['pages'], 1):
         for b in page.get('blocks', []):

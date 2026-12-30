@@ -105,7 +105,8 @@ window.WP = window.WP || {};
   WP.applyEdition = function (issue, key) {
     const e = typeof key === 'string' ? WP.EDITIONS.find((x) => x.key === key) : key;
     if (!e) return issue;
-    issue.issueNo = e.no; issue.destination = e.destination; issue.date = e.date; issue.accent = e.accent;
+    issue.issueNo = e.no; issue.destination = e.destination; issue.date = e.date; issue.accent = issue.design === 'poster' ? '#B5121B' : e.accent; // the Poster design keeps one red for every country
+   
     return issue;
   };
 
@@ -142,6 +143,7 @@ window.WP = window.WP || {};
       title: issue.title, tagline: issue.tagline, issue: issue.issueNo, destination: issue.destination,
       date: issue.date, price: issue.price, page: String((pageIndex | 0) + 1), pages: String(issue.pages.length),
       issue2: String(parseInt(issue.issueNo, 10) || issue.issueNo || '').padStart(2, '0'),
+      Destination: WP.titleCase(issue.destination), issueN: String(parseInt(issue.issueNo, 10) || issue.issueNo || ''),
       year: new Date().getFullYear()
     };
     return String(text).replace(/\{(\w+)\}/g, (m, k) => (k in map ? String(map[k] ?? '') : m));
@@ -215,8 +217,8 @@ window.WP = window.WP || {};
       label: 'Headline', icon: 'H', group: 'Text', size: { w: 'full', h: 30 }, text: 'text',
       defaults: { text: 'Your headline goes here', size: 40, align: 'left', font: 'headline', weight: 900, italic: false, upper: false, leading: 0.98, color: 'ink' },
       fields: [['text', 'Headline', 'textarea'], ['size', 'Size (pt)', 'number', { min: 6, max: 200, step: 0.5 }], ['leading', 'Line height', 'number', { min: 0.8, max: 2, step: 0.02 }],
-        ['align', 'Align', 'select', ALIGN_OPTS], ['font', 'Font', 'select', FONT_OPTS],
-        ['weight', 'Weight', 'select', [['400', 'Regular'], ['700', 'Bold'], ['900', 'Black']]], ['italic', 'Italic', 'checkbox'], ['upper', 'ALL CAPS', 'checkbox'], ['color', 'Colour', 'color']]
+        ['align', 'Align', 'select', ALIGN_OPTS], ['font', 'Font', 'select', FONT_OPTS], ['fit', 'Make each line fill the width', 'checkbox'],
+        ['weight', 'Weight', 'select', [['400', 'Regular'], ['700', 'Bold'], ['800', 'Extra bold'], ['900', 'Black']]], ['italic', 'Italic', 'checkbox'], ['upper', 'ALL CAPS', 'checkbox'], ['color', 'Colour', 'color']]
     },
     deck: {
       label: 'Deck / subhead', icon: 'd', group: 'Text', size: { w: 'full', h: 14 }, text: 'text',

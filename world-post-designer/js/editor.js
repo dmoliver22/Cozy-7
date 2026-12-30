@@ -72,6 +72,7 @@ window.WP = window.WP || {};
   function applyIssue(issue) {
     finishEdit(); S.issue = issue; S.cur = 0; S.sel = null; S.undo = []; S.redo = []; S.snapshot = snapshot();
     renderAll(); zoomFit(true); updateHistoryButtons(); offerWrittenIssue();
+    WP.loadDesignFonts(issue).then(() => { if (S.issue === issue) { renderCanvas(); renderThumbs(); } });   // fitted headlines need their typeface before they are measured
   }
   function saveProjectFile() {
     WP.storage.download(S.issue).then(() => toast('Project file saved')).catch((e) => toast(e.message || 'Could not save the file'));
@@ -855,7 +856,7 @@ window.WP = window.WP || {};
     S.snapshot = snapshot();
     renderAll(); updateHistoryButtons(); offerWrittenIssue();
     requestAnimationFrame(() => zoomFit(true));
-    document.fonts && document.fonts.ready.then(() => { renderCanvas(); renderThumbs(); });
+    document.fonts && Promise.all([WP.loadDesignFonts(S.issue), document.fonts.ready]).then(() => { renderCanvas(); renderThumbs(); });
     const inArt = WP.cloud.inArtifact();
     dom.saveState.textContent = saved ? 'Restored your last session' : inArt ? 'New issue' : 'New issue · autosaves in this browser';
     if (saved) { try { await refreshFromLibrary(); } catch (e) { /* keep the restored copy */ } }
