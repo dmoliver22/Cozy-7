@@ -7,7 +7,7 @@
 //   (p. 155, OCR); Alla built the Vishnu temple (named after his father) and the temple of the nine Durgās.
 // - Cunningham, ASR II (1871): "only 12 feet square", portico on 4 pillars, the inscription inside on the left (OCR).
 // - G. F. Hill (1910), quoted by Smith & Karpinski (1911) p. 52: "The earliest undoubted occurrence of a zero in India".
-// - Clark (1930) for Āryabhaṭa; Colebrooke (1817) for Brahmagupta (paraphrased); Bodleian statement (2017) for the three bark dates;
+// - Clark (1930) for Āryabhata; Colebrooke (1817) for Brahmagupta (paraphrased); Bodleian statement (2017) for the three bark dates;
 //   Cambodia 683 is hedged ("reported"; via search).
 // - Boncompagni (1857) pp. 1, 3 (page images): "Dixit algoritmi", the four-dot gap and its footnote, "circulum paruulum";
 //   Liber abbaci ch. 1 (OCR); Skeat for cipher and zero; Smith & Karpinski p. 97 for "algorism" (algorithm hedged).
@@ -22,15 +22,15 @@ The year 933 is written in figures too, but it has no zero, and nor has 187. The
 Over the temple door there is a second inscription, a poem of twenty-seven verses, dated a year earlier and in words alone, so it holds no figures at all. Hultzsch warned that its poet’s “extravagant hyperboles will appear startling and amusing”. Near the end it hopes the temple will stand for as long as “the oceans will contain unfathomable water”.`;
 
 const OLDEST = `Nobody can point to the first zero. This is what the old documents allow us to say.
-499. The astronomer Āryabhaṭa describes numbers that are, in a 1930 translation, “from place to place each ten times the preceding”. That is place value. Whether he had a sign for an empty place is not known.
+499. The astronomer Āryabhata describes numbers that are, in a 1930 translation, “from place to place each ten times the preceding”. That is place value. Whether he had a sign for an empty place is not known.
 628. Brahmagupta sets out rules for working with zero as a number: adding it, taking it away, multiplying by it. Not all of them have lasted. He held that zero divided by zero is zero, which no mathematician would accept today.
 683. Zeros written as dots are reported on a stone from Cambodia of this year, dated by an Indian calendar.
 Undated. A book of sums on birch bark, found in 1881 in what is now Pakistan, uses a dot for zero. In 2017 the Bodleian Library in Oxford had three pieces of its bark radiocarbon-dated. The answers were centuries apart, from the third century to the tenth, so when the dots were written is still argued over.
 876. Gwalior: a ring, cut in stone, with a date.
 The idea of a mark for an empty place was not India’s alone: the Babylonians and the Maya had their own. What came out of India was the whole set, nine figures and a zero, each worth ten times more for every step to the left. It is the system the world now counts in.`;
 
-const WORD = `In Sanskrit the empty place was called śūnya, “empty”. Arabic writers translated it as ṣifr, which also means empty. Latin books spelled that zephirum, and Italians wore it down to zefiro and then to zero. The same Arabic word, by way of Spanish and French, gave English cipher.
-The Indian figures reached Europe through a book written in Baghdad around 825 by Muḥammad ibn Mūsā al-Khwārizmī. Its Latin translation opens “Dixit algoritmi”, “So said al-Khwārizmī”, and his Latin name gave the old word algorism, from which, by most accounts, algorithm comes. The book explains the “little circle like the letter o” that marks an empty place. But in the manuscript at Cambridge, where the nine Indian figures should be drawn, the scribe left a gap.
+const WORD = `In Sanskrit the empty place was called śūnya, “empty”. Arabic writers translated it as sifr, which also means empty. Latin books spelled that zephirum, and Italians wore it down to zefiro and then to zero. The same Arabic word, by way of Spanish and French, gave English cipher.
+The Indian figures reached Europe through a book written in Baghdad around 825 by Muhammad ibn Mūsā al-Khwārizmī. Its Latin translation opens “Dixit algoritmi”, “So said al-Khwārizmī”, and his Latin name gave the old word algorism, from which, by most accounts, algorithm comes. The book explains the “little circle like the letter o” that marks an empty place. But in the manuscript at Cambridge, where the nine Indian figures should be drawn, the scribe left a gap.
 In 1202 Leonardo of Pisa, who had learned the figures as a boy at Bugia, where his father worked in the customs house, began the first chapter of his Book of the Abacus: “The nine figures of the Indians are these: 9 8 7 6 5 4 3 2 1. With these nine figures, and with this sign 0, which in Arabic is called zephirum, any number whatever is written.”
 He was not modest about it. Every other way of reckoning he had studied, he wrote, he now counted “almost a mistake compared with the method of the Indians”.
 Zero is the younger of the two in English. Skeat called it “a late word, added by Todd to Johnson”. A later editor of Johnson’s dictionary put it in.`;

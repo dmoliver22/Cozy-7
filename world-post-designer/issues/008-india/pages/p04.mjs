@@ -64,7 +64,7 @@ export default {
     { add: { type: 'pullquote', x: 115.33, y: 353, w: 206.67, h: 26, size: 17, text: 'To preserve my brains I want food and this is now my first consideration.', attribution: 'Ramanujan to Hardy, 27 February 1913' } },
     { add: { type: 'rule', x: 115.33, y: 382, w: 206.67, h: 1, thickness: 0.3 } },
     { add: { type: 'kicker', x: 115.33, y: 385, w: 48, h: 5, color: 'red', text: 'HARDY’S OWN WORDS' } },
-    { add: { type: 'body', x: 160.5, y: 384.6, w: 161.5, h: 11.5, columns: 1, size: 8.4, leading: 1.3, dropcap: false, justify: false, text: `The taxi, as Hardy first printed it in his Royal Society obituary of Ramanujan, 1921. In 1927 he added: “Euler gave 158⁴ + 59⁴ = 134⁴ + 133⁴ as an example.” PROCEEDINGS OF THE ROYAL SOCIETY A, VOL. 99 · PUBLIC DOMAIN` } },
+    { add: { type: 'body', x: 160.5, y: 384.6, w: 161.5, h: 11.5, columns: 1, size: 8.4, leading: 1.3, dropcap: false, justify: false, text: `The taxi, as Hardy first printed it in his obituary of Ramanujan, 1921. In 1927 he added that Euler had found the pair drawn at the top of the page. PROCEEDINGS OF THE ROYAL SOCIETY A, VOL. 99 · PUBLIC DOMAIN` } },
     { add: { type: 'image', x: 115.33, y: 397, w: 206.67, h: 66, img: 'p04-taxi', fit: 'cover', showCaption: false, caption: '', credit: '' } }
   ]
 };

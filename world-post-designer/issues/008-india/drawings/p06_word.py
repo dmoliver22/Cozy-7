@@ -28,7 +28,7 @@ text(o, 0.3, 3.6, 'ONE WORD FOR “EMPTY”, BORROWED TWICE', 2.9, 'start', fam=
 Y1, Y2 = 17.0, 37.0
 word(9.0, Y1, 'SANSKRIT', 'śūnya', '“empty”')
 arrow(17.5, Y1 - 1.5, 23.5, Y1 - 1.5)
-word(29.0, Y1, 'ARABIC', 'ṣifr', '“empty”')
+word(29.0, Y1, 'ARABIC', 'sifr', '“empty”')
 arrow(34.5, Y1 - 1.5, 41.0, Y1 - 1.5)
 word(52.0, Y1, 'LATIN, 1202', 'zephirum')
 arrow(63.3, Y1 - 1.5, 67.6, Y1 - 1.5)

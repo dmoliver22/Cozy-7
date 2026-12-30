@@ -54,7 +54,7 @@ heap(xs[1], 20, 12.5, CLAY, SOFT, dal); label(xs[1], 'SPLIT DAL · 5 SÉR', 'abo
 op(59.5, '+')
 ghee_pot(xs[2], 17, 15.0); label(xs[2], 'GHEE · 5 SÉR', 'about 3 kg')
 op(87.5, '+')
-heap(xs[3], 6, 3.4, '#fff', PALE, lambda x, y: None); label(xs[3], 'SALT · ⅓ SÉR', 'about 200 g')
+heap(xs[3], 6, 3.4, '#fff', PALE, lambda x, y: None); label(xs[3], 'SALT · 1/3 SÉR', 'about 200 g')
 op(109, '=')
 # seven dishes: two rows
 bx0 = 116.5

@@ -75,7 +75,7 @@ for i, ln in enumerate(['No smaller number can be built',
                         '“must be very large”. It is:',
                         ]):
     if ln: text(o, tx, 13.5 + i * 4.2, ln, 3.1, 'start')
-text(o, tx, 13.5 + 7 * 4.2 + 1.2, '59⁴ + 158⁴ = 133⁴ + 134⁴', 3.4, 'start', fam='Oswald', weight=500)
+text(o, tx, 13.5 + 7 * 4.2 + 1.2, '59<tspan baseline-shift="super" font-size="68%">4</tspan> + 158<tspan baseline-shift="super" font-size="68%">4</tspan> = 133<tspan baseline-shift="super" font-size="68%">4</tspan> + 134<tspan baseline-shift="super" font-size="68%">4</tspan>', 3.4, 'start', fam='Oswald', weight=500)
 text(o, tx, 13.5 + 8 * 4.2 + 2.0, '= 635,318,657', 3.4, 'start', fam='Oswald', weight=500, fill=RED)
 text(o, tx, 13.5 + 9 * 4.2 + 2.2, 'Euler had already found it, Hardy noted.', 2.6, 'start', italic=True, fill=SOFT)
 
