@@ -1,0 +1,641 @@
+{
+ "version": 2,
+ "design": "poster",
+ "title": "THE WORLD POST",
+ "tagline": "THE MOST FASCINATING TRUE STORIES FROM A DIFFERENT PART OF THE WORLD",
+ "issueNo": "010",
+ "destination": "CHINA",
+ "date": "OCTOBER 2027",
+ "price": "$14.99",
+ "format": "broadsheet",
+ "margin": 10,
+ "columns": 6,
+ "gutter": 5,
+ "accent": "#B5121B",
+ "pages": [
+  {
+   "id": "cg8d3ieoozz",
+   "blocks": [
+    {
+     "id": "xcndwzpmozp",
+     "type": "masthead",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 45,
+     "locked": false,
+     "title": "The World Post",
+     "tagline": "",
+     "edition": "Edition No. {issue}: {destination}",
+     "left": "True stories you will not have heard, from one country at a time",
+     "right": "Issue {issueN}",
+     "style": "poster",
+     "titleSize": 110,
+     "invert": false,
+     "color": "ink"
+    },
+    {
+     "id": "307vdovfozp",
+     "type": "box",
+     "x": 10,
+     "y": 55.5,
+     "w": 312,
+     "h": 384.5,
+     "locked": false,
+     "fill": "#B5121B",
+     "fillAccent": false,
+     "shape": "rect",
+     "border": 0,
+     "borderColor": "ink",
+     "pattern": "none",
+     "frame": "none"
+    },
+    {
+     "id": "lzyl1sv2ozp",
+     "type": "image",
+     "x": 180,
+     "y": 65,
+     "w": 132,
+     "h": 366,
+     "locked": false,
+     "src": "issues/010-china/images/n01-name.svg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 6336,
+     "naturalH": 17600
+    },
+    {
+     "id": "k2i0ykwoozz",
+     "type": "headline",
+     "x": 18,
+     "y": 58,
+     "w": 164,
+     "h": 250,
+     "locked": false,
+     "text": "This\nis not\nhis\nname.",
+     "size": 178,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 0.88,
+     "color": "#faf4e6",
+     "fit": false
+    },
+    {
+     "id": "uhxn73adozz",
+     "type": "deck",
+     "x": 19,
+     "y": 330,
+     "w": 146,
+     "h": 70,
+     "locked": false,
+     "text": "China, 1881. They were tying him up to cut off his head under it. Then he shouted his own.",
+     "size": 26,
+     "align": "left",
+     "font": "deck",
+     "italic": true,
+     "leading": 1.15,
+     "color": "#faf4e6"
+    },
+    {
+     "id": "l5ijfhd2ozz",
+     "type": "body",
+     "x": 19,
+     "y": 424,
+     "w": 120,
+     "h": 12,
+     "locked": false,
+     "text": "The story starts on page 2.\nThe name reads Hu Ti’an.",
+     "size": 8.4,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "#faf4e6",
+     "hyphens": false,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "id": "etd3qo4jp1n",
+   "blocks": [
+    {
+     "id": "9niljrfvozz",
+     "type": "folio",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 7,
+     "locked": false,
+     "left": "The World Post",
+     "center": "Five minutes. Stay to the last line.",
+     "right": "{Destination} {page}",
+     "size": 8.4,
+     "style": "poster",
+     "rule": "top",
+     "color": "ink"
+    },
+    {
+     "id": "fsddhe93ozz",
+     "type": "headline",
+     "x": 10,
+     "y": 18,
+     "w": 312,
+     "h": 74,
+     "locked": false,
+     "text": "Say this name, they told the boy,\nand you will walk free.",
+     "size": 40,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 0.92,
+     "color": "ink",
+     "fit": true
+    },
+    {
+     "id": "agpua8ytozz",
+     "type": "image",
+     "x": 10,
+     "y": 92,
+     "w": 312,
+     "h": 196,
+     "locked": false,
+     "src": "issues/010-china/images/n02-cash.svg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 14976,
+     "naturalH": 9399
+    },
+    {
+     "id": "az2itjk1p1n",
+     "type": "body",
+     "x": 10,
+     "y": 289,
+     "w": 312,
+     "h": 6,
+     "locked": false,
+     "text": "“A few hundred cash.” The money that was in the boy’s sack, at actual size. There was a water pipe too, but that was his master’s. Three hundred coins, drawn by The World Post.",
+     "size": 8.4,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "ink",
+     "hyphens": false
+    },
+    {
+     "id": "4wh267pwp1n",
+     "type": "body",
+     "x": 10,
+     "y": 303,
+     "w": 312,
+     "h": 162,
+     "locked": false,
+     "text": "Late in the summer of 1881, in the city of Kaifeng, a robber chief called Hu Ti’an was being tied up to have his head cut off. He began to shout. He was not Hu Ti’an, he said. He never had been.\nHis name was Wang Shuwen. On 8 December 1879 he had run away from home, and a man had taken him on as a servant. His chief duty was to carry the man’s pipe. Two nights later some men took off their coats in a lonely place and told him to mind them. He was never told, he said, that they were off to rob a house.\nThe police waited until dawn. A heavy mist came down, and three men ran out of it. The last was “a lad”, with a sack on his back.\nThe same day another constable caught the real Hu Ti’an, with a great deal of loot on him. The constable wanted the loot, so he had to let the robber go, and then somebody would have to be the robber. His brother was guarding the boy. He saw that the boy “could be imposed upon”. Say you are Hu Ti’an when the magistrate asks, he told him, and you will get off without any trouble.\nThe boy agreed. Then they let the robber go.\nIn court he said the name. They beat him, and he said his own. That enraged the magistrate, who had him burnt along the spine with a stick of incense until he was Hu Ti’an again. The sentence was death.\nThe shouting stopped the execution. As the story was told later, he cried that they had promised he would not die, and why were they killing him? Now all the great men of the province had to be wrong, or the boy did. For a year and a half they tried to make him Hu Ti’an. He was kept kneeling on an instrument of torture day after day, until late in the evening.\nOne magistrate was ordered not to send the boy’s father to Kaifeng. He sent him.\nIn the end Peking took the case away. In April 1883 the emperor’s decree was printed for everyone to read. “The robber Hu Ti’an is a different person.” The governor of the province lost his post, and so did the director of the Yellow River. The magistrate was sent to hard labour on the post roads.\nAnd the boy? He had minded the robbers’ coats. A hundred blows, said the decree, and three years’ banishment. “No remission or reduction of the sentence will be allowed.” After that the file does not mention him.\nThe real Hu Ti’an was never caught. The police had heard where he was. He was living in the next county, under another name.",
+     "size": 13,
+     "leading": 1.33,
+     "columns": 4,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 7,
+     "color": "ink"
+    }
+   ]
+  },
+  {
+   "id": "l7e2xqz2p1n",
+   "blocks": [
+    {
+     "id": "bm7tbgbkp1n",
+     "type": "folio",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 7,
+     "locked": false,
+     "left": "The World Post",
+     "center": "",
+     "right": "{Destination} {page}",
+     "size": 8.4,
+     "style": "poster",
+     "rule": "top",
+     "color": "ink"
+    }
+   ]
+  },
+  {
+   "id": "7kl4rmenp1v",
+   "blocks": [
+    {
+     "id": "9uzjsz60p1n",
+     "type": "folio",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 7,
+     "locked": false,
+     "left": "The World Post",
+     "center": "Four minutes. Not at bedtime.",
+     "right": "{Destination} {page}",
+     "size": 8.4,
+     "style": "poster",
+     "rule": "top",
+     "color": "ink"
+    },
+    {
+     "id": "timq148up1n",
+     "type": "box",
+     "x": 10,
+     "y": 18,
+     "w": 312,
+     "h": 447,
+     "locked": false,
+     "fill": "#141211",
+     "fillAccent": false,
+     "shape": "rect",
+     "border": 0,
+     "borderColor": "ink",
+     "pattern": "none",
+     "frame": "none"
+    },
+    {
+     "id": "4howyevdp1n",
+     "type": "image",
+     "x": 10,
+     "y": 70,
+     "w": 312,
+     "h": 300,
+     "locked": false,
+     "src": "issues/010-china/images/n04-paper.svg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 14976,
+     "naturalH": 14400
+    },
+    {
+     "id": "1h7tjwtip1v",
+     "type": "headline",
+     "x": 18,
+     "y": 22,
+     "w": 296,
+     "h": 62,
+     "locked": false,
+     "text": "All night they beat gongs,\nto keep off men made of paper.",
+     "size": 40,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 0.92,
+     "color": "#faf4e6",
+     "fit": true
+    },
+    {
+     "id": "tir7ddm7p1v",
+     "type": "body",
+     "x": 18,
+     "y": 362,
+     "w": 296,
+     "h": 92,
+     "locked": false,
+     "text": "Everybody in the villages knew how it was done. A sorcerer cut a little man out of paper and sent him off in the dark. The paper man came in through the roof. Then he grew, some said to the size of a cow, and lay down on you as you slept.\nIt was the summer of 1876, along the lower Yangtze. An American missionary, Hampden Du Bose, wrote that farmers left their houses to sleep in the fields. The shops ran out of gongs. “All night long in every hamlet, was bang, bang, bang!” One night tens of thousands came out to catch the sorcerers on a temple roof. They were the shadows of trees in the moonlight.\nSomebody had to be sending the paper men. In Suzhou the governor’s officers seized a man called Feng and put him to death, and before he died he gave them two names, a husband and his wife.\nWe do not know her own name. The report calls her the wife of Hü, born Sü. At first, the governor wrote, the couple’s answers were “most stubbornly evasive”. So they were questioned again and again, “without intermission even by night”.\nIn the end she told them a story. She had met a man from far away. She did not know what he was called. He gave her some foreign money and taught her the words that send the paper men off to crush people. She told her husband, and her husband told Feng. They had told, she said, nobody else.\nSo the story ended with a stranger, and with one man who was dead already. She gave them no new name.\nThe two were put to death at once, and the husband’s head was set on a pole. The province, the governor reported, had its “accustomed tranquillity” again. The throne’s reply was printed under his report in February 1877. It is three words long: “It is noted.”\nThe viceroy at Nanjing had already sent out a notice about the paper men. “Everyone talks of it,” it said, “but no one has seen it with his own eyes.”",
+     "size": 12.4,
+     "leading": 1.33,
+     "columns": 4,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 7,
+     "color": "#faf4e6"
+    },
+    {
+     "id": "lo71yeetp1v",
+     "type": "body",
+     "x": 18,
+     "y": 457,
+     "w": 200,
+     "h": 6,
+     "locked": false,
+     "text": "Paper men, cut from a folded sheet and drawn by The World Post. The notice of 1876 is translated from the French.",
+     "size": 7.6,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "#faf4e6",
+     "hyphens": false
+    }
+   ]
+  },
+  {
+   "id": "oxlrvtyjp1v",
+   "blocks": [
+    {
+     "id": "ht0a6u7fp1v",
+     "type": "folio",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 7,
+     "locked": false,
+     "left": "The World Post",
+     "center": "",
+     "right": "{Destination} {page}",
+     "size": 8.4,
+     "style": "poster",
+     "rule": "top",
+     "color": "ink"
+    }
+   ]
+  },
+  {
+   "id": "kyz6jo00p1v",
+   "blocks": [
+    {
+     "id": "54y72175p1v",
+     "type": "folio",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 7,
+     "locked": false,
+     "left": "The World Post",
+     "center": "",
+     "right": "{Destination} {page}",
+     "size": 8.4,
+     "style": "poster",
+     "rule": "top",
+     "color": "ink"
+    }
+   ]
+  },
+  {
+   "id": "v84n36ncp1v",
+   "blocks": [
+    {
+     "id": "32ifm4l6p1v",
+     "type": "folio",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 7,
+     "locked": false,
+     "left": "The World Post",
+     "center": "",
+     "right": "{Destination} {page}",
+     "size": 8.4,
+     "style": "poster",
+     "rule": "top",
+     "color": "ink"
+    }
+   ]
+  },
+  {
+   "id": "y4jzzyrdp1v",
+   "blocks": [
+    {
+     "id": "5hwncf1hp1v",
+     "type": "folio",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 7,
+     "locked": false,
+     "left": "The World Post",
+     "center": "",
+     "right": "{Destination} {page}",
+     "size": 8.4,
+     "style": "poster",
+     "rule": "top",
+     "color": "ink"
+    }
+   ]
+  },
+  {
+   "id": "a2swt3kqp1v",
+   "blocks": [
+    {
+     "id": "347cnbb7p1v",
+     "type": "folio",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 7,
+     "locked": false,
+     "left": "The World Post",
+     "center": "",
+     "right": "{Destination} {page}",
+     "size": 8.4,
+     "style": "poster",
+     "rule": "top",
+     "color": "ink"
+    }
+   ]
+  },
+  {
+   "id": "q9h8qts3p1v",
+   "blocks": [
+    {
+     "id": "kt97ud72p1v",
+     "type": "folio",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 7,
+     "locked": false,
+     "left": "The World Post",
+     "center": "",
+     "right": "{Destination} {page}",
+     "size": 8.4,
+     "style": "poster",
+     "rule": "top",
+     "color": "ink"
+    }
+   ]
+  },
+  {
+   "id": "5j6dixldp1v",
+   "blocks": [
+    {
+     "id": "g5m6zxkkp1v",
+     "type": "folio",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 7,
+     "locked": false,
+     "left": "The World Post",
+     "center": "",
+     "right": "{Destination} {page}",
+     "size": 8.4,
+     "style": "poster",
+     "rule": "top",
+     "color": "ink"
+    }
+   ]
+  },
+  {
+   "id": "8n306ldup1v",
+   "blocks": [
+    {
+     "id": "lpnrtnlop1v",
+     "type": "folio",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 7,
+     "locked": false,
+     "left": "The World Post",
+     "center": "",
+     "right": "{Destination} {page}",
+     "size": 8.4,
+     "style": "poster",
+     "rule": "top",
+     "color": "ink"
+    }
+   ]
+  },
+  {
+   "id": "1xroh1pnp1v",
+   "blocks": [
+    {
+     "id": "v1qxo6vyp1v",
+     "type": "folio",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 7,
+     "locked": false,
+     "left": "The World Post",
+     "center": "",
+     "right": "{Destination} {page}",
+     "size": 8.4,
+     "style": "poster",
+     "rule": "top",
+     "color": "ink"
+    }
+   ]
+  },
+  {
+   "id": "o1bhcu9pp1v",
+   "blocks": [
+    {
+     "id": "1w8m4x5gp1v",
+     "type": "folio",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 7,
+     "locked": false,
+     "left": "The World Post",
+     "center": "",
+     "right": "{Destination} {page}",
+     "size": 8.4,
+     "style": "poster",
+     "rule": "top",
+     "color": "ink"
+    }
+   ]
+  },
+  {
+   "id": "emr3n97wp1v",
+   "blocks": [
+    {
+     "id": "kdac8zr4p1v",
+     "type": "folio",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 7,
+     "locked": false,
+     "left": "The World Post",
+     "center": "",
+     "right": "{Destination} {page}",
+     "size": 8.4,
+     "style": "poster",
+     "rule": "top",
+     "color": "ink"
+    }
+   ]
+  },
+  {
+   "id": "x1sl3fmzp1v",
+   "blocks": [
+    {
+     "id": "xbi15f15p1v",
+     "type": "folio",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 7,
+     "locked": false,
+     "left": "The World Post",
+     "center": "",
+     "right": "{Destination} {page}",
+     "size": 8.4,
+     "style": "poster",
+     "rule": "top",
+     "color": "ink"
+    }
+   ]
+  }
+ ],
+ "library": {
+  "key": "010-china",
+  "revision": "2026-12-30T17:12:24Z"
+ }
+}

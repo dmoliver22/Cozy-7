@@ -8,6 +8,8 @@ All translations from Chinese are mine. Chinese quotations marked "via search" w
 
 ## Read this first
 
+**Second round, 30 December 2026.** Stories 1, 2 and 3 have now been read at source. **Use the sections "SECOND ROUND" under each; they replace the facts above them where the two differ.** Points 1 to 4 below describe the first round.
+
 1. **Almost every Chinese page is blocked.** I opened none of the Chinese articles. What I read directly: NPR 2012; Peking Review 32–33 of 9 August 1976; the headline lists of the Hong Kong paper Ta Kung Pao (大公報); one Cambridge abstract PDF; a 1949 wire-recorder manual; GeoNames. **Nothing below marked "via search" is ready for print.** A second round with about eight hosts would settle most of it (see "Blocked").
 2. **I found a better story than Du Guima's own, inside it.** The last of her 28 "orphans" had a father, who looked for him until he died, took home the wrong boy, raised him to eighteen, and gave him back. See story 2.
 3. **The ambulance is a story by itself,** and stronger than the county. See story 1.
@@ -83,6 +85,89 @@ Tangshan, 28 July 1976. The editor's "beside it" is the better story.
 
 **Told abroad by:** Time Asia 27 Sept 1999 (https://www.cnn.com/ASIANOW/time/magazine/99/0927/tangshan.html), Beijing Review 2006, YaleGlobal, factsanddetails.com (the only one to say "red"), and surely James Palmer, *The Death of Mao* (2012; lending copy, not opened). None of the summaries mentions Cui's door or the cranes. The 2010 film *Aftershock* made the quake famous, not this.
 
+## SECOND ROUND: story 1 (30 December 2026)
+
+Everything here is **[read at source]** unless marked. Translations mine. Sources:
+- **Y** = Yanzhao Metropolis Daily (燕赵都市报), Liu Hongbin, via Xinhuanet, 7 Apr 2006: https://news.sina.com.cn/o/2006-04-07/17558642159s.shtml . Li tells it; **Cui and Cao are quoted too**.
+- **D** = Democracy and Legal Times (民主与法制时报), Zheng Jianfeng, 9 Jul 2006: https://news.sina.cn/sa/2006-07-09/detail-ikftssap2662888.d.html?vt=4 . Li. (Xi'an Evening News, 10 Jul 2006, is a digest of Y and D, not a separate witness: https://news.sina.com.cn/o/2006-07-10/11209419021s.shtml)
+- **B** = a Beijing newspaper, Liao Hongwu, 28 Jul 2006 (posted by the Beijing Toutiao account): https://news.sina.cn/sa/2006-07-28/detail-ikftssap2681669.d.html . Li.
+- **W** = Workers' Daily (工人日报), 30 Jul 2006: https://news.sina.com.cn/c/2006-07-30/07319605250s.shtml . Li.
+- **S** = Liu Mi, 29 Jul 2016 (newspaper not named on the page): https://m.sohu.com/n/461548499/ . **Cao Guocheng and Li's son, Li Jiangang (李健钢), speak.**
+- **T** = Zheng Zongjie, for China Transport News, 30 Jul 2021: https://news.qq.com/rain/a/20210730A0EYYX00 . Rebuilt the route on 1976 maps and on the road.
+
+### Answers
+
+- **Cui at his door.** No words of his about it were found, and nothing on what he saw, said or felt. Who told him, and how: not found. The passage is **Li's testimony alone** (Y, repeated by D's digest and S). In its favour: Y also interviewed Cui, and prints it beside his own words.
+- **Cui's own words, all there are.** (1) In the cab, as Li remembered: "李叔，你让我上哪儿，我就上哪儿！" ("Uncle Li, wherever you tell me to go, I'll go!") Li: "朝西跑就没错！" ("Run west, we can't go wrong!") D. (2) To the reporter in 2006: "虽然什么也换不回我妻儿的生命，但我无怨无悔" ("Nothing can bring back my wife and child, but I have no regrets"). Y.
+- **When he learned.** "20 days later" ("他可是20天后，才得知…"), said by Li. Y.
+- **Living?** 58 in 2006; the 2016 article does not say. **Unknown.**
+- **Ages in 1976.** Li 41 (born 1935: Y, T). Cao about 43, Cui about 28 (73 and 58 in 2006: Y, B) [calc]. Yuan Qingwu's age not found; he died of illness in 1987 (Y).
+- **The ambulance.** Red. Number plate **02-50140**. Built by the Nanjing Automobile Works on its **Yuejin NJ130** lorry; **the siren was cranked by hand**. T, partly from the replica in the Tangshan Earthquake Museum. The hand siren also in Y and W.
+- **The cranes.** **He did not ask.** Y, D, B and W list the same three requests: soldiers, mine rescuers, doctors. The version with cranes as a fourth request was in none of the pages I read. The "500 cranes, ten thousand lives" line was not found either: **do not use it.**
+- **The air-force men.** Y: while he waited at the reception office, "several air-force comrades" came in, who had flown from Tangshan airfield to report. The times 06:51 and 07:40 come from Qian Gang's book, which I could not open: **still via search.**
+- **Who reached Beijing.** Four set out, **three arrived**: at Jixian, Yuan went back with the seismologists to show them the way, and one of them, surnamed Bian (卞), came on in his place. Y, D, W, T.
+
+### The ride
+
+| Time | Place | What happened |
+|---|---|---|
+| 03:42 | Tangshan | The shock. Li's wife, Meng Qingfen (孟庆芬), wakes him; two big wardrobes hold up the roof (B, Y, W) |
+| minutes later | A railway line | Li runs to the mine along rails bent "into an S", in underpants, barefoot (Y, W) |
+| 04:10 | West gate of the mine | Cui drives in from the ventilation shaft; Li: "小崔，你马上掉头跟我走！" ("Young Cui, turn round now and come with me!") D |
+| | Xinhua Road | They look for the prefecture offices, then the army command, to telephone: nothing stands. They pass Cui's house (D, Y) |
+| | Villages to the west | People with wounded, and bodies on the road, stop the red ambulance (B, D) |
+| | Yahongqiao (鸦鸿桥) | A **wooden** bridge over the Huanxiang River is standing; Li had chosen the road for it (T, B) |
+| near dawn | Yutian | County offices down, officials working in the yard; no telephone (Cao, in S). Li takes the wheel here (D) |
+| | Jixian | Fuel; no telephone; the exchange with the seismologists; Li borrows trousers (Y, D) |
+| | Tongxian | A telephone at last, at a factory gate. The old gatekeeper: "你都到北京了，怎么还找北京啊！" ("You're in Beijing already. Why are you ringing Beijing?") D |
+| | City | Pouring rain; people in shelters along the streets (Y, B) |
+| | Near Xinhua Gate | About a squad of soldiers with rifles; he stops under the first street lamp; two policemen believe him (D) |
+| **08:06** | State Council reception office | By the big clock on its wall (B). Y and W say "after half past eight" |
+| about 10:00 | | National relief headquarters set up (Y, B, D) |
+| 16:00 | | The ambulance starts home (S, T). Y has Li back in Tangshan at 18:00: too fast for the same car. Say "that evening" |
+
+### Corrections to round one
+
+1. **"Nearly shot": not in any page I read.** Drop it.
+2. Li's eldest son was dug out by soldiers "**ten-odd days** later" ("十几天后"), not on the twentieth day, and not by Li, who "saw none of his dead" (Y).
+3. Li's parents and eldest son died: **14 relatives** in all (Y, S, W). The boy happened to be staying with his grandparents (S).
+4. Three men, not four, reached Beijing.
+5. The men set out to find **a telephone**, not to go to Beijing (Cao and Li both: S, D).
+6. The number underground: more than 1,600 at Li's own mine that night (D, W); ten thousand is for all Kailuan (B).
+
+### Page-ready: in the order to tell it
+
+1. 28 July 1976, 03:42: Tangshan falls. [primary] Peking Review 32–33, 1976; all sources.
+2. Li Yulin, 41, a union man at the Tangshan coal mine, gets his wife and children out. (Y, B)
+3. He runs in his underpants along the railway. At one point he must choose: **left to the mine; right, 200 metres, to his parents, where his eldest son is sleeping.** He goes left. (Y. "Sleeping" is mine: the source says the boy "is there, dead or alive I don't know".)
+4. The mine is flat. No light, no telephone. (Y, B)
+5. A red ambulance comes in from a ventilation shaft. The driver is Cui Zhiliang, about 28, on the night shift. (Y, D, W)
+6. About 04:10 four men set out to find a telephone. (D, S, T)
+7. They pass Cui's front door. "He drove on without a moment's hesitation." (Li, in Y)
+8. Every office is down. Cui: "Uncle Li, wherever you tell me to go, I'll go." Li: "West." (D)
+9. **In the villages, people run to the red ambulance with their wounded. It does not take them.** Cao, from the window: "唐山都平了，哪还有什么医院" ("Tangshan is flat. There is no hospital."). Li: "这是送信的车！" ("This car is carrying a message!"). Young miners know him, and clear the road. (B, D)
+10. Li picks the road with a wooden bridge: he thinks concrete will have broken. The wooden bridge is standing. (B, T)
+11. In Tongxian they find a telephone, and an old man who tells them they are in Beijing. (D, B)
+12. 08:06. He puts on the greasy coat kept for repairs, and washes the blood from his hands in the rain. (B, Y, D)
+13. In the hall, to vice-premiers: "首长，唐山全平了！赶快救救唐山！" ("Leaders, Tangshan is flat! Quick, save Tangshan!") One asks: how is your family? "我说我跑出来就来北京了" ("I said I got out and came straight to Beijing"). (D) He asks for soldiers, mine rescuers, doctors. (Y, D, B, W)
+14. Cui's wife and their child, not yet eight months old, were dead. He learned it twenty days later, Li said. Li lost his parents, his eldest son and eleven others. (Y, S)
+15. **The end, two ways.** On 2 August Li saw a row of bodies in a gap in the ruins and thought of cranes: too late. (B) And once, to his younger son: "我父母家的房子是木头盖的，挖出来时发现他们是被闷死的，也许早点去就可以……" ("My parents' house was built of wood. When they were dug out, we saw they had suffocated. Perhaps if I had gone sooner…") (Li Jiangang, in S)
+
+**May be quoted** (short, credited): the Chinese sentences above from Y, D, B and S; and "你说我当时为什么没跟中央要吊车呢？如果要了，那唐山该少死多少人呀" ("Why didn't I ask them for cranes? If I had, how many fewer would have died in Tangshan?") (D; the source adds 起重机, "hoisting crane", in brackets after 吊车).
+
+**Still unproven:** what Cui saw or felt; who told him; the day he learned; the airmen's times; that anything Li said changed what was sent. **On Li alone:** the door, the left-or-right choice, the talk in the cab with Cui, the talk in the hall. **On Cao as well:** the search for a telephone, the collapsed county office, the meeting with the leaders, the noodles neither could eat (S).
+
+**New advice for the front.** The strongest line is no longer only the door. It is that **an ambulance drove past the wounded, and its driver past his own house, to ask for help for everyone.**
+- It was an ambulance. It drove past the wounded, and past the driver's house. (14)
+- The ambulance that did not stop, even at the driver's own door (12)
+- He drove past his own front door to call for help (11)
+
+(They set out to find a telephone, so no headline should say that he passed his door "to tell Beijing".)
+
+**Picture:** a red Yuejin NJ130 mine ambulance, plate 02-50140, on a dark road. Draw it from a reference photograph of the model; do not copy the museum's display. The plate may be lettered as T gives it.
+
+**Hurt:** Cui, if living. Li's younger son told a reporter what his father said only once; quote it with his name and with care. No wounded villager is named.
+
 ---
 
 # 2. The father who raised the wrong boy
@@ -134,6 +219,75 @@ Du Guima's story, with the turn that nobody abroad has told.
 
 **Told abroad by:** the 3,000 and Du Guima: Xinhua, China Daily, SHINE, Sixth Tone, The World of Chinese, The China Story; films and a television series in China. The Hang family: my English search found nothing.
 
+## SECOND ROUND: story 2 (30 December 2026)
+
+**[read at source]** unless marked. Sources:
+- **H** = Hohhot Daily (呼和浩特日报), Sun Yuelong, on CRI, 27 Nov 2024: https://news.cri.cn/2024-11-27/9bcb8d09-9b7f-cc5e-9bf0-3c102652d0cd.html
+- **N** = Inner Mongolia News (内蒙古新闻网), Zhang Qiaozhen, 24 Nov 2024: https://news.sina.cn/znl/2024-11-25/detail-incxhkcq4938953.d.html?from=wap
+- **R** = Inner Mongolia radio and television, 22 Nov 2024: https://m.thepaper.cn/newsDetail_forward_29429729
+- **Z1, Z2, Z3, Z4** = Yangtse Evening Post (扬子晚报), Yan Chunxu, who was present: 16 Nov 2024 https://news.qq.com/rain/a/20241116A07MRZ00 ; 25 Dec 2024 https://news.qq.com/rain/a/20241225A07MHA00 ; 6 Apr 2025 https://news.qq.com/rain/a/20250406A06XSY00 ; 30 Dec 2025 https://news.qq.com/rain/a/20251230A06SLN00
+- **C** = China National Radio, 17 Nov 2024: https://news.qq.com/rain/a/20241117A03LQ900
+- **P** = a legal-affairs site, 20 Nov 2024: https://news.qq.com/rain/a/20241120A07LFT00
+- **X** = Beijiang News (北疆新闻), 24 Nov 2024: https://m.thepaper.cn/newsDetail_forward_29440180
+
+### Answers
+
+- **The wrong boy: thin, and the sources differ.** All rests on the sister, Hang Qiaoyun, in one sentence each:
+  - H: "甚至错领过一个孩子养到了18岁，后来交还给了孩子的亲生父母" ("he even took home the wrong child once and raised him to eighteen, then gave him back to his birth parents"). The reporter's paraphrase. **The only source read for "eighteen" and "gave him back".**
+  - N: "甚至还错认过两次孩子" ("he even took the wrong child for him, twice"). In her quoted words.
+  - R: "中途甚至还错认过一个'儿子'" ("on the way they even mistook one boy for their son").
+  - **One boy or two: not settled.** "Mistook two, brought one up" would fit all three, but no source says it. How he was found, how the truth came out, the parting, his name: **nothing found.**
+- **The day he was lost.** Hang remembers 1960. She was at her aunt's in Shanghai; her mother was bringing the boy there; he was lost **on the train**. The mother did not dare come home and searched alone. The father went to Shanghai and found her; they lived together again for a time, "but quarrelled every day over the lost brother" ("每天都因弟弟走丢的事吵架"). (Z2) P differs a little: hardship, and the mother taking the boy to her sister's.
+- **How the father searched.** "一直奔波在外寻找", always away looking (N); "爸爸在外面找弟弟一直没有回家，我独自在家哭泣" ("Father was out looking for my brother and never came home; I cried in the house alone") (Z1, Z2). Means, places, years: not found.
+- **The father's name and dates: not found.** Surname Hang. Died "more than thirty years" before 2024 (all).
+- **Interpreter: yes, and better than hoped.** Z3, April 2025: he cannot follow her Lishui dialect, she cannot follow his Mongolian. "扎拉嘎木吉的外孙先将蒙古语译成普通话，再由杭巧云的子女转译成溧水方言" (his grandson turns the Mongolian into standard Chinese; her children turn that into the Lishui dialect). She: "虽然要经过两道翻译，但我们乐在其中" ("It has to go through two translations, but we enjoy it").
+- **The gravestone: confirmed.** April 2025: the family had cut into the stone, and written in the family book, a Chinese name for him, **Hang Songji (杭颂吉)**, with his wife's and three daughters' names (Z3; again Z4). Whether 杭颂吉 was his birth name or a new one: **not said.** He had first gone to the grave in November 2024 (Z2; C says it was planned for the 18th).
+
+### Corrections to round one
+
+1. He was lost **on the train to Shanghai**, not simply "on the way".
+2. "Zhalagamuji" means "to carry on, to inherit" (延续、传承), and his **second** foster parents gave it to him (Z2, N).
+3. Du Guima placed him **twice**. The first couple did not look after him; she took him back; then came the good home, next to hers (H, Z1, Z2).
+4. The straight-line distance stays 1,275 km; the papers say 1,500 or 1,600.
+5. Du Guima was **82 and living in November 2024** (Z2, N). Her age then: 18 (H) or 19 (the rest).
+6. "None of the 28 died" is repeated by all, with no document. Attribute it or leave it.
+7. The famine: these papers say "natural disasters" (H), "the national economy was in difficulty, food extremely short" (Z2). **They do not tie this family's loss to hunger.** Our plain sentence on the famine needs its own source.
+
+### Page-ready: in the order to tell it
+
+1. 1960: a woman takes her three-year-old son by train from Lishui, near Nanjing, to Shanghai. His sister, about six, is already there. (Z2; her age [calc] from 70 in 2024)
+2. On the train the boy is lost. (Z2, N, R)
+3. The mother does not dare go home. (Z2) *Use only if the family is not hurt by it; see below.*
+4. The boy reaches a Shanghai orphanage. How: not known. (C, X)
+5. That year he is sent with other children to Inner Mongolia: about 3,000 in all. (H, C)
+6. In a nursery at Siziwang Banner, Du Guima, 19 and single, looks after 28 of them. (Z1, N)
+7. One by one herders take the others. "27个孩子都被抱走了，最后留下来的就是扎拉嘎木吉" ("Twenty-seven were taken. The last one left was Zhalagamuji"). (Du Guima, Yangtse Evening Post, 20 Nov 2024: https://news.qq.com/rain/a/20241120A09S0O00) He: "可能因为我又瘦又小" ("maybe because I was thin and small"). (Z1)
+8. She rides out in a snowstorm to see him in his first home. The couple are drinking tea; the boy, five or six, is outside in the snow with the sheep. She takes him back. (Told by the writer Sarentuya, who interviewed him: Z4)
+9. A second couple raise him as their own, and name him Zhalagamuji: "to carry on". (Z2, N)
+10. Meanwhile his father searches. By his sister's account he brought home the wrong boy, raised him to eighteen, and gave him back to his parents. (H, **one source**)
+11. The father dies without finding him, more than thirty years before 2024. (all)
+12. 25 October 2024: a blood test finds the sister. She had thought the volunteers were swindlers. (Z1, H)
+13. 16 November 2024: he gets up from his wheelchair and walks to her door. "终于找到你了！" ("I've found you at last!") she says; he: "回家，回家！" ("Home, home!") (Z2)
+14. They cannot speak to each other. Every sentence passes through his grandson and her children: Mongolian, Chinese, Lishui. (Z3)
+15. April 2025: he bows at his father's grave. His name is on the stone. Hang Qiaoyun: "父亲找了一辈子儿子，却始终没能如愿" ("Father looked for his son all his life, and never had his wish"). (Z3)
+
+**A second lump in the throat, if there is room.** He looked after that first, careless couple until they died: "他们没有孩子，我得管" ("They had no children. I had to."). And: "我有四个妈妈" ("I have four mothers"). (Z4, as Sarentuya remembered it)
+
+**May be quoted:** the sentences above; and "父亲去世30多年了，他找了一生的儿子回来了" ("Father has been dead more than thirty years. The son he spent his life looking for has come home"). (Z1, Z2)
+
+**Still unproven:** everything about the wrong boy beyond H's one sentence. **Safe wording:** "His daughter says he once brought home the wrong boy, raised him to eighteen, and gave him back." **Do not** put it in the headline as bare fact unless the editor accepts one newspaper and one witness.
+
+**Headlines that stand without it**
+- His father died without finding him. His name is on the gravestone now. (13)
+- He came home after sixty-four years, and could not speak to his sister (13)
+- The last orphan nobody chose had a father who was looking for him (13)
+
+**Hurt.** The mother: Z2 prints that she left and married again elsewhere. She is dead (P: both parents). **Leave the remarriage out**; "they quarrelled every day" is enough, or nothing. The given-back boy: no guess. Hang and her brother have spoken to many reporters, with their names.
+
+**Picture.** (1) **A gravestone with one name freshly cut: 杭颂吉.** Draw it plainly; no photograph of the stone was seen, so invent no other inscription. (2) One sentence passing through three scripts: Mongolian, standard Chinese, Lishui speech (needs a reader of Mongolian). (3) The two hands.
+
+**For the front?** Not on this evidence. As a page it is ready, with the wrong boy given as the daughter's word.
+
 ---
 
 # 3. A Bing's song, on a wire
@@ -176,6 +330,59 @@ Du Guima's story, with the turn that nobody abroad has told.
 (The second needs the wire's thickness; the third needs a better source than Facebook. "Once" needs a check.)
 
 **Pictures.** (1) **The song at actual size:** 183 m of wire as one unbroken line across the page: at 332 mm a row that is about 551 rows, 0.86 mm apart, in 475 mm. [calc] It fits, and a line 0.1 mm wide is near a printer's hairline. The caption must say: worked out from the usual speed of the time. (2) File:Gangsi_luyindai.jpg on Commons, a reel of the wire ("from the only extant collection"), licence page not read. (3) File:阿炳证件照.jpg on Commons, his identity-card photograph, "the only extant photograph", licence page not read; Japanese-occupation date, photographer unknown; US status to be judged. File:Tomb_of_Hua_Yanjun.jpg is a spare. **Do not print the notation:** Yang Yinliu's book is of 1952 and he died in 1984 [from memory].
+
+## SECOND ROUND: story 3 (30 December 2026)
+
+**[read at source]** unless marked. One witness: **Li Songshou** (黎松寿, born 1921, died 25 May 2010), told to Hei Tao (黑陶); the text is dated 9 May 2006.
+- **L1** = Wenhui Daily, 24 Sep 2018: https://www.chinawriter.com.cn/n1/2018/0924/c404019-30310047.html
+- **L2** = a longer extract from Hei Tao's book (Guangxi Normal University Press, 2018): https://www.thepaper.cn/newsDetail_forward_8760258
+
+### Answers
+
+- **What he said when he heard himself.** He felt his way along the table, put both arms round the recorder, and shouted: "催弟，松官，听到没有，一点没错，这是我拉的，这是我拉的！" ("Cuidi, Songguan, did you hear? Not one mistake! That's me playing, that's me!") Then: "这东西像有仙气似的，不然哪能马上放出来……曹先生你把声音放响些，不，还要放响些……" ("This thing seems to have the breath of the immortals in it, or how could it play it back at once… Turn it up, Miss Cao. No, louder still…"). L1, L2. (先生 is a title of respect here; "Miss" is my choice: "Teacher Cao" is safer.)
+- **And he wanted one.** Could it play it again? Yang: by the manual, a hundred thousand times. A Bing asked if the machine was dear: "我也想买一台玩玩呢" ("I'd like to buy one myself, to play with"). L2.
+- **The length.** "大约五分钟后" ("after about five minutes"). **To the second: not found.**
+- **The machine.** A portable wire recorder, imported, issued to the music research institute about June 1950 (L1). Make: not given.
+- **The instruments.** He had none left. The **fiddle was borrowed from a Wuxi shop, Zhongxing (中兴乐器店)**; Cao Anhe lent the lute. He practised "a few days". L1, L2.
+- **Death.** 4 December 1950 (L1, L2): 93 days after the recording [calc].
+- **What else.** Li regrets that they did not record his "news", the verses he sang in the street about the day's events: "实是一大憾事" ("truly a great pity"). L2. **No *Meihua Sannong*, and no wire running out, in Li's account.**
+
+### Corrections to round one
+
+1. **Drop "the wire ran out" and its headline.** The only source is Wikipedia, from a Facebook post, and the witness does not say it.
+2. The conservatory's offer was, by Li, an invitation to give **a concert**, in a letter of about **mid-November**, not a teaching post in September. L2.
+3. "Once" is right for the machine: all six were done in one take ("全都是一次通过"). But he played the tune again in public on **25 September 1950**, his last performance. L2.
+4. The order (fiddle on 2 September, lute next day at Cao's home in Sheng Lane, 盛巷) is Li's. Cao Anhe's different memory (rain, afternoon, lute first) is still **via search**.
+5. A flaw in the witness: he puts the first talk with his teachers in "winter 1949", but what follows (a visit at Qingming, then the fall of Nanjing) belongs to April 1949. It was the winter before. He was telling it 56 years later.
+
+### Page-ready: in the order to tell it
+
+1. Wuxi: a blind man plays in the street every night, walking. Li, a boy next door, knows the tune by heart. (L1)
+2. Asked its name, he says it is nothing, "瞎拉拉的" ("just scraping about"). (L1)
+3. In Nanjing Li warms up his fingers with it before a lesson. His teacher, Chu Shizhu (储师竹), stops him: "这是呕心沥血的杰作！" ("This is a masterpiece that someone bled for!") (L1)
+4. Professor Yang Yinliu walks in. The blind man had taught **him** the lute when he was eleven. (L1)
+5. A Bing is spitting blood. Yang: write it all down, or it may be too late. (L1)
+6. June 1950: the institute gets a wire recorder from abroad. (L1)
+7. A Bing calls it a way "to scrape a living", and agrees only so as not to spoil their pleasure. He owns no instrument now: they borrow a fiddle from a shop. (L1)
+8. 2 September 1950, half past seven in the evening, Sansheng Pavilion. Eight people. He comes in washed and neatly dressed, a lute on his back: "杨先生久违久违，想煞我了！" ("Mr Yang, it's been so long! How I've missed you!") (L1)
+9. "I'll count one, two, three. Play it as you always do, and don't speak." The wire turns. About five minutes. (L1)
+10. What is it called? It has no name. He thinks for a long time: *Erquan Yinyue*. Yang changes one word. (L1)
+11. The wire runs back. He hears himself, and puts his arms round the machine. "That's me playing!" "Louder." (L1, L2)
+12. He asks what such a machine costs. (L2)
+13. Six pieces in two days. (L1)
+14. In November the conservatory asks him to come and play. He is in bed, spitting blood. Two tears: "我恐怕去不了了" ("I'm afraid I can't go now"). (L2)
+15. 4 December 1950. (L1, L2)
+
+**May be quoted:** all the Chinese above, credited to Li Songshou, as told to Hei Tao. (His last words, as Li gives them, also thank the Communist Party, Mr Yang and "all of you". If the page quotes the first half only, it should not call it the whole.)
+
+**Still unproven:** the whole evening rests on Li. No length to the second, no make of machine. The 183 metres stay **a calculation** for five minutes at 24 inches a second. Ozawa: no source; leave him out.
+
+**Headlines**
+- The blind man put his arms round the machine: "That's me playing!" (12)
+- He heard himself play for the first time. In ninety-three days he was dead. (14) ("For the first time" is likely, not stated: check, or use the first.)
+- A blind street musician, five minutes of wire, and China's best-loved tune (12; "best-loved" needs a source)
+
+**Picture:** as before, the song at actual size: one unbroken line of wire, 183 m, with one small gap at the end where the finger slides down to the drum of the fiddle (L1).
 
 ---
 
@@ -245,6 +452,11 @@ Found while testing story 1. It could be a page, or a second beat of the front.
 - **WebFetch:** ryono.net, news.bjd.com.cn, news.ifeng.com, www.thepaper.cn and www.xinhuanet.com refused, once each, all in one go; I then tried no other new host. en.wikipedia.org worked (Tangshan earthquake, Abing, Xiaogang, Shanghai Orphans, Qinglong).
 - The Hong Kong papers on archive.org: the lists of headlines are readable, the machine text is not. Page images sit on servers off our list.
 - No pictures were downloaded, so none has been looked at.
+
+**Second round:** 30 requests (nos. 35 to 64 in the log), the whole allowance; one more web search.
+- **Not reached.** hprc.org.cn, both pages: plain http does not resolve here, and over https the certificate does not match the name; I did not switch checking off. So **Qian Gang's "The Red Ambulance" is still unread.** m.yangtse.com: the proxy could not connect. www.yzwb.net/content/1945498.html and m.thepaper.cn 29416433 and 29416413: gone (404); m.sohu.com 829812441: sent to its 404 page. The same Yangtse Evening Post reports were read on news.qq.com.
+- No host refused or rate-limited me. chinawriter.com.cn needed https.
+- No picture was downloaded. Stories 4, 5 and 6 were not touched.
 
 # Blocked (exact URLs; 1 = most important)
 

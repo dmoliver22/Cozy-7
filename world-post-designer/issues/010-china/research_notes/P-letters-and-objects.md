@@ -1,6 +1,6 @@
 # P · Letters and objects: research notes for Issue 010 · China
 
-Researcher P, 30 December 2026.
+Researcher P, 30 December 2026. **Two rounds. Where they differ, the parts headed SECOND ROUND are right.**
 
 **Tags:** [primary] the document or the excavator's own report · [institutional] · [scholarly] · [press] · [Wikipedia-only] · [enthusiast/unverified] · [from memory] unchecked.
 **Suffixes:** "via search" = seen only in a search summary, page not opened: a lead, not a fact. "via WebFetch" = read through a model's summary, wording to be re-checked.
@@ -23,6 +23,9 @@ Researcher P, 30 December 2026.
   - Legge, *The Chinese Classics* vol. 5 part 1 (1872).
 - **Not read:** Sims-Williams's translation of the Sogdian letters (host closed); any scholarly edition of the Qin letters, the Turfan files or the Dunhuang contract. **No picture of any letter was seen.** Every quotation from those is marked.
 - OCR garbles Stein's fractions of an inch. Where two scans disagree, I say so.
+- **Second round (same day):** 16 more requests (nos. 41 to 56 in the log) and 6 more WebSearches. **Read directly:** Sims-Williams's translations (University of Washington); three articles on The Paper (oxcart; Qin letters, two) and one on cats; Guangming Daily on the schoolboy; Shen Defu's *Wanli yehuo bian*, chapter 2 (gj.zdic.net). **Seen:** *Serindia* Plates CLIII and CLVII at full size.
+  - www.sxlib.org.cn reset the connection. It was no refusal page, so I tried the same address once more: reset again. Stopped.
+  - zh.m.wikisource.org answers only with a redirect to zh.wikisource.org, which is not on the list. I did not follow it.
 - **Date conversions** marked "P's calculation" come from the sexagenary day count and mean new moons: good to about a day.
 
 ---
@@ -145,6 +148,87 @@ Nobody living is touched. But Stein's removal of manuscripts from China is resen
 4. **Modern colour photographs** are on the British Library's IDP pages; the licence was not read. Do not assume that they are free.
 5. **Drawn by the paper:** the sheet at actual size with the folds marked, and how it was folded; or a map from Dunhuang to Samarkand with the letters stopped at the start.
 
+## SECOND ROUND · Miwnay
+
+**Read directly:** N. Sims-Williams, "The Sogdian Ancient Letters 1, 2, 3, and 5", introduction by Daniel C. Waugh, https://depts.washington.edu/silkroad/texts/sogdlet.html [scholarly].
+**Terms, as printed there:** "Translations © 2004 Nicholas Sims-Williams. Permission to reproduce them must be obtained from Prof. Sims-Williams" (an address at SOAS is given; it dates from 2004). The introduction is © Waugh.
+
+### Corrections to the first round
+
+- **Fact 13:** the text says "the priest". It does not say Zoroastrian; that is Wikipedia's gloss.
+- **Fact 14** (camel and escort) is confirmed, with a condition: "If you go". **Fact 16** (three years) is confirmed.
+- **Fact 15:** she complains of no letters. She does not say that he sends no money. It is the *daughter* who raises money.
+- **Fact 18:** confirmed. The words about debts and servants are the daughter's, not the mother's.
+- **Fact 22:** confirmed: 32 vesicles of musk, and an orphan, Takhsich-vandak, for whom money is to be kept until he is grown.
+- **Fact 24:** Waugh: "It seems likely that the letters were confiscated by a Chinese garrison". An opinion, not a finding. He puts the find about 90 km west of Dunhuang.
+- **Picture:** Plate **CLVII** is right for letter 3. The scan is much smaller than "600 ppi" suggests (below).
+
+### What the daughter added
+
+1. **In the margin**, after her mother's signature and date, comes a greeting of her own: from his daughter Shayn to the noble lord Nanai-dhat, wishing him healthy, rested and happy.
+2. Then, with gaps: she looks after a flock of domestic animals; she knows that he is not short of twenty staters (the word is marked doubtful) to send; the whole matter needs thinking about.
+3. Then the blow: Farnkhund has run away, the Chinese are looking for him and cannot find him, and because of his debts she and her mother have become servants of the Chinese.
+4. **The address on the outside is in the daughter's name too:** "From (his) daughter Shayn to the noble lord Nanai-dhat". On another part of the back stand the words "From (his) servant", **left unfinished**. "Servant" is how Miwnay signs. That she began the address and stopped is a guess: a very good one, but print it as a question.
+5. Shayn's age is not given. Nor does the text say that she held the pen.
+
+### What Miwnay says, in paraphrase
+
+- **To her mother (letter 1).** She longs to see her and has no luck. She asked a councillor, Sagharak: he sent her to her husband's nearest relative, Artivan. Artivan pointed to Farnkhund and would not hurry. Farnkhund would not take her without the relative's consent: wait, perhaps Nanai-dhat will come. She has no clothes and no money, nobody will lend, and she lives on the priest's charity. The priest says that if she goes he will give her a camel and a man to go with her.
+- **To her husband (letter 3).** The politest greeting there is, on bended knee. Then: she lives badly and counts herself dead; she writes again and again and no letter comes; three years in Dunhuang; as many as five times there was a way out, and he (the translator marks the "he" with an exclamation mark: probably Farnkhund) refused to bring her. She asked the leaders for help to reach her husband, or else her mother. She came at his command, against her mother's bidding and her brothers'. The gods must have been angry with her that day. Then the dog and the pig.
+- **Date:** "in the third month on the tenth day"; no year. Waugh: 313(-314). Letter 1 has no date.
+
+### Six phrases that may be quoted with credit (tr. Nicholas Sims-Williams, © 2004; none over 15 words)
+
+1. "I would rather be a dog's or a pig's wife than yours!" (letter 3)
+2. "Again and again I send you a letter" (letter 3)
+3. "there was a way out a first, a second, even a fifth time" (letter 3)
+4. "I live wretchedly, without clothing, without money" (letter 1)
+5. "I watch over a flock of domestic animals" (Shayn, letter 3)
+6. "we have become the servants of the Chinese, I together with (my) mother" (Shayn, letter 3)
+
+Letter 2's "Luoyang (is) no more, Ye (is) no more!" would be a seventh: use it only in place of one of these.
+
+### The pictures: downloaded and looked at
+
+Both from archive.org item Serindia4Plates (Stein, *Serindia* vol. IV, Oxford 1921; the item carries the Public Domain Mark). Page images 2,905 x 3,580 px. True resolution about 280 px per inch, judged from the plate's own scale, not the 601 that the item claims.
+
+**Plate CLVII: the letter opened.** `/tmp/claude-0/s/504754327388/scratchpad/issue010/dl-P/plate_0164_full.jpg` (crop: `letter3_crop.png`)
+- URL: https://ia801405.us.archive.org/BookReader/BookReaderImages.php?zip=/22/items/Serindia4Plates/Serindia-4_Plates_jp2.zip&file=Serindia-4_Plates_jp2/Serindia-4_Plates_0164.jp2&id=Serindia4Plates&scale=1&rotate=0
+- Caption on the plate: "EARLY SOGDIAN DOCUMENTS ON PAPER AND WOOD FROM STATIONS T. XII. a AND T. VI. c, TUN-HUANG LIMES. (See Chap. XVII. sec. iv; Chap. XVIII. sec. iv; Chap. XX. sec. vii.)", "SCALE 1/2". Above our letter: "T. XII. a. ii. 3."
+- It is the top one of three documents. **The letter itself measures about 2,350 x 1,420 px (give or take 40).**
+- What I see: long lines of black ink on tan paper, crisp and clear, every stroke readable. A band of holes runs through the middle, where the fold wore away. At the right end about nine lines are written sideways, crowded into the margin. The last line stands alone near the bottom, with a long tail.
+- The sideways lines are probably Shayn's postscript, since the translation puts hers "in the margin". My inference: ask the translator before pointing at them.
+- **Size in print:** about 300 mm wide at 200 dpi, about 200 mm at 300 dpi. **At its actual width of 428 mm it is only about 140 dpi: under our minimum.** For actual size: trace the ink as line art, or buy the British Library's photograph.
+
+**Plate CLIII: the packets as found.** `/tmp/claude-0/s/504754327388/scratchpad/issue010/dl-P/plate_0159_full.jpg` (crop: `packet3.png`)
+- URL: the same with `_0159.jp2`.
+- Caption: "EARLY SOGDIAN DOCUMENTS ON PAPER FROM T. XII. a, TUN-HUANG LIMES, UNOPENED; ALSO EARLY SOGDIAN FR. (L. A. VI. ii. 0104) FROM LOU-LAN SITE. (See Chap. XI. sec. iii; Chap. XVIII. sec. iv; Chap. XX. sec. vii.)", "SCALE 6/7".
+- **Miwnay's letter to her husband is on it, still tied:** a flat paper packet, wound several times round the middle with thin string, the loose ends hanging; three short lines of address at each end; wavy ink lines drawn across, and a flourish under the string. Someone has written "T.XII.a.ii.3" on the end in modern ink.
+- The packet is about 1,240 x 300 px. From the plate's scale it measures **about 130 x 30 mm** (P's measurement, good to a few millimetres). **Printed at actual size it has about 240 dpi: good enough.**
+- At top left is a second tied packet with a piece marked "1a" under it: by Stein's text, letter 1, to her mother. Below it is letter 2, sewn in its coarse cloth.
+- **This is the picture.** A packet the size of a hand, tied shut, alone on a page 332 x 475 mm; the open letter smaller, beside the text.
+
+### PAGE-READY · Miwnay
+
+1. In Dunhuang, about AD 313, a Sogdian woman named Miwnay wrote to her husband, Nanai-dhat. [Sims-Williams and Waugh]
+2. She had been there three years. She had come because he told her to, against her mother and her brothers. [letter 3]
+3. She wrote again and again; no letter came back. Quote 2. [letter 3]
+4. She asked a councillor, a relative and a man named Farnkhund to get her out. Each sent her to another. [letters 1 and 3]
+5. As many as five times there was a way out, and she was refused. Quote 3. [letter 3]
+6. To her mother she wrote that she lived on a priest's charity. Quote 4. He promised her a camel if she could go. [letter 1]
+7. To her husband she began on bended knee, as manners required, and ended with quote 1. [letter 3]
+8. She signed: "Sent by (your) servant Miwnay", the tenth day of the third month. [letter 3; a formula]
+9. Then their daughter Shayn wrote. She minded animals. Quote 5. She knew her father had the money. [letter 3, margin]
+10. Farnkhund had run away from his debts, and the two of them paid. Quote 6. [letter 3, margin]
+11. The packet was folded, tied with string and addressed in the daughter's name. [Sims-Williams; Stein, *Serindia* p. 671]
+12. It went no further than a watchtower about 90 km west of Dunhuang. Nobody knows why; perhaps a garrison seized it. [Waugh]
+13. In April 1907 Naik Ram Singh and Chiang Ssu-yeh, working for Aurel Stein, dug it out of stable refuse. The string was still tight. [Stein 1912, pp. 112-114; *Serindia* pp. 670-671]
+14. It was opened at Oxford in 1910. Unfolded, it is 265 x 428 mm. [*Serindia* p. 671; British Library, via search]
+15. Another letter in the heap told Samarkand that Luoyang was burned and gone. [letter 2]
+
+**Still unproven:** that the letters were in one bag; why they stopped there; the year (the text has none); who held the pen; whether other copies reached him; what became of anyone. The British Library's size is still "via search". "April" is sure only as "after 17 April": Stein gives no day.
+**Emendation to the retelling:** print "their daughter", not "little girl".
+
 ---
 
 # 2. Two soldiers' letters home: Heifu and Jing, 223 BC
@@ -210,6 +294,64 @@ Outside a "rebel city" at Huaiyang, the second month: two brothers in the Qin ar
 - **Best: drawn by the paper.** Both boards at actual size, 234 x 37 mm and 160 x 28 mm, with the Chinese set in its columns and the English beside it. On a page 332 x 475 mm they look as small as they are.
 - Photographs belong to the Hubei Provincial Museum and the press: not usable. No Commons file turned up.
 
+## SECOND ROUND · Heifu and Jing
+
+**The study on www.sxlib.org.cn could not be read** (connection reset, twice). Wikisource has a transcription of each board, but on zh.wikisource.org, which is closed. Instead I read two articles on The Paper:
+- (a) 《"急！妈，快打钱！"中国最早的家书说了啥？》 ("Quick, Mum, send money!"), 7 November 2024, a government account, https://www.thepaper.cn/newsDetail_forward_29276917 [press]
+- (b) 《生前只是小人物，死后震惊史学界》, by the history writers Nanchao Ziyun and Ai Gongzi, https://www.thepaper.cn/newsDetail_forward_29047549 [press], which paraphrases both letters
+- plus (c) a report on the Hubei museum's exhibition, 1 May 2024, https://www.thepaper.cn/newsDetail_forward_27237425 [press]
+
+### Lines read directly, in print (translation P)
+
+| Board | Chinese as printed | English | From |
+|---|---|---|---|
+| 11 | 二月辛巳，黑夫、惊敢再拜问中（衷），母毋恙也？黑夫、惊毋恙也。 | Second month, day *xinsi*. Heifu and Jing bow twice and ask Zhong: is mother well? Heifu and Jing are well. | (c) |
+| 11 | 前日黑夫与惊别，今复会矣。 | Some days ago Heifu and Jing were parted; now we are together again. | (a) |
+| 11 | 夫等直佐淮阳，攻反城久，伤未可智（知）也 | [Hei]fu and the others are serving at Huaiyang. We have been attacking the rebel city for a long time; what wounds there will be, no one can know. | (a), which drops the first character 黑 |
+| 6 | 愿母幸遣钱五六百，布谨善者毋下二丈五尺…… | Please, mother, send five or six hundred cash, and cloth, really good cloth, not less than two *zhang* five *chi* ... | (a); 遣 is probably a slip for 遗 |
+| 6 | 用垣柏钱矣，室弗遗，即死矣。急急急 | We have used Yuan Bai's money. If the family sends nothing, I am dead. Urgent, urgent, urgent. | (a) |
+| 6 | 惊远家故，衷教诏妴，令毋敢远就取新。 | Because Jing is far from home, let Zhong teach Yuan and tell her not to dare go far to gather firewood. | (a) |
+| 6 | 惊敢大心问姑秭，姑子产得毋恙……？ | Jing makes bold to ask after our aunt [or elder sister]: did she come safely through the birth ...? | (a) |
+
+- (b) adds, in paraphrase only: Jing had heard of robbers and told Zhong to be careful on the road, and the letter ends with a second "urgent, urgent, urgent".
+
+### The full text, FROM MEMORY: not to be printed, only to be compared
+
+For the second translator. I know this transcription from background knowledge; I have not seen it on a page in this work.
+
+- **Board 11, front:** 二月辛巳，黑夫、惊敢再拜问中，母毋恙也？黑夫、惊毋恙也。前日黑夫与惊别，今复会矣。黑夫寄益就书曰：遗黑夫钱，母操夏衣来。今书节（即）到，母视安陆丝布贱，可以为襌裙襦者，母必为之，令与钱偕来。其丝布贵，徒［以］钱来，黑夫自以布此。黑夫等直佐淮阳，攻反城久，伤未可智（知）也，愿母遗黑夫用勿少。书到皆为报，报必言相家爵来未来，告黑夫其未来状。
+- **Board 6, front:** 惊敢大心问衷，母得毋恙也？家室外内同……以衷，母力毋恙也？与从军，与黑夫居，皆毋恙也。……钱衣，愿母幸遗钱五六百，布谨善者毋下二丈五尺。……用垣柏钱矣，室弗遗，即死矣。急急急。惊多问新负、妴皆得毋恙也？新负勉力视瞻两老……
+- **Board 6, back:** 惊远家故，衷教诏妴，令毋敢远就若取新（薪），衷令……闻新地城多空不实者，且令故民有为不如令者实……为惊祠祀，若大发（废）毁，以惊居反城中故。惊敢大心问姑秭（姊），姑秭（姊）子产得毋恙……？新地入盗，衷唯毋方行新地，急急急。
+
+### Corrections to the first round
+
+- **Fact 1:** twelve Qin tombs were dug from November 1975 to January 1976 (c); (b) says eleven. Tomb 4 held the two boards, tomb 11 the famous 1,155 slips. (a) gives 527 characters for both boards.
+- **Fact 9:** who Yuan (妴) was is not settled. (a) takes her for Jing's wife, (b) for his daughter. Print "a girl or woman of the household".
+- **Fact 10:** the robbers and the second "urgent" are now supported by (b), in paraphrase.
+- **Fact 12:** (a) and (b) both guess that the tomb is Zhong's; (b) writes "possibly", and both say that nobody knows whether the brothers came home. (a) wonders whether his own tomb was won by their service: pure speculation.
+- (a) says that they met again "this summer". The letter is dated to the second month: ignore it.
+- **The boards' sizes are not improved:** 234 x 37 x 2.5 mm and 160 x 28 x 3 mm (broken) remain "via search".
+
+### PAGE-READY · Heifu and Jing
+
+1. Two brothers, Heifu and Jing, soldiers of Qin, wrote home to Anlu, today's Yunmeng in Hubei. [(a), (c)]
+2. The day was *xinsi* of the second month: 6 April 223 BC, if the year is right. [(c) for the day; P's calculation]
+3. They wrote in ink on two strips of wood. The whole one is 234 x 37 mm. [via search]
+4. The first thing they asked: "Is mother well?" [(c); tr. P]
+5. They had been separated, and had just found each other again. [(a)]
+6. They were attacking Huaiyang, "the rebel city", and did not know who would be hurt. [(a)]
+7. They needed summer clothes, or money for cloth. [(b); via search]
+8. Jing asked for five or six hundred cash and more than two *zhang* of good cloth. He had used up Yuan Bai's money. [(a)]
+9. "If the family sends nothing, I am dead. Urgent, urgent, urgent." [(a); tr. P]
+10. Then he worried about them. Yuan must not go far for firewood; had the baby been born safely? [(a)]
+11. He warned Zhong of robbers, and again wrote "urgent" three times. [(b)]
+12. The army came from families who had to clothe their own soldiers. [(c), a museum deputy director]
+13. The boards were found in 1975-76 in tomb 4 at Shuihudi, in the brothers' home county, with ink and an inkstone. [(c); ink via search]
+14. The man in the tomb may be Zhong. Whether Heifu and Jing came home, nobody knows. [(b)]
+
+**Quotable** (tr. P, once the house has checked the Chinese): the English lines in the table.
+**Still unproven:** the year 223 BC (deduced from the war); whose tomb it is; the fate of the brothers; the exact sizes; anything that stands only in the "from memory" text.
+
 ---
 
 # 3. Two more documents that stop a stranger cold (second round needed)
@@ -231,6 +373,58 @@ Outside a "rebel city" at Huaiyang, the second month: two brothers in the Qin ar
 - **Headlines:** *The Cart Hit Two Children. The Driver Asked to Nurse Them* · *An Oxcart, Two Children, and Fifty Days to Save Them* · *762: The Driver Said the Ox Was Not His*
 - **Needed:** the full transcription in 《吐鲁番出土文书》 and the size of the sheets.
 - **Emotion:** dread. A page story if the text can be had.
+
+### SECOND ROUND · The oxcart
+
+**Read directly:** Jiang Aihua (蒋爱花), 《1200年前的交通肇事案》, The Paper, 3 May 2024, from the book 《大唐谜案》 (China Social Sciences Press, 2024), https://www.thepaper.cn/newsDetail_forward_27224289 [press; the author is a historian]. One source, and it quotes only two passages of the file. Its sun, heat and dialogue are the author's retelling: do not use them as testimony.
+
+**Corrections to the first round**
+- The father is **Shi Funa (史拂郍)**, not Shi Fu.
+- His petition is dated "first year, month *jianwei*" (元年建未月), which the scholars read as the sixth month of 762.
+- Not only the driver was held: his employer Jin Chennu was too, and both were let out on the guarantee.
+- The file runs from the 4th to the 22nd of the month.
+- The guarantor's stroke clause is confirmed: twenty heavy strokes.
+
+**The exact words quoted from the file**
+
+1. Father's petition: 男金儿八岁，在张游鹤店门前坐，乃被行客靳嗔奴家生活人将车辗损，腰以下骨并碎破，今见困重，恐性命不存，请处分。谨牒。元年建未月日，百姓史拂郍牒
+   "My son Jin'er, eight years old, was sitting in front of Zhang Youhe's shop when he was run over by a cart driven by a workman of the household of the travelling trader Jin Chennu. From the waist down his bones are all broken. He is now in a grave state and I fear he will not live. I ask for a ruling. Respectfully submitted. First year, month *jianwei*, day [blank]. The commoner Shi Funa." (Tr. P)
+   - The article prints 腰以下; other pages print 腰已下, probably the original spelling. 行客 ("travelling trader") needs the second translator.
+2. The driver: 情愿保辜，将医药看待。如不差身死，请求准法科断。
+   "I am willing to stand surety for their injuries and see to them with medicine. If they do not recover and die, I ask to be sentenced according to the law." (Tr. P)
+3. He says that he could not hold the ox: 力所不逮, "it was beyond my strength". (Tr. P)
+
+**From the article, in paraphrase**
+- **The children:** Jin'er, a boy, eight, the bones below the waist all broken. Xiangzi (想子), a girl, eight, daughter of Cao Meimao (曹没冒), her hip or lower back broken. Both in danger of their lives. Her father's petition says nearly the same as Shi Funa's.
+- **The driver:** Kang Shifen (康失芬), thirty, hired man of Jin Chennu, a Sogdian. He was on his way back from carting mud bricks out of the city. The cart was borrowed; he did not know the ox; it bolted; he pulled and could not stop it. He never denied it.
+- **The judges:** an official who signs with the one character Zheng (铮), at the paper's joins and in the note 铮示 ("Zheng has seen and instructs"). His post is not stated; the author guesses county magistrate or sheriff. A second official, Shu (舒), put the questions, three times.
+- **The ruling:** the request was granted. A guarantor, He Fuhun (何伏昏), and others signed that if the men ran they would take the punishment and twenty heavy strokes. Neither man might leave Gaochang county.
+- **The clock:** fifty days for broken bones, by the Tang code: 折跌支（肢）体及破骨者五十日. If a victim died within them: 限内死者，各依杀人论, "each case is judged as a killing". [primary, quoted in the article]
+- **Did the children live? The file does not say.** The article: 遗憾的是……没有记载. It ends with the release.
+- P's note, from memory: Shi, Cao, Kang and He are all surnames that Sogdians took in China. The two families, the driver and the guarantor may have been neighbours of one people: Miwnay's. A scholar must confirm it.
+
+**From memory, only to be compared with 《吐鲁番出土文书》:** 不谙性行，拽挽不得 ("I did not know its temper; I pulled and could not hold it"); the last order, 放出勒保，仍随牙 ("release him on bail; he is still to report to the office").
+
+**PAGE-READY · The oxcart**
+
+1. Gaochang, by today's Turfan, the sixth month of 762. Two eight-year-olds sit in front of Zhang Youhe's shop. [article]
+2. The boy is Jin'er, the girl Xiangzi. [article]
+3. An oxcart comes back from the brickfield; the ox has bolted. [article]
+4. It goes over both of them. [article]
+5. The boy's father writes to the court: "From the waist down his bones are all broken ... I fear he will not live." [file, quoted]
+6. The girl's father writes much the same. [article]
+7. The driver is Kang Shifen, thirty, a hired man. The cart was borrowed and he did not know the ox. [article]
+8. He is questioned three times and denies nothing. [article]
+9. Then he asks for something: let me nurse them. "If they do not recover and die, I ask to be sentenced according to the law." [file, quoted]
+10. The law had a name for it, *baogu* (保辜), and a clock: fifty days for broken bones. A death within fifty days was judged as a killing. [Tang code, quoted]
+11. Neighbours or friends signed for him: twenty heavy strokes if he ran. [article; "neighbours or friends" is ours: print "guarantors"]
+12. On the 22nd day of the month the court let him go to the children. [article: dates run from the 4th to the 22nd]
+13. There the paper ends. Nobody knows whether they lived. [article]
+14. The file was found in 1973 in tomb 509 at Astana: three sheets, 58 lines. [via search]
+
+**Quotable** (tr. P, once checked): the two passages above and the clause of the code.
+**Still unproven:** a second independent source for the wording; the sheets' size; why the file lay in that tomb; that he did nurse them; the outcome. Do not write "speeding": he said that the ox bolted.
+**Strength:** now a page, not a short. The end is an open wound, and it is true.
 
 ## 3b. The widow who sold her son, Dunhuang, 916
 
@@ -321,11 +515,64 @@ Outside a "rebel city" at Huaiyang, the second month: two brothers in the Qin ar
 
 **Dropped:** the spirit-lore in Shuihudi tomb 11 (throw a shoe at the hungry ghost). It is in my memory, but the one search I made did not confirm it. Harper's translation (1985) would.
 
+## SECOND ROUND · Shorts
+
+**Now ready: A, C, D, E, G. B and F as before. H still a lead.** The widow's contract (3b) was not reopened: its pages are still closed.
+
+### D. The schoolboy's rhyme: READY
+
+**Read directly:** Guangming Daily, 30 January 2026, front page, with the Turpan Museum's deputy director, https://epaper.gmw.cn/gmrb/html/content/202601/30/content_5275.html [press]
+
+- As printed: **写书今日了，先生莫醎池（嫌迟）。明朝是贾（假）日，早放学生归。**
+- Translation (P): "Today my copying is done. Teacher, don't complain that it's late. Tomorrow is a holiday: let the pupils go home early."
+- **The joke is in the spelling.** For "complain it's late" (嫌迟, *xián chí*) he wrote two characters that sound alike, 醎池: "salt pond". For "holiday" (假) he wrote 贾, "merchant". Letter by letter his teacher read: "Sir, do not salt pond. Tomorrow is merchant day." (P's gloss: have it checked.)
+- A second rhyme, also at the end: 他道侧书易，我道侧书难。侧书还侧读，还须侧眼看。 "Others say writing sideways is easy; I say writing sideways is hard. What is written sideways is read sideways, and you must look at it sideways too." (Tr. P; what he meant by "sideways" is not clear. The paper takes it as a grumble about writing in columns.)
+
+**Page-ready**
+1. Bu Tianshou (卜天寿), twelve, pupil of a free school at Gaochang, by today's Turfan. [article: 西州高昌县宁昌乡厚风里义学生]
+2. In 710 he copied out three chapters and part of a fourth of the *Analects* with an old commentary: 178 lines, 5.38 m of paper. [article; the year via search]
+3. When he had finished he wrote at the end what he really thought: the rhyme.
+4. He could copy Confucius, but he could not spell "late" or "holiday".
+5. The commentary, by Zheng Xuan, had been lost for centuries; this is the longest Tang copy known. [article, 2026]
+6. So scholars owe the text to a boy who wanted to go home. (Our line: fair, but others copied it too.)
+
+**Still unproven:** that he made up the rhyme. The article says he "wrote" it; some scholars think it was a rhyme that went round schools (via search).
+
+### G. The emperor's cat: READY, with a new angle
+
+**Read directly:** Shen Defu (沈德符), *Wanli yehuo bian* (万历野获编), chapter 2, 贺唁鸟兽文字 ("Congratulations and condolences for birds and beasts"), https://gj.zdic.net/shibu/166/7461.html [primary, in a modern web edition; public domain]
+
+- 最后西苑永寿宫有狮猫死，上痛惜之，为制金棺葬之万寿山之麓，又命在直诸老为文，荐度超升。俱以题窘不能发挥，惟礼侍学士袁炜文中有"化狮成龙"等语，最惬圣意。未几，即改少宰，升宗伯，加一品入内阁，只半年内事耳。
+- Translation (P): "Last of all, a lion cat died in the Yongshou Palace in the Western Park. The emperor grieved bitterly, had a gold coffin made for it and buried it at the foot of Longevity Hill. He also ordered the senior ministers on duty to write prayers to help its soul rise. All of them were stuck for something to say on such a subject. Only the vice-minister of rites and academician Yuan Wei had in his text the words 'a lion turned into a dragon', which pleased the emperor most. Soon he was moved to vice-minister of personnel, promoted to minister of rites, given the first rank and taken into the Grand Secretariat, all within half a year."
+- **Corrections:** the phrase is 化狮**成**龙. Shen names no cat: "Frost Brows" and the dragon's grave come from other books, not read. The coffin belongs to this unnamed lion cat.
+- **Headline:** *He Wrote the Prayer for the Emperor's Cat. In Six Months He Was in the Cabinet*
+- **Caution:** Shen wrote decades after the event (from memory: his preface is of 1606) and he is mocking. Say "a Ming writer tells". That the cat made the career is his insinuation. The emperor is Jiajing (reigned 1521-67); the passage as I read it says only "the emperor".
+
+### E. The cat's contract: READY
+
+**Read directly:** 《宋代猫奴手册②》, The Paper, https://www.thepaper.cn/newsDetail_forward_26314821 [press, quoting the study by Qian Guangsheng and Wang Jingbo]
+
+- 一只猫儿是黑斑，本在西方诸佛前，三藏带归家长养，护持经卷在民间……仓禾自此巡无息，鼠贼从兹捕不闲。不害头牲并六畜，不得偷盗食诸般。日夜在家看守物，莫走东畔与西边。如有故逃走外去，堂前引过受笞鞭。年月日，行契人。东王公证，见南不去。西王母证，知北不游。
+- Translation (P): "One cat with black spots, who once lived in the West before the buddhas. Tripitaka brought it home and reared it to guard the scriptures among the people ... From now on it shall patrol the granary without rest and catch the thieving rats without a pause. It shall not harm the poultry or the farm animals. It shall not steal food of any kind. Day and night it shall stay at home and watch over things, and not wander to the east side or the west. If it should run away on purpose, it shall be brought before the hall and whipped. Year, month, day. The contracting party. Witness: the King Father of the East: seen, it shall not go south. Witness: the Queen Mother of the West: known, it shall not stray north."
+- The article dates it to "Song and Yuan almanacs"; Academia Sinica (via search) to a Yuan one. Print "an almanac of about 700 years ago" only after checking; "an old Chinese almanac" is safe.
+- **It was a charm in the form of a contract, not a real one.** [article]
+
+### A, C
+
+No change: read at source in the first round.
+
 ---
 
 # Blocked
 
-Importance: 3 = decides a page.
+**After the second round, what still matters:**
+1. **https://zh.wikisource.org/wiki/睡虎地秦簡/11號木牘** (and, if it exists, /6號木牘): the text of the two Qin boards. Importance 3. The host opened for us, zh.m.wikisource.org, only redirects there.
+2. **The British Library's page on letter 3** (idp.bl.uk, below): the size and the licence of a photograph large enough for actual size. Importance 3.
+3. https://uw.manifoldapp.org/... (below): published English of soldiers' letters. Importance 2.
+4. The widow's contract: lishisuo.cssn.cn and www.163.com (below). Importance 2.
+5. www.sxlib.org.cn resets the connection from here: someone could open the page by hand. Importance 2.
+
+**First-round list** (now read: depts.washington.edu, ia801405, www.thepaper.cn, epaper.gmw.cn). Importance: 3 = decides a page.
 
 | URL | What it would give | Imp. |
 |---|---|---|

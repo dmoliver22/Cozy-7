@@ -68,14 +68,31 @@ try {
       });
       R.forEach((a, i) => R.slice(i + 1).forEach((b) => { if (a.q.some((u) => b.q.some((v) => Math.min(u.right, v.right) - Math.max(u.left, v.left) > mm && Math.min(u.bottom, v.bottom) - Math.max(u.top, v.top) > 0.5 * mm))) over.push(`p${pi + 1} words over words: «${a.t}» and «${b.t}»`); }));
     });
+    // letters of one headline line that touch the letters of the next: a tail of p or g in the k below it. Measured on the ink of each letter.
+    const touch = [], cx = document.createElement('canvas').getContext('2d');
+    [...root.querySelectorAll('.sheet')].forEach((sheet, pi) => {
+      const mm = sheet.getBoundingClientRect().width / 332;
+      sheet.querySelectorAll('.blk .headline').forEach((el) => {
+        const L = [], rg = document.createRange(), tw = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+        while (tw.nextNode()) {
+          const nd = tw.currentNode, cs = getComputedStyle(nd.parentElement); cx.font = `${cs.fontStyle} ${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;
+          for (let i = 0; i < nd.data.length; i++) {
+            const ch = nd.data[i]; if (!ch.trim()) continue; rg.setStart(nd, i); rg.setEnd(nd, i + 1); const r = rg.getBoundingClientRect(); if (r.width < 1) continue;
+            const m = cx.measureText(ch), base = r.top + (r.height - m.fontBoundingBoxAscent - m.fontBoundingBoxDescent) / 2 + m.fontBoundingBoxAscent;
+            L.push({ ch, l: r.left, r: r.right, base, t: base - m.actualBoundingBoxAscent, b: base + m.actualBoundingBoxDescent });
+          }
+        }
+        for (const a of L) { const k = L.find((q) => q.base > a.base + 2 && q.base - a.base < 60 * mm && Math.min(a.r, q.r) - Math.max(a.l, q.l) > 0.12 * Math.min(a.r - a.l, q.r - q.l) && a.b > q.t - 0.25 * mm && a.b < q.b); if (k) { touch.push(`p${pi + 1} letters touch: «${a.ch}» on «${k.ch}» in «${el.textContent.trim().slice(0, 40)}»`); break; } }
+      });
+    });
     const box = []; // boxes cut: pictures whose frame changes their shape
     issue.pages.forEach((p, pi) => p.blocks.forEach((b) => { if (b.type === 'image' && b.src && b.fit !== 'contain' && !b.crop) { const k = (b.naturalW / b.naturalH) / (b.w / b.h); if (Math.abs(k - 1) > 0.025) box.push(`p${pi + 1} ${b.src.split('/').pop()} shape ${k.toFixed(2)}`); } }));
-    return { issue, pf: pf.filter((i) => i.level !== 'info').map((i) => `${i.level} p${(i.page ?? -1) + 1} ${i.msg}` + (i.blockId ? ` «${String((issue.pages[i.page]?.blocks.find((b) => b.id === i.blockId) || {}).text || '').slice(0, 44).replace(/\n/g, ' / ')}»` : '')), fills, box, over };
+    return { issue, pf: pf.filter((i) => i.level !== 'info').map((i) => `${i.level} p${(i.page ?? -1) + 1} ${i.msg}` + (i.blockId ? ` «${String((issue.pages[i.page]?.blocks.find((b) => b.id === i.blockId) || {}).text || '').slice(0, 44).replace(/\n/g, ' / ')}»` : '')), fills, box, over, touch };
   }, [pages, meta, key, new Date().toISOString().replace(/\.\d{3}Z$/, 'Z')]);
   const out = path.join(dir, `issue-${key}-poster.json`);
   fs.writeFileSync(out, JSON.stringify(r.issue, null, 1));
-  problems += r.pf.filter((x) => x.startsWith('error')).length + r.over.length + r.box.length;
-  r.pf.forEach((x) => console.log('  ' + x)); r.box.forEach((x) => console.log('  CUT ' + x)); missing.forEach((x) => console.log('  NO PICTURE ' + x)); r.over.forEach((x) => console.log('  ' + x));
+  problems += r.pf.filter((x) => x.startsWith('error')).length + r.over.length + r.box.length + r.touch.length;
+  r.pf.forEach((x) => console.log('  ' + x)); r.box.forEach((x) => console.log('  CUT ' + x)); missing.forEach((x) => console.log('  NO PICTURE ' + x)); r.over.forEach((x) => console.log('  ' + x)); r.touch.forEach((x) => console.log('  ' + x));
   const words = pages.map((p) => (p || []).filter(([t, b]) => t === 'body' && b.font !== 'label').reduce((n, [, b]) => n + String(b.text).split(/\s+/).filter(Boolean).length, 0));
   console.log('words by page:', words.join(' '), '=', words.reduce((a, b) => a + b, 0));
   if (process.env.FILLS) r.fills.filter((f) => !want || want.includes(f[0])).forEach((f) => console.log(`  p${f[0]} ${f[1]} ${f[2]}% full, ${f[3]} words: ${f[4]}`));

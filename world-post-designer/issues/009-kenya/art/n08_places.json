@@ -7,12 +7,6 @@
    "w"
   ],
   [
-   "Kisumu",
-   -0.1022,
-   34.7617,
-   "n"
-  ],
-  [
    "Garissa",
    -0.4528,
    39.646,
@@ -58,6 +52,48 @@
    "Eldoret",
    0.5204,
    35.2699,
+   "e"
+  ],
+  [
+   "Kisumu",
+   -0.1022,
+   34.7617,
+   "se"
+  ],
+  [
+   "Mombasa",
+   -4.0435,
+   39.6682,
+   "w"
+  ],
+  [
+   "Nanyuki",
+   0.03,
+   37.09,
+   "w"
+  ],
+  [
+   "Hola",
+   -1.48256,
+   40.03341,
+   "w"
+  ],
+  [
+   "Lamu",
+   -2.27169,
+   40.90201,
+   "w"
+  ],
+  [
+   "Kitale",
+   1.0157,
+   35.0062,
+   "w"
+  ],
+  [
+   "Kitengela",
+   -1.4739,
+   36.9553,
    "e"
   ]
  ],
@@ -129,13 +165,13 @@
    ],
    "page": 2,
    "dark": 1,
-   "t": "mothers would\nnot be moved",
+   "t": "mothers used\na curse",
    "side": "l"
   },
   {
    "at": [
-    -1.29,
-    36.86
+    -1.2833,
+    36.8167
    ],
    "disc": [
     132,
@@ -148,11 +184,11 @@
   },
   {
    "at": [
-    -1.2461,
-    36.8936
+    -1.2833,
+    36.8167
    ],
    "disc": [
-    178,
+    160,
     414
    ],
    "page": 14,
@@ -166,7 +202,7 @@
     37.25673
    ],
    "disc": [
-    282,
+    292,
     414
    ],
    "page": 3,
@@ -209,25 +245,11 @@
    ],
    "disc": [
     338,
-    124
+    140
    ],
    "page": 10,
    "dark": 0,
    "t": "three men\nbroke out",
-   "side": "r"
-  },
-  {
-   "at": [
-    0.0,
-    37.03
-   ],
-   "disc": [
-    338,
-    158
-   ],
-   "page": 14,
-   "dark": 0,
-   "t": "your shadow\ndisappears",
    "side": "r"
   },
   {
@@ -241,7 +263,7 @@
    ],
    "page": 11,
    "dark": 1,
-   "t": "eleven men were\nbeaten to death",
+   "t": "a doctor found\none man alive",
    "side": "r"
   },
   {
@@ -260,17 +282,17 @@
   },
   {
    "at": [
-    -2.938,
-    40.213
+    -1.4739,
+    36.9553
    ],
    "disc": [
-    520,
-    322
+    226,
+    414
    ],
    "page": 3,
    "dark": 1,
-   "t": "a satellite called\nFreedom took off",
-   "side": "r"
+   "t": "a boy fooled\nthe lions",
+   "side": "l"
   },
   {
    "at": [
@@ -288,8 +310,8 @@
   },
   {
    "at": [
-    -4.0627,
-    39.6796
+    -4.0435,
+    39.6682
    ],
    "disc": [
     456,
@@ -297,7 +319,7 @@
    ],
    "page": 12,
    "dark": 1,
-   "t": "a garrison\nlost its fort",
+   "t": "a garrison\nlost its rice",
    "side": "r"
   }
  ],
