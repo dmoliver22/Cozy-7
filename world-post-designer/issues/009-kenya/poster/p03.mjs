@@ -29,6 +29,6 @@ export default [
     'A young tame zebra will follow you into the house and jump on your bed, wrote Sir Charles Eliot, who ran the country, and make you “realise what horse-play means”.'], 0),
   rule(10, 401, 312), set(['Whenever', 'she went for', 'a walk, so did', 'her tent.'], 10, 402.5, 104, 62, 42, { weight: 400, leading: 1.02 }), pic('n03-tent', 116, 403, 92, 60),
   text([
-    'In Lamu, about 1910, a lady of rank did not go out in a veil. She went out in a tent: two cloths on sticks, with one bearer in front, one behind, and the lady walking in the middle, where nobody could see her. The bearers were slaves, says the Englishman C. H. Stigand.',
-    'He thought that it looked like “a party of children playing at elephants under the tablecloth”.'], X, 404, W, 58, 1, T),
+    'In Lamu, about 1910, a lady of rank did not go out in a veil. She went out in a tent: two cloths on sticks, with one bearer in front, one behind, and the lady walking in the middle, where nobody could see her.',
+    'The Englishman C. H. Stigand thought that it looked like “a party of children playing at elephants under the tablecloth”. The bearers were slaves.'], X, 404, W, 58, 1, T),
 ];

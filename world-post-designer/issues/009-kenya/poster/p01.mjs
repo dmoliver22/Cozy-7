@@ -9,5 +9,5 @@ export default [
   note(['The story is on page 2.', 'Drawn by The World Post.'], 262, 139.5, 52, 12, { color: CREAM, align: 'left' }),
   set('They broke out of prison to climb a mountain. Then they broke back in. [red]10[/]', 10, 443, 110, 22, 19.5, { leading: 1.07 }),
   set('Someone tucked this child in 78,000 years ago. [red]5[/]', 127, 443, 92, 22, 19.5, { leading: 1.07 }),
-  set('Two men went to an empty island. A hat came back. [red]6[/]', 226, 443, 96, 22, 19.5, { leading: 1.07 }),
+  set('Two men set out for an island. A hat came back. [red]6[/]', 226, 443, 96, 22, 19.5, { leading: 1.07 }),
 ];

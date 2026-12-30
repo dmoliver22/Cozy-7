@@ -6,7 +6,7 @@ export default [
   flood(10, 18, 312, 447),
   pic('n04-paper', 10, 70, 312, 300),
   head(['All night they beat gongs,', 'to keep off men made of paper.'], 18, 22, 296, 62, { color: CREAM, leading: 1.12 }),
-  set(['“It is', 'noted.”'], 236, 262, 80, 62, 78, { color: RED, leading: .95 }),
+  set(['“It is', 'noted.”'], 236, 264, 84, 58, 70, { color: RED, leading: .95 }),
   note('The throne’s whole answer, when two people had been put to death for sending the paper men', 237.5, 322, 62, 16, { color: CREAM, size: 9.4 }),
   text(['Everybody in the villages knew how it was done. A sorcerer cut a little man out of paper and sent him off in the dark. The paper man came in through the roof. Then he grew, some said to the size of a cow, and lay down on you as you slept.',
     'It was the summer of 1876, along the lower Yangtze. An American missionary, Hampden Du Bose, wrote that farmers left their houses to sleep in the fields. The shops ran out of gongs. “All night long in every hamlet, was bang, bang, bang!” One night tens of thousands came out to catch the sorcerers on a temple roof. They were the shadows of trees in the moonlight.',

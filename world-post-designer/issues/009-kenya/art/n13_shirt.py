@@ -21,7 +21,14 @@ def shirt(u, v):
     under = 74 + .50 * (a - 66); cuff = 131 - a - .34 * (v - 52); sleeve = np.minimum.reduce([v - top, under - v, cuff, a - 40])
     neck = (1 - np.sqrt((a / 27) ** 2 + (np.clip(v + 1, -60, 99) / 22) ** 2)) * 22
     return np.maximum(body, sleeve), -neck, a, cuff
-D, NK, A, CUFF = shirt(U, V); inside = np.minimum(D, NK)
+D, NK, A, CUFF = shirt(U, V)
+wob = lambda k, p: np.sin(U / k + p) + .6 * np.sin(U / (k * .37) + 2 * p) + .4 * np.sin(V / (k * .5) + p)                       # it is an old one: two holes, a hem that has begun to go, a torn cuff
+for hu, hv, r0, e, t in ((154, 96, 4.6, 1.5, .5), (92, 158, 3.1, 1.25, 2.2), (147, 107, 1.5, 1.2, 0)):
+    du, dv = (U - hu) * math.cos(t) + (V - hv) * math.sin(t), -(U - hu) * math.sin(t) + (V - hv) * math.cos(t); an = np.arctan2(dv, du * e); D = np.minimum(D, np.hypot(du / e, dv * e ** .5) - r0 * (1 + .16 * np.sin(3 * an + t) + .10 * np.sin(7 * an + 2 * t)))
+fr = np.clip((V - 206) / 6, 0, 1); D = np.where(V > 200, np.minimum(D, 213.4 - V - 1.5 * np.abs(wob(3.1, .4)) * (.5 + .5 * np.sin(U / 23 + 1)) ** 2 - 1.2), D)
+for hu, wd, dp in ((176, 2.6, 17), (112, 1.7, 9)): D = np.minimum(D, np.abs(U - hu - .10 * (214 - V)) - wd * np.clip((V - (212 - dp)) / dp, 0, 1) + 9e3 * (V < 212 - dp))     # two rips up from the hem
+rv = CUFF; rc = (U > 131) & (A > 100); tear = np.abs(V - 34 - .3 * (CUFF)) - 2.0 * np.clip(1 - CUFF / 15, 0, 1); D = np.where(rc, np.minimum(D, tear + 9e3 * (CUFF > 15)), D)
+inside = np.minimum(D, NK)
 def contour(F, lev, tol=.12):
     out = []
     for c in measure.find_contours(np.pad(F, 1, constant_values=-50), lev):
@@ -34,7 +41,7 @@ back = np.minimum(-NK, V - 1.5 - 6.5 * (1 - (A / 27) ** 2)); bk = contour(back, 
 o.append(f'<path d="{bk}" fill="{INK}"/>')
 o.append(f'<path d="{body}" fill="{WHITE}"/>')
 L = np.array([-.50, -.45, .74]); L /= np.linalg.norm(L); n = np.stack([-gx, -gy, np.ones_like(gx)], -1); n /= np.linalg.norm(n, axis=-1, keepdims=True); lit = (n @ L)
-occ = z - gf(z, 9 * q); dark = np.clip((.86 - lit) / .72, 0, 1) ** 1.12 + np.clip(-occ / 14, 0, .35); dark = np.clip(dark + .05, 0, 1)
+occ = z - gf(z, 9 * q); dark = np.clip((.86 - lit) / .72, 0, 1) ** 1.12 + np.clip(-occ / 14, 0, .35); dark = np.clip(dark + .05, 0, .70)
 seam = np.minimum(np.abs(A - 62 + .06 * V) + 1e3 * (V > 70), 99); 
 pitch = 1.42; P = []; xs = np.arange(PX - 2, W, .5)
 VV = V + .55 * z                                                                         # the threads of the weave, bent by the folds

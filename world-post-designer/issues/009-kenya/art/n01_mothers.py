@@ -41,26 +41,36 @@ def police(x, y, s, pose, f=1):
     elif pose == 'shield':                                     # the shield lifted before the face
         arm('M-17,11C-24,14 -28,6 -24,0', (-22, -2, -60)); shape('M-19,-33 C-8,-37 14,-37 25,-33 V12 C14,16 -8,16 -19,12 Z', INK, CREAM, 1.2); stroke('M-15.6,-29.6C-6,-33 12,-33 21.6,-29.6V9C12,12.4 -6,12.4 -15.6,9Z', .7, CREAM); stroke('M-9,-24L-9,-6M-4,-26L-4,-14', 1.1, CREAM)
     a('</g>')
-for x, y, s, p, f in ((24, 78, 1.02, 'one', 1), (250, 72, 1.0, 'turn', 1), (66, 66, .98, 'both', 1), (292, 80, 1.04, 'both', 1), (104, 82, 1.06, 'shield', 1), (212, 82, 1.06, 'one', -1)): police(x, y, s, p, f)
+for x, y, s, p, f in ((24, 78, 1.02, 'one', 1), (251, 70, 1.0, 'one', -1), (66, 66, .98, 'both', 1), (293, 80, 1.04, 'one', 1), (104, 82, 1.06, 'shield', 1), (210, 82, 1.06, 'both', 1)): police(x, y, s, p, f)
 # the mother: skin black, cloth red, a cream line cut round her
-def limb(p, w): stroke(p, w + 3.4, CREAM); stroke(p, w, INK)
-def hand(x, y, r, f):
-    a(f'<g transform="translate({x} {y}) rotate({r}) scale({f} 1)">')
-    for p, w in (('M-4,-7L-9.5,-28', 6.4), ('M3.6,-7L10,-27.5', 6.4)): stroke(p, w + 3.2, CREAM)
-    shape('M-9,8 C-11,0 -10,-8 -6,-10 C0,-12.6 8,-11 10.4,-6 C12.4,-1 10,8 7,13 L-6,13 Z', INK, CREAM, 3.2)
-    for p, w in (('M-4,-7L-9.5,-28', 6.4), ('M3.6,-7L10,-27.5', 6.4)): stroke(p, w, INK)
-    shape('M-9,8 C-11,0 -10,-8 -6,-10 C0,-12.6 8,-11 10.4,-6 C12.4,-1 10,8 7,13 L-6,13 Z', INK)
-    for p in ('M-9.6,-24.6l2.4,-.6M9,-23.6l2.2,.7', 'M-1.2,-9C-.6,-6 -.8,-4 -1.4,-2', 'M9.6,-4C7,-1 4,1 .6,1.6M8.6,1C6.4,3.4 4,4.6 1.4,5'): stroke(p, .8, CREAM)
-    a('</g>')
-ARMS = ('M122,152C102,138 88,124 84,110C81,98 80,84 79,62', 'M192,152C212,138 226,122 229,106C231,94 232,80 232,56')
+def tube(p, ws):                                                  # a limb whose width follows ws along it
+    B = bez(p); d = np.gradient(B, axis=0); d /= np.linalg.norm(d, axis=1)[:, None]; w = np.interp(np.linspace(0, 1, len(B)), np.linspace(0, 1, len(ws)), ws)[:, None] / 2; m = np.stack([-d[:, 1], d[:, 0]], 1) * w; q = np.vstack([B + m, (B - m)[::-1]]); return 'M' + 'L'.join(f'{u:.2f},{v:.2f}' for u, v in q) + 'Z'
+# her hands from the back, for she shows the palms to the police: the first two fingers up, the other two folded down on the far side, nails and knuckles towards us
+PALM = 'M-7,20 C-7,12 -12.4,7 -12.6,0 C-12.8,-4.6 -9.6,-6.6 -7.4,-5 C-7,-9.4 -3,-10.6 -1,-7.6 L8.6,-6.6 C9.8,-3 12.6,1 12.4,5 C12.2,10 7,13 7,20 Z'; MID = 'M.2,-4 L-4.8,-31'; IND = 'M5.6,-4 L12.4,-28'
+HANDS = ((79, 44, -4, 1), (232, 38, 5, -1)); ARMS = (('M124,154C104,140 90,126 84,110C80,98 81.4,78 79.8,56', (26, 22, 18.5, 14.2)), ('M190,154C210,140 224,124 229,106C232,92 229.2,70 230.95,50', (26, 22, 18.5, 14.2)))
 BACK = 'M157,116 C147,120 143,124 141,130 C130,134 118,137 110,146 C101,158 99,184 98,284 L216,284 C215,184 213,158 204,146 C196,137 184,134 173,130 C171,124 167,120 157,116 Z'
-for p in ARMS: stroke(p, 24.4, CREAM)                                     # first the light edge of the whole figure, then the figure
-stroke(BACK, 5.4, CREAM)
-for p in ARMS: stroke(p, 19, INK)
-shape(BACK, INK)
-hand(78.5, 46, -5, 1); hand(232.5, 40, 6, -1)
+def hands(ink):
+    for x, y, r, f in HANDS:
+        a(f'<g transform="translate({x} {y}) rotate({r}) scale({f} 1)">')
+        if not ink: shape(PALM, CREAM, CREAM, 5.2); [stroke(p, 7.2 + 5.2, CREAM) for p in (MID, IND)]
+        else:
+            shape(PALM, INK); [stroke(p, 7.2, INK) for p in (MID, IND)]
+            for x0, y0, x1, y1 in ((.2, -4, -4.8, -31), (5.6, -4, 12.4, -28)):                      # nail, two joints, knuckle, tendon
+                L = np.hypot(x1 - x0, y1 - y0); t = np.degrees(np.arctan2(x1 - x0, y0 - y1)); a(f'<g transform="translate({x0} {y0}) rotate({t:.1f})">')
+                stroke(f'M-1.9,{-L+1.6}C-1.9,{-L-2.6} 1.9,{-L-2.6} 1.9,{-L+1.6}C1.2,{-L+2.6} -1.2,{-L+2.6} -1.9,{-L+1.6}Z', .75, CREAM)
+                for u in (.36, .70): stroke(f'M-1.7,{-L*u}C-.8,{-L*u-.7} .8,{-L*u-.7} 1.7,{-L*u}M-1.3,{-L*u+1.3}C-.6,{-L*u+.8} .6,{-L*u+.8} 1.3,{-L*u+1.3}', .6, CREAM)
+                a('</g>')
+            stroke('M-7.2,-4.6C-7,-2 -7,0 -7.4,2.4M-1.2,-7C-1.4,-4.6 -1.6,-2.6 -2,-.6', .8, CREAM); stroke('M-10.8,-2.4C-10.2,-3.6 -9.2,-3.8 -8.4,-3M-5.6,-5.6C-4.8,-7 -3.4,-7.2 -2.6,-6.2M-1,-2.6C-.2,-3.6 1.2,-3.6 2,-2.6M4.2,-2.4C5,-3.4 6.4,-3.2 7.2,-2.2', .7, CREAM)
+            stroke('M-3.4,1.4C-3,5 -2.4,8.6 -1.8,12M.8,1C.8,5 .7,8.6 .4,12.4M5.2,1.4C4.6,5 3.6,9 2.8,12.4', .55, CREAM)
+        a('</g>')
+for p, w in ARMS: shape(tube(p, w), CREAM, CREAM, 5.2)                    # first the light edge of the whole figure, then the figure: one skin, with no seam at the wrist
+hands(False); stroke(BACK, 5.4, CREAM)
+for p, w in ARMS: shape(tube(p, w), INK)
+shape(BACK, INK); hands(True)
 shape('M97,176 C116,168 138,171 157,172 C176,171 198,167 217,175 C222,204 228,240 231,286 L83,286 C86,240 92,204 97,176 Z', RED, CREAM, 2.8)     # the cloth
 for p in ('M108,176C113,200 108,236 101,284', 'M126,173C132,200 128,236 121,284', 'M146,173C150,200 149,236 145,284', 'M171,173C167,200 168,236 173,284', 'M191,172C185,200 191,236 197,284', 'M208,174C203,200 209,236 216,284'): stroke(p, 1.7, CREAM)
+for x, y, r in ((120.6, 193, -3), (139.4, 214, 2), (178, 214, -2), (196, 193, 3), (118, 234, 5), (137, 255, 4), (158.6, 235, 0), (181, 255, -4), (198.6, 234, -5), (158.5, 192, 0), (112.6, 272, 9), (204, 272, -9), (159, 274, 0)):        # the print of the cloth, made up for this drawing
+    a(f'<g transform="translate({x} {y}) rotate({r})" fill="{CREAM}"><path d="M0,-6.6C2.6,-4.2 2.6,-1.8 0,.4C-2.6,-1.8 -2.6,-4.2 0,-6.6Z"/><path d="M-1.2,1.4C-4.6,1 -6.4,-.8 -6.8,-3.8C-3.6,-3.8 -1.6,-1.8 -1.2,1.4Z"/><path d="M1.2,1.4C4.6,1 6.4,-.8 6.8,-3.8C3.6,-3.8 1.6,-1.8 1.2,1.4Z"/><circle cx="0" cy="4" r="1.15"/><circle cx="-3.6" cy="4.4" r=".8"/><circle cx="3.6" cy="4.4" r=".8"/></g>')
 stroke('M157,140C156.4,150 156.4,160 157,167', 1.5, CREAM); stroke('M130,146C136,150 140,157 141,164M184,146C178,150 174,157 173,164', 1.5, CREAM)
 shape('M157,74 C139,74 130,88 131,104 C132,117 142,128 157,128 C172,128 182,117 183,104 C184,88 175,74 157,74 Z', RED, CREAM, 3.4)     # the headscarf
 for p in ('M133.5,98C142,92 150,95 156,103', 'M134.5,108C142,103 149,103 155,107', 'M180.5,98C172,92 164,95 158,103', 'M179.5,108C172,103 165,103 159,107', 'M140,84C147,80 167,80 174,84'): stroke(p, 1.6, CREAM)

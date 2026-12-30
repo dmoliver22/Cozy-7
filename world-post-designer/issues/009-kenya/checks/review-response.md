@@ -44,3 +44,26 @@ The second reviewer read the pages after the first round. All ten changes were m
 | 10 | the white wedge; the flecks; larger type; the flag | Snow now carries a hair line, so only the sky is bare. 13 pt. "They left it flying up there, and their names in a bottle." |
 | 11 | the speck; sign the quotation | Done: Eric Griffith-Jones. No year, because no source that we read gives one |
 | 15 | the Moon | "Because this is the view from the equator … there it is a boat, and not a bow." |
+
+
+# Answers to the third independent review (7.9 out of 10)
+
+All ten changes were made and the error table was cleared.
+
+| Page | Asked for | Done |
+|---|---|---|
+| 14 | replace the picture; the missing full stop | New drawing in the manner of page 13: a knotted clear bag, black line and flat red, 86 grains of maize and 19 beans, no hand. The recipe is larger |
+| 7 | two oaths, two prizes; a drawing; join it to page 11; Kitale | "His first story was worth two years at university." / "His second got him two years in prison." One engraved hand, printed twice: black for 1952, red for 1958. The caption that says whose letter it is stands under the list. Kitale is named, and Hola: "Turn to page 11." |
+| 2 | who Maathai became; the candles were brown | "Wangari Maathai, who would one day win the Nobel Peace Prize". Fifty-two candles cut again as a woodblock, in cream, black and one red. **No portrait yet:** the free one has to be fetched by the owner |
+| 1 | hands from the back; no gloves; untangle the men | Hands redrawn from the back, with nails and knuckles; one skin from finger to shoulder; every policeman has his own two arms; a printed cloth |
+| 3 | end on the slap | "The bearers were slaves." is the last line |
+| 4 | let people hear it | "You can hear them. Search online for “Chemirocha III”." The recording and its title: ILAM and NPR, 2015 |
+| 5 | clean the face; "wrapping"; let the red line answer | The face was modelled again: lid, nose, lips, chin and neck; no hair on the cheek. Still 78,000 dots, one red |
+| 6 | arrow off the picture; "set out"; north; Fuchs | All done. "Vivian Fuchs, who would one day lead the first overland crossing of Antarctica" |
+| 8–9 | collisions; coast labels; a route | Labels moved, three lakes that no story needs left out, finer lines, "Start at Mombasa. Follow the railway to the lion." The browns are gone: every tone is now a mix of the ink and the cream |
+| 10 | stray line; blobs; the biscuit | All done. "no bigger than a normal finger-nail" is Benuzzi's own size, p. 189 |
+| 11 | white drops; larger type; fewer boxes | The burnt sheet was made again without the flecks. 15.6 pt |
+| 12 | the line in the rice; "The Portuguese"; the deck | "The rice did not come back." stands in the fort. Grains counted: 5,054, printed with the answers on page 15 |
+| 13 | an old T-shirt | Two holes and a small one, two rips and a frayed hem; the dark sleeve is lighter |
+| 15 | an upright Moon | Two small Moons, as each rises: over Nairobi and over London |
+| 16 | a cleaner picture | The plate was cleaned again from the scan: the faces and the pointing hand are clear. **Address and price: from the owner** |

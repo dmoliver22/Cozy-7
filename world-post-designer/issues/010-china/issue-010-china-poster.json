@@ -14,10 +14,10 @@
  "accent": "#B5121B",
  "pages": [
   {
-   "id": "iaho114202t",
+   "id": "b3er1eal5is",
    "blocks": [
     {
-     "id": "g8jo5z6u02a",
+     "id": "c3cohrlj5im",
      "type": "masthead",
      "x": 10,
      "y": 10,
@@ -35,7 +35,7 @@
      "color": "ink"
     },
     {
-     "id": "wrl2qdjx02a",
+     "id": "k5urnazl5im",
      "type": "box",
      "x": 10,
      "y": 55.5,
@@ -51,7 +51,7 @@
      "frame": "none"
     },
     {
-     "id": "sr9fmomv02a",
+     "id": "uvoanv2j5im",
      "type": "image",
      "x": 180,
      "y": 65,
@@ -72,7 +72,7 @@
      "naturalH": 17600
     },
     {
-     "id": "dv3emcyi02t",
+     "id": "0td55fbs5is",
      "type": "headline",
      "x": 18,
      "y": 58,
@@ -91,15 +91,15 @@
      "fit": false
     },
     {
-     "id": "r2f6cib702t",
+     "id": "nt1g918i5is",
      "type": "deck",
      "x": 19,
-     "y": 330,
+     "y": 318,
      "w": 146,
-     "h": 70,
+     "h": 80,
      "locked": false,
-     "text": "China, 1881. They were tying him up to cut off his head under it. Then he shouted his own.",
-     "size": 26,
+     "text": "China, 1881. They were tying him up to cut his head off under this name. Then he began to shout.",
+     "size": 29,
      "align": "left",
      "font": "deck",
      "italic": true,
@@ -107,7 +107,7 @@
      "color": "#faf4e6"
     },
     {
-     "id": "gbv099jp02t",
+     "id": "bo2ntt4x5is",
      "type": "body",
      "x": 19,
      "y": 424,
@@ -131,7 +131,7 @@
      "align": "left"
     },
     {
-     "id": "sx987q2m02t",
+     "id": "cas2lut55is",
      "type": "headline",
      "x": 10,
      "y": 443,
@@ -150,7 +150,7 @@
      "fit": false
     },
     {
-     "id": "1kfoivmh02t",
+     "id": "6cre91oa5is",
      "type": "headline",
      "x": 114,
      "y": 443,
@@ -169,7 +169,7 @@
      "fit": false
     },
     {
-     "id": "e5mlh4nw02t",
+     "id": "rpq5n9vt5is",
      "type": "headline",
      "x": 236,
      "y": 443,
@@ -190,10 +190,10 @@
    ]
   },
   {
-   "id": "7obm5fgt03n",
+   "id": "8nu8puwr5k1",
    "blocks": [
     {
-     "id": "fr3hogqd02t",
+     "id": "vdfqxlh85is",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -209,7 +209,7 @@
      "color": "ink"
     },
     {
-     "id": "gjian07y02t",
+     "id": "m30qddd65is",
      "type": "headline",
      "x": 10,
      "y": 18,
@@ -228,7 +228,7 @@
      "fit": true
     },
     {
-     "id": "7h4wsqah02t",
+     "id": "roj0qqqq5is",
      "type": "image",
      "x": 10,
      "y": 92,
@@ -249,7 +249,7 @@
      "naturalH": 9399
     },
     {
-     "id": "c50mvf8803n",
+     "id": "bpuj4dhq5k1",
      "type": "body",
      "x": 10,
      "y": 289,
@@ -272,7 +272,7 @@
      "hyphens": false
     },
     {
-     "id": "5stq6hu103n",
+     "id": "3fwjn9d35k1",
      "type": "body",
      "x": 10,
      "y": 303,
@@ -296,10 +296,10 @@
    ]
   },
   {
-   "id": "o8u52c0p03n",
+   "id": "ru33ix9v5k1",
    "blocks": [
     {
-     "id": "q0dcr4r403n",
+     "id": "hqdpqrpb5k1",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -317,10 +317,10 @@
    ]
   },
   {
-   "id": "1iwyafqg03s",
+   "id": "co3asdp35kh",
    "blocks": [
     {
-     "id": "6rbrsunu03n",
+     "id": "9f2s69fw5k1",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -336,7 +336,7 @@
      "color": "ink"
     },
     {
-     "id": "kqff5jgz03n",
+     "id": "u5uybdku5k1",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -352,7 +352,7 @@
      "frame": "none"
     },
     {
-     "id": "r6yf7kok03n",
+     "id": "7enyk1es5k1",
      "type": "image",
      "x": 10,
      "y": 70,
@@ -373,7 +373,7 @@
      "naturalH": 14400
     },
     {
-     "id": "sk6rj9vj03s",
+     "id": "i4k2tbd05kh",
      "type": "headline",
      "x": 18,
      "y": 22,
@@ -387,12 +387,54 @@
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 1.04,
+     "leading": 1.12,
      "color": "#faf4e6",
      "fit": true
     },
     {
-     "id": "8z27hchb03s",
+     "id": "hqwp4yrf5kh",
+     "type": "headline",
+     "x": 236,
+     "y": 264,
+     "w": 84,
+     "h": 58,
+     "locked": false,
+     "text": "“It is\nnoted.”",
+     "size": 70,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 0.95,
+     "color": "#B5121B",
+     "fit": false
+    },
+    {
+     "id": "7ojvto4j5kh",
+     "type": "body",
+     "x": 237.5,
+     "y": 322,
+     "w": 62,
+     "h": 16,
+     "locked": false,
+     "text": "The throne’s whole answer, when two people had been put to death for sending the paper men",
+     "size": 9.4,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "#faf4e6",
+     "hyphens": false
+    },
+    {
+     "id": "kg4odny65kh",
      "type": "body",
      "x": 18,
      "y": 362,
@@ -414,7 +456,7 @@
      "color": "#faf4e6"
     },
     {
-     "id": "fpegmipm03s",
+     "id": "4mo3fcm55kh",
      "type": "body",
      "x": 18,
      "y": 456.5,
@@ -439,10 +481,10 @@
    ]
   },
   {
-   "id": "1tthh59404y",
+   "id": "1zp1u6s65l0",
    "blocks": [
     {
-     "id": "sf7pixd303s",
+     "id": "7waishoy5kh",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -458,7 +500,7 @@
      "color": "ink"
     },
     {
-     "id": "pqc9330603s",
+     "id": "c5hdwnj65kh",
      "type": "headline",
      "x": 10,
      "y": 18,
@@ -477,12 +519,12 @@
      "fit": true
     },
     {
-     "id": "86n1f0qs03s",
+     "id": "iobrjpm35kh",
      "type": "image",
-     "x": 26,
-     "y": 86,
-     "w": 280,
-     "h": 280,
+     "x": 21,
+     "y": 172,
+     "w": 290,
+     "h": 290,
      "locked": false,
      "src": "issues/010-china/images/n05-wheel.svg",
      "fit": "cover",
@@ -494,19 +536,19 @@
      "treatment": "none",
      "captionSize": 8,
      "showCaption": false,
-     "naturalW": 13440,
-     "naturalH": 13440
+     "naturalW": 13920,
+     "naturalH": 13920
     },
     {
-     "id": "we8500mh04y",
+     "id": "26h1l8115l0",
      "type": "body",
      "x": 10,
-     "y": 372,
+     "y": 86,
      "w": 312,
-     "h": 82,
+     "h": 84,
      "locked": false,
-     "text": "Two children of eight were sitting outside Zhang Youhe’s shop. It was the summer of 762, in a town on the Silk Road near Turfan. A cart was coming back from the brickfield, and its ox had bolted. It went over both of them.\n“From the waist down his bones are all broken,” the boy’s father wrote to the court. “I fear he will not live.” The boy was called Jin’er. The girl was Xiangzi, and her father’s letter said nearly the same.\nThe driver was Kang Shifen, a hired man of thirty. The cart was borrowed. He had not known the ox. He had pulled and pulled, he told the court, and it was “beyond my strength”. They questioned him three times, and he denied nothing.\nThen he asked them for something. Let me nurse them, he said. “If they do not recover and die, I ask to be sentenced according to the law.”\nThe law had a name for this, and a clock. You could take the people you had hurt into your care. For broken bones you had fifty days. If one of them died before the fiftieth, it was judged as a killing. If they lived, so did you.\nHe could not go home, or leave the county. Other men signed for him. If he ran, they would take the punishment, with twenty strokes of the heavy rod.\nOn the 22nd of the month the court let him out to look after the children.\nThat is the last line. The papers were dug out of a grave in 1973, and there is nothing after it. For more than twelve hundred years those two children have been getting better, or not.",
-     "size": 12.8,
+     "text": "Two children of eight were sitting outside Zhang Youhe’s shop. It was the summer of 762, in a town on the Silk Road near Turfan. A cart was coming back from the brickfield, and its ox had bolted. It went over both of them.\n“From the waist down his bones are all broken,” the boy’s father wrote to the court. “I fear he will not live.” The boy was called Jin’er. The girl was Xiangzi, and her father’s letter said nearly the same.\nThe driver was Kang Shifen, a hired man of thirty. The cart was borrowed. He had not known the ox. He had pulled, he told the court, but it was “beyond my strength”. They questioned him three times, and he denied nothing.\nThen he asked them for something. Let me nurse them, he said. “If they do not recover and die, I ask to be sentenced according to the law.”\nThe law had a name for this, and a clock. You could take the people you had hurt into your care. For broken bones you had fifty days. If one of them died before the fiftieth, it was judged as a killing. If they lived, so did you.\nThe court let him. Other men had to sign for him. If he ran, they would take his punishment, and twenty strokes of the heavy rod as well. He was not to leave the county.\nOn the 22nd of the month he was let out, to go to the children.\nThere the papers stop. They were dug out of a grave in 1973, and nothing comes after that day. For more than twelve hundred years those two children have been getting better, or not.",
+     "size": 13.6,
      "leading": 1.32,
      "columns": 4,
      "gutter": 7,
@@ -520,12 +562,12 @@
      "color": "ink"
     },
     {
-     "id": "b4qnwq1l04y",
+     "id": "gtikh1y25l0",
      "type": "body",
      "x": 10,
-     "y": 458.5,
-     "w": 312,
-     "h": 6,
+     "y": 440,
+     "w": 62,
+     "h": 24,
      "locked": false,
      "text": "Fifty spokes for fifty days. The black ones are the days that the court’s papers cover, from the 4th of the month to the 22nd. Drawn by The World Post.",
      "size": 8.4,
@@ -545,10 +587,276 @@
    ]
   },
   {
-   "id": "j6qs6iro04y",
+   "id": "ietrzchq5m0",
    "blocks": [
     {
-     "id": "76m065eg04y",
+     "id": "lvg0bxvi5l0",
+     "type": "folio",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 7,
+     "locked": false,
+     "left": "The World Post",
+     "center": "Three minutes. Then go and find the tune.",
+     "right": "{Destination} {page}",
+     "size": 8.4,
+     "style": "poster",
+     "rule": "top",
+     "color": "ink"
+    },
+    {
+     "id": "d2byj5t95l0",
+     "type": "image",
+     "x": 10,
+     "y": 18,
+     "w": 312,
+     "h": 264,
+     "locked": false,
+     "src": "issues/010-china/images/n06-wire.svg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 14976,
+     "naturalH": 12677
+    },
+    {
+     "id": "g8ylppp05m0",
+     "type": "body",
+     "x": 10,
+     "y": 284,
+     "w": 312,
+     "h": 6,
+     "locked": false,
+     "text": "This picture is one line. It never breaks. It is 183 metres long: about as much steel wire as ran through such a machine in five minutes. The man is nobody’s likeness. Drawn by The World Post.",
+     "size": 8.4,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "ink",
+     "hyphens": false
+    },
+    {
+     "id": "9d1ct0co5m0",
+     "type": "headline",
+     "x": 10,
+     "y": 291,
+     "w": 312,
+     "h": 22,
+     "locked": false,
+     "text": "The blind man put his arms round the machine.",
+     "size": 40,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 0.92,
+     "color": "ink",
+     "fit": true
+    },
+    {
+     "id": "he2tv0ux5m0",
+     "type": "headline",
+     "x": 10,
+     "y": 311,
+     "w": 312,
+     "h": 50,
+     "locked": false,
+     "text": "“That’s me playing!”",
+     "size": 40,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 0.92,
+     "color": "#B5121B",
+     "fit": true
+    },
+    {
+     "id": "gpu4vlyv5m0",
+     "type": "body",
+     "x": 10,
+     "y": 362,
+     "w": 312,
+     "h": 100,
+     "locked": false,
+     "text": "At half past seven in the evening on 2 September 1950, in a room in the town of Wuxi, a professor was waiting to record a blind man on a steel wire. The man came in washed and neatly dressed, with a lute on his back. He did not own a fiddle. The one he was going to play came from a shop.\nHis name was Hua Yanjun, but the town called him A Bing. He played in its streets at night, walking. There was one tune that Li Songshou, the boy next door, had learned just by listening. What was it called? Nothing, said A Bing. He was only scraping about.\nLi went away to study. One day in Nanjing he was warming up his fingers with the tune, and his teacher stopped him. That was a masterpiece, he said. Somebody had bled for it.\nThen Professor Yang Yinliu walked in. When he was eleven years old, the blind man had taught him the lute. Now, said Li, A Bing was spitting blood. Write it all down, said Yang, or it may be too late.\n“I’ll count one, two, three,” he told A Bing that evening. “Play it as you always do, and don’t speak.” The wire turned for about five minutes. And what was the tune called? A Bing thought for a long time, and found it a name. Then they ran the wire back.\nA Bing heard a fiddle. He felt his way along the table and put both arms round the machine. “Not one mistake!” he shouted. “That’s me playing, that’s me!” It must have the breath of the immortals in it, he said. Turn it up. No, louder still. And what did such a thing cost? He would like to buy one, to play with.\nThey recorded six pieces in two days. In November the music school invited him to give a concert. He was in bed. “I’m afraid I can’t go now,” he said. He died on 4 December, ninety-three days after he had heard himself play.\nLi, who was in the room, told the story fifty-six years later. The tune still has the name that it was given that night, The Moon Reflected in the Second Spring. It is one of the best-loved in China.",
+     "size": 13,
+     "leading": 1.32,
+     "columns": 4,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 7,
+     "color": "ink"
+    }
+   ]
+  },
+  {
+   "id": "3vlb319c5o1",
+   "blocks": [
+    {
+     "id": "9og1n15x5m0",
+     "type": "folio",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 7,
+     "locked": false,
+     "left": "The World Post",
+     "center": "Three minutes. Have a handkerchief.",
+     "right": "{Destination} {page}",
+     "size": 8.4,
+     "style": "poster",
+     "rule": "top",
+     "color": "ink"
+    },
+    {
+     "id": "8uikuj185m0",
+     "type": "box",
+     "x": 10,
+     "y": 18,
+     "w": 312,
+     "h": 447,
+     "locked": false,
+     "fill": "#B5121B",
+     "fillAccent": false,
+     "shape": "rect",
+     "border": 0,
+     "borderColor": "ink",
+     "pattern": "none",
+     "frame": "none"
+    },
+    {
+     "id": "idis4kkr5m0",
+     "type": "image",
+     "x": 10,
+     "y": 86,
+     "w": 312,
+     "h": 296,
+     "locked": false,
+     "src": "issues/010-china/images/n07-pegs.jpg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 3685,
+     "naturalH": 3496
+    },
+    {
+     "id": "ylpjot195o1",
+     "type": "headline",
+     "x": 18,
+     "y": 21,
+     "w": 296,
+     "h": 66,
+     "locked": false,
+     "text": "His father died looking for him.\nHe came home 64 years late.",
+     "size": 40,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 0.92,
+     "color": "#faf4e6",
+     "fit": true
+    },
+    {
+     "id": "rlexwuri5o1",
+     "type": "headline",
+     "x": 234,
+     "y": 378,
+     "w": 82,
+     "h": 72,
+     "locked": false,
+     "text": "Twenty-seven\nchildren were\nchosen. He\nwas the last.",
+     "size": 40,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 1.06,
+     "color": "#faf4e6",
+     "fit": false
+    },
+    {
+     "id": "t05kremv5o1",
+     "type": "body",
+     "x": 18,
+     "y": 271,
+     "w": 204,
+     "h": 182,
+     "locked": false,
+     "text": "In a nursery on the grasslands of Inner Mongolia a girl of about nineteen was looking after twenty-eight small children from the cities of the south-east. Herders came and chose. “Twenty-seven were taken,” Du Guima remembered. “The last one left was Zhalagamuji.” He thought he knew why. “Maybe because I was thin and small,” he said.\nAbout three thousand children were sent there at that time, when food was very short. They came as orphans. This one had a father.\nIn 1960 his mother had taken him to Shanghai by train. He was three. Somewhere on the way he was lost. His father went out to look for him, and hardly stopped again. “I cried in the house alone,” said his sister, Hang Qiaoyun. Once, she says, he brought home the wrong boy. He raised him to eighteen, and gave him back.\nThe first couple who took Zhalagamuji, says a writer who has told his story, drank their tea while he stood outside in the snow with the sheep. Du Guima had ridden there in a storm to see him. She took him away again. The second couple raised him as their own. They gave him his Mongolian name. It means “to carry on”.\nHis father had been dead for more than thirty years when a blood test found the family. On 16 November 2024 he got up from his wheelchair and walked to a door near Nanjing. “I’ve found you at last!” said his sister. “Home,” he said, “home!”\nShe could not follow another word. He speaks Mongolian, and she speaks the dialect of Lishui. His grandson turns what he says into standard Chinese. Then her children turn that into hers. “It has to go through two translations,” she says, “but we enjoy it.”\nThe next spring he bowed at his father’s grave. The family had cut a son’s name into the stone. It is his: Hang Songji.",
+     "size": 14.4,
+     "leading": 1.33,
+     "columns": 3,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 7,
+     "color": "#faf4e6"
+    },
+    {
+     "id": "d5uynh925o1",
+     "type": "body",
+     "x": 18,
+     "y": 457,
+     "w": 296,
+     "h": 6,
+     "locked": false,
+     "text": "Twenty-eight pegs for the twenty-eight children in Du Guima’s care. The coat is nobody’s real one. Drawn by The World Post.",
+     "size": 8.4,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "#faf4e6",
+     "hyphens": false
+    }
+   ]
+  },
+  {
+   "id": "uun176945o1",
+   "blocks": [
+    {
+     "id": "saspb11u5o1",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -566,10 +874,10 @@
    ]
   },
   {
-   "id": "jrw6xbz104y",
+   "id": "dgeu9t8d5o1",
    "blocks": [
     {
-     "id": "kqfbya1h04y",
+     "id": "kumkj5ek5o1",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -587,10 +895,176 @@
    ]
   },
   {
-   "id": "2dqmoi7004y",
+   "id": "l15tybxh5ph",
    "blocks": [
     {
-     "id": "f3ukd3fv04y",
+     "id": "79ojsxi15o1",
+     "type": "folio",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 7,
+     "locked": false,
+     "left": "The World Post",
+     "center": "Four minutes. It will stay with you.",
+     "right": "{Destination} {page}",
+     "size": 8.4,
+     "style": "poster",
+     "rule": "top",
+     "color": "ink"
+    },
+    {
+     "id": "f37f65du5o1",
+     "type": "image",
+     "x": 10,
+     "y": 18,
+     "w": 312,
+     "h": 447,
+     "locked": false,
+     "src": "issues/010-china/images/n10-beam.jpg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 2702,
+     "naturalH": 3871
+    },
+    {
+     "id": "v8gonyia5ph",
+     "type": "headline",
+     "x": 18,
+     "y": 24,
+     "w": 296,
+     "h": 72,
+     "locked": false,
+     "text": "The ambulance would not stop.\nNot even at the driver’s own door.",
+     "size": 40,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 0.98,
+     "color": "#141211",
+     "fit": true
+    },
+    {
+     "id": "p1fuxb7y5ph",
+     "type": "deck",
+     "x": 18,
+     "y": 90,
+     "w": 296,
+     "h": 14,
+     "locked": false,
+     "text": "The night Tangshan fell, 28 July 1976, as it was told by the man in the next seat.",
+     "size": 22,
+     "align": "center",
+     "font": "deck",
+     "italic": true,
+     "leading": 1.2,
+     "color": "ink"
+    },
+    {
+     "id": "wrlx4xdg5ph",
+     "type": "body",
+     "x": 32,
+     "y": 118,
+     "w": 268,
+     "h": 56,
+     "locked": false,
+     "text": "At 03:42 the city fell down. Li Yulin, of the miners’ union, got out of his house alive, and ran for the mine in his underpants. At one place the way divided. Two hundred metres to the right was his parents’ house, and his eldest son was staying there. Li went left.\nThe mine was flat too. There was no light and no telephone. Then a red ambulance came in at the gate. The driver, Cui Zhiliang, was about twenty-eight. He had been out on the night shift. Turn round, said Li, and come with me. They had to find a telephone that worked. Two more men got in.\nThe road took them past Cui’s own house. A wife and a baby not yet eight months old lived there. He drove on, said Li, “without a moment’s hesitation”.",
+     "size": 13.6,
+     "leading": 1.32,
+     "columns": 4,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 8,
+     "color": "ink"
+    },
+    {
+     "id": "nqwwfoi45ph",
+     "type": "body",
+     "x": 69,
+     "y": 184,
+     "w": 194,
+     "h": 66,
+     "locked": false,
+     "text": "Every office in the city was down. “Uncle Li,” said Cui, “wherever you tell me to go, I’ll go.” West, said Li. In the villages people saw an ambulance, and ran to it with their wounded. It did not take them. “This car is carrying a message!” shouted Li. There was no hospital left to take them to.\nAt last they saw a telephone, at a factory gate, and asked for a line to Beijing. The old gatekeeper was puzzled. “You’re in Beijing already,” he said.\nIt was 08:06 when they found the right door. Li went in to the leaders of China in a greasy coat. “Tangshan is flat!” he said. “Quick, save Tangshan!”",
+     "size": 13.6,
+     "leading": 1.32,
+     "columns": 3,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 8,
+     "color": "ink"
+    },
+    {
+     "id": "7u7qhsxq5ph",
+     "type": "body",
+     "x": 107,
+     "y": 257,
+     "w": 118,
+     "h": 68,
+     "locked": false,
+     "text": "He asked for soldiers, doctors and mine rescuers. One of the leaders asked after his family. He had come straight out, he said, and straight here. His parents were dead, and his son. More than 240,000 people were dead.\nSo were Cui’s wife and the baby. He learned it, said Li, twenty days later. “Nothing can bring back my wife and child,” Cui told a reporter in 2006. “But I have no regrets.”",
+     "size": 13.6,
+     "leading": 1.32,
+     "columns": 2,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 8,
+     "color": "ink"
+    },
+    {
+     "id": "gaczpuly5ph",
+     "type": "body",
+     "x": 18,
+     "y": 445,
+     "w": 92,
+     "h": 14,
+     "locked": false,
+     "text": "The mine’s ambulance was a red Yuejin with a siren that was cranked by hand. The ruins are drawn, and are no real street. Drawn by The World Post.",
+     "size": 8.4,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "#faf4e6",
+     "hyphens": false
+    }
+   ]
+  },
+  {
+   "id": "l2ofzpmy5ph",
+   "blocks": [
+    {
+     "id": "87bzq9lc5ph",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -608,10 +1082,10 @@
    ]
   },
   {
-   "id": "6oj7cx4l04y",
+   "id": "sn2gv1sj5ph",
    "blocks": [
     {
-     "id": "67ly7cro04y",
+     "id": "awgag58t5ph",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -629,10 +1103,10 @@
    ]
   },
   {
-   "id": "8xucynwh04y",
+   "id": "ypzjndrl5ph",
    "blocks": [
     {
-     "id": "r225m54904y",
+     "id": "69sesabv5ph",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -650,10 +1124,10 @@
    ]
   },
   {
-   "id": "ovlo1ev104y",
+   "id": "l5c0fjo45ph",
    "blocks": [
     {
-     "id": "hhh7mai204y",
+     "id": "0drva8ey5ph",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -671,10 +1145,10 @@
    ]
   },
   {
-   "id": "lvlopqgs04y",
+   "id": "8adlnoz25ph",
    "blocks": [
     {
-     "id": "qjz02uqn04y",
+     "id": "szjo5ml15ph",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -692,73 +1166,10 @@
    ]
   },
   {
-   "id": "3fugar9b04y",
+   "id": "uvw4scsw5ph",
    "blocks": [
     {
-     "id": "fd375hfz04y",
-     "type": "folio",
-     "x": 10,
-     "y": 10,
-     "w": 312,
-     "h": 7,
-     "locked": false,
-     "left": "The World Post",
-     "center": "",
-     "right": "{Destination} {page}",
-     "size": 8.4,
-     "style": "poster",
-     "rule": "top",
-     "color": "ink"
-    }
-   ]
-  },
-  {
-   "id": "f55t165004y",
-   "blocks": [
-    {
-     "id": "lkkyz3ta04y",
-     "type": "folio",
-     "x": 10,
-     "y": 10,
-     "w": 312,
-     "h": 7,
-     "locked": false,
-     "left": "The World Post",
-     "center": "",
-     "right": "{Destination} {page}",
-     "size": 8.4,
-     "style": "poster",
-     "rule": "top",
-     "color": "ink"
-    }
-   ]
-  },
-  {
-   "id": "7wbcpm5504y",
-   "blocks": [
-    {
-     "id": "xgr75ybo04y",
-     "type": "folio",
-     "x": 10,
-     "y": 10,
-     "w": 312,
-     "h": 7,
-     "locked": false,
-     "left": "The World Post",
-     "center": "",
-     "right": "{Destination} {page}",
-     "size": 8.4,
-     "style": "poster",
-     "rule": "top",
-     "color": "ink"
-    }
-   ]
-  },
-  {
-   "id": "gvfbqocb04z",
-   "blocks": [
-    {
-     "id": "35gfr7l304y",
+     "id": "jrs7u1vc5ph",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -778,6 +1189,6 @@
  ],
  "library": {
   "key": "010-china",
-  "revision": "2026-12-30T17:28:58Z"
+  "revision": "2026-12-30T17:54:45Z"
  }
 }

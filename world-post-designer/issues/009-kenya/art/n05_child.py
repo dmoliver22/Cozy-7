@@ -21,13 +21,14 @@ def ell(z,c,r,ang=0):
 def head(z):
     d=ell(z,(0.12,-0.08,0.72),(1.06,0.93,0.76),0.28)              # skull
     d=smin(d,ell(z,(-0.52,0.38,0.68),(0.62,0.56,0.62),0.5),.30)    # face
-    d=smin(d,ell(z,(-0.50,0.52,0.98),(0.34,0.32,0.26),0.3),.16)    # cheek
-    d=smin(d,ell(z,(-0.70,0.80,0.62),(0.25,0.18,0.24),0.4),.16)    # chin
-    d=smin(d,ell(z,(-1.10,0.30,0.66),(0.13,0.17,0.13),0.5),.12)    # nose
-    d=smin(d,ell(z,(-1.02,0.60,0.62),(0.13,0.07,0.16),0.35),.07)   # lips
-    d=smin(d,ell(z,(-0.98,0.71,0.62),(0.11,0.06,0.14),0.35),.06)
-    d=smin(d,ell(z,(-0.90,-0.02,0.66),(0.20,0.14,0.30),0.6),.18)   # brow
-    e=ell(z,(-0.80,0.16,1.02),(0.17,0.10,0.10),0.35); d=smin(d,e,.06)   # closed eyelid
+    d=smin(d,ell(z,(-0.44,0.46,0.96),(0.34,0.28,0.25),0.3),.18)    # cheek
+    d=smin(d,ell(z,(-0.80,0.88,0.70),(0.24,0.17,0.27),0.4),.16)    # chin
+    d=smin(d,ell(z,(-1.10,0.335,0.70),(0.17,0.145,0.17),0.35),.17)    # nose
+    d=smin(d,ell(z,(-1.02,0.60,0.70),(0.15,0.085,0.20),0.35),.07)   # lips
+    d=smin(d,ell(z,(-0.99,0.725,0.68),(0.14,0.08,0.18),0.35),.06)
+    d=smin(d,ell(z,(-0.70,-0.14,0.70),(0.22,0.20,0.34),0.6),.26)   # brow
+    d=smin(d,cap(z,(0.22,0.42,0.52),(0.46,1.25,0.58),.47,.52),.22)     # the neck, down into the wrapping
+    e=ell(z,(-0.78,0.07,1.00),(0.19,0.13,0.12),0.2); d=smin(d,e,.10)   # closed eyelid
     # ear: a raised rim
     ex,ey=x-0.24-0.18*(y-0.30),y-0.30; er=np.sqrt((ex*1.5)**2+ey**2); ear=np.sqrt((er-0.15)**2+(z-1.36)**2)-0.042; d=smin(d,ear,.07)
     return d
@@ -83,7 +84,7 @@ rimlight=np.clip((n*np.array([.75,.45,.30])[:,None,None]).sum(0),0,1)**3
 tone=(0.05+1.02*dif*sh)*ao+0.20*rimlight*fig
 u=(x-0.12); v=(y+0.08)
 hairline=(x*0.80-y*0.42)+0.10*noise(3)*.35                               # forehead and temple stay bare; the crown and the back have hair
-hair=skin&(np.hypot((x+0.62)/0.80,(y-0.44)/0.99)>1+0.03*w2)&((y*0.85-x*0.25)<0.62)&(~((np.hypot((x-0.24)*1.4,y-0.30))<0.21))
+hair=skin&(np.hypot((x+0.62)/0.80,(y-0.44)/0.99)>1+0.03*w2)&((y*0.9-x*0.55)<0.20+0.02*w2)&(~((np.hypot((x-0.24)*1.4,y-0.30))<0.21))
 curl=np.clip(0.80+0.26*noise(0.9)+0.12*noise(2.2),0.2,1.4)
 hm=gf(hair.astype(float),0.7/mm)
 mat=np.where(skin,1.30*(1-hm)+0.46*curl*hm,1.0)
@@ -92,8 +93,9 @@ def stroke(p,wd,k):                                          # a soft dark line 
     for (a0,b0),(a1,b1) in zip(p,p[1:]):
         t=np.clip(((x-a0)*(a1-a0)+(y-b0)*(b1-b0))/((a1-a0)**2+(b1-b0)**2),0,1); d=np.minimum(d,np.hypot(x-a0-t*(a1-a0),y-b0-t*(b1-b0)))
     return 1-k*np.exp(-(d/wd)**2)
-mat=mat*stroke([(-0.90,0.20),(-0.82,0.27),(-0.70,0.28),(-0.60,0.22)],.036,.97)*stroke([(-0.90,-0.03),(-0.78,-0.07),(-0.62,-0.02)],.04,.45)*stroke([(-1.10,0.655),(-1.0,0.665),(-0.93,0.645)],.022,.75)
+mat=mat*stroke([(-0.95,0.075),(-0.91,0.115),(-0.86,0.145),(-0.80,0.16),(-0.74,0.162),(-0.68,0.15),(-0.62,0.123),(-0.57,0.085)],.030,.97)*stroke([(-0.95,-0.15),(-0.86,-0.20),(-0.74,-0.215),(-0.60,-0.17)],.045,.45)*stroke([(-1.16,0.655),(-1.05,0.668),(-0.95,0.655),(-0.89,0.632)],.024,.9)
 pil=(~fig)&(hp>ground)
+tone=tone+np.where(skin,.13*np.clip(ao,0,1)*(1-hm),0)                    # a little light from below, so that the mouth and the chin can be seen
 tone=np.where(fig,tone*mat,np.where(pil,tone*0.62,tone*0.34))
 tone=np.where(fig|(R<141),tone,tone*0.30)
 vig=np.clip(1-((R-120)/75),0,1); tone=tone*np.where(R>141,vig**1.5,1)

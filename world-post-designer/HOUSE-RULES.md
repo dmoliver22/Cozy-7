@@ -142,3 +142,13 @@ Where this section and the older "Design" section disagree, this one wins; the o
 - PDF: 16 pages at 332 × 475 mm, only the paper's fonts, every picture at or near 300 DPI.
 - **Look at the PDF's own pages after the very last change**, however small. In Issue 009 a last touch to one label put a slice of running track where the race days belong; the build saw nothing wrong.
 - The designer: `node --check`, and the issue loads with every picture.
+
+## Five rules from the last review of Issue 009
+
+1. **Hunt for the rhyme.** Two years at university and two years in prison; March 1959 on page 7 and March 1959 on page 11. Before the pages are drawn, read all the stories in one sitting with only that question, and print the match in the biggest type.
+2. **One hand draws the issue.** Choose one manner of drawing, or two, and refuse the rest. Soft computer modelling is out.
+3. **The last sentence belongs to the person it hurt**, never to a visitor's joke.
+4. **Test every picture twice: at arm's length and at 20 cm.** No crumbs, no loose strokes, no grey edges where a white box covers a picture.
+5. **Place every famous name for a stranger in six words.** Who they became is often the best fact on the page.
+
+Every tone in a drawing is a mix of the ink and the cream, or the one red. Browns and tans are not on the press.
