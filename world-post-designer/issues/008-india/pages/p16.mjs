@@ -15,7 +15,7 @@ const strips = [
     'Rice, laid out on the plan of Fort Jesus.',
     'DRAWING: THE WORLD POST',
     `In 1728 the Portuguese took back Fort Jesus, above the harbour of Mombasa, and before long the town wished that they had not. The town’s own chronicle says what happened next. Some of the leading people went to the garrison with a friendly warning. An army was coming from Oman, and would it not be wise to have all the rice ready? The rice in the store was still in its husk. Share it out, they said, and we will pound it for you. The soldiers shared it out. What do you suppose the town did with it? Page 12 tells you, and tells you about the Swahili prince who held the same fort when every Portuguese soldier in it was dead or dying.`],
-  ['Two men went to an empty island. A hat came back.', 'p16-island',
+  ['Two men set out for an empty island. A hat came back.', 'p16-island',
     'South Island in Lake Turkana, from the International Space Station, 2025.',
     'NASA',
     `In July 1934 two men took a small boat to an island in a lake in the north of Kenya. Nobody lived there. They had food until 13 August, and they had agreed on a signal. One fire on the island might be somebody’s dinner. Three fires meant: help. On 9, 10 and 11 August the leader signalled to them in the dark, and nobody answered. Then a message came by wireless. A hat had been found on the shore, nearly seventy miles to the north. Page 6 has the rest, and nobody has ever solved it.`],
