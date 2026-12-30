@@ -918,7 +918,7 @@
       "h": 17,
       "size": 21,
       "leading": 1.04,
-      "text": "“But why Little Rock?”"
+      "text": "“But why\nLittle Rock?”"
      }
     },
     {
@@ -1990,8 +1990,70 @@
     }
    ]
   },
-  null,
-  null,
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "THE MAP",
+      "sub": "Kenya at 1:2,700,000, across two pages"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 38,
+      "w": 312,
+      "h": 426,
+      "fit": "cover",
+      "treatment": "none",
+      "showCaption": false,
+      "credit": "MAP: THE WORLD POST · FRONTIERS, LAKES, RIVERS: NATURAL EARTH · PLACES AND HEIGHTS: GEONAMES (CC BY 4.0)",
+      "src": "issues/009-kenya/images/p08-map.jpg",
+      "naturalW": 3685,
+      "naturalH": 5031
+     }
+    }
+   ]
+  },
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "THE MAP",
+      "sub": "Every story in the issue has a place"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 38,
+      "w": 312,
+      "h": 426,
+      "fit": "cover",
+      "treatment": "none",
+      "showCaption": false,
+      "credit": "MAP: THE WORLD POST · FRONTIERS, LAKES, RIVERS: NATURAL EARTH · PLACES AND HEIGHTS: GEONAMES (CC BY 4.0)",
+      "src": "issues/009-kenya/images/p09-map.jpg",
+      "naturalW": 3685,
+      "naturalH": 5031
+     }
+    }
+   ]
+  },
   {
    "template": "blank",
    "_layout": [

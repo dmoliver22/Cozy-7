@@ -1,3 +1,675 @@
-{"names": [], "towns": [["Nairobi",-1.2833,36.8167,"w"],["Mombasa",-4.0547,39.6636,"w"],["Kisumu",-0.1022,34.7617,"n"],["Eldoret",0.5204,35.2699,"n"],["Nakuru",-0.3072,36.0723,"w"],["Nyeri",-0.4201,36.9476,"w"],["Garissa",-0.4528,39.646,"e"],["Wajir",1.7471,40.0573,"e"],["Mandera",3.9373,41.8569,"w"],["Moyale",3.5266,39.0561,"e"],["Marsabit",2.3347,37.9909,"e"],["Lodwar",3.1199,35.5964,"w"],["Isiolo",0.3546,37.5822,"e"],["Kitale",1.0157,35.0062,"n"],["Malindi",-3.218,40.1169,"w"],["Voi",-3.3961,38.5561,"e"],["Maralal",1.0967,36.6981,"e"],["Kericho",-0.3677,35.2831,"w"],["Narok",-1.0808,35.8711,"w"],["Kitui",-1.367,38.0106,"e"],["Lamu",-2.2717,40.902,"n"],["Meru",0.0463,37.6559,"e"],["Naivasha",-0.7138,36.4326,"e"]],
-"peaks": [["Mount Kenya, 5,199 m",-0.1525,37.3083,"e"],["Mount Elgon, 4,321 m",1.12,34.56,"w"],["Kilimanjaro (Tanzania), 5,895 m",-3.0758,37.3533,"w"],["Lesatima, 4,001 m",-0.3203,36.6048,"w"]],
-"stories": []}
+{
+ "names": [
+  [
+   "UGANDA",
+   40,
+   140,
+   7,
+   "Oswald",
+   500,
+   "S",
+   2.6,
+   0,
+   0
+  ],
+  [
+   "TANZANIA",
+   56,
+   392,
+   7,
+   "Oswald",
+   500,
+   "S",
+   2.6,
+   0,
+   0
+  ],
+  [
+   "ETHIOPIA",
+   262,
+   17,
+   7,
+   "Oswald",
+   500,
+   "S",
+   2.6,
+   0,
+   0
+  ],
+  [
+   "SOMALIA",
+   437,
+   182,
+   7,
+   "Oswald",
+   500,
+   "S",
+   2.6,
+   -78,
+   0
+  ],
+  [
+   "Indian Ocean",
+   560,
+   262,
+   9,
+   "Newsreader",
+   400,
+   "P",
+   1.0,
+   0,
+   1
+  ],
+  [
+   "Lake Victoria",
+   62,
+   246,
+   5.6,
+   "Newsreader",
+   400,
+   "W",
+   0.6,
+   0,
+   1
+  ],
+  [
+   "Tana",
+   327,
+   218.6,
+   3.2,
+   "Newsreader",
+   400,
+   "S",
+   0.3,
+   0,
+   1
+  ],
+  [
+   "Turkwel",
+   170,
+   122,
+   3.0,
+   "Newsreader",
+   400,
+   "S",
+   0.3,
+   -80,
+   1
+  ],
+  [
+   "Lake Turkana",
+   192.8,
+   66,
+   3.6,
+   "Newsreader",
+   400,
+   "W",
+   0.3,
+   90,
+   1
+  ],
+  [
+   "Galana",
+   326,
+   344,
+   3.2,
+   "Newsreader",
+   400,
+   "S",
+   0.3,
+   0,
+   1
+  ],
+  [
+   "SOUTH SUDAN",
+   40,
+   36,
+   5,
+   "Oswald",
+   500,
+   "S",
+   1.8,
+   0,
+   0
+  ],
+  [
+   "Ilemi Triangle: run by Kenya,",
+   96,
+   15,
+   3.3,
+   "Newsreader",
+   400,
+   "I",
+   0,
+   0,
+   1
+  ],
+  [
+   "claimed by South Sudan",
+   96,
+   19.2,
+   3.3,
+   "Newsreader",
+   400,
+   "I",
+   0,
+   0,
+   1
+  ],
+  [
+   "Kilimanjaro, 5,895 m",
+   239,
+   353.2,
+   2.8,
+   "Newsreader",
+   400,
+   "I",
+   0,
+   0,
+   1
+  ],
+  [
+   "(in Tanzania)",
+   239,
+   356.8,
+   2.8,
+   "Newsreader",
+   400,
+   "I",
+   0,
+   0,
+   1
+  ]
+ ],
+ "towns": [
+  [
+   "Nairobi",
+   -1.2833,
+   36.8167,
+   "w"
+  ],
+  [
+   "Kisumu",
+   -0.1022,
+   34.7617,
+   "n"
+  ],
+  [
+   "Nyeri",
+   -0.4201,
+   36.9476,
+   "w"
+  ],
+  [
+   "Garissa",
+   -0.4528,
+   39.646,
+   "e"
+  ],
+  [
+   "Wajir",
+   1.7471,
+   40.0573,
+   "e"
+  ],
+  [
+   "Mandera",
+   3.9373,
+   41.8569,
+   "w"
+  ],
+  [
+   "Moyale",
+   3.5266,
+   39.0561,
+   "e"
+  ],
+  [
+   "Lodwar",
+   3.1199,
+   35.5964,
+   "w"
+  ],
+  [
+   "Isiolo",
+   0.3546,
+   37.5822,
+   "e"
+  ],
+  [
+   "Voi",
+   -3.3961,
+   38.5561,
+   "e"
+  ],
+  [
+   "Maralal",
+   1.0967,
+   36.6981,
+   "e"
+  ],
+  [
+   "Narok",
+   -1.0808,
+   35.8711,
+   "w"
+  ],
+  [
+   "Meru",
+   0.0463,
+   37.6559,
+   "e"
+  ],
+  [
+   "Naivasha",
+   -0.7138,
+   36.4326,
+   "e"
+  ],
+  [
+   "Nakuru",
+   -0.3072,
+   36.0723,
+   "n"
+  ],
+  [
+   "Malindi",
+   -3.218,
+   40.1169,
+   "w"
+  ],
+  [
+   "Kitui",
+   -1.367,
+   38.0106,
+   "n"
+  ],
+  [
+   "Marsabit",
+   2.3347,
+   37.9909,
+   "s"
+  ],
+  [
+   "Eldoret",
+   0.5204,
+   35.2699,
+   "e"
+  ],
+  [
+   "Lamu",
+   -2.2717,
+   40.902,
+   "w",
+   -7
+  ],
+  [
+   "Mombasa",
+   -4.0547,
+   39.6636,
+   "w",
+   -6
+  ],
+  [
+   "Kericho",
+   -0.3677,
+   35.2831,
+   "e",
+   0.6
+  ]
+ ],
+ "peaks": [
+  [
+   "Mount Kenya, 5,199 m",
+   -0.1525,
+   37.3083,
+   "e"
+  ],
+  [
+   "Mount Elgon, 4,321 m",
+   1.12,
+   34.56,
+   "w"
+  ],
+  [
+   "",
+   -3.0758,
+   37.3533,
+   "w"
+  ],
+  [
+   "",
+   -0.3203,
+   36.6048,
+   "e"
+  ]
+ ],
+ "stories": [
+  {
+   "at": [
+    4.10985,
+    35.71441
+   ],
+   "label": [
+    98,
+    60
+   ],
+   "icon": "cairn",
+   "name": "Found on washing day",
+   "page": "page 5",
+   "lines": [
+    "A boy who died here about",
+    "1.5 million years ago"
+   ],
+   "elbow": [],
+   "anchor": "end"
+  },
+  {
+   "at": [
+    0.52036,
+    35.26993
+   ],
+   "label": [
+    98,
+    98
+   ],
+   "icon": "medal",
+   "name": "He got up",
+   "page": "page 13",
+   "lines": [
+    "Kipchoge Keino, who ran",
+    "to his own Olympic final"
+   ],
+   "elbow": [],
+   "anchor": "end"
+  },
+  {
+   "at": [
+    0.201,
+    35.098
+   ],
+   "label": [
+    92,
+    186
+   ],
+   "icon": "fire",
+   "name": "Riddles by the fire",
+   "page": "page 15",
+   "lines": [
+    "But only after dark,",
+    "the Nandi told their children"
+   ],
+   "anchor": "end"
+  },
+  {
+   "at": [
+    -0.36774,
+    35.28314
+   ],
+   "label": [
+    96,
+    276
+   ],
+   "icon": "cup",
+   "name": "A cup of tea",
+   "page": "page 14",
+   "lines": [
+    "It came to Kenya from India",
+    "in 1903"
+   ],
+   "dark": 1,
+   "anchor": "end"
+  },
+  {
+   "at": [
+    -1.2833,
+    36.8167
+   ],
+   "label": [
+    178,
+    318
+   ],
+   "icon": "candle",
+   "name": "The mothers who\nwould not go home",
+   "page": "pages 1 and 2",
+   "lines": [
+    "They lit fifty-two candles, one for each name",
+    "on the list that they had made"
+   ],
+   "anchor": "end"
+  },
+  {
+   "at": [
+    -1.47612,
+    36.96144
+   ],
+   "label": [
+    150,
+    350
+   ],
+   "icon": "lamp",
+   "name": "The boy who kept lions off",
+   "page": "page 7",
+   "lines": [
+    "He was eleven, and in the end",
+    "he did it in his sleep"
+   ],
+   "anchor": "end"
+  },
+  {
+   "at": [
+    -1.95759,
+    37.25673
+   ],
+   "label": [
+    214,
+    389
+   ],
+   "icon": "station",
+   "name": "“Lion fighting with station”",
+   "page": "page 3",
+   "lines": [
+    "The most urgent telegram",
+    "on the railway"
+   ],
+   "anchor": "end"
+  },
+  {
+   "at": [
+    -2.99783,
+    38.45846
+   ],
+   "label": [
+    282,
+    407
+   ],
+   "icon": "bowl",
+   "name": "A bowl from Tsavo",
+   "page": "page 7",
+   "lines": [
+    "The men who gave it to him",
+    "had planned to kill him"
+   ],
+   "anchor": "end"
+  },
+  {
+   "at": [
+    2.33468,
+    37.99086
+   ],
+   "label": [
+    318,
+    100
+   ],
+   "icon": "honey",
+   "name": "The bird that told on the bees",
+   "page": "page 3",
+   "lines": [
+    "It is still getting its own back"
+   ],
+   "size": 5.1
+  },
+  {
+   "at": [
+    -0.15252,
+    37.30833
+   ],
+   "label": [
+    318,
+    166
+   ],
+   "icon": "snow",
+   "name": "Everybody knew but London",
+   "page": "page 6",
+   "lines": [
+    "There is snow on the equator"
+   ],
+   "size": 5.1
+  },
+  {
+   "at": [
+    0.00624,
+    37.07398
+   ],
+   "label": [
+    318,
+    196
+   ],
+   "icon": "pennants",
+   "name": "They broke out to climb it",
+   "page": "page 10",
+   "lines": [
+    "Then they broke back into prison"
+   ],
+   "elbow": [
+    [
+     240,
+     200
+    ]
+   ]
+  },
+  {
+   "at": [
+    -1.36696,
+    38.01055
+   ],
+   "label": [
+    350,
+    250
+   ],
+   "icon": "tree",
+   "name": "The man under\nthe tree",
+   "page": "page 6",
+   "lines": [
+    "A chief told him",
+    "where to look"
+   ]
+  },
+  {
+   "at": [
+    -1.48256,
+    40.03341
+   ],
+   "label": [
+    470,
+    282
+   ],
+   "icon": "box",
+   "name": "The files they did not burn",
+   "page": "page 11",
+   "lines": [
+    "Eleven men died here on",
+    "one day in March 1959"
+   ],
+   "dark": 1
+  },
+  {
+   "at": [
+    -2.27169,
+    40.90201
+   ],
+   "label": [
+    470,
+    308
+   ],
+   "icon": "tent",
+   "name": "A lady in a tent",
+   "page": "page 3",
+   "lines": [
+    "Taking the air in Lamu"
+   ],
+   "dark": 1
+  },
+  {
+   "at": [
+    -2.938,
+    40.213
+   ],
+   "label": [
+    440,
+    340
+   ],
+   "icon": "satellite",
+   "name": "A satellite called Freedom",
+   "page": "page 3",
+   "lines": [
+    "It went up from a platform",
+    "off this coast in 1970"
+   ],
+   "dark": 1
+  },
+  {
+   "at": [
+    -3.21799,
+    40.11692
+   ],
+   "label": [
+    440,
+    364
+   ],
+   "icon": "present",
+   "name": "What use is a giraffe?",
+   "page": "page 4",
+   "lines": [
+    "One went from here to the",
+    "emperor of China in 1415"
+   ],
+   "dark": 1
+  },
+  {
+   "at": [
+    -3.678,
+    39.736
+   ],
+   "label": [
+    432,
+    388
+   ],
+   "icon": "grave",
+   "name": "Somebody tucked the child in",
+   "page": "page 5",
+   "lines": [
+    "A small grave in a cave,",
+    "78,000 years old"
+   ],
+   "dark": 1
+  },
+  {
+   "at": [
+    -4.06253,
+    39.67988
+   ],
+   "label": [
+    424,
+    411
+   ],
+   "icon": "key",
+   "name": "The prince who held the keys",
+   "page": "page 12",
+   "lines": [
+    "Fort Jesus, 1697"
+   ],
+   "dark": 1
+  }
+ ]
+}
