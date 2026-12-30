@@ -1171,6 +1171,919 @@
      }
     }
    ]
+  },
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "A LETTER FROM A CLERK",
+      "sub": "Madras to Cambridge, 1913: a letter, a taxi, and seven years between"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 38,
+      "w": 312,
+      "h": 18,
+      "size": 38,
+      "text": "“I beg to introduce myself to you as a clerk”"
+     }
+    },
+    {
+     "add": {
+      "type": "deck",
+      "x": 10,
+      "y": 57.5,
+      "w": 312,
+      "h": 12,
+      "size": 13,
+      "text": "A man with no degree posted his mathematics from Madras to Cambridge. Five years later he was a Fellow of the Royal Society."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 72,
+      "w": 312,
+      "h": 62,
+      "fit": "contain",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/008-india/images/p04-cubes.jpg",
+      "naturalW": 3685,
+      "naturalH": 732
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 10,
+      "y": 137,
+      "w": 312,
+      "h": 1,
+      "thickness": 0.6
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 141,
+      "w": 101.33,
+      "h": 108,
+      "fit": "cover",
+      "caption": "“Dear Sir”: the first letter, dated Madras, 16 January 1913, as printed in Ramanujan’s Collected Papers, 1927.",
+      "credit": "CAMBRIDGE UNIVERSITY PRESS, 1927 · PUBLIC DOMAIN",
+      "src": "issues/008-india/images/p04-letter.jpg",
+      "naturalW": 1233,
+      "naturalH": 1133
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 10,
+      "y": 254,
+      "w": 101.33,
+      "h": 211,
+      "fill": "#f3eee2",
+      "border": 0
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 14,
+      "y": 258,
+      "w": 93.33,
+      "h": 5,
+      "color": "red",
+      "text": "ANOTHER LETTER · DACCA TO BERLIN, 1924"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 14,
+      "y": 264,
+      "w": 93.33,
+      "h": 11,
+      "size": 21,
+      "text": "Translated by A. Einstein"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 14,
+      "y": 277,
+      "w": 93.33,
+      "h": 104,
+      "columns": 2,
+      "gutter": 4,
+      "size": 9.2,
+      "leading": 1.38,
+      "dropcap": false,
+      "justify": false,
+      "text": "Eleven years after Ramanujan’s letter, a physicist at Dacca University, Satyendra Nath Bose, sent a short paper to Albert Einstein in Berlin. It found a new way to Planck’s law, the formula for the light given off by a hot body. Bose counted how particles of light could be shared out among tiny “cells”, as in the drawing below.\nEinstein put it into German himself. The Zeitschrift für Physik received it on 2 July 1924 and printed it under a single name, “Bose (Dacca-University, Indien)”, with no first name at all. At the end came “Übersetzt von A. Einstein”: translated by A. Einstein. Then a note from the translator: in his opinion Bose’s derivation “signifies an important advance”. The same method, he added, also gave a quantum theory of gases, “as I intend to show elsewhere”.\nHe did, eight days later, in a paper of his own. But he did not agree with everything Bose sent. Under Bose’s second paper, later that year, Einstein printed a note explaining why he thought its main idea was wrong.\nParticles that follow Bose’s way of counting are now called bosons, after him."
+     }
+    },
+    {
+     "add": {
+      "type": "pullquote",
+      "x": 14,
+      "y": 384,
+      "w": 93.33,
+      "h": 40,
+      "size": 11,
+      "text": "Boses Ableitung der Planckschen Formel bedeutet nach meiner Meinung einen wichtigen Fortschritt.",
+      "attribution": "Einstein’s note at the foot of the paper, 1924"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 14,
+      "y": 429,
+      "w": 93.33,
+      "h": 31,
+      "fit": "contain",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/008-india/images/p04-cells.jpg",
+      "naturalW": 1087,
+      "naturalH": 354
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 115.33,
+      "y": 141,
+      "w": 206.67,
+      "h": 210,
+      "columns": 3,
+      "gutter": 4.5,
+      "size": 9.8,
+      "leading": 1.42,
+      "dropcap": true,
+      "text": "The letter that reached Cambridge early in 1913 began like an application for a job. “Dear Sir, I beg to introduce myself to you as a clerk in the Accounts Department of the Port Trust Office at Madras on a salary of only £20 per annum. I am now about 23 years of age.”\nIt was addressed to the Cambridge mathematician G. H. Hardy, and its writer was Srinivasa Ramanujan. He had had “no University education”, he explained, but he was “striking out a new path” for himself. The mathematicians around him called his results “startling” and could not follow him “in my higher flights”. He had read in one of Hardy’s own books that no formula had been found for the number of prime numbers below any given number. “I have found an expression which very nearly approximates to the real result.”\nWith the letter came a hundred or more theorems. He had not sent his working, only “the lines on which I proceed”. Many of his results on prime numbers, Hardy found, were wrong. Beside another formula Hardy later printed the footnote: “This is quite untrue. But the formula is extremely interesting for a variety of reasons.” And yet, he wrote, “I am not sure that, in some ways, his failure was not more wonderful than any of his triumphs.”\nHardy wrote back. Ramanujan’s second letter, of 27 February, began: “I have found a friend in you who views my labours sympathetically.” He made a joke against himself. If he told Hardy that under his theory 1 + 2 + 3 + 4 + … came to −1/12, “you will at once point out to me the lunatic asylum as my goal.” And he was plain about his needs: “To preserve my brains I want food and this is now my first consideration.”\nHelp came first from Madras. On 25 February G. T. Walker, the head of India’s observatories, was shown the work, and the next day he wrote that it was “comparable in originality with that of a mathematical fellow in a Cambridge college”. The University gave Ramanujan a scholarship of 75 rupees a month, and on 1 May 1913 he left the Port Trust.\nHardy wanted him in Cambridge. At first he refused, because of the strict rules of his caste, and his mother would not consent. Then, two Madras friends wrote later, she dreamt that she “saw her son seated in a big hall amidst a group of Europeans”, and that the goddess Namagiri told her not to stand in his way. He sailed on 17 March 1914 and reached Cambridge in April.\nHardy found him a puzzle. “The limitations of his knowledge were as startling as its profundity.” He set out to teach him, “though obviously I learnt from him much more than he learnt from me”. In 1915 Hardy wrote that Ramanujan was “in some ways … the most remarkable mathematician I have ever known”. He kept to the observances of his caste, Hardy noted, “with a severity most unusual in Indians resident in England”.\nIn about May 1917 he fell seriously ill, with what was then thought to be tuberculosis. Submarines made the voyage home too risky, and he moved between nursing homes and sanatoria, at Wells, at Matlock and in London. He was “never out of bed for any length of time again”.\nThen, in 1918, the honours came. He was elected a Fellow of the Royal Society, at thirty, and in October a Fellow of Trinity College. India, Hardy told Madras, would “regard him as the treasure he is”. It was while he lay ill at Putney, in London, that Hardy came to see him by taxi. Hardy’s own account is printed below.\nFrom Putney, on 11 January 1919, Ramanujan wrote to the University of Madras, which had offered him £250 a year. It would be “much more than I shall require”, he said. After £50 a year for his parents, he asked that the rest be used “for some educational purpose, such in particular as the reduction of school-fees for poor boys and orphans and provision of books in schools”.\nHe sailed home in February 1919 and reached Madras on 2 April, “very thin and emaciated”. He was, his friends admitted, “a difficult patient”. He kept working. In January 1920 he sent Hardy his last letter, about new discoveries he called “mock theta functions”. All of that work, of which only rough notes survive, “was done on his death bed”. He died at Chetput, in Madras, on 26 April 1920. He was 32.\nHardy could compare him “only with Euler or Jacobi”. Had he been “caught and tamed a little in his youth”, Hardy thought, he might have discovered more. “On the other hand he would have been less of a Ramanujan, and more of a European professor, and the loss might have been greater than the gain.”"
+     }
+    },
+    {
+     "add": {
+      "type": "pullquote",
+      "x": 115.33,
+      "y": 353,
+      "w": 206.67,
+      "h": 26,
+      "size": 17,
+      "text": "To preserve my brains I want food and this is now my first consideration.",
+      "attribution": "Ramanujan to Hardy, 27 February 1913"
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 115.33,
+      "y": 382,
+      "w": 206.67,
+      "h": 1,
+      "thickness": 0.3
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 115.33,
+      "y": 385,
+      "w": 48,
+      "h": 5,
+      "color": "red",
+      "text": "HARDY’S OWN WORDS"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 160.5,
+      "y": 384.6,
+      "w": 161.5,
+      "h": 11.5,
+      "columns": 1,
+      "size": 8.4,
+      "leading": 1.3,
+      "dropcap": false,
+      "justify": false,
+      "text": "The taxi, as Hardy first printed it in his Royal Society obituary of Ramanujan, 1921. In 1927 he added: “Euler gave 158⁴ + 59⁴ = 134⁴ + 133⁴ as an example.” PROCEEDINGS OF THE ROYAL SOCIETY A, VOL. 99 · PUBLIC DOMAIN"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 115.33,
+      "y": 397,
+      "w": 206.67,
+      "h": 66,
+      "fit": "cover",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/008-india/images/p04-taxi.jpg",
+      "naturalW": 2514,
+      "naturalH": 803
+     }
+    }
+   ]
+  },
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "THE BRIDGES THAT GROW",
+      "sub": "The Khasi hills, where the rain is measured in feet and the bridges are alive"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 38,
+      "w": 312,
+      "h": 18,
+      "size": 40,
+      "text": "A bridge that grows stronger every year"
+     }
+    },
+    {
+     "add": {
+      "type": "deck",
+      "x": 10,
+      "y": 57.5,
+      "w": 312,
+      "h": 12,
+      "size": 13,
+      "text": "Under some of the heaviest rain on earth, the villages of the Khasi hills grew their bridges from the roots of living trees. In 1844 a British officer described one in print, believing no one had before."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 72,
+      "w": 48.67,
+      "h": 393,
+      "fit": "contain",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/008-india/images/p05-gauge.jpg",
+      "naturalW": 575,
+      "naturalH": 4642
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 62.67,
+      "y": 72,
+      "w": 206.67,
+      "h": 127,
+      "fit": "cover",
+      "caption": "A “living bridge” of fig roots in the Khasi hills: a wood engraving by J. W. Whymper for Joseph Hooker’s Himalayan Journals, 1855 edition.",
+      "credit": "WELLCOME COLLECTION · PUBLIC DOMAIN",
+      "src": "issues/008-india/images/p05-live.jpg",
+      "naturalW": 2514,
+      "naturalH": 1414
+     }
+    },
+    {
+     "add": {
+      "type": "stat",
+      "x": 273.33,
+      "y": 72,
+      "w": 48.67,
+      "h": 44,
+      "number": "90",
+      "unit": "feet",
+      "label": "the clear span of one living bridge Yule measured in 1844"
+     }
+    },
+    {
+     "add": {
+      "type": "pullquote",
+      "x": 273.33,
+      "y": 120,
+      "w": 48.67,
+      "h": 79,
+      "size": 16,
+      "text": "A living bridge of great, and yearly increasing strength.",
+      "attribution": "Henry Yule, 1844"
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 62.67,
+      "y": 202,
+      "w": 259.33,
+      "h": 1,
+      "thickness": 0.6
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 62.67,
+      "y": 206,
+      "w": 154,
+      "h": 124,
+      "columns": 3,
+      "gutter": 4,
+      "size": 9.5,
+      "leading": 1.4,
+      "dropcap": true,
+      "text": "The first outsider known to have put one in print was Henry Yule, a lieutenant of the Bengal Engineers, in 1844. Below Cherrapunji, in the Khasi hills of north-east India, he crossed a river by a bridge he thought “worthy of description, as I believe no account of any thing similar has yet been published”.\nIt was a tree. A large India-rubber tree grew on a boulder by the river. “Two or three of the long fibres, whilst still easily pliable, have been stretched across the stream, and their free ends fastened on the other bank. There they have struck firmly into the earth, and now form a living bridge of great, and yearly increasing strength.”\nTwo great roots ran one above the other, and shoots from the upper one had been “bound round, and grown into the lower”, so that one made the hand-rail and the other the footway. The bridge was more than eighty feet long and about twenty feet above the water in the dry season. It had been made by the people of Ringhot, and “the present generation say, it was made by their grandfathers.”\nYule at first supposed it was unique, “perhaps half accidental”. It was not. He found “such bridges in every stage, from that of two slender fibres hung across the stream” to bridges like this one, and “not less than half a dozen within as many miles of Cherra”. One he measured at ninety feet in clear span. Most were grown from the roots of two trees, one on each bank, “apparently planted for the purpose”, and bound together in the middle.\nNot every Khasi bridge was alive. Yule also went to see a bridge of rattan canes hung between two trees, forty feet above a river. The hill people, he wrote, “are afraid to trust themselves on it”, while the men of the valleys “cross it drunk or sober, light or laden, with indifference and security”. When he got there, the last year’s floods had broken it.\nIn 1850 the botanist Joseph Hooker came to the same hills. He wrote of fig trees whose roots “inosculate and form natural grafts”, and which were put to use “in bridging streams, and in constructing what are called living bridges, of the most picturesque forms”. A bridge like this is planted by one generation and walked on by the next, and it is still growing as they cross."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 220.67,
+      "y": 206,
+      "w": 101.33,
+      "h": 84,
+      "fit": "cover",
+      "caption": "Plate I of Yule’s paper, 1844: “Bridge at Temshung in the Kasia Hills”. It shows the living bridge he measured at ninety feet in clear span.",
+      "credit": "JOURNAL OF THE ASIATIC SOCIETY OF BENGAL · PUBLIC DOMAIN",
+      "src": "issues/008-india/images/p05-yule.jpg",
+      "naturalW": 1235,
+      "naturalH": 852
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 220.67,
+      "y": 292,
+      "w": 101.33,
+      "h": 40,
+      "fit": "contain",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/008-india/images/p05-grow.jpg",
+      "naturalW": 1197,
+      "naturalH": 472
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 62.67,
+      "y": 334,
+      "w": 259.33,
+      "h": 1,
+      "thickness": 0.6
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 62.67,
+      "y": 337,
+      "w": 259.33,
+      "h": 5,
+      "color": "red",
+      "text": "THE RAIN THAT FEEDS THEM"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 62.67,
+      "y": 343,
+      "w": 259.33,
+      "h": 12,
+      "size": 24,
+      "text": "“Or, that there may be no mistake, twenty-two feet of rain”"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 62.67,
+      "y": 357,
+      "w": 154,
+      "h": 108,
+      "fit": "cover",
+      "caption": "Churra from the hills, drawn by Joseph Hooker: Khasi standing stones in front, the station on its bare plateau, and the flooded plains far below. Tinted lithograph, 1854.",
+      "credit": "WELLCOME COLLECTION · PUBLIC DOMAIN",
+      "src": "issues/008-india/images/p05-churra.jpg",
+      "naturalW": 1873,
+      "naturalH": 1209
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 220.67,
+      "y": 357,
+      "w": 101.33,
+      "h": 108,
+      "columns": 2,
+      "gutter": 4,
+      "size": 9.3,
+      "leading": 1.38,
+      "dropcap": false,
+      "text": "Yule had one more report from Cherra, and he wrote it “with some hesitation”. A friend there kept a rain gauge, “a large glass jar, having a funnel fitted with projecting eaves”. In August 1841, on five days running, it caught thirty inches of rain a day. The month’s total was 264 inches, “or, that there may be no mistake, twenty-two feet of rain.”\nHooker and his companion Thomas Thomson spent the rains of 1850 at Churra, as Cherrapunji was also written. They too recorded thirty inches in one day and night. The streams rose “fourteen feet in as many hours”. To dry their plants they kept “three immense coal fires” going, with fifteen men at work from morning till night.\nHooker put it down to “the abruptness of the mountains which face the Bay of Bengal”. The rain was also strangely local. At Silhet, “not thirty miles further south”, the year’s rain was under 100 inches. Even Hooker’s own gauges disagreed: one that read the same as the station’s gauge beside it caught “a widely different quantity” half a mile away.\nThe twelve months from August 1860 at Cherrapunji are the record usually given for a single year anywhere: about 26.5 metres of rain. The column down the left of this page is drawn to that scale."
+     }
+    }
+   ]
+  },
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "ZEROS IN STONE",
+      "sub": "A temple at Gwalior, a garden, fifty garlands a day, and two very small rings"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 38,
+      "w": 312,
+      "h": 18,
+      "size": 40,
+      "text": "Fifty garlands a day, and a little ring for nothing"
+     }
+    },
+    {
+     "add": {
+      "type": "deck",
+      "x": 10,
+      "y": 57.5,
+      "w": 312,
+      "h": 12,
+      "size": 13,
+      "text": "In 876 a town in central India gave a temple a flower garden and ordered fifty garlands a day. The stone-cutter wrote the numbers in figures, and two of them hold a zero."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 72,
+      "w": 101.33,
+      "h": 150,
+      "fit": "cover",
+      "caption": "The inscription as printed in Epigraphia Indica, 1892, from a paper impression, so the letters show white. Our red rings mark the 270 (top right) and the 50 (lower left).",
+      "credit": "EPIGRAPHIA INDICA, VOL. I · PUBLIC DOMAIN",
+      "src": "issues/008-india/images/p06-plate.jpg",
+      "naturalW": 1233,
+      "naturalH": 1629
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 10,
+      "y": 226,
+      "w": 101.33,
+      "h": 150,
+      "fill": "#f3eee2",
+      "border": 0
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 14,
+      "y": 230,
+      "w": 93.33,
+      "h": 5,
+      "color": "red",
+      "text": "THE BOX · WHAT CAME FIRST"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 14,
+      "y": 236,
+      "w": 93.33,
+      "h": 10,
+      "size": 21,
+      "text": "Which zero is the oldest?"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 14,
+      "y": 249,
+      "w": 93.33,
+      "h": 123,
+      "columns": 2,
+      "gutter": 4,
+      "size": 9.3,
+      "leading": 1.4,
+      "dropcap": false,
+      "justify": false,
+      "text": "Nobody can point to the first zero. This is what the old documents allow us to say.\n499. The astronomer Āryabhaṭa describes numbers that are, in a 1930 translation, “from place to place each ten times the preceding”. That is place value. Whether he had a sign for an empty place is not known.\n628. Brahmagupta sets out rules for working with zero as a number: adding it, taking it away, multiplying by it. Not all of them have lasted. He held that zero divided by zero is zero, which no mathematician would accept today.\n683. Zeros written as dots are reported on a stone from Cambodia of this year, dated by an Indian calendar.\nUndated. A book of sums on birch bark, found in 1881 in what is now Pakistan, uses a dot for zero. In 2017 the Bodleian Library in Oxford had three pieces of its bark radiocarbon-dated. The answers were centuries apart, from the third century to the tenth, so when the dots were written is still argued over.\n876. Gwalior: a ring, cut in stone, with a date.\nThe idea of a mark for an empty place was not India’s alone: the Babylonians and the Maya had their own. What came out of India was the whole set, nine figures and a zero, each worth ten times more for every step to the left. It is the system the world now counts in."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 380,
+      "w": 101.33,
+      "h": 85,
+      "fit": "cover",
+      "caption": "A leaf of the Bakhshali manuscript, written on birch bark and found in 1881, as photographed for G. R. Kaye’s edition of 1927.",
+      "credit": "KAYE, THE BAKHSHALI MANUSCRIPT, 1927 · PUBLIC DOMAIN",
+      "src": "issues/008-india/images/p06-kaye.jpg",
+      "naturalW": 1235,
+      "naturalH": 852
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 115.33,
+      "y": 72,
+      "w": 206.67,
+      "h": 112,
+      "fit": "contain",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/008-india/images/p06-glass.jpg",
+      "naturalW": 2441,
+      "naturalH": 1323
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 115.33,
+      "y": 187,
+      "w": 206.67,
+      "h": 1,
+      "thickness": 0.6
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 115.33,
+      "y": 190,
+      "w": 206.67,
+      "h": 128,
+      "columns": 3,
+      "gutter": 4.5,
+      "size": 9.6,
+      "leading": 1.42,
+      "dropcap": true,
+      "text": "On a bend of the road that climbs to Gwalior Fort, in central India, there is a small temple cut out of the solid rock. When the archaeologist Alexander Cunningham described it in 1871, he found it “only 12 feet square”, with a porch held up by four pillars. Inside, on the left-hand wall, is a long inscription.\nIt is not a hymn or a king’s boast. It is a town’s paperwork. The temple had been made by Alla, the commander of the fort, who also built a second temple, to nine goddesses, across a river. In the year 933 of the local calendar, AD 876, “the whole town” gave that second temple a piece of land for a flower garden, “two hundred and seventy royal hastas—hasta 270—in length (and) one hundred and eighty-seven hastas—hasta 187—in breadth”. A hasta was a measure of length; the scholar who translated the inscription in 1892, Eugen Hultzsch, called these ones “royal yards”.\nThen came the running costs. The guild of oil-millers was to give a measure of oil from every mill, once a month. The chiefs of the gardeners, who lived on top of the fort hill, were named one by one, each with his father. With the rest of their guild they were to give the two temples “fifty garlands—mālā 50—of such market flowers as are available at the particular season”, every day. The gifts were made “for as long a time as the moon, the sun and the earth exist”.\nLook at how the numbers are written. Each is given in words, the way a cheque is written out, and then again in figures. Those figures are the ancestors of the ones on this page. And in 270 and in 50, where the last place is empty, the stone-cutter put a small ring.\nOn the plate printed in 1892, made by pressing paper into the letters, the ring is less than half the height of the 7 beside it, and it sits high, like a degree sign. It is a zero: not the word for nothing, but a figure that holds an empty place, so that 27 becomes 270.\nIn 1910 G. F. Hill of the British Museum called it “the earliest undoubted occurrence of a zero in India”. It is not the oldest zero in the world, as is sometimes said, and the box on this page explains why it may not even be the oldest in India. But it is cut into a building and it carries its own date, which is why it is so often quoted.\nThe year 933 is written in figures too, but it has no zero, and nor has 187. The town wrote nothing only when it had to.\nOver the temple door there is a second inscription, a poem of twenty-seven verses, dated a year earlier and in words alone, so it holds no figures at all. Hultzsch warned that its poet’s “extravagant hyperboles will appear startling and amusing”. Near the end it hopes the temple will stand for as long as “the oceans will contain unfathomable water”."
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 115.33,
+      "y": 321,
+      "w": 206.67,
+      "h": 1,
+      "thickness": 0.6
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 115.33,
+      "y": 324,
+      "w": 206.67,
+      "h": 5,
+      "color": "red",
+      "text": "THE WORD FOR NOTHING"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 115.33,
+      "y": 330,
+      "w": 206.67,
+      "h": 10,
+      "size": 22,
+      "text": "How “empty” became zero, and cipher too"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 115.33,
+      "y": 343,
+      "w": 101.33,
+      "h": 37,
+      "fit": "cover",
+      "caption": "“Their shapes are these: ….” The Latin al-Khwārizmī, printed in 1857. The footnote: the Cambridge manuscript has the same gap.",
+      "credit": "BONCOMPAGNI, 1857 · PUBLIC DOMAIN",
+      "src": "issues/008-india/images/p06-alg.jpg",
+      "naturalW": 1234,
+      "naturalH": 298
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 115.33,
+      "y": 385,
+      "w": 101.33,
+      "h": 46,
+      "fit": "contain",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/008-india/images/p06-word.jpg",
+      "naturalW": 1197,
+      "naturalH": 543
+     }
+    },
+    {
+     "add": {
+      "type": "pullquote",
+      "x": 115.33,
+      "y": 434,
+      "w": 101.33,
+      "h": 31,
+      "size": 14,
+      "text": "A little circle like the letter o",
+      "attribution": "Al-Khwārizmī, in Latin, on the sign for an empty place"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 220.67,
+      "y": 343,
+      "w": 101.33,
+      "h": 122,
+      "columns": 2,
+      "gutter": 4,
+      "size": 9.2,
+      "leading": 1.38,
+      "dropcap": false,
+      "text": "In Sanskrit the empty place was called śūnya, “empty”. Arabic writers translated it as ṣifr, which also means empty. Latin books spelled that zephirum, and Italians wore it down to zefiro and then to zero. The same Arabic word, by way of Spanish and French, gave English cipher.\nThe Indian figures reached Europe through a book written in Baghdad around 825 by Muḥammad ibn Mūsā al-Khwārizmī. Its Latin translation opens “Dixit algoritmi”, “So said al-Khwārizmī”, and his Latin name gave the old word algorism, from which, by most accounts, algorithm comes. The book explains the “little circle like the letter o” that marks an empty place. But in the manuscript at Cambridge, where the nine Indian figures should be drawn, the scribe left a gap.\nIn 1202 Leonardo of Pisa, who had learned the figures as a boy at Bugia, where his father worked in the customs house, began the first chapter of his Book of the Abacus: “The nine figures of the Indians are these: 9 8 7 6 5 4 3 2 1. With these nine figures, and with this sign 0, which in Arabic is called zephirum, any number whatever is written.”\nHe was not modest about it. Every other way of reckoning he had studied, he wrote, he now counted “almost a mistake compared with the method of the Indians”.\nZero is the younger of the two in English. Skeat called it “a late word, added by Todd to Johnson”. A later editor of Johnson’s dictionary put it in."
+     }
+    }
+   ]
+  },
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "WELLS YOU WALK DOWN INTO",
+      "sub": "The stepwells of Gujarat, where the stairs go down to the water"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 38,
+      "w": 312,
+      "h": 18,
+      "size": 40,
+      "text": "They built downwards, storey by storey, to the water"
+     }
+    },
+    {
+     "add": {
+      "type": "deck",
+      "x": 10,
+      "y": 57.5,
+      "w": 312,
+      "h": 12,
+      "size": 13,
+      "text": "In the dry west of India, wells were stairways of carved stone that went down, past pillared galleries, to the water. One was built by a queen in 1499. Another was stripped to a muddy pit, and then dug out again."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 72,
+      "w": 312,
+      "h": 100,
+      "fit": "contain",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/008-india/images/p07-section.jpg",
+      "naturalW": 3685,
+      "naturalH": 1181
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 10,
+      "y": 175,
+      "w": 312,
+      "h": 1,
+      "thickness": 0.6
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 179,
+      "w": 154,
+      "h": 139,
+      "fit": "cover",
+      "caption": "Going down for water at Adalaj: women with stacked water-pots on the steps of the wâv, in a Bourne & Shepherd photograph from an album published in Calcutta in 1874.",
+      "credit": "BOURNE & SHEPHERD, 1874 · PUBLIC DOMAIN",
+      "src": "issues/008-india/images/p07-adalaj.jpg",
+      "naturalW": 1873,
+      "naturalH": 1515
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 168,
+      "y": 179,
+      "w": 154,
+      "h": 139,
+      "columns": 3,
+      "gutter": 4,
+      "size": 9.5,
+      "leading": 1.4,
+      "dropcap": true,
+      "text": "In Gujarat a well could be a building. An album of photographs published in Calcutta in 1874 explained the kind called a wâv. It had two parts: a well “from which the water is drawn up in skins, by bullocks, the ropes passing over rude pulleys on the upper edge of the well”, and “a wide staircase by which the women descend to the level of the water, there to fill their water-pots”.\nAbove ground, A. K. Forbes wrote in 1856, only “a row of four or five open pavilions” could be seen. You entered by the first, and a flight of steps took you down under the second, whose roof was “now seen to be supported by two rows of columns, one over the other”. Under the third the columns stood three high. “In this manner the descent continues stage by stage, the number of the columns increasing at each pavilion, until the level of the water is at last reached.” The drawing across the top of this page shows one, cut in half.\nThey were built, Forbes wrote, “for the thirst-suffering mortals from the four points of the heavens, for animals and for birds”, in country that suffered from drought, or where travellers passed, “at the gates of cities”.\nThe archaeologist James Burgess thought the wâv at Adalaj, twelve miles or so north of Ahmedabad, “perhaps the finest” in Gujarat. An inscription in a niche of its upper gallery says who made it. It was translated for the 1874 album by Professor R. G. Bhandarkar. It names a line of chiefs down to Virasinha, and then says: “Vîrasinha’s queen, whose name is Rûjhâ, has constructed this well.” She spent 5,00,111 tankas on it, “or over five lakhs”.\nInside, “every fifth step” is “of double breadth”, and the walls carry “figures of elephants, and other animals”. In one gallery sit the nine planets of Hindu astronomy. Burgess thought the carver had muddled two names. In the niche of Budha, the planet Mercury and lord of Wednesday, the day the well was dedicated, “the sculptor has here carved a figure of Buddha”. Two places along, Śukra, Venus, holds up “something like three water-pots one upon another”, much as the women in the photograph carry theirs.\nA story told at the well today says that the queen, widowed in war, promised to marry the sultan if he finished the well, and threw herself into it when it was done. The inscription, as translated in 1874, says nothing of it, and nor does Burgess. What the stone does say is that the work was hers."
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 10,
+      "y": 321,
+      "w": 312,
+      "h": 1,
+      "thickness": 0.6
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 10,
+      "y": 325,
+      "w": 101.33,
+      "h": 94,
+      "fill": "#f3eee2",
+      "border": 0
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 14,
+      "y": 328,
+      "w": 93.33,
+      "h": 5,
+      "color": "red",
+      "text": "THE BOX · WE DID THE SUM"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 14,
+      "y": 334,
+      "w": 93.33,
+      "h": 8,
+      "size": 18,
+      "text": "Which year? Ask the weekday"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 14,
+      "y": 344,
+      "w": 93.33,
+      "h": 72,
+      "columns": 2,
+      "gutter": 4,
+      "size": 9,
+      "leading": 1.38,
+      "justify": false,
+      "dropcap": false,
+      "text": "The Adalaj inscription dates itself with care: the year 1555 of the Vikrama era, the month Māgha, the bright half, the fifth day, a Wednesday. The 1874 translation made that A.D. 1498. In 1905 Burgess printed the year as 1558, A.D. 1502.\nThe weekday settles it. We worked the old calendar out with modern astronomical tables. In 1555 the bright fifth of Māgha fell on Wednesday 16 January 1499, by the Julian calendar, and every other detail in the stone fits. In 1558 it fell on a Thursday.\nSo the well was dedicated in January 1499. A Vikrama year begins partway through one of ours, so its winter falls in our next year; and the 1558 was probably a misprint. Wednesday, as it happens, is Budha’s day: the planet whose niche in the well holds a Buddha."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 423,
+      "w": 101.33,
+      "h": 42,
+      "fit": "cover",
+      "caption": "The nine planets in the Adalaj well, printed in 1905. Fourth from the left, in Budha’s place, sits the figure Burgess took for the Buddha; sixth, Śukra holds his pots.",
+      "credit": "BURGESS, ARCHITECTURE OF AHMADABAD, 1905 · PUBLIC DOMAIN",
+      "src": "issues/008-india/images/p07-nava.jpg",
+      "naturalW": 1234,
+      "naturalH": 328
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 115.33,
+      "y": 325,
+      "w": 101.33,
+      "h": 140,
+      "fit": "cover",
+      "caption": "The Queen’s well at Patan in 1903: one wall of the well-shaft standing out of the bushes, its carved pillars going down into a pool.",
+      "credit": "ARCHAEOLOGICAL SURVEY OF INDIA, 1903 · PUBLIC DOMAIN",
+      "src": "issues/008-india/images/p07-rani.jpg",
+      "naturalW": 1233,
+      "naturalH": 1500
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 220.67,
+      "y": 325,
+      "w": 101.33,
+      "h": 5,
+      "color": "red",
+      "text": "THE QUEEN’S WELL AT PATAN"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 220.67,
+      "y": 331,
+      "w": 101.33,
+      "h": 9,
+      "size": 20,
+      "text": "Stripped to a pit, then dug out again"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 220.67,
+      "y": 343,
+      "w": 101.33,
+      "h": 122,
+      "columns": 2,
+      "gutter": 4,
+      "size": 9.3,
+      "leading": 1.4,
+      "text": "Forbes thought the most interesting well of all was “the Rânee’s”, the Queen’s, at Unhilpoor, the old capital now called Patan, “of which, however, but little has been preserved”. Tradition says it was made for Udayamati, queen of Bhimadeva I, in the eleventh century.\nA sketch by Arthur Malet, printed in a book by Colonel Tod, showed “the ruins of a bauri”. Malet wrote: “The steps and the galleries have fallen in, and the only part remaining is one side of the well, finely sculptured.”\nIn 1903 the Archaeological Survey photographed what was left: “nothing … except a huge pit, 285 feet in length”, part of the well-shaft at one end, a pillar at the other, and “still a pool of stagnant water”. “Every stone of the walls and pillars has been dug out and carried off”, much of it, by report, to build another well in the town. The survey dated the plundering to 1805. In 1887 the one pillar left still had a piece of cornice on top; by 1890 that had been thrown down. Water was drawn from the pool in a leather bag to irrigate the next field.\nEven so, the survey judged that the well, “when intact, must have been second to none in Gujarât”. More had survived under the silt than anyone could see. The Archaeological Survey dug it out again in the second half of the 20th century, and in 2014 it was named a World Heritage Site."
+     }
+    }
+   ]
   }
  ]
 }
