@@ -496,3 +496,7 @@ Found while testing story 1. It could be a page, or a second beat of the front.
 7. Kailuan: how many below, how many dead, from the company's own history.
 8. The dead in a county as far from Tangshan as Qinglong.
 9. Are Du Guima, Wang Chunqing and Wang Chengmin living?
+
+## The Second Spring (page 6, last lines)
+
+- https://en.wikipedia.org/wiki/Erquan_Yingyue, read: the tune is named after a spring in Wuxi beside which A Bing often used to play. The page does not say that the spring is at the foot of a hill, nor who ranked it: neither is printed.

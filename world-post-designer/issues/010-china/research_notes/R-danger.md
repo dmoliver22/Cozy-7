@@ -456,3 +456,10 @@ I did not use a full copy of Kuhn's book that a search showed on a file-sharing 
 4. The Chinese original of the Suzhou memorial, for the couple's names in characters.
 5. Chan and Li: start, landing, distance, and whether they agree to be printed.
 6. Actual sizes: a cash coin of Guangxu's reign, a brass water pipe, a coroner's silver needle. One museum page each would do.
+
+## The cuttings printed on pages 2 and 4 (page images seen)
+
+- Page 2, above: the Translation of the Peking Gazette for 1881 (Shanghai), printed p. 108, archive.org `peking-gazette-1881`, image 1881_0135. Cropped as `art/src/gazette-1881-09-03.png`.
+- Page 2, below: the volume for 1883, archive.org `peking-gazette-1883`, image 1883_0073. Cropped as `art/src/gazette-1883-04-06.png`.
+- Page 4: the volume for 1877, printed pp. 26-27, archive.org `peking-gazette-1877`, images 59-60. Cropped as `art/src/gazette-1877-02-25.png`.
+- All printed in Shanghai before 1884: public domain. Torn edges and red lines are ours (`art/gazette.py`); the words are not touched.

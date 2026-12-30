@@ -5,7 +5,7 @@ export default [
   fol('Two minutes. Have a handkerchief.'),
   flood(10, 18, 312, 447, RED),
   pic('n07-pegs', 10, 86, 312, 296),
-  head(['His father died looking for him.', 'He came home 64 years late.'], 18, 21, 296, 66, { color: CREAM }),
+  head(['His father died looking for him.', 'The boy came home 64 years late.'], 18, 21, 296, 66, { color: CREAM }),
   set(['Twenty-seven', 'children were', 'chosen. He', 'was the last.'], 234, 378, 82, 72, 40, { color: CREAM, leading: 1.06 }),
   text(['In a nursery on the grasslands of Inner Mongolia a girl of about nineteen was looking after twenty-eight small children from the cities of the south-east. Herders came and chose. “Twenty-seven were taken,” Du Guima remembered. “The last one left was Zhalagamuji.” He thought he knew why. “Maybe because I was thin and small,” he said.',
     'About three thousand children were sent there at that time, when food was very short. They came as orphans. This one had a father.',

@@ -6,7 +6,7 @@ export default [
   fol('Two minutes. For somebody you would dig for.'),
   pic('n11-snow', 10, 18, 312, 447),
   head(['“If you die, I will', 'see to your funeral.”'], 18, 21, 296, 70, { color: CREAM, leading: 1.03, maxSize: 96 }),
-  head('They were joking.', 18, 224, 206, 34, { color: RED }),
+  head('It began as a joke.', 18, 224, 206, 34, { color: RED }),
   text(['Two friends were walking round a hero’s tomb beside the lake at Hangzhou. It was 17 March 1907, and nearly dark. “I suppose you would like to be buried in this spot when you die?” said Xu Zihua. That would be too much happiness, said Qiu Jin. “If you die,” said Xu, “I will see to your funeral.” But what if she went first? Would Qiu do it for her?',
     'Qiu Jin laughed. “If I find that it can be done cheaply, I will.”',
     'Xu was a widow who wrote poems. Qiu was planning an armed rising against the emperor’s government. That same day she had drawn a secret map of the roads.',

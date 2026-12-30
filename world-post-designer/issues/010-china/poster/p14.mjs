@@ -12,7 +12,7 @@ export default [
     'Some four hundred friends got a notice in the post. By the time this reaches you, it said, we shall have been married, at three o’clock in the afternoon. (At three o’clock they were at the post office, sending it off.) One went to Wisconsin, where an astronomer pinned it up at his observatory.'],
     10, 84, 312, 75, 4, { size: 14.4, leading: 1.31, gutter: 6 }),
   pic('n14-eggs', 10, 163, 312, 84),
-  head('He could cook one dish, and for six eggs he needed [red]seven.[/]', 10, 249, 312, 20),
+  head('To break six eggs, the professor needed [red]seven.[/]', 10, 248.5, 312, 21),
   text([
     'In 1945 Dr Yang Chao, as she now was, published a cookbook in New York. In all of it she let her husband have one recipe, stirred eggs, “the only dish my husband cooks well”. He wrote it like a professor. Open the eggs, he says, by knocking one against another. But when two eggs collide only one of them breaks. So for six eggs you will need a seventh, to break the sixth.',
     'How do you know when it is good? “Observe the person served.” He should utter “a voiced bilabial nasal consonant with a slow falling intonation”. That is a linguist’s way of writing Mmm.'], 10, 271, 150, 82, 2, { size: 14.8, leading: 1.31, gutter: 6 }),
@@ -22,7 +22,7 @@ export default [
     '7 eggs (the seventh goes back in the box) · 600 g ripe tomatoes · 1 spring onion · 3 tablespoons of oil · 1 teaspoon of salt · 2 teaspoons of sugar · rice',
     'Break six eggs with the seventh, and beat them with a third of the salt. Cut the tomatoes into wedges. Heat two tablespoons of oil until it shimmers, pour in the eggs, push them about in big soft pieces, and take them out when they are just set. In goes the last of the oil, then the tomatoes (stand back, they spit), the sugar and the rest of the salt. Give them four or five minutes, until they swim. Put the eggs back for half a minute. Scatter the onion. For the very young, the old, or anyone pregnant, cook the eggs right through.'], 172, 282, 150, 77, 2, { size: 13.6, leading: 1.3, gutter: 6 }),
   flood(10, 367, 312, 98, RED),
-  set('Four reasons to go out on a Friday this October.', 15, 370, 302, 14, 34, { color: CREAM }),
+  set('A little of Halley’s Comet will fall on Friday the 22nd.', 15, 370, 302, 14, 34, { color: CREAM }),
   ...F(15, '8', 'The ninth day of the ninth month', 'Climb a hill. China has done it on this day for well over a thousand years. Wang Wei, a homesick boy, once pictured his brothers up there, each wearing a scented sprig, and one brother short. So ring up the one who is missing.'),
   ...F(91, '15', 'The full Moon, with a friend', 'Look east at sunset, wherever you are, and it will be coming up. The bright star beside it all night is no star. It is Saturn.'),
   ...F(167, '22', 'Shooting stars, after midnight', 'They are dust from Halley’s Comet. Half a Moon will be in the way, so stand where a house or a tree hides it.'),

@@ -7,7 +7,7 @@ export default [
   deck('China, 1881. They had tied him up to be beheaded as a famous robber. Then he began to shout.', 19, 318, 146, 80, 29, { color: CREAM, leading: 1.15 }),
   deck(['It says', 'Hu Ti’an.'].join('\n'), 132, 82, 46, 24, 24, { color: CREAM, align: 'right', leading: 1.1 }),
   note('The story is on page 2.', 19, 428, 120, 6, { color: CREAM, align: 'left' }),
-  set('People ran to the ambulance with their wounded. It did not stop for them. [red]10[/]', 10, 443, 112, 22, 19.5, { leading: 1.07 }),
+  set('The ambulance drove past the wounded, and past the driver’s own front door. [red]10[/]', 10, 443, 112, 22, 19.5, { leading: 1.07 }),
   set('His cart ran over two children. He had fifty days to keep them alive. [red]13[/]', 130, 443, 98, 22, 19.5, { leading: 1.07 }),
-  set('A contract that tells the cat what it must never steal. [red]5[/]', 236, 443, 86, 22, 19.5, { leading: 1.07 }),
+  set('This contract tells a cat what it must never steal. [red]5[/]', 236, 443, 86, 22, 19.5, { leading: 1.07 }),
 ];

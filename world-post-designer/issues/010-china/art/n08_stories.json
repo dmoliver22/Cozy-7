@@ -294,7 +294,7 @@
   {
    "k": "Khotan",
    "nodot": 1,
-   "d": "l"
+   "d": "r"
   },
   {
    "k": "Dunhuang",
@@ -320,6 +320,48 @@
    "k": "Kaifeng",
    "nodot": 1,
    "d": "r"
+  },
+  {
+   "k": "Huaiyang",
+   "n": "Huaiyang",
+   "d": "r",
+   "nodot": 1
+  },
+  {
+   "k": "Yunmeng",
+   "n": "Yunmeng",
+   "d": "l",
+   "nodot": 1
+  },
+  {
+   "k": "UlanHua",
+   "n": "Inner Mongolia",
+   "d": "l",
+   "nodot": 1
+  },
+  {
+   "k": "Lishui",
+   "n": "Lishui",
+   "d": "b",
+   "nodot": 1
+  },
+  {
+   "k": "Hangzhou",
+   "n": "Hangzhou",
+   "d": "l",
+   "nodot": 1
+  },
+  {
+   "k": "Shaoxing",
+   "n": "Shaoxing",
+   "d": "b",
+   "nodot": 1
+  },
+  {
+   "k": "Suzhou",
+   "n": "Suzhou",
+   "d": "t",
+   "nodot": 1
   }
  ],
  "leaders": [
@@ -366,8 +408,8 @@
   [
    472,
    234,
-   424,
-   247,
+   418.5,
+   248.6,
    "#141211",
    "#faf4e6"
   ]
@@ -402,8 +444,8 @@
   },
   {
    "t": "Taklamakan Desert",
-   "x": 212,
-   "y": 148,
+   "x": 208,
+   "y": 152.5,
    "s": 5
   },
   {
@@ -450,7 +492,7 @@
  "labels": [
   {
    "n": "2,354 km",
-   "t": "to a husband who did not answer.\nThe letter got 93.",
+   "t": "to a husband who did not answer.\nThe letter got 93 km.",
    "p": "Dunhuang to Samarkand. Page 12",
    "x": 192,
    "y": 170,
