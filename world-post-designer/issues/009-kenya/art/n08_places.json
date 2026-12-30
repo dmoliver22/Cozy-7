@@ -1,333 +1,333 @@
 {
- "towns": [
-  [
-   "Nairobi",
-   -1.2833,
-   36.8167,
-   "w"
-  ],
-  [
-   "Garissa",
-   -0.4528,
-   39.646,
-   "e"
-  ],
-  [
-   "Mandera",
-   3.9373,
-   41.8569,
-   "w"
-  ],
-  [
-   "Lodwar",
-   3.1199,
-   35.5964,
-   "w"
-  ],
-  [
-   "Naivasha",
-   -0.7138,
-   36.4326,
-   "e"
-  ],
-  [
-   "Nakuru",
-   -0.3072,
-   36.0723,
-   "n"
-  ],
-  [
-   "Malindi",
-   -3.218,
-   40.1169,
-   "w"
-  ],
-  [
-   "Marsabit",
-   2.3347,
-   37.9909,
-   "s"
-  ],
-  [
-   "Eldoret",
-   0.5204,
-   35.2699,
-   "e"
-  ],
-  [
-   "Kisumu",
-   -0.1022,
-   34.7617,
-   "se"
-  ],
-  [
-   "Mombasa",
-   -4.0435,
-   39.6682,
-   "w"
-  ],
-  [
-   "Nanyuki",
-   0.03,
-   37.09,
-   "w"
-  ],
-  [
-   "Hola",
-   -1.48256,
-   40.03341,
-   "w"
-  ],
-  [
-   "Lamu",
-   -2.27169,
-   40.90201,
-   "w"
-  ],
-  [
-   "Kitale",
-   1.0157,
-   35.0062,
-   "w"
-  ],
-  [
-   "Kitengela",
-   -1.4739,
-   36.9553,
-   "e"
-  ]
- ],
- "stories": [
-  {
-   "at": [
-    3.55,
-    35.92
-   ],
-   "disc": [
-    74,
-    58
-   ],
-   "page": 6,
-   "dark": 1,
-   "t": "a hat\ncame ashore",
-   "side": "l"
-  },
-  {
-   "at": [
-    1.0157,
-    35.0062
-   ],
-   "disc": [
-    80,
-    104
-   ],
-   "page": 7,
-   "dark": 1,
-   "t": "a prisoner faced\nhis accuser",
-   "side": "l"
-  },
-  {
-   "at": [
-    0.201,
-    35.098
-   ],
-   "disc": [
-    80,
-    150
-   ],
-   "page": 15,
-   "dark": 1,
-   "t": "riddles have to\nwait for dark",
-   "side": "l"
-  },
-  {
-   "at": [
-    -0.6833,
-    35.12
-   ],
-   "disc": [
-    72,
-    306
-   ],
-   "page": 4,
-   "dark": 1,
-   "t": "shy girls\nteased a star",
-   "side": "l"
-  },
-  {
-   "at": [
-    -1.2833,
-    36.8167
-   ],
-   "disc": [
-    104,
-    350
-   ],
-   "page": 2,
-   "dark": 1,
-   "t": "mothers used\na curse",
-   "side": "l"
-  },
-  {
-   "at": [
-    -1.2833,
-    36.8167
-   ],
-   "disc": [
-    132,
-    382
-   ],
-   "page": 3,
-   "dark": 1,
-   "t": "a doctor went\nround by zebra",
-   "side": "l"
-  },
-  {
-   "at": [
-    -1.2833,
-    36.8167
-   ],
-   "disc": [
-    160,
-    414
-   ],
-   "page": 14,
-   "dark": 1,
-   "t": "a man voted with\na bag of beans",
-   "side": "l"
-  },
-  {
-   "at": [
-    -1.95759,
-    37.25673
-   ],
-   "disc": [
-    292,
-    414
-   ],
-   "page": 3,
-   "dark": 1,
-   "t": "a lion fought\na station",
-   "side": "l"
-  },
-  {
-   "at": [
-    2.6347,
-    36.5945
-   ],
-   "disc": [
-    338,
-    92
-   ],
-   "page": 6,
-   "dark": 0,
-   "t": "two men\nvanished",
-   "side": "r"
-  },
-  {
-   "at": [
-    -0.15252,
-    37.30833
-   ],
-   "disc": [
-    338,
-    192
-   ],
-   "page": 13,
-   "dark": 0,
-   "t": "a T-shirt\nbecame a flag",
-   "side": "r"
-  },
-  {
-   "at": [
-    0.03,
-    37.09
-   ],
-   "disc": [
-    338,
-    140
-   ],
-   "page": 10,
-   "dark": 0,
-   "t": "three men\nbroke out",
-   "side": "r"
-  },
-  {
-   "at": [
-    -1.48256,
-    40.03341
-   ],
-   "disc": [
-    520,
-    254
-   ],
-   "page": 11,
-   "dark": 1,
-   "t": "a doctor found\none man alive",
-   "side": "r"
-  },
-  {
-   "at": [
-    -2.27169,
-    40.90201
-   ],
-   "disc": [
-    520,
-    288
-   ],
-   "page": 3,
-   "dark": 1,
-   "t": "ladies went walking\nin tents",
-   "side": "r"
-  },
-  {
-   "at": [
-    -1.4739,
-    36.9553
-   ],
-   "disc": [
-    226,
-    414
-   ],
-   "page": 3,
-   "dark": 1,
-   "t": "a boy fooled\nthe lions",
-   "side": "l"
-  },
-  {
-   "at": [
-    -3.678,
-    39.736
-   ],
-   "disc": [
-    474,
-    368
-   ],
-   "page": 5,
-   "dark": 1,
-   "t": "somebody\ntucked in a child",
-   "side": "r"
-  },
-  {
-   "at": [
-    -4.0435,
-    39.6682
-   ],
-   "disc": [
-    456,
-    402
-   ],
-   "page": 12,
-   "dark": 1,
-   "t": "a garrison\nlost its rice",
-   "side": "r"
-  }
- ],
- "notes": [
-  [
-   "Ilemi Triangle: run by Kenya, claimed by South Sudan",
-   116,
-   14
-  ]
- ]
+"towns": [
+[
+"Nairobi",
+-1.2833,
+36.8167,
+"w"
+],
+[
+"Garissa",
+-0.4528,
+39.646,
+"e"
+],
+[
+"Mandera",
+3.9373,
+41.8569,
+"w"
+],
+[
+"Lodwar",
+3.1199,
+35.5964,
+"w"
+],
+[
+"Naivasha",
+-0.7138,
+36.4326,
+"e"
+],
+[
+"Nakuru",
+-0.3072,
+36.0723,
+"n"
+],
+[
+"Malindi",
+-3.218,
+40.1169,
+"ww"
+],
+[
+"Marsabit",
+2.3347,
+37.9909,
+"s"
+],
+[
+"Eldoret",
+0.5204,
+35.2699,
+"e"
+],
+[
+"Kisumu",
+-0.1022,
+34.7617,
+"se"
+],
+[
+"Mombasa",
+-4.0435,
+39.6682,
+"sw"
+],
+[
+"Nanyuki",
+0.03,
+37.09,
+"nw"
+],
+[
+"Hola",
+-1.48256,
+40.03341,
+"w"
+],
+[
+"Lamu",
+-2.27169,
+40.90201,
+"ww"
+],
+[
+"Kitale",
+1.0157,
+35.0062,
+"w"
+],
+[
+"Kitengela",
+-1.4739,
+36.9553,
+"e"
+]
+],
+"stories": [
+{
+"at": [
+3.39,
+35.943
+],
+"disc": [
+74,
+58
+],
+"page": 6,
+"dark": 1,
+"t": "a hat\ncame ashore",
+"side": "l"
+},
+{
+"at": [
+1.0157,
+35.0062
+],
+"disc": [
+80,
+97
+],
+"page": 7,
+"dark": 1,
+"t": "a prisoner faced\nhis accuser",
+"side": "l"
+},
+{
+"at": [
+0.201,
+35.098
+],
+"disc": [
+80,
+139
+],
+"page": 15,
+"dark": 1,
+"t": "riddles have to\nwait for dark",
+"side": "l"
+},
+{
+"at": [
+-0.6833,
+35.12
+],
+"disc": [
+104,
+276
+],
+"page": 4,
+"dark": 1,
+"t": "shy girls sang\nto a dead star",
+"side": "l"
+},
+{
+"at": [
+-1.2833,
+36.8167
+],
+"disc": [
+112,
+357
+],
+"page": 2,
+"dark": 1,
+"t": "mothers used\na curse",
+"side": "l"
+},
+{
+"at": [
+-1.2833,
+36.8167
+],
+"disc": [
+134,
+386
+],
+"page": 3,
+"dark": 1,
+"t": "a doctor went\nround by zebra",
+"side": "l"
+},
+{
+"at": [
+-1.2833,
+36.8167
+],
+"disc": [
+160,
+414
+],
+"page": 14,
+"dark": 1,
+"t": "a man voted with\na bag of beans",
+"side": "l"
+},
+{
+"at": [
+-1.95759,
+37.25673
+],
+"disc": [
+292,
+414
+],
+"page": 3,
+"dark": 1,
+"t": "a lion fought\na station",
+"side": "l"
+},
+{
+"at": [
+2.6347,
+36.5945
+],
+"disc": [
+338,
+105
+],
+"page": 6,
+"dark": 0,
+"t": "two men\nvanished",
+"side": "r"
+},
+{
+"at": [
+-0.15252,
+37.30833
+],
+"disc": [
+338,
+196
+],
+"page": 13,
+"dark": 0,
+"t": "a T-shirt\nbecame a flag",
+"side": "r"
+},
+{
+"at": [
+0.03,
+37.09
+],
+"disc": [
+338,
+150
+],
+"page": 10,
+"dark": 0,
+"t": "three men\nbroke out",
+"side": "r"
+},
+{
+"at": [
+-1.48256,
+40.03341
+],
+"disc": [
+484,
+254
+],
+"page": 11,
+"dark": 1,
+"t": "a doctor found\none man alive",
+"side": "r"
+},
+{
+"at": [
+-2.27169,
+40.90201
+],
+"disc": [
+468,
+290
+],
+"page": 3,
+"dark": 1,
+"t": "ladies went walking\nin tents",
+"side": "r"
+},
+{
+"at": [
+-1.4739,
+36.9553
+],
+"disc": [
+226,
+414
+],
+"page": 3,
+"dark": 1,
+"t": "a boy fooled\nthe lions",
+"side": "l"
+},
+{
+"at": [
+-3.678,
+39.736
+],
+"disc": [
+404,
+361
+],
+"page": 5,
+"dark": 1,
+"t": "somebody\ntucked in a child",
+"side": "r"
+},
+{
+"at": [
+-4.0435,
+39.6682
+],
+"disc": [
+394,
+397
+],
+"page": 12,
+"dark": 1,
+"t": "a garrison lost\nits rice, they say",
+"side": "r"
+}
+],
+"notes": [
+[
+"Ilemi Triangle: run by Kenya, claimed by South Sudan",
+116,
+14
+]
+]
 }

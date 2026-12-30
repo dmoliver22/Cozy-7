@@ -1,4 +1,4 @@
-// Pages 8 and 9: one map across the fold. The big line and every label are one sentence: "This is where … a lion fought a station". Places and wording: art/n08_places.json;
+// Pages 8 and 9: one map across the fold. The small line at the top left and every label are one sentence: "This is where … a lion fought a station". Places and wording: art/n08_places.json;
 // drawing: art/n08_map.py. The cave (3.6786 S, 39.7358 E) and Migingo: en.wikipedia.org, read 30 December 2026. The border note: research_notes/I and V2 (Ilemi Triangle, 1914 and 1938 lines, the Court's judgment of 12 October 2021, Migingo).
 import fs from 'fs';
 import { fol, head, set, deck, note, pic, CREAM, INK } from '../../../scripts/poster-kit.mjs';
@@ -11,8 +11,8 @@ export const map = (page) => {
     out.push(set(s.t, s.side === 'l' ? x - 9 - w : x + 9, y - (n === 1 ? 5.2 : 10.2), w, n === 1 ? 12 : 23, 26, { leading: 1.07, align: s.side === 'l' ? 'right' : 'left', color: s.dark ? CREAM : INK }));
   }
   if (page === 8) out.push(set(['This is', 'where …'], 18, 24, 100, 40, 52, { color: CREAM, leading: 0.98 }));
-  else out.push(head(['This is', '=where'], 145, 24, 170, 130, { color: CREAM }),
-    deck('The numbers are pages.', 146, 146, 170, 12, 24, { color: CREAM }),
+  else out.push(set(['It all', 'happened', 'here.'], 168, 20, 150, 112, 94, { color: CREAM, align: 'right', leading: 1.05 }),
+    deck('Follow a line.\nThe number is the page.', 160, 101, 80, 20, 21, { color: CREAM, align: 'right' }),
     note('Borders are shown as they are run on the ground. Kenya runs the Ilemi Triangle, and South Sudan claims it. The dotted line at sea was set by the International Court of Justice in 2021. In Lake Victoria the border follows islands named in a British order of 1926; Kenya and Uganda have quarrelled over the tiny island of Migingo. This map takes no side. Map: The World Post. Frontiers and lakes: Natural Earth. Places and heights: GeoNames, CC BY 4.0.', 224, 429, 90, 34, { color: CREAM }));
   return out;
 };

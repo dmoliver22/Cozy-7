@@ -26,7 +26,7 @@ const strips = [
   ['The man with the beans', 'p16-beans',
     'Beans and maize, for githeri.',
     'DRAWING: THE WORLD POST',
-    `Martin Kamotho cleaned the streets of Nairobi. On election day in 2017 he got up at midnight so as to be one of the first to vote, and because it is a long wait for the doors to open he took something to eat: maize and beans, boiled together, in a bag. Somebody took a picture of him in the queue. By the end of the week the whole country was in love with him. Page 14 says why, and then gives you the recipe. It feeds four. Also in the issue: nine riddles that are forbidden before dark, and the day in September when your shadow disappears.`]
+    `Martin Kamotho cleaned the streets of Nairobi. On election day in 2017 he got up at midnight so as to be one of the first to vote, and because it is a long wait for the doors to open he took something to eat: maize and beans, boiled together, in a bag. Somebody took a picture of him in the queue. By the end of the week the whole country was in love with him. Page 14 says why, and then gives you the recipe. It feeds four. Also in the issue: nine riddles that are only asked after dark, and the day in September when your shadow disappears.`]
 ];
 const also = `The rest is in Issue 009. It is in a new design: one story to a page, and one picture.`;
 

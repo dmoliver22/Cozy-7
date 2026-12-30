@@ -39,7 +39,7 @@ for w_, c in ((8.4, .15), (5, .18), (2.2, .22)): a(f'<path d="{LD}" stroke="{SOF
 a('</g><g fill="none" stroke-linejoin="round">')
 for f in water:
     n = f['properties'].get('name')
-    if f['properties']['kind'] == 'river' and n in ('Tana', 'Omo', 'Jubba', 'Pangani', 'Victoria Nile'):
+    if f['properties']['kind'] == 'river' and n in ('Tana', 'Omo', 'Jubba'):
         for ln in lines(f['geometry']): a(f'<polyline points="{pl(ln)}" stroke="{INK if n == "Tana" else LINE}" stroke-width="{.5 if n == "Tana" else .4}"/>')
 for f in load('rivers.geojson'):
     k, n = f['properties']['kind'], f['properties']['name'] if 'name' in f['properties'] else ''
@@ -54,22 +54,23 @@ for f in load('lines.geojson'):
     elif k == 'dotted': a(f'<polyline points="{p}" fill="none" stroke="{SOFT}" stroke-width=".9" stroke-dasharray=".01,2" stroke-linecap="round"/>')
 ey = pr(0, 34)[1]
 a(f'<path d="M0,{ey:.2f}H{W}" stroke="{RED}" stroke-width=".55" stroke-dasharray="9,1.6,1,1.6"/>')
+a(f'<defs><filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="5"/></filter></defs>' + ''.join(f'<rect x="{x_}" y="{y_}" width="{w_}" height="{h_}" fill="{LAND}" filter="url(#soft)"/>' for x_, y_, w_, h_ in ((562, -8, 100, 42), (496, 34, 160, 34), (560, 60, 100, 28))))   # the neighbours' frontiers fade out behind the title
 esc = lambda s: s.replace('&', '&amp;')
 def T(x, y, s, sz, fam='L', wt=400, fill=INK, an='start', it=False, ls=0, rot=0, halo=None):
     a(f'<text x="{x:.2f}" y="{y:.2f}" font-family="{fam}" font-size="{sz}" font-weight="{wt}" fill="{fill}" text-anchor="{an}"' + (' font-style="italic"' if it else '') + (f' letter-spacing="{ls}"' if ls else '')
       + (f' transform="rotate({rot} {x} {y})"' if rot else '') + (f' stroke="{halo}" stroke-width=".9" paint-order="stroke" stroke-linejoin="round"' if halo else '') + f'>{esc(s)}</text>')
-for s, x, y, sz, ls, rot in (('UGANDA', 26, 214, 4.4, 1.6, 0), ('TANZANIA', 44, 384, 4.4, 1.6, 0), ('ETHIOPIA', 282, 14, 4.4, 1.6, 0), ('SOMALIA', 458, 214, 4.4, 1.6, -78), ('SOUTH SUDAN', 97, 45, 4.4, 1.6, 0)): T(x, y, s, sz, wt=700, fill=SOFT, an='middle', ls=ls, rot=rot)
-for s, x, y, sz, col, rot in (('Lake Victoria', 74, 252, 5.6, CREAM, 0), ('Indian Ocean', 596, 352, 6.4, SOFT, 0), ('Great Rift Valley', 214, 168, 4.2, INK, -82), ('Lake Turkana', 221, 87, 4.6, INK, 62), ('The equator', 640, ey - 1.8, 4.2, CREAM, 0)):
+for s, x, y, sz, ls, rot in (('UGANDA', 26, 214, 4.4, 1.6, 0), ('TANZANIA', 44, 384, 4.4, 1.6, 0), ('ETHIOPIA', 282, 14, 4.4, 1.6, 0), ('SOMALIA', 458, 214, 4.4, 1.6, -78), ('SOUTH SUDAN', 107, 37, 4.4, 1.1, 0)): T(x, y, s, sz, wt=700, fill=SOFT, an='middle', ls=ls, rot=rot)
+for s, x, y, sz, col, rot in (('Lake Victoria', 74, 247, 5.6, CREAM, 0), ('Indian Ocean', 548, 366, 6.4, SOFT, 0), ('Great Rift Valley', 214, 168, 4.2, INK, -82), ('Lake Turkana', 221, 87, 4.6, INK, 62), ('The equator', 640, ey - 1.8, 4.2, CREAM, 0)):
     T(x, y, s, sz, 'R', 400, col, 'end' if s == 'The equator' else 'middle', True, rot=rot)
 J = json.load(open(HERE + '/n08_places.json', encoding='utf-8'))
 for nm, la, lo, side in J['towns']:
-    x, y = pr(la, lo); big = nm == 'Nairobi'; pin = any(abs(s['at'][0] - la) + abs(s['at'][1] - lo) < .12 for s in J['stories']); off = 2.0 if pin else 0; dx, dy, an = {'e': (2.2 + off, 1.2, 'start'), 'w': (-2.2 - off, 1.2, 'end'), 'n': (0, -2.2 - off, 'middle'), 's': (0, 4.4 + off, 'middle'), 'se': (1.2, 4.6, 'start')}[side]
+    x, y = pr(la, lo); big = nm == 'Nairobi'; pin = any(abs(s['at'][0] - la) + abs(s['at'][1] - lo) < .12 for s in J['stories']); off = 2.0 if pin else 0; dx, dy, an = {'e': (2.2 + off, 1.2, 'start'), 'w': (-2.2 - off, 1.2, 'end'), 'n': (0, -2.2 - off, 'middle'), 's': (0, 4.4 + off, 'middle'), 'se': (1.2, 4.6, 'start'), 'sw': (-4.6 - off, 4.6, 'end'), 'ww': (-3.6 - 1.6 * off, 1.2, 'end'), 'nw': (-1 - off, -2.4, 'end')}[side]
     a(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="{1.5 if big else .9}" fill="{INK}"/>'); T(x + dx, y + dy, nm, 4.4 if big else 3.2, 'L', 700 if big else 400, INK, an)
 x, y = pr(-.15252, 37.30833); T(x + 3.6, y + 1.4, 'Mount Kenya', 3.6, 'L', 700, INK)
-x, y = pr(-3.0758, 37.3533); a(f'<path d="M{x-2.4:.2f},{y+1.7:.2f}L{x:.2f},{y-2.4:.2f}L{x+2.4:.2f},{y+1.7:.2f}Z" fill="{SOFT}"/>'); T(x - 4, y + 1, 'Kilimanjaro, in Tanzania', 3.0, 'L', 400, SOFT, 'end')
+x, y = pr(-3.0758, 37.3533); a(f'<path d="M{x-2.4:.2f},{y+1.7:.2f}L{x:.2f},{y-2.4:.2f}L{x+2.4:.2f},{y+1.7:.2f}Z" fill="{SOFT}"/>'); T(x, y + 5.4, 'Kilimanjaro,', 3.0, 'L', 400, SOFT, 'middle'); T(x, y + 9, 'in Tanzania', 3.0, 'L', 400, SOFT, 'middle')
 for s in J['stories']:                                                                            # a line from the place to its label, and the page in a red disc
     x, y = pr(*s['at']); lx, ly = s['disc']; dark = s['dark']; pts = [(x, y)] + [tuple(e) for e in s.get('via', [])] + [(lx, ly)]
-    p = ' '.join(f'{q[0]:.2f},{q[1]:.2f}' for q in pts); a(f'<polyline points="{p}" fill="none" stroke="{INK}" stroke-width="1.5"/>' if not dark else ''); a(f'<polyline points="{p}" fill="none" stroke="{RED}" stroke-width=".8"/>')
+    p = ' '.join(f'{q[0]:.2f},{q[1]:.2f}' for q in pts); a(f'<polyline points="{p}" fill="none" stroke="{INK}" stroke-width="1.5"/>'); a(f'<polyline points="{p}" fill="none" stroke="{RED}" stroke-width=".8"/>')
 for s in J['stories']:
     x, y = pr(*s['at']); a(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="2.1" fill="{RED}" stroke="#fff" stroke-width=".7"/>')
 for s in J['stories']:
