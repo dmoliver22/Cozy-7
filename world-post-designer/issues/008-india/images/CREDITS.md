@@ -73,7 +73,7 @@ All by The World Post. The script that draws each one is in `../drawings/`, and 
 | 11 · right | p11-map.jpg | The route to Lhasa | T. G. Montgomerie, *Journal of the Royal Geographical Society* 38 (1868), archive.org `jstor-1798572` | Public domain |
 | 12 · lead | p12-joshee.jpg; p01-joshee.jpg (page 1, cut to the upper half) | Anandibai Joshee in her Mahratta dress | C. H. Dall, *The Life of Dr. Anandabai Joshee* (Boston, 1888), frontispiece, archive.org `lifeofdranandaba00dalluoft`, leaf 8 | Public domain |
 | 13 · left | p13-yule.jpg | Sir Henry Yule, engraved after a painting by T. B. Wirgman | *The Book of Ser Marco Polo*, 3rd ed. (London: John Murray, 1903), vol. I, frontispiece, archive.org `bookofsermarcopo01polouoft`, leaf 6 | Published 1903; Wirgman died 1925: public domain |
-| 13 · right | p13-mahomed.jpg | Sake Deen Mahomed, “Shampooing surgeon, Brighton”, hand-coloured lithograph, probably 1820s | T. M. Baynes, Wellcome Collection V0003787 (works/waz4fmmp) | Public Domain Mark |
+| 13 · right | p13-mahomed.jpg | Sake Deen Mahomed, “Shampooing surgeon, Brighton”, hand-coloured lithograph, probably 1820s, cropped inside its lettering | T. M. Baynes, Wellcome Collection V0003787 (works/waz4fmmp) | Public Domain Mark |
 | 14 · lead | p14-cook.jpg | A man cooking meat on an Indian barbecue, gouache on mica, 19th century | Wellcome Collection V0046171 | Public Domain Mark |
 | 15 · right | p15-chaupar.jpg | Couple playing chaupar on a terrace, Kangra school, about 1790–1800 | Cleveland Museum of Art 1936.683, archive.org `clevelandart-1936.683-couple-playing-chaup` | CC0 |
 | 16 · lead | p16-mombasa.jpg | Mombasa, photograph | Hon. Geoffrey L. Parsons, 1905, Wellcome Collection V0038020 | Public Domain Mark |

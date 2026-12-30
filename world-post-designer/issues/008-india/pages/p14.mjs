@@ -64,7 +64,7 @@ Next month: Ganesh Chaturthi on Saturday 4 September, and Onam on Sunday 12 Sept
 //   maund of 1610 in Hobson-Jobson). His eleven rices run from 20 to 100 dams; ours is the 20. Vegetables and spices, pp. 63-64: no
 //   potato, tomato or chilli among them.
 const prices = `A labourer on the emperor’s building works earned two dáms a day. Abu’l-Fazl set that down, and the average prices “for the information of future enquirers”, which is us. A man, his big weight, was about 25 kilos; the rice is his cheapest, the flour his coarser kind.
-Now: Delhi’s minimum wage for unskilled work, ₹710 a day since April 2025, and the government’s average shop prices for 29 December 2026. The oil is mustard. A US dollar was worth ₹93.64.
+Now: Delhi’s minimum wage for unskilled work, ₹710 a day since April 2025, and the government’s average shop prices for 29 December 2026 (mustard oil; ₹93.64 to the US dollar).
 No potato, tomato or chilli is on his list: all three came from the Americas.`;
 
 const inBox = { size: 9.0, leading: 1.34, gap: 0.45, dropcap: false, indent: false, justify: false };

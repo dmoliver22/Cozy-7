@@ -87,7 +87,7 @@ const three = [snow, fort, bowl].flatMap(([title, img, caption, credit, text], i
   const x = +(10 + i * (C3 + TG)).toFixed(2);
   return [
     ...(i ? [{ add: { type: 'rule', x: x - TG / 2, y: TY, w: 1, h: 157, orientation: 'v', thickness: 0.2 } }] : []),
-    { add: { type: 'image', x, y: TY, w: C3, h: IH + 12.6, img, fit: 'contain', treatment: 'none', caption, credit } },
+    { add: { type: 'image', x, y: TY, w: C3, h: IH + 12, img, fit: 'cover', treatment: 'none', caption, credit } },
     { add: { type: 'headline', x, y: TY + 55, w: C3, h: 8, size: 16, leading: 1.0, text: title } },
     { add: { type: 'body', x, y: TY + 64, w: C3, h: 93, ...bodyOf, size: 9.9, leading: 1.42, text } },
   ];

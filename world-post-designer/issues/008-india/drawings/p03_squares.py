@@ -31,7 +31,7 @@ if which == 'hedge':                      # 104 x 52, edge to edge of the square
         for i in range(-2, int(W / step) + 3):
             x = i * step + random.uniform(-0.5, 0.5); hh = random.uniform(lo, hi)
             c1, c2 = x + random.uniform(-3, 3), x + random.uniform(-5, 5)
-            o.append(f'<path d="M{x:.2f},{base + 0.4:.2f} Q{c1:.2f},{base - hh*0.55:.2f} {c2:.2f},{base - hh:.2f}" fill="none" stroke="{col}" stroke-width="{sw}"/>')
+            o.append(f'<path d="M{x:.2f},{base:.2f} Q{c1:.2f},{base - hh*0.55:.2f} {c2:.2f},{base - hh:.2f}" fill="none" stroke="{col}" stroke-width="{sw}"/>')
             for k in range(5):
                 t = random.uniform(0.15, 0.95)
                 px = (1-t)**2 * x + 2*t*(1-t) * c1 + t*t * c2; py = base - (2*t*(1-t) * 0.55 + t*t) * hh

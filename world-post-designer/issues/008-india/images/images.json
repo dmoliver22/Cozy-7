@@ -299,12 +299,6 @@
   "naturalH": 2286,
   "bytes": 813121
  },
- "p03-hedge": {
-  "file": "p03-hedge.jpg",
-  "naturalW": 1221,
-  "naturalH": 614,
-  "bytes": 215650
- },
  "p03-pillar": {
   "file": "p03-pillar.jpg",
   "naturalW": 1221,
@@ -341,12 +335,6 @@
   "naturalH": 1984,
   "bytes": 1221382
  },
- "p14-month": {
-  "file": "p14-month.jpg",
-  "naturalW": 1157,
-  "naturalH": 1394,
-  "bytes": 224629
- },
  "p16-mombasa": {
   "file": "p16-mombasa.jpg",
   "naturalW": 2514,
@@ -365,35 +353,11 @@
   "naturalH": 490,
   "bytes": 86166
  },
- "p16-siege": {
-  "file": "p16-siege.jpg",
-  "naturalW": 774,
-  "naturalH": 476,
-  "bytes": 65802
- },
- "p08-map": {
-  "file": "p08-map.jpg",
-  "naturalW": 3685,
-  "naturalH": 5031,
-  "bytes": 1334606
- },
- "p09-map": {
-  "file": "p09-map.jpg",
-  "naturalW": 3685,
-  "naturalH": 5031,
-  "bytes": 919178
- },
  "p09-sunrise": {
   "file": "p09-sunrise.jpg",
   "naturalW": 1772,
   "naturalH": 1724,
   "bytes": 298794
- },
- "p14-dayspay": {
-  "file": "p14-dayspay.jpg",
-  "naturalW": 1126,
-  "naturalH": 933,
-  "bytes": 108574
  },
  "p06-glass": {
   "file": "p06-glass.jpg",
@@ -430,5 +394,41 @@
   "naturalW": 363,
   "naturalH": 519,
   "bytes": 67370
+ },
+ "p03-hedge": {
+  "file": "p03-hedge.jpg",
+  "naturalW": 1225,
+  "naturalH": 614,
+  "bytes": 215671
+ },
+ "p08-map": {
+  "file": "p08-map.jpg",
+  "naturalW": 3685,
+  "naturalH": 5031,
+  "bytes": 1334606
+ },
+ "p09-map": {
+  "file": "p09-map.jpg",
+  "naturalW": 3685,
+  "naturalH": 5031,
+  "bytes": 919291
+ },
+ "p14-dayspay": {
+  "file": "p14-dayspay.jpg",
+  "naturalW": 1126,
+  "naturalH": 933,
+  "bytes": 113308
+ },
+ "p14-month": {
+  "file": "p14-month.jpg",
+  "naturalW": 1157,
+  "naturalH": 1394,
+  "bytes": 224167
+ },
+ "p16-siege": {
+  "file": "p16-siege.jpg",
+  "naturalW": 774,
+  "naturalH": 476,
+  "bytes": 71255
  }
 }

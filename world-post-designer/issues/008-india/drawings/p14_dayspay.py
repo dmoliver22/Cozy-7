@@ -25,7 +25,7 @@ for i, (nm, d, r) in enumerate(ROWS):
     then, now = PAY0 / d * MAN, PAY1 / r
     print(f'{nm:12s} then {then:5.2f} kg   now {now:5.2f} kg   x{now / then:4.1f}', file=sys.stderr)
     text(o, 0, y + 3.3, nm, 3.7, weight=600)
-    text(o, 0, y + 6.9, f'{d} d. a man · ₹{r:.0f} a kilo', 2.45, italic=True, fill=SOFT)
+    text(o, 0, y + 6.9, f'{d} dáms a man · ₹{r:.0f} a kilo', 2.45, italic=True, fill=SOFT)
     for k, (v, c) in enumerate(((then, INK), (now, RED))):
         yy = y + k * (bh + 0.35)
         o.append(f'<rect x="{X0}" y="{yy:.2f}" width="{v * K:.2f}" height="{bh}" fill="{c}"/>')

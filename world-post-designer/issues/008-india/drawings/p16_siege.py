@@ -40,10 +40,11 @@ for r, year in enumerate((1696, 1697, 1698)):
             o.append(f'<rect x="{x:.2f}" y="{y:.2f}" width="{S}" height="{S}" fill="{CLAY}" stroke="{INK}" stroke-width="0.25"/>')
 
 ty = Y0 + 3 * RS + 3.9
-for k, (n, head, rest) in enumerate((('1', '15 March 1696.', 'A fleet from Oman arrives'), ('2', 'December 1698.', 'The last defenders fall'))):
+for k, (n, head, rest) in enumerate((('1', '15 March 1696.', 'A fleet from Oman arrives.'), ('2', 'December 1698.', 'The last defenders fall.'))):
     y = ty + k * 4.6
     o.append(f'<circle cx="1.8" cy="{y - 0.95:.2f}" r="1.75" fill="{RED}"/>')
     text(o, 1.8, y, n, 2.4, 'middle', 'Oswald', 600, '#fff')
     o.append(f'<text x="5.0" y="{y:.2f}" font-size="2.75" font-family="Newsreader" fill="{INK}"><tspan font-weight="700">{head}</tspan> {rest}</text>')
-text(o, 0, H - 1.0, 'Each square is a month; shaded, the siege.', 2.5, 'start', 'Newsreader', 400, SOFT, italic=True)
+text(o, 5.0, ty + 8.6, 'Two days later a Portuguese fleet appears.', 2.75, 'start', 'Newsreader', 400, INK)
+text(o, W, 3.4, 'each square a month', 2.5, 'end', 'Newsreader', 400, SOFT, italic=True)
 finish(o, os.sys.argv[1], 'p16-siege')

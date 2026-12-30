@@ -114,3 +114,20 @@ The same reviewer read all sixteen pages again. The lowest pages scored 7.5 (3, 
 - Four of the six sun times on page 9 had been cut instead of rounded. The western tip is 6.33, not 6.32, and quiz answer 13 changed with it.
 - The flagpole's new label ran into the title on page 2, and a label on page 16's map ran into Calicut. Both were caught on the built page.
 - The build's overflow check misread headlines with a line break (`js/render.js`). Corrected.
+
+# The fourth review (30 December 2026): 8.2 out of 10, passed
+
+The same reviewer read pages 3, 8, 9, 14 and 16 again and compared every other page with its last proof. No page is under 8 now. Pages 3, 9, 14 and 16 each rose from 7.5 to 8, and nothing got worse.
+
+| Page | Point | What was done |
+|---|---|---|
+| 9 | Must fix: the white ground of "The East" still cut North Sentinel Island | The ground ends 4 mm further left; the island is whole |
+| 16 | Must fix: pale lines round the three lower pictures | The pictures fill their frames again (`fit: 'cover'`, frame cut to the picture) |
+| 13 | The caption quoted lettering that has been cropped away | It now says the title is below the print and not shown |
+| 14 | "6 d. a man" could be read as pence | "6 dáms a man" in every row |
+| 14 | The oil is mustard only today | The words now belong to today's prices |
+| 14 | "Independ-ence Day" in the calendar | "Independence" on a line of its own |
+| 16 | The siege drawing did not show "two days too late" | "Two days later a Portuguese fleet appears." |
+| 3 | Hedge stems below the floor line | They start on it |
+
+Left alone: the space at the foot of page 16, the cook on page 14, the air in page 9's northern list, and the meeting of the two hatchings on page 8, which the key explains.

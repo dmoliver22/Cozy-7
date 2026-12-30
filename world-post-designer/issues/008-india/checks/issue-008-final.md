@@ -43,6 +43,7 @@ In the drawings, ⁴ is now a raised 4, ⅓ is 1/3, and ṣifr is sifr. A combin
 - **Every page as it was built:** proofs at 110 DPI, with close-ups of every box, caption and drawing.
 - **The whole issue after the last change:** a contact sheet of the print PDF's own 16 pages.
 - **After the second review:** every page again at 150 DPI, in halves, with the map and each drawing enlarged.
+- **After the fourth review:** pages 9, 13, 14 and 16 enlarged again.
 - **After the third review:** every changed page at 150 DPI, with each new drawing enlarged. That look caught two faults the rework had made, a label over a title on page 2 and one over another on page 16's map. Both were fixed.
 
 ## Print PDF
@@ -61,7 +62,7 @@ The PDF is not committed, because it regenerates from the issue file.
 - **Library entry.** Issue 008 was added to the designer's library (`js/core.js`, `WP.LIBRARY`), with a Society file only. Its edition key, `india`, was already in `WP.EDITIONS`, with the stat "29,002 feet", the mean of the six stations in Burrard and Hayden (1907), Table IX (ledger C; V2).
 - **Script check:** `node --check` passes on every script in `js/` and every page script of the issue.
 - **Load test.** A fresh browser was served the designer and opened issues from the Written issues dialog:
-  - **Issue 008:** 16 pages and 72 pictures, none broken (30 December 2026, after the third review's rework). The back page carries Kenya.
+  - **Issue 008:** 16 pages and 72 pictures, none broken (30 December 2026, after the fourth review's fixes). The back page carries Kenya.
   - **Issue 007:** 16 pages and 55 pictures, none broken. Its back page promises India: the clock strikes twelve (page 1), a letter from a clerk (page 4), Peak XV (page 10) and zeros in stone (page 6). All four are in this issue.
   - **Issue 001:** 16 pages and 23 pictures, none broken.
   - No console errors and no failed requests.

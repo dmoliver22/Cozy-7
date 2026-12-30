@@ -59,7 +59,7 @@ export default {
     { add: { type: 'image', x: 115.33, y: 72, w: 101.33, h: 393, img: 'p13-glossary', fit: 'cover', showCaption: false, caption: '', credit: '' } },
     // right: the shampooing surgeon
     { add: { type: 'image', x: 220.67, y: 72, w: 101.33, h: 178, img: 'p13-mahomed', fit: 'cover',
-      caption: 'Sake Dean Mahomed (the print spells it Deen), “Shampooing surgeon, Brighton”, with the Royal Pavilion and the sea behind him: a hand-coloured lithograph “drawn on stone from the life” by T. M. Baynes, probably in the 1820s.',
+      caption: 'Sake Dean Mahomed, with the Royal Pavilion and the sea behind him: a hand-coloured lithograph by T. M. Baynes, probably of the 1820s. The title below the print, not shown here, spells him Deen: “Shampooing surgeon, Brighton”.',
       credit: 'T. M. BAYNES · WELLCOME COLLECTION · PUBLIC DOMAIN' } },
     { add: { type: 'kicker', x: 220.67, y: 254, w: 101.33, h: 5, color: '#B5121B', text: 'THE SHAMPOOING SURGEON' } },
     { add: { type: 'headline', x: 220.67, y: 260, w: 101.33, h: 10, size: 22, text: 'A staircase full of crutches' } },

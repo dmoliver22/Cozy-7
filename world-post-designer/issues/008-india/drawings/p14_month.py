@@ -76,7 +76,7 @@ x, y = cells[13]
 for j in range(3):
     o.append(f'<line x1="{x + CWD - 6.4 + j * 1.2:.2f}" y1="{y + 1.4 + j * 0.4:.2f}" x2="{x + CWD - 4.2 + j * 1.2:.2f}" y2="{y + 4.0 + j * 0.4:.2f}" stroke="{INK}" stroke-width="0.3"/>')
 mark(13, 'Perseid|meteors')
-mark(15, 'Independ-|ence Day', fill=RED)
+mark(15, 'Independence|Day', size=1.88, fill=RED)
 x, y = cells[17]; moon(x + CWD - 3.0, y + 2.9, 1.6, 'full'); mark(17, 'Raksha|Bandhan')
 x, y = cells[25]; moon(x + CWD - 3.0, y + 2.9, 1.6, 'lq'); mark(25, 'Janmash-|tami', fill=RED)
 x, y = cells[31]; moon(x + CWD - 3.0, y + 2.9, 1.6, 'new'); mark(31, 'new|moon')
