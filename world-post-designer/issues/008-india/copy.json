@@ -3538,6 +3538,446 @@
      }
     }
    ]
+  },
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "NEXT MONTH",
+      "sub": "Kenya next, a clarification to Issue 007’s back page, and goodbye until September"
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 10,
+      "y": 38,
+      "w": 206.67,
+      "h": 7,
+      "text": "NEXT MONTH · ISSUE 009 · KENYA",
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 46,
+      "w": 206.67,
+      "h": 14,
+      "size": 32,
+      "leading": 1,
+      "text": "Kenya, from the coast to the snow"
+     }
+    },
+    {
+     "add": {
+      "type": "deck",
+      "x": 10,
+      "y": 61,
+      "w": 206.67,
+      "h": 13.5,
+      "text": "Issue 009 goes to Kenya: snow almost on the equator, a pilot who knew the way to India, a fort that waited for a fleet, and a silver bowl."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 77,
+      "w": 206.67,
+      "h": 133,
+      "fit": "cover",
+      "treatment": "none",
+      "caption": "Mombasa in 1905: an old wall with a small domed turret above the water, and a leafless baobab on the slope below. The photographer’s album calls it simply “Mombasa”. Photograph by the Hon. Geoffrey L. Parsons.",
+      "credit": "WELLCOME COLLECTION · PUBLIC DOMAIN",
+      "src": "issues/008-india/images/p16-mombasa.jpg",
+      "naturalW": 2514,
+      "naturalH": 1617
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 214,
+      "w": 80,
+      "h": 58,
+      "fit": "cover",
+      "treatment": "none",
+      "caption": "Krapf’s own account of 3 December 1849, in his Travels, Boston, 1860, page 442. The red bar is ours.",
+      "credit": "PUBLIC DOMAIN",
+      "src": "issues/008-india/images/p16-krapf.jpg",
+      "naturalW": 973,
+      "naturalH": 594
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 95,
+      "y": 214,
+      "w": 121.66999999999999,
+      "h": 7,
+      "size": 15,
+      "leading": 1,
+      "text": "Snow on the equator"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 95,
+      "y": 222,
+      "w": 121.66999999999999,
+      "h": 50,
+      "columns": 1,
+      "size": 10.1,
+      "leading": 1.42,
+      "gap": 0,
+      "dropcap": false,
+      "indent": false,
+      "justify": true,
+      "text": "On 3 December 1849, leaving Kitui, the missionary Johann Ludwig Krapf saw the mountain the chief Kivoi had told him of: “two large horns or pillars, as it were, rising over an enormous mountain … covered with a white substance.” Snow, so near the equator? In London, W. D. Cooley, who doubted it, dismissed Krapf’s “wretchedly jejune account”. Fifty years later Halford Mackinder, with an Alpine guide and a porter from Courmayeur, cut steps across a glacier for three hours, and at noon on 13 September 1899 stood on the summit. “There was no snow there,” he wrote."
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 10,
+      "y": 273.5,
+      "w": 206.67,
+      "h": 1,
+      "orientation": "horizontal",
+      "thickness": 0.3
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 136.67,
+      "y": 276,
+      "w": 80,
+      "h": 58,
+      "fit": "cover",
+      "treatment": "none",
+      "caption": "The crossing of 1498, drawn for the paper from the journal and Ravenstein’s notes of 1898.",
+      "credit": "DRAWING: THE WORLD POST · LAND: NATURAL EARTH",
+      "src": "issues/008-india/images/p16-crossing.jpg",
+      "naturalW": 969,
+      "naturalH": 591
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 276,
+      "w": 121.66999999999999,
+      "h": 7,
+      "size": 15,
+      "leading": 1,
+      "text": "The pilot from Malindi"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 284,
+      "w": 121.66999999999999,
+      "h": 50,
+      "columns": 1,
+      "size": 10.1,
+      "leading": 1.42,
+      "gap": 0,
+      "dropcap": false,
+      "indent": false,
+      "justify": true,
+      "text": "In April 1498 Vasco da Gama’s ships anchored off Malindi, on what is now the coast of Kenya. The king sent cloves, cumin, ginger, nutmeg and pepper, and came out to see them, seated beneath a round sunshade of crimson satin, to the music of “two trumpets of ivory, richly carved, and of the size of a man”. He also gave them a pilot. On 24 April the fleet sailed; five days out, they saw the North Star again. After twenty-three days with no land in sight, lofty mountains rose ahead, and the pilot knew them: they stood above Calicut. He was, the old chroniclers say, a man from Gujarat."
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 10,
+      "y": 335.5,
+      "w": 206.67,
+      "h": 1,
+      "orientation": "horizontal",
+      "thickness": 0.3
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 338,
+      "w": 80,
+      "h": 58,
+      "fit": "cover",
+      "treatment": "none",
+      "caption": "The siege month by month, drawn for the paper from Patterson, 1907, and Guillain, 1856.",
+      "credit": "DRAWING: THE WORLD POST",
+      "src": "issues/008-india/images/p16-siege.jpg",
+      "naturalW": 969,
+      "naturalH": 591
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 95,
+      "y": 338,
+      "w": 121.66999999999999,
+      "h": 7,
+      "size": 15,
+      "leading": 1,
+      "text": "Two days too late"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 95,
+      "y": 346,
+      "w": 121.66999999999999,
+      "h": 50,
+      "columns": 1,
+      "size": 10.1,
+      "leading": 1.42,
+      "gap": 0,
+      "dropcap": false,
+      "indent": false,
+      "justify": true,
+      "text": "About 1593 the Portuguese built a fortress above the harbour of Mombasa, a town on an island, and named it for Jesus; in 1907 the inscription that says so was still over the main entrance. From 15 March 1696 a fleet from Oman closed round the island, and the little garrison held out in the fort for thirty-three months, through plague, treachery and famine, until the last defenders fell in December 1698. “It is pathetic to read,” wrote the railway engineer J. H. Patterson in 1907, “that only two days later a large Portuguese fleet appeared off the harbour, bringing the long-looked-for reinforcements.”"
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 10,
+      "y": 397.5,
+      "w": 206.67,
+      "h": 1,
+      "orientation": "horizontal",
+      "thickness": 0.3
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 136.67,
+      "y": 400,
+      "w": 80,
+      "h": 58,
+      "fit": "cover",
+      "treatment": "none",
+      "caption": "“The tent from which Jemadar Ungan Singh was carried off”: Tsavo, as Patterson printed it in 1907.",
+      "credit": "J. H. PATTERSON, 1907 · PUBLIC DOMAIN",
+      "src": "issues/008-india/images/p16-tent.jpg",
+      "naturalW": 974,
+      "naturalH": 594
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 400,
+      "w": 121.66999999999999,
+      "h": 7,
+      "size": 15,
+      "leading": 1,
+      "text": "A bowl from Tsavo"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 408,
+      "w": 121.66999999999999,
+      "h": 50,
+      "columns": 1,
+      "size": 10.1,
+      "leading": 1.42,
+      "gap": 0,
+      "dropcap": false,
+      "indent": false,
+      "justify": true,
+      "text": "In 1898 the Uganda Railway was being built through Tsavo, many of its workmen from India. For over nine months, in the workmen’s own words, two lions “nightly broke into our tents and took our fellow-workers from our side”. That December they brought the works to a standstill for about three weeks, until that same Patterson shot both. He counted twenty-eight Indian workers killed, and “scores” of Africans “of whom no official record was kept”; in 1926 he put the dead at 135. The men gave him a silver bowl: “We, your Overseer, Timekeepers, Mistaris and Workmen, present you with this bowl as a token of our gratitude”."
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 459.5,
+      "w": 206.67,
+      "h": 5.5,
+      "columns": 1,
+      "size": 9.5,
+      "gap": 0,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "italic": true,
+      "text": "Also in Issue 009: the map, and what things cost in Kenyan shillings."
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 218.17,
+      "y": 38,
+      "w": 1,
+      "h": 427,
+      "orientation": "v",
+      "thickness": 0.3
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 220.67,
+      "y": 38,
+      "w": 101.33,
+      "h": 7,
+      "text": "A CLARIFICATION",
+      "color": "red"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 220.67,
+      "y": 46,
+      "w": 101.33,
+      "h": 49,
+      "columns": 1,
+      "size": 9.4,
+      "leading": 1.4,
+      "gap": 0.4,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "The back page of Issue 007 promised you this issue, and it holds: the midnight is on page 1, the clerk’s letter and the taxi on page 4, the zeros in stone on page 6, the map on pages 8 and 9, Peak XV on page 10, and prices in rupees on page 14.\nOne sentence ran two moments together. It said that after Sucheta Kripalani sang Vande Mataram, Jawaharlal Nehru rose. In the record of that night the President, Rajendra Prasad, gave his address first, and the Assembly stood in silence for two minutes. Then Nehru rose. Page 1 tells it in that order."
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 220.67,
+      "y": 97,
+      "w": 101.33,
+      "h": 1,
+      "orientation": "horizontal",
+      "thickness": 0.3
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 220.67,
+      "y": 100,
+      "w": 101.33,
+      "h": 7,
+      "text": "LETTERS",
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 220.67,
+      "y": 108,
+      "w": 101.33,
+      "h": 32,
+      "columns": 1,
+      "size": 9.4,
+      "leading": 1.4,
+      "gap": 0.4,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "We read everything. If you know a true story about a country we have not yet visited, or have one to add, write to us at the address on our website. If a date, a name or a translation in this issue is wrong, we would rather hear it from you than from nobody. Letters chosen for print may be shortened, and we print a writer’s name and town unless asked not to."
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 220.67,
+      "y": 144,
+      "w": 101.33,
+      "h": 112,
+      "fill": "#f3eee2",
+      "border": 0
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 225.67,
+      "y": 149,
+      "w": 91.33,
+      "h": 7,
+      "text": "SUBSCRIBE, AND COLLECT EVERY EDITION",
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 225.67,
+      "y": 158,
+      "w": 91.33,
+      "h": 94,
+      "columns": 1,
+      "size": 11.5,
+      "leading": 1.5,
+      "gap": 0.55,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "One country. One newspaper. A month of extraordinary true stories, each printed with the date and the place it happened.\nThe World Post is published once a month on real newsprint, one country to an issue. The simplest way to keep every country is to subscribe. Twelve issues are delivered flat, each year’s map pages ready to pull out and pin up. The first year, one country a month: Japan, Egypt, Ireland, Mexico, Iceland, Italy, Peru, India, Kenya, China, Australia and Ethiopia.\nDetails of how to subscribe, and of gift subscriptions, are on our website."
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 220.67,
+      "y": 260,
+      "w": 101.33,
+      "h": 7,
+      "text": "HOW THIS PAPER IS MADE",
+      "color": "ink"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 220.67,
+      "y": 268,
+      "w": 101.33,
+      "h": 197,
+      "columns": 1,
+      "size": 9.4,
+      "leading": 1.4,
+      "gap": 0.4,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "text": "The World Post is written, checked and laid out once a month, one country at a time, on sixteen pages of 332 by 475 millimetres.\nEvery story is researched from the record: the documents themselves where they survive, the museums and libraries that hold them, the newspapers of the day and the scholars who have studied them. Where the sources disagree, or the evidence is thin, or we could not reach the document itself, the sentence says so. We print rumour as rumour, and legend as legend. Nothing in this issue depends on the month it was printed except the two dated panels on page 14. Where a translation is not credited to its translator, it is our own.\nThe pictures come from collections that have placed them in the public domain or released them under open licences, chiefly the Wellcome Collection and the Internet Archive, whose scans of old books and journals gave us many of them, with a drawing from the Cleveland Museum of Art. India protects photographs for decades, so every photograph here is old: the newest was printed in 1931. Otherwise, we drew. The maps and diagrams are drawn for the paper, chiefly from Natural Earth and from GeoNames, under the Creative Commons Attribution licence.\nWhere this issue came from, chiefly: the Constituent Assembly’s own record of 14 August 1947 (pages 1 and 2); Ramanujan’s Collected Papers, Cambridge, 1927 (page 4); Henry Yule in the Journal of the Asiatic Society of Bengal, 1844, and Joseph Hooker’s Himalayan Journals, 1854 (page 5); E. Hultzsch in Epigraphia Indica, 1892 (page 6); Burrard and Hayden’s sketch of the Himalaya, Calcutta, 1907 (page 10); T. G. Montgomerie in the Journal of the Royal Geographical Society, 1868 (page 11); Caroline Dall’s life of Anandibai Joshee, Boston, 1888 (page 12); Hobson-Jobson, 1886 and 1903 (page 13); and the Ain-i-Akbari in H. Blochmann’s translation, Calcutta, 1873 (pages 14 and 15).\nIssue 008 was researched and written in December 2026. The research notes and sources are kept with the issue; readers who want to see them can ask."
+     }
+    }
+   ]
   }
  ]
 }
