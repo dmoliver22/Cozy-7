@@ -366,3 +366,16 @@ The most useful first. Reason: off the network list, except where stated.
 5. **For the editor:** the borderless map, or thin lines with gaps? The two give different notes.
 6. **For the editor:** beheading in a headline on the front, or "executed"?
 7. The recipe needs one real test in a kitchen.
+
+## THIRD ROUND: the supper wedding, read at source (overrides 3a, "the scene to open on")
+
+- **Tsinghua University's news site**, https://www.tsinghua.edu.cn/info/2032/79038.htm (from 《清华逸事》, 1998; it quotes Chao's *Early Autobiography* and Hu Shi's own memory of the night). Opened and read. In it:
+  - Both had got out of engagements that their families had made (he: more than ten years; she "had it dissolved").
+  - Hu Shi himself told them to do the least that would be legal: two witnesses to sign, and a forty-cent stamp (贴四毛钱印花，才算合法).
+  - Hu Shi: Chao rang and asked whether he was free "tomorrow evening" at 49 Xiaoyabao Lane, with Miss Yang and another friend, Miss Zhu Chunguo (style of 朱徵; a doctor). "I guessed what it was." To be ready for anything he took a *Dream of the Red Chamber* with his notes, beautifully wrapped like a present; "in case I had guessed wrong, I put a layer of ordinary paper outside it". Supper: four dishes, cooked by Miss Yang. After it Chao took out a paper written by hand and said that he and she would be greatly honoured if Dr Zhu and Hu would sign as witnesses. "And so they were married. I was the first to give them a present."
+  - Chao: about 400 notices sent. They said that by the time this arrived the two would have been married on 1 June 1921 at 3 p.m., 120° E mean solar standard time. "At the time given for the wedding we were in fact at the post office, posting the notices and the photographs."
+  - No presents, with two exceptions: letters, poems and prose, or music; gifts to the Science Society of China. His favourite aunt (我最喜欢的姑妈) sent a basket of flowers. He did not listen to his wife, and sent it back, because it was neither writing nor music. "I have regretted it ever since."
+  - The *Morning Post* next day, in extra large type: "A New-Style Wedding of New People". Bertrand Russell, asked whether it was too conservative: "radical enough". Prof. van Biesbroeck (比斯布罗克) of Yerkes Observatory, Williams Bay, Wisconsin, put the English notice on the notice board so that his colleagues could look up what had happened in the heavens at that moment.
+  - She died in March 1981, he in February 1982. Both said: "We have quarrelled for fifty-five years, and lived most of a century in harmony" (our translation).
+- Also read: epaper.gmw.cn (Guangming Daily), 10 February 2023; chinanews.com.cn, 6 May 2011: the same facts, the same four dishes and forty cents. The Paper (forward_14374207) says that both guests were taken by surprise: Hu Shi's own memory says that he had guessed. Follow Hu Shi.
+- **The seventh egg** (americantable.org, first edition 1945): when two eggs collide only one breaks, so a seventh is needed to break the sixth. So **six are broken and the seventh is whole**.

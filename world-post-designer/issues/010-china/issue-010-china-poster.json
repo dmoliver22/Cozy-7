@@ -14,10 +14,10 @@
  "accent": "#B5121B",
  "pages": [
   {
-   "id": "4osnkx9q44s",
+   "id": "8m39a171qdh",
    "blocks": [
     {
-     "id": "vjd7w9io44a",
+     "id": "wz3axllwqd6",
      "type": "masthead",
      "x": 10,
      "y": 10,
@@ -35,7 +35,7 @@
      "color": "ink"
     },
     {
-     "id": "4i0wtdvg44a",
+     "id": "716xt2vlqd6",
      "type": "box",
      "x": 10,
      "y": 55.5,
@@ -51,7 +51,7 @@
      "frame": "none"
     },
     {
-     "id": "rd5vfdo544a",
+     "id": "o7tfdk0qqd6",
      "type": "image",
      "x": 180,
      "y": 65,
@@ -72,7 +72,7 @@
      "naturalH": 17600
     },
     {
-     "id": "7wal0s2344s",
+     "id": "wguqtw0jqdh",
      "type": "headline",
      "x": 18,
      "y": 58,
@@ -91,7 +91,7 @@
      "fit": false
     },
     {
-     "id": "ize08wwp44s",
+     "id": "vq90vee6qdh",
      "type": "deck",
      "x": 19,
      "y": 318,
@@ -107,7 +107,7 @@
      "color": "#faf4e6"
     },
     {
-     "id": "v1a4rj2v44s",
+     "id": "khbk1ebdqdh",
      "type": "body",
      "x": 19,
      "y": 424,
@@ -131,7 +131,7 @@
      "align": "left"
     },
     {
-     "id": "00xldgwf44s",
+     "id": "iinm6muxqdh",
      "type": "headline",
      "x": 10,
      "y": 443,
@@ -150,7 +150,7 @@
      "fit": false
     },
     {
-     "id": "4wsf93wd44s",
+     "id": "kok6m2urqdh",
      "type": "headline",
      "x": 114,
      "y": 443,
@@ -169,7 +169,7 @@
      "fit": false
     },
     {
-     "id": "3bw05lme44s",
+     "id": "mqn8uwf5qdh",
      "type": "headline",
      "x": 236,
      "y": 443,
@@ -190,10 +190,10 @@
    ]
   },
   {
-   "id": "5zgq0bv046d",
+   "id": "vc37ut5lqec",
    "blocks": [
     {
-     "id": "hu4ft32w44s",
+     "id": "isfooaikqdh",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -209,7 +209,7 @@
      "color": "ink"
     },
     {
-     "id": "4ssp3id544s",
+     "id": "c27cszksqdh",
      "type": "headline",
      "x": 10,
      "y": 18,
@@ -228,7 +228,7 @@
      "fit": true
     },
     {
-     "id": "mquf95nk44s",
+     "id": "8esdfehnqdh",
      "type": "image",
      "x": 10,
      "y": 92,
@@ -249,7 +249,7 @@
      "naturalH": 9399
     },
     {
-     "id": "yfrupchm46d",
+     "id": "a9kytuhvqec",
      "type": "body",
      "x": 10,
      "y": 289,
@@ -272,7 +272,7 @@
      "hyphens": false
     },
     {
-     "id": "p5sjayod46d",
+     "id": "5lyqun6uqec",
      "type": "body",
      "x": 10,
      "y": 303,
@@ -296,10 +296,10 @@
    ]
   },
   {
-   "id": "odou462j46d",
+   "id": "p98br2mgqfn",
    "blocks": [
     {
-     "id": "mnlj3ac346d",
+     "id": "r1p7cskmqec",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -307,20 +307,347 @@
      "h": 7,
      "locked": false,
      "left": "The World Post",
-     "center": "",
+     "center": "Learn to count to six in Chinese. Then tell somebody these.",
      "right": "{Destination} {page}",
      "size": 8.4,
      "style": "poster",
      "rule": "top",
      "color": "ink"
+    },
+    {
+     "id": "em2302ojqec",
+     "type": "box",
+     "x": 10,
+     "y": 18,
+     "w": 142,
+     "h": 224,
+     "locked": false,
+     "fill": "#B5121B",
+     "fillAccent": false,
+     "shape": "rect",
+     "border": 0,
+     "borderColor": "ink",
+     "pattern": "none",
+     "frame": "none"
+    },
+    {
+     "id": "jwh2pyt4qec",
+     "type": "image",
+     "x": 14,
+     "y": 22,
+     "w": 134,
+     "h": 206.29,
+     "locked": false,
+     "src": "issues/010-china/images/n03-bones.svg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 6432,
+     "naturalH": 9946
+    },
+    {
+     "id": "w0wsm1ghqf5",
+     "type": "body",
+     "x": 14,
+     "y": 231,
+     "w": 134,
+     "h": 8,
+     "locked": false,
+     "text": "A chart for examining bones, from a Chinese surgeon’s book of 1818. Wellcome Collection",
+     "size": 8.4,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "#faf4e6",
+     "hyphens": false
+    },
+    {
+     "id": "ocs57nwsqf5",
+     "type": "image",
+     "x": 10,
+     "y": 18,
+     "w": 312,
+     "h": 447,
+     "locked": false,
+     "src": "issues/010-china/images/n03-count.svg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 14976,
+     "naturalH": 21394
+    },
+    {
+     "id": "72r1j8e8qfm",
+     "type": "headline",
+     "x": 190,
+     "y": 18,
+     "w": 132,
+     "h": 52,
+     "locked": false,
+     "text": "Seventy sickles lay\non the ground. The\nflies chose one.",
+     "size": 45,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 1.05,
+     "color": "ink",
+     "fit": false
+    },
+    {
+     "id": "i0ai5y3tqfm",
+     "type": "body",
+     "x": 158,
+     "y": 70,
+     "w": 164,
+     "h": 66,
+     "locked": false,
+     "text": "A man was found dead beside a road, with a sickle’s wounds all over him. Nothing had been stolen. Had he an enemy? No, said his wife. But a neighbour had come to borrow money, and had been refused.\nThe official told the whole neighbourhood to bring in their sickles, and had them laid on the ground, seventy or eighty of them. The day was hot. The flies flew about, and then they settled on one sickle. Whose is this? he asked. “The sickles of the others in the crowd had no flies.” It is in a handbook for coroners from about 1247.",
+     "size": 14.6,
+     "leading": 1.3,
+     "columns": 2,
+     "gutter": 5,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "ink"
+    },
+    {
+     "id": "hubvgd9rqfm",
+     "type": "headline",
+     "x": 189,
+     "y": 139,
+     "w": 133,
+     "h": 52,
+     "locked": false,
+     "text": "He gave them all\ndinner. Then he\nknew who did it.",
+     "size": 45,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 1.05,
+     "color": "ink",
+     "fit": false
+    },
+    {
+     "id": "aleb9z1sqfm",
+     "type": "body",
+     "x": 158,
+     "y": 191,
+     "w": 164,
+     "h": 51,
+     "locked": false,
+     "text": "Two boats’ crews had been in a fight, and a man was dead. The coroner made every one of them sit down and eat in front of him. When they had finished he let them all go, except for one.\n“You are the man!” he shouted. The dead man had been struck on his right side, “and you alone ate your rice with your left hand”. The man confessed.",
+     "size": 14.6,
+     "leading": 1.3,
+     "columns": 2,
+     "gutter": 5,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "ink"
+    },
+    {
+     "id": "g8b04f0cqfm",
+     "type": "headline",
+     "x": 40,
+     "y": 249,
+     "w": 123,
+     "h": 34,
+     "locked": false,
+     "text": "The guards did not dare\nto look in her hat.",
+     "size": 34.5,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 1.05,
+     "color": "ink",
+     "fit": false
+    },
+    {
+     "id": "ak64eknlqfn",
+     "type": "body",
+     "x": 10,
+     "y": 281,
+     "w": 153,
+     "h": 74,
+     "locked": false,
+     "text": "Nobody was allowed to take silkworms out of China. So, says an old tale, when a Chinese princess was to marry the king of Khotan, he sent her a message. If she wanted silk robes in her new home, she had better bring the worms.\nShe hid them in the lining of her headdress, which the chief of the frontier guards “did not dare to examine”. As queen she had a law cut in stone: no cocoon might be used until the moth had flown out of it. It is a legend. But somebody painted it on a board, and there a servant is still pointing at the hat.",
+     "size": 14.6,
+     "leading": 1.3,
+     "columns": 2,
+     "gutter": 5,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "ink"
+    },
+    {
+     "id": "xf4k3z9vqfn",
+     "type": "headline",
+     "x": 199,
+     "y": 249,
+     "w": 123,
+     "h": 34,
+     "locked": false,
+     "text": "He killed the witch for\nbeing wrong. Was she?",
+     "size": 34.5,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 1.05,
+     "color": "ink",
+     "fit": false
+    },
+    {
+     "id": "4h61tsahqfn",
+     "type": "body",
+     "x": 169,
+     "y": 281,
+     "w": 153,
+     "h": 74,
+     "locked": false,
+     "text": "In 581 BC the ruler of Jin dreamt of a demon, and sent for a witch. You will not live, she said, to taste the new wheat. In the sixth month they cooked him the new wheat. He called for the witch, showed her the bowl, and had her put to death.\nHe was about to eat when “he felt it necessary to go to the privy, into which he fell, and so died”. That morning a servant had dreamt of carrying him up to heaven. At noon he carried him out of the privy. Then, says the chronicle, they buried the servant with him, alive.",
+     "size": 14.6,
+     "leading": 1.3,
+     "columns": 2,
+     "gutter": 5,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "ink"
+    },
+    {
+     "id": "d4uqej63qfn",
+     "type": "headline",
+     "x": 40,
+     "y": 360,
+     "w": 123,
+     "h": 34,
+     "locked": false,
+     "text": "Homework, AD 710:\n“Please let us go home.”",
+     "size": 34.5,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 1.05,
+     "color": "ink",
+     "fit": false
+    },
+    {
+     "id": "rxr9yeipqfn",
+     "type": "body",
+     "x": 10,
+     "y": 392,
+     "w": 153,
+     "h": 73,
+     "locked": false,
+     "text": "In 710, in the desert oasis of Turfan, a boy of twelve called Bu Tianshou copied out five metres of Confucius. At the end he wrote a rhyme. My writing’s done today, sir, so do not say I’m slow. Tomorrow is a holiday. Please, sir, let us go.\nHe could not spell all of it. For two of the words he put others that sound the same, so what the teacher read was this: sir, do not salt pond, tomorrow is merchant day. Scholars forgive him. The old notes that he copied with his Confucius had been lost for centuries.",
+     "size": 14.6,
+     "leading": 1.3,
+     "columns": 2,
+     "gutter": 5,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "ink"
+    },
+    {
+     "id": "1drvnijeqfn",
+     "type": "headline",
+     "x": 199,
+     "y": 360,
+     "w": 123,
+     "h": 34,
+     "locked": false,
+     "text": "Mother, send money.\n“Urgent, urgent, urgent.”",
+     "size": 34.5,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 1.05,
+     "color": "ink",
+     "fit": false
+    },
+    {
+     "id": "bdxmn21xqfn",
+     "type": "body",
+     "x": 169,
+     "y": 392,
+     "w": 153,
+     "h": 73,
+     "locked": false,
+     "text": "Heifu and Jing were brothers, and soldiers in the army that was making the first empire of China. In about 223 BC they wrote home, on strips of wood. Was mother well? Then Jing came to the point. He needed good cloth, and five or six hundred coins. He had spent Yuan Bai’s money. “If the family sends nothing, I am dead.”\nThe letters turned up in 1975, in a grave near their home. The man in it may have been the brother they wrote to. Whether Heifu and Jing ever came back, nobody knows.",
+     "size": 14.6,
+     "leading": 1.3,
+     "columns": 2,
+     "gutter": 5,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "ink"
     }
    ]
   },
   {
-   "id": "dlfr0dva46l",
+   "id": "5a7obwr3qfy",
    "blocks": [
     {
-     "id": "h7tq1a7c46d",
+     "id": "9xf6ixxcqfn",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -336,7 +663,7 @@
      "color": "ink"
     },
     {
-     "id": "y498qneu46d",
+     "id": "2wfemijrqfn",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -352,7 +679,7 @@
      "frame": "none"
     },
     {
-     "id": "dlsrf4fu46d",
+     "id": "ci6tu9p2qfn",
      "type": "image",
      "x": 10,
      "y": 70,
@@ -373,7 +700,7 @@
      "naturalH": 14400
     },
     {
-     "id": "m8d7yrek46l",
+     "id": "660hx85xqfy",
      "type": "headline",
      "x": 18,
      "y": 22,
@@ -392,7 +719,7 @@
      "fit": true
     },
     {
-     "id": "f8a4jfzf46l",
+     "id": "zlsridcdqfy",
      "type": "headline",
      "x": 236,
      "y": 264,
@@ -411,7 +738,7 @@
      "fit": false
     },
     {
-     "id": "rjbv3ck146l",
+     "id": "t9aigebpqfy",
      "type": "body",
      "x": 237.5,
      "y": 322,
@@ -434,7 +761,7 @@
      "hyphens": false
     },
     {
-     "id": "u1y9xnyp46l",
+     "id": "uvjfj4a4qfy",
      "type": "body",
      "x": 18,
      "y": 362,
@@ -456,7 +783,7 @@
      "color": "#faf4e6"
     },
     {
-     "id": "9fyc1fe746l",
+     "id": "6qsy3usdqfy",
      "type": "body",
      "x": 18,
      "y": 456.5,
@@ -481,10 +808,10 @@
    ]
   },
   {
-   "id": "3uccfs9647i",
+   "id": "hvy8ic06qgu",
    "blocks": [
     {
-     "id": "qucmoioc46l",
+     "id": "qaqimmkmqfy",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -500,7 +827,7 @@
      "color": "ink"
     },
     {
-     "id": "xrsvb42i46l",
+     "id": "5sy5s6cjqfy",
      "type": "headline",
      "x": 10,
      "y": 18,
@@ -519,7 +846,7 @@
      "fit": true
     },
     {
-     "id": "mifvexp746l",
+     "id": "7qz86eyfqfy",
      "type": "image",
      "x": 21,
      "y": 172,
@@ -540,7 +867,7 @@
      "naturalH": 13920
     },
     {
-     "id": "962nybti47i",
+     "id": "pkzmvnljqgu",
      "type": "body",
      "x": 10,
      "y": 86,
@@ -562,7 +889,7 @@
      "color": "ink"
     },
     {
-     "id": "8i7se8s247i",
+     "id": "k55pzqv6qgu",
      "type": "body",
      "x": 10,
      "y": 440,
@@ -587,10 +914,10 @@
    ]
   },
   {
-   "id": "pq6pxb2p48s",
+   "id": "jgzdw8m9qht",
    "blocks": [
     {
-     "id": "o0ap1m2i47i",
+     "id": "wt08vbg8qgu",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -606,7 +933,7 @@
      "color": "ink"
     },
     {
-     "id": "ejmkkv1247i",
+     "id": "jcuuffbkqgu",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -627,7 +954,7 @@
      "naturalH": 12677
     },
     {
-     "id": "61p0p4l948s",
+     "id": "wiquztfbqht",
      "type": "body",
      "x": 10,
      "y": 284,
@@ -650,7 +977,7 @@
      "hyphens": false
     },
     {
-     "id": "nof7yccb48s",
+     "id": "fnoba9rxqht",
      "type": "headline",
      "x": 10,
      "y": 291,
@@ -669,7 +996,7 @@
      "fit": true
     },
     {
-     "id": "xbfpt4xm48s",
+     "id": "vox8vt2lqht",
      "type": "headline",
      "x": 10,
      "y": 311,
@@ -688,7 +1015,7 @@
      "fit": true
     },
     {
-     "id": "fc0fd55348s",
+     "id": "88wqrmz4qht",
      "type": "body",
      "x": 10,
      "y": 362,
@@ -712,10 +1039,10 @@
    ]
   },
   {
-   "id": "tpkvdd3t4ba",
+   "id": "zryi9jhkqjm",
    "blocks": [
     {
-     "id": "hykesi5t48s",
+     "id": "e9sodja5qht",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -731,7 +1058,7 @@
      "color": "ink"
     },
     {
-     "id": "bq2trd6o48s",
+     "id": "3uy5clpnqht",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -747,7 +1074,7 @@
      "frame": "none"
     },
     {
-     "id": "qpirw1t948s",
+     "id": "zcvxusioqht",
      "type": "image",
      "x": 10,
      "y": 86,
@@ -768,7 +1095,7 @@
      "naturalH": 3496
     },
     {
-     "id": "ga4i45pi4ba",
+     "id": "n967h6rgqjm",
      "type": "headline",
      "x": 18,
      "y": 21,
@@ -787,7 +1114,7 @@
      "fit": true
     },
     {
-     "id": "svxwlkwq4ba",
+     "id": "u8uz90o8qjm",
      "type": "headline",
      "x": 234,
      "y": 378,
@@ -806,7 +1133,7 @@
      "fit": false
     },
     {
-     "id": "iuu9qr844ba",
+     "id": "2v426pelqjm",
      "type": "body",
      "x": 18,
      "y": 271,
@@ -828,7 +1155,7 @@
      "color": "#faf4e6"
     },
     {
-     "id": "a9p5s4bg4ba",
+     "id": "iiejjah9qjm",
      "type": "body",
      "x": 18,
      "y": 457,
@@ -853,10 +1180,10 @@
    ]
   },
   {
-   "id": "k3fddqhj4ba",
+   "id": "ck7119tmqjm",
    "blocks": [
     {
-     "id": "kmncqduz4ba",
+     "id": "b26whrnvqjm",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -874,10 +1201,10 @@
    ]
   },
   {
-   "id": "us60207f4ba",
+   "id": "a6d55cc9qjm",
    "blocks": [
     {
-     "id": "20b6pwdx4ba",
+     "id": "micgcf66qjm",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -895,10 +1222,10 @@
    ]
   },
   {
-   "id": "5c11jmnm4cx",
+   "id": "uxwjbf13qlo",
    "blocks": [
     {
-     "id": "ycvne56d4ba",
+     "id": "cqxdw0hsqjm",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -914,7 +1241,7 @@
      "color": "ink"
     },
     {
-     "id": "x2qel6l64ba",
+     "id": "oge25xmaqjm",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -935,7 +1262,7 @@
      "naturalH": 3871
     },
     {
-     "id": "rv8ytb7d4cx",
+     "id": "mgkbfvrrqlo",
      "type": "headline",
      "x": 18,
      "y": 24,
@@ -954,7 +1281,7 @@
      "fit": true
     },
     {
-     "id": "mdhkjb9d4cx",
+     "id": "bxztfxrgqlo",
      "type": "deck",
      "x": 18,
      "y": 90,
@@ -970,7 +1297,7 @@
      "color": "ink"
     },
     {
-     "id": "exjlqjn24cx",
+     "id": "wosl9mlzqlo",
      "type": "body",
      "x": 32,
      "y": 118,
@@ -992,7 +1319,7 @@
      "color": "ink"
     },
     {
-     "id": "w1slaxem4cx",
+     "id": "3pgxjxn1qlo",
      "type": "body",
      "x": 69,
      "y": 184,
@@ -1014,7 +1341,7 @@
      "color": "ink"
     },
     {
-     "id": "g2pq9y3o4cx",
+     "id": "hfprjz9yqlo",
      "type": "body",
      "x": 107,
      "y": 257,
@@ -1036,7 +1363,7 @@
      "color": "ink"
     },
     {
-     "id": "tws9t1vr4cx",
+     "id": "4pe89yheqlo",
      "type": "body",
      "x": 18,
      "y": 445,
@@ -1061,10 +1388,10 @@
    ]
   },
   {
-   "id": "mw1vzbto4ea",
+   "id": "qg36sx6gqmv",
    "blocks": [
     {
-     "id": "4w8c06gw4cx",
+     "id": "suy8nb1tqlo",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1080,7 +1407,7 @@
      "color": "ink"
     },
     {
-     "id": "qm6aybmk4cx",
+     "id": "hy7k46r6qlo",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -1101,7 +1428,7 @@
      "naturalH": 21454
     },
     {
-     "id": "mh28ihpm4dj",
+     "id": "s58e6lvhqm6",
      "type": "headline",
      "x": 18,
      "y": 21,
@@ -1121,7 +1448,7 @@
      "maxSize": 96
     },
     {
-     "id": "tqtk4ri04dj",
+     "id": "219vl89cqm6",
      "type": "headline",
      "x": 18,
      "y": 224,
@@ -1140,7 +1467,7 @@
      "fit": true
     },
     {
-     "id": "mf0rmh4x4dj",
+     "id": "l4nwuftuqm6",
      "type": "body",
      "x": 18,
      "y": 262,
@@ -1162,7 +1489,7 @@
      "color": "ink"
     },
     {
-     "id": "d7li2m004dj",
+     "id": "wxqjzabhqm6",
      "type": "image",
      "x": 18,
      "y": 388,
@@ -1183,7 +1510,7 @@
      "naturalH": 3397
     },
     {
-     "id": "u2n7vh234ea",
+     "id": "mralf7neqmu",
      "type": "headline",
      "x": 134,
      "y": 397,
@@ -1202,7 +1529,7 @@
      "fit": false
     },
     {
-     "id": "vfiybh744ea",
+     "id": "dcwblse8qmv",
      "type": "body",
      "x": 134,
      "y": 432,
@@ -1224,7 +1551,7 @@
      "color": "ink"
     },
     {
-     "id": "b2hf47q34ea",
+     "id": "aowq3861qmv",
      "type": "body",
      "x": 134,
      "y": 455,
@@ -1249,10 +1576,10 @@
    ]
   },
   {
-   "id": "jii91y3l4go",
+   "id": "t1zna9fmqoy",
    "blocks": [
     {
-     "id": "ehj0eukq4ea",
+     "id": "l7gkt8dxqmv",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1268,7 +1595,7 @@
      "color": "ink"
     },
     {
-     "id": "bb7s64hx4ea",
+     "id": "9h98m671qmv",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -1284,7 +1611,7 @@
      "frame": "none"
     },
     {
-     "id": "dwxx4ars4ea",
+     "id": "v07bf702qmv",
      "type": "headline",
      "x": 18,
      "y": 21,
@@ -1304,7 +1631,7 @@
      "maxSize": 108
     },
     {
-     "id": "5vgxx7754ea",
+     "id": "cz2u11c3qmv",
      "type": "image",
      "x": 18,
      "y": 143,
@@ -1325,7 +1652,7 @@
      "naturalH": 8393
     },
     {
-     "id": "4v5ur7c54fb",
+     "id": "khbjdsxsqnp",
      "type": "body",
      "x": 18,
      "y": 322,
@@ -1347,7 +1674,7 @@
      "color": "#faf4e6"
     },
     {
-     "id": "0pyzt1zq4fb",
+     "id": "52lfu0ppqnp",
      "type": "headline",
      "x": 186,
      "y": 324,
@@ -1366,7 +1693,7 @@
      "fit": true
     },
     {
-     "id": "aux6va804fb",
+     "id": "oo1h3fqbqnp",
      "type": "image",
      "x": 180,
      "y": 355,
@@ -1387,7 +1714,7 @@
      "naturalH": 840
     },
     {
-     "id": "k4fwim8t4go",
+     "id": "s6u7dyteqoy",
      "type": "body",
      "x": 186,
      "y": 404,
@@ -1409,7 +1736,7 @@
      "color": "#faf4e6"
     },
     {
-     "id": "0h2m90nb4go",
+     "id": "fnkkovyoqoy",
      "type": "body",
      "x": 186,
      "y": 445,
@@ -1434,10 +1761,10 @@
    ]
   },
   {
-   "id": "qsjjnqiv4hs",
+   "id": "cqayig66qpx",
    "blocks": [
     {
-     "id": "0udyhzqu4go",
+     "id": "zffge8plqoy",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1453,7 +1780,7 @@
      "color": "ink"
     },
     {
-     "id": "kfdb7cu94go",
+     "id": "bwg01akwqoy",
      "type": "headline",
      "x": 18,
      "y": 20,
@@ -1472,7 +1799,7 @@
      "fit": true
     },
     {
-     "id": "vyupr68m4go",
+     "id": "6c1gadbwqoy",
      "type": "image",
      "x": 22,
      "y": 75,
@@ -1493,7 +1820,7 @@
      "naturalH": 13296
     },
     {
-     "id": "sicsdomi4hh",
+     "id": "fyec4cniqpn",
      "type": "image",
      "x": 12,
      "y": 360,
@@ -1514,7 +1841,7 @@
      "naturalH": 4736
     },
     {
-     "id": "i46nfqy94hn",
+     "id": "hazj3qsoqps",
      "type": "image",
      "x": 308,
      "y": 360,
@@ -1535,7 +1862,7 @@
      "naturalH": 4736
     },
     {
-     "id": "z9s7zxpf4hs",
+     "id": "i5c27m3vqpx",
      "type": "headline",
      "x": 34,
      "y": 356,
@@ -1554,14 +1881,14 @@
      "fit": true
     },
     {
-     "id": "u2586afw4hs",
+     "id": "ljxgrhagqpx",
      "type": "body",
      "x": 34,
      "y": 381,
      "w": 264,
      "h": 74,
      "locked": false,
-     "text": "“One cat, black and spotted. It used to live in the West, in front of the buddhas. Tripitaka brought it home and raised it, to guard the holy books. It is sold by So-and-so to a neighbour, and the money has been paid.\nFrom now on the cat shall patrol the grain and never tire. It shall catch the thieving rats and never rest. It shall not hurt the hens or the other animals. It shall not steal food of any kind. It shall stay at home day and night and look after things. It shall not wander off to the east side or the west. If it breaks these rules and runs away, it shall be brought into the hall and whipped.”\nThis was printed in a Chinese almanac about seven hundred years ago. There were contracts for buying other animals too. Only the cat’s had a portrait, a list of rules and two gods: the King Father of the East, to see that it did not go south, and the Queen Mother of the West, to see that it did not stray north.\nA later almanac explains how to get the cat home. Carry it in a bucket or a bag, and let nobody see. Have it bow to the hall and to the stove. Plant a chopstick in a heap of earth, so that it will not dirty the house. Then put it to bed.\nA few hundred years later the contract is hardly to be found in the almanacs. Perhaps, says the historian Li Renyuan, people had failed for so long that they gave up, and became the cat’s slaves.",
+     "text": "“One cat, black and spotted. It used to live in the West, in front of the buddhas. The monk Tripitaka brought it home and raised it, to guard the holy books. It is sold by So-and-so to a neighbour, and the money has been paid.\nFrom now on the cat shall patrol the grain and never tire. It shall catch the thieving rats and never rest. It shall not hurt the hens or the other animals. It shall not steal food of any kind. It shall stay at home day and night and look after things. It shall not wander off to the east side or the west. If it breaks these rules and runs away, it shall be brought into the hall and whipped.”\nThis was printed in a Chinese almanac about seven hundred years ago. There were contracts for buying other animals too. Only the cat’s had a portrait, a list of rules and two gods: the King Father of the East, to see that it did not go south, and the Queen Mother of the West, to see that it did not stray north.\nA later almanac explains how to get the cat home. Carry it in a bucket or a bag, and let nobody see. Have it bow to the hall and to the stove. Plant a chopstick in a heap of earth, so that it will not dirty the house. Then put it to bed.\nA few hundred years later the contract is hardly to be found in the almanacs. Perhaps, says the historian Li Renyuan, people had failed for so long that they gave up, and became the cat’s slaves.",
      "size": 13,
      "leading": 1.29,
      "columns": 4,
@@ -1576,7 +1903,7 @@
      "color": "ink"
     },
     {
-     "id": "g70bk7u44hs",
+     "id": "a9hd8g1fqpx",
      "type": "body",
      "x": 34,
      "y": 456,
@@ -1601,10 +1928,493 @@
    ]
   },
   {
-   "id": "jhwh6ghb4hs",
+   "id": "iuepcqwyqt6",
    "blocks": [
     {
-     "id": "hn4nmdvc4hs",
+     "id": "slzizpvsqpx",
+     "type": "folio",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 7,
+     "locked": false,
+     "left": "The World Post",
+     "center": "Come hungry. Bring a pen.",
+     "right": "{Destination} {page}",
+     "size": 8.4,
+     "style": "poster",
+     "rule": "top",
+     "color": "ink"
+    },
+    {
+     "id": "i0t9le4cqpx",
+     "type": "headline",
+     "x": 10,
+     "y": 18,
+     "w": 312,
+     "h": 62,
+     "locked": false,
+     "text": "Two friends came to supper.\nIt turned out to be the wedding.",
+     "size": 40,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 1.09,
+     "color": "ink",
+     "fit": true
+    },
+    {
+     "id": "jru8o6rkqpx",
+     "type": "body",
+     "x": 10,
+     "y": 84,
+     "w": 312,
+     "h": 80,
+     "locked": false,
+     "text": "Buwei Yang, a doctor, and Yuen Ren Chao, a scholar of languages, had each got out of a marriage that their families had arranged. Now they wanted to marry each other, with no wedding at all. Their friend Hu Shi told them the least that the law would take: two witnesses, and a forty-cent stamp.\nThen one day Chao rang him up. Was he free for supper tomorrow? Hu Shi had a suspicion. He took a famous novel, with his own notes in it, and wrapped it beautifully, as a present. Then he wrapped it again in plain paper, in case he was wrong.\nIt was 1 June 1921, in Peking. The other guest was a Dr Zhu. Dr Yang had cooked four dishes herself. When they had eaten, Chao took out a sheet of paper, written by hand, and said how honoured they would be if their two guests would sign it. And so they were married.\nSome four hundred friends got a notice in the post. By the time this reaches you, it said, we shall have been married, at three o’clock in the afternoon. (At three o’clock they were at the post office, sending off the notices.) No presents, it said, but for letters, poems and music. His favourite aunt sent a basket of flowers. It was not writing, and it was not music, so he sent it back. His wife had told him not to. He was sorry about it ever after.",
+     "size": 14.5,
+     "leading": 1.3,
+     "columns": 4,
+     "gutter": 6,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "ink"
+    },
+    {
+     "id": "ybsv46xvqpx",
+     "type": "image",
+     "x": 10,
+     "y": 167,
+     "w": 312,
+     "h": 84,
+     "locked": false,
+     "src": "issues/010-china/images/n14-eggs.svg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 14976,
+     "naturalH": 4027
+    },
+    {
+     "id": "94up87ywqt6",
+     "type": "headline",
+     "x": 10,
+     "y": 253.5,
+     "w": 312,
+     "h": 15,
+     "locked": false,
+     "text": "He could cook one dish. For six eggs, he needed [red]seven.[/]",
+     "size": 39.6,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 1.04,
+     "color": "ink",
+     "fit": false
+    },
+    {
+     "id": "918bpz4oqt6",
+     "type": "body",
+     "x": 10,
+     "y": 272,
+     "w": 150,
+     "h": 87,
+     "locked": false,
+     "text": "In 1945 Dr Yang Chao, as she now was, published a cookbook in New York. In all of it she let her husband have one recipe, stirred eggs, “the only dish my husband cooks well”. He wrote it like a professor. Open the eggs, he says, by knocking one against another. But when two eggs collide only one of them breaks. So for six eggs you will need a seventh, to break the sixth.\nHow do you know when it is good? “Observe the person served.” He should utter “a voiced bilabial nasal consonant with a slow falling intonation”. That is a linguist’s way of writing Mmm.",
+     "size": 15.8,
+     "leading": 1.31,
+     "columns": 2,
+     "gutter": 6,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "ink"
+    },
+    {
+     "id": "tr896lniqt6",
+     "type": "body",
+     "x": 10,
+     "y": 360,
+     "w": 150,
+     "h": 5,
+     "locked": false,
+     "text": "How to Cook and Eat in Chinese, by Buwei Yang Chao. The eggs are drawn at their actual size",
+     "size": 8.4,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "ink",
+     "hyphens": false
+    },
+    {
+     "id": "xn1z7nkfqt6",
+     "type": "headline",
+     "x": 172,
+     "y": 271,
+     "w": 150,
+     "h": 10,
+     "locked": false,
+     "text": "Eggs and tomatoes, for four, with rice",
+     "size": 24,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 0.92,
+     "color": "ink",
+     "fit": false
+    },
+    {
+     "id": "sked9thjqt6",
+     "type": "body",
+     "x": 172,
+     "y": 283,
+     "w": 150,
+     "h": 82,
+     "locked": false,
+     "text": "4 eggs · 500 g ripe tomatoes · 1 spring onion · 3 spoons of oil · ¾ teaspoon salt · 2 teaspoons sugar\nBeat the eggs with a third of the salt. Cut the tomatoes into wedges. Heat two spoons of oil until it shimmers, pour in the eggs, push them about in big soft pieces, and take them out when they are just set. In goes the last of the oil, then the tomatoes (stand back, they spit), the sugar and the rest of the salt. Give them three or four minutes, until they swim. Put the eggs back for half a minute. Scatter the onion. For the very young, the old, or anyone pregnant, cook the eggs right through.",
+     "size": 14.4,
+     "leading": 1.31,
+     "columns": 2,
+     "gutter": 6,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "ink"
+    },
+    {
+     "id": "kk5cwb8iqt6",
+     "type": "box",
+     "x": 10,
+     "y": 367,
+     "w": 312,
+     "h": 98,
+     "locked": false,
+     "fill": "#B5121B",
+     "fillAccent": false,
+     "shape": "rect",
+     "border": 0,
+     "borderColor": "ink",
+     "pattern": "none",
+     "frame": "none"
+    },
+    {
+     "id": "ow7g2aocqt6",
+     "type": "headline",
+     "x": 15,
+     "y": 370,
+     "w": 302,
+     "h": 14,
+     "locked": false,
+     "text": "October. Please keep four Fridays free.",
+     "size": 34,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 0.92,
+     "color": "#faf4e6",
+     "fit": false
+    },
+    {
+     "id": "4fwf5f9dqt6",
+     "type": "headline",
+     "x": 15,
+     "y": 384.5,
+     "w": 40,
+     "h": 30,
+     "locked": false,
+     "text": "8",
+     "size": 92,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 0.9,
+     "color": "#faf4e6",
+     "fit": false
+    },
+    {
+     "id": "o5xn9mmjqt6",
+     "type": "body",
+     "x": 31,
+     "y": 391.5,
+     "w": 54,
+     "h": 22,
+     "locked": false,
+     "text": "The ninth day of the ninth month",
+     "size": 13,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "#faf4e6",
+     "hyphens": false,
+     "align": "left"
+    },
+    {
+     "id": "n0m2qvlbqt6",
+     "type": "body",
+     "x": 15,
+     "y": 415,
+     "w": 69,
+     "h": 48,
+     "locked": false,
+     "text": "Climb a hill. China has done it on this day for well over a thousand years. Wang Wei, a homesick boy, once pictured his brothers up there, “each with his sprig of dogwood, and one too few”. So ring up the one who is missing.",
+     "size": 13.2,
+     "leading": 1.29,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "#faf4e6"
+    },
+    {
+     "id": "pdw20kr6qt6",
+     "type": "headline",
+     "x": 91,
+     "y": 384.5,
+     "w": 40,
+     "h": 30,
+     "locked": false,
+     "text": "15",
+     "size": 92,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 0.9,
+     "color": "#faf4e6",
+     "fit": false
+    },
+    {
+     "id": "8ttx949jqt6",
+     "type": "body",
+     "x": 121,
+     "y": 391.5,
+     "w": 40,
+     "h": 22,
+     "locked": false,
+     "text": "The full Moon, with a friend",
+     "size": 13,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "#faf4e6",
+     "hyphens": false,
+     "align": "left"
+    },
+    {
+     "id": "rczibf8bqt6",
+     "type": "body",
+     "x": 91,
+     "y": 415,
+     "w": 69,
+     "h": 48,
+     "locked": false,
+     "text": "Look east at sunset, wherever you are, and it will be coming up. The bright star beside it all night is no star. It is Saturn.",
+     "size": 13.2,
+     "leading": 1.29,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "#faf4e6"
+    },
+    {
+     "id": "4a39tcfdqt6",
+     "type": "headline",
+     "x": 167,
+     "y": 384.5,
+     "w": 40,
+     "h": 30,
+     "locked": false,
+     "text": "22",
+     "size": 92,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 0.9,
+     "color": "#faf4e6",
+     "fit": false
+    },
+    {
+     "id": "fx7624fbqt6",
+     "type": "body",
+     "x": 197,
+     "y": 391.5,
+     "w": 40,
+     "h": 22,
+     "locked": false,
+     "text": "Shooting stars, after midnight",
+     "size": 13,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "#faf4e6",
+     "hyphens": false,
+     "align": "left"
+    },
+    {
+     "id": "g744qdexqt6",
+     "type": "body",
+     "x": 167,
+     "y": 415,
+     "w": 69,
+     "h": 48,
+     "locked": false,
+     "text": "They are dust from Halley’s Comet. Half a Moon will be in the way, so stand where a house or a tree hides it.",
+     "size": 13.2,
+     "leading": 1.29,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "#faf4e6"
+    },
+    {
+     "id": "0scctrhfqt6",
+     "type": "headline",
+     "x": 243,
+     "y": 384.5,
+     "w": 40,
+     "h": 30,
+     "locked": false,
+     "text": "29",
+     "size": 92,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 0.9,
+     "color": "#faf4e6",
+     "fit": false
+    },
+    {
+     "id": "ph9himq1qt6",
+     "type": "body",
+     "x": 273,
+     "y": 391.5,
+     "w": 40,
+     "h": 22,
+     "locked": false,
+     "text": "Winter coats for the dead",
+     "size": 13,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "#faf4e6",
+     "hyphens": false,
+     "align": "left"
+    },
+    {
+     "id": "loulg1a7qt6",
+     "type": "body",
+     "x": 243,
+     "y": 415,
+     "w": 69,
+     "h": 48,
+     "locked": false,
+     "text": "The first day of the tenth month. In the north of China, people burn paper clothes, so that their dead will be warm this winter.",
+     "size": 13.2,
+     "leading": 1.29,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "#faf4e6"
+    }
+   ]
+  },
+  {
+   "id": "5wdtyastqt6",
+   "blocks": [
+    {
+     "id": "6xygliemqt6",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1622,31 +2432,10 @@
    ]
   },
   {
-   "id": "evkekg6j4hs",
+   "id": "yfdpixygqt6",
    "blocks": [
     {
-     "id": "vu64an9j4hs",
-     "type": "folio",
-     "x": 10,
-     "y": 10,
-     "w": 312,
-     "h": 7,
-     "locked": false,
-     "left": "The World Post",
-     "center": "",
-     "right": "{Destination} {page}",
-     "size": 8.4,
-     "style": "poster",
-     "rule": "top",
-     "color": "ink"
-    }
-   ]
-  },
-  {
-   "id": "6v5et5yj4hs",
-   "blocks": [
-    {
-     "id": "26zcwaiq4hs",
+     "id": "kxhrpn0yqt6",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1666,6 +2455,6 @@
  ],
  "library": {
   "key": "010-china",
-  "revision": "2026-12-30T18:17:16Z"
+  "revision": "2026-12-30T18:39:31Z"
  }
 }
