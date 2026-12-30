@@ -6,7 +6,7 @@
 // - Saida Yahya-Othman, "If the cap fits", Swahili Forum 4 (1997), pp. 135-149: the other sayings, pp. 139 and 143-145 (page images seen); Hawa, pp. 143-144;
 //   the wedding, which she attended, p. 145; "the message gets home…", pp. 145-146. All in Zanzibar town.
 // The patterns are drawings of ours. Not printed: that the Zanzibar sayings were worn in Kenya; the date or the inventor of the first printed saying (Beck and the
-// University of Illinois disagree; page 15 says "people say").
+// University of Illinois disagree).
 const STORY = `In about 1981 a neighbour gave a woman in Mombasa a new kanga, the printed cotton cloth that women wear all along this coast. She unfolded it. Low down in the middle, where a kanga usually has a line of writing, it said: Who wants all, usually loses all.
 Her marriage to a distinguished man was coming to an end, and she knew what she was being told. It was her own fault, everybody was talking about it, and the neighbour was delighted. She went round to ask why she had been given this cloth and not some other.
 The neighbour said that she had no idea what it said. She couldn’t read.

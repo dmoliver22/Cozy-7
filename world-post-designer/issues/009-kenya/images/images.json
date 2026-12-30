@@ -5,12 +5,6 @@
   "naturalH": 555,
   "bytes": 369408
  },
- "p11-file": {
-  "file": "p11-file.jpg",
-  "naturalW": 3685,
-  "naturalH": 3709,
-  "bytes": 226298
- },
  "p12-months": {
   "file": "p12-months.jpg",
   "naturalW": 3685,
@@ -113,12 +107,6 @@
   "naturalH": 487,
   "bytes": 62647
  },
- "p10-mountain": {
-  "file": "p10-mountain.jpg",
-  "naturalW": 3685,
-  "naturalH": 1795,
-  "bytes": 990744
- },
  "p10-face": {
   "file": "p10-face.jpg",
   "naturalW": 1233,
@@ -191,12 +179,6 @@
   "naturalH": 413,
   "bytes": 23913
  },
- "p14-work": {
-  "file": "p14-work.jpg",
-  "naturalW": 945,
-  "naturalH": 520,
-  "bytes": 47654
- },
  "p14-hearth": {
   "file": "p14-hearth.jpg",
   "naturalW": 3685,
@@ -215,35 +197,11 @@
   "naturalH": 329,
   "bytes": 98021
  },
- "p15-cloth": {
-  "file": "p15-cloth.jpg",
-  "naturalW": 3685,
-  "naturalH": 5043,
-  "bytes": 1219070
- },
- "p15-box": {
-  "file": "p15-box.jpg",
-  "naturalW": 969,
-  "naturalH": 461,
-  "bytes": 89430
- },
  "p15-kipchomber": {
   "file": "p15-kipchomber.jpg",
   "naturalW": 2091,
   "naturalH": 1177,
   "bytes": 705854
- },
- "p16-princess": {
-  "file": "p16-princess.jpg",
-  "naturalW": 3162,
-  "naturalH": 811,
-  "bytes": 802896
- },
- "p16-scroll": {
-  "file": "p16-scroll.jpg",
-  "naturalW": 3685,
-  "naturalH": 1488,
-  "bytes": 110998
  },
  "p16-f001": {
   "file": "p16-f001.jpg",
@@ -292,12 +250,6 @@
   "naturalW": 338,
   "naturalH": 484,
   "bytes": 59088
- },
- "p16-f009": {
-  "file": "p16-f009.jpg",
-  "naturalW": 338,
-  "naturalH": 484,
-  "bytes": 53385
  },
  "p16-sutra": {
   "file": "p16-sutra.jpg",
@@ -424,5 +376,53 @@
   "naturalW": 3803,
   "naturalH": 5031,
   "bytes": 1314060
+ },
+ "p10-mountain": {
+  "file": "p10-mountain.jpg",
+  "naturalW": 3685,
+  "naturalH": 1795,
+  "bytes": 987606
+ },
+ "p11-file": {
+  "file": "p11-file.jpg",
+  "naturalW": 3685,
+  "naturalH": 3709,
+  "bytes": 225922
+ },
+ "p14-work": {
+  "file": "p14-work.jpg",
+  "naturalW": 945,
+  "naturalH": 661,
+  "bytes": 53779
+ },
+ "p15-cloth": {
+  "file": "p15-cloth.jpg",
+  "naturalW": 3685,
+  "naturalH": 5043,
+  "bytes": 1150504
+ },
+ "p15-shisima": {
+  "file": "p15-shisima.jpg",
+  "naturalW": 969,
+  "naturalH": 850,
+  "bytes": 110781
+ },
+ "p16-princess": {
+  "file": "p16-princess.jpg",
+  "naturalW": 3162,
+  "naturalH": 811,
+  "bytes": 802896
+ },
+ "p16-scroll": {
+  "file": "p16-scroll.jpg",
+  "naturalW": 3685,
+  "naturalH": 1701,
+  "bytes": 136082
+ },
+ "p16-f009": {
+  "file": "p16-f009.jpg",
+  "naturalW": 338,
+  "naturalH": 484,
+  "bytes": 54420
  }
 }

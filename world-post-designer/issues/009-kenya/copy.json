@@ -1903,12 +1903,12 @@
       "w": 312,
       "h": 5,
       "columns": 1,
-      "size": 8,
+      "size": 9.4,
       "leading": 1.2,
       "justify": false,
       "dropcap": false,
       "color": "#6b665c",
-      "text": "The mountain is drawn by the paper. It is a likeness, not a survey, and the routes are only a sketch."
+      "text": "The mountain is drawn by the paper: a likeness, not a survey. The routes are only a sketch."
      }
     },
     {
@@ -1985,11 +1985,11 @@
       "h": 63,
       "columns": 2,
       "gutter": 4,
-      "size": 10.3,
+      "size": 11.4,
       "leading": 1.37,
       "justify": false,
       "dropcap": false,
-      "text": "About a week after the Italians left it there, some climbers from Nairobi saw a flag on Point Lenana. Four of them brought it down. One was Arthur Firmin.\nFirmin had a cook, and he taught him to climb. The cook was Kisoi Munyao. When Munyao stood on the highest point in 1959 it was on a climb in memory of Firmin, who had died after an accident in the Himalaya.\nThe first fact is in a footnote in Benuzzi’s book. The second is in a newspaper of 2007. We have not seen them side by side before."
+      "text": "About a week after the Italians left it there, some climbers from Nairobi saw a flag on Point Lenana. Four of them brought it down. One was Arthur Firmin.\nFirmin taught his cook to climb. The cook was Kisoi Munyao. When Munyao stood on the highest point in 1959 it was on a climb in memory of Firmin, who had died after an accident in the Himalaya."
      }
     },
     {
@@ -1998,27 +1998,42 @@
       "x": 220.67,
       "y": 198,
       "w": 101.33,
-      "h": 195,
+      "h": 188,
       "columns": 2,
       "gutter": 4,
       "size": 10.7,
       "leading": 1.38,
       "justify": false,
       "dropcap": true,
-      "text": "Early in 1959 Kisoi Munyao stepped on to a slope of ice. He had never climbed on ice before. The leader cut steps, and Munyao put his feet in them. It took a quarter of an hour. Then he was standing on Batian, the highest point in Kenya, and he could see Machakos, his home district, with all its hills and valleys ironed flat by the distance.\nNo African is known to have stood there before him. Nobody had thought of bringing a flag. They found a piece of bamboo on the top, and an old T-shirt, and they put those up instead. “Tumeshinda!” they shouted. We have won.\nNearly five years later Kenya became independent, and this time there was a flag. On that night in December 1963 Munyao took it up the mountain. Robert Chambers and Denis Rutovitz, who taught mathematics at the university, were with him.\nThe books do not agree about which of the twin summits they were on. According to The Standard of Nairobi, Munyao spoke to the prime minister by radio. “Hello all citizens and our visitors,” he said. “I am Kisoi Munyao, speaking to you from the peak of Mt Kenya.” Rutovitz felt in his rucksack and brought out a bottle of Cointreau.\nDown in Nairobi an arena was full of people. A loudspeaker told them that Munyao had been on the top of the mountain, and that he was being flown in to meet Jomo Kenyatta. Peter Fullerton was in the crowd. He had stood on Batian with Munyao, next to the T-shirt. He could not get to his friend that day. But he wrote, forty-four years later, that he still remembered “the roar of congratulation from the crowd”.\nIn 2010 Munyao’s son Teddy climbed the mountain. He was carrying his country’s new constitution."
+      "text": "The flag was just an old T-shirt. The flagpole was a piece of bamboo that they had found on the top. It was early in 1959, and Kisoi Munyao was standing on Batian, the highest point in Kenya. No African is known to have stood there before him, and nobody had thought of bringing a flag.\nHe had never climbed on ice until that day. The leader cut steps, and Munyao put his feet in them. It took a quarter of an hour. From the top he could see Machakos, his home district, with all its hills and valleys ironed flat by the distance. “Tumeshinda!” they shouted. We have won.\nNearly five years later Kenya became independent, and this time there was a real flag. On that night in December 1963 Munyao took it up the mountain with two friends. The Standard of Nairobi says that he spoke to the prime minister by radio. “Hello all citizens and our visitors,” he said. “I am Kisoi Munyao, speaking to you from the peak of Mt Kenya.” One of his friends felt in his rucksack and brought out a bottle of Cointreau.\nDown in Nairobi an arena was full of people. A loudspeaker told them that Munyao had been on the top of the mountain, and that he was being flown in to meet Jomo Kenyatta. Peter Fullerton was in the crowd. He had stood on Batian with Munyao, next to the shirt. He could not get to his friend that day. But he wrote, forty-four years later, that he still remembered “the roar of congratulation from the crowd”.\nIn 2010 Munyao’s son Teddy climbed the mountain. He was carrying his country’s new constitution."
      }
     },
     {
      "add": {
       "type": "headline",
       "x": 220.67,
-      "y": 389,
+      "y": 375,
       "w": 101.33,
-      "h": 56,
-      "size": 47,
+      "h": 62,
+      "size": 50,
       "leading": 1.02,
       "color": "#B5121B",
       "text": "“Kenya,\nKenyatta, the\nflag is flying”"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 220.67,
+      "y": 438.5,
+      "w": 101.33,
+      "h": 7,
+      "columns": 1,
+      "size": 10.7,
+      "leading": 1.3,
+      "justify": false,
+      "dropcap": false,
+      "text": "Kisoi Munyao, from the top, in December 1963"
      }
     },
     {
@@ -2057,39 +2072,28 @@
      "add": {
       "type": "headline",
       "x": 10,
-      "y": 35.5,
+      "y": 35,
       "w": 312,
-      "h": 26,
-      "size": 66,
+      "h": 34,
+      "size": 83.5,
       "leading": 1,
       "text": "The files they did not burn"
      }
     },
     {
      "add": {
-      "type": "deck",
-      "x": 10,
-      "y": 61.8,
-      "w": 312,
-      "h": 7,
-      "size": 13,
-      "text": "Three elderly Kenyans said that they had been tortured under British rule. Much of the evidence lay in 294 boxes that Britain had mislaid."
-     }
-    },
-    {
-     "add": {
       "type": "body",
       "x": 10,
-      "y": 70.5,
+      "y": 71.5,
       "w": 312,
-      "h": 57,
-      "columns": 6,
+      "h": 56,
+      "columns": 5,
       "gutter": 4,
-      "size": 9.6,
-      "leading": 1.38,
+      "size": 10.7,
+      "leading": 1.36,
       "justify": false,
       "dropcap": true,
-      "text": "In July 2012 Wambugu wa Nyingi, who had once driven a tractor in Nyeri, went to the High Court in London to give evidence against the British government. He was 84 that year. Before he was cross-examined, the government’s own barrister told the court that one thing was not in dispute. Nyingi had been tortured, “at the hands of the Colonial Administration”.\nHe had waited fifty-three years. In 1952 Britain, which ruled Kenya, declared an emergency against the Mau Mau, a secret movement, mostly of Kikuyu people, fighting for land and freedom. Nyingi was arrested on Christmas Eve. He says he never took the Mau Mau oath. Nobody charged him with anything, and he was held for eight years. In March 1959, at a camp called Hola, he was beaten and “left for dead”, the judge wrote, “among the corpses of his companions”, until a doctor examining the bodies found that one of them was alive.\nPaulo Nzili, 85, and Jane Muthoni Mara, about 73, came to court with him. She had been about 15 when she was sexually assaulted at a camp for questioning suspects. The government did not dispute their evidence either.\nBut where was the paperwork? The historian David Anderson had said that some 300 boxes of papers brought back from Kenya seemed to be missing. An official at the Foreign Office, Edward Inglett, went looking. In 2011 the boxes turned up on the shelves of a secure government site in Buckinghamshire: 294 of them, holding about 1,500 files. Three times they had been offered to the public archives, and three times refused.\nThe killing was not all on one side. The Mau Mau killed more than 2,000 people, most of them Africans; at Lari, one night in March 1953, they set fire to huts with families inside. The government’s forces killed at least 11,503 Mau Mau suspects. Some historians say at least 20,000."
+      "text": "In March 1959 a doctor was examining the bodies at a prison camp called Hola when he found that one of them was alive. It was Wambugu wa Nyingi, who had once driven a tractor in Nyeri.\nBritain ruled Kenya in those days. Since 1952 it had been fighting the Mau Mau, a secret movement, mostly of Kikuyu people, who wanted land and freedom. Nyingi says that he never took their oath. Nobody charged him with anything, and he was held for eight years.\nIn July 2012, at 84, he went to the High Court in London with two others, Paulo Nzili and Jane Muthoni Mara, to give evidence against the British government. Before he was cross-examined, the government’s own barrister said that one thing was not in dispute. Nyingi had been tortured, “at the hands of the Colonial Administration”.\nWhere was the proof, after fifty-three years? A great deal of it was on a shelf. A historian, David Anderson, had said that some 300 boxes of Kenya’s papers seemed to be missing. In 2011 an official went to look, and found 294 of them in a secure government store in Buckinghamshire. The public archives had been offered them three times and had said no.\nThe killing was not all on one side. The Mau Mau killed more than 2,000 people, most of them Africans. The government’s forces killed at least 11,503 suspects. Nor did independent Kenya want to talk about it: until about 2003 the Mau Mau’s supporters were forbidden to meet."
      }
     },
     {
@@ -2116,6 +2120,7 @@
       "w": 190,
       "h": 5,
       "color": "#B5121B",
+      "style": "plain",
       "text": "THE GENERAL"
      }
     },
@@ -2123,11 +2128,11 @@
      "add": {
       "type": "headline",
       "x": 15,
-      "y": 144.9,
+      "y": 144.5,
       "w": 190,
       "h": 16,
       "size": 29,
-      "leading": 1.1,
+      "leading": 1.08,
       "color": "#1d1b18",
       "text": "“I think the revelation would be shattering.”"
      }
@@ -2138,24 +2143,25 @@
       "x": 216,
       "y": 138.9,
       "w": 101,
-      "h": 29,
+      "h": 26,
       "columns": 1,
-      "size": 9.4,
-      "leading": 1.36,
+      "size": 10,
+      "leading": 1.34,
       "justify": false,
       "dropcap": false,
       "color": "#1d1b18",
-      "text": "Sir George Erskine, who commanded the troops in Kenya, had learned that some teams of interrogators were using torture. He hoped that London would not send an independent inquiry, and this was why. Two months later he wrote to his wife: “I simply won’t have British officers torturing prisoners.” Both sentences are his."
+      "text": "Sir George Erskine, who commanded the troops, knew that some interrogators were using torture. He hoped that London would not send an independent inquiry, and this was why. Two months later he told his wife: “I simply won’t have British officers torturing prisoners.”"
      }
     },
     {
      "add": {
       "type": "kicker",
       "x": 15,
-      "y": 171.9,
+      "y": 168.9,
       "w": 190,
       "h": 5,
       "color": "#ffffff",
+      "style": "plain",
       "text": "THE ATTORNEY GENERAL"
      }
     },
@@ -2163,11 +2169,11 @@
      "add": {
       "type": "headline",
       "x": 15,
-      "y": 177.9,
+      "y": 174.5,
       "w": 190,
-      "h": 27,
-      "size": 32,
-      "leading": 1.1,
+      "h": 30,
+      "size": 34,
+      "leading": 1.08,
       "color": "#ffffff",
       "text": "“If, therefore, we are going to sin,\nwe must sin quietly.”"
      }
@@ -2176,26 +2182,27 @@
      "add": {
       "type": "body",
       "x": 216,
-      "y": 171.9,
+      "y": 168.9,
       "w": 101,
       "h": 40,
       "columns": 1,
-      "size": 9.4,
-      "leading": 1.36,
+      "size": 10,
+      "leading": 1.34,
       "justify": false,
       "dropcap": false,
       "color": "#ffffff",
-      "text": "Kenya’s chief lawyer, Eric Griffith-Jones, to the Governor, Sir Evelyn Baring. This one was in the boxes. The letter has been quoted with more than one date, so we print none."
+      "text": "Eric Griffith-Jones, the colony’s chief lawyer, wrote this to the Governor, Sir Evelyn Baring. The letter was one of those in the boxes."
      }
     },
     {
      "add": {
       "type": "kicker",
       "x": 15,
-      "y": 215.9,
+      "y": 212.9,
       "w": 190,
       "h": 5,
       "color": "#B5121B",
+      "style": "plain",
       "text": "A TABLE FOR PARLIAMENT"
      }
     },
@@ -2203,10 +2210,10 @@
      "add": {
       "type": "headline",
       "x": 15,
-      "y": 221.9,
+      "y": 218.7,
       "w": 196,
-      "h": 9,
-      "size": 21,
+      "h": 11,
+      "size": 24,
       "text": "Hanged in three and a half years: 1,015"
      }
     },
@@ -2214,22 +2221,22 @@
      "add": {
       "type": "body",
       "x": 216,
-      "y": 215.9,
+      "y": 212.9,
       "w": 101,
       "h": 16,
       "columns": 1,
-      "size": 9.4,
-      "leading": 1.36,
+      "size": 10,
+      "leading": 1.34,
       "justify": false,
       "dropcap": false,
-      "text": "Each mark is one person, hanged under the emergency laws up to March 1956. Fewer than a third were hanged for murder. The minister did not read the table aloud."
+      "text": "One mark is one person, hanged under the emergency laws. Fewer than a third were hanged for murder. The minister did not read the table aloud."
      }
     },
     {
      "add": {
       "type": "image",
       "x": 15,
-      "y": 233,
+      "y": 230,
       "w": 302,
       "h": 47,
       "fit": "cover",
@@ -2245,10 +2252,11 @@
      "add": {
       "type": "kicker",
       "x": 15,
-      "y": 290.9,
+      "y": 287.9,
       "w": 190,
       "h": 5,
       "color": "#B5121B",
+      "style": "plain",
       "text": "A NOTE TO THE PRESS"
      }
     },
@@ -2256,11 +2264,11 @@
      "add": {
       "type": "headline",
       "x": 15,
-      "y": 296.9,
+      "y": 293.5,
       "w": 190,
-      "h": 19,
-      "size": 24,
-      "leading": 1.1,
+      "h": 23.5,
+      "size": 25,
+      "leading": 1.08,
       "color": "#1d1b18",
       "text": "“The deaths occurred after they had drunk\nwater from a water cart.”"
      }
@@ -2269,26 +2277,27 @@
      "add": {
       "type": "body",
       "x": 216,
-      "y": 290.9,
+      "y": 287.9,
       "w": 101,
-      "h": 25.5,
+      "h": 22.5,
       "columns": 1,
-      "size": 9.4,
-      "leading": 1.36,
+      "size": 10,
+      "leading": 1.34,
       "justify": false,
       "dropcap": false,
       "color": "#1d1b18",
-      "text": "The day before, eighty-five prisoners at Hola had been marched out to dig a trench, and were to be made to work by force. Guards beat eleven of them to death. The doctors found fractured skulls. The minister in London later called the note “a grave mistake”, made in good faith."
+      "text": "The day before, at Hola, eighty-five prisoners had been marched out to dig a trench. Guards beat eleven of them to death. The doctors found fractured skulls. The minister in London later called the note “a grave mistake”."
      }
     },
     {
      "add": {
       "type": "kicker",
       "x": 15,
-      "y": 326.9,
+      "y": 320.9,
       "w": 190,
       "h": 5,
       "color": "#B5121B",
+      "style": "plain",
       "text": "HOW TO DESTROY A FILE"
      }
     },
@@ -2296,11 +2305,11 @@
      "add": {
       "type": "headline",
       "x": 15,
-      "y": 332.9,
+      "y": 326.5,
       "w": 190,
-      "h": 19,
-      "size": 24,
-      "leading": 1.1,
+      "h": 23.5,
+      "size": 25,
+      "leading": 1.08,
       "color": "#1d1b18",
       "text": "“The waste should be reduced to ash\nand the ashes broken up.”"
      }
@@ -2309,26 +2318,27 @@
      "add": {
       "type": "body",
       "x": 216,
-      "y": 326.9,
+      "y": 320.9,
       "w": 101,
-      "h": 25.5,
+      "h": 22.5,
       "columns": 1,
-      "size": 9.4,
-      "leading": 1.36,
+      "size": 10,
+      "leading": 1.34,
       "justify": false,
       "dropcap": false,
       "color": "#1d1b18",
-      "text": "With independence coming, new governments were to be handed nothing that “might embarrass Her Majesty’s government”. Papers could be burned, or sunk at sea in weighted crates. Some of Kenya’s were destroyed, the judge found. Many others were packed, and sent to Britain."
+      "text": "Independence was coming, and new governments were to be handed nothing that “might embarrass Her Majesty’s government”. Some of Kenya’s papers were destroyed. Many were packed, and sent to Britain."
      }
     },
     {
      "add": {
       "type": "kicker",
       "x": 15,
-      "y": 362.9,
+      "y": 353.9,
       "w": 190,
       "h": 5,
       "color": "#B5121B",
+      "style": "plain",
       "text": "THE WITNESS"
      }
     },
@@ -2336,11 +2346,11 @@
      "add": {
       "type": "headline",
       "x": 15,
-      "y": 368.9,
+      "y": 359.5,
       "w": 190,
-      "h": 19,
-      "size": 36,
-      "leading": 1.1,
+      "h": 24.5,
+      "size": 36.5,
+      "leading": 1.08,
       "color": "#1d1b18",
       "text": "“You cannot repay a sin with a sin.”"
      }
@@ -2349,56 +2359,57 @@
      "add": {
       "type": "body",
       "x": 216,
-      "y": 362.9,
+      "y": 353.9,
       "w": 101,
-      "h": 25.5,
+      "h": 23.5,
       "columns": 1,
-      "size": 9.4,
-      "leading": 1.36,
+      "size": 10,
+      "leading": 1.34,
       "justify": false,
       "dropcap": false,
       "color": "#1d1b18",
-      "text": "Paulo Nzili was castrated in detention in 1957. Of the man who did it, his statement says: “I forgive him.” That October the judge let all three cases go to trial, fifty years on. (In independent Kenya, too, Mau Mau supporters were forbidden to meet until about 2003.)"
+      "text": "Paulo Nzili was castrated in detention in 1957. He was 85 when he came to court. Of the man who did it, his statement says: “I forgive him.”"
      }
     },
     {
      "add": {
       "type": "kicker",
       "x": 15,
-      "y": 398.9,
+      "y": 387.9,
       "w": 190,
       "h": 5,
-      "color": "#B5121B",
-      "text": "THE FOREIGN SECRETARY"
+      "color": "#f2d7d3",
+      "style": "plain",
+      "text": "THE TRACTOR DRIVER"
      }
     },
     {
      "add": {
       "type": "headline",
       "x": 15,
-      "y": 404.9,
+      "y": 393.5,
       "w": 190,
-      "h": 29,
-      "size": 27,
-      "leading": 1.1,
-      "color": "#1d1b18",
-      "text": "“The British Government recognises that Kenyans were subject to torture.”"
+      "h": 48,
+      "size": 58,
+      "leading": 1.08,
+      "color": "#ffffff",
+      "text": "“…so that I can\ndie in peace.”"
      }
     },
     {
      "add": {
       "type": "body",
       "x": 216,
-      "y": 398.9,
+      "y": 387.9,
       "w": 101,
-      "h": 42,
+      "h": 53.5,
       "columns": 1,
-      "size": 9.4,
-      "leading": 1.36,
+      "size": 10,
+      "leading": 1.34,
       "justify": false,
       "dropcap": false,
-      "color": "#1d1b18",
-      "text": "So William Hague told Parliament. The government “sincerely regrets” it, he went on. It paid £19.9 million, for 5,228 people and their lawyers: about £2,600 each, newspapers reported. It did not accept that it was liable, and the statement does not contain the word “sorry”.\nWambugu wa Nyingi had asked for one thing in his own statement: that the wrongs be “recognised by the British Government so that I can die in peace”."
+      "color": "#ffffff",
+      "text": "Wambugu wa Nyingi had asked for one thing: that the wrongs done to him and to other Kenyans be “recognised by the British Government so that I can die in peace”.\nOn 6 June 2013 the Foreign Secretary, William Hague, told Parliament that Kenyans had been “subject to torture”, and that the government “sincerely regrets” it. It paid £19.9 million, for 5,228 people and their lawyers: about £2,600 each, newspapers reported. The statement does not contain the word “sorry”."
      }
     },
     {
@@ -2631,32 +2642,9 @@
     },
     {
      "add": {
-      "type": "headline",
-      "x": 10,
-      "y": 36.5,
-      "w": 150,
-      "h": 30,
-      "size": 72,
-      "leading": 1,
-      "text": "He got up"
-     }
-    },
-    {
-     "add": {
-      "type": "deck",
-      "x": 168,
-      "y": 43,
-      "w": 154,
-      "h": 18,
-      "size": 13.5,
-      "text": "On the first Sunday he was flat on the grass with an oxygen cylinder. On the second he ran his sixth race of the week, and nobody caught him."
-     }
-    },
-    {
-     "add": {
       "type": "image",
       "x": 10,
-      "y": 67,
+      "y": 37,
       "w": 312,
       "h": 163.2,
       "fit": "cover",
@@ -2670,152 +2658,54 @@
     },
     {
      "add": {
+      "type": "headline",
+      "x": 66,
+      "y": 56,
+      "w": 200,
+      "h": 33,
+      "size": 84,
+      "leading": 1,
+      "align": "center",
+      "text": "He got up"
+     }
+    },
+    {
+     "add": {
       "type": "body",
-      "x": 95,
-      "y": 90,
-      "w": 142,
-      "h": 118,
-      "columns": 3,
-      "gutter": 4.5,
-      "size": 9.9,
+      "x": 56,
+      "y": 91,
+      "w": 220,
+      "h": 86,
+      "columns": 4,
+      "gutter": 5,
+      "size": 11.6,
       "leading": 1.38,
       "justify": false,
       "dropcap": true,
-      "text": "Kipchoge Keino lay on the grass beside the track, and two men held an oxygen cylinder to his face. It was Sunday 13 October 1968, the first day of running at the Olympic Games in Mexico City.\nThe evening was beautiful. “The setting sun reddened the clouds and the top of the stands,” wrote Bruno Perucca, a reporter from Turin, and the floodlights “gave the track glints of gold”. Thirty-seven men had set off to run 10,000 metres, twenty-five times round, more than two kilometres above the sea, where the air is thin. Keino, a policeman from Kenya, was one of the great favourites. Near the end he lost touch with the leaders and rolled to the ground.\nThen he got up and ran on. The race was already won. The winner was another Kenyan, Naftali Temu, and when Keino came to him he stopped, put his arms round him, and ran on.\nNo Kenyan had ever won an Olympic gold medal before Temu. In the confusion his team’s bus left without him, so the new champion started walking to the athletes’ village, with the medal round his neck. Some Soviet athletes saw him and gave him a lift. At the gate at least a thousand people were waiting. They carried him in on their shoulders, and he wept with joy."
-     }
-    },
-    {
-     "add": {
-      "type": "headline",
-      "x": 32,
-      "y": 122,
-      "w": 58,
-      "h": 44,
-      "size": 18.5,
-      "leading": 1.14,
-      "text": "“He stopped once more, to embrace Temu, then set off again; he still had a lap to run.”"
-     }
-    },
-    {
-     "add": {
-      "type": "body",
-      "x": 32,
-      "y": 167,
-      "w": 58,
-      "h": 9,
-      "columns": 1,
-      "size": 9,
-      "leading": 1.3,
-      "justify": false,
-      "dropcap": false,
-      "text": "Bruno Perucca, Stampa Sera, Turin, 14 October 1968"
-     }
-    },
-    {
-     "add": {
-      "type": "headline",
-      "x": 245,
-      "y": 113,
-      "w": 56,
-      "h": 13,
-      "size": 30,
-      "leading": 1,
-      "color": "#B5121B",
-      "text": "6 races"
-     }
-    },
-    {
-     "add": {
-      "type": "body",
-      "x": 245,
-      "y": 125.6,
-      "w": 56,
-      "h": 6,
-      "columns": 1,
-      "size": 10.5,
-      "leading": 1.3,
-      "justify": false,
-      "dropcap": false,
-      "text": "in eight days"
-     }
-    },
-    {
-     "add": {
-      "type": "headline",
-      "x": 245,
-      "y": 136,
-      "w": 56,
-      "h": 13,
-      "size": 30,
-      "leading": 1,
-      "color": "#B5121B",
-      "text": "2 medals"
-     }
-    },
-    {
-     "add": {
-      "type": "body",
-      "x": 245,
-      "y": 148.6,
-      "w": 56,
-      "h": 6,
-      "columns": 1,
-      "size": 10.5,
-      "leading": 1.3,
-      "justify": false,
-      "dropcap": false,
-      "text": "one silver, one gold"
-     }
-    },
-    {
-     "add": {
-      "type": "headline",
-      "x": 245,
-      "y": 159,
-      "w": 56,
-      "h": 13,
-      "size": 30,
-      "leading": 1,
-      "color": "#B5121B",
-      "text": "1 embrace"
-     }
-    },
-    {
-     "add": {
-      "type": "body",
-      "x": 245,
-      "y": 171.6,
-      "w": 56,
-      "h": 6,
-      "columns": 1,
-      "size": 10.5,
-      "leading": 1.3,
-      "justify": false,
-      "dropcap": false,
-      "text": "with a lap still to run"
+      "text": "Kipchoge Keino lay on the grass beside the track, and two men held an oxygen cylinder to his face. It was Sunday 13 October 1968, the first day of running at the Olympic Games in Mexico City.\nThe evening was beautiful. “The setting sun reddened the clouds and the top of the stands,” wrote Bruno Perucca, a reporter from Turin, and the floodlights “gave the track glints of gold”. Thirty-seven men had set off to run 10,000 metres, twenty-five times round, more than two kilometres above the sea, where the air is thin. Keino, a policeman from Kenya, was one of the great favourites. Near the end he lost touch with the leaders and rolled to the ground.\nThen he got up and ran on. The race was already won. The winner was another Kenyan, Naftali Temu, and when Keino came to him he stopped, put his arms round him, and set off again. He still had a lap to run.\nNo Kenyan had ever won an Olympic gold medal before Temu. In the confusion his team’s bus left without him, so the new champion started walking to the athletes’ village, with the medal round his neck. Some Soviet athletes saw him and gave him a lift. At the gate at least a thousand people were waiting. They carried him in on their shoulders, and he wept with joy."
      }
     },
     {
      "add": {
       "type": "body",
       "x": 10,
-      "y": 231.5,
+      "y": 201.5,
       "w": 312,
       "h": 5,
       "columns": 1,
-      "size": 8.4,
+      "size": 9.4,
       "leading": 1.3,
       "justify": false,
       "dropcap": false,
       "color": "#6b665c",
-      "text": "A running track of today’s standard size, to scale. At the finish: how far Keino was ahead of Jim Ryun on the second Sunday, at Ryun’s average speed (our calculation)."
+      "text": "A running track of today’s standard size, to scale. At the finish: how far Keino was ahead of Jim Ryun on the second Sunday, by our own sum."
      }
     },
     {
      "add": {
       "type": "kicker",
       "x": 10,
-      "y": 240,
+      "y": 211,
       "w": 312,
       "h": 5,
       "color": "#B5121B",
@@ -2826,7 +2716,7 @@
      "add": {
       "type": "image",
       "x": 10,
-      "y": 248,
+      "y": 219,
       "w": 312,
       "h": 42,
       "fit": "cover",
@@ -2842,39 +2732,53 @@
      "add": {
       "type": "body",
       "x": 10,
-      "y": 297,
-      "w": 206.67,
-      "h": 105,
-      "columns": 4,
+      "y": 267,
+      "w": 154,
+      "h": 138,
+      "columns": 3,
       "gutter": 4,
-      "size": 10.2,
+      "size": 11.9,
       "leading": 1.38,
       "justify": false,
       "dropcap": false,
-      "text": "Two days later Keino ran again. He won his heat of the 5,000 metres on the Tuesday. On the Thursday he lost the final by two-tenths of a second and had a silver medal. At eleven on the Friday morning he was back for the 1,500 metres. On the Saturday he came second in his semi-final, behind Jim Ryun of the United States. Nobody had ever run the distance faster than Ryun. The final was on the Sunday afternoon.\nLater accounts say that Keino was ill all that week with gallbladder trouble. No newspaper we have read from that week mentions it. The story told ever since is that his bus was stuck in traffic on the way to the final, and that he got off and ran to the stadium. The marathon had set off through the city half an hour before his race.\nThey started at half past three. Keino’s team-mate Ben Jipcho tore round the first lap in 56 seconds, with Keino at his shoulder. Jipcho paid for it and came tenth. After two laps Keino was in front, and Ryun was thirty metres behind. Ryun came through the field from ninth place to second, but he could not catch the man in front. Keino won by almost three seconds, in the fastest time ever run at the Olympics.\nThe Standard of Nairobi has reported that his daughter was born that same day. They called her Olympia.\nFour years later, in Munich, he won another gold medal, for the steeplechase, and told the reporters that he was a terrible hurdler. The real runner in the family was his father, he said. He used to chase zebras across the savannah, and now and then he caught one by the tail.\nWhen his racing days were over, he and his wife, Phyllis, gave a home to orphaned children on a farm in western Kenya. In 2016, at the opening of the Games in Rio, he was given the first Olympic Laurel.\nBut look up the 10,000 metres of 1968. The official result still says that he did not finish."
+      "text": "By the second Sunday Keino had run five races and had a silver medal. The sixth was the final of the 1,500 metres, against Jim Ryun of the United States. Nobody had ever run the distance faster than Ryun.\nLater accounts say that Keino was ill all that week with gallbladder trouble. They say that his bus was stuck in traffic on the way to the final, so he got off and ran to the stadium. The newspapers of that week, as far as we have read them, mention neither.\nThey started at half past three. Keino’s team-mate Ben Jipcho tore round the first lap in 56 seconds, with Keino at his shoulder. Jipcho paid for it and came tenth. After two laps Keino was in front, and Ryun was thirty metres behind. Ryun came through the field from ninth place to second, but he could not catch the man in front. Keino won by almost three seconds, in the fastest time ever run at the Olympics.\nThe Standard of Nairobi has reported that his daughter was born that same day. They called her Olympia.\nWhen his racing days were over, he and his wife, Phyllis, gave a home to orphaned children on a farm in western Kenya.\nBut look up the 10,000 metres of 1968. The official result still says that he did not finish.\nAnd he was not the runner in the family, he told reporters in 1972. That was his father, who used to chase zebras across the savannah. Now and then he caught one by the tail."
      }
     },
     {
      "add": {
-      "type": "pullquote",
+      "type": "headline",
       "x": 10,
-      "y": 396,
-      "w": 206.67,
-      "h": 48,
-      "size": 26,
+      "y": 408,
+      "w": 154,
+      "h": 31,
+      "size": 37,
+      "leading": 1.02,
       "color": "#B5121B",
-      "style": "rules",
-      "text": "He is the fastest man I have ever seen.",
-      "attribution": "Keino on his father, who chased zebras"
+      "text": "“He is the fastest man I have ever seen.”"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 438.5,
+      "w": 154,
+      "h": 7,
+      "columns": 1,
+      "size": 11,
+      "leading": 1.3,
+      "justify": false,
+      "dropcap": false,
+      "text": "Kipchoge Keino, on his father"
      }
     },
     {
      "add": {
       "type": "image",
-      "x": 220.67,
-      "y": 297,
-      "w": 101.33,
-      "h": 148,
+      "x": 168,
+      "y": 267,
+      "w": 154,
+      "h": 178,
       "fit": "cover",
       "caption": "Kipchoge Keino in 2014.",
       "credit": "RALF ROLETSCHEK · CC BY 3.0",
@@ -2910,7 +2814,7 @@
       "w": 312,
       "h": 15,
       "text": "THE TABLE",
-      "sub": "Maize, beans and three stones"
+      "sub": "Maize, beans and a riddle"
      }
     },
     {
@@ -3021,13 +2925,17 @@
       "type": "body",
       "x": 31,
       "y": 203,
-      "w": 58,
+      "w": 60,
       "h": 96,
       "columns": 1,
-      "size": 11.8,
-      "leading": 1.36,
+      "size": 11.6,
+      "leading": 1.3,
       "justify": false,
       "dropcap": false,
+      "indent": false,
+      "gap": 0.28,
+      "hang": 1.1,
+      "hyphens": false,
       "color": "#ffffff",
       "text": "2 tins (400 g each) of red kidney beans, or 250 g dried\n400 g white maize, cooked, or frozen sweetcorn\n2 tablespoons of oil\n1 large onion, chopped\n2 cloves of garlic\n3 tomatoes, chopped\n2 potatoes and 2 carrots, in small cubes\n300 ml water\n1 teaspoon of salt\n150 g kale or cabbage, shredded finely"
      }
@@ -3045,6 +2953,7 @@
       "leading": 1.36,
       "justify": false,
       "dropcap": false,
+      "hyphens": false,
       "color": "#ffffff",
       "text": "Dried beans first. Soak them overnight, and throw that water away. Boil them hard in fresh water for ten minutes, then gently for about an hour, until they are soft. Do not skip the hard boil: half-cooked kidney beans can make you ill. Tinned beans need none of this.\nFry the onion in the oil for eight minutes, until it is golden. Add the garlic, and a minute later the tomatoes. Give them five minutes.\nAdd the potatoes, the carrots, the salt and the water. Put on the lid for fifteen minutes.\nAdd the beans and the maize, and cook for ten minutes more. Stir in the greens for the last three.\nIn the old way, dried maize and beans cook together for hours, and that is all there is in the pot. The rest is how it is made in town. Like most stews, it is better tomorrow."
      }
@@ -3075,7 +2984,7 @@
       "justify": false,
       "dropcap": false,
       "color": "#ffffff",
-      "text": "Boil 500 ml of water with four teaspoons of black tea and a crushed thumb of ginger. After three minutes add 500 ml of milk and four teaspoons of sugar. Bring it back to the boil, and watch it, because it climbs. Strain.\nThe milk is boiled with the tea, not added after. Tea came to Kenya from India in 1903. The country has not stopped drinking it since."
+      "text": "Boil 500 ml of water with four teaspoons of black tea and a crushed thumb of ginger. After three minutes add 500 ml of milk and four teaspoons of sugar. Bring it back to the boil, and watch it, because it climbs. Strain.\nThe milk is boiled with the tea, not added after. The first tea came to Kenya from India in 1903."
      }
     },
     {
@@ -3182,7 +3091,7 @@
       "h": 70,
       "columns": 2,
       "gutter": 4,
-      "size": 9.9,
+      "size": 10.2,
       "leading": 1.34,
       "justify": false,
       "dropcap": false,
@@ -3219,30 +3128,29 @@
       "x": 233,
       "y": 353,
       "w": 80,
-      "h": 44,
+      "h": 56,
       "fit": "cover",
       "showCaption": false,
       "caption": "",
       "credit": "",
       "src": "issues/009-kenya/images/p14-work.jpg",
       "naturalW": 945,
-      "naturalH": 520
+      "naturalH": 661
      }
     },
     {
      "add": {
       "type": "body",
       "x": 233,
-      "y": 400,
+      "y": 414,
       "w": 80,
-      "h": 61,
-      "columns": 2,
-      "gutter": 4,
-      "size": 9.9,
-      "leading": 1.34,
+      "h": 40,
+      "columns": 1,
+      "size": 10.2,
+      "leading": 1.36,
       "justify": false,
       "dropcap": false,
-      "text": "In 2026 the lowest legal wage for a labourer in Kenya’s big cities was reported as 161.34 shillings an hour. This is how long that person works for each of these.\nFood and fuel: November 2026, as reported. Train: the cheapest seat from Nairobi, 2026. A US dollar was about 130 shillings in December 2026, and prices had risen 7.6 per cent in a year. The wage is before a housing allowance of 15 per cent."
+      "text": "Time that a labourer in one of the big cities works for each, at the lowest legal wage reported for 2026: 161.34 shillings an hour.\nPrices as reported in November 2026; the train is the cheapest seat from Nairobi. A US dollar was about 130 shillings."
      }
     }
    ]
@@ -3281,7 +3189,7 @@
      "add": {
       "type": "image",
       "x": 34,
-      "y": 61,
+      "y": 58,
       "w": 170,
       "h": 113.5,
       "fit": "cover",
@@ -3296,7 +3204,7 @@
      "add": {
       "type": "headline",
       "x": 211,
-      "y": 60,
+      "y": 59,
       "w": 90,
       "h": 31,
       "size": 37,
@@ -3309,32 +3217,112 @@
      "add": {
       "type": "body",
       "x": 211,
-      "y": 93,
+      "y": 92,
       "w": 87,
       "h": 82,
       "columns": 1,
       "gutter": 7,
-      "size": 12.2,
+      "size": 12,
       "leading": 1.34,
       "justify": false,
       "dropcap": false,
-      "text": "Kipchomber, in the turban, was chief medicine man of the Kipsigis. One February he sat down with an Englishman, A. C. Hollis, who was writing a book about their neighbours, the Nandi, and helped him to go through his notes.\nMost of the riddles in that book came from children, “who entered whole-heartedly into the fun”. There is one rule. You may only ask them after dark.\nYou call out: Tongoch! Everybody answers: Cho! Then you ask."
+      "text": "Kipchomber, in the turban, was chief medicine man of the Kipsigis. One February he sat down with an Englishman, A. C. Hollis, who was writing a book about their neighbours, the Nandi, and helped him to go through his notes.\nThe Nandi riddles in that book came from children, “who entered whole-heartedly into the fun”. There is one rule. You may only ask them after dark.\nYou call out: Tongoch! Everybody answers: Cho! Then you ask."
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 34,
+      "y": 175,
+      "w": 134,
+      "h": 5,
+      "color": "#B5121B",
+      "style": "plain",
+      "text": "RIDDLES FROM MOMBASA"
      }
     },
     {
      "add": {
       "type": "body",
       "x": 34,
-      "y": 180,
-      "w": 264,
+      "y": 182,
+      "w": 134,
       "h": 47,
-      "columns": 3,
-      "gutter": 7,
-      "size": 11.6,
+      "columns": 2,
+      "gutter": 6,
+      "size": 11.2,
       "leading": 1.34,
       "justify": false,
       "dropcap": false,
-      "text": "1. The sultan’s tooth makes the world laugh.\n2. My house is large and has but one pole.\n3. There is fruit in the garden but it is not eaten.\n4. Long is my string yet it cannot tie anything up.\n5. We are two on a road: nor does one say to the other, “Let us rest.”\n6. My servants are forever going: they return not: nor know I whither they go.\n7. What is in the cup from which both the thunder-god and ourselves obtain food?\n8. I have a hundred children and I support them all. What am I and what are they?\n9. I whistle, and they all come running from the forests. What am I?\n10. I have two skins, one to lie on and the other to cover myself with. What are they?"
+      "text": "1. The sultan’s tooth makes the world laugh.\n2. My house is large and has but one pole.\n3. There is fruit in the garden but it is not eaten.\n4. Long is my string yet it cannot tie anything up.\n5. We are two on a road: nor does one say to the other, “Let us rest.”\n6. My servants are forever going: they return not: nor know I whither they go.",
+      "indent": false,
+      "gap": 0.22,
+      "hang": 1.02,
+      "hyphens": false
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 174,
+      "y": 175,
+      "w": 60,
+      "h": 5,
+      "color": "#B5121B",
+      "style": "plain",
+      "text": "FROM THE NANDI"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 174,
+      "y": 182,
+      "w": 60,
+      "h": 47,
+      "columns": 1,
+      "gutter": 7,
+      "size": 11.2,
+      "leading": 1.34,
+      "justify": false,
+      "dropcap": false,
+      "text": "7. What is in the cup from which both the thunder-god and ourselves obtain food?\n8. I have a hundred children and I support them all. What am I and what are they?",
+      "indent": false,
+      "gap": 0.22,
+      "hang": 1.02,
+      "hyphens": false
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 240,
+      "y": 175,
+      "w": 60,
+      "h": 5,
+      "color": "#B5121B",
+      "style": "plain",
+      "text": "FROM THE MAASAI"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 240,
+      "y": 182,
+      "w": 60,
+      "h": 47,
+      "columns": 1,
+      "gutter": 7,
+      "size": 11.2,
+      "leading": 1.34,
+      "justify": false,
+      "dropcap": false,
+      "text": "9. I whistle, and they all come running from the forests. What am I?\n10. I have two skins, one to lie on and the other to cover myself with. What are they?",
+      "indent": false,
+      "gap": 0.22,
+      "hang": 1.45,
+      "hyphens": false
      }
     },
     {
@@ -3353,12 +3341,12 @@
      "add": {
       "type": "body",
       "x": 34,
-      "y": 283,
+      "y": 282,
       "w": 82,
-      "h": 76,
+      "h": 67,
       "columns": 1,
       "gutter": 7,
-      "size": 12,
+      "size": 11,
       "leading": 1.34,
       "justify": false,
       "dropcap": false,
@@ -3369,28 +3357,52 @@
      "add": {
       "type": "headline",
       "x": 34,
-      "y": 363,
+      "y": 349,
       "w": 82,
       "h": 11,
       "size": 25,
       "leading": 1.02,
-      "text": "The boat for two"
+      "text": "Who said it?"
      }
     },
     {
      "add": {
       "type": "body",
       "x": 34,
-      "y": 376,
+      "y": 361,
       "w": 82,
-      "h": 50,
+      "h": 48,
       "columns": 1,
       "gutter": 7,
-      "size": 12,
+      "size": 10.4,
       "leading": 1.34,
       "justify": false,
       "dropcap": false,
-      "text": "You must cross a creek with a leopard, a goat and a load of grass. The boat holds the ferryman and one of them. Alone together, the leopard eats the goat, and the goat eats the grass. What goes first?"
+      "text": "1. “I stopped because it gave me a shock.”\n2. “We regret causing you this bother.”\n3. “How could it be my virtuous power which brought this about?”\n4. “I may as well not plant another tree.”\n5. “Since I have someone to do this for me, I went for a walk.”\n6. “If they are coming tomorrow, they may as well come today.”",
+      "indent": false,
+      "gap": 0.15,
+      "hang": 1.02,
+      "hyphens": false
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 34,
+      "y": 410.5,
+      "w": 82,
+      "h": 16,
+      "columns": 2,
+      "gutter": 4,
+      "size": 10.4,
+      "leading": 1.34,
+      "justify": false,
+      "dropcap": false,
+      "text": "a. A governor\nb. Kamoya Kimeu\nc. An emperor\nd. Wangari Maathai\ne. Richard Turere\nf. Felice Benuzzi",
+      "indent": false,
+      "gap": 0,
+      "hang": 1.02,
+      "hyphens": false
      }
     },
     {
@@ -3399,42 +3411,78 @@
       "x": 125,
       "y": 261,
       "w": 82,
-      "h": 20,
+      "h": 11,
       "size": 27,
       "leading": 1.02,
-      "text": "A whole game\nin an egg-box"
-     }
-    },
-    {
-     "add": {
-      "type": "image",
-      "x": 125,
-      "y": 283,
-      "w": 82,
-      "h": 39,
-      "fit": "cover",
-      "showCaption": false,
-      "caption": "",
-      "credit": "",
-      "src": "issues/009-kenya/images/p15-box.jpg",
-      "naturalW": 969,
-      "naturalH": 461
+      "text": "Catch the water"
      }
     },
     {
      "add": {
       "type": "body",
       "x": 125,
-      "y": 325,
+      "y": 273,
       "w": 82,
-      "h": 101,
+      "h": 21,
       "columns": 1,
       "gutter": 7,
       "size": 10.4,
       "leading": 1.34,
       "justify": false,
       "dropcap": false,
-      "text": "1. Two players. Take a box of twelve. The six cups nearest you are yours. Put four beans in every cup.\n2. On your turn, take all the beans out of one of your cups. Drop them one at a time into the cups that follow, to the right and then back along the other side.\n3. If your last bean lands on the other side and makes two or three in that cup, you win them all.\n4. With twelve beans or more you come right round. Skip the cup that you started from.\n5. Stop when nobody can win any more, or when the player to move has no beans. Most beans won is the winner.\nAll down this coast people play a harder game, bao, on thirty-two holes. This is a simple cousin from the other side of Africa. Dry beans are for playing, not for eating raw."
+      "text": "Children in western Kenya call this game Shisima. The word is Tiriki, and means a body of water: the pool in the middle. The pieces are imbalavali, water bugs."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 125,
+      "y": 295,
+      "w": 82,
+      "h": 72,
+      "fit": "cover",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/009-kenya/images/p15-shisima.jpg",
+      "naturalW": 969,
+      "naturalH": 850
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 125,
+      "y": 369.5,
+      "w": 82,
+      "h": 46.5,
+      "columns": 1,
+      "gutter": 7,
+      "size": 10.4,
+      "leading": 1.34,
+      "justify": false,
+      "dropcap": false,
+      "text": "1. Two players, three beans or coins each. Set them out on the rings, red against black.\n2. Take turns. Slide one bug along a line to the next empty place, round the edge or into the pool. No jumping.\n3. Three in a straight line, one of them in the pool, and you have won.\n4. If you both keep making the same moves, call it a draw.",
+      "indent": false,
+      "gap": 0.12,
+      "hang": 1.02,
+      "hyphens": false
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 125,
+      "y": 416,
+      "w": 82,
+      "h": 11,
+      "columns": 1,
+      "gutter": 7,
+      "size": 10.4,
+      "leading": 1.34,
+      "justify": false,
+      "dropcap": false,
+      "text": "Go as fast as a water bug. If nobody slips, nobody wins: a computer played it out for us."
      }
     },
     {
@@ -3453,23 +3501,23 @@
      "add": {
       "type": "body",
       "x": 216,
-      "y": 274,
+      "y": 273,
       "w": 82,
-      "h": 70,
+      "h": 50,
       "columns": 1,
       "gutter": 7,
       "size": 11.4,
       "leading": 1.34,
       "justify": false,
       "dropcap": false,
-      "text": "This page is a kanga, the cotton cloth that is worn all along the coast. A kanga has a border, a middle, and a line of writing that says what its owner would like to say. The writing, people say, was first added in about 1910 by a trader in Mombasa, Kaderdina Harjee Essak.\nOur border is sewn from nine pieces, A to I. Each comes from the foot of a story in this issue, and is made from something in it. Which page is each one from?"
+      "text": "This whole page is a kanga, the cloth that talks on page 6, and the line across the middle is what it says.\nIts border is sewn from nine pieces, A to I. Each comes from the foot of a story in this issue, and is made from something in it. Which page is each one from?"
      }
     },
     {
      "add": {
       "type": "headline",
       "x": 216,
-      "y": 345,
+      "y": 325,
       "w": 82,
       "h": 11,
       "size": 25,
@@ -3481,32 +3529,40 @@
      "add": {
       "type": "body",
       "x": 216,
-      "y": 357,
+      "y": 338,
       "w": 39,
-      "h": 69,
+      "h": 88,
       "columns": 1,
       "gutter": 7,
-      "size": 10,
+      "size": 11,
       "leading": 1.34,
       "justify": false,
       "dropcap": false,
-      "text": "1. When two elephants jostle,\n2. The rider of two horses\n3. Unless you stop the crack,\n4. When the cat goes away,\n5. When you mention a snake,\n6. A few and a few\n7. The tongue\n8. Haste, haste,"
+      "text": "1. When two elephants jostle,\n2. The rider of two horses\n3. Unless you stop the crack,\n4. When the cat goes away,\n5. When you mention a snake,\n6. A few and a few\n7. The tongue\n8. Haste, haste,",
+      "indent": false,
+      "gap": 0.4,
+      "hang": 1.02,
+      "hyphens": false
      }
     },
     {
      "add": {
       "type": "body",
-      "x": 259,
-      "y": 357,
+      "x": 258,
+      "y": 338,
       "w": 40,
-      "h": 69,
+      "h": 88,
       "columns": 1,
       "gutter": 7,
-      "size": 10,
+      "size": 11,
       "leading": 1.34,
       "justify": false,
       "dropcap": false,
-      "text": "a. you will build a wall.\nb. get hold of a cudgel.\nc. has no bone.\nd. that which is hurt is the grass.\ne. has no blessing.\nf. splits asunder.\ng. fills up the measure.\nh. the rat holds sway."
+      "text": "a. you will build a wall.\nb. get hold of a cudgel.\nc. has no bone.\nd. that which is hurt is the grass.\ne. has no blessing.\nf. splits asunder.\ng. fills up the measure.\nh. the rat holds sway.",
+      "indent": false,
+      "gap": 0.4,
+      "hang": 1.02,
+      "hyphens": false
      }
     }
    ]
@@ -3531,7 +3587,7 @@
       "x": 10,
       "y": 38,
       "w": 312,
-      "h": 86,
+      "h": 92,
       "fit": "cover",
       "treatment": "none",
       "caption": "A servant, a basket of cocoons, a princess, a god with four arms, and a woman at a loom: a board painted at Dandan-Uiliq, in the desert near Khotan.",
@@ -3545,7 +3601,7 @@
      "add": {
       "type": "headline",
       "x": 10,
-      "y": 128,
+      "y": 133,
       "w": 312,
       "h": 36,
       "size": 84,
@@ -3559,7 +3615,7 @@
      "add": {
       "type": "deck",
       "x": 10,
-      "y": 165,
+      "y": 171,
       "w": 312,
       "h": 9,
       "size": 13.5,
@@ -3571,9 +3627,9 @@
      "add": {
       "type": "image",
       "x": 10,
-      "y": 176,
+      "y": 182,
       "w": 312,
-      "h": 126,
+      "h": 144,
       "fit": "cover",
       "treatment": "none",
       "showCaption": false,
@@ -3581,44 +3637,44 @@
       "credit": "",
       "src": "issues/009-kenya/images/p16-scroll.jpg",
       "naturalW": 3685,
-      "naturalH": 1488
+      "naturalH": 1701
      }
     },
     {
      "add": {
       "type": "headline",
       "x": 26,
-      "y": 186.5,
+      "y": 192.5,
       "w": 53,
-      "h": 17,
-      "size": 18.5,
+      "h": 18,
+      "size": 20,
       "leading": 1.06,
-      "text": "The princess with\nsilk in her hat"
+      "text": "The princess\nat the frontier"
      }
     },
     {
      "add": {
       "type": "body",
       "x": 26,
-      "y": 205,
+      "y": 213,
       "w": 53,
-      "h": 88,
+      "h": 104,
       "columns": 1,
-      "size": 10.8,
+      "size": 11.6,
       "leading": 1.36,
       "justify": false,
       "dropcap": false,
-      "text": "Nobody was allowed to carry silkworms out of China. So when the king of Khotan was to marry a Chinese princess, he sent her a private message. If she wanted silk robes in her new home, she had better bring the silkworms with her. At the frontier there was one thing that the chief of the guards “did not dare to examine”. It is a legend, and an old one. On a painted board, found in the desert sand, a servant is still pointing at the hat."
+      "text": "Nobody was allowed to carry silkworms out of China. So when the king of Khotan was to marry a Chinese princess, he sent her a private message. If she wanted silk robes in her new home, she had better bring the silkworms with her. At the frontier there was one thing that the chief of the guards “did not dare to examine”. It is a legend, and an old one. But look at the painted board above, dug out of the desert sand. A servant is still giving her away."
      }
     },
     {
      "add": {
       "type": "headline",
       "x": 84.6,
-      "y": 186.5,
+      "y": 192.5,
       "w": 53,
-      "h": 17,
-      "size": 18.5,
+      "h": 18,
+      "size": 20,
       "leading": 1.06,
       "text": "The dragon that\ndropped a ball"
      }
@@ -3627,11 +3683,11 @@
      "add": {
       "type": "body",
       "x": 84.6,
-      "y": 205,
+      "y": 213,
       "w": 53,
-      "h": 88,
+      "h": 104,
       "columns": 1,
-      "size": 10.8,
+      "size": 11.6,
       "leading": 1.36,
       "justify": false,
       "dropcap": false,
@@ -3642,10 +3698,10 @@
      "add": {
       "type": "headline",
       "x": 143.2,
-      "y": 186.5,
+      "y": 192.5,
       "w": 53,
-      "h": 17,
-      "size": 18.5,
+      "h": 18,
+      "size": 20,
       "leading": 1.06,
       "text": "The promise\nat the tomb"
      }
@@ -3654,11 +3710,11 @@
      "add": {
       "type": "body",
       "x": 143.2,
-      "y": 205,
+      "y": 213,
       "w": 53,
-      "h": 88,
+      "h": 104,
       "columns": 1,
-      "size": 10.8,
+      "size": 11.6,
       "leading": 1.36,
       "justify": false,
       "dropcap": false,
@@ -3669,10 +3725,10 @@
      "add": {
       "type": "headline",
       "x": 201.8,
-      "y": 186.5,
+      "y": 192.5,
       "w": 53,
-      "h": 17,
-      "size": 18.5,
+      "h": 18,
+      "size": 20,
       "leading": 1.06,
       "text": "For his father\nand mother"
      }
@@ -3681,11 +3737,11 @@
      "add": {
       "type": "body",
       "x": 201.8,
-      "y": 205,
+      "y": 213,
       "w": 53,
-      "h": 88,
+      "h": 104,
       "columns": 1,
-      "size": 10.8,
+      "size": 11.6,
       "leading": 1.36,
       "justify": false,
       "dropcap": false,
@@ -3696,9 +3752,9 @@
      "add": {
       "type": "image",
       "x": 260.4,
-      "y": 187,
+      "y": 193,
       "w": 46.5,
-      "h": 76,
+      "h": 92,
       "fit": "cover",
       "treatment": "none",
       "caption": "The Buddha speaks to an old disciple: the picture at the head of the roll of 868.",
@@ -3712,7 +3768,7 @@
      "add": {
       "type": "box",
       "x": 10,
-      "y": 307,
+      "y": 333,
       "w": 312,
       "h": 76,
       "fill": "#f3eee2",
@@ -3723,7 +3779,7 @@
      "add": {
       "type": "kicker",
       "x": 13,
-      "y": 311,
+      "y": 337,
       "w": 306,
       "h": 7,
       "text": "SUBSCRIBE, AND COLLECT EVERY EDITION",
@@ -3735,7 +3791,7 @@
      "add": {
       "type": "image",
       "x": 13.5,
-      "y": 318.5,
+      "y": 344.5,
       "w": 27.8,
       "h": 39.77,
       "fit": "cover",
@@ -3752,7 +3808,7 @@
      "add": {
       "type": "kicker",
       "x": 13.5,
-      "y": 359.27,
+      "y": 385.27,
       "w": 27.8,
       "h": 5,
       "size": 7.2,
@@ -3766,7 +3822,7 @@
      "add": {
       "type": "image",
       "x": 44.3,
-      "y": 318.5,
+      "y": 344.5,
       "w": 27.8,
       "h": 39.77,
       "fit": "cover",
@@ -3783,7 +3839,7 @@
      "add": {
       "type": "kicker",
       "x": 44.3,
-      "y": 359.27,
+      "y": 385.27,
       "w": 27.8,
       "h": 5,
       "size": 7.2,
@@ -3797,7 +3853,7 @@
      "add": {
       "type": "image",
       "x": 75.1,
-      "y": 318.5,
+      "y": 344.5,
       "w": 27.8,
       "h": 39.77,
       "fit": "cover",
@@ -3814,7 +3870,7 @@
      "add": {
       "type": "kicker",
       "x": 75.1,
-      "y": 359.27,
+      "y": 385.27,
       "w": 27.8,
       "h": 5,
       "size": 7.2,
@@ -3828,7 +3884,7 @@
      "add": {
       "type": "image",
       "x": 105.9,
-      "y": 318.5,
+      "y": 344.5,
       "w": 27.8,
       "h": 39.77,
       "fit": "cover",
@@ -3845,7 +3901,7 @@
      "add": {
       "type": "kicker",
       "x": 105.9,
-      "y": 359.27,
+      "y": 385.27,
       "w": 27.8,
       "h": 5,
       "size": 7.2,
@@ -3859,7 +3915,7 @@
      "add": {
       "type": "image",
       "x": 136.7,
-      "y": 318.5,
+      "y": 344.5,
       "w": 27.8,
       "h": 39.77,
       "fit": "cover",
@@ -3876,7 +3932,7 @@
      "add": {
       "type": "kicker",
       "x": 136.7,
-      "y": 359.27,
+      "y": 385.27,
       "w": 27.8,
       "h": 5,
       "size": 7.2,
@@ -3890,7 +3946,7 @@
      "add": {
       "type": "image",
       "x": 167.5,
-      "y": 318.5,
+      "y": 344.5,
       "w": 27.8,
       "h": 39.77,
       "fit": "cover",
@@ -3907,7 +3963,7 @@
      "add": {
       "type": "kicker",
       "x": 167.5,
-      "y": 359.27,
+      "y": 385.27,
       "w": 27.8,
       "h": 5,
       "size": 7.2,
@@ -3921,7 +3977,7 @@
      "add": {
       "type": "image",
       "x": 198.3,
-      "y": 318.5,
+      "y": 344.5,
       "w": 27.8,
       "h": 39.77,
       "fit": "cover",
@@ -3938,7 +3994,7 @@
      "add": {
       "type": "kicker",
       "x": 198.3,
-      "y": 359.27,
+      "y": 385.27,
       "w": 27.8,
       "h": 5,
       "size": 7.2,
@@ -3952,7 +4008,7 @@
      "add": {
       "type": "image",
       "x": 229.1,
-      "y": 318.5,
+      "y": 344.5,
       "w": 27.8,
       "h": 39.77,
       "fit": "cover",
@@ -3969,7 +4025,7 @@
      "add": {
       "type": "kicker",
       "x": 229.1,
-      "y": 359.27,
+      "y": 385.27,
       "w": 27.8,
       "h": 5,
       "size": 7.2,
@@ -3983,7 +4039,7 @@
      "add": {
       "type": "image",
       "x": 259.9,
-      "y": 318.5,
+      "y": 344.5,
       "w": 27.8,
       "h": 39.77,
       "fit": "cover",
@@ -4000,7 +4056,7 @@
      "add": {
       "type": "kicker",
       "x": 259.9,
-      "y": 359.27,
+      "y": 385.27,
       "w": 27.8,
       "h": 5,
       "size": 7.2,
@@ -4014,7 +4070,7 @@
      "add": {
       "type": "box",
       "x": 290.7,
-      "y": 318.5,
+      "y": 344.5,
       "w": 27.8,
       "h": 39.77,
       "fill": "#ffffff",
@@ -4026,7 +4082,7 @@
      "add": {
       "type": "kicker",
       "x": 290.7,
-      "y": 331.5,
+      "y": 357.5,
       "w": 27.8,
       "h": 10,
       "size": 22,
@@ -4040,7 +4096,7 @@
      "add": {
       "type": "kicker",
       "x": 290.7,
-      "y": 341.5,
+      "y": 367.5,
       "w": 27.8,
       "h": 5,
       "size": 7.2,
@@ -4054,7 +4110,7 @@
      "add": {
       "type": "kicker",
       "x": 290.7,
-      "y": 359.27,
+      "y": 385.27,
       "w": 27.8,
       "h": 5,
       "size": 7.2,
@@ -4068,7 +4124,7 @@
      "add": {
       "type": "body",
       "x": 13.5,
-      "y": 367,
+      "y": 393,
       "w": 305,
       "h": 14,
       "columns": 2,
@@ -4084,35 +4140,8 @@
      "add": {
       "type": "kicker",
       "x": 10,
-      "y": 388,
+      "y": 415,
       "w": 101.33,
-      "h": 5,
-      "color": "#B5121B",
-      "text": "WE WERE WRONG"
-     }
-    },
-    {
-     "add": {
-      "type": "body",
-      "x": 10,
-      "y": 395,
-      "w": 101.33,
-      "h": 70,
-      "columns": 2,
-      "gutter": 4,
-      "size": 11,
-      "leading": 1.36,
-      "justify": false,
-      "dropcap": false,
-      "text": "Last month’s back page took the story of Fort Jesus from a railway engineer’s book of 1907, and we should have looked further. We said that the siege began on 15 March 1696. The ships came in on the 13th. We said that the fleet was “two days too late”. One old record makes it a day, and another a week. We wrote of a little Portuguese garrison whose last defenders fell. Most of the people who held the fort were Swahili, and not all of the last ones died. Page 12 tells it again from the beginning."
-     }
-    },
-    {
-     "add": {
-      "type": "kicker",
-      "x": 115.33,
-      "y": 388,
-      "w": 48.67,
       "h": 5,
       "color": "ink",
       "text": "LETTERS"
@@ -4121,24 +4150,24 @@
     {
      "add": {
       "type": "body",
-      "x": 115.33,
-      "y": 395,
-      "w": 48.67,
-      "h": 70,
+      "x": 10,
+      "y": 422,
+      "w": 101.33,
+      "h": 43,
       "columns": 1,
-      "size": 9.8,
-      "leading": 1.35,
+      "size": 11.6,
+      "leading": 1.36,
       "justify": false,
       "dropcap": false,
-      "text": "We read everything. If you know a true story about a country that we have not yet visited, or can add to one that we have, write to us at the address on our website. If a date, a name or a translation in this issue is wrong, we would rather hear it from you than from nobody. We may shorten the letters that we print, and we give a writer’s name and town unless asked not to."
+      "text": "We read everything. If you know a true story that we have missed, or find a mistake in one of ours, write to us at the address on our website. We may shorten the letters that we print."
      }
     },
     {
      "add": {
       "type": "kicker",
-      "x": 168,
-      "y": 388,
-      "w": 154,
+      "x": 115.33,
+      "y": 415,
+      "w": 206.67,
       "h": 5,
       "color": "ink",
       "text": "HOW THIS PAPER IS MADE"
@@ -4147,17 +4176,17 @@
     {
      "add": {
       "type": "body",
-      "x": 168,
-      "y": 395,
-      "w": 154,
-      "h": 70,
+      "x": 115.33,
+      "y": 422,
+      "w": 206.67,
+      "h": 43,
       "columns": 3,
       "gutter": 4,
-      "size": 10.3,
+      "size": 10.2,
       "leading": 1.35,
       "justify": false,
       "dropcap": false,
-      "text": "Every story here is researched from the record: the documents themselves where they survive, the libraries and museums that hold them, and the newspapers of the day. Where the sources disagree, or the evidence is thin, the sentence says so. We print legend as legend. Translations that are not credited are our own.\nThe pictures are in the public domain or under open licences. One was taken from the space station in January 2025. The maps, the diagrams and the cloth are drawn for the paper.\nThe chief sources: Robert Press’s Ripples of Hope, 2015; the Ming court’s own record, in Geoff Wade’s translation; Ludwig Krapf, 1860; J. H. Patterson, 1907; Felice Benuzzi’s No Picnic on Mount Kenya; the judgment of the High Court in London of 5 October 2012; Boxer and Azevedo on Fort Jesus, 1960; Stampa Sera of Turin, October 1968; and W. E. Taylor’s African Aphorisms, 1891. Only page 14 is dated. Readers who want the full notes can ask."
+      "text": "Every story is researched from the record: the documents themselves where they survive, and the newspapers of the day. Where the sources disagree, we say so. We print legend as legend. The pictures are in the public domain or under open licences, and the maps, diagrams and cloths are drawn for the paper.\nOur chief sources were Robert Press, Ripples of Hope; the Ming court’s own record, in Geoff Wade’s translation; Rose Marie Beck and Saida Yahya-Othman on kangas; Felice Benuzzi, No Picnic on Mount Kenya; Boxer and Azevedo, Fort Jesus; and the High Court in London, 5 October 2012. Readers who want the full notes can ask."
      }
     }
    ]

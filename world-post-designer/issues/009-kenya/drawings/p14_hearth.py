@@ -49,12 +49,12 @@ elif WHICH == 'noon':
         text(o, x + 0.55, gy + 4, d, 2.7, 'middle', 'Oswald', 500, col); text(o, x + 0.55, gy + 7.2, f'{round(sh)} cm' if sh > 1 else '1 mm', 2.7, 'middle', 'Newsreader', 400, col, True)
     finish(o, sys.argv[1], 'noon')
 else:
-    W, H, o = start('80x44'); del o[2]; o[1] = f'<rect width="{W}" height="{H}" fill="{SAND}"/>'
+    W, H, o = start('80x56'); del o[2]; o[1] = f'<rect width="{W}" height="{H}" fill="{SAND}"/>'
     WAGE = 161.34; items = (('Sugar, 1 kilo', 162.74, '162.74'), ('Maize flour, 2 kilos', 173.25, '173.25'), ('Paraffin, 1 litre', 220.88, '220.88'), ('Mombasa by train', 1500, '1,500')); k = 80 / (1500 / WAGE)
     for i, (nm, sh, lab) in enumerate(items):
-        y = 3.4 + 10.8 * i; hrs = sh / WAGE; mins = round(hrs * 60); t = f'{mins//60} h {mins%60:02d} min'
+        y = 3.6 + 14.2 * i; hrs = sh / WAGE; mins = round(hrs * 60); t = f'{mins//60} h {mins%60:02d} min'
         text(o, 0, y, nm, 3.2, 'start', 'Newsreader', 400, INK); text(o, 50, y, lab, 3.2, 'end', 'Newsreader', 400, INK); text(o, 80, y, t, 3.2, 'end', 'Oswald', 600, RED)
-        o.append(f'<rect x="0" y="{y+1.7:.2f}" width="{hrs*k:.2f}" height="2.6" fill="{RED if i < 3 else INK}"/>')
+        o.append(f'<rect x="0" y="{y+1.7:.2f}" width="{hrs*k:.2f}" height="4.4" fill="{RED if i < 3 else INK}"/>')
         for h in range(1, int(hrs) + 1):
-            if h * k < hrs * k - 0.3: o.append(f'<line x1="{h*k:.2f}" y1="{y+1.7:.2f}" x2="{h*k:.2f}" y2="{y+4.3:.2f}" stroke="{SAND}" stroke-width="0.45" stroke-linecap="butt"/>')
+            if h * k < hrs * k - 0.3: o.append(f'<line x1="{h*k:.2f}" y1="{y+1.7:.2f}" x2="{h*k:.2f}" y2="{y+6.1:.2f}" stroke="{SAND}" stroke-width="0.45" stroke-linecap="butt"/>')
     finish(o, sys.argv[1], 'work')

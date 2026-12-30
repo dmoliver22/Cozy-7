@@ -32,15 +32,15 @@ Add the potatoes, the carrots, the salt and the water. Put on the lid for fiftee
 Add the beans and the maize, and cook for ten minutes more. Stir in the greens for the last three.
 In the old way, dried maize and beans cook together for hours, and that is all there is in the pot. The rest is how it is made in town. Like most stews, it is better tomorrow.`;
 const TEA = `Boil 500 ml of water with four teaspoons of black tea and a crushed thumb of ginger. After three minutes add 500 ml of milk and four teaspoons of sugar. Bring it back to the boil, and watch it, because it climbs. Strain.
-The milk is boiled with the tea, not added after. Tea came to Kenya from India in 1903. The country has not stopped drinking it since.`;
+The milk is boiled with the tea, not added after. The first tea came to Kenya from India in 1903.`;
 const TRAIN = `The train left Mombasa at eleven, three days a week, and reached Nairobi at a quarter past eleven the next morning. The best seat was 61 rupees 5 annas. In the last column are horses and mules, in horse boxes: 81 rupees 12 annas.
 Third class was 10 rupees 4 annas. That was about two-thirds of what a porter earned in a month.
 “The Railway does not guarantee punctuality,” says the foot of the page, “but every endeavour will be made to ensure it.”`;
 const NOON = `Stand a metre stick in the sun in Nairobi and watch its shadow at midday. On Sunday 26 September, at 12.24, it is one millimetre long. On the equator, at Nanyuki, that happens on Thursday the 23rd, also at 12.24.
 Why not at twelve? Because Kenya keeps the time of a line farther east.
 The Moon is full on the 16th, at 2.03 in the morning, and new on the 30th. Mercury, the shy planet, stands in the west after sunset all month. From Kenya it is easy to see.`;
-const WORK = `In 2026 the lowest legal wage for a labourer in Kenya’s big cities was reported as 161.34 shillings an hour. This is how long that person works for each of these.
-Food and fuel: November 2026, as reported. Train: the cheapest seat from Nairobi, 2026. A US dollar was about 130 shillings in December 2026, and prices had risen 7.6 per cent in a year. The wage is before a housing allowance of 15 per cent.`;
+const WORK = `Time that a labourer in one of the big cities works for each, at the lowest legal wage reported for 2026: 161.34 shillings an hour.
+Prices as reported in November 2026; the train is the cheapest seat from Nairobi. A US dollar was about 130 shillings.`;
 const W = '#ffffff', L = '#f2d7d3';
 const stone = (x, y, kick, head, hh, size = 21) => [
   { add: { type: 'kicker', x, y, w: 80, h: 5, color: '#B5121B', style: 'plain', text: kick } },
@@ -49,7 +49,7 @@ const stone = (x, y, kick, head, hh, size = 21) => [
 export default {
   template: 'blank',
   _layout: [
-    { add: { type: 'sectionhead', x: 10, y: 19, w: 312, h: 15, text: 'THE TABLE', sub: 'Maize, beans and three stones' } },
+    { add: { type: 'sectionhead', x: 10, y: 19, w: 312, h: 15, text: 'THE TABLE', sub: 'Maize, beans and a riddle' } },
     { add: { type: 'image', x: 10, y: 38, w: 101.33, h: 85, img: 'p14-grain', fit: 'cover', caption: 'Nandi women crushing grain, before 1909. Photograph: Rayne.', credit: 'A. C. HOLLIS, THE NANDI · PUBLIC DOMAIN' } },
     { add: { type: 'headline', x: 115.33, y: 38, w: 206.67, h: 20, size: 39.5, leading: 1, text: 'The most popular man in the queue' } },
     { add: { type: 'body', x: 115.33, y: 60, w: 206.67, h: 66, columns: 4, gutter: 4, size: 12, leading: 1.36, justify: false, dropcap: true, text: STORY } },
@@ -57,8 +57,8 @@ export default {
     { add: { type: 'headline', x: 40, y: Y + 4, w: 252, h: 10, size: 20, leading: 1, align: 'center', color: W, text: '“My children are three: if one goes away the other two are no use.”' } },
     { add: { type: 'body', x: 99, y: Y + 19, w: 160, h: 7, columns: 1, size: 10, leading: 1.3, justify: false, dropcap: false, color: L, text: 'A riddle from Mombasa, written down in 1918. The answer is holding up this pot.' } },
     { add: { type: 'headline', x: 60, y: Y + 43, w: 212, h: 26, size: 58, leading: 1, align: 'center', color: W, text: 'Githeri for four' } },
-    { add: { type: 'body', x: 31, y: Y + 73, w: 58, h: 96, columns: 1, size: 11.8, leading: 1.36, justify: false, dropcap: false, color: W, text: NEED } },
-    { add: { type: 'body', x: 97, y: Y + 73, w: 126, h: 96, columns: 2, gutter: 6, size: 11.6, leading: 1.36, justify: false, dropcap: false, color: W, text: METHOD } },
+    { add: { type: 'body', x: 31, y: Y + 73, w: 60, h: 96, columns: 1, size: 11.6, leading: 1.3, justify: false, dropcap: false, indent: false, gap: 0.28, hang: 1.1, hyphens: false, color: W, text: NEED } },
+    { add: { type: 'body', x: 97, y: Y + 73, w: 126, h: 96, columns: 2, gutter: 6, size: 11.6, leading: 1.36, justify: false, dropcap: false, hyphens: false, color: W, text: METHOD } },
     { add: { type: 'headline', x: 231, y: Y + 72, w: 66, h: 19, size: 24, leading: 1.04, color: W, text: 'And tea, all\nin one pot' } },
     { add: { type: 'body', x: 231, y: Y + 93, w: 60, h: 76, columns: 1, size: 11.6, leading: 1.36, justify: false, dropcap: false, color: W, text: TEA } },
     ...stone(19, 327, 'THE FARES OF 1906', 'A horse paid more\nthan first class', 17),
@@ -66,9 +66,9 @@ export default {
     { add: { type: 'body', x: 19, y: 388, w: 80, h: 73, columns: 2, gutter: 4, size: 10.2, leading: 1.34, justify: false, dropcap: false, text: TRAIN } },
     ...stone(126, 337, 'THE MONTH AHEAD: SEPTEMBER 2027', 'Noon without a shadow', 9.5),
     { add: { type: 'image', x: 126, y: 353, w: 80, h: 35, img: 'p14-noon', fit: 'cover', showCaption: false, caption: '', credit: '' } },
-    { add: { type: 'body', x: 126, y: 391, w: 80, h: 70, columns: 2, gutter: 4, size: 9.9, leading: 1.34, justify: false, dropcap: false, text: NOON } },
+    { add: { type: 'body', x: 126, y: 391, w: 80, h: 70, columns: 2, gutter: 4, size: 10.2, leading: 1.34, justify: false, dropcap: false, text: NOON } },
     ...stone(233, 327, 'WHAT THINGS COST, IN SHILLINGS', 'A kilo of sugar is\nan hour’s work', 17),
-    { add: { type: 'image', x: 233, y: 353, w: 80, h: 44, img: 'p14-work', fit: 'cover', showCaption: false, caption: '', credit: '' } },
-    { add: { type: 'body', x: 233, y: 400, w: 80, h: 61, columns: 2, gutter: 4, size: 9.9, leading: 1.34, justify: false, dropcap: false, text: WORK } },
+    { add: { type: 'image', x: 233, y: 353, w: 80, h: 56, img: 'p14-work', fit: 'cover', showCaption: false, caption: '', credit: '' } },
+    { add: { type: 'body', x: 233, y: 414, w: 80, h: 40, columns: 1, size: 10.2, leading: 1.36, justify: false, dropcap: false, text: WORK } },
   ],
 };

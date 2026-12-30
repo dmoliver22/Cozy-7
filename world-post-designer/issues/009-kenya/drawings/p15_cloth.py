@@ -1,31 +1,27 @@
 """Issue 009 page 15: the whole page as one kanga: a border (pindo) sewn from the nine strips that run along the story pages, a middle (mji) that holds the
 games, and a line of writing (jina), "Sifa ya nguo ni pindo", the praise of a cloth is its border (Taylor 1891, no. 481, modern spelling).
-The nine pieces are lettered; which page each comes from is a game. The answers stand on their heads at the foot. WHICH=box: the egg-box game.
+The nine pieces are lettered; which page each comes from is a game. The answers stand on their heads at the foot. WHICH=shisima: the board of the game.
 Usage: p15_cloth.py out.svg (SIZE=312x427)."""
 import math, os, sys, re, subprocess, tempfile
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from common import start, finish, text, P, INK, RED, SOFT, PALE, SAND, CRUMB, CLAY, GRAVEL, PINK
 from typeset import width
 WHICH = os.environ.get('WHICH', 'cloth')
-if WHICH == 'box':
-    W, H, o = start('82x39'); del o[2]; o[1] = f'<rect width="{W}" height="{H}" fill="{CRUMB}"/>'
-    o.append(f'<rect x="1" y="5.2" width="80" height="28" rx="4" fill="{GRAVEL}" stroke="{INK}" stroke-width="0.5"/>')
-    n = {(0, c): 4 for c in range(6)} | {(1, c): 4 for c in range(6)}; n[(1, 2)] = 0
-    for c in (3, 4, 5): n[(1, c)] = 5
-    n[(0, 5)] = 5
-    import random; q = random.Random(4)
-    for (r, c), k in n.items():
-        x, y = 8 + 13.2 * c, 12.4 + 13.6 * r
-        o.append(f'<circle cx="{x}" cy="{y}" r="5.7" fill="{SAND}" stroke="{INK}" stroke-width="0.4"/>')
-        for i in range(k):
-            a = 2 * math.pi * i / k + q.random(); red = i == k - 1 and k == 5
-            o.append(f'<ellipse cx="{x+2.7*math.cos(a):.2f}" cy="{y+2.7*math.sin(a):.2f}" rx="1.35" ry="0.95" transform="rotate({q.uniform(0,180):.0f} {x+2.7*math.cos(a):.2f} {y+2.7*math.sin(a):.2f})" fill="{RED if red else INK}"/>')
-    o.append(f'<path d="M36,37 H76.5 Q80.5,37 80.5,33.6 V6" fill="none" stroke="{RED}" stroke-width="0.6"/><path d="M79.2,7.2 L80.5,4.2 L81.8,7.2 Z" fill="{RED}"/>')
-    text(o, 1, 3.4, 'THE OTHER PLAYER', 2.6, 'start', 'Oswald', 600, SOFT, ls=0.3); text(o, 1, 37.8, 'YOU BEGIN HERE', 2.6, 'start', 'Oswald', 600, RED, ls=0.3)
-    o.append(f'<path d="M23.5,36.8 H32 Q34.4,36.8 34.4,33" fill="none" stroke="{RED}" stroke-width="0.6"/>')
-    finish(o, sys.argv[1], 'box'); raise SystemExit
+if WHICH == 'shisima':                                      # the board, to play on: eight places round the edge and a pool in the middle
+    W, H, o = start('82x72'); del o[2]; o[1] = f'<rect width="{W}" height="{H}" fill="{CRUMB}"/>'
+    cx, cy, R = 41, 36, 28.6; pt = [(cx + R * math.cos(math.radians(45 * i - 90)), cy + R * math.sin(math.radians(45 * i - 90))) for i in range(8)]
+    o.append('<polygon points="' + ' '.join(f'{x:.2f},{y:.2f}' for x, y in pt) + f'" fill="{CLAY}" stroke="{INK}" stroke-width="1.6"/>')
+    for x, y in pt[:4]: o.append(f'<line x1="{x:.2f}" y1="{y:.2f}" x2="{2*cx-x:.2f}" y2="{2*cy-y:.2f}" stroke="{INK}" stroke-width="1.2"/>')
+    o.append(f'<circle cx="{cx}" cy="{cy}" r="16" fill="{INK}"/>')
+    for r in (13.9, 11.7, 9.5): o.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="#ffffff" stroke-width="0.6"/>')
+    o.append(f'<circle cx="{cx}" cy="{cy}" r="6.6" fill="{CRUMB}"/>')
+    for i, (x, y) in enumerate(pt):
+        side = RED if i in (7, 0, 1) else INK if i in (3, 4, 5) else None
+        o.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="6.6" fill="{CRUMB}" stroke="{INK}" stroke-width="0.9"/>')
+        if side: o.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="4.6" fill="none" stroke="{side}" stroke-width="2.2"/>')
+    finish(o, sys.argv[1], 'shisima'); raise SystemExit
 W, H, o = start('312x427'); del o[2]; o[1] = f'<rect width="{W}" height="{H}" fill="{CRUMB}"/>'
-B = 16; ORDER = ('rice', 'lamps', 'hex', 'lanes', 'chain', 'papers', 'ripple', 'ridge', 'snow')
+B = 16; ORDER = ('rice', 'lamps', 'hex', 'lanes', 'chain', 'papers', 'ripple', 'ridge', 'line')
 def strip(pat, L):
     with tempfile.TemporaryDirectory() as t:
         f = t + '/s.svg'; env = dict(os.environ, PAT=pat, SAY='', ENG='', SIZE=f'{2*L+40:.0f}x16'); env.pop('WHICH', None)
@@ -56,7 +52,7 @@ text(o, W / 2, JY + 19.4, 'The praise of a cloth is its border', 3.9, 'middle', 
 # the answers, on their heads
 ANS = [('RIDDLES', '1 The moon. 2 A mushroom. 3 The stars. 4 A road. 5 A man and his shadow. 6 The water of a river. 7 Honey. 8 The central pole of the house, and the poles of the roof. 9 The rain. 10 The bare ground and the sky.'),
        ('THE LIME', 'Throw a stone at the jinn. He is annoyed, and he cannot come down. “He will take the lime and hit me with that!”'),
-       ('THE BOAT', 'Take the goat. Go back for the grass, and bring the goat home with you. Take the leopard. Go back for the goat.'),
+       ('WHO SAID IT', '1 e, page 7. 2 f, page 10. 3 c, page 4. 4 d, page 2. 5 b, page 5. 6 a, page 12.'),
        ('PROVERBS', '1 d, 2 f, 3 a, 4 h, 5 b, 6 g, 7 c, 8 e.'),
        ('THE CLOTH', 'A page 12. B page 7. C page 4. D page 13. E page 2. F page 11. G page 5. H page 10. I page 6.')]
 SZ, LEAD, CW, GAP = 2.75, 3.55, 82, 9; lines = []

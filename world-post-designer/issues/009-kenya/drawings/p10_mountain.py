@@ -46,7 +46,7 @@ print({k: (v[0], round(v[1], 1)) for k, v in pk.items()})
 import random; q = random.Random(12)
 for _ in range(150):
     x, y = q.uniform(2, W - 2), q.uniform(2, 100)
-    if y < sky(x) - 4: o.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{q.choice((0.16, 0.2, 0.2, 0.3)):.2f}" fill="#fff"/>')
+    if y < sky(x) - 4 and not (y < 50 and (x < 132 or x > 204)): o.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{q.choice((0.16, 0.2, 0.2, 0.3)):.2f}" fill="#fff"/>')
 def route(pts, dash=None):
     from itertools import pairwise
     d = f'M{pts[0][0]:.1f},{pts[0][1]:.1f}'
@@ -68,7 +68,7 @@ dot(20, H - 14); dot(L[0] - 1, L[1] + 3); dot(292, H - 14); dot(B[0] + 1.6, B[1]
 if os.environ.get('TAGS', '1') == '1':
     tag(4, H - 47, '24 JANUARY 1943', ['12.05 p.m.: out of the camp', 'by the garden gate.', '10 February: back in, by night'])
     tag(L[0] - 5, L[1] - 7, '6 FEBRUARY 1943', ['10.05 a.m.: Point Lenana'], 'end')
-    o.append(f'<path d="M{B[0]+4:.1f},{B[1]+4:.1f} H203 V64" fill="none" stroke="#fff" stroke-width="0.4"/>')
-    tag(199, 62, 'EARLY 1959', ['Batian, the highest point:', 'a T-shirt on a bamboo pole'])
-    tag(240, H - 58, 'DECEMBER 1963', ['The twin summits:', 'the new flag of Kenya'])
+    o.append(f'<path d="M{B[0]+4:.1f},{B[1]+4:.1f} H203 V52" fill="none" stroke="#fff" stroke-width="0.4"/>')
+    tag(199, 50, 'EARLY 1959', ['Batian, the highest point:', 'a T-shirt on a bamboo pole'])
+    tag(199, 65, 'DECEMBER 1963', ['The top of the mountain:', 'the new flag of Kenya'])
 finish(o, sys.argv[1], 'mountain')
