@@ -65,8 +65,8 @@ const PRICES = [['Wheat', '12', '33'], ['Mung dal', '18', '116'], ['Rice', '100'
   ['A goose', '20', ''], ['A duck', '40', ''], ['Wheat flour', '', '38'], ['Tur dal', '', '137'], ['Sugar', '', '61'], ['Potatoes', '', '22'],
   ['Onions', '', '42'], ['Tomatoes', '', '32'], ['Loose tea', '', '275'], ['Mustard oil', '', '225']];
 const col = k => PRICES.map(p => p[k] || '·').join('\n');
-const prices = `Then: Abu’l-Fazl’s own list, made “for the information of future enquirers”, which is us. Forty dáms made a rupee; a man was the large weight of the day; birds are by the piece. The rice is the kitchen’s Sukhdás.
-Now: average shop prices, from the government’s survey of 555 market centres. A day’s work at Delhi’s minimum wage, ₹710 since April 2025, buys nearly fifteen kilos of rice. A US dollar was worth ₹93.64.`;
+const prices = `Then: Abu’l-Fazl’s list, made “for the information of future enquirers”, which is us. Forty dáms made a rupee; a man was the large weight of the day; birds are by the piece.
+Now: average shop prices, from the government’s survey. A day’s work at Delhi’s minimum wage, ₹710 since April 2025, buys nearly fifteen kilos of rice. A US dollar was worth ₹93.64.`;
 
 const inBox = { size: 9.0, leading: 1.34, gap: 0.45, dropcap: false, indent: false, justify: false };
 
@@ -102,6 +102,6 @@ export default {
     { add: { type: 'rule', x: X[4] + 3, y: 354.5, w: 95.33, h: 1, thickness: 0.3 } },
     ...[0, 1, 2].map(k => ({ add: { type: 'body', x: X[4] + [3, 40, 70][k], y: 356.5, w: [35, 27, 28][k], h: 73, columns: 1, size: 10, leading: 1.36, gap: 0, dropcap: false, indent: false, justify: false, text: col(k) } })),
     { add: { type: 'rule', x: X[4] + 3, y: 430.5, w: 95.33, h: 1, thickness: 0.3 } },
-    { add: { type: 'body', x: X[4] + 3, y: 432.5, w: 95.33, h: 31.5, columns: 1, ...inBox, size: 8.4, leading: 1.28, gap: 0.3, text: prices } },
+    { add: { type: 'body', x: X[4] + 3, y: 432.5, w: 95.33, h: 31.5, columns: 1, ...inBox, size: 8.6, leading: 1.3, gap: 0.3, text: prices } },
   ],
 };
