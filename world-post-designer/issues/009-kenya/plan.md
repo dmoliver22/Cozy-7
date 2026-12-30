@@ -54,7 +54,27 @@ From I-law-map-pictures.md:
 - The map draws the Ilemi Triangle inside Kenya, tinted, between its two lines, and says what they are; the sea border follows the International Court's line of 2021, dotted.
 - Commons files are fetched by the publisher from direct links, in one batch.
 
-## Page by page
+## As built (30 December 2026)
+
+What changed between the plan and the pages. The pages win; each page file's opening comment gives its sources and its "Not printed" list.
+
+- **Page 1.** The portrait stands in the right three columns; the story runs in three narrow ones under KENYA. A row of fifty-two drawn candles, one for each name on the mothers' list, runs above the teasers (pages 4, 7, 10 and 13).
+- **Page 2.** The tower keeps its place in the fifth column; the list of the dead of 1922 is a panel at the foot, "The women of the crowd".
+- **Page 3.** Nine stories. The princess in the tree and the city that spoiled the view are out; the clock that starts at sunrise and the zebra-coloured town are in.
+- **Page 4.** The section is TWO PRESENTS FROM MALINDI: a giraffe for an emperor, and a pilot for Vasco da Gama.
+- **Page 5.** As planned, with Lake Turkana from orbit.
+- **Page 6.** The voices stand round Melhuish's photograph; the ice is given in three squares at one scale.
+- **Page 7.** As planned; Richard Turere's story has its own panel, with a drawn circuit of his lights.
+- **Pages 8–9.** 1 : 2,700,000. Sea and lakes are ink black. Eighteen stories are written beside their places, each with a small drawn sign and its page number.
+- **Page 10.** The profile runs across the head of the page; the flags of the title are drawn plain.
+- **Page 11.** The title is "The files they did not burn".
+- **Page 12.** THE KEYS OF FORT JESUS. A strip of months and a contemporary plan of the fort carry the page; the rice of 1729 has its own column.
+- **Page 13.** As planned; the week is a row of bars.
+- **Page 14.** The recipe is written in white inside a drawn cooking pot that stands on three stones; the stones hold the railway fares, the month ahead and the prices.
+- **Page 15.** The page is a kanga whose border is sewn from the nine strips of the issue, lettered A to I for the last game. There are no finger numbers.
+- **Page 16.** A painted board from Dandan-Uiliq, one question, four stories on a paper roll, ten fronts, and the corrections to Issue 008's back page.
+
+## Page by page, as first planned
 
 Kanga strip at the foot of pages 2, 4, 5, 6, 7, 10, 11, 12, 13: x 10, y 449, 312 × 16 mm. Text ends at y 445 on those pages.
 
