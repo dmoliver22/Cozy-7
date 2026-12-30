@@ -8,7 +8,7 @@ All English translations are mine unless marked. All dates before 1873 are conve
 1. **Story 1 (Osaka) is far better than the legend.** The biography of 1910, read page by page, says the summons was cut by ONE carver, in strips "five or six characters wide, like pieces of type". It was printed at night by two teenage pupils. **The same two boys carried the letter that betrayed him.**
 2. **The line of the page:** he gave money to 10,000 households; his fire burnt out 12,578.
 3. **Story 2 (snow): the crossing is certain** and deeper than expected. Doi's own village gave the tip, and his own eight men went in. The National Diet Library itself points out that the years he was drawing snow were the famine years.
-4. **Story 4 has a new heroine: Kane, 1850.** Her own statement survives, in simple kana, signed with a fingernail. Her husband beat her about the head with a wooden clog, pressed her to sell herself, and sued to get her back before Tōyama, the magistrate later made famous by the theatre. **Second round: the end is not recorded, and her husband tells a different story** (an affair, a theft). It is now a page with two versions and no verdict.
+4. **Story 4 has a new heroine: Kane, 1850.** Her own statement survives, in simple kana, signed with a fingernail. She says her husband beat her about the head with a wooden clog and pressed her to sell herself. He sued to get her back before Tōyama, the magistrate later made famous by the theatre. **Second round: the end is not recorded, and her husband tells a different story** (an affair, a theft). It is now a page with two versions and no verdict.
 5. **Story 3 (dog) is now solid.** Second round: the first dog's whole visit, May 1771, read in the shrine-town book itself. It was driven off with sticks, came in across the river, and went home with silver round its neck.
 6. **Snow: 86 is right**, counted one by one. The last 31 all come from one day, 29 January 1833.
 
@@ -303,7 +303,7 @@ The three passages above (public domain, 1832). Nakaya: a few words only.
 - **A second witness from the time:** Tsumura Sōan 津村淙庵, 『譚海』: in autumn 1790 the dog of a village headman in Awa 安房 (near Edo) "wished to go to Ise". [same, citing 日本庶民生活史料集成 vol. 8, pp. 142–143]
 
 ### The other candidates (all via search, except the 1771 dog)
-- **Osan おさん, of Tokushima, 1830: a good second.** A smallish dog with coins and gold tied to the neck. In Furuichi, beside the shrine, a man named Yamatoya Chōbei 大和屋長兵衛 **changed the copper coins for gold to make it lighter**, saw the dog to the shrine, and wrote a letter asking every post town on the way home to help. Source: 『御陰参宮文政神異記』 (1830). **So the lighter-coin detail IS in a document of the time, for one named dog: coppers into gold.** I looked on 6 of the book's 44 pages (pp. 494–538) and did not find Osan. **The silver version is true too: it belongs to the 1771 dog.**
+- **Osan おさん, of Tokushima, 1830: a good second.** A smallish dog with coins and gold tied to the neck. In Furuichi, beside the shrine, a man named Yamatoya Chōbei 大和屋長兵衛 **changed the copper coins for gold to make it lighter**, saw the dog to the shrine, and wrote a letter asking every post town on the way home to help. Source: 『御陰参宮文政神異記』 (1830). **So the lighter-coin detail IS in a document of the time, for one named dog: coppers into gold.** I looked on 6 of the book's 45 pages (pp. 494–538) and did not find Osan. **The silver version is true too: it belongs to the 1771 dog.**
 - **The dog of Kuroishi 黒石, far north:** three years, about 2,400 km there and back, home on 18 June 1851 (Kaei 4, 5th month, 19th day), with a shrine charm and 200 mon at its neck. Source behind it: Nishina. The longest.
 - **Matsura Seizan's dog:** the lord of Hirado wrote in 『甲子夜話』 that on his Nikkō journey an Ise dog walked with his party for two days; it wore a board and small coins and came from Shirakawa 白川.
 - **The 1771 dog: no longer via search.** See "Second round".
@@ -351,7 +351,7 @@ Funny, with an odd tail: the 1771 dog got home safely, richer in silver. The sam
 14. "One version says" a lord asked for him and took him to Edo. [primary]
 15. Such dogs were reported for about a century. [institutional, Nishina]
 16. Edo to Ise took a walker about 15 days, Osaka to Ise about 5. [press, Bunshun]
-**Still leads only:** Osan, Kuroishi, 2,400 km, 200 mon, Seizan's two days. [via search]
+**Still leads only:** Osan (a blog gives the wording 「鳥目を金子に替へ、これを軽くして」), Kuroishi, 2,400 km, 200 mon, Seizan's two days. [via search]
 
 ---
 
@@ -365,7 +365,7 @@ Funny, with an odd tail: the 1771 dog got home safely, richer in silver. The sam
 ### Is it fresh?
 The temple is **KNOWN** (Amusing Planet 2023, Wikipedia, travel press, all via search). Kane is **FRESH**: my English search brought no named woman at all.
 
-### Her story [primary: the temple's papers, printed in Hozumi 1942, pp. 96–103, frames 59–62; read directly]
+### Her story, as she and her father's side tell it [primary: the temple's papers, printed in Hozumi 1942, pp. 96–103, frames 59–62; read directly]
 - Eight years before, at 14, she was given as an adopted daughter to a house in Kanda Tachō, Edo.
 - In the year of the goat (1847) she was married to **Kanjirō 勘次郎** through a go-between, Kanematsu.
 - He went to prostitutes and did not stay at home. She begged money and rice from her father, Kinbei, a landlord's agent in Hongō 4-chōme.
@@ -386,7 +386,7 @@ The temple is **KNOWN** (Amusing Planet 2023, Wikipedia, travel press, all via s
 - Hozumi (1942) says the paper brings tears before one knows it. Published 1942, author died 1951: free in Japan, **probably still in copyright in the USA**: paraphrase his own prose. The temple papers he prints are free.
 
 ### The line they will repeat
-She sent him her hair. He sued to get her back. (Or, better now: "Two people told this story. One of them lied, and we do not know which.")
+She sent him her hair. He sued to get her back. (Or, better now: "Two people told this story. They cannot both be right, and nobody can say who was.")
 
 ### Where it could hurt
 A temple that lives by its good name; violence at home. Quotation 4 is a threat of suicide: print it once, plainly, and do not put it in a headline. **New: he accused her of an affair and of theft. Never print his charge without her denial, nor her charge as proven.**
@@ -422,13 +422,13 @@ Kane's paper and its date (printed from the temple's papers); the suit before T�
 
 ### Five tests
 (1) Yes. (2) A lump in the throat, then doubt. (3) Yes. (4) Yes: both statements. (5) Yes.
-*Retelling:* In 1849 a young wife in Edo cut off her hair and sent it to the husband who beat her, to make him let her go. He went to court to get her back, so she went to a temple that could end a marriage. He told the magistrate she had run off with another man and robbed him, and there the papers stop.
+*Retelling:* In 1849 a young wife in Edo cut off her hair and sent it to the husband who, she said, beat her, to make him let her go. He went to court to get her back, so she went to a temple that could end a marriage. He told the magistrate she had run off with another man and robbed him, and there the papers stop.
 **Emotion:** anger, then doubt.
 
 ### Page-ready facts
 1. Kane, daughter of Kinbei of Hongō, Edo; given for adoption at 14. [primary]
 2. Married in 1847. [primary]
-3. He pawned her clothes. [primary]
+3. She says he pawned her clothes. [primary]
 4. She says he beat her head with a clog. [primary]
 5. She says he pressed her to sell herself; she refused. [primary]
 6. Summer 1849: she leaves in one unlined robe. [primary]
@@ -454,7 +454,7 @@ Kane's paper and its date (printed from the temple's papers); the suit before T�
 
 ## R1. Kane: where the papers stop
 
-**The end is not recorded. No letter of divorce, no judgment.** Hozumi prints the file on pp. 96–108 (frames 59–64) and says, pp. 107–108: 「此事件が如何に解決されたかは大なる興味を以て知りたく思ふ所なのだが、一件書類がこれだけしかないのは惜しいことである」. In my words: he would very much like to know how it was settled, and it is a pity that these are all the papers. (Paraphrase it in the paper: his own prose may still be protected in the USA.)
+**The end is not recorded. No letter of divorce, no judgment.** Hozumi prints the file on pp. 96–108 (frames 59–65) and says, pp. 107–108: 「此事件が如何に解決されたかは大なる興味を以て知りたく思ふ所なのだが、一件書類がこれだけしかないのは惜しいことである」. In my words: he would very much like to know how it was settled, and it is a pity that these are all the papers. (Paraphrase it in the paper: his own prose may still be protected in the USA.)
 
 **The last dated paper is her husband's, 1st day of the 12th month of Kaei 3 = 2 January 1851.** After it stands only an undated answer from her father, Kinbei, which Hozumi says repeats her statement in more detail.
 **Her hair and the seven pawned things are never mentioned again.**
@@ -468,7 +468,8 @@ Kane's paper and its date (printed from the temple's papers); the suit before T�
 | undated | Her father's answer | Kinbei |
 
 ### His version [primary, Hozumi pp. 105–107, frames 63–64]
-- "In the past fourth month" (he gives no year) he saw Kane "on intimate terms" with **Kinjirō 金次郎, nephew of the go-between Kanematsu**. The two ran off.
+- **Whom he sued:** Kanematsu's nephew Kinjirō 金次郎, who lived in Kanematsu's house, "and one other", to get his wife back (p. 105). His paper of 22 December names Kanematsu "and two others" (p. 104). He himself lived with his elder brother, Tokusaburō.
+- "In the past fourth month" (he gives no year) he saw Kane "on intimate terms" with **this Kinjirō, the go-between's nephew**. The two ran off.
 - Shōgorō of Sudachō and five others mediated. On the 18th he got back the things she had taken and **a letter of apology under joint seals**.
 - Two of her own things were missing, in pawn. That night he paid, and got them back through Kanematsu's wife, Tsuru.
 - Next morning he went out on business. When he came home she was gone. The key of the cupboard, which he had entrusted to her, was gone too.
@@ -506,12 +507,12 @@ Key words: 「かね儀は前書金次郎へ去る四月中懇意罷在候を見
 - **Two small clashes, and it was over.** Nobody on the magistrates' side was even wounded. On Ōshio's side three were killed: Umeda Gen'zaemon and two men who looked like labourers.
 - **The eastern magistrate's report counts 15 who died by accident or violence because of the fire,** six of them with sword or gunshot wounds. Kōda thinks some of the six were hit by stray bullets. Set beside 12,578 burnt-out households, that is a very low number, and it is the official one.
 - **180 shots.** The castle's men claimed them, and had been told to think again, twice, because their first figure was too high. **They did not aim at all:** as soon as the ball was in, they put the match to it. Yamazaki Yashirō, one of the bravest, confessed that he had done the same.
-- One of their officers, Tamura Tōzō, heard the balls whistle over his head from behind. He took off his war hat and waved it until his own side stopped shooting.
+- Tamura Tōzō, a squad leader, remembered the balls whistling over his head. His chief was far out in front, and he feared their own side would hit him: he took off his war hat and waved it until the shooting stopped.
 
 ### The killing of Utsugi, from Kōda pp. 252–253 (frame 134)
 - Utsugi was in the privy when his own young pupil, Ryōnoshin 良之進, came in a panic to warn him. He said he knew. There was no time to get away; he was hiding, hoping to slip past the killer and see Ōshio once more. Then he sent the boy off with his writings.
 - Ōi Shōichirō 大井正一郎 waited at the door. When nobody came out he opened it, sword in one hand, called 「先生のお差図」 **"The master's orders"**, stabbed him in the chest as he stood up, cut him down, and shouted that he had killed him.
-- The boy got out by the back, reached Kyoto on the 26th, collected his teacher's poems, and carried them to the family at Hikone on the 27th.
+- The boy got out by the back, reached Kyoto on the 26th, collected his teacher's poems there, and on the 27th handed everything to Gonnoshin 権之進 at Hikone, as he had been asked.
 - Kōda asks the question himself: why? Killing one man or letting him go could not have changed the outcome, and this was the pupil he loved best.
 
 ### What Ōgai's story changed
@@ -519,7 +520,7 @@ Key words: 「かね儀は前書金次郎へ去る四月中懇意罷在候を見
 |---|---|
 | Ōshio shouts only 「待て」 "Wait" | "I am coming out now" |
 | The threats are softened | "I will burn everyone in it to death", twice |
-| Utsugi is cut on the head first, then belly, then throat, almost without moving | Stabbed in the chest first; the head wound is known only from the later examination |
+| Utsugi is cut on the head first, then belly, then throat, almost without moving | Stabbed in the chest first, then cut down as he staggered |
 | Three dead, nobody on the other side | The same: **confirmed** |
 | 300 men; 100 left; both magistrates fall off their horses | **Not found on the pages I could open** (pp. 264–287 unread). Do not print |
 
@@ -554,7 +555,7 @@ Hozumi pp. 3–7 (frames 12–14). He prints them "following the original arrang
 - He signed as Kane did, with a fingernail. "Reasons of my own" was the usual form of words; do not read a confession into it. [from memory]
 - The type is Hozumi's 1942 setting, not a photograph. **The words are free (about 1805); set them ourselves.** Characters modernised here: 狀→状, 緣→縁.
 
-**Two more, complete:** Rokubei, alias Chōjirō, to Okin (p. 5, undated): 「一其方事不縁に付我等／此度離縁致候然る上は／何方え縁付候共差構／無之仍而如件」, reason: "no bond between us". And one of 1798 (p. 7), written to the wife's father: 「叶心不」 in its order 「不叶心候に付」, "since she does not suit my heart".
+**Two more, complete:** Rokubei, alias Chōjirō, to Okin (p. 5, undated): 「一其方事不縁に付我等／此度離縁致候然る上は／何方え縁付候共差構／無之仍而如件」, reason: "no bond between us". And one of 1798 (p. 7), written to the wife's father: 「不叶心候に付」, "since she does not suit my heart".
 **A loss worth a line:** the Tokyo Imperial University's four specimens burnt after the earthquake of 1 September 1923. Hozumi had copied the words of them, no more. (p. 3)
 
 ## R4. The 86 crystals, counted
@@ -588,12 +589,12 @@ Hozumi pp. 3–7 (frames 12–14). He prints them "following the original arrang
 | 51–55 | 4 February 1832, five | 「天保三年壬辰正月三日五種」, beside no. 51 |
 | **56–86** | **29 January 1833, thirty-one in one day** | frame 12, a cell of text where a crystal should be |
 
-**The text in the cell (primary):** 「天保壬辰十二月九日大雪、此日也花至鮮而形異者勝于他年焉、乃増補之如左」 "Tenpō, year of the water dragon, 12th month, 9th day: heavy snow. On that day the flowers were at their clearest, and the strange shapes surpassed those of other years. I therefore add them, as follows." The 31 follow, then three empty cells.
+**The text in the cell (primary):** 「天保壬辰十二月九日大雪、此日也花至鮮而形異者勝于他年焉、乃増補之如左」 "Tenpō, year of the water dragon, 12th month, 9th day: heavy snow. On that day the flowers were at their clearest, and the strange shapes surpassed those of other years. I therefore add them, as follows." The 31 follow, then three empty cells. (That all 31 are of that one day is my reading: the note says "as follows", no later date is given, and the 38, 2, 10 and 5 before it add up exactly. Nakaya counts them as Tenpō 3 without naming the day.)
 - **The Dutch twelve:** six are on frame 16, left page. The other six should be on frame 17 (not opened).
 
 **Two quotations, new:**
 - His preface, summer 1832 (frame 7): 「天地ノ神工。固ヨリ偶然ニ非ス。路上ノ積雪。我儕コレヲ蹋過スルカ如キ。豈奉戴ノ意ヲ存セサルヘケンヤ。」 **"The divine work of heaven and earth is surely no accident. When we tread over the snow that lies in the road, how can we not feel reverence?"** Signed Toshitsura, with a red seal: lord of Koga castle.
-- Senseki's afterword, 9th day of the 9th month = 2 October 1832 (frame 16): when it snows again, and if new and strange shapes can be examined, the book is to be added to. **Four months later came the great snow.** And: 「覧ルモノ虚仮不急ノ事ニ等フスルコト勿レ」 "You who look at this, do not class it with idle things that can wait."
+- Senseki's afterword, signed with his formal name, Takami Tadatsune 鷹見忠常, 9th day of the 9th month = 2 October 1832 (frame 16): when it snows again, and if new and strange shapes can be examined, the book is to be added to. **Four months later came the great snow.** And: 「覧ルモノ虚仮不急ノ事ニ等フスルコト勿レ」 "You who look at this, do not class it with idle things that can wait."
 
 ## R5. The money ticket
 **Kōda frame 5, left page**, caption 「大塩平八郎施行引札」, from the author's own collection. About 774 × 1,625 px. Pure black and white, almost all black, unreadable. Not usable. Frame 4 is the letter; frame 6 the preface; frames 2 and 3 not opened.

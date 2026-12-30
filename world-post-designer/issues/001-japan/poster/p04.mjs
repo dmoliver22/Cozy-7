@@ -4,7 +4,7 @@ import { fol, set, text, note, pic, INK } from '../../../scripts/poster-kit.mjs'
 export default [
   fol('Three minutes. Hold on to the last man.'),
   pic('n04-gate-L', 10, 18, 322, 306.1, { fold: true }),
-  set(['He let the prisoners run,', 'if they would come back.'], 10, 327, 312, 62, 83, { leading: .96 }),
+  set(['He let the prisoners run,', 'if they would come back.'], 10, 327, 312, 62, 83, { leading: 1.05 }),
   pic('n04-governor', 10, 394, 66, 62.6),
   text(['On 2 March 1657 the fire was coming for the prison of Edo, the city we call Tokyo. No rain had fallen for more than eighty days. The wind was a gale. Several hundred prisoners stood behind the bars.',
     '“There is no doubt that you will be burned to death,” said the governor, Ishide Tatewaki. “To let you die here would be cruel. So I will set you free for a while.”',
