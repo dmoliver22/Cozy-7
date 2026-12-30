@@ -45,3 +45,34 @@ The first review (30 December 2026) scored the issue **6.5 out of 10**. It was w
 
 - Page 2's crowd drawing first showed the Indian flag as a line drawing. The paper does not picture the flag (research_notes/G, section 2), so the pole now runs out of the top of the frame.
 - On page 2's map a pale fade covered the western tip of Bengal, and Lahore touched a label. Both fixed.
+
+# The second review (30 December 2026): 7.8 out of 10, not passed
+
+A reviewer who had not made the issue read all sixteen pages, solved the puzzles and scored each page. No page was under 7; the issue missed the 8 it needs. Every point below was answered before the pages went back.
+
+## Its ten changes
+
+| # | Change asked for | What was done |
+|---|---|---|
+| 1 | Pages 8–9: repair the map | **Done.** The Siachen label is outside the hatching with its own leader. China has its name. The bridge icon is off the Andamans. The pillar is whole. Indore and Narmada are apart, and no islet sits on "September". Chennai and Thanjavur are listed on page 8. "With the places in this issue" replaces "every place". |
+| 2 | Page 2: redraw the partition map | **Done.** Both halves of both provinces are outlined and larger, with bars of land and people under each. |
+| 3 | Page 10: Peak XV the highest point | **Done.** The neighbours are lower and the label is clear of the ridge. The picture headline and the one-line story headline are new, and the story now opens on the news reaching Waugh. |
+| 4 | Page 9: lighter | **Done.** The inset is gone. A map of sunrise on Independence Day with three clocks leads, and the tea gardens' own hour brings in people. The three lines in the north are a short text. |
+| 5 | Page 7: a drawing true to its labels | **Done.** The landing is labelled as drawn, 35 feet; the well is drawn to its 53. The plate is re-cropped, and the empty boxes are niches. |
+| 6 | Page 4: cut a fifth, one quote box, a larger letter | **Done**, as a new layout. |
+| 7 | Page 3: break the even grid | **Done.** The hedge runs edge to edge, the chessboard is double size and there is a new tea chart. Kos, ser and annas are explained. |
+| 8 | Page 1: fill the front | **Done.** The headline is nearly the full width, with the deck beside INDIA and the poem filling its column. |
+| 9 | Page 14: a table of prices | **Done.** Then and now stand side by side. The month notes that repeated the calendar are cut, and the kedgeree quotation is on page 13 only. |
+| 10 | Pages 11, 12 and 15 | **Done.** Page 11 is ragged and its strip is clear. The album answers are italic under small grey questions. The Kaprekar caption is off the bars, question 7 is reworded and there are two harder questions. |
+
+## Its plain errors
+
+All corrected. Two need a word:
+
+- **The eclipse of 2 August 2027.** The reviewer could not check "seen all over India". It was wrong. By our own calculation the Sun has set, or the Moon misses it, at Itanagar, Dibrugarh and the eastern tip. Page 14 now says "seen over most of India, though not in the far north-east".
+- **The pale hairlines round drawings.** They were the frame's own background showing at the edge of a picture. The designer no longer paints it behind a picture that fills its frame (`js/render.js`), so they are gone from every issue.
+
+## Found by us afterwards
+
+- The body font draws ī with a dot as well as a bar. "al-Khwārizmī" is now "al-Khwarizmi".
+- Page 14's new table had lost the meaning of its old units. The note under it now explains dáms and the man.

@@ -28,7 +28,10 @@ An issue moves through these in order. It does not move on until each is passed,
 - **Headlines say the surprising thing**, in plain words, not a label or a pun that needs the story to decode it.
 - **Short beats long.** A story is as long as its best material and no longer. When a page is too full, cut the weakest paragraph rather than squeezing every paragraph.
 - **Word budgets.** About 11,000 words an issue; about 750 on a story page; no page over 1,000. The front-page story is 550 to 650. The count for every page goes in the check file.
-- **Say each thing once a page.** The section line, headline, deck, pull quote, caption and boxed fact each carry something new. A pull quote repeats the story only when it is the best line in the issue.
+- **Say each thing once a page.** The section line, headline, deck, pull quote, caption and boxed fact each carry something new. A pull quote repeats the story only when it is the best line in the issue, and no quotation is used three times in one issue.
+- **Test every "every", "most", "only" and "first"** against the issue itself as well as the source. "Seen all over India" was wrong for one corner of it; if the sentence has an exception, print the exception.
+- **Explain the odd word where it stands.** An old weight, coin or title gets four plain words the first time it appears ("a kos was a couple of miles"), or it goes.
+- **The explaining pages need a person too.** A map, a table or a page of rules opens on somebody: a tea-picker's clock, a cook, a player.
 - **Scholarship stays behind the scenes.** Sources, dates of editions and the reasons for doubt go in the credits, a source line or the editor's notes; in the story, one plain clause of hedging is enough ("the record does not say"). At most one "so-and-so wrote" to a paragraph, and never open a story with who recorded it.
 - **Make once, sell forever.** Nothing depends on being recent; only p14's month ahead and prices are dated, and they say so.
 - **Every fact read at source.** Anything marked "via search", "from memory" or CHECK is re-read, cut or hedged. In-copyright texts: short quotes or paraphrase.
@@ -40,7 +43,11 @@ An issue moves through these in order. It does not move on until each is passed,
 - **Entry points.** A reader skims before reading. Every page gives the eye several ways in: headline, deck, a big picture with a caption worth reading, a pull quote or a boxed fact, subheads in long stories.
 - **The front sells three things:** the country's name as the big word, one human face, and four picture teasers with a line that makes you turn the page. The price and the web address are on pages 1 and 16.
 - **The map is one poster** across pages 8 and 9, with each place's line and small drawings on the map itself, not in a list beside it. Nothing that matters sits on the fold.
-- **Narrow columns are ragged.** Any column under about 50 mm is set ragged-right, never justified.
+- **Text is set one way.** Body columns are ragged-right in the whole issue; an exception is one deliberate page, not an accident.
+- **One of each.** One red (#B5121B) in type and drawings, one style of quotation mark (double, curly), one style of credit line.
+- **A quote box is never more than half empty.** Shrink the box, enlarge the words, or give the space to the picture.
+- **Pictures fill their frames.** A drawing is made to the shape of its frame less its caption, so nothing is cropped and no pale strip shows at the sides.
+- **A drawing is as big as its idea.** If a square or a panel is a third empty, the drawing in it is too small.
 - **Air.** Body columns are not all filled to the brim; white space is set on purpose: around headlines, between stories, inside boxes.
 - **Every issue's layouts are its own.** No two story pages share a layout, and none repeats one from the last four issues.
 - **The six regulars stay where readers expect them:** front p1, STRANGE BUT TRUE p3, THE MAP pp8–9, THE TABLE p14, GAMES p15, NEXT MONTH p16.
@@ -59,7 +66,9 @@ An issue moves through these in order. It does not move on until each is passed,
 - Overflows 0, preflight errors 0, warnings 0 (`build.mjs`).
 - **Every character prints in the paper's fonts** (`scripts/check-glyphs.py`, run inside the build): no fallback type.
 - Cross-references: contents, teasers, map page numbers, "see page" lines, quiz answers and section names, all checked against the pages. One spelling of each name across all sixteen. No dates outside page 14's dated panels.
-- Drawings: every label clear of lines, borders and other labels; every number legible at newsprint size (figures in the label face, never the display serif); nothing clipped at the edge.
+- Drawings: every one looked at enlarged to 300%, not only on the page. Every label clear of lines, coasts, borders and other labels; every number legible at newsprint size (figures in the label face, never the display serif); nothing clipped at the edge.
+- **"To scale" is a promise.** Measure the drawing against its own labels before printing the words; otherwise say "not to scale". A drawing never contradicts its story: the highest peak is the highest point.
+- Letters with marks (ī, ş, ł) looked at enlarged on the page: a font can hold the letter and still draw it wrong. The body font's ī carries a dot as well as a bar, so it is not used.
 - Loose lines: every justified column scanned; reword, never inside a quotation.
 - Layouts unique (`layouts.mjs` across the last five issues).
 - PDF: 16 pages at 332 × 475 mm, only the paper's fonts, every picture at or near 300 DPI.

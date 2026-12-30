@@ -89,3 +89,11 @@ Cautions:
 - **Khulna.** N. K. Bose, *My Days with Gandhi*, pp. 267-268 (OCR): "a district with Hindu majority"; the workers "had hoisted the tricolour flag to celebrate the 15th of August"; Gandhi's slip: "There can be no two opinions. The Union Flag must go, Pakistan must be hoisted without demur, with joy if possible. Award is award, good or bad." We print "The flag" for "The Union Flag", outside the quotation marks, because a British reader takes "Union Flag" for the Union Jack.
 - **The awards.** Menon 1957: East Punjab "thirteen districts ... About thirty-eight percent of the area and forty-five percent of the population"; West Punjab "about sixty-two percent of the area and fifty-five percent of the population"; West Bengal "thirty-six percent of the area and thirty-five percent of the population". The map draws today's states (Natural Earth admin-1), and says so. The red line stops at the Sulemanki headworks and is grey along Cooch Behar: from general knowledge of the award's annexures, not read at source; the caption claims nothing about either end.
 - **The flag** is not drawn (G section 2): the pole in the crowd picture runs out of the top of the frame.
+
+## Rework after the second review (30 December 2026)
+
+- **Page 9, sunrise on 15 August.** Our own calculation, Indian Standard Time: eastern tip 4.30, New Delhi 5.50, western tip 6.32. The difference between the tips, two hours and two minutes, is the answer to quiz question 13.
+- **Page 9, garden time.** The one-hour-ahead clock of the Assam tea gardens was found by search, not read at a primary source. The page prints it hedged ("many have long kept").
+- **Page 14, the eclipse of 2 August 2027.** Our own calculation: not visible at Itanagar, Dibrugarh or the eastern tip. The page says "most of India, though not in the far north-east".
+- **Page 7, Adalaj.** The section is drawn with 35 feet from stair to stair at the landing, and the well measured at 53 feet to the frieze.
+- **Page 10, the opening.** Burrard 1907, p. 20: "the chief computer ... informed the Superintendent, Sir Andrew Waugh, that a peak designated XV had been found from the computations to be higher than any other hitherto measured in the world". Nobody is named as finding it, and no scene is described. The nearest of the six towers was 108 miles away (Janjpati, 108.4).

@@ -35,9 +35,8 @@ All by The World Post. The script that draws each one is in `../drawings/`, and 
 | 7 · lead | p07-section.jpg | The well at Adalaj cut in half, to scale, from Burgess (1905) and Cousens's section | p07_section.py |
 | 7 · foot | p07-patan.jpg | The Queen's well at Patan as a pit and as it was dug out | p07_patan.py |
 | 8–9 · the map | p08-map, p09-map .jpg | India at 1:8,500,000 across two pages, every place in the issue numbered, with a line from its story and small drawings. India's outline as India claims it, the neighbours, the Line of Control, the Line of Actual Control and rivers from Natural Earth 5.1.1 (public domain); places and heights from GeoNames (CC BY 4.0) | wall_map.py, wall_places.json, run_wall.sh |
-| 9 · lead | p09-north.jpg | The far north enlarged. Lines, glaciers, rivers and lakes from Natural Earth (public domain); towns from GeoNames (CC BY 4.0) | p09_north.py |
 | 9 · the rains | p09-rain.jpg | The monsoon months and their share of the year's rain, from MoSPI's Statistical Year Book | p09_small.py |
-| 9 · one clock | p09-clock.jpg | Sunrise and sunset on 15 August at the eastern tip, New Delhi and the western tip: our calculation | p09_small.py |
+| 9 · one clock | p09-sunrise.jpg | Sunrise across India on 15 August, with lines every half hour and clocks for the eastern tip, New Delhi and the western tip: our calculation; outline from Natural Earth (public domain) | p09_sunrise.py |
 | 10 · top | p10-fan.jpg | Six tower stations, their rays to Peak XV and the six heights they gave, from Burrard and Hayden (1907), Table IX | p10_rays.py |
 | 11 · frame | p11-frame.jpg | The pundit's rosary of 100 beads, from Montgomerie (1868) | p11_rosary.py |
 | 11 · foot | p11-strip.jpg | The twenty-one months of the journey of 1865–66 | p11_rosary.py |
