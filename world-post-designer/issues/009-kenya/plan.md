@@ -58,21 +58,21 @@ From I-law-map-pictures.md:
 
 What changed between the plan and the pages. The pages win; each page file's opening comment gives its sources and its "Not printed" list.
 
-- **Page 1.** The portrait stands in the right three columns; the story runs in three narrow ones under KENYA. A row of fifty-two drawn candles, one for each name on the mothers' list, runs above the teasers (pages 4, 7, 10 and 13).
-- **Page 2.** The tower keeps its place in the fifth column; the list of the dead of 1922 is a panel at the foot, "The women of the crowd".
-- **Page 3.** Nine stories. The princess in the tree and the city that spoiled the view are out; the clock that starts at sunrise and the zebra-coloured town are in.
-- **Page 4.** The section is TWO PRESENTS FROM MALINDI: a giraffe for an emperor, and a pilot for Vasco da Gama.
+- **Page 1.** KENYA as the big word. The right half is the park at night: fifty-two drawn candles, one for each name on the mothers' list, under the words of Milcah Wanjiku Kinuthia. Teasers to pages 4, 6, 7 and 13. (First built with a frame for a portrait of Wangari Maathai.)
+- **Page 2.** The tower keeps its place in the fifth column, four numbers beside it; Maathai's retort across the story; the list of the dead of 1922 is a panel at the foot, "The women of the crowd".
+- **Page 3.** Nine stories. The princess in the tree and the city that spoiled the view are out; the clock that starts at sunrise and the zebra that made house calls are in.
+- **Page 4.** A GIRAFFE AND A PILOT: the whole painting in colour; the pilot's story opens on the hostage.
 - **Page 5.** As planned, with Lake Turkana from orbit.
-- **Page 6.** The voices stand round Melhuish's photograph; the ice is given in three squares at one scale.
-- **Page 7.** As planned; Richard Turere's story has its own panel, with a drawn circuit of his lights.
-- **Pages 8–9.** 1 : 2,700,000. Sea and lakes are ink black. Eighteen stories are written beside their places, each with a small drawn sign and its page number.
-- **Page 10.** The profile runs across the head of the page; the flags of the title are drawn plain.
-- **Page 11.** The title is "The files they did not burn".
-- **Page 12.** THE KEYS OF FORT JESUS. A strip of months and a contemporary plan of the fort carry the page; the rice of 1729 has its own column.
-- **Page 13.** As planned; the week is a row of bars.
+- **Page 6.** THE CLOTH THAT TALKS, after the first review: nine drawn cloths with real sayings, a marriage that ended on a cloth, and an empty one for the reader. SNOW ON THE EQUATOR is out of the issue; its sources stay in the notes.
+- **Page 7.** One lion scene and the second lion's photograph; Richard Turere's story has its own panel, with a drawn circuit of his lights.
+- **Pages 8-9.** One map through the fold, 1 : 2,700,000. The sea is ink black, the lakes pink. Nineteen stories beside their places, each with a small drawn sign and its page number.
+- **Page 10.** Both stories open on the moment. The man who joins them has the middle.
+- **Page 11.** THE HIDDEN FILES: seven folders, the last one the tractor driver's.
+- **Page 12.** THE KEYS OF FORT JESUS: a coloured plan of 1635, the people left inside as dots, and "The rice trick".
+- **Page 13.** The first story runs inside the track; the week is a row of bars; zebra stripes and the zebra father at the foot, until a portrait of Keino comes.
 - **Page 14.** The recipe is written in white inside a drawn cooking pot that stands on three stones; the stones hold the railway fares, the month ahead and the prices.
-- **Page 15.** The page is a kanga whose border is sewn from the nine strips of the issue, lettered A to I for the last game. There are no finger numbers.
-- **Page 16.** A painted board from Dandan-Uiliq, one question, four stories on a paper roll, ten fronts, and the corrections to Issue 008's back page.
+- **Page 15.** The page is a kanga whose border is sewn from the nine strips of the issue, lettered A to I for the last game. "Who said it?" and Shisima are new.
+- **Page 16.** A painted board from Dandan-Uiliq, one question, four stories on a paper roll and nine fronts. The corrections to Issue 008's back page were made in Issue 008.
 
 ## Page by page, as first planned
 

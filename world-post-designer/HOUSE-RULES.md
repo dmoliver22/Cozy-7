@@ -27,12 +27,18 @@ An issue moves through these in order. It does not move on until each is passed,
 - **The line they will repeat.** Every page has one fact or sentence a reader would tell someone at dinner. Put it where the eye lands: the headline, the deck, the pull quote or the caption of the main picture.
 - **Headlines say the surprising thing**, in plain words, not a label or a pun that needs the story to decode it.
 - **Short beats long.** A story is as long as its best material and no longer. When a page is too full, cut the weakest paragraph rather than squeezing every paragraph.
-- **Word budgets.** About 11,000 words an issue; about 750 on a story page; no page over 1,000. The front-page story is 550 to 650. The count for every page goes in the check file.
+- **Word budgets.** About 9,000 words an issue. No main story over about 400 words unless the page carries nothing else; no page over 800. The front-page story is about 500. The count for every page goes in the check file.
+- **One page, one story, one feeling.** Before layout, write the sentence a reader will say at dinner, and the emotion. If a page needs two sentences, it is two pages or a cut. Page 6 of Issue 009 had seven subjects and scored 5; one cloth took its place.
 - **Say each thing once a page.** The section line, headline, deck, pull quote, caption and boxed fact each carry something new. A pull quote repeats the story only when it is the best line in the issue, and no quotation is used three times in one issue.
 - **Test every "every", "most", "only" and "first"** against the issue itself as well as the source. "Seen all over India" was wrong for one corner of it; if the sentence has an exception, print the exception.
 - **Explain the odd word where it stands.** An old weight, coin or title gets four plain words the first time it appears ("a kos was a couple of miles"), or it goes.
 - **The explaining pages need a person too.** A map, a table or a page of rules opens on somebody: a tea-picker's clock, a cook, a player.
 - **Scholarship stays behind the scenes.** Sources, dates of editions and the reasons for doubt go in the credits, a source line or the editor's notes; in the story, one plain clause of hedging is enough ("the record does not say"). At most one "so-and-so wrote" to a paragraph, and never open a story with who recorded it.
+- **Whisper the doubts.** At most one "we do not know" to a page; the rest go to "How this paper is made" or the source notes.
+- **Vary the voice.** Not every story is short sentences with a dry last line. Let one page be a list, one a letter, one a conversation.
+- **Cast the emotions as the stories are cast.** Every issue has a laugh, a love story, a marvel, a wrong, a triumph, and something with music in it. Never two dense or grim pages side by side.
+- **Small print is print.** Headlines, decks, map labels, teasers, section titles and diagram labels are checked against the finished story, line by line. Most of the errors the reviewer found in Issue 009 were in those lines, not in the stories.
+- **An error in a printed issue is corrected in that issue**, not apologised for in the next, for as long as that issue is not yet on sale.
 - **Make once, sell forever.** Nothing depends on being recent; only p14's month ahead and prices are dated, and they say so.
 - **Every fact read at source.** Anything marked "via search", "from memory" or CHECK is re-read, cut or hedged. In-copyright texts: short quotes or paraphrase.
 - British English.
@@ -45,6 +51,9 @@ An issue moves through these in order. It does not move on until each is passed,
 - **The map is one poster** across pages 8 and 9, with each place's line and small drawings on the map itself, not in a list beside it. Nothing that matters sits on the fold.
 - **Text is set one way.** Body columns are ragged-right in the whole issue; an exception is one deliberate page, not an accident.
 - **One of each.** One red (#B5121B) in type and drawings, one style of quotation mark (double, curly), one style of credit line.
+- **Few sizes of text.** Eight in the whole paper: 8.4 and 9.4 for notes, 10 and 10.7 for second stories, 11, 11.6, 12 and 13 for main ones.
+- **Every large quotation is signed**, and stands beside the face of the person who said it or beside no face at all.
+- **Lists hang.** The first line stands out and the rest is indented (`hang` on a body block), without broken words.
 - **A quote box is never more than half empty.** Shrink the box, enlarge the words, or give the space to the picture.
 - **Pictures fill their frames.** A drawing is made to the shape of its frame less its caption, so nothing is cropped and no pale strip shows at the sides.
 - **A drawing is as big as its idea.** If a square or a panel is a third empty, the drawing in it is too small.
@@ -56,6 +65,8 @@ An issue moves through these in order. It does not move on until each is passed,
 ## Pictures
 
 - Public domain, CC0, CC BY or CC BY-SA, or drawn for the paper. Never NC or ND. Free in the country and in the US for the month of sale.
+- **Show the country.** Choose at least five large colour photographs of the place and its people as they are now *before* the stories are fixed, and ask for them in the first week. A drawing explains what a camera could not see; it does not stand in for what a camera could.
+- **No page waits for a picture.** A frame whose photograph has not come has a finished drawing or other picture in it, chosen for the story (see `standby.mjs` in Issue 009).
 - Commons pictures only by direct links given to the owner in one batch.
 - **Show the faces.** At least five human faces an issue, and every protagonist who has a free portrait appears with it.
 - Every maker credited. Pictures never recoloured.
