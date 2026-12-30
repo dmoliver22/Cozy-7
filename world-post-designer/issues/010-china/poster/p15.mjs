@@ -17,7 +17,7 @@ export default [
   set(['He is taller', 'sitting down.', 'Who is he?'], 10, 271, 94, 37, 33, { color: RED, leading: 1.05 }),
   text('“A plum blossom foot, and a pudding face sweet, he’s taller when he’s sitting than when standing on his feet.” A Peking nursery rhyme, 1900.', 10, 309, 94, 29, 1, { ...b, indent: false }),
   pic('n15-dog', 20, 339, 74, 97.58),
-  note(['BOWLS. Sixty guests: 30 bowls of rice, 20 of soup, 15 of meat. The quick way is to count the small bowls at the top, the ones with a red line, and double them.', 'WHO IS HE? A dog. Turn the paper round: the boy has hold of him.'], 10, 437, 94, 27, { rotate: 180, size: 8.6 }),
+  note(['BOWLS. Sixty guests: 30 bowls of rice, 20 of soup, 15 of meat. The quick way is to count the small bowls at the top, the ones with a red line, and double them.', 'WHO IS HE? A dog. Turn the paper round: a boy is holding him.'], 10, 437, 94, 27, { rotate: 180, size: 8.6 }),
   set(['Three numbers will', 'read a friend’s mind.'], 112, 271, 94, 26, 29, { leading: 1.05 }),
   text(['Ask a friend to choose a number from 1 to 105, and keep it secret. Have it divided by three, then by five, then by seven. You are told only what is left over each time.', 'Multiply the first by 70, the second by 21 and the third by 15, and add them up. If that is more than 105, take away 105, and then again if you must. That is the number. (If you get nothing at all, it was 105.) It is Master Sun’s trick too.'], 112, 297, 94, 66, 1, b),
   rule(112, 366, 94),

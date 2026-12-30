@@ -212,7 +212,9 @@
     "Shaoxing"
    ],
    "bend": 0,
-   "w": 1.5
+   "w": 2.4,
+   "nohead": true,
+   "enddot": true
   },
   {
    "id": "eggs",
@@ -390,8 +392,8 @@
    "#b5121b"
   ],
   [
-   549.5,
-   284.6,
+   547.7,
+   283.8,
    569,
    293,
    "#faf4e6",
@@ -544,10 +546,10 @@
   {
    "n": "597 km",
    "t": "to get back\nhis own name.",
-   "p": "Kaifeng to Beijing. Page 2",
+   "p": "Kaifeng to Peking, now Beijing. Page 2",
    "x": 374,
    "y": 236,
-   "w": 66
+   "w": 88
   },
   {
    "n": "320 km",

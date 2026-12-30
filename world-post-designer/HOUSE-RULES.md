@@ -170,6 +170,15 @@ Where this section and the older "Design" section disagree, this one wins; the o
 7. **A rewritten headline is a new claim.** Four of the headlines changed for punch said more than the source did. Every headline goes back to the fact check after its last change.
 8. **What was at stake is a fact too.** Exile is not death. Check what the law, the rule or the danger really was before writing the line that turns on it.
 
+## Rules from the review that passed Issue 010
+
+1. **Set type is checked against the original picture**, enlarged, character by character. A modern copy of an old text had two wrong characters, and the wrong one reversed who was being wished well.
+2. **After every fix, read the whole page again as a stranger.** Most of the last errors were made by corrections: a "him" that had lost its owner, a paragraph out of order.
+3. **A line set large carries its speaker** on the same page, next to it.
+4. **At least three real faces in an issue, one of them large.** Look for the portraits while choosing the stories, not at the end.
+5. **At most four pages an issue** may be a two-line headline across the top with columns under it.
+6. **Balance crime and death with beauty**: a poem, a painting, a landscape, a tune.
+
 ## Remarkable design and layout, and easy to read (the editor's decision, 30 December 2026)
 
 Two China pages were rebuilt with the story written round a wheel and in a spiral. The editor turned them down: too weird, hard to read. The design as it stood was going well: keep going that way. And: "the design is what makes it remarkable, and the layout." So:

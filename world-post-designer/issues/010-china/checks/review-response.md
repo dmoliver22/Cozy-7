@@ -16,7 +16,7 @@ Page numbers are the new ones: the cat is page 5 and the wheel is page 13.
 | Page 4: the wife | Her lie now has two paragraphs and the turn of the page. The panic is shorter. |
 | Page 3: the sounds | Done, in red under the numerals. |
 | Headlines that quoted words not in the text | Fixed on 3, 7 and 16. |
-| The seller or the buyer in the cat's contract | Compared with the source: it is the seller (賣主). |
+| The seller or the buyer in the cat's contract | Compared with a modern copy of the text, which has the seller (賣主). **Wrong: see the second review below.** The woodcut has the buyer (買主). |
 | "Black and spotted" | "With black markings", closer to the Chinese and true of the woodcut. |
 | Pong hau k'i: who goes first | "You go first." |
 | Write to us | Taken off: the paper has no address yet. It comes back when the owner gives one. |
@@ -39,3 +39,30 @@ Found while doing it: page 11's joke was made on 17 March 1907. The mine on page
 - 13: For more than twelve hundred years those two children have been getting better, or not. *(open)*
 - 14: That is a linguist's way of writing Mmm. *(a joke)*
 - 16: He shook it again. *(a cliff)*
+
+# Answers to the second review (8 out of 10, it passes)
+
+Every page was rebuilt after these changes and the whole issue built clean at 150 DPI.
+
+| What it found | What was done |
+|---|---|
+| 5: the ring said seller, the woodcut says buyer | Checked on the woodcut, enlarged: 買主. Ring and English corrected. |
+| 5: the left column, 見 for 知 | Checked on the second woodcut: 證知北不遊. Corrected. |
+| 5: "against the clock", a missing quotation mark, a tight ring | "Anticlockwise", the mark is in, and the ring stands 2.5 mm lower. |
+| 2: the big quotation had no speaker | It has now: Zhu Guangdi, and that a later book tells it. |
+| 2: "sent for him", the arrest never stated | "Sent for the boy." "All three were seized", with what was in the sack. |
+| 2: the odd third character | 汶 is not in the brush font. It is put together from the font's own water radical and 文. |
+| 3: the letters home, out of order | The grave comes first, then the two brothers. The line about Yuan Bai is out. |
+| 4: how was she questioned? | "The report does not say how." The French source is named in the note and on page 16. |
+| 6: the black headline under the picture | It is above it now. The sentence about the lute says who was the boy. |
+| 7: who drank tea where | "Indoors they drank their tea." |
+| 8: the empty corner of the map | The seven journeys in order, from 51 km to 10,506 km. |
+| 9: the short journey could not be seen | A line between two dots, and the pointer touches it. "Kaifeng to Peking, now Beijing." |
+| 10: two more men got in | Cut. Nothing came of them. |
+| 11: linked bracelets | One lies on the other. The block no longer repeats the story. |
+| 12: the y touched the letter | The letter is 3.5 mm lower and a little smaller. |
+| 13: how long is three thousand li; when did the days begin | "Well over a thousand kilometres." The first paper is dated the 4th. |
+| 14: no month, a long method, room under the dates | "On Friday 22 October." The ingredients are a list. Wang Wei's poem, in our translation. |
+| 15: one word alone in the answers | Gone. |
+| 16: "sent to you flat"; sources missing | Cut, as there is no address yet. Three sources added. |
+| At least three real faces, one large | **Still open.** Two free portraits have been found (Qiu Jin for page 11, Buwei Yang and Yuen Ren Chao for page 14). They are waiting for the files. |

@@ -25,6 +25,6 @@ export default [
     'In 710, in the desert oasis of Turfan, a boy of twelve called Bu Tianshou copied out five metres of Confucius. At the end he wrote a rhyme. “My writing is done today, sir, so do not call me slow. Tomorrow is a holiday. Please let us go home.”',
     'The notes that he copied with his Confucius had been lost for centuries, and scholars are very grateful to him. But he could not spell. For two of his words he put others that sound the same, so what the teacher read was this. Sir, do not salt pond. Tomorrow is merchant day.']),
   ...s(169, 360, 153, 34, ['“If the family sends', 'nothing, I am dead.”'], 34.5, 30, 392, 73, [
-    'Heifu and Jing were brothers, and soldiers in the army that was making the first empire of China. In about 223 BC they wrote home from Huaiyang, on strips of wood. Was Mother well? The letters turned up in 1975, at Yunmeng, in a grave. The man in it may have been the brother they wrote to.',
-    'Heifu wanted summer clothes. If cloth was dear at home, he said, Mother could just send the money. Jing needed good cloth, and five or six hundred coins. He had spent Yuan Bai’s money. “If the family sends nothing, I am dead,” he wrote. “Urgent, urgent, urgent.”']),
+    'In 1975 two letters turned up in a grave at Yunmeng. The man in it may have been the brother they were written to. They had come from Huaiyang, in about 223 BC, on strips of wood.',
+    'The writers, Heifu and Jing, were brothers, and soldiers in the army that was making the first empire of China. Was Mother well? Heifu wanted summer clothes. If cloth was dear at home, she could just send the money. Jing needed good cloth, and five or six hundred coins. “If the family sends nothing, I am dead,” he wrote. “Urgent, urgent, urgent.”']),
 ];

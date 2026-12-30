@@ -99,5 +99,5 @@ def ring(cx, cy, hide=None, sx=1.0):
                 i = j
     b.append(f'<path d="{"".join(T)}" fill="{INK}"/>'); return M
 M1 = ring(39, 39); r2 = np.hypot(X - 79, Y - 39); over = np.abs(r2 - 33) < 4.3; hide1 = M1 & (Y > 39)                                  # linked: over above, under below
-b.clear(); second = np.abs(r2 - 33) < 4.35; ring(39, 39, second & (Y < 39)); first = np.abs(np.hypot(X - 39, Y - 39) - 33) < 4.35; ring(79, 39, first & (Y >= 39))
+b.clear(); second = np.abs(r2 - 33) < 4.35; ring(39, 39, second); first = np.abs(np.hypot(X - 39, Y - 39) - 33) < 4.35; ring(79, 39)
 open(sys.argv[2], 'w').write(f'<svg xmlns="http://www.w3.org/2000/svg" width="{Wb:g}mm" height="{Hb:g}mm" viewBox="0 0 {Wb:g} {Hb:g}">' + ''.join(b) + '</svg>')

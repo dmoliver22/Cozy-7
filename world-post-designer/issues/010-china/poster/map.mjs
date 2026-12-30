@@ -13,7 +13,9 @@ export const map = (page) => {
       deck(s.p, x, y + 16.2 + n * 9.9, s.w, 7.6, 14.4, { color: c, align }));
   }
   if (page === 8) out.push(set('How far would', 16, 18, 306, 60, 141, { color: INK, leading: 1 }), deck('Every red line is a journey in this issue.', 18, 76, 170, 10, 23, { color: INK }),
-    note(['This is a map of journeys, not of frontiers. No borders are drawn on it, and no country is named. A name here is a signpost, to help you find the place. It is not an opinion on who governs it.', 'Distances are in a straight line. Very small islands are left out. Map: The World Post. Coasts, rivers and lakes: Natural Earth. Places: GeoNames, CC BY 4.0.'], 32, 372, 134, 34, { color: INK, size: 8.6, align: 'left' }));
+    deck('In kilometres, shortest first:', 34, 277, 90, 9, 17, { color: INK }),
+    ...[['51', 'for a friend.'], ['156', 'for a city.'], ['320', 'for Mother’s money.'], ['597', 'for a name.'], ['1,277', 'for a sister.'], ['2,354', 'for a husband.'], ['10,506', 'for a wedding.']].map(([k, t], i) => set(`[red]${k}[/] ${t}`, 34, 286 + i * 10.6, 88, 11, 24.5, { color: INK, weight: 400, leading: 1.1 })),
+    note(['This is a map of journeys, not of frontiers. No borders are drawn on it, and no country is named. A name here is a signpost, to help you find the place. It is not an opinion on who governs it.', 'Distances are in a straight line. Very small islands are left out. Map: The World Post. Coasts, rivers and lakes: Natural Earth. Places: GeoNames, CC BY 4.0.'], 34, 372, 132, 34, { color: INK, size: 8.6, align: 'left' }));
   else out.push(set('you go?', 10, 18, 172, 60, 141, { color: INK, leading: 1 }));
   return out;
 };

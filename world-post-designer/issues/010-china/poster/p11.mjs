@@ -17,6 +17,6 @@ export default [
     'Qiu Jin had left a daughter of six. In July 1927, when the girl was grown up and had finished her studies, Xu gave her the two bracelets, and wrote down where they had come from.'], 18, 262, 222, 124, 3, { size: 13.4, leading: 1.31, gutter: 7 }),
   pic('n11-bracelets', 18, 388, 107, 70.73),
   set(['“To see them is like', 'seeing your mother.”'], 134, 397, 124, 34, 38, { color: RED, leading: 1.08 }),
-  text('So Xu wrote to Qiu Jin’s daughter in 1927. Xu died in 1935. Her grave looks across at her friend’s.', 134, 432, 116, 22, 1, { size: 15.5, leading: 1.3 }),
+  text('Xu wrote that for Qiu Jin’s daughter. She herself died in 1935. Her grave looks across at her friend’s.', 134, 432, 116, 22, 1, { size: 15.5, leading: 1.3 }),
   note('The bracelets were of green jade, which this paper cannot print. Drawn by The World Post.', 134, 455, 112, 8),
 ];

@@ -14,10 +14,10 @@
  "accent": "#B5121B",
  "pages": [
   {
-   "id": "x50gujf85ny",
+   "id": "eyelo0lvo36",
    "blocks": [
     {
-     "id": "tls0h50u5ny",
+     "id": "dv1i7rc3o2y",
      "type": "masthead",
      "x": 10,
      "y": 10,
@@ -35,7 +35,7 @@
      "color": "ink"
     },
     {
-     "id": "unlgnehs5ny",
+     "id": "v1fi9iz4o2y",
      "type": "box",
      "x": 10,
      "y": 55.5,
@@ -51,7 +51,7 @@
      "frame": "none"
     },
     {
-     "id": "0aox8ayo5ny",
+     "id": "92vff21mo2y",
      "type": "image",
      "x": 180,
      "y": 65,
@@ -72,7 +72,7 @@
      "naturalH": 17600
     },
     {
-     "id": "m88yx8q95ny",
+     "id": "yuu30ql4o36",
      "type": "headline",
      "x": 18,
      "y": 58,
@@ -91,7 +91,7 @@
      "fit": false
     },
     {
-     "id": "l31bl7w25ny",
+     "id": "oo0opyoio36",
      "type": "deck",
      "x": 19,
      "y": 318,
@@ -107,7 +107,7 @@
      "color": "#faf4e6"
     },
     {
-     "id": "bhpr3lh35ny",
+     "id": "mm24u2bio36",
      "type": "deck",
      "x": 132,
      "y": 82,
@@ -123,31 +123,23 @@
      "color": "#faf4e6"
     },
     {
-     "id": "5n8lvf6e5ny",
-     "type": "body",
+     "id": "rytl97p2o36",
+     "type": "deck",
      "x": 19,
-     "y": 428,
-     "w": 120,
-     "h": 6,
+     "y": 384,
+     "w": 146,
+     "h": 12,
      "locked": false,
      "text": "The story is on page 2.",
-     "size": 8.4,
-     "leading": 1.35,
-     "columns": 1,
-     "gutter": 7,
-     "justify": false,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "label",
-     "indent": false,
-     "gap": 0,
-     "color": "#faf4e6",
-     "hyphens": false,
-     "align": "left"
+     "size": 20,
+     "align": "left",
+     "font": "deck",
+     "italic": true,
+     "leading": 1.2,
+     "color": "#faf4e6"
     },
     {
-     "id": "3cxr53qr5ny",
+     "id": "pbrpvlr4o36",
      "type": "headline",
      "x": 10,
      "y": 443,
@@ -166,7 +158,7 @@
      "fit": false
     },
     {
-     "id": "ws3u3lrx5ny",
+     "id": "n9lttikco36",
      "type": "headline",
      "x": 130,
      "y": 443,
@@ -185,7 +177,7 @@
      "fit": false
     },
     {
-     "id": "b3x2ra4i5ny",
+     "id": "c5msyncyo36",
      "type": "headline",
      "x": 236,
      "y": 443,
@@ -206,10 +198,10 @@
    ]
   },
   {
-   "id": "a06tet0l5od",
+   "id": "wkfjd9m1o3z",
    "blocks": [
     {
-     "id": "fpagnsab5ny",
+     "id": "waeexuqno36",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -225,7 +217,7 @@
      "color": "ink"
     },
     {
-     "id": "p8ft6ih65ny",
+     "id": "sruxtnbho36",
      "type": "headline",
      "x": 10,
      "y": 18,
@@ -244,7 +236,7 @@
      "fit": true
     },
     {
-     "id": "280ryx1m5ny",
+     "id": "3zavzk9oo36",
      "type": "image",
      "x": 10,
      "y": 77,
@@ -265,7 +257,7 @@
      "naturalH": 6240
     },
     {
-     "id": "sb8oo1z95nz",
+     "id": "w19hjks5o37",
      "type": "body",
      "x": 90,
      "y": 84,
@@ -288,14 +280,14 @@
      "hyphens": false
     },
     {
-     "id": "pl1dqu7b5nz",
+     "id": "veglsztuo37",
      "type": "body",
-     "x": 212,
+     "x": 246,
      "y": 88.5,
-     "w": 110,
+     "w": 76,
      "h": 6,
      "locked": false,
-     "text": "His own name, Wang Shuwen.",
+     "text": "Below, his own name, Wang Shuwen.",
      "size": 11,
      "leading": 1.35,
      "columns": 1,
@@ -308,18 +300,17 @@
      "indent": false,
      "gap": 0,
      "color": "ink",
-     "hyphens": false,
-     "align": "right"
+     "hyphens": false
     },
     {
-     "id": "1e6ua9jz5nz",
+     "id": "svgenplmo37",
      "type": "body",
      "x": 10,
      "y": 216,
      "w": 186,
      "h": 249,
      "locked": false,
-     "text": "Late in the summer of 1881, in the city of Kaifeng, a robber called Hu Ti’an was being tied up to have his head cut off. He began to shout. He was not Hu Ti’an, he said. He never had been.\nHe was a farmer’s boy called Wang Shuwen, and he had run away from home. A man had taken him on as a servant. His chief duty was to carry the man’s pipe. Two nights later some men took off their coats in a lonely place and told him to mind them. Nobody told him, he said, that they were off to rob a house.\nThe police were waiting. At dawn, out of a heavy mist, came three men running. The last was “a lad”, with a sack on his back.\nThe same day another constable caught the real Hu Ti’an, loaded with loot. The constable wanted the loot. So the robber must go free, and somebody else must be the robber. The constable’s brother was guarding the boy, and saw that he “could be imposed upon”. When the magistrate asks, he told him, say you are Hu Ti’an, and you will get off without any trouble.\nThe boy agreed. Then they let the robber go.\nIn court he said the name. They beat him, and he said his own. That enraged the magistrate, who had him burnt along the spine with a stick of incense until he was Hu Ti’an again. The sentence was death.\nHis shouting stopped the execution. Now either the great men of the province were wrong, or the boy was. For a year and a half they tried to make him Hu Ti’an. They kept him kneeling on an instrument of torture, day after day, until late in the evening.\nHis father could tell them who he was. The magistrate of his home district, Zhu Guangdi, was told not to send him. It might cost him his post. “A life is the heaviest thing there is,” Zhu says in a later telling. He sent the father.\nAt last Peking sent for him. In April 1883 the emperor’s decree was printed for all to read. The governor lost his post, and so did the director of the Yellow River. The magistrate who had burnt the boy was sent to labour on the post roads.\nAnd the boy? He had minded the robbers’ coats. A hundred blows, said the decree, and three years’ banishment. “No remission or reduction of the sentence will be allowed.”\nThe real Hu Ti’an was still free. The police had even heard where to find him. He was in another county, “now serving under a different name”.",
+     "text": "Late in the summer of 1881, in the city of Kaifeng, a robber called Hu Ti’an was being tied up to have his head cut off. He began to shout. He was not Hu Ti’an, he said. He never had been.\nHe was a farmer’s boy called Wang Shuwen, and he had run away from home. A man had taken him on as a servant. His chief duty was to carry the man’s pipe. Two nights later some men took off their coats in a lonely place and told him to mind them. Nobody told him, he said, that they were off to rob a house.\nThe police were waiting. At dawn, out of a heavy mist, came three men running. The last was “a lad”, with a sack on his back. In it were a water pipe and a few hundred small coins. All three were seized.\nThe same day another constable caught the real Hu Ti’an, loaded with loot. The constable wanted the loot. So the robber must go free, and somebody else must be the robber. The constable’s brother was guarding the boy, and saw that he “could be imposed upon”. When the magistrate asks, he told him, say you are Hu Ti’an, and you will get off without any trouble.\nThe boy agreed. Then they let the robber go.\nIn court he said the name. They beat him, and he said his own. That enraged the magistrate, who had him burnt along the spine with a stick of incense until he was Hu Ti’an again. The sentence was death.\nHis shouting stopped the execution. Now either the great men of the province were wrong, or the boy was. For a year and a half they tried to make him Hu Ti’an. They kept him kneeling on an instrument of torture, day after day, until late in the evening.\nHis father could tell them who he was. The magistrate of his home district, Zhu Guangdi, was told not to send him. It might cost him his post. “A life is the heaviest thing there is,” Zhu says in a later telling. He sent the father.\nAt last Peking sent for the boy. In April 1883 the emperor’s decree was printed for all to read. The governor lost his post, and so did the director of the Yellow River. The magistrate who had burnt the boy was sent to labour on the post roads.\nAnd the boy? He had minded the robbers’ coats. A hundred blows, said the decree, and three years’ banishment. “No remission or reduction of the sentence will be allowed.”\nThe real Hu Ti’an was still free. The police had even heard where to find him. He was in another county, “now serving under a different name”.",
      "size": 14.4,
      "leading": 1.33,
      "columns": 3,
@@ -334,7 +325,7 @@
      "color": "ink"
     },
     {
-     "id": "52kqhmyb5nz",
+     "id": "thpk8t30o37",
      "type": "box",
      "x": 202,
      "y": 216,
@@ -350,7 +341,7 @@
      "frame": "none"
     },
     {
-     "id": "8x8bw3sn5nz",
+     "id": "qf7fv4vdo37",
      "type": "body",
      "x": 209,
      "y": 220.5,
@@ -373,7 +364,7 @@
      "hyphens": false
     },
     {
-     "id": "jhgiqipx5nz",
+     "id": "ckjd8r5yo37",
      "type": "image",
      "x": 205,
      "y": 225.5,
@@ -394,7 +385,7 @@
      "naturalH": 1638
     },
     {
-     "id": "hi7xt5zt5oc",
+     "id": "s7va6oj8o38",
      "type": "body",
      "x": 209,
      "y": 305.5,
@@ -417,7 +408,7 @@
      "hyphens": false
     },
     {
-     "id": "z6rvxn795oc",
+     "id": "5egjkv30o38",
      "type": "image",
      "x": 205,
      "y": 310.5,
@@ -438,12 +429,12 @@
      "naturalH": 1611
     },
     {
-     "id": "hivnzefs5oc",
+     "id": "mft8b3mbo3z",
      "type": "headline",
      "x": 209,
-     "y": 395,
+     "y": 393,
      "w": 108,
-     "h": 66,
+     "h": 58,
      "locked": false,
      "text": "“A life is the heaviest thing there is.”",
      "size": 50,
@@ -455,14 +446,37 @@
      "leading": 1.02,
      "color": "#faf4e6",
      "fit": false
+    },
+    {
+     "id": "21roi8kxo3z",
+     "type": "body",
+     "x": 209,
+     "y": 453,
+     "w": 108,
+     "h": 6,
+     "locked": false,
+     "text": "Zhu Guangdi, who sent the father. So a later book tells it.",
+     "size": 9.6,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "#faf4e6",
+     "hyphens": false
     }
    ]
   },
   {
-   "id": "70ck97985od",
+   "id": "jpsc9h7so3z",
    "blocks": [
     {
-     "id": "tzwik8y25od",
+     "id": "7rk81ohno3z",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -478,7 +492,7 @@
      "color": "ink"
     },
     {
-     "id": "v734w6b65od",
+     "id": "adz5lbbqo3z",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -494,7 +508,7 @@
      "frame": "none"
     },
     {
-     "id": "uhp0sooi5od",
+     "id": "37u7beqqo3z",
      "type": "image",
      "x": 14,
      "y": 22,
@@ -515,7 +529,7 @@
      "naturalH": 9946
     },
     {
-     "id": "tx2ufx0f5od",
+     "id": "j58krm52o3z",
      "type": "body",
      "x": 14,
      "y": 231,
@@ -538,7 +552,7 @@
      "hyphens": false
     },
     {
-     "id": "zu8hdktm5od",
+     "id": "egb1qfrzo3z",
      "type": "headline",
      "x": 156,
      "y": 40,
@@ -557,7 +571,7 @@
      "fit": false
     },
     {
-     "id": "xq92v43i5od",
+     "id": "akus91zoo3z",
      "type": "headline",
      "x": 156,
      "y": 164,
@@ -576,7 +590,7 @@
      "fit": false
     },
     {
-     "id": "1tpsp6jt5od",
+     "id": "2t6rxuaro3z",
      "type": "headline",
      "x": 10,
      "y": 273,
@@ -595,7 +609,7 @@
      "fit": false
     },
     {
-     "id": "9j46dsi25od",
+     "id": "zx6xu8yvo3z",
      "type": "headline",
      "x": 166,
      "y": 273,
@@ -614,7 +628,7 @@
      "fit": false
     },
     {
-     "id": "jc3r6h9u5od",
+     "id": "rt2ge64xo3z",
      "type": "headline",
      "x": 10,
      "y": 384,
@@ -633,7 +647,7 @@
      "fit": false
     },
     {
-     "id": "08l956yp5od",
+     "id": "k116m65ao3z",
      "type": "headline",
      "x": 166,
      "y": 384,
@@ -652,7 +666,7 @@
      "fit": false
     },
     {
-     "id": "5d6h51775od",
+     "id": "ampikkjvo3z",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -673,7 +687,7 @@
      "naturalH": 21394
     },
     {
-     "id": "ycmr7w5c5od",
+     "id": "fs83vhtao3z",
      "type": "headline",
      "x": 190,
      "y": 18,
@@ -692,7 +706,7 @@
      "fit": false
     },
     {
-     "id": "43dzew1c5od",
+     "id": "znt9nwxjo3z",
      "type": "body",
      "x": 158,
      "y": 70,
@@ -714,7 +728,7 @@
      "color": "ink"
     },
     {
-     "id": "6uat2zvq5od",
+     "id": "5h1jy2mzo3z",
      "type": "headline",
      "x": 189,
      "y": 139,
@@ -733,7 +747,7 @@
      "fit": false
     },
     {
-     "id": "gs3rih985od",
+     "id": "isfhmpt3o3z",
      "type": "body",
      "x": 158,
      "y": 191,
@@ -755,7 +769,7 @@
      "color": "ink"
     },
     {
-     "id": "km4mwemn5od",
+     "id": "tqc0kp1co3z",
      "type": "headline",
      "x": 40,
      "y": 249,
@@ -774,7 +788,7 @@
      "fit": false
     },
     {
-     "id": "qmeva4p45od",
+     "id": "nkj1eqm3o3z",
      "type": "body",
      "x": 10,
      "y": 281,
@@ -796,7 +810,7 @@
      "color": "ink"
     },
     {
-     "id": "nev9q4ck5od",
+     "id": "w3t808u5o3z",
      "type": "headline",
      "x": 199,
      "y": 249,
@@ -815,7 +829,7 @@
      "fit": false
     },
     {
-     "id": "dvbfj5ux5od",
+     "id": "r2iljcz5o3z",
      "type": "body",
      "x": 169,
      "y": 281,
@@ -837,7 +851,7 @@
      "color": "ink"
     },
     {
-     "id": "kqmrg9g75od",
+     "id": "qsbxkxe3o3z",
      "type": "headline",
      "x": 40,
      "y": 360,
@@ -856,7 +870,7 @@
      "fit": false
     },
     {
-     "id": "rha239fj5od",
+     "id": "6xabo160o3z",
      "type": "body",
      "x": 10,
      "y": 392,
@@ -878,7 +892,7 @@
      "color": "ink"
     },
     {
-     "id": "btg748sw5od",
+     "id": "gowlguaoo3z",
      "type": "headline",
      "x": 199,
      "y": 360,
@@ -897,14 +911,14 @@
      "fit": false
     },
     {
-     "id": "nfqbqhfj5od",
+     "id": "oyua5k14o3z",
      "type": "body",
      "x": 169,
      "y": 392,
      "w": 153,
      "h": 73,
      "locked": false,
-     "text": "Heifu and Jing were brothers, and soldiers in the army that was making the first empire of China. In about 223 BC they wrote home from Huaiyang, on strips of wood. Was Mother well? The letters turned up in 1975, at Yunmeng, in a grave. The man in it may have been the brother they wrote to.\nHeifu wanted summer clothes. If cloth was dear at home, he said, Mother could just send the money. Jing needed good cloth, and five or six hundred coins. He had spent Yuan Bai’s money. “If the family sends nothing, I am dead,” he wrote. “Urgent, urgent, urgent.”",
+     "text": "In 1975 two letters turned up in a grave at Yunmeng. The man in it may have been the brother they were written to. They had come from Huaiyang, in about 223 BC, on strips of wood.\nThe writers, Heifu and Jing, were brothers, and soldiers in the army that was making the first empire of China. Was Mother well? Heifu wanted summer clothes. If cloth was dear at home, she could just send the money. Jing needed good cloth, and five or six hundred coins. “If the family sends nothing, I am dead,” he wrote. “Urgent, urgent, urgent.”",
      "size": 14.6,
      "leading": 1.3,
      "columns": 2,
@@ -921,10 +935,10 @@
    ]
   },
   {
-   "id": "s3uhzij35od",
+   "id": "dcxufzqeo4o",
    "blocks": [
     {
-     "id": "bf729xc15od",
+     "id": "bqsqhxqso3z",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -940,7 +954,7 @@
      "color": "ink"
     },
     {
-     "id": "2n1kmh9z5od",
+     "id": "yb8hs8qyo3z",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -956,7 +970,7 @@
      "frame": "none"
     },
     {
-     "id": "ukaeeunj5od",
+     "id": "7si2palko3z",
      "type": "image",
      "x": 10,
      "y": 62,
@@ -977,7 +991,7 @@
      "naturalH": 13698
     },
     {
-     "id": "840ocury5od",
+     "id": "ae7b23sno3z",
      "type": "headline",
      "x": 18,
      "y": 22,
@@ -996,7 +1010,7 @@
      "fit": true
     },
     {
-     "id": "y2k9wkct5od",
+     "id": "ia4jw51po3z",
      "type": "headline",
      "x": 230,
      "y": 232,
@@ -1015,7 +1029,7 @@
      "fit": false
     },
     {
-     "id": "7q3a2twl5od",
+     "id": "qdrptw92o3z",
      "type": "image",
      "x": 228,
      "y": 293.5,
@@ -1036,14 +1050,14 @@
      "naturalH": 832
     },
     {
-     "id": "7tq9m5zc5od",
+     "id": "qnqlot5zo4o",
      "type": "body",
      "x": 231,
      "y": 221,
      "w": 84,
      "h": 10,
      "locked": false,
-     "text": "The governor reported that two people had been put to death. The throne’s whole answer:",
+     "text": "The governor reported that the couple had been put to death. The throne’s whole answer:",
      "size": 9.4,
      "leading": 1.35,
      "columns": 1,
@@ -1059,7 +1073,7 @@
      "hyphens": false
     },
     {
-     "id": "2t3us6o05od",
+     "id": "d3pesxm2o4o",
      "type": "body",
      "x": 231,
      "y": 325.3,
@@ -1082,14 +1096,14 @@
      "hyphens": false
     },
     {
-     "id": "vh55ymai5od",
+     "id": "sggkbt99o4o",
      "type": "body",
      "x": 18,
      "y": 352,
      "w": 296,
      "h": 102,
      "locked": false,
-     "text": "In the villages they told each other how it was done. A sorcerer made a little man out of paper and sent him off in the dark. The paper man came in through the roof. Then he grew, some said to the size of a cow, and lay down on you as you slept.\nIt was the summer of 1876, along the lower Yangtze. Farmers left their houses to sleep in the fields. Gongs had to be imported. “All night long in every hamlet, was bang, bang, bang!” wrote an American missionary.\nSomebody had to be sending them. In Suzhou the governor’s officers seized a man called Feng and put him to death. Before he died he gave them two names, a husband and his wife.\nWe do not know her own name. The report calls her the wife of Hü, born Sü. At first, wrote the governor, the couple were “most stubbornly evasive”. So they were questioned again and again, “without intermission even by night”.\nIn the end she gave them a stranger from far away. He had taught her the words that send the paper men to crush people, she said, and he had given her foreign money. What was he called? She did not know. Whom had she told? Her husband, and he had told Feng. Nobody else.\nThat was all they ever had from her: a man without a name, a man already dead, and the husband they were holding.\nThe two were put to death at once, and his head was set on a pole. The province, the governor reported, had its “accustomed tranquillity” again.\nThe viceroy at Nanjing had already sent out a notice, blaming rogues for the story. “Everyone talks of it,” it said, “but no one has seen it with his own eyes.”",
+     "text": "In the villages they told each other how it was done. A sorcerer made a little man out of paper and sent him off in the dark. The paper man came in through the roof. Then he grew, some said to the size of a cow, and lay down on you as you slept.\nIt was the summer of 1876, along the lower Yangtze. Farmers left their houses to sleep in the fields. Gongs had to be imported. “All night long in every hamlet, was bang, bang, bang!” wrote an American missionary.\nSomebody had to be sending them. In Suzhou the governor’s officers seized a man called Feng and put him to death. Before he died he gave them two names, a husband and his wife.\nWe do not know her own name. The report calls her the wife of Hü, born Sü. At first, wrote the governor, the couple were “most stubbornly evasive”. So they were questioned again and again, “without intermission even by night”. The report does not say how.\nIn the end she gave them a stranger from far away. He had taught her the words that send the paper men to crush people, she said, and he had given her foreign money. What was he called? She did not know. Whom had she told? Her husband, and he had told Feng. Nobody else.\nThat was all they ever had from her: a man without a name, a man already dead, and the husband they were holding.\nThe two were put to death at once, and his head was set on a pole. The province, the governor reported, had its “accustomed tranquillity” again.\nThe viceroy at Nanjing had already sent out a notice, blaming rogues for the story. “Everyone talks of it,” it said, “but no one has seen it with his own eyes.”",
      "size": 14,
      "leading": 1.33,
      "columns": 4,
@@ -1104,14 +1118,14 @@
      "color": "#faf4e6"
     },
     {
-     "id": "l5d3fbbz5od",
+     "id": "x6fuxklto4o",
      "type": "body",
      "x": 18,
      "y": 456.5,
-     "w": 200,
+     "w": 296,
      "h": 6,
      "locked": false,
-     "text": "Paper men, cut from a folded sheet and drawn by The World Post. The notice of 1876 is translated from the French.",
+     "text": "Paper men, cut from a folded sheet and drawn by The World Post. The notice of 1876 is translated from the French in J. J. M. de Groot, The Religious System of China, 1907.",
      "size": 8.4,
      "leading": 1.35,
      "columns": 1,
@@ -1129,10 +1143,10 @@
    ]
   },
   {
-   "id": "2sxdfoe75od",
+   "id": "finiituho4p",
    "blocks": [
     {
-     "id": "nwez1mnk5od",
+     "id": "i1snlcwro4o",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1148,10 +1162,10 @@
      "color": "ink"
     },
     {
-     "id": "yl2vas3l5od",
+     "id": "xbilur5so4o",
      "type": "headline",
      "x": 18,
-     "y": 20,
+     "y": 18,
      "w": 296,
      "h": 56,
      "locked": false,
@@ -1167,10 +1181,10 @@
      "fit": true
     },
     {
-     "id": "l77w9jk15od",
+     "id": "u0l0ehbqo4o",
      "type": "image",
      "x": 24,
-     "y": 72,
+     "y": 74.5,
      "w": 284,
      "h": 273.08,
      "locked": false,
@@ -1188,7 +1202,7 @@
      "naturalH": 13112
     },
     {
-     "id": "aa6oqh3a5od",
+     "id": "3cv5bjo2o4p",
      "type": "image",
      "x": 12,
      "y": 356,
@@ -1209,7 +1223,7 @@
      "naturalH": 4736
     },
     {
-     "id": "jdw91mu85od",
+     "id": "wlvfoxbko4p",
      "type": "image",
      "x": 308,
      "y": 356,
@@ -1230,7 +1244,7 @@
      "naturalH": 4736
     },
     {
-     "id": "51vy3efu5od",
+     "id": "kkivegk1o4p",
      "type": "headline",
      "x": 34,
      "y": 350,
@@ -1249,14 +1263,14 @@
      "fit": true
     },
     {
-     "id": "a6h4lsyf5od",
+     "id": "rh18kvfoo4p",
      "type": "body",
      "x": 34,
      "y": 377,
      "w": 264,
      "h": 78,
      "locked": false,
-     "text": "“(1) One cat, with black markings. It used to live in the West, in front of the buddhas. The monk Tripitaka brought it home to guard the holy books. It is sold by So-and-so to a neighbour, and the money has been paid. May the seller grow as rich as Shi Chong, and live as long as Peng Zu.\nFrom now on the cat shall patrol the grain and never tire. (2) It shall catch the thieving rats and never rest. It shall not hurt the hens or the other animals. (3) It shall not steal food of any kind. It shall stay at home day and night and look after things. It shall not wander off to the east side or the west. If it runs away, it shall own up in front of the hall and be whipped.”\nThis was printed in a Chinese almanac about seven hundred years ago, for anybody to copy. The two gods are the red words at the sides of this page. On the right, the King Father of the East sees to it that the cat does not go south. On the left, the Queen Mother of the West sees to it that it does not stray north. That shut the last two sides.\nA later almanac explains how to bring the cat home. Carry it in a bucket or a bag, and let nobody see. Have it bow to the hall and to the stove. Plant a chopstick in a heap of earth, so that it will not dirty the house.\nA few hundred years later the contract is hardly to be found in the almanacs. Perhaps, says the historian Li Renyuan, people had failed for so long that they gave up, and became the cat’s slaves.",
+     "text": "“(1) One cat, with black markings. It used to live in the West, in front of the buddhas. The monk Tripitaka brought it home to guard the holy books. It is sold by So-and-so to a neighbour, and the money has been paid. May the buyer grow as rich as Shi Chong, and live as long as Peng Zu.\n“From now on the cat shall patrol the grain and never tire. (2) It shall catch the thieving rats and never rest. It shall not hurt the hens or the other animals. (3) It shall not steal food of any kind. It shall stay at home day and night and look after things. It shall not wander off to the east side or the west. If it runs away, it shall own up in front of the hall and be whipped.”\nThis was printed in a Chinese almanac about seven hundred years ago, for anybody to copy. The two gods are the red words at the sides of this page. On the right, the King Father of the East sees to it that the cat does not go south. On the left, the Queen Mother of the West sees to it that it does not stray north. That shut the last two sides.\nA later almanac explains how to bring the cat home. Carry it in a bucket or a bag, and let nobody see. Have it bow to the hall and to the stove. Plant a chopstick in a heap of earth, so that it will not dirty the house.\nA few hundred years later the contract is hardly to be found in the almanacs. Perhaps, says the historian Li Renyuan, people had failed for so long that they gave up, and became the cat’s slaves.",
      "size": 12.8,
      "leading": 1.28,
      "columns": 4,
@@ -1271,14 +1285,14 @@
      "color": "ink"
     },
     {
-     "id": "0t6t04bv5od",
+     "id": "wsh142svo4p",
      "type": "body",
      "x": 34,
      "y": 456.4,
      "w": 264,
      "h": 8.6,
      "locked": false,
-     "text": "The words begin at 1 and run round the cat against the clock, as they do in the almanac. The corners say: model contract for a cat. The cat is traced from the old woodcut. The characters were set again by The World Post.",
+     "text": "The words begin at 1 and run round the cat anticlockwise, as they do in the almanac. The corners say: model contract for a cat. The cat is traced from the old woodcut. The characters were set again by The World Post.",
      "size": 8.4,
      "leading": 1.35,
      "columns": 1,
@@ -1296,10 +1310,10 @@
    ]
   },
   {
-   "id": "s6tgl60s5od",
+   "id": "gf2kat1bo4p",
    "blocks": [
     {
-     "id": "vems2bhm5od",
+     "id": "qs5stzmgo4p",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1315,10 +1329,10 @@
      "color": "ink"
     },
     {
-     "id": "93zo41lx5od",
+     "id": "6jdm4ubho4p",
      "type": "image",
      "x": 10,
-     "y": 18,
+     "y": 42,
      "w": 312,
      "h": 206,
      "locked": false,
@@ -1336,10 +1350,10 @@
      "naturalH": 9895
     },
     {
-     "id": "xw9x8iil5od",
+     "id": "tz03iqm1o4p",
      "type": "body",
      "x": 10,
-     "y": 226,
+     "y": 250,
      "w": 312,
      "h": 6,
      "locked": false,
@@ -1359,10 +1373,10 @@
      "hyphens": false
     },
     {
-     "id": "fdo3gfbj5od",
+     "id": "1298n87oo4p",
      "type": "headline",
      "x": 10,
-     "y": 233,
+     "y": 18,
      "w": 312,
      "h": 22,
      "locked": false,
@@ -1378,10 +1392,10 @@
      "fit": true
     },
     {
-     "id": "3yj941645od",
+     "id": "q1zyxjyfo4p",
      "type": "headline",
      "x": 10,
-     "y": 253,
+     "y": 257,
      "w": 312,
      "h": 50,
      "locked": false,
@@ -1397,14 +1411,14 @@
      "fit": true
     },
     {
-     "id": "wuofmmyx5od",
+     "id": "iphowul3o4p",
      "type": "body",
      "x": 10,
-     "y": 308,
+     "y": 311,
      "w": 312,
-     "h": 155,
+     "h": 154,
      "locked": false,
-     "text": "“Not one mistake!” he shouted. “That’s me playing, that’s me!” It must have the breath of the immortals in it, he said. Turn it up. No, louder still. And what did such a thing cost? He would like to buy one, to play with.\nHis name was Hua Yanjun, but everybody in the town of Wuxi called him A Bing. He was blind. At night he walked the streets and played for money, and you could hear him from a long way off. There was one tune that a neighbour’s boy, Li Songshou, had learned just by listening. He had often asked what it was called. Nothing, said A Bing. He was only scraping about.\nThe boy grew up, went to Nanjing, and took lessons on the fiddle. One cold day he was warming his fingers with the blind man’s tune when his teacher stopped him. That was a masterpiece, he said. Somebody had bled for it.\nJust then another professor, Yang Yinliu, walked in. He knew A Bing. When he was eleven years old, A Bing had taught him the lute. And now, said Li, his old teacher was at home in Wuxi, spitting blood. Write it all down, said Yang, or it may be too late.\nIt nearly was. On 2 September 1950 Yang came with a machine that recorded on a steel wire. A Bing no longer had anything to play, so his friends had borrowed a fiddle from a shop. He came in at half past seven in the evening, washed and neatly dressed. “I’ll count one, two, three,” said Yang. “Play it as you always do, and don’t speak.”\nThe wire turned for about five minutes. What was the tune called? It still had no name. It must have one, said the professor. A Bing thought for a long time, and found it a name. By now the wire had run back, and out of the machine came a fiddle. He felt his way along the table, and put both arms round it.\nThey recorded six pieces in two days. In November the music school invited him to give a concert. He was in bed. “I’m afraid I can’t go now,” he said. He died on 4 December, ninety-three days after he had heard himself play.\nLi, who was in the room, told the story when he was an old man. The tune is one of the best-known in China, and it still has the name that it was given that night: The Moon Reflected in the Second Spring. The Second Spring is not a season. It is a spring of water in Wuxi, and he often used to play beside it. A blind man had named his tune after the moon on the water.",
+     "text": "“Not one mistake!” he shouted. “That’s me playing, that’s me!” It must have the breath of the immortals in it, he said. Turn it up. No, louder still. And what did such a thing cost? He would like to buy one, to play with.\nHis name was Hua Yanjun, but everybody in the town of Wuxi called him A Bing. He was blind. At night he walked the streets and played for money, and you could hear him from a long way off. There was one tune that a neighbour’s boy, Li Songshou, had learned just by listening. He had often asked what it was called. Nothing, said A Bing. He was only scraping about.\nThe boy grew up, went to Nanjing, and took lessons on the fiddle. One cold day he was warming his fingers with the blind man’s tune when his teacher stopped him. That was a masterpiece, he said. Somebody had bled for it.\nJust then another professor, Yang Yinliu, walked in. He knew A Bing. A Bing had taught him the lute when he was a boy of eleven. And now, said Li, his old teacher was at home in Wuxi, spitting blood. Write it all down, said Yang, or it may be too late.\nIt nearly was. On 2 September 1950 Yang came with a machine that recorded on a steel wire. A Bing no longer had anything to play, so his friends had borrowed a fiddle from a shop. He came in at half past seven in the evening, washed and neatly dressed. “I’ll count one, two, three,” said Yang. “Play it as you always do, and don’t speak.”\nThe wire turned for about five minutes. What was the tune called? It still had no name. It must have one, said the professor. A Bing thought for a long time, and found it a name. By now the wire had run back, and out of the machine came a fiddle. He felt his way along the table, and put both arms round it.\nThey recorded six pieces in two days. In November the music school invited him to give a concert. He was in bed. “I’m afraid I can’t go now,” he said. He died on 4 December, ninety-three days after he had heard himself play.\nLi, who was in the room, told the story when he was an old man. The tune is one of the best-known in China, and it still has the name that it was given that night: The Moon Reflected in the Second Spring. The Second Spring is not a season. It is a spring of water in Wuxi, and he often used to play beside it. A blind man had named his tune after the moon on the water.",
      "size": 14.6,
      "leading": 1.34,
      "columns": 4,
@@ -1421,10 +1435,10 @@
    ]
   },
   {
-   "id": "lj21ys9z5qt",
+   "id": "j81zzv58o61",
    "blocks": [
     {
-     "id": "i6el5ddo5od",
+     "id": "ow6zgopvo4p",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1440,7 +1454,7 @@
      "color": "ink"
     },
     {
-     "id": "puz4dmg85od",
+     "id": "sm0al9yoo4p",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -1456,7 +1470,7 @@
      "frame": "none"
     },
     {
-     "id": "a1i62jpj5od",
+     "id": "7mmpuj3zo4p",
      "type": "image",
      "x": 10,
      "y": 86,
@@ -1477,7 +1491,7 @@
      "naturalH": 3496
     },
     {
-     "id": "9z7zh2ni5qt",
+     "id": "f87vd7hjo61",
      "type": "headline",
      "x": 18,
      "y": 21,
@@ -1496,7 +1510,7 @@
      "fit": true
     },
     {
-     "id": "9di1dtlo5qt",
+     "id": "9wx8uzwho61",
      "type": "headline",
      "x": 234,
      "y": 378,
@@ -1515,14 +1529,14 @@
      "fit": false
     },
     {
-     "id": "0n6892nu5qt",
+     "id": "pdgn8hhao61",
      "type": "body",
      "x": 18,
      "y": 271,
      "w": 204,
      "h": 182,
      "locked": false,
-     "text": "In a nursery on the grasslands of Inner Mongolia a girl of about nineteen was looking after twenty-eight small children from the cities of the south-east. Herders came and chose. “Twenty-seven were taken,” Du Guima remembered. “The last one left was Zhalagamuji.” He thought he knew why. “Maybe because I was thin and small,” he said.\nAbout three thousand children were sent there at that time, when food was very short. They were called orphans. This one had a father.\nIn 1960 his mother had taken him to Shanghai by train. He was three. On the train he was lost. His father went out to look for him, and hardly stopped again. “I cried in the house alone,” said his sister, Hang Qiaoyun.\nOnce, she says, he found his son and brought him home. It was the wrong boy. He raised him to eighteen, and then he gave him back.\nHe never found the right one. On the grasslands a couple did take Zhalagamuji. They drank their tea, says a writer who has told his story, while he stood outside in the snow with the sheep. Du Guima had ridden there in a storm to see him. She took him away again. The second couple raised him as their own. They gave him his Mongolian name. It means “to carry on”.\n“Our father looked for his son all his life,” said Qiaoyun, “and never had his wish.” He had been dead for more than thirty years when a blood test found the family. On 16 November 2024 he got up from his wheelchair and walked to a door near Nanjing. “I’ve found you at last!” said Qiaoyun. “Home,” he said, “home!”\nShe could not follow another word. He speaks Mongolian, and she speaks the dialect of Lishui. His grandson turns what he says into standard Chinese. Then her children turn that into hers. “It has to go through two translations,” she says, “but we enjoy it.”\nThe next spring he bowed at his father’s grave. The family had cut a son’s name into the stone. It is his: Hang Songji.",
+     "text": "In a nursery on the grasslands of Inner Mongolia a girl of about nineteen was looking after twenty-eight small children from the cities of the south-east. Herders came and chose. “Twenty-seven were taken,” Du Guima remembered. “The last one left was Zhalagamuji.” He thought he knew why. “Maybe because I was thin and small,” he said.\nAbout three thousand children were sent there at that time, when food was very short. They were called orphans. This one had a father.\nIn 1960 his mother had taken him to Shanghai by train. He was three. On the train he was lost. His father went out to look for him, and hardly stopped again. “I cried in the house alone,” said his sister, Hang Qiaoyun.\nOnce, she says, he found his son and brought him home. It was the wrong boy. He raised him to eighteen, and then he gave him back.\nHe never found the right one. On the grasslands a couple did take Zhalagamuji. Indoors they drank their tea, says a writer who has told his story, while he stood outside in the snow with the sheep. Du Guima had ridden there in a storm to see him. She took him away again. The second couple raised him as their own. They gave him his Mongolian name. It means “to carry on”.\n“Our father looked for his son all his life,” said Qiaoyun, “and never had his wish.” He had been dead for more than thirty years when a blood test found the family. On 16 November 2024 he got up from his wheelchair and walked to a door near Nanjing. “I’ve found you at last!” said Qiaoyun. “Home,” he said, “home!”\nShe could not follow another word. He speaks Mongolian, and she speaks the dialect of Lishui. His grandson turns what he says into standard Chinese. Then her children turn that into hers. “It has to go through two translations,” she says, “but we enjoy it.”\nThe next spring he bowed at his father’s grave. The family had cut a son’s name into the stone. It is his: Hang Songji.",
      "size": 13.9,
      "leading": 1.31,
      "columns": 3,
@@ -1537,7 +1551,7 @@
      "color": "#faf4e6"
     },
     {
-     "id": "ifmdhpx95qt",
+     "id": "8z6nfdc0o61",
      "type": "body",
      "x": 18,
      "y": 457,
@@ -1562,10 +1576,10 @@
    ]
   },
   {
-   "id": "o5rht8py5qt",
+   "id": "17wkopm2o61",
    "blocks": [
     {
-     "id": "wmhvmvkr5qt",
+     "id": "4lnrszafo61",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1581,7 +1595,7 @@
      "color": "ink"
     },
     {
-     "id": "ejn0kpdr5qt",
+     "id": "l74t3o7ao61",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -1603,7 +1617,7 @@
      "fold": true
     },
     {
-     "id": "jsywesaq5qt",
+     "id": "qzdnnrwko61",
      "type": "headline",
      "x": 202,
      "y": 188,
@@ -1622,7 +1636,7 @@
      "fit": false
     },
     {
-     "id": "hkhrovq45qt",
+     "id": "4cc7qbd9o61",
      "type": "headline",
      "x": 202,
      "y": 203.2,
@@ -1641,7 +1655,7 @@
      "fit": false
     },
     {
-     "id": "pr759sbr5qt",
+     "id": "go7l6kfso61",
      "type": "deck",
      "x": 202,
      "y": 224,
@@ -1657,7 +1671,7 @@
      "color": "#141211"
     },
     {
-     "id": "zv77acy35qt",
+     "id": "ftkt52z7o61",
      "type": "headline",
      "x": 172,
      "y": 240,
@@ -1676,7 +1690,7 @@
      "fit": false
     },
     {
-     "id": "hfzfvsgw5qt",
+     "id": "o2q0ou2ro61",
      "type": "headline",
      "x": 172,
      "y": 255.2,
@@ -1695,7 +1709,7 @@
      "fit": false
     },
     {
-     "id": "00d3t9v95qt",
+     "id": "153h2ndio61",
      "type": "deck",
      "x": 172,
      "y": 276,
@@ -1711,7 +1725,7 @@
      "color": "#141211"
     },
     {
-     "id": "tc6wtxgi5qt",
+     "id": "h8oh92n9o61",
      "type": "headline",
      "x": 262,
      "y": 90,
@@ -1730,7 +1744,7 @@
      "fit": false
     },
     {
-     "id": "a50fz1pm5qt",
+     "id": "fstfupqlo61",
      "type": "headline",
      "x": 262,
      "y": 105.2,
@@ -1749,7 +1763,7 @@
      "fit": false
     },
     {
-     "id": "ksg8xqjf5qt",
+     "id": "55sopyqko61",
      "type": "deck",
      "x": 262,
      "y": 126,
@@ -1765,7 +1779,7 @@
      "color": "#141211"
     },
     {
-     "id": "68ycizqc5qt",
+     "id": "pserp0eao61",
      "type": "headline",
      "x": 16,
      "y": 18,
@@ -1784,7 +1798,7 @@
      "fit": false
     },
     {
-     "id": "49sgxe995qt",
+     "id": "r8ldzkcoo61",
      "type": "deck",
      "x": 18,
      "y": 76,
@@ -1800,11 +1814,160 @@
      "color": "#141211"
     },
     {
-     "id": "et6lor375qt",
+     "id": "gydasdb3o61",
+     "type": "deck",
+     "x": 34,
+     "y": 277,
+     "w": 90,
+     "h": 9,
+     "locked": false,
+     "text": "In kilometres, shortest first:",
+     "size": 17,
+     "align": "left",
+     "font": "deck",
+     "italic": true,
+     "leading": 1.2,
+     "color": "#141211"
+    },
+    {
+     "id": "lcee07s5o61",
+     "type": "headline",
+     "x": 34,
+     "y": 286,
+     "w": 88,
+     "h": 11,
+     "locked": false,
+     "text": "[red]51[/] for a friend.",
+     "size": 24.5,
+     "align": "left",
+     "font": "headline",
+     "weight": 400,
+     "italic": false,
+     "upper": false,
+     "leading": 1.1,
+     "color": "#141211",
+     "fit": false
+    },
+    {
+     "id": "378nz7r9o61",
+     "type": "headline",
+     "x": 34,
+     "y": 296.6,
+     "w": 88,
+     "h": 11,
+     "locked": false,
+     "text": "[red]156[/] for a city.",
+     "size": 24.5,
+     "align": "left",
+     "font": "headline",
+     "weight": 400,
+     "italic": false,
+     "upper": false,
+     "leading": 1.1,
+     "color": "#141211",
+     "fit": false
+    },
+    {
+     "id": "ljm4zps0o61",
+     "type": "headline",
+     "x": 34,
+     "y": 307.2,
+     "w": 88,
+     "h": 11,
+     "locked": false,
+     "text": "[red]320[/] for Mother’s money.",
+     "size": 24.5,
+     "align": "left",
+     "font": "headline",
+     "weight": 400,
+     "italic": false,
+     "upper": false,
+     "leading": 1.1,
+     "color": "#141211",
+     "fit": false
+    },
+    {
+     "id": "0t13g65uo61",
+     "type": "headline",
+     "x": 34,
+     "y": 317.8,
+     "w": 88,
+     "h": 11,
+     "locked": false,
+     "text": "[red]597[/] for a name.",
+     "size": 24.5,
+     "align": "left",
+     "font": "headline",
+     "weight": 400,
+     "italic": false,
+     "upper": false,
+     "leading": 1.1,
+     "color": "#141211",
+     "fit": false
+    },
+    {
+     "id": "81vo7bywo61",
+     "type": "headline",
+     "x": 34,
+     "y": 328.4,
+     "w": 88,
+     "h": 11,
+     "locked": false,
+     "text": "[red]1,277[/] for a sister.",
+     "size": 24.5,
+     "align": "left",
+     "font": "headline",
+     "weight": 400,
+     "italic": false,
+     "upper": false,
+     "leading": 1.1,
+     "color": "#141211",
+     "fit": false
+    },
+    {
+     "id": "4otkeykko61",
+     "type": "headline",
+     "x": 34,
+     "y": 339,
+     "w": 88,
+     "h": 11,
+     "locked": false,
+     "text": "[red]2,354[/] for a husband.",
+     "size": 24.5,
+     "align": "left",
+     "font": "headline",
+     "weight": 400,
+     "italic": false,
+     "upper": false,
+     "leading": 1.1,
+     "color": "#141211",
+     "fit": false
+    },
+    {
+     "id": "9kh1jgjbo61",
+     "type": "headline",
+     "x": 34,
+     "y": 349.6,
+     "w": 88,
+     "h": 11,
+     "locked": false,
+     "text": "[red]10,506[/] for a wedding.",
+     "size": 24.5,
+     "align": "left",
+     "font": "headline",
+     "weight": 400,
+     "italic": false,
+     "upper": false,
+     "leading": 1.1,
+     "color": "#141211",
+     "fit": false
+    },
+    {
+     "id": "drg30392o61",
      "type": "body",
-     "x": 32,
+     "x": 34,
      "y": 372,
-     "w": 134,
+     "w": 132,
      "h": 34,
      "locked": false,
      "text": "This is a map of journeys, not of frontiers. No borders are drawn on it, and no country is named. A name here is a signpost, to help you find the place. It is not an opinion on who governs it.\nDistances are in a straight line. Very small islands are left out. Map: The World Post. Coasts, rivers and lakes: Natural Earth. Places: GeoNames, CC BY 4.0.",
@@ -1826,10 +1989,10 @@
    ]
   },
   {
-   "id": "lsghvm5c5qt",
+   "id": "k7hgwtepo61",
    "blocks": [
     {
-     "id": "4wjiu2gn5qt",
+     "id": "4ab1px46o61",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1845,7 +2008,7 @@
      "color": "ink"
     },
     {
-     "id": "3y04eyur5qt",
+     "id": "jcvfvrgro61",
      "type": "image",
      "x": 0,
      "y": 18,
@@ -1867,7 +2030,7 @@
      "fold": true
     },
     {
-     "id": "atgjhtso5qt",
+     "id": "hykq2w2to61",
      "type": "headline",
      "x": 30,
      "y": 116,
@@ -1886,7 +2049,7 @@
      "fit": false
     },
     {
-     "id": "gqswrf2a5qt",
+     "id": "qwwizclco61",
      "type": "headline",
      "x": 30,
      "y": 131.2,
@@ -1905,7 +2068,7 @@
      "fit": false
     },
     {
-     "id": "y01ohlle5qt",
+     "id": "xx1zd26go61",
      "type": "deck",
      "x": 30,
      "y": 152,
@@ -1921,7 +2084,7 @@
      "color": "#141211"
     },
     {
-     "id": "ckoxbiqr5qt",
+     "id": "o179gzujo61",
      "type": "headline",
      "x": 227,
      "y": 32,
@@ -1940,7 +2103,7 @@
      "fit": false
     },
     {
-     "id": "lavu84xa5qt",
+     "id": "1717b8e6o61",
      "type": "headline",
      "x": 227,
      "y": 47.2,
@@ -1959,7 +2122,7 @@
      "fit": false
     },
     {
-     "id": "5ef092h75qt",
+     "id": "b6a452plo61",
      "type": "deck",
      "x": 227,
      "y": 68,
@@ -1975,7 +2138,7 @@
      "color": "#141211"
     },
     {
-     "id": "t8xpgswv5qt",
+     "id": "ujsafohjo61",
      "type": "headline",
      "x": 192,
      "y": 112,
@@ -1994,7 +2157,7 @@
      "fit": false
     },
     {
-     "id": "g8sag04q5qt",
+     "id": "m0mom8ono61",
      "type": "headline",
      "x": 192,
      "y": 127.2,
@@ -2013,7 +2176,7 @@
      "fit": false
     },
     {
-     "id": "oqj4h9255qt",
+     "id": "144dc2b9o61",
      "type": "deck",
      "x": 192,
      "y": 148,
@@ -2029,11 +2192,11 @@
      "color": "#141211"
     },
     {
-     "id": "i4jmkdap5qt",
+     "id": "fwsjswmio61",
      "type": "headline",
      "x": 52,
      "y": 254,
-     "w": 66,
+     "w": 88,
      "h": 16,
      "locked": false,
      "text": "597 km",
@@ -2048,11 +2211,11 @@
      "fit": false
     },
     {
-     "id": "zsb1ylcr5qt",
+     "id": "u4t6lao1o61",
      "type": "headline",
      "x": 52,
      "y": 269.2,
-     "w": 66,
+     "w": 88,
      "h": 20.8,
      "locked": false,
      "text": "to get back\nhis own name.",
@@ -2067,14 +2230,14 @@
      "fit": false
     },
     {
-     "id": "vtwbr7u95qt",
+     "id": "cl1o8ywyo61",
      "type": "deck",
      "x": 52,
      "y": 290,
-     "w": 66,
+     "w": 88,
      "h": 7.6,
      "locked": false,
-     "text": "Kaifeng to Beijing. Page 2",
+     "text": "Kaifeng to Peking, now Beijing. Page 2",
      "size": 14.4,
      "align": "left",
      "font": "deck",
@@ -2083,7 +2246,7 @@
      "color": "#141211"
     },
     {
-     "id": "3zdfz9q35qt",
+     "id": "868hw0euo61",
      "type": "headline",
      "x": 116,
      "y": 318,
@@ -2102,7 +2265,7 @@
      "fit": false
     },
     {
-     "id": "a1tqww6u5qt",
+     "id": "z1zjwc88o61",
      "type": "headline",
      "x": 116,
      "y": 333.2,
@@ -2121,7 +2284,7 @@
      "fit": false
     },
     {
-     "id": "73iaynh15qt",
+     "id": "rakhppa1o61",
      "type": "deck",
      "x": 116,
      "y": 354,
@@ -2137,7 +2300,7 @@
      "color": "#141211"
     },
     {
-     "id": "13nz54c35qt",
+     "id": "7hhu94kzo61",
      "type": "headline",
      "x": 248,
      "y": 254,
@@ -2156,7 +2319,7 @@
      "fit": false
     },
     {
-     "id": "fr16ngpi5qt",
+     "id": "rtl5m7rio61",
      "type": "headline",
      "x": 248,
      "y": 269.2,
@@ -2175,7 +2338,7 @@
      "fit": false
     },
     {
-     "id": "q4390uqz5qt",
+     "id": "znyafrlwo61",
      "type": "deck",
      "x": 248,
      "y": 290,
@@ -2191,7 +2354,7 @@
      "color": "#faf4e6"
     },
     {
-     "id": "c0b09pa45qt",
+     "id": "fkxig4k5o61",
      "type": "headline",
      "x": 248,
      "y": 301,
@@ -2210,7 +2373,7 @@
      "fit": false
     },
     {
-     "id": "vqato5la5qt",
+     "id": "69k8h52do61",
      "type": "headline",
      "x": 248,
      "y": 316.2,
@@ -2229,7 +2392,7 @@
      "fit": false
     },
     {
-     "id": "9jtzxa865qt",
+     "id": "kyeh21ago61",
      "type": "deck",
      "x": 248,
      "y": 337,
@@ -2245,7 +2408,7 @@
      "color": "#faf4e6"
     },
     {
-     "id": "2j5g9jyd5qt",
+     "id": "9mtj6nivo61",
      "type": "headline",
      "x": 10,
      "y": 18,
@@ -2266,10 +2429,10 @@
    ]
   },
   {
-   "id": "w6o64yop5rz",
+   "id": "8kp2apb1o73",
    "blocks": [
     {
-     "id": "lr8ikfly5qt",
+     "id": "5ln4magwo61",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2285,7 +2448,7 @@
      "color": "ink"
     },
     {
-     "id": "xwou3a7q5qt",
+     "id": "pqwf7qapo61",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -2306,7 +2469,7 @@
      "naturalH": 3519
     },
     {
-     "id": "10dm8xvr5rz",
+     "id": "w3ybekcdo73",
      "type": "headline",
      "x": 18,
      "y": 24,
@@ -2325,7 +2488,7 @@
      "fit": true
     },
     {
-     "id": "78ksk7u85rz",
+     "id": "qiq85leso73",
      "type": "deck",
      "x": 18,
      "y": 90,
@@ -2341,14 +2504,14 @@
      "color": "ink"
     },
     {
-     "id": "k947sfic5rz",
+     "id": "8c6j6zloo73",
      "type": "body",
      "x": 32,
      "y": 110,
      "w": 268,
      "h": 56,
      "locked": false,
-     "text": "At 03:42 the city fell down. Li Yulin, of the miners’ union, got out of his house alive, and ran for the mine in his underpants. At one place the way divided. Two hundred metres to the right was his parents’ house, and his eldest son was staying there. Li went left.\nThe mine was flat too. There was no light and no telephone. Then a red ambulance came in at the gate. The driver, Cui Zhiliang, was about twenty-eight. He had been out on the night shift. Turn round, said Li, and come with me. They had to find a telephone that worked. Two more men got in.\nThe road took them past Cui’s own house. A wife and a baby not yet eight months old lived there. He drove on, said Li, “without a moment’s hesitation”.",
+     "text": "At 03:42 the city fell down. Li Yulin, of the miners’ union, got out of his house alive, and ran for the mine in his underpants. At one place the way divided. Two hundred metres to the right was his parents’ house, and his eldest son was staying there. Li went left.\nThe mine was flat too. There was no light and no telephone. Then a red ambulance came in at the gate. The driver, Cui Zhiliang, was about twenty-eight. He had been out on the night shift. Turn round, said Li, and come with me. They had to find a telephone that worked.\nThe road took them past Cui’s own house. A wife and a baby not yet eight months old lived there. He drove on, said Li, “without a moment’s hesitation”.",
      "size": 14.6,
      "leading": 1.32,
      "columns": 3,
@@ -2363,7 +2526,7 @@
      "color": "ink"
     },
     {
-     "id": "5apgc9335rz",
+     "id": "hjocs94to73",
      "type": "body",
      "x": 70,
      "y": 171,
@@ -2385,7 +2548,7 @@
      "color": "ink"
     },
     {
-     "id": "odr2zrhh5rz",
+     "id": "7jzm2gkvo73",
      "type": "body",
      "x": 105,
      "y": 244,
@@ -2407,7 +2570,7 @@
      "color": "ink"
     },
     {
-     "id": "uy47rsj95rz",
+     "id": "1jck4u35o73",
      "type": "body",
      "x": 18,
      "y": 447,
@@ -2432,10 +2595,10 @@
    ]
   },
   {
-   "id": "wdcllryo5rz",
+   "id": "ie8oz7r4o73",
    "blocks": [
     {
-     "id": "xe8chzpi5rz",
+     "id": "0xcnztwwo73",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2451,7 +2614,7 @@
      "color": "ink"
     },
     {
-     "id": "npuufh8o5rz",
+     "id": "4fcrb0joo73",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -2472,7 +2635,7 @@
      "naturalH": 21454
     },
     {
-     "id": "wqogx98p5rz",
+     "id": "4lj9fdnyo73",
      "type": "headline",
      "x": 18,
      "y": 21,
@@ -2492,7 +2655,7 @@
      "maxSize": 96
     },
     {
-     "id": "p0uyg7de5rz",
+     "id": "v6n5z8fao73",
      "type": "headline",
      "x": 18,
      "y": 224,
@@ -2511,7 +2674,7 @@
      "fit": true
     },
     {
-     "id": "uui3jjqi5rz",
+     "id": "6suqp3zzo73",
      "type": "body",
      "x": 18,
      "y": 262,
@@ -2533,7 +2696,7 @@
      "color": "ink"
     },
     {
-     "id": "8242mqbp5rz",
+     "id": "6lqgffjjo73",
      "type": "image",
      "x": 18,
      "y": 388,
@@ -2554,7 +2717,7 @@
      "naturalH": 3397
     },
     {
-     "id": "eq6q6w1a5rz",
+     "id": "xj5u8chqo73",
      "type": "headline",
      "x": 134,
      "y": 397,
@@ -2573,14 +2736,14 @@
      "fit": false
     },
     {
-     "id": "h85nen5h5rz",
+     "id": "vgt533iao73",
      "type": "body",
      "x": 134,
      "y": 432,
      "w": 116,
      "h": 22,
      "locked": false,
-     "text": "So Xu wrote to Qiu Jin’s daughter in 1927. Xu died in 1935. Her grave looks across at her friend’s.",
+     "text": "Xu wrote that for Qiu Jin’s daughter. She herself died in 1935. Her grave looks across at her friend’s.",
      "size": 15.5,
      "leading": 1.3,
      "columns": 1,
@@ -2595,7 +2758,7 @@
      "color": "ink"
     },
     {
-     "id": "3dg7puov5rz",
+     "id": "ievcur52o73",
      "type": "body",
      "x": 134,
      "y": 455,
@@ -2620,10 +2783,10 @@
    ]
   },
   {
-   "id": "1az5wr1a5ug",
+   "id": "2yyfqtgko9h",
    "blocks": [
     {
-     "id": "tk4w4dz95rz",
+     "id": "ga575jyoo73",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2639,7 +2802,7 @@
      "color": "ink"
     },
     {
-     "id": "wy70br165rz",
+     "id": "8caqttwko73",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -2655,7 +2818,7 @@
      "frame": "none"
     },
     {
-     "id": "t2lc2h2e5rz",
+     "id": "fetde03zo73",
      "type": "headline",
      "x": 18,
      "y": 21,
@@ -2675,12 +2838,12 @@
      "maxSize": 108
     },
     {
-     "id": "45iw53ph5rz",
+     "id": "3j8svjymo73",
      "type": "image",
-     "x": 19,
-     "y": 137,
-     "w": 294,
-     "h": 184.47,
+     "x": 21,
+     "y": 140.5,
+     "w": 290,
+     "h": 181.96,
      "locked": false,
      "src": "issues/010-china/images/n12-letter.png",
      "fit": "cover",
@@ -2696,14 +2859,14 @@
      "naturalH": 1563
     },
     {
-     "id": "4unzl5a95ti",
+     "id": "m2z739mto8p",
      "type": "body",
      "x": 18,
      "y": 327,
      "w": 158,
      "h": 132,
      "locked": false,
-     "text": "“Again and again I send you a letter,” Miwnay told her husband. He did not answer. It was about the year 313, and she was stuck in the oasis town of Dunhuang with no money and hardly any clothes. She was living on a priest’s charity.\nShe had come because he told her to. Her mother and her brothers had told her not to. That was three years ago. They were Sogdians, the great traders of Asia, and home was the country round Samarkand, more than two thousand kilometres away.\nShe asked a councillor for help, and a relative, and a man called Farnkhund. Five times there was a way out, and every time she was refused.\nSo she sent her husband, Nanai-dhat, one more letter. It begins on bended knee, as good manners required. By the end she has got to the words at the top of this page.\nThen their daughter, Shayn, had her say, in the margin. She hoped that her father was well. She was minding animals, she told him. And Farnkhund had run away, and left his debts to the two of them. “We have become the servants of the Chinese,” she said, “I together with (my) mother.”\nThe letter was folded, tied with string and addressed. It got about ninety kilometres. In April 1907, a month after the two friends on page 11 had their joke, men digging for the explorer Aurel Stein found it in the rubbish of a ruined watchtower.",
+     "text": "“Again and again I send you a letter,” Miwnay told her husband. He did not answer. It was about the year 313, and she was stuck in the oasis town of Dunhuang with no money and hardly any clothes. She was living on a priest’s charity.\nShe had come because he told her to. Her mother and her brothers had told her not to. That was three years ago. They were Sogdians, the great traders of Asia, and home was the country round Samarkand, more than two thousand kilometres away.\nShe asked a councillor for help, and a relative, and a man called Farnkhund. Five times there was a way out, and every time she was refused.\nSo she sent her husband, Nanai-dhat, one more letter. It begins on bended knee, as good manners required. By the end she has got to the words at the top of this page.\nThen their daughter, Shayn, had her say, in the margin. She hoped that her father was well. She was minding animals, she told him. And Farnkhund had run away, and left his debts to the two of them. “We have become the servants of the Chinese,” she said.\nThe letter was folded, tied with string and addressed. It got about ninety kilometres. In April 1907 men digging for the explorer Aurel Stein found it in the rubbish of a ruined watchtower.",
      "size": 13.2,
      "leading": 1.3,
      "columns": 2,
@@ -2718,7 +2881,7 @@
      "color": "#faf4e6"
     },
     {
-     "id": "c9v7zffm5tj",
+     "id": "wc2i0n3go8p",
      "type": "headline",
      "x": 186,
      "y": 325,
@@ -2737,7 +2900,7 @@
      "fit": true
     },
     {
-     "id": "lccpe2e95tj",
+     "id": "1ewflqiio8p",
      "type": "image",
      "x": 180,
      "y": 360,
@@ -2758,7 +2921,7 @@
      "naturalH": 840
     },
     {
-     "id": "pv3xenxd5ug",
+     "id": "gjcov9vpo9h",
      "type": "body",
      "x": 186,
      "y": 409,
@@ -2780,7 +2943,7 @@
      "color": "#faf4e6"
     },
     {
-     "id": "q5h3mc285ug",
+     "id": "ezzed1pmo9h",
      "type": "body",
      "x": 186,
      "y": 445,
@@ -2805,10 +2968,10 @@
    ]
   },
   {
-   "id": "5uizaa8j5ug",
+   "id": "pkgyi193o9h",
    "blocks": [
     {
-     "id": "z5yomp685ug",
+     "id": "fkkba6cro9h",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2824,7 +2987,7 @@
      "color": "ink"
     },
     {
-     "id": "rxboxvvz5ug",
+     "id": "ff62kn0go9h",
      "type": "headline",
      "x": 10,
      "y": 18,
@@ -2843,7 +3006,7 @@
      "fit": true
     },
     {
-     "id": "ki08wyef5ug",
+     "id": "i9fwueuro9h",
      "type": "image",
      "x": 21,
      "y": 172,
@@ -2864,14 +3027,14 @@
      "naturalH": 13920
     },
     {
-     "id": "nathmej55ug",
+     "id": "ogxta5j8o9h",
      "type": "body",
      "x": 10,
      "y": 86,
      "w": 312,
      "h": 84,
      "locked": false,
-     "text": "Jin’er and Xiangzi were eight years old. They were sitting outside Zhang Youhe’s shop. It was the summer of 762, in a town on the Silk Road near Turfan. A cart was coming back from the brickfield, and its ox had bolted. It went over both of them.\n“From the waist down his bones are all broken,” Jin’er’s father wrote to the court. “I fear he will not live.” Xiangzi’s father wrote nearly the same about her.\nThe driver was Kang Shifen, a hired man of thirty. The cart was borrowed. He had not known the ox. He had pulled, he told the court, but it was “beyond my strength”. They questioned him three times, and he denied nothing.\nThen he asked them for something. Let me nurse them, he said. “If they do not recover and die, I ask to be sentenced according to the law.”\nThe law had a name for this, bao gu, and a clock. He could take the children into his care, and for a set time he answered for their lives. For broken bones it was fifty days. If one of them died before the fiftieth, it was judged as a killing, and he would be sent into exile, three thousand li away.\nThe court let him try. Other men had to sign for him. If he ran, they would take his punishment, and twenty strokes of the heavy rod as well. He was not to leave the county.\nOn the 22nd of the month he was let out, to go to the children.\nThere the papers stop. They were dug out of a grave in 1973, and nothing comes after that day. For more than twelve hundred years those two children have been getting better, or not.",
+     "text": "Jin’er and Xiangzi were eight years old. They were sitting outside Zhang Youhe’s shop. It was the summer of 762, in a town on the Silk Road near Turfan. A cart was coming back from the brickfield, and its ox had bolted. It went over both of them.\n“From the waist down his bones are all broken,” Jin’er’s father wrote to the court. “I fear he will not live.” Xiangzi’s father wrote nearly the same about her.\nThe driver was Kang Shifen, a hired man of thirty. The cart was borrowed. He had not known the ox. He had pulled, he told the court, but it was “beyond my strength”. They questioned him three times, and he denied nothing.\nThen he asked them for something. Let me nurse them, he said. “If they do not recover, and die, I ask to be sentenced according to the law.”\nThe law had a name for this, bao gu, and a clock. He could take the children into his care, and for a set time he answered for their lives. For broken bones it was fifty days. If one of them died before the fiftieth, it was judged as a killing, and he would be sent into exile, three thousand li away, well over a thousand kilometres.\nThe court let him try. Other men had to sign for him. If he ran, they would take his punishment, and twenty strokes of the heavy rod as well. He was not to leave the county.\nThe first of the papers is dated the 4th of the month. On the 22nd he was let out, to go to the children.\nThere the papers stop. They were dug out of a grave in 1973, and nothing comes after that day. For more than twelve hundred years those two children have been getting better, or not.",
      "size": 13.6,
      "leading": 1.32,
      "columns": 4,
@@ -2886,7 +3049,7 @@
      "color": "ink"
     },
     {
-     "id": "brfsk7qp5ug",
+     "id": "gfy8u3y8o9h",
      "type": "body",
      "x": 10,
      "y": 440,
@@ -2911,10 +3074,10 @@
    ]
   },
   {
-   "id": "p37x9zp65ug",
+   "id": "xt2gh923o9i",
    "blocks": [
     {
-     "id": "vr6asqxc5ug",
+     "id": "tpvz2n84o9h",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2930,14 +3093,14 @@
      "color": "ink"
     },
     {
-     "id": "v5v8u7jm5ug",
+     "id": "aeqjjtdqo9h",
      "type": "headline",
      "x": 10,
      "y": 18,
      "w": 312,
      "h": 62,
      "locked": false,
-     "text": "The guests had finished supper\nbefore they heard it was a wedding.",
+     "text": "Two friends came to supper.\nIt turned out to be the wedding.",
      "size": 40,
      "align": "left",
      "font": "headline",
@@ -2949,7 +3112,7 @@
      "fit": true
     },
     {
-     "id": "skgxfnql5ug",
+     "id": "0y5nt7ixo9h",
      "type": "body",
      "x": 10,
      "y": 84,
@@ -2971,7 +3134,7 @@
      "color": "ink"
     },
     {
-     "id": "sodtsz025ug",
+     "id": "snmvvi9zo9h",
      "type": "image",
      "x": 10,
      "y": 163,
@@ -2992,7 +3155,7 @@
      "naturalH": 4027
     },
     {
-     "id": "hifj3km45ug",
+     "id": "q8v64v6po9h",
      "type": "headline",
      "x": 10,
      "y": 248.5,
@@ -3011,7 +3174,7 @@
      "fit": true
     },
     {
-     "id": "0tgz0yix5ug",
+     "id": "e24vp7xlo9h",
      "type": "body",
      "x": 10,
      "y": 271,
@@ -3033,7 +3196,7 @@
      "color": "ink"
     },
     {
-     "id": "o37tjxsa5ug",
+     "id": "n1yth5g0o9h",
      "type": "body",
      "x": 10,
      "y": 354,
@@ -3056,7 +3219,7 @@
      "hyphens": false
     },
     {
-     "id": "dxryfe415ug",
+     "id": "6wwahcedo9i",
      "type": "headline",
      "x": 172,
      "y": 270,
@@ -3075,29 +3238,52 @@
      "fit": false
     },
     {
-     "id": "vd732ag55ug",
+     "id": "0arvnvqro9i",
      "type": "body",
      "x": 172,
-     "y": 282,
-     "w": 150,
-     "h": 77,
+     "y": 283,
+     "w": 52,
+     "h": 60,
      "locked": false,
-     "text": "7 eggs (the seventh goes back in the box) · 600 g ripe tomatoes · 1 spring onion · 3 tablespoons of oil · 1 teaspoon of salt · 2 teaspoons of sugar · rice\nBreak six eggs with the seventh, and beat them with a third of the salt. Cut the tomatoes into wedges. Heat two tablespoons of oil until it shimmers, pour in the eggs, push them about in big soft pieces, and take them out when they are just set. In goes the last of the oil, then the tomatoes (stand back, they spit), the sugar and the rest of the salt. Give them four or five minutes, until they swim. Put the eggs back for half a minute. Scatter the onion. For the very young, the old, or anyone pregnant, cook the eggs right through.",
+     "text": "7 eggs (six to eat)\n600 g of ripe tomatoes\n1 spring onion\n3 tablespoons of oil\n1 teaspoon of salt\n2 teaspoons of sugar\nRice",
      "size": 13.6,
-     "leading": 1.3,
-     "columns": 2,
-     "gutter": 6,
+     "leading": 1.42,
+     "columns": 1,
+     "gutter": 7,
      "justify": false,
      "dropcap": false,
      "columnRules": false,
      "fill": "balance",
      "font": "body",
-     "indent": true,
-     "gap": 0.9,
+     "indent": false,
+     "gap": 0,
+     "color": "ink",
+     "weight": 600
+    },
+    {
+     "id": "i1ps8hgmo9i",
+     "type": "body",
+     "x": 230,
+     "y": 283,
+     "w": 92,
+     "h": 78,
+     "locked": false,
+     "text": "Break six eggs with the seventh. Beat them with a third of the salt. Chop the tomatoes.\nHeat two spoons of the oil until it shimmers. Pour in the eggs, push them about, and take them out just set.\nIn go the last of the oil, the tomatoes (they spit), the sugar and the rest of the salt. Five minutes.\nPut the eggs back for half a minute. Add the onion. For anyone very young, old or pregnant, cook the eggs right through.",
+     "size": 13.4,
+     "leading": 1.28,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": false,
+     "gap": 0.35,
      "color": "ink"
     },
     {
-     "id": "eqlb9lfj5ug",
+     "id": "x8b923rro9i",
      "type": "box",
      "x": 10,
      "y": 367,
@@ -3113,14 +3299,14 @@
      "frame": "none"
     },
     {
-     "id": "v8fub0es5ug",
+     "id": "1b6nm4u6o9i",
      "type": "headline",
      "x": 15,
      "y": 370,
      "w": 302,
      "h": 14,
      "locked": false,
-     "text": "A little of Halley’s Comet will fall on Friday the 22nd.",
+     "text": "On Friday 22 October a little of Halley’s Comet will fall.",
      "size": 34,
      "align": "left",
      "font": "headline",
@@ -3132,7 +3318,7 @@
      "fit": false
     },
     {
-     "id": "w4pyi48j5ug",
+     "id": "8g7iwm0fo9i",
      "type": "headline",
      "x": 15,
      "y": 384.5,
@@ -3151,7 +3337,7 @@
      "fit": false
     },
     {
-     "id": "ddu67gpb5ug",
+     "id": "f33m3vj8o9i",
      "type": "body",
      "x": 31,
      "y": 391.5,
@@ -3175,14 +3361,14 @@
      "align": "left"
     },
     {
-     "id": "11v5joj85ug",
+     "id": "3zfzkk9mo9i",
      "type": "body",
      "x": 15,
      "y": 415,
      "w": 69,
      "h": 48,
      "locked": false,
-     "text": "Climb a hill. China has done it on this day for well over a thousand years. Wang Wei, far from home, once pictured his brothers up there, each wearing a scented sprig, and one brother short. So ring up the one who is missing.",
+     "text": "Climb a hill. China has done it on this day for well over a thousand years. Wang Wei was seventeen, and far from home, when he wrote the poem below. So ring up the one who is missing.",
      "size": 13.2,
      "leading": 1.29,
      "columns": 1,
@@ -3197,7 +3383,7 @@
      "color": "#faf4e6"
     },
     {
-     "id": "58048ar55ug",
+     "id": "qe8x2g9qo9i",
      "type": "headline",
      "x": 91,
      "y": 384.5,
@@ -3216,7 +3402,7 @@
      "fit": false
     },
     {
-     "id": "3otqplhw5ug",
+     "id": "nom7q9ppo9i",
      "type": "body",
      "x": 121,
      "y": 391.5,
@@ -3240,7 +3426,7 @@
      "align": "left"
     },
     {
-     "id": "6gv8s0kr5ug",
+     "id": "8a6lq6uoo9i",
      "type": "body",
      "x": 91,
      "y": 415,
@@ -3262,7 +3448,7 @@
      "color": "#faf4e6"
     },
     {
-     "id": "cit4fgnq5ug",
+     "id": "vf8un4keo9i",
      "type": "headline",
      "x": 167,
      "y": 384.5,
@@ -3281,7 +3467,7 @@
      "fit": false
     },
     {
-     "id": "cv5rp3mo5ug",
+     "id": "tnx7nugqo9i",
      "type": "body",
      "x": 197,
      "y": 391.5,
@@ -3305,7 +3491,7 @@
      "align": "left"
     },
     {
-     "id": "crhl46qb5ug",
+     "id": "9vvq855ao9i",
      "type": "body",
      "x": 167,
      "y": 415,
@@ -3327,7 +3513,7 @@
      "color": "#faf4e6"
     },
     {
-     "id": "5t7p15785ug",
+     "id": "s3qgrjb8o9i",
      "type": "headline",
      "x": 243,
      "y": 384.5,
@@ -3346,7 +3532,7 @@
      "fit": false
     },
     {
-     "id": "9y5trdif5ug",
+     "id": "g4iou5cmo9i",
      "type": "body",
      "x": 273,
      "y": 391.5,
@@ -3370,7 +3556,7 @@
      "align": "left"
     },
     {
-     "id": "325t966z5ug",
+     "id": "beryoproo9i",
      "type": "body",
      "x": 243,
      "y": 415,
@@ -3390,14 +3576,46 @@
      "indent": true,
      "gap": 0.9,
      "color": "#faf4e6"
+    },
+    {
+     "id": "quj3x9vxo9i",
+     "type": "deck",
+     "x": 91,
+     "y": 446,
+     "w": 108,
+     "h": 17,
+     "locked": false,
+     "text": "Alone, a stranger in a stranger’s land,\non every feast day I miss them twice as much.",
+     "size": 15.5,
+     "align": "left",
+     "font": "deck",
+     "italic": true,
+     "leading": 1.3,
+     "color": "#faf4e6"
+    },
+    {
+     "id": "7s9oqbmfo9i",
+     "type": "deck",
+     "x": 200,
+     "y": 446,
+     "w": 119,
+     "h": 17,
+     "locked": false,
+     "text": "Far off, I know, my brothers climb the hill.\nEach wears a sprig of dogwood. There is one too few.",
+     "size": 15.5,
+     "align": "left",
+     "font": "deck",
+     "italic": true,
+     "leading": 1.3,
+     "color": "#faf4e6"
     }
    ]
   },
   {
-   "id": "91s596av5uk",
+   "id": "80vm3wowo9l",
    "blocks": [
     {
-     "id": "qbo8s5mp5ug",
+     "id": "g1cdmdbdo9i",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3413,7 +3631,7 @@
      "color": "ink"
     },
     {
-     "id": "ybi2swky5ug",
+     "id": "85ouu2obo9i",
      "type": "image",
      "x": 214,
      "y": 18,
@@ -3434,7 +3652,7 @@
      "naturalH": 21460
     },
     {
-     "id": "jv4tuv4k5uh",
+     "id": "aeyyjdd4o9i",
      "type": "headline",
      "x": 10,
      "y": 18,
@@ -3453,7 +3671,7 @@
      "fit": true
     },
     {
-     "id": "faoexdn65uh",
+     "id": "reig2nfdo9i",
      "type": "headline",
      "x": 10,
      "y": 114,
@@ -3472,7 +3690,7 @@
      "fit": false
     },
     {
-     "id": "h0fny5qb5uh",
+     "id": "tg0n41cxo9i",
      "type": "body",
      "x": 10,
      "y": 152,
@@ -3495,7 +3713,7 @@
      "hyphens": false
     },
     {
-     "id": "3iy0fvbx5uh",
+     "id": "9g070k4jo9i",
      "type": "rule",
      "x": 10,
      "y": 160,
@@ -3508,7 +3726,7 @@
      "color": "#141211"
     },
     {
-     "id": "fbsc3g435uh",
+     "id": "pppe6ko9o9i",
      "type": "image",
      "x": 10,
      "y": 166,
@@ -3529,7 +3747,7 @@
      "naturalH": 4512
     },
     {
-     "id": "rou0d4q45uh",
+     "id": "rvab753ho9i",
      "type": "headline",
      "x": 110,
      "y": 165,
@@ -3548,7 +3766,7 @@
      "fit": false
     },
     {
-     "id": "3nlel0el5uh",
+     "id": "anpu9l67o9i",
      "type": "body",
      "x": 110,
      "y": 194,
@@ -3570,7 +3788,7 @@
      "color": "ink"
     },
     {
-     "id": "rvep8grj5uh",
+     "id": "uq5fa00mo9i",
      "type": "rule",
      "x": 10,
      "y": 267,
@@ -3583,7 +3801,7 @@
      "color": "#141211"
     },
     {
-     "id": "13ijg16k5uh",
+     "id": "oolfricio9i",
      "type": "headline",
      "x": 10,
      "y": 271,
@@ -3602,7 +3820,7 @@
      "fit": false
     },
     {
-     "id": "msoo0lnd5uh",
+     "id": "vxbtmheio9i",
      "type": "body",
      "x": 10,
      "y": 309,
@@ -3624,7 +3842,7 @@
      "color": "ink"
     },
     {
-     "id": "6ddgxes45uh",
+     "id": "tbwmj2vko9i",
      "type": "image",
      "x": 20,
      "y": 339,
@@ -3645,14 +3863,14 @@
      "naturalH": 778
     },
     {
-     "id": "j6r18k365uk",
+     "id": "c2fj51xio9l",
      "type": "body",
      "x": 10,
      "y": 437,
      "w": 94,
      "h": 27,
      "locked": false,
-     "text": "BOWLS. Sixty guests: 30 bowls of rice, 20 of soup, 15 of meat. The quick way is to count the small bowls at the top, the ones with a red line, and double them.\nWHO IS HE? A dog. Turn the paper round: the boy has hold of him.",
+     "text": "BOWLS. Sixty guests: 30 bowls of rice, 20 of soup, 15 of meat. The quick way is to count the small bowls at the top, the ones with a red line, and double them.\nWHO IS HE? A dog. Turn the paper round: a boy is holding him.",
      "size": 8.6,
      "leading": 1.35,
      "columns": 1,
@@ -3669,7 +3887,7 @@
      "rotate": 180
     },
     {
-     "id": "4njzxrg15uk",
+     "id": "6r2z808to9l",
      "type": "headline",
      "x": 112,
      "y": 271,
@@ -3688,7 +3906,7 @@
      "fit": false
     },
     {
-     "id": "cnlm5znq5uk",
+     "id": "05jz4cbso9l",
      "type": "body",
      "x": 112,
      "y": 297,
@@ -3710,7 +3928,7 @@
      "color": "ink"
     },
     {
-     "id": "6lcmf67x5uk",
+     "id": "b520pgdzo9l",
      "type": "rule",
      "x": 112,
      "y": 366,
@@ -3723,7 +3941,7 @@
      "color": "#141211"
     },
     {
-     "id": "tu6leckb5uk",
+     "id": "b2txajcio9l",
      "type": "headline",
      "x": 112,
      "y": 368,
@@ -3742,7 +3960,7 @@
      "fit": false
     },
     {
-     "id": "zz1yyn815uk",
+     "id": "e21uhi5go9l",
      "type": "body",
      "x": 112,
      "y": 394.5,
@@ -3764,7 +3982,7 @@
      "color": "ink"
     },
     {
-     "id": "3cihcie45uk",
+     "id": "i4mq8lv9o9l",
      "type": "body",
      "x": 112,
      "y": 450.5,
@@ -3790,10 +4008,10 @@
    ]
   },
   {
-   "id": "301asjhj5x3",
+   "id": "328zbwysoc3",
    "blocks": [
     {
-     "id": "7mgxx4b75uk",
+     "id": "xe0dca8to9l",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3809,7 +4027,7 @@
      "color": "ink"
     },
     {
-     "id": "82nrbbn35uk",
+     "id": "dokleyvko9l",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -3825,7 +4043,7 @@
      "frame": "none"
     },
     {
-     "id": "cvvlsb6e5uk",
+     "id": "kc9yw301o9l",
      "type": "headline",
      "x": 18,
      "y": 19,
@@ -3844,7 +4062,7 @@
      "fit": true
     },
     {
-     "id": "vlqj5r2e5uk",
+     "id": "9idtvbcto9l",
      "type": "image",
      "x": 142,
      "y": 85,
@@ -3865,7 +4083,7 @@
      "naturalH": 5433
     },
     {
-     "id": "no7wokar5wz",
+     "id": "7dihx2dhobz",
      "type": "image",
      "x": 18,
      "y": 98,
@@ -3886,7 +4104,7 @@
      "naturalH": 1055
     },
     {
-     "id": "apeti82y5wz",
+     "id": "xefak9aeobz",
      "type": "headline",
      "x": 18,
      "y": 128,
@@ -3905,7 +4123,7 @@
      "fit": false
     },
     {
-     "id": "cw1rujsd5wz",
+     "id": "rptnuf0pobz",
      "type": "headline",
      "x": 18,
      "y": 202,
@@ -3924,7 +4142,7 @@
      "fit": false
     },
     {
-     "id": "rnnpdyd35wz",
+     "id": "tdltpibxobz",
      "type": "headline",
      "x": 18,
      "y": 265,
@@ -3943,7 +4161,7 @@
      "fit": false
     },
     {
-     "id": "9bpop5no5wz",
+     "id": "oylyxzbaobz",
      "type": "image",
      "x": 18,
      "y": 284,
@@ -3964,7 +4182,7 @@
      "naturalH": 566
     },
     {
-     "id": "goiuc8ja5x3",
+     "id": "r4ycd54eoc3",
      "type": "body",
      "x": 18,
      "y": 339,
@@ -3988,7 +4206,7 @@
      "align": "left"
     },
     {
-     "id": "dbd0uoaf5x3",
+     "id": "h6qab55poc3",
      "type": "body",
      "x": 10,
      "y": 360,
@@ -4011,7 +4229,7 @@
      "hyphens": false
     },
     {
-     "id": "gxoy7uma5x3",
+     "id": "23ki200loc3",
      "type": "headline",
      "x": 10,
      "y": 367,
@@ -4030,7 +4248,7 @@
      "fit": false
     },
     {
-     "id": "dv8psrt05x3",
+     "id": "3syglzmdoc3",
      "type": "headline",
      "x": 10,
      "y": 400,
@@ -4049,7 +4267,7 @@
      "fit": false
     },
     {
-     "id": "3nxwl6sx5x3",
+     "id": "2w38mbomoc3",
      "type": "headline",
      "x": 10,
      "y": 433,
@@ -4068,7 +4286,7 @@
      "fit": false
     },
     {
-     "id": "ee7xte115x3",
+     "id": "s1da92pzoc3",
      "type": "headline",
      "x": 104,
      "y": 358,
@@ -4087,7 +4305,7 @@
      "fit": true
     },
     {
-     "id": "x8wbev9v5x3",
+     "id": "ewb5k36foc3",
      "type": "headline",
      "x": 104,
      "y": 394,
@@ -4106,14 +4324,14 @@
      "fit": false
     },
     {
-     "id": "xg99c38y5x3",
+     "id": "sybw5j18oc3",
      "type": "body",
      "x": 104,
      "y": 406,
      "w": 102,
      "h": 58,
      "locked": false,
-     "text": "Sixteen big pages of true stories, sent to you flat, with a map to pin up. Japan, Egypt, Ireland, Mexico, Iceland, Italy, Peru, India, Kenya and China are out. Ethiopia comes after Australia.\nEvery issue is made to be kept. Ask for the next one where you found this one.",
+     "text": "Sixteen big pages of true stories, with a map to pin up. Japan, Egypt, Ireland, Mexico, Iceland, Italy, Peru, India, Kenya and China are out. Ethiopia comes after Australia.\nEvery issue is made to be kept. Ask for the next one where you found this one.",
      "size": 14,
      "leading": 1.31,
      "columns": 1,
@@ -4128,7 +4346,7 @@
      "color": "ink"
     },
     {
-     "id": "ni8pe7n05x3",
+     "id": "cz23qf28oc3",
      "type": "headline",
      "x": 216,
      "y": 360,
@@ -4147,14 +4365,14 @@
      "fit": false
     },
     {
-     "id": "rzr10x0k5x3",
+     "id": "t2otc5caoc3",
      "type": "body",
      "x": 216,
      "y": 373,
      "w": 106,
      "h": 91,
      "locked": false,
-     "text": "Our stories come from the record, wherever it survives. We print legend as legend. Translations are ours, or from the books named here. Peking and Beijing are one city. The map has today’s name.\nPages 2 and 4: The Peking Gazette, translated by the North-China Herald. 3: The Washing Away of Wrongs (B. McKnight; H. A. Giles); M. A. Stein, Ancient Khotan; the Zuo Commentary (J. Legge); Guangming Daily; The Paper. 5: Li Renyuan, Academia Sinica. 6: Li Songshou, Wenhui Daily, 2018. 7: Yangtse Evening Post and Hohhot Daily, 2024 and 2025. 10: Li Yulin’s own account, in several papers. 11: Lionel Giles, 1917; China News Service, 2011. 12: Nicholas Sims-Williams, the Sogdian Ancient Letters. 13: Jiang Aihua, The Paper, 2024. 14: Tsinghua University; Buwei Yang Chao, 1945. 15: Master Sun’s Arithmetic; I. T. Headland, 1900.",
+     "text": "Our stories come from the record, wherever it survives. We print legend as legend. Translations are ours, or from the books named here.\nPages 2 and 4: The Peking Gazette, translated by the North-China Herald; Qing bai lei chao, 1917; H. C. Du Bose, 1886; J. J. M. de Groot, 1907. 3: The Washing Away of Wrongs (B. McKnight; H. A. Giles); M. A. Stein, Ancient Khotan; the Zuo Commentary (J. Legge); Guangming Daily; The Paper. 5: Li Renyuan, Academia Sinica. 6: Li Songshou, Wenhui Daily, 2018. 7: Yangtse Evening Post and Hohhot Daily, 2024 and 2025. 10: Li Yulin’s own account, in several papers. 11: Lionel Giles, 1917; China News Service, 2011. 12: Nicholas Sims-Williams, the Sogdian Ancient Letters. 13: Jiang Aihua, The Paper, 2024. 14: Tsinghua University; Buwei Yang Chao, 1945. 15: Master Sun’s Arithmetic; I. T. Headland, 1900.",
      "size": 11,
      "leading": 1.29,
      "columns": 2,
@@ -4173,6 +4391,6 @@
  ],
  "library": {
   "key": "010-china",
-  "revision": "2026-12-30T20:09:17Z"
+  "revision": "2026-12-30T20:21:20Z"
  }
 }
