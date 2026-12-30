@@ -413,12 +413,6 @@
   "naturalH": 1547,
   "bytes": 97051
  },
- "p02-lines": {
-  "file": "p02-lines.jpg",
-  "naturalW": 2441,
-  "naturalH": 1819,
-  "bytes": 341541
- },
  "p16-f008": {
   "file": "p16-f008.jpg",
   "naturalW": 363,
@@ -430,5 +424,11 @@
   "naturalW": 2441,
   "naturalH": 1081,
   "bytes": 408125
+ },
+ "p02-lines": {
+  "file": "p02-lines.jpg",
+  "naturalW": 2441,
+  "naturalH": 1819,
+  "bytes": 341160
  }
 }
