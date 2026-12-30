@@ -2,7 +2,7 @@ import { fol, flood, head, set, text, note, pic, CREAM, RED } from '../../../scr
 // Sources: research_notes/Q, story 2 with its SECOND ROUND (Yangtse Evening Post, 16 November and 25 December 2024, 6 April and 30 December 2025; Hohhot Daily on CRI, 27 November 2024; Inner Mongolia News, 24 November 2024).
 // The wrong boy is the daughter's word, in one newspaper: always "she says". Leave out what became of the parents' marriage. Do not write that hunger lost him, that none of the 28 died, or that all the three thousand were orphans.
 export default [
-  fol('Three minutes. Have a handkerchief.'),
+  fol('Two minutes. Have a handkerchief.'),
   flood(10, 18, 312, 447, RED),
   pic('n07-pegs', 10, 86, 312, 296),
   head(['His father died looking for him.', 'He came home 64 years late.'], 18, 21, 296, 66, { color: CREAM }),

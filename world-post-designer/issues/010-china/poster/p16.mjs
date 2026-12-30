@@ -8,7 +8,7 @@ export default [
   head(['He knocked nine times.', 'Ten knocks came back.'], 18, 19, 296, 74, { color: CREAM, leading: 1.02 }),
   pic('n16-diver', 142, 85, 180, 270),
   pic('n16-knocks', 18, 98, 116, 22),
-  set('In March 1907 a cloudburst drowned a gold mine in Western Australia. Every man got out but one: Modesto Varischetti, a widower with five children. A fellow Italian went down as far as level nine, and knocked nine times. Ten knocks came back.', 18, 128, 112, 70, 22.5, { color: CREAM, weight: 400, leading: 1.1 }),
+  set('On 19 March 1907, two days after the joke on page 11, a cloudburst drowned a gold mine in Western Australia. Every man got out but one: Modesto Varischetti, a widower with five children. A fellow Italian went to level nine and knocked nine times. Ten knocks came back.', 18, 128, 112, 70, 22.5, { color: CREAM, weight: 400, leading: 1.1 }),
   set('So a special train raced 350 miles inland with two diving suits. A thousand feet down, in the dark, a miner called Frank Hughes waded on until he felt the hose of the lost man’s drill. He shook it three times. Nothing.', 18, 202, 112, 62, 22.5, { color: CREAM, weight: 400, leading: 1.1 }),
   set('He shook it again.', 18, 265, 112, 14, 34, { color: CREAM }),
   pic('n16-men', 18, 284, 72, 53.06),

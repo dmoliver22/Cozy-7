@@ -2,7 +2,7 @@ import { fol, head, deck, text, note, pic, INK, RED, CREAM } from '../../../scri
 // Sources: research_notes/Q, story 1 with its SECOND ROUND (Y, D, B, W, S, T as listed there). Nearly all of it is Li Yulin's own telling, so the deck says so.
 // Do not say that they set out for Beijing, that Cui knew, that the two were alive as he passed, that Li was nearly shot, or that the cranes would have saved a number.
 export default [
-  fol('Four minutes. It will stay with you.'),
+  fol('Two minutes. It will stay with you.'),
   pic('n10-beam', 10, 18, 312, 447),
   head(['The ambulance drove past the wounded,', 'and past the driver’s own front door.'], 18, 24, 296, 72, { color: INK, leading: .98 }),
   deck('The night Tangshan fell, 28 July 1976, as it was told by the man in the next seat.', 18, 90, 296, 14, 22, { align: 'center' }),

@@ -2,7 +2,7 @@ import { fol, flood, head, set, text, note, pic, CREAM, RED } from '../../../scr
 // Sources: research_notes/R, story 3: the Peking Gazette, 15 October and 9 November 1876 and 25 February 1877 (pp. 26–27, page seen); H. C. Du Bose, The Dragon, Image, and Demon (1886), pp. 370–371;
 // J. J. M. de Groot, The Religious System of China, vol. V (1907), p. 490, from Cordier. The file says questioned, never tortured; the head shown on the pole was the husband's.
 export default [
-  fol('Four minutes. Not at bedtime.'),
+  fol('Two minutes. Not at bedtime.'),
   flood(10, 18, 312, 447),
   pic('n04-paper', 10, 62, 312, 285),
   head(['Whole villages beat gongs all night', 'to keep off men made of paper.'], 18, 22, 296, 62, { color: CREAM, leading: 1.12 }),

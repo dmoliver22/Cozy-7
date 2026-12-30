@@ -159,4 +159,13 @@ Where this section and the older "Design" section disagree, this one wins; the o
 4. **Do whatever you tell the reader to do.** Count the rice, find the dot, cook the pot, play the game.
 5. **One face looks at the reader, early.** If no photograph can be cleared, draw one.
 
+## Rules from the first review of Issue 010
+
+1. **Every story page shows one real thing.** A face, a letter, a page of the court file, an object. A drawing may be the poster; the evidence must be somewhere on the page.
+2. **The words in the headline are in the story.** If a headline quotes, the quotation appears in the text, exactly. If a headline claims, the text proves it.
+3. **The map uses only places that the stories use.** On a map of distances, red numbers are kilometres and nothing else.
+4. **One ending of each kind per issue.** List the last lines of all the stories side by side before press; do the same with the headlines.
+5. **Look at every headline at 200% before press.** Descenders, overprints and captions.
+6. **Reading times are counted**: 200 words a minute, rounded up.
+
 Every tone in a drawing is a mix of the ink and the cream, or the one red. Browns and tans are not on the press.

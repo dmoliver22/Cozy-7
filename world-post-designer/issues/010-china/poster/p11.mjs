@@ -3,7 +3,7 @@ import { fol, head, set, text, note, pic, CREAM, RED } from '../../../scripts/po
 // chinanews.com.cn, 19 May 2011, and chinawriter.com.cn, 4 July 2022, read: the gold, the daughter Meirong, the night of 27 November 1907, 25 January 1908, July 1927, Xu's grave. "To see the bracelets": our translation.
 // Not said: lovers, "Joan of Arc", the size of the crowd, Wu Zhiying's share (she bought the land with Xu; there is no room to tell it). The hill was a charity's burying ground.
 export default [
-  fol('Three minutes. For somebody you would dig for.'),
+  fol('Two minutes. For somebody you would dig for.'),
   pic('n11-snow', 10, 18, 312, 447),
   head(['“If you die, I will', 'see to your funeral.”'], 18, 21, 296, 70, { color: CREAM, leading: 1.03, maxSize: 96 }),
   head('They were joking.', 18, 224, 206, 34, { color: RED }),

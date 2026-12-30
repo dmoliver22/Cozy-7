@@ -2,7 +2,7 @@ import { fol, head, text, note, pic, RED } from '../../../scripts/poster-kit.mjs
 // Sources: research_notes/P, 3a with its SECOND ROUND: Jiang Aihua, The Paper, 3 May 2024, from 大唐谜案 (2024), who quotes two passages of the file (Turfan, 762; dug in 1973). The file does not say whether the children lived.
 // The numbers are counted from the file's own dates, 4th to 22nd. Do not write "speeding": he said the ox bolted.
 export default [
-  fol('Three minutes. Nobody knows the end.'),
+  fol('Two minutes. Nobody knows the end.'),
   head(['His cart ran over two children.', 'He had fifty days to keep them alive.'], 10, 18, 312, 66),
   pic('n13-wheel', 21, 172, 290, 290),
   text(['Jin’er and Xiangzi were eight years old. They were sitting outside Zhang Youhe’s shop. It was the summer of 762, in a town on the Silk Road near Turfan. A cart was coming back from the brickfield, and its ox had bolted. It went over both of them.',
