@@ -56,7 +56,8 @@ Bana, another writer of the time, praised King Harsha’s reign as so peaceful t
 On 10 January 1839 the first Assam tea came up for auction in Mincing Lane, London, in eight lots. The first bid was five shillings a pound. After “nearly sixty bids” the last lot was “knocked down at the extraordinary price of 34s. per lb.” to a Captain Pidding, for tea that “may be produced at 1s. per lb.” The tea, a history of 1918 put it, “was not good but it was a curiosity”.`]
 ];
 const PIC = ['p03-hedge', 'p03-rocket', 'p03-ice', 'p03-pillar', 'p03-lonar', 'p03-tagore', 'p03-chess', 'p03-tea'];
-const PH = [52, 40, 44, 48, 48, 0, 58, 58];   // the height of each drawing
+const PH = [52, 50, 44, 52, 48, 0, 58, 58];   // the height of each drawing
+const FLOOR = [0, 1, 3, 4];                   // these stand on the floor of their square, from edge to edge (103.4 mm)
 // [column, row, rows spanned]
 const CELL = [[0, 0, 1], [1, 0, 1], [2, 0, 1], [0, 1, 1], [1, 1, 1], [2, 1, 2], [0, 2, 1], [1, 2, 1]];
 
@@ -78,9 +79,9 @@ T.forEach(([title, text], i) => {
     L.push({ add: { type: 'body', x: x + PAD, y: y + 154, w: SW - 2 * PAD, h: 69, ...text9, text } });
     L.push({ add: { type: 'image', x: x + PAD, y: y + h - 36, w: SW - 2 * PAD, h: 33, img: PIC[i], fit: 'cover', treatment: 'none', showCaption: false, caption: '', credit: '' } });
   } else {
-    const H = PH[i], wide = i === 0;      // the hedge runs from edge to edge of its square
-    L.push({ add: { type: 'body', x: x + PAD, y: y + 17.5, w: SW - 2 * PAD, h: SH - 17.5 - H - 5, ...text9, text } });
-    L.push({ add: { type: 'image', x: wide ? x + 0.15 : x + PAD, y: y + SH - H - (wide ? 0.15 : 3), w: wide ? SW - 0.3 : SW - 2 * PAD, h: H, img: PIC[i], fit: 'cover', treatment: 'none', showCaption: false, caption: '', credit: '' } });
+    const H = PH[i], wide = FLOOR.includes(i);
+    L.push({ add: { type: 'body', x: x + PAD, y: y + 17.5, w: SW - 2 * PAD, h: SH - 17.5 - H - (wide ? 1 : 5), ...text9, text } });
+    L.push({ add: { type: 'image', x: wide ? x + 0.3 : x + PAD, y: y + SH - H - (wide ? 0.3 : 3), w: wide ? SW - 0.6 : SW - 2 * PAD, h: H, img: PIC[i], fit: 'cover', treatment: 'none', showCaption: false, caption: '', credit: '' } });
   }
 });
 L.push({ add: { type: 'rule', x: X0, y: Y0, w: 312, h: 1, thickness: 0.8 } });

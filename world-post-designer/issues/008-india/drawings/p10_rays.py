@@ -70,7 +70,7 @@ if PART == 'fan':
     text(o, 2.5, 5.2, 'SIX TOWERS, ONE PEAK', 3.6, 'start', 'Oswald', 600, INK, ls=0.6)
     text(o, 2.5, 9.2, 'Sights taken from the plains in 1849 and 1850.', 2.7, 'start', 'Newsreader', 400, SOFT, italic=True)
     text(o, 2.5, 12.8, 'Not to scale: the peak was 108 to 119 miles', 2.7, 'start', 'Newsreader', 400, SOFT, italic=True)
-    text(o, 2.5, 16.4, 'away, and nobody at the towers knew which it was.', 2.7, 'start', 'Newsreader', 400, SOFT, italic=True)
+    text(o, 2.5, 16.4, 'away, and nobody at the towers knew it was the highest.', 2.7, 'start', 'Newsreader', 400, SOFT, italic=True)
     text(o, 204.5, GY + 18.6, 'Under each tower: the year, its distance from the peak, and Waugh’s answer. The towers are drawn in a row, not in their real places.',
          2.6, 'end', 'Newsreader', 400, SOFT, italic=True)
 

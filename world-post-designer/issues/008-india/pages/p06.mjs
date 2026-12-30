@@ -62,7 +62,7 @@ export default {
     // Leonardo's nine figures, and his sign, across the foot
     { add: { type: 'rule', x: 115.33, y: 421, w: 206.67, h: 1, thickness: 0.6 } },
     { add: { type: 'kicker', x: 115.33, y: 424.5, w: 206.67, h: 5, color: '#B5121B', style: 'plain', text: 'LEONARDO’S NINE FIGURES, IN HIS ORDER, AND HIS SIGN' } },
-    { add: { type: 'headline', x: 115.33, y: 429, w: 140, h: 36, size: 62, font: 'label', text: '9 8 7 6 5 4 3 2 1' } },
+    { add: { type: 'headline', x: 115.33, y: 433, w: 140, h: 32, size: 58, font: 'label', text: '9 8 7 6 5 4 3 2 1' } },
     { add: { type: 'headline', x: 262, y: 424, w: 22, h: 41, size: 84, font: 'label', color: '#B5121B', text: '0' } },
     { add: { type: 'body', x: 287, y: 434, w: 35, h: 31, columns: 1, size: 11, leading: 1.3, dropcap: false, justify: false, text: 'The Latin version of al-Khwarizmi’s book calls it “a little circle like the letter o”.' } }
   ]

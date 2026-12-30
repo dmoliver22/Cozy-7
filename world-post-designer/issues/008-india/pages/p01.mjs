@@ -68,7 +68,7 @@ export default {
     { find: { type: 'headline', nth: 0 }, set: { y: 124.5, h: 36, w: 312, size: 93, leading: 0.95 } },
     { find: { type: 'image', nth: 0 }, set: { x: X[2], y: TOP, w: W4, h: 146, treatment: 'none', showCaption: false } },
     { find: { type: 'body', nth: 0 }, set: { x: 10, y: TOP, w: W2, h: END - TOP, columns: 2, size: 9.8, leading: 1.41, dropcap: true, justify: false } },
-    { find: { type: 'body', nth: 1 }, set: { x: X[4], y: BY + 9, w: W2, h: 97, columns: 1, size: 10.7, leading: 1.4, gap: 0.75, dropcap: false, indent: false, justify: false } },
+    { find: { type: 'body', nth: 1 }, set: { x: X[4], y: BY + 9, w: W2, h: 97, columns: 1, size: 10.7, leading: 1.4, gap: 0.75, dropcap: false, indent: false, justify: false, hyphens: false } },
     { find: { type: 'kicker', nth: 0 }, set: { x: X[4], y: BY, w: W2, h: 7, color: 'ink', text: 'LET MY COUNTRY AWAKE' } },
     { find: { type: 'rule', nth: 0 }, set: { x: 10, y: 47, w: 312, h: 1, thickness: 0.4 } },
     ...teasers,
@@ -79,7 +79,7 @@ export default {
     // the pledge, as a document
     { add: { type: 'box', x: X[2], y: BY, w: W2, h: END - BY, border: 0.4, borderColor: 'ink', fill: '#f3eee2', frame: 'double' } },
     { add: { type: 'kicker', x: X[2] + 5, y: BY + 5, w: W2 - 10, h: 7, color: '#B5121B', text: 'THE PROMISE, AT MIDNIGHT' } },
-    { add: { type: 'body', x: X[2] + 5, y: BY + 15, w: W2 - 10, h: 96, columns: 1, size: 14.2, leading: 1.42, dropcap: false, indent: false, justify: false, text: pledge } },
+    { add: { type: 'body', x: X[2] + 5, y: BY + 15, w: W2 - 10, h: 96, columns: 1, size: 14.2, leading: 1.42, dropcap: false, indent: false, justify: false, hyphens: false, text: pledge } },
     { add: { type: 'body', x: X[2] + 5, y: BY + 112, w: W2 - 10, h: 24, columns: 1, size: 8.5, leading: 1.32, dropcap: false, indent: false, justify: false, color: '#6b665c',
       text: 'Each member said it after the President, a sentence at a time, in Hindustani and in English, putting his or her own name where the dots are. The promise, and the order of the night above, are from the Assembly’s own record, the Constituent Assembly Debates, vol. V.' } },
     // Tagore

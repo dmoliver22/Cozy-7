@@ -47,7 +47,7 @@ for pts in R:
 # the equator
 y0 = pr(0, 0)[1]
 o.append(f'<line x1="0" y1="{y0:.2f}" x2="{W:.2f}" y2="{y0:.2f}" stroke="{PALE}" stroke-width="0.25" stroke-dasharray="0.8 0.8"/>')
-text(o, W - 1.2, y0 - 0.8, 'EQUATOR', 2.0, 'end', 'Oswald', 500, SOFT, ls=0.25)
+text(o, W - 1.4, y0 - 1.0, 'EQUATOR', 2.4, 'end', 'Oswald', 500, SOFT, ls=0.25)
 
 malindi = pr(-3.22, 40.12)
 coast2 = pr(-1.2, 41.9)          # a couple of days up the coast (sketch)
@@ -57,7 +57,7 @@ calicut = pr(11.25, 75.78)
 # the course: up the coast, then a long curve across (our sketch)
 cx, cy = pr(4.5, 60.0)
 path = f'M{malindi[0]:.2f},{malindi[1]:.2f} L{coast2[0]:.2f},{coast2[1]:.2f} Q{cx:.2f},{cy:.2f} {eli[0] - 0.9:.2f},{eli[1] + 0.2:.2f}'
-o.append(f'<path d="{path}" fill="none" stroke="{RED}" stroke-width="0.55" stroke-dasharray="1.6 0.9" stroke-linecap="round"/>')
+o.append(f'<path d="{path}" fill="none" stroke="{RED}" stroke-width="0.75" stroke-dasharray="2.0 1.2" stroke-linecap="round"/>')
 o.append(f'<path d="M{eli[0] - 0.4:.2f},{eli[1] + 0.3:.2f} Q{eli[0] + 0.6:.2f},{eli[1] + 1.4:.2f} {calicut[0] - 0.3:.2f},{calicut[1]:.2f}" fill="none" stroke="{RED}" stroke-width="0.55" stroke-dasharray="1.0 0.7"/>')
 # an arrowhead pointing along the curve near its middle (t = 0.55)
 def qpt(t, a, b, c): return ((1 - t) ** 2 * a[0] + 2 * (1 - t) * t * b[0] + t * t * c[0], (1 - t) ** 2 * a[1] + 2 * (1 - t) * t * b[1] + t * t * c[1])
@@ -65,32 +65,40 @@ end = (eli[0] - 0.9, eli[1] + 0.2)
 p1, p2 = qpt(0.55, coast2, (cx, cy), end), qpt(0.57, coast2, (cx, cy), end)
 ang = math.atan2(p2[1] - p1[1], p2[0] - p1[0])
 def rot(dx, dy): return p1[0] + dx * math.cos(ang) - dy * math.sin(ang), p1[1] + dx * math.sin(ang) + dy * math.cos(ang)
-o.append(f'<polygon points="{P([rot(1.6, 0), rot(-0.6, -1.0), rot(-0.6, 1.0)])}" fill="{RED}"/>')
+o.append(f'<polygon points="{P([rot(2.2, 0), rot(-0.8, -1.4), rot(-0.8, 1.4)])}" fill="{RED}"/>')
 
 for (x, y), r in ((malindi, 0.75), (calicut, 0.75)):
     o.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="{r}" fill="#fff" stroke="{INK}" stroke-width="0.35"/>')
 o.append(f'<circle cx="{eli[0]:.2f}" cy="{eli[1]:.2f}" r="0.5" fill="{RED}"/>')
 
-# labels
-text(o, malindi[0] + 1.4, malindi[1] + 0.9, 'MALINDI', 2.3, 'start', 'Oswald', 600, INK, ls=0.25, halo=True)
-text(o, malindi[0] + 1.4, malindi[1] + 3.5, 'sailed 24 April 1498', 2.1, 'start', 'Newsreader', 400, INK, italic=True)
-o.append(f'<line x1="{calicut[0]:.2f}" y1="{calicut[1] + 0.9:.2f}" x2="{calicut[0]:.2f}" y2="{calicut[1] + 8.0:.2f}" stroke="{INK}" stroke-width="0.25"/>')
-text(o, calicut[0] - 0.8, calicut[1] + 7.2, 'CALICUT', 2.3, 'end', 'Oswald', 600, INK, ls=0.25, halo=True)
-text(o, calicut[0] - 0.8, calicut[1] + 9.8, '20 May', 2.1, 'end', 'Newsreader', 400, INK, italic=True, halo=True)
-text(o, eli[0] - 5.0, eli[1] - 3.0, 'MOUNT ELI, THE FIRST LAND', 2.2, 'end', 'Oswald', 500, RED, ls=0.2, halo=True)
-text(o, eli[0] - 5.0, eli[1] - 0.4, '18 May', 2.3, 'end', 'Newsreader', 400, RED, italic=True, halo=True)
+# the night of 29 April, five days out: the North Star again (Ravenstein, p. 47)
+sx_, sy_ = qpt(0.16, coast2, (cx, cy), end)
+star = ' '.join(f'{sx_ + (1.9 if k % 2 == 0 else 0.62) * math.sin(math.radians(k * 45)):.2f},{sy_ - (1.9 if k % 2 == 0 else 0.62) * math.cos(math.radians(k * 45)):.2f}' for k in range(8))
+o.append(f'<circle cx="{sx_:.2f}" cy="{sy_:.2f}" r="2.7" fill="#fff"/><polygon points="{star}" fill="{RED}"/>')
+text(o, sx_ + 3.4, sy_ + 5.9, '29 April', 3.0, 'start', 'Newsreader', 400, RED, italic=True, halo=True)
+text(o, sx_ + 3.4, sy_ + 9.4, 'the North Star again', 3.0, 'start', 'Newsreader', 400, INK, italic=True, halo=True)
 
-ax, ay = pr(8.5, 42.0)
-text(o, ax, ay, 'AFRICA', 2.4, 'middle', 'Oswald', 500, SOFT, ls=0.6)
-ix, iy = pr(18.0, 78.5)
-text(o, ix, iy, 'INDIA', 2.4, 'middle', 'Oswald', 500, SOFT, ls=0.6)
-sx, sy = pr(15.5, 62.5)
-text(o, sx, sy, 'Arabian Sea', 2.6, 'middle', 'Newsreader', 400, SOFT, italic=True)
+# labels
+text(o, malindi[0] + 2.0, malindi[1] + 1.2, 'MALINDI', 3.2, 'start', 'Oswald', 600, INK, ls=0.3, halo=True)
+text(o, malindi[0] + 2.0, malindi[1] + 4.9, 'sailed 24 April 1498', 3.0, 'start', 'Newsreader', 400, INK, italic=True, halo=True)
+o.append(f'<line x1="{calicut[0]:.2f}" y1="{calicut[1] + 1.0:.2f}" x2="{calicut[0]:.2f}" y2="{calicut[1] + 11.0:.2f}" stroke="{INK}" stroke-width="0.25"/>')
+text(o, calicut[0] - 1.0, calicut[1] + 9.6, 'CALICUT', 3.2, 'end', 'Oswald', 600, INK, ls=0.3, halo=True)
+text(o, calicut[0] - 1.0, calicut[1] + 13.2, '20 May', 3.0, 'end', 'Newsreader', 400, INK, italic=True, halo=True)
+text(o, eli[0] - 6.0, eli[1] - 4.4, 'MOUNT ELI, THE FIRST LAND', 3.0, 'end', 'Oswald', 500, RED, ls=0.25, halo=True)
+text(o, eli[0] - 6.0, eli[1] - 0.8, '18 May', 3.0, 'end', 'Newsreader', 400, RED, italic=True, halo=True)
+
+ax, ay = pr(7.5, 41.5)
+text(o, ax, ay, 'AFRICA', 3.6, 'middle', 'Oswald', 500, SOFT, ls=1.0)
+ix, iy = pr(17.6, 78.6)
+text(o, ix, iy, 'INDIA', 3.6, 'middle', 'Oswald', 500, SOFT, ls=1.0)
+sx, sy = pr(15.6, 62.0)
+text(o, sx, sy, 'Arabian Sea', 3.6, 'middle', 'Newsreader', 400, SOFT, italic=True)
 
 # the twenty-three days, along the open sea
-mx, my = pr(-3.0, 63.0)
-text(o, mx, my, '“NO LAND FOR TWENTY-THREE DAYS”', 2.0, 'middle', 'Oswald', 500, RED, ls=0.2)
-text(o, W - 1.4, H - 2.6, 'The course across is our sketch: the journal gives none', 2.0, 'end', 'Newsreader', 400, SOFT, italic=True)
+u1, u2 = qpt(0.24, coast2, (cx, cy), end), qpt(0.74, coast2, (cx, cy), end)
+aa = math.atan2(u2[1] - u1[1], u2[0] - u1[0])
+mx, my = (u1[0] + u2[0]) / 2 + 3.0 * math.sin(aa), (u1[1] + u2[1]) / 2 - 3.0 * math.cos(aa)
+text(o, mx, my, '“NO LAND FOR TWENTY-THREE DAYS”', 3.0, 'middle', 'Oswald', 600, RED, ls=0.3, rotate=round(math.degrees(aa), 1))
+text(o, W - 1.4, H - 2.2, 'The course across is our sketch: the journal gives none.', 2.7, 'end', 'Newsreader', 400, SOFT, italic=True)
 
-0 and o.append(f'<rect x="0.15" y="0.15" width="{W - 0.3:.2f}" height="{H - 0.3:.2f}" fill="none" stroke="{INK}" stroke-width="0.3"/>')
 finish(o, os.sys.argv[1], 'p16-crossing')

@@ -79,8 +79,8 @@ def tag(x, y, t, col):
 for xs, t, col in ((1569, '2', INK), (1600, '7', INK), (1620.5, '0', RED)):
     x, y = at1(xs, 645)
     tag(x, y, t, col)
-for xs, t, col in ((538.5, '5', INK), (570.5, '0', RED)):
-    x, y = at2(xs, 1955)
+for xs, t, col in ((536.5, '5', INK), (565.5, '0', RED)):
+    x, y = at2(xs, 1954)
     tag(x, y, t, col)
 
 # labels

@@ -20,7 +20,7 @@ The built pages were searched for these words: this/last/next year, this month, 
 |---|---|---|---|
 | Society | 0 | 0 | 0 |
 
-- **Every picture frame is filled:** 71 frames, 71 pictures, none broken.
+- **Every picture frame is filled:** 72 frames, 72 pictures, none broken.
 - **Layouts.** `layouts.mjs` was run over Issues 004–008. No story page of Issue 008 repeats another page's layout, in this issue or in 004–007.
 - **Text setting.** All body text is ragged-right, so there are no loose justified lines to scan for.
 
@@ -28,7 +28,7 @@ The built pages were searched for these words: this/last/next year, this month, 
 
 - **One poster** across both pages at 1:8,500,000, with 28 numbered places, each with a line from its story and its page numbers. The frontier is the one India claims; the Line of Control is dashed, the Line of Actual Control dotted, and the ground held by Pakistan or China is hatched and labelled. The Siachen Glacier is labelled "held by India, claimed by Pakistan".
 - **Three lines in the north** (page 9) keeps only what was read at source: the Karachi agreement of 27 July 1949 (Lakhanpal 1965, pp. 177–179), "thence north to the glaciers", and the government's words to the Lok Sabha of 26 April 2000, "differences in perception". Not printed, because not read at source: "since 1984", the name NJ9842, the Shaksgam date and the McMahon Line's date.
-- **Sunrise on Independence Day** is our calculation (NOAA algorithm, level horizon), the same to the minute in 2027, 2030 and 2035: eastern tip 4.30 a.m., western tip 6.32 a.m., New Delhi 5.50.
+- **Sunrise on Independence Day** is our calculation (NOAA algorithm, level horizon), for 2027, rounded to the nearest minute (2030 and 2035 differ by less than a quarter of a minute): eastern tip 4.30 a.m. and 5.40 p.m., western tip 6.33 and 7.31, New Delhi 5.50 and 7.01. The third review recomputed them.
 - **The rains:** "about three-quarters", from MoSPI's "more than 75 %", as V4 read it at source.
 
 ## Type
@@ -43,6 +43,7 @@ In the drawings, ⁴ is now a raised 4, ⅓ is 1/3, and ṣifr is sifr. A combin
 - **Every page as it was built:** proofs at 110 DPI, with close-ups of every box, caption and drawing.
 - **The whole issue after the last change:** a contact sheet of the print PDF's own 16 pages.
 - **After the second review:** every page again at 150 DPI, in halves, with the map and each drawing enlarged.
+- **After the third review:** every changed page at 150 DPI, with each new drawing enlarged. That look caught two faults the rework had made, a label over a title on page 2 and one over another on page 16's map. Both were fixed.
 
 ## Print PDF
 
@@ -60,7 +61,7 @@ The PDF is not committed, because it regenerates from the issue file.
 - **Library entry.** Issue 008 was added to the designer's library (`js/core.js`, `WP.LIBRARY`), with a Society file only. Its edition key, `india`, was already in `WP.EDITIONS`, with the stat "29,002 feet", the mean of the six stations in Burrard and Hayden (1907), Table IX (ledger C; V2).
 - **Script check:** `node --check` passes on every script in `js/` and every page script of the issue.
 - **Load test.** A fresh browser was served the designer and opened issues from the Written issues dialog:
-  - **Issue 008:** 16 pages and 71 pictures, none broken (30 December 2026, after the second review's rework). The back page carries Kenya.
+  - **Issue 008:** 16 pages and 72 pictures, none broken (30 December 2026, after the third review's rework). The back page carries Kenya.
   - **Issue 007:** 16 pages and 55 pictures, none broken. Its back page promises India: the clock strikes twelve (page 1), a letter from a clerk (page 4), Peak XV (page 10) and zeros in stone (page 6). All four are in this issue.
   - **Issue 001:** 16 pages and 23 pictures, none broken.
   - No console errors and no failed requests.

@@ -19,7 +19,7 @@ for _ in range(150):
 # the ground
 o.append(f'<path d="M0,{G + 2} Q{cx},{G - 5} {W},{G + 2} L{W},{H + 2} L0,{H + 2} Z" fill="{CRUMB}"/>')
 # the pole and its rope, running up out of the picture (the paper does not picture the flag: research_notes/G section 2)
-o.append(f'<line x1="{cx}" y1="0" x2="{cx}" y2="{G + 13}" stroke="{INK}" stroke-width="1.0"/>')
+o.append(f'<line x1="{cx}" y1="0" x2="{cx}" y2="{G + 2.6}" stroke="{INK}" stroke-width="1.0"/>')
 o.append(f'<path d="M{cx + 2.6},0 Q{cx + 3.4},{G * 0.5} {cx + 0.5},{G + 1}" fill="none" stroke="{INK}" stroke-width="0.3"/>')
 # three hundred figures, in rows that grow toward the front; the thirty nearest the pole are red
 rows = [(26, 0.62), (31, 0.72), (34, 0.82), (37, 0.92), (41, 1.0), (43, 1.08), (44, 1.16), (44, 1.24)]
@@ -33,7 +33,7 @@ for r, (n, s) in enumerate(rows):
         yy = y + random.uniform(-0.5, 0.5) + 1.8 * ((x - cx) / cx) ** 2
         figs.append((x, yy, s))
     y += 3.6 + 2.3 * s
-near = sorted(figs, key=lambda f: math.hypot((f[0] - cx) / 1.7, (f[1] - (G + 22))))[:30]
+near = sorted(figs, key=lambda f: math.hypot((f[0] - cx) / 1.7, (f[1] - (G + 13))))[:30]
 for x, yy, s in sorted(figs, key=lambda f: f[1]):
     c = RED if (x, yy, s) in near else INK
     o.append(f'<path d="M{x - 1.25*s:.2f},{yy + 4.4*s:.2f} Q{x - 1.35*s:.2f},{yy + 0.5*s:.2f} {x:.2f},{yy + 0.4*s:.2f} Q{x + 1.35*s:.2f},{yy + 0.5*s:.2f} {x + 1.25*s:.2f},{yy + 4.4*s:.2f} Z" fill="{c}" stroke="{CRUMB}" stroke-width="0.18"/>'
@@ -42,7 +42,8 @@ print('front row at', round(y, 1), 'of', H, 'red', len(near), file=sys.stderr)
 # the words
 text(o, 1, 6.6, 'ONE FIGURE, ONE THOUSAND PEOPLE', 3.3, 'start', fam='Oswald', weight=700, ls=0.5, halo='#fff', hw=1.2)
 text(o, 1, 11.6, 'Princes Park, Delhi, on the evening of 15 August', 3.2, 'start', italic=True, fill=SOFT, halo='#fff', hw=1.2)
-text(o, cx - 3, 5.0, 'the flag is going up', 3.2, 'end', italic=True, halo='#fff', hw=1.2)
+text(o, cx + 5, 2.9, 'the flagpole Mountbatten', 3.2, 'start', italic=True, halo='#fff', hw=1.2)
+text(o, cx + 5, 6.2, 'could not reach', 3.2, 'start', italic=True, halo='#fff', hw=1.2)
 text(o, 1, 21.4, '30,000', 8.0, 'start', fam='Oswald', weight=700, fill=RED, halo='#fff', hw=1.4)
 text(o, 1, 25.8, 'expected, in red', 3.4, 'start', italic=True, halo='#fff', hw=1.2)
 text(o, W - 1, 10.4, '300,000', 11.0, 'end', fam='Oswald', weight=700, halo='#fff', hw=1.4)

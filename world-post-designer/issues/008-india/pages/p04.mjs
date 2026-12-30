@@ -58,10 +58,10 @@ export default {
       credit: 'PROCEEDINGS OF THE ROYAL SOCIETY A, VOL. 99 · PUBLIC DOMAIN' } },
     // right: the story
     { add: { type: 'body', x: 168, y: 156, w: 154, h: 203, columns: 3, gutter: 4.5, size: 9.8, leading: 1.42, dropcap: true, justify: false, text: STORY } },
-    { add: { type: 'pullquote', x: 168, y: 362, w: 154, h: 30, size: 16.5, text: '“To preserve my brains I want food and this is now my first consideration.”', attribution: 'Ramanujan to Hardy, 27 February 1913' } },
+    { add: { type: 'pullquote', x: 168, y: 362, w: 154, h: 30, size: 18, text: '“To preserve my brains I want food\nand this is now my first consideration.”', attribution: 'Ramanujan to Hardy, 27 February 1913' } },
     // the foot: Bose
     { add: { type: 'box', x: 10, y: 397, w: 312, h: 68, fill: '#f3eee2', border: 0 } },
-    { add: { type: 'kicker', x: 15, y: 402, w: 72, h: 10, color: '#B5121B', text: 'ANOTHER LETTER · DACCA TO BERLIN, 1924' } },
+    { add: { type: 'kicker', x: 15, y: 402, w: 72, h: 10, color: '#B5121B', text: 'ANOTHER LETTER · DACCA, 1924' } },
     { add: { type: 'headline', x: 15, y: 415, w: 72, h: 40, size: 31, leading: 1.0, text: 'Translated by A. Einstein' } },
     { add: { type: 'body', x: 93, y: 402, w: 224, h: 60, columns: 3, gutter: 5, size: 10.4, leading: 1.42, dropcap: false, justify: false, text: BOSE } }
   ]

@@ -26,7 +26,7 @@
 //   Kerala, "by early July" and "from mid-September": V4's hedged wording (IMD unreachable).
 // - Page 5's twenty-two feet: Yule, August 1841, 264 inches in the month, as page 5 prints it. Page 3: Subandhu's frogs.
 // - The clock: our calculation (scripts M_clock.py, V4_almanac.py), 15 August, sea-level horizon: east tip (27.995 N 97.362 E)
-//   rises 4.30, sets 5.39 p.m.; west tip (23.613 N 68.143 E) 6.32 and 7.30 p.m.; New Delhi 5.50. IST = UTC + 5.30.
+//   rises 4.30, sets 5.40 p.m.; west tip (23.613 N 68.143 E) 6.33 and 7.31 p.m.; New Delhi 5.50 and 7.01 p.m., to the nearest minute. IST = UTC + 5.30.
 // - The sunrise lines: drawings/p09_sunrise.py, the same NOAA equations.
 // - Garden time: [via search, 30 Dec 2026, not read at source: the news sites are outside this session's network] several
 //   independent accounts (Deccan Herald opinion page, The National, Newstrack, Wikipedia "Indian Standard Time" and "Time in India")
@@ -34,7 +34,7 @@
 //   not kept everywhere now. So the copy says "many" and "have long".
 
 const CLOCK = `India keeps one time from end to end, five and a half hours ahead of Greenwich. But it spans almost thirty degrees of longitude, and the Earth takes four minutes to turn through each. On Independence Day the Sun is up over the eastern tip of Arunachal Pradesh at half past four. In Kutch, by the same clock, there are still two hours of night to go.
-The tea gardens of Assam found their own answer. By a custom that goes back to the British planters, many have long kept “garden time”, an hour ahead of the rest of the country, so that the day’s picking starts nearer the light. On a garden that keeps it, nine o’clock is eight o’clock at the railway station.`;
+The tea gardens of Assam found their own answer. By a custom said to go back to the British planters, many have long kept “garden time”, an hour ahead of the rest of the country, so that the day’s picking starts nearer the light. On a garden that keeps it, nine o’clock is eight o’clock at the railway station.`;
 
 const RAINS = `The dashed arrows on the map are the south-west monsoon, the wind that brings the summer rains in from the sea. It usually reaches Kerala around the start of June, and has normally covered the country by early July. In four months India gets “more than 75 %” of its year’s rain, says the government’s statistical year book. Subandhu pictured the rains playing chess with frogs (page 3). At Cherrapunji, in August 1841, a gauge caught twenty-two feet in the month (page 5).`;
 

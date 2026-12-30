@@ -45,22 +45,33 @@ if which == 'hedge':                      # 104 x 52, edge to edge of the square
     text(o, 4, base + 5.0, 'One hedge, 2,300 miles of customs line, 1,727 guard-posts.', 3.0, 'start', weight=600)
     text(o, 4, base + 9.2, 'Drawn from Strachey’s words, not from a plan. Drawing: The World Post', 2.5, 'start', italic=True, fill=SOFT)
 
-elif which == 'rocket':
-    # scale: 1 ft = 4.5 mm
-    ft = 4.75; base = 31.6; x0 = 3
-    bam = 11 * ft
-    o.append(f'<line x1="{x0}" y1="{base - 13}" x2="{x0 + bam}" y2="{base - 13}" stroke="{GRAVEL}" stroke-width="1.1"/>')
-    for k in range(1, 6):
-        o.append(f'<line x1="{x0 + k*bam/6:.2f}" y1="{base - 13.7}" x2="{x0 + k*bam/6:.2f}" y2="{base - 12.3}" stroke="{SOFT}" stroke-width="0.3"/>')
-    o.append(f'<rect x="{x0 + bam - 0.5}" y="{base - 13 - ft/24}" width="{ft}" height="{ft/12 + 0.6}" fill="{INK}"/>')
-    o.append(f'<path d="M{x0 + bam + ft - 0.5},{base - 13 - 0.6} L{x0 + bam + ft + 1.6},{base - 13} L{x0 + bam + ft - 0.5},{base - 13 + 0.6} Z" fill="{INK}"/>')
-    text(o, x0 + bam + ft / 2, base - 16.6, 'iron tube, 1 ft', 3.0, 'middle', fill=INK)
-    text(o, x0 + bam / 2 - 6, base - 16.6, 'bamboo, 10 to 12 ft', 3.0, 'middle', fill=SOFT, italic=True)
-    person(x0 + bam + ft + 17, base, 5.67 * ft)
-    o.append(f'<line x1="0" y1="{base}" x2="{W}" y2="{base}" stroke="{PALE}" stroke-width="0.3"/>')
-    text(o, x0 + bam + ft + 21, base - 14, 'a man,', 2.9, 'start', fill=SOFT)
-    text(o, x0 + bam + ft + 21, base - 10.2, '5 ft 8 in', 2.9, 'start', fill=SOFT)
-    text(o, 0.5, base + 6.4, 'To scale, from the 1793 description.', 2.9, 'start', italic=True, fill=SOFT)
+elif which == 'rocket':                   # edge to edge: the rocket bounds across its square
+    base = H - 11.0; ft = 1.95            # rocket and man to one scale: 1 ft = 1.95 mm; the bounds are a sketch
+    o.append(f'<rect x="0" y="{base}" width="{W}" height="{H - base}" fill="{CLAY}"/>')
+    o.append(f'<line x1="0" y1="{base}" x2="{W}" y2="{base}" stroke="{INK}" stroke-width="0.4"/>')
+    hops = ((15.0, 60.0, 24.5), (60.0, 84.0, 12.0), (84.0, 97.0, 5.0))
+    def hop(k, t):
+        a, b, h = hops[k]; return a + (b - a) * t, base - 4 * h * t * (1 - t)
+    for k in range(3):
+        o.append(f'<polyline points="{P([hop(k, i / 30) for i in range(31)])}" fill="none" stroke="{RED}" stroke-width="0.45" stroke-dasharray="1.5,1.0"/>')
+    for x in (60.0, 84.0, 97.0):           # dust where it strikes
+        for dx, dy in ((-3.0, -1.6), (-1.4, -2.8), (1.4, -2.8), (3.0, -1.6)):
+            o.append(f'<line x1="{x + dx * 0.45:.2f}" y1="{base + dy * 0.45:.2f}" x2="{x + dx:.2f}" y2="{base + dy:.2f}" stroke="{SOFT}" stroke-width="0.35"/>')
+    hx, hy = hop(0, 0.66); a = math.radians(25)   # the head, just over the top of the first bound
+    ux, uy = math.cos(a), math.sin(a)
+    def q(d, off=0.0): return hx - ux * d - uy * off, hy - uy * d + ux * off
+    tail, neck = q(12 * ft), q(1 * ft)
+    o.append(f'<line x1="{tail[0]:.2f}" y1="{tail[1]:.2f}" x2="{neck[0]:.2f}" y2="{neck[1]:.2f}" stroke="{PALE}" stroke-width="0.9"/>')
+    o.append(f'<polygon points="{P([q(ft, 0.75), q(0.2, 0.75), q(-1.1), q(0.2, -0.75), q(ft, -0.75)])}" fill="{INK}"/>')
+    for off, d in ((0.45, 5.0), (0.0, 7.2), (-0.45, 5.0)):
+        x1, y1 = q(ft + 0.3, off); x2, y2 = q(ft + d, off * 3.2)
+        o.append(f'<line x1="{x1:.2f}" y1="{y1:.2f}" x2="{x2:.2f}" y2="{y2:.2f}" stroke="{RED}" stroke-width="0.5"/>')
+    text(o, hx + 3.0, hy - 1.0, 'iron tube, 1 ft', 3.1, 'start', halo=True)
+    text(o, tail[0] - 1.6, tail[1] - 1.4, 'bamboo, 10 to 12 ft', 3.1, 'middle', fill=SOFT, italic=True, halo=True)
+    person(8.5, base, 5.67 * ft)
+    text(o, 4.0, base - 16.6, 'a man,', 2.9, 'start', fill=SOFT); text(o, 4.0, base - 13.0, '5 ft 8 in', 2.9, 'start', fill=SOFT)
+    text(o, 4.0, base + 4.9, 'Rocket and man to one scale. The bounds are a sketch.', 3.2, 'start', weight=700)
+    text(o, 4.0, base + 8.7, 'After Dirom’s description of 1793. Drawing: The World Post', 2.6, 'start', italic=True, fill=SOFT)
 
 elif which == 'ice':
     o.append('<g transform="translate(-3.5,-1) scale(1.36)">')
@@ -80,46 +91,49 @@ elif which == 'ice':
         text(o, tx, 10 + i * 5.0, ln, 3.5, 'start', italic=(i > 1))
     text(o, tx, 10 + 5 * 5.0 + 1.2, 'Recipe: the Ain-i-Akbari', 2.7, 'start', fill=SOFT)
 
-elif which == 'pillar':
-    # scale: 1 ft = 1.25 mm
-    ft = 1.78; base = H - 3.0; cx = 32.0
+elif which == 'pillar':                   # edge to edge: the pillar in the rain. 1 ft = 1.7 mm
+    import random
+    random.seed(415)
+    ft = 1.7; base = H - 7.6; cx = 32.0
     h = (23 + 8 / 12) * ft; rb = 16 / 12 * ft / 2; rt = 12 / 12 * ft / 2
-    o.append(f'<line x1="2" y1="{base}" x2="{W - 2}" y2="{base}" stroke="{PALE}" stroke-width="0.3"/>')
+    for _ in range(170):                  # the rain, clear of the words
+        x, y = random.uniform(1, W + 2), random.uniform(0.5, base - 3.5)
+        if 46 < x < 96 and 9 < y < 34 or 10 < x < 26 and base - h / 2 - 5 < y < base - h / 2 + 2: continue
+        o.append(f'<line x1="{x:.2f}" y1="{y:.2f}" x2="{x - 0.9:.2f}" y2="{y + 3.1:.2f}" stroke="{PALE}" stroke-width="0.28"/>')
+    o.append(f'<rect x="0" y="{base}" width="{W}" height="{H - base}" fill="{CLAY}"/>')
+    o.append(f'<line x1="0" y1="{base}" x2="{W}" y2="{base}" stroke="{INK}" stroke-width="0.4"/>')
     o.append(f'<path d="M{cx - rb:.2f},{base} L{cx - rt:.2f},{base - h + 2.4:.2f} L{cx - rt - 0.6:.2f},{base - h + 1.4:.2f} '
              f'Q{cx},{base - h - 0.6:.2f} {cx + rt + 0.6:.2f},{base - h + 1.4:.2f} L{cx + rt:.2f},{base - h + 2.4:.2f} L{cx + rb:.2f},{base} Z" fill="{INK}"/>')
     person(cx + 9, base, 5.67 * ft)
     o.append(f'<line x1="{cx - 6}" y1="{base}" x2="{cx - 6}" y2="{base - h:.2f}" stroke="{RED}" stroke-width="0.3"/>')
     for yy in (base, base - h):
         o.append(f'<line x1="{cx - 7}" y1="{yy:.2f}" x2="{cx - 5}" y2="{yy:.2f}" stroke="{RED}" stroke-width="0.3"/>')
-    text(o, cx - 7.5, base - h / 2 + 1, '23 ft 8 in', 3.0, 'end', fill=RED)
-    tx = 52
+    text(o, cx - 7.5, base - h / 2 + 1, '23 ft 8 in', 3.1, 'end', fill=RED)
     for i, ln in enumerate(['16 inches across at the foot,', '12 at the top.', 'Solid iron, with the', 'inscription cut into it.']):
-        text(o, tx, 16 + i * 4.7, ln, 3.3, 'start', italic=(i > 1))
-    text(o, tx, 16 + 4 * 4.7 + 1.0, 'Fleet, 1888. Figure 5 ft 8 in.', 2.7, 'start', fill=SOFT)
+        text(o, 50, 15.5 + i * 4.8, ln, 3.4, 'start', italic=(i > 1))
+    text(o, 4.0, base + 4.9, 'Measurements: J. F. Fleet, 1888. The figure is 5 ft 8 in tall.', 2.6, 'start', italic=True, fill=SOFT)
 
-elif which == 'lonar':
-    # true scale: 1,830 m across, 150 m deep, rim 20 m. 1 m = 0.045 mm
+elif which == 'lonar':                    # edge to edge, at true scale: 1,830 m across, 150 m deep, rim 20 m. 1 m = 0.045 mm
     s = 0.045; cx = W / 2; top = 17.0
     rim = 20 * s; d = 150 * s; r = 915 * s
     pts = []
     for i in range(0, 121):
-        x = -r * 1.25 + i * (2.5 * r / 120)
-        if abs(x) <= r:
-            y = top + rim + d * (1 - (x / r) ** 2) ** 1.6 * 1.0
-        else:
-            y = top + rim * math.exp(-((abs(x) - r) / (0.18 * r)) ** 2)
+        x = -r * 1.3 + i * (2.6 * r / 120)
+        if abs(x) <= r: y = top + rim + d * (1 - (x / r) ** 2) ** 1.6 * 1.0
+        else: y = top + rim * math.exp(-((abs(x) - r) / (0.18 * r)) ** 2)
         pts.append((cx + x, y))
     lake = [(px, py) for px, py in pts if py >= top + rim + d * 0.55]
-    o.append(f'<path d="M{pts[0][0]:.2f},{H - 8} L{P(pts)} L{pts[-1][0]:.2f},{H - 8} Z" fill="{CLAY}" stroke="{INK}" stroke-width="0.4"/>')
+    o.append(f'<path d="M{pts[0][0]:.2f},{H + 1} L{P(pts)} L{pts[-1][0]:.2f},{H + 1} Z" fill="{CLAY}" stroke="{INK}" stroke-width="0.4"/>')
     if lake:
-        o.append(f'<path d="M{lake[0][0]:.2f},{lake[0][1]:.2f} L{P(lake)} Z" fill="{GRAVEL}" stroke="none"/>')
+        o.append(f'<path d="M{lake[0][0]:.2f},{lake[0][1]:.2f} L{P(lake)} Z" fill="{PALE}" stroke="none"/>')
         o.append(f'<line x1="{lake[0][0]:.2f}" y1="{lake[0][1]:.2f}" x2="{lake[-1][0]:.2f}" y2="{lake[-1][1]:.2f}" stroke="{INK}" stroke-width="0.3"/>')
-    o.append(f'<line x1="{cx - r:.2f}" y1="{top - 4}" x2="{cx + r:.2f}" y2="{top - 4}" stroke="{RED}" stroke-width="0.3"/>')
+    o.append(f'<line x1="{cx - r:.2f}" y1="{top - 4}" x2="{cx + r:.2f}" y2="{top - 4}" stroke="{RED}" stroke-width="0.35"/>')
     for xx in (cx - r, cx + r):
-        o.append(f'<line x1="{xx:.2f}" y1="{top - 5}" x2="{xx:.2f}" y2="{top - 3}" stroke="{RED}" stroke-width="0.3"/>')
-    text(o, cx, top - 5.4, 'about 1,830 metres', 3.3, 'middle', fill=RED)
-    text(o, cx, top + rim + d + 5.0, 'lake floor, about 150 metres down', 3.0, 'middle', fill=INK)
-    text(o, cx, H - 3.2, 'True scale: the crater is twelve times wider than it is deep.', 2.9, 'middle', italic=True, fill=SOFT)
+        o.append(f'<line x1="{xx:.2f}" y1="{top - 5}" x2="{xx:.2f}" y2="{top - 3}" stroke="{RED}" stroke-width="0.35"/>')
+    text(o, cx, top - 5.8, 'about 1,830 metres', 4.0, 'middle', fill=RED)
+    text(o, cx, top + rim + d + 6.0, 'floor of the crater, about 150 metres down', 3.3, 'middle', fill=INK)
+    text(o, 4.0, H - 6.1, 'At true scale: the crater is twelve times wider than it is deep.', 3.05, 'start', weight=700)
+    text(o, 4.0, H - 2.3, 'Measurements: NASA, 2004. Drawing: The World Post', 2.6, 'start', italic=True, fill=SOFT)
 
 elif which == 'chess':
     n = 8; sq = 7.0; x0 = 0.4; y0 = 0.8

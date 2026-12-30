@@ -92,8 +92,20 @@ Cautions:
 
 ## Rework after the second review (30 December 2026)
 
-- **Page 9, sunrise on 15 August.** Our own calculation, Indian Standard Time: eastern tip 4.30, New Delhi 5.50, western tip 6.32. The difference between the tips, two hours and two minutes, is the answer to quiz question 13.
+- **Page 9, sunrise on 15 August.** Our own calculation, Indian Standard Time: eastern tip 4.30, New Delhi 5.50, western tip 6.33 (corrected after the third review: 6.32.9 had been cut to 6.32). The difference between the tips, two hours and three minutes, is the answer to quiz question 13.
 - **Page 9, garden time.** The one-hour-ahead clock of the Assam tea gardens was found by search, not read at a primary source. The page prints it hedged ("many have long kept").
 - **Page 14, the eclipse of 2 August 2027.** Our own calculation: not visible at Itanagar, Dibrugarh or the eastern tip. The page says "most of India, though not in the far north-east".
 - **Page 7, Adalaj.** The section is drawn with 35 feet from stair to stair at the landing, and the well measured at 53 feet to the frieze.
 - **Page 10, the opening.** Burrard 1907, p. 20: "the chief computer ... informed the Superintendent, Sir Andrew Waugh, that a peak designated XV had been found from the computations to be higher than any other hitherto measured in the world". Nobody is named as finding it, and no scene is described. The nearest of the six towers was 108 miles away (Janjpati, 108.4).
+
+## Rework after the third review (30 December 2026)
+
+- **Page 14, what a day's pay buys.** Ain-i-Akbari vol. I (Blochmann, 1873), read from page images:
+  - p. 225, Ain 87, on the building works: "A labourer employed for the day, 2 d."
+  - pp. 62-64, average prices in dáms per man: onions 6, wheat 12, coarse wheat flour 15, mung dal 18, the cheapest rice named 20, oil 80, white sugar 128. No potato, tomato or chilli is among the vegetables and spices.
+  - The man is taken as about 25 kg: 40 sérs at about 609 g is 24.4 kg, and Hobson-Jobson (MAUND) quotes Hawkins, 1610, "every maune is five and fiftie pound weight".
+  - Then = 2 dáms divided by the price of a man, times 25 kg. Now = ₹710 (Delhi, unskilled, from 1 April 2025) divided by the government's average shop price of 29 December 2026 (V4).
+  - The emperor's Sukhdás rice, at 100 dáms, is not used: it was set against ordinary shop rice in the earlier table, which was wrong.
+- **Page 9, garden time.** Two search results only (timeanddate.com; ibtimes.com), neither a primary source. The page says "By a custom said to go back to the British planters".
+- **Pages 8 and 9, the northern line.** Beyond Chalunka the line is drawn in short dashes with its own row in the key, because the agreed words of 1949 stop there ("thence north to the glaciers").
+- **Page 2, the flagpole.** Campbell-Johnson has Mountbatten unable to reach it for the crowd; the label now says so, since the flag itself is not drawn.

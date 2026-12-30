@@ -67,6 +67,10 @@ An issue moves through these in order. It does not move on until each is passed,
 - **Every character prints in the paper's fonts** (`scripts/check-glyphs.py`, run inside the build): no fallback type.
 - Cross-references: contents, teasers, map page numbers, "see page" lines, quiz answers and section names, all checked against the pages. One spelling of each name across all sixteen. No dates outside page 14's dated panels.
 - Drawings: every one looked at enlarged to 300%, not only on the page. Every label clear of lines, coasts, borders and other labels; every number legible at newsprint size (figures in the label face, never the display serif); nothing clipped at the edge.
+- **After a move, look at what is underneath.** When a label, panel or picture moves on a map or a drawing, look at everything its background now covers. In Issue 008 a list with a white ground hid the west of the Andaman Islands.
+- **A table keeps every qualifier.** When sentences become a table or a chart, carry each "best", "cheapest" and "from the garden" across. Compare like with like, or do not compare.
+- **When a thing leaves a picture, its label changes too.**
+- **Round, never cut.** Times and measures go to the nearest unit: 6.32.9 is 6.33.
 - **"To scale" is a promise.** Measure the drawing against its own labels before printing the words; otherwise say "not to scale". A drawing never contradicts its story: the highest peak is the highest point.
 - Letters with marks (ī, ş, ł) looked at enlarged on the page: a font can hold the letter and still draw it wrong. The body font's ī carries a dot as well as a bar, so it is not used.
 - Loose lines: every justified column scanned; reword, never inside a quotation.

@@ -39,7 +39,7 @@ Played with cowrie shells, the same game is pachisi, from pachis, twenty-five, t
 
 const numbers = `Take any number of four digits that are not all the same: a year will do. Write its digits largest first, then smallest first, keeping any zeros, and take the smaller from the larger. Do the same with the answer. Within seven steps you will reach 6174, and there you stay. It is known as Kaprekar’s constant, after the Indian mathematician D. R. Kaprekar.`;
 
-const tryit = `Try 1947, the year on page 1, and 1729, the taxi on page 4. One of them takes the longest road of all. With three digits, every number ends at 495.
+const tryit = `Try 1947, the year on page 1, and 1729, the taxi on page 4. One of them takes the longest road of all. With three digits, not all the same, every number ends at 495.
 And a legend often told about chess: its inventor asked for one grain of rice on the first square, two on the second, four on the third, doubling every square to the sixty-fourth. The whole board comes to 18,446,744,073,709,551,615 grains.`;
 
 const quiz = `Every answer is in this issue, and upside down below.
@@ -58,7 +58,7 @@ const quiz = `Every answer is in this issue, and upside down below.
 13. Harder: on Independence Day, how much earlier does the Sun rise at India’s eastern tip than at its western tip?
 14. Harder still: which officer crosses a bridge on one page, collects another man’s medal on a second and collects words on a third?`;
 
-const answers = `1. Calcutta (page 2). 2. Peak XV (page 10). 3. On a rosary of 100 beads, a bead every hundredth pace (page 11). 4. Five: 10,000 paces at 2,000 to the mile. 5. The roots of living trees (page 5). 6. Twenty-two feet (page 5). 7. Fifty (page 6). 8. 1729 (page 4). 9. Her bangles (page 12). 10. Brighton (page 13). 11. Frogs (page 3). 12. Seven (page 14). 13. Two hours and two minutes (page 9). 14. Henry Yule (pages 5, 11 and 13).
+const answers = `1. Calcutta (page 2). 2. Peak XV (page 10). 3. On a rosary of 100 beads, a bead every hundredth pace (page 11). 4. Five: 10,000 paces at 2,000 to the mile. 5. The roots of living trees (page 5). 6. Twenty-two feet (page 5). 7. Fifty (page 6). 8. 1729 (page 4). 9. Her bangles (page 12). 10. Brighton (page 13). 11. Frogs (page 3). 12. Seven (page 14). 13. Two hours and three minutes (page 9). 14. Henry Yule (pages 5, 11 and 13).
 6174: 1947 takes five steps (8262, 6354, 3087, 8352, 6174). 1729 takes seven, the most there is (8442, 5994, 5355, 1998, 8082, 8532, 6174).`;
 
 const small = { columns: 1, size: 9, leading: 1.34, gap: 0.45, dropcap: false, indent: false, justify: false };

@@ -52,7 +52,7 @@ Heap the kitcherie on a warm dish, with the eggs and onions on top. The old book
 
 const month = `Monday 2 August. A partial eclipse of the Sun, late in the afternoon, seen over most of India, though not in the far north-east. In Delhi it lasts from 3.54 to 5.03 p.m.; at Kanyakumari, from 4.02 to 5.52, when three-fifths of the Sun’s width is hidden. Look only through proper eclipse glasses. In Egypt the eclipse is total: at Luxor the Sun is gone for more than six minutes.
 Friday 13 August. The Perseid meteors are at their best around now. Look in the small hours of the 13th and the 14th, after the Moon has set (about 2 and 3 a.m. in Delhi), if the monsoon clouds allow.
-Sunday 15 August. Independence Day, eighty years to the day since the midnight on page 1. Milad-un-Nabi, the Prophet’s birthday, may fall on the same Sunday, if the Moon is sighted in time, and so does Parsi New Year: three holidays at once and, for central government staff, no day off in lieu.
+Sunday 15 August. Independence Day, eighty years to the day since the midnight on page 1. Parsi New Year falls on it too, and Milad-un-Nabi, the Prophet’s birthday, may, if the Moon is sighted in time. That would be three holidays on one Sunday and, for central government staff, no day off in lieu.
 Next month: Ganesh Chaturthi on Saturday 4 September, and Onam on Sunday 12 September.`;
 
 // Prices: fcainfoweb.nic.in home page (Department of Consumer Affairs, Price Monitoring Division), fetched 30 Dec 2026:
@@ -60,20 +60,19 @@ Next month: Ganesh Chaturthi on Saturday 4 September, and Onam on Sunday 12 Sept
 //   Atta 38.23, Moong Dal 115.52, Tur Dal 137.33, Sugar 60.64, Potato 22.39, Onion 41.72, Tomato 32.02, Tea Loose 275.06,
 //   Mustard Oil (Packed) 224.63. Milk and ghee left out (units not clear). 710/48.31 = 14.7 kg. Mung/wheat 115.52/32.91 = 3.5;
 //   Akbar 18/12 = 1.5. FX: RBI reference rate, 29 Dec 2026 (unchanged from the first build). Delhi wage: as before.
-// then and now, in one table: [thing, dáms a man in the Ain's list, rupees a kilo on 29 December 2026]
-const PRICES = [['Wheat', '12', '33'], ['Mung dal', '18', '116'], ['Rice', '100', '48'], ['Milk', '25', ''], ['Ghee', '105', ''],
-  ['A goose', '20', ''], ['A duck', '40', ''], ['Wheat flour', '', '38'], ['Tur dal', '', '137'], ['Sugar', '', '61'], ['Potatoes', '', '22'],
-  ['Onions', '', '42'], ['Tomatoes', '', '32'], ['Loose tea', '', '275'], ['Mustard oil', '', '225']];
-const col = k => PRICES.map(p => p[k] || '·').join('\n');
-const prices = `Then: Abu’l-Fazl’s list, made “for the information of future enquirers”, which is us. Forty dáms made a rupee; a man was the large weight of the day; birds are by the piece.
-Now: average shop prices, from the government’s survey. A day’s work at Delhi’s minimum wage, ₹710 since April 2025, buys nearly fifteen kilos of rice. A US dollar was worth ₹93.64.`;
+// What a day's pay bought, then and now: drawings/p14_dayspay.py has the sums and the sources (Ain 27 and 87, page images seen; Hawkins's
+//   maund of 1610 in Hobson-Jobson). His eleven rices run from 20 to 100 dams; ours is the 20. Vegetables and spices, pp. 63-64: no
+//   potato, tomato or chilli among them.
+const prices = `A labourer on the emperor’s building works earned two dáms a day. Abu’l-Fazl set that down, and the average prices “for the information of future enquirers”, which is us. A man, his big weight, was about 25 kilos; the rice is his cheapest, the flour his coarser kind.
+Now: Delhi’s minimum wage for unskilled work, ₹710 a day since April 2025, and the government’s average shop prices for 29 December 2026. The oil is mustard. A US dollar was worth ₹93.64.
+No potato, tomato or chilli is on his list: all three came from the Americas.`;
 
 const inBox = { size: 9.0, leading: 1.34, gap: 0.45, dropcap: false, indent: false, justify: false };
 
 export default {
   template: 'blank',
   _layout: [
-    { add: { type: 'sectionhead', x: 10, y: 19, w: 312, h: 15, text: 'THE TABLE', sub: 'Akbar’s kitchen, a khichri for seven, a kitcherie of 1852, the month ahead and what things cost' } },
+    { add: { type: 'sectionhead', x: 10, y: 19, w: 312, h: 15, text: 'THE TABLE', sub: 'Akbar’s kitchen, a khichri of seven dishes, a kitcherie of 1852, the month ahead and what things cost' } },
     { add: { type: 'headline', x: 10, y: 38, w: 312, h: 18, size: 40, text: 'Rice, dal and as much ghee again' } },
     { add: { type: 'deck', x: 10, y: 57.5, w: 312, h: 12, size: 13, text: 'Late in the sixteenth century the emperor Akbar’s minister wrote down the recipes of the imperial kitchen. The simplest of them travelled furthest: to Bombay, where it met hard-boiled eggs, and to England, where it met fish.' } },
     // the story, and Akbar's khichri as a sum
@@ -96,12 +95,8 @@ export default {
     { add: { type: 'body', x: 115, y: 345, w: 98.67, h: 118, columns: 1, ...inBox, size: 10.4, leading: 1.4, gap: 0.6, text: month } },
     // what things cost
     { add: { type: 'box', x: X[4], y: 335, w: 101.33, h: 130, fill: '#f3eee2', border: 0 } },
-    { add: { type: 'kicker', x: X[4] + 3, y: 338, w: 95.33, h: 6, color: 'ink', text: 'WHAT THINGS COST, THEN AND NOW' } },
-    { add: { type: 'body', x: X[4] + 40, y: 345.5, w: 27, h: 9, columns: 1, size: 8.4, leading: 1.2, gap: 0, dropcap: false, indent: false, justify: false, color: '#6b665c', text: 'the 1590s,\ndáms a man' } },
-    { add: { type: 'body', x: X[4] + 70, y: 345.5, w: 29, h: 9, columns: 1, size: 8.4, leading: 1.2, gap: 0, dropcap: false, indent: false, justify: false, color: '#6b665c', text: '29 December 2026,\nrupees a kilo' } },
-    { add: { type: 'rule', x: X[4] + 3, y: 354.5, w: 95.33, h: 1, thickness: 0.3 } },
-    ...[0, 1, 2].map(k => ({ add: { type: 'body', x: X[4] + [3, 40, 70][k], y: 356.5, w: [35, 27, 28][k], h: 73, columns: 1, size: 10, leading: 1.36, gap: 0, dropcap: false, indent: false, justify: false, text: col(k) } })),
-    { add: { type: 'rule', x: X[4] + 3, y: 430.5, w: 95.33, h: 1, thickness: 0.3 } },
-    { add: { type: 'body', x: X[4] + 3, y: 432.5, w: 95.33, h: 31.5, columns: 1, ...inBox, size: 8.6, leading: 1.3, gap: 0.3, text: prices } },
+    { add: { type: 'kicker', x: X[4] + 3, y: 338, w: 95.33, h: 6, color: 'ink', text: 'WHAT A DAY’S PAY BUYS, THEN AND NOW' } },
+    { add: { type: 'image', x: X[4] + 3, y: 345.5, w: 95.33, h: 79, img: 'p14-dayspay', fit: 'cover', treatment: 'none', showCaption: false, caption: '', credit: '' } },
+    { add: { type: 'body', x: X[4] + 3, y: 426, w: 95.33, h: 38, columns: 1, ...inBox, size: 8.4, leading: 1.28, gap: 0.25, text: prices } },
   ],
 };

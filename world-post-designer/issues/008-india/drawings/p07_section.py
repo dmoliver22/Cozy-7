@@ -118,8 +118,8 @@ text(o, 0.5, 5.0, 'THE WELL AT ADALAJ, CUT IN HALF', 4.2, 'start', fam='Oswald',
 text(o, 0.5, 9.4, 'To scale. Walk in at the left and down to the water.', 2.9, 'start', italic=True, fill=SOFT)
 label(240, 16.0, ['1 · IN HERE', 'a few steps up to the', 'platform, then down 11 feet'])
 label(206, 16.0, ['2 · THE FIRST LANDING', '35 feet from stair to stair,', 'roofed only at the corners'], 202.5, -11.7)
-label(155, 16.0, ['3 · DOWN, STOREY BY STOREY', '“about 11 feet 6 inches” floor to', 'floor; every fifth step double width'], 153, -22.9)
-label(98, 16.0, ['4 · THE OCTAGONAL WELL', '“fully 53 feet” from its frieze down. In', '1874 the winter water stood here'], 48, -42)
+label(155, 16.0, ['3 · DOWN, STOREY BY STOREY', '“about 11 feet 6 inches” floor to', 'floor; every fifth step double width'], 149, -22.9)
+label(83, 16.0, ['4 · THE OCTAGONAL WELL', '“fully 53 feet” from its frieze down. In', '1874 the winter water stood here'], 48, -42)
 label(31, 16.0, ['5 · THE DRAW-WELL', 'the water “drawn up in', 'skins, by bullocks”'], 11, -42)
 # scale bars
 sx, sy = X(253.6), 95.2

@@ -3,7 +3,7 @@ Outline: India as India claims it, Natural Earth 5.1.1, India point of view (pub
 Lambert conformal conic (12 and 30 N), at 1:26,500,000. The half-hour lines are our calculation: NOAA's sunrise equations with the
 Sun's declination and the equation of time for 15 August (the same to the minute in 2027, 2030 and 2035), sea-level horizon
 (-0.833 degrees), IST = UTC + 5.30. The three times are those of p09_small.py: east tip (27.995 N 97.362 E) 4.30, New Delhi 5.50,
-west tip (23.613 N 68.143 E) 6.32. Usage: p09_sunrise.py out.svg (SIZE=WxH in mm)."""
+west tip (23.613 N 68.143 E) 6.33 (rounded to the nearest minute). Usage: p09_sunrise.py out.svg (SIZE=WxH in mm)."""
 import json, math, os, sys
 from common import *
 OUT = sys.argv[1]
@@ -65,7 +65,7 @@ o.append(f'<path d="{d}" fill="none" stroke="{INK}" stroke-width="0.45"/>')
 # the lines, a little past the coast at each end, with their times
 def inside_span(t):
     xs = [la for la in LATS]; return xs
-for t, lab, la0, la1, up in ((300, '5.00', 20.6, 28.2, 0), (330, '5.30', 15.4, 29.6, 0), (360, '6.00', 8.7, 35.6, 0), (390, '6.30', 21.9, 25.4, 1)):
+for t, lab, la0, la1, up in ((300, '5.00', 20.6, 28.2, 0), (330, '5.30', 15.4, 36.1, 0), (360, '6.00', 8.7, 35.6, 0), (390, '6.30', 21.9, 25.4, 1)):
     pts = [pr(la0 + (la1 - la0) * k / 40, lon_at(la0 + (la1 - la0) * k / 40, t)) for k in range(41)]
     o.append(f'<polyline points="{P(pts)}" fill="none" stroke="{RED}" stroke-width="0.55"/>')
     x, y = pts[-1] if up else pts[0]
@@ -88,11 +88,11 @@ def lead(la, lo, *pts):
     x, y = pr(la, lo)
     o.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="1.1" fill="{RED}" stroke="#fff" stroke-width="0.3"/><polyline points="{x:.2f},{y:.2f} {P(pts)}" fill="none" stroke="{RED}" stroke-width="0.35"/>')
 lead(28.621, 77.215, (105.0, 29.6))
-clock(117, 23.0, 12.8, 5, 50, 'NEW DELHI', 'the capital', '5.50 a.m.', 'sunset 7.00 p.m.')
+clock(117, 23.0, 12.8, 5, 50, 'NEW DELHI', 'the capital', '5.50 a.m.', 'sunset 7.01 p.m.')
 lead(27.995, 97.362, (135.0, 75.0))
-clock(135.6, 98, 12.8, 4, 30, 'THE EASTERN TIP', 'Arunachal Pradesh', '4.30 a.m.', 'sunset 5.39 p.m.')
+clock(135.6, 98, 12.8, 4, 30, 'THE EASTERN TIP', 'Arunachal Pradesh', '4.30 a.m.', 'sunset 5.40 p.m.')
 lead(23.613, 68.143, (15.0, 89.0))
-clock(14.6, 112, 12.8, 6, 32, 'THE WESTERN TIP', 'Kutch, Gujarat', '6.32 a.m.', 'sunset 7.30 p.m.')
+clock(14.6, 112, 12.8, 6, 33, 'THE WESTERN TIP', 'Kutch, Gujarat', '6.33 a.m.', 'sunset 7.31 p.m.')
 text(o, 0.5, 4.2, 'SUNRISE ON INDEPENDENCE DAY', 3.4, 'start', fam='Oswald', weight=600, fill=RED, ls=0.5)
 for k, s_ in enumerate(('The red lines join the places where the', 'sun comes up at the same time on 15 August.', 'The paler the ground, the earlier.')): text(o, 0.5, 9.0 + k * 3.9, s_, 2.95, 'start', italic=True)
 finish(o, OUT, 'p09_sunrise')

@@ -116,7 +116,8 @@
       "gap": 0.75,
       "dropcap": false,
       "indent": false,
-      "justify": false
+      "justify": false,
+      "hyphens": false
      }
     },
     {
@@ -434,6 +435,7 @@
       "dropcap": false,
       "indent": false,
       "justify": false,
+      "hyphens": false,
       "text": "“At this solemn moment when the people of India, through suffering and sacrifice, have secured freedom, I .........., a member of the Constituent Assembly of India, do dedicate myself in all humility to the service of India and her people to the end that this ancient land attain her rightful and honoured place in the world and make her full and willing contribution to the promotion of world peace and the welfare of mankind.”"
      }
     },
@@ -849,7 +851,7 @@
       "x": 14,
       "y": 90.5,
       "w": 96,
-      "h": 56.16999999999999,
+      "h": 60.16999999999999,
       "columns": 2,
       "gutter": 4,
       "size": 9.5,
@@ -862,9 +864,9 @@
     {
      "add": {
       "type": "image",
-      "x": 10.15,
-      "y": 151.51999999999998,
-      "w": 103.7,
+      "x": 10.3,
+      "y": 151.36999999999998,
+      "w": 103.4,
       "h": 52,
       "fit": "cover",
       "treatment": "none",
@@ -872,7 +874,7 @@
       "caption": "",
       "credit": "",
       "src": "issues/008-india/images/p03-hedge.jpg",
-      "naturalW": 1225,
+      "naturalW": 1221,
       "naturalH": 614
      }
     },
@@ -918,7 +920,7 @@
       "x": 118,
       "y": 90.5,
       "w": 96,
-      "h": 68.16999999999999,
+      "h": 62.16999999999999,
       "columns": 2,
       "gutter": 4,
       "size": 9.5,
@@ -931,18 +933,18 @@
     {
      "add": {
       "type": "image",
-      "x": 118,
-      "y": 160.67,
-      "w": 96,
-      "h": 40,
+      "x": 114.3,
+      "y": 153.36999999999998,
+      "w": 103.4,
+      "h": 50,
       "fit": "cover",
       "treatment": "none",
       "showCaption": false,
       "caption": "",
       "credit": "",
       "src": "issues/008-india/images/p03-rocket.jpg",
-      "naturalW": 1134,
-      "naturalH": 472
+      "naturalW": 1221,
+      "naturalH": 591
      }
     },
     {
@@ -1069,18 +1071,18 @@
     {
      "add": {
       "type": "image",
-      "x": 14,
-      "y": 283.34,
-      "w": 96,
-      "h": 48,
+      "x": 10.3,
+      "y": 282.03999999999996,
+      "w": 103.4,
+      "h": 52,
       "fit": "cover",
       "treatment": "none",
       "showCaption": false,
       "caption": "",
       "credit": "",
       "src": "issues/008-india/images/p03-pillar.jpg",
-      "naturalW": 1134,
-      "naturalH": 567
+      "naturalW": 1221,
+      "naturalH": 614
      }
     },
     {
@@ -1125,7 +1127,7 @@
       "x": 118,
       "y": 221.17,
       "w": 96,
-      "h": 60.16999999999999,
+      "h": 64.16999999999999,
       "columns": 2,
       "gutter": 4,
       "size": 9.5,
@@ -1138,9 +1140,9 @@
     {
      "add": {
       "type": "image",
-      "x": 118,
-      "y": 283.34,
-      "w": 96,
+      "x": 114.3,
+      "y": 286.03999999999996,
+      "w": 103.4,
       "h": 48,
       "fit": "cover",
       "treatment": "none",
@@ -1148,7 +1150,7 @@
       "caption": "",
       "credit": "",
       "src": "issues/008-india/images/p03-lonar.jpg",
-      "naturalW": 1134,
+      "naturalW": 1221,
       "naturalH": 567
      }
     },
@@ -1525,8 +1527,8 @@
       "y": 362,
       "w": 154,
       "h": 30,
-      "size": 16.5,
-      "text": "“To preserve my brains I want food and this is now my first consideration.”",
+      "size": 18,
+      "text": "“To preserve my brains I want food\nand this is now my first consideration.”",
       "attribution": "Ramanujan to Hardy, 27 February 1913"
      }
     },
@@ -1549,7 +1551,7 @@
       "w": 72,
       "h": 10,
       "color": "#B5121B",
-      "text": "ANOTHER LETTER · DACCA TO BERLIN, 1924"
+      "text": "ANOTHER LETTER · DACCA, 1924"
      }
     },
     {
@@ -2015,10 +2017,10 @@
      "add": {
       "type": "headline",
       "x": 115.33,
-      "y": 429,
+      "y": 433,
       "w": 140,
-      "h": 36,
-      "size": 62,
+      "h": 32,
+      "size": 58,
       "font": "label",
       "text": "9 8 7 6 5 4 3 2 1"
      }
@@ -2162,7 +2164,7 @@
       "x": 10,
       "y": 325,
       "w": 101.33,
-      "h": 94,
+      "h": 98.6,
       "fill": "#f3eee2",
       "border": 0
      }
@@ -2196,11 +2198,11 @@
       "x": 14,
       "y": 358,
       "w": 93.33,
-      "h": 60,
+      "h": 64,
       "columns": 2,
       "gutter": 4,
-      "size": 9.8,
-      "leading": 1.4,
+      "size": 10.4,
+      "leading": 1.42,
       "justify": false,
       "dropcap": false,
       "text": "The stone dates itself with care: the year 1555 of the Vikrama era, the month Māgha, the fifth day of the bright half, a Wednesday. But the books disagreed. The 1874 translation made it A.D. 1498. In 1905 Burgess printed 1558, or A.D. 1502.\nSo we ran the old calendar through modern astronomical tables. In 1555 the day fell on Wednesday 16 January 1499. In 1558 it fell on a Thursday. So the queen’s well was dedicated in January 1499, and the 1558 was probably a misprint."
@@ -2210,15 +2212,15 @@
      "add": {
       "type": "image",
       "x": 10,
-      "y": 423,
+      "y": 427.6,
       "w": 101.33,
-      "h": 42,
+      "h": 37.4,
       "fit": "cover",
       "caption": "The nine planets in the Adalaj well, printed in 1905. Fourth from the left, in Budha’s place, sits the figure Burgess took for the Buddha; sixth, Śukra holds his pots.",
       "credit": "BURGESS, ARCHITECTURE OF AHMADABAD, 1905 · PUBLIC DOMAIN",
       "src": "issues/008-india/images/p07-nava.jpg",
-      "naturalW": 1243,
-      "naturalH": 311
+      "naturalW": 1233,
+      "naturalH": 301
      }
     },
     {
@@ -2405,7 +2407,7 @@
       "dropcap": false,
       "indent": true,
       "justify": false,
-      "text": "India keeps one time from end to end, five and a half hours ahead of Greenwich. But it spans almost thirty degrees of longitude, and the Earth takes four minutes to turn through each. On Independence Day the Sun is up over the eastern tip of Arunachal Pradesh at half past four. In Kutch, by the same clock, there are still two hours of night to go.\nThe tea gardens of Assam found their own answer. By a custom that goes back to the British planters, many have long kept “garden time”, an hour ahead of the rest of the country, so that the day’s picking starts nearer the light. On a garden that keeps it, nine o’clock is eight o’clock at the railway station."
+      "text": "India keeps one time from end to end, five and a half hours ahead of Greenwich. But it spans almost thirty degrees of longitude, and the Earth takes four minutes to turn through each. On Independence Day the Sun is up over the eastern tip of Arunachal Pradesh at half past four. In Kutch, by the same clock, there are still two hours of night to go.\nThe tea gardens of Assam found their own answer. By a custom said to go back to the British planters, many have long kept “garden time”, an hour ahead of the rest of the country, so that the day’s picking starts nearer the light. On a garden that keeps it, nine o’clock is eight o’clock at the railway station."
      }
     },
     {
@@ -2730,7 +2732,7 @@
       "credit": "THOMAS PAAR, ABOUT 1900 · WELLCOME COLLECTION · PUBLIC DOMAIN",
       "src": "issues/008-india/images/p11-paar.jpg",
       "naturalW": 1233,
-      "naturalH": 1605
+      "naturalH": 1620
      }
     },
     {
@@ -3400,11 +3402,12 @@
      "add": {
       "type": "headline",
       "x": 14,
-      "y": 314.5,
+      "y": 314,
       "w": 93.33,
-      "h": 16,
-      "size": 17,
-      "text": "Two women in the Senate House"
+      "h": 17.5,
+      "size": 21,
+      "leading": 1,
+      "text": "Two women\nin the Senate House"
      }
     },
     {
@@ -3557,8 +3560,8 @@
       "caption": "Sake Dean Mahomed (the print spells it Deen), “Shampooing surgeon, Brighton”, with the Royal Pavilion and the sea behind him: a hand-coloured lithograph “drawn on stone from the life” by T. M. Baynes, probably in the 1820s.",
       "credit": "T. M. BAYNES · WELLCOME COLLECTION · PUBLIC DOMAIN",
       "src": "issues/008-india/images/p13-mahomed.jpg",
-      "naturalW": 1508,
-      "naturalH": 1983
+      "naturalW": 1233,
+      "naturalH": 1984
      }
     },
     {
@@ -3612,7 +3615,7 @@
       "w": 312,
       "h": 15,
       "text": "THE TABLE",
-      "sub": "Akbar’s kitchen, a khichri for seven, a kitcherie of 1852, the month ahead and what things cost"
+      "sub": "Akbar’s kitchen, a khichri of seven dishes, a kitcherie of 1852, the month ahead and what things cost"
      }
     },
     {
@@ -3800,7 +3803,7 @@
       "dropcap": false,
       "indent": false,
       "justify": false,
-      "text": "Monday 2 August. A partial eclipse of the Sun, late in the afternoon, seen over most of India, though not in the far north-east. In Delhi it lasts from 3.54 to 5.03 p.m.; at Kanyakumari, from 4.02 to 5.52, when three-fifths of the Sun’s width is hidden. Look only through proper eclipse glasses. In Egypt the eclipse is total: at Luxor the Sun is gone for more than six minutes.\nFriday 13 August. The Perseid meteors are at their best around now. Look in the small hours of the 13th and the 14th, after the Moon has set (about 2 and 3 a.m. in Delhi), if the monsoon clouds allow.\nSunday 15 August. Independence Day, eighty years to the day since the midnight on page 1. Milad-un-Nabi, the Prophet’s birthday, may fall on the same Sunday, if the Moon is sighted in time, and so does Parsi New Year: three holidays at once and, for central government staff, no day off in lieu.\nNext month: Ganesh Chaturthi on Saturday 4 September, and Onam on Sunday 12 September."
+      "text": "Monday 2 August. A partial eclipse of the Sun, late in the afternoon, seen over most of India, though not in the far north-east. In Delhi it lasts from 3.54 to 5.03 p.m.; at Kanyakumari, from 4.02 to 5.52, when three-fifths of the Sun’s width is hidden. Look only through proper eclipse glasses. In Egypt the eclipse is total: at Luxor the Sun is gone for more than six minutes.\nFriday 13 August. The Perseid meteors are at their best around now. Look in the small hours of the 13th and the 14th, after the Moon has set (about 2 and 3 a.m. in Delhi), if the monsoon clouds allow.\nSunday 15 August. Independence Day, eighty years to the day since the midnight on page 1. Parsi New Year falls on it too, and Milad-un-Nabi, the Prophet’s birthday, may, if the Moon is sighted in time. That would be three holidays on one Sunday and, for central government staff, no day off in lieu.\nNext month: Ganesh Chaturthi on Saturday 4 September, and Onam on Sunday 12 September."
      }
     },
     {
@@ -3822,131 +3825,41 @@
       "w": 95.33,
       "h": 6,
       "color": "ink",
-      "text": "WHAT THINGS COST, THEN AND NOW"
+      "text": "WHAT A DAY’S PAY BUYS, THEN AND NOW"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 223.67,
+      "y": 345.5,
+      "w": 95.33,
+      "h": 79,
+      "fit": "cover",
+      "treatment": "none",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/008-india/images/p14-dayspay.jpg",
+      "naturalW": 1126,
+      "naturalH": 933
      }
     },
     {
      "add": {
       "type": "body",
-      "x": 260.66999999999996,
-      "y": 345.5,
-      "w": 27,
-      "h": 9,
+      "x": 223.67,
+      "y": 426,
+      "w": 95.33,
+      "h": 38,
       "columns": 1,
       "size": 8.4,
-      "leading": 1.2,
-      "gap": 0,
+      "leading": 1.28,
+      "gap": 0.25,
       "dropcap": false,
       "indent": false,
       "justify": false,
-      "color": "#6b665c",
-      "text": "the 1590s,\ndáms a man"
-     }
-    },
-    {
-     "add": {
-      "type": "body",
-      "x": 290.66999999999996,
-      "y": 345.5,
-      "w": 29,
-      "h": 9,
-      "columns": 1,
-      "size": 8.4,
-      "leading": 1.2,
-      "gap": 0,
-      "dropcap": false,
-      "indent": false,
-      "justify": false,
-      "color": "#6b665c",
-      "text": "29 December 2026,\nrupees a kilo"
-     }
-    },
-    {
-     "add": {
-      "type": "rule",
-      "x": 223.67,
-      "y": 354.5,
-      "w": 95.33,
-      "h": 1,
-      "thickness": 0.3
-     }
-    },
-    {
-     "add": {
-      "type": "body",
-      "x": 223.67,
-      "y": 356.5,
-      "w": 35,
-      "h": 73,
-      "columns": 1,
-      "size": 10,
-      "leading": 1.36,
-      "gap": 0,
-      "dropcap": false,
-      "indent": false,
-      "justify": false,
-      "text": "Wheat\nMung dal\nRice\nMilk\nGhee\nA goose\nA duck\nWheat flour\nTur dal\nSugar\nPotatoes\nOnions\nTomatoes\nLoose tea\nMustard oil"
-     }
-    },
-    {
-     "add": {
-      "type": "body",
-      "x": 260.66999999999996,
-      "y": 356.5,
-      "w": 27,
-      "h": 73,
-      "columns": 1,
-      "size": 10,
-      "leading": 1.36,
-      "gap": 0,
-      "dropcap": false,
-      "indent": false,
-      "justify": false,
-      "text": "12\n18\n100\n25\n105\n20\n40\n·\n·\n·\n·\n·\n·\n·\n·"
-     }
-    },
-    {
-     "add": {
-      "type": "body",
-      "x": 290.66999999999996,
-      "y": 356.5,
-      "w": 28,
-      "h": 73,
-      "columns": 1,
-      "size": 10,
-      "leading": 1.36,
-      "gap": 0,
-      "dropcap": false,
-      "indent": false,
-      "justify": false,
-      "text": "33\n116\n48\n·\n·\n·\n·\n38\n137\n61\n22\n42\n32\n275\n225"
-     }
-    },
-    {
-     "add": {
-      "type": "rule",
-      "x": 223.67,
-      "y": 430.5,
-      "w": 95.33,
-      "h": 1,
-      "thickness": 0.3
-     }
-    },
-    {
-     "add": {
-      "type": "body",
-      "x": 223.67,
-      "y": 432.5,
-      "w": 95.33,
-      "h": 31.5,
-      "columns": 1,
-      "size": 8.6,
-      "leading": 1.3,
-      "gap": 0.3,
-      "dropcap": false,
-      "indent": false,
-      "justify": false,
-      "text": "Then: Abu’l-Fazl’s list, made “for the information of future enquirers”, which is us. Forty dáms made a rupee; a man was the large weight of the day; birds are by the piece.\nNow: average shop prices, from the government’s survey. A day’s work at Delhi’s minimum wage, ₹710 since April 2025, buys nearly fifteen kilos of rice. A US dollar was worth ₹93.64."
+      "text": "A labourer on the emperor’s building works earned two dáms a day. Abu’l-Fazl set that down, and the average prices “for the information of future enquirers”, which is us. A man, his big weight, was about 25 kilos; the rice is his cheapest, the flour his coarser kind.\nNow: Delhi’s minimum wage for unskilled work, ₹710 a day since April 2025, and the government’s average shop prices for 29 December 2026. The oil is mustard. A US dollar was worth ₹93.64.\nNo potato, tomato or chilli is on his list: all three came from the Americas."
      }
     }
    ]
@@ -4155,7 +4068,7 @@
       "dropcap": false,
       "indent": false,
       "justify": false,
-      "text": "Try 1947, the year on page 1, and 1729, the taxi on page 4. One of them takes the longest road of all. With three digits, every number ends at 495.\nAnd a legend often told about chess: its inventor asked for one grain of rice on the first square, two on the second, four on the third, doubling every square to the sixty-fourth. The whole board comes to 18,446,744,073,709,551,615 grains."
+      "text": "Try 1947, the year on page 1, and 1729, the taxi on page 4. One of them takes the longest road of all. With three digits, not all the same, every number ends at 495.\nAnd a legend often told about chess: its inventor asked for one grain of rice on the first square, two on the second, four on the third, doubling every square to the sixty-fourth. The whole board comes to 18,446,744,073,709,551,615 grains."
      }
     },
     {
@@ -4212,7 +4125,7 @@
       "indent": false,
       "justify": false,
       "rotate": 180,
-      "text": "1. Calcutta (page 2). 2. Peak XV (page 10). 3. On a rosary of 100 beads, a bead every hundredth pace (page 11). 4. Five: 10,000 paces at 2,000 to the mile. 5. The roots of living trees (page 5). 6. Twenty-two feet (page 5). 7. Fifty (page 6). 8. 1729 (page 4). 9. Her bangles (page 12). 10. Brighton (page 13). 11. Frogs (page 3). 12. Seven (page 14). 13. Two hours and two minutes (page 9). 14. Henry Yule (pages 5, 11 and 13).\n6174: 1947 takes five steps (8262, 6354, 3087, 8352, 6174). 1729 takes seven, the most there is (8442, 5994, 5355, 1998, 8082, 8532, 6174)."
+      "text": "1. Calcutta (page 2). 2. Peak XV (page 10). 3. On a rosary of 100 beads, a bead every hundredth pace (page 11). 4. Five: 10,000 paces at 2,000 to the mile. 5. The roots of living trees (page 5). 6. Twenty-two feet (page 5). 7. Fifty (page 6). 8. 1729 (page 4). 9. Her bangles (page 12). 10. Brighton (page 13). 11. Frogs (page 3). 12. Seven (page 14). 13. Two hours and three minutes (page 9). 14. Henry Yule (pages 5, 11 and 13).\n6174: 1947 takes five steps (8262, 6354, 3087, 8352, 6174). 1729 takes seven, the most there is (8442, 5994, 5355, 1998, 8082, 8532, 6174)."
      }
     },
     {
@@ -4282,7 +4195,7 @@
       "x": 10,
       "y": 77,
       "w": 206.67,
-      "h": 133,
+      "h": 124,
       "fit": "cover",
       "treatment": "none",
       "caption": "Mombasa in 1905: an old wall with a small domed turret above the water, and a leafless baobab on the slope below. The photographer’s album calls it simply “Mombasa”. Photograph by the Hon. Geoffrey L. Parsons.",
@@ -4294,54 +4207,9 @@
     },
     {
      "add": {
-      "type": "image",
-      "x": 10,
-      "y": 214,
-      "w": 80,
-      "h": 58,
-      "fit": "cover",
-      "treatment": "none",
-      "caption": "Krapf’s own account of 3 December 1849, in his Travels, Boston, 1860, page 442. The red bar is ours.",
-      "credit": "PUBLIC DOMAIN",
-      "src": "issues/008-india/images/p16-krapf.jpg",
-      "naturalW": 973,
-      "naturalH": 594
-     }
-    },
-    {
-     "add": {
-      "type": "headline",
-      "x": 95,
-      "y": 214,
-      "w": 121.66999999999999,
-      "h": 7,
-      "size": 15,
-      "leading": 1,
-      "text": "Snow on the equator"
-     }
-    },
-    {
-     "add": {
-      "type": "body",
-      "x": 95,
-      "y": 222,
-      "w": 121.66999999999999,
-      "h": 50,
-      "columns": 1,
-      "size": 10.1,
-      "leading": 1.42,
-      "gap": 0,
-      "dropcap": false,
-      "indent": false,
-      "justify": false,
-      "text": "On 3 December 1849, leaving Kitui, the missionary Johann Ludwig Krapf saw the mountain the chief Kivoi had told him of: “two large horns or pillars, as it were, rising over an enormous mountain … covered with a white substance.” Snow, so near the equator? In London, W. D. Cooley, who doubted it, dismissed Krapf’s “wretchedly jejune account”. Fifty years later Halford Mackinder, with an Alpine guide and a porter from Courmayeur, cut steps across a glacier for three hours, and at noon on 13 September 1899 stood on the summit. “There was no snow there,” he wrote."
-     }
-    },
-    {
-     "add": {
       "type": "rule",
       "x": 10,
-      "y": 273.5,
+      "y": 204.5,
       "w": 206.67,
       "h": 1,
       "orientation": "horizontal",
@@ -4350,28 +4218,12 @@
     },
     {
      "add": {
-      "type": "image",
-      "x": 136.67,
-      "y": 276,
-      "w": 80,
-      "h": 58,
-      "fit": "cover",
-      "treatment": "none",
-      "caption": "The crossing of 1498, after the journal and its editor E. G. Ravenstein.",
-      "credit": "DRAWING: THE WORLD POST",
-      "src": "issues/008-india/images/p16-crossing.jpg",
-      "naturalW": 945,
-      "naturalH": 576
-     }
-    },
-    {
-     "add": {
       "type": "headline",
       "x": 10,
-      "y": 276,
-      "w": 121.66999999999999,
-      "h": 7,
-      "size": 15,
+      "y": 208,
+      "w": 79.66999999999999,
+      "h": 9,
+      "size": 21,
       "leading": 1,
       "text": "The pilot from Malindi"
      }
@@ -4380,24 +4232,40 @@
      "add": {
       "type": "body",
       "x": 10,
-      "y": 284,
-      "w": 121.66999999999999,
-      "h": 50,
+      "y": 219,
+      "w": 79.66999999999999,
+      "h": 76,
       "columns": 1,
-      "size": 10.1,
-      "leading": 1.42,
       "gap": 0,
       "dropcap": false,
       "indent": false,
       "justify": false,
+      "size": 10.4,
+      "leading": 1.44,
       "text": "In April 1498 Vasco da Gama’s ships anchored off Malindi, on what is now the coast of Kenya. The king sent cloves, cumin, ginger, nutmeg and pepper, and came out to see them, seated beneath a round sunshade of crimson satin, to the music of “two trumpets of ivory, richly carved, and of the size of a man”. He also gave them a pilot. On 24 April the fleet sailed; five days out, they saw the North Star again. After twenty-three days with no land in sight, lofty mountains rose ahead, and the pilot knew them: they stood above Calicut. He was, the old chroniclers say, a man from Gujarat."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 94.66999999999999,
+      "y": 208,
+      "w": 122,
+      "h": 81.5,
+      "fit": "cover",
+      "treatment": "none",
+      "caption": "The crossing of 1498, after the journal and its editor E. G. Ravenstein.",
+      "credit": "DRAWING: THE WORLD POST",
+      "src": "issues/008-india/images/p16-crossing.jpg",
+      "naturalW": 1441,
+      "naturalH": 904
      }
     },
     {
      "add": {
       "type": "rule",
       "x": 10,
-      "y": 335.5,
+      "y": 296.5,
       "w": 206.67,
       "h": 1,
       "orientation": "horizontal",
@@ -4408,26 +4276,82 @@
      "add": {
       "type": "image",
       "x": 10,
-      "y": 338,
-      "w": 80,
-      "h": 58,
-      "fit": "cover",
+      "y": 300,
+      "w": 65.56,
+      "h": 52.9,
+      "fit": "contain",
       "treatment": "none",
-      "caption": "The siege month by month, drawn for the paper from Patterson, 1907, and Guillain, 1856.",
-      "credit": "DRAWING: THE WORLD POST",
-      "src": "issues/008-india/images/p16-siege.jpg",
-      "naturalW": 969,
-      "naturalH": 591
+      "caption": "Krapf’s own account of 3 December 1849, in his Travels, Boston, 1860, page 442. The red bar is ours.",
+      "credit": "PUBLIC DOMAIN",
+      "src": "issues/008-india/images/p16-krapf.jpg",
+      "naturalW": 804,
+      "naturalH": 490
      }
     },
     {
      "add": {
       "type": "headline",
-      "x": 95,
-      "y": 338,
-      "w": 121.66999999999999,
-      "h": 7,
-      "size": 15,
+      "x": 10,
+      "y": 355,
+      "w": 65.56,
+      "h": 8,
+      "size": 16,
+      "leading": 1,
+      "text": "Snow on the equator"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 364,
+      "w": 65.56,
+      "h": 93,
+      "columns": 1,
+      "gap": 0,
+      "dropcap": false,
+      "indent": false,
+      "justify": false,
+      "size": 9.9,
+      "leading": 1.42,
+      "text": "On 3 December 1849, leaving Kitui, the missionary Johann Ludwig Krapf saw the mountain the chief Kivoi had told him of: “two large horns or pillars, as it were, rising over an enormous mountain … covered with a white substance.” Snow, so near the equator? In London, W. D. Cooley, who doubted it, dismissed Krapf’s “wretchedly jejune account”. Fifty years later Halford Mackinder, with an Alpine guide and a porter from Courmayeur, cut steps across a glacier for three hours, and at noon on 13 September 1899 stood on the summit. “There was no snow there,” he wrote."
+     }
+    },
+    {
+     "add": {
+      "type": "rule",
+      "x": 78.06,
+      "y": 300,
+      "w": 1,
+      "h": 157,
+      "orientation": "v",
+      "thickness": 0.2
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 80.56,
+      "y": 300,
+      "w": 65.56,
+      "h": 52.9,
+      "fit": "contain",
+      "treatment": "none",
+      "caption": "The siege month by month, drawn for the paper from Patterson, 1907, and Guillain, 1856.",
+      "credit": "DRAWING: THE WORLD POST",
+      "src": "issues/008-india/images/p16-siege.jpg",
+      "naturalW": 774,
+      "naturalH": 476
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 80.56,
+      "y": 355,
+      "w": 65.56,
+      "h": 8,
+      "size": 16,
       "leading": 1,
       "text": "Two days too late"
      }
@@ -4435,55 +4359,55 @@
     {
      "add": {
       "type": "body",
-      "x": 95,
-      "y": 346,
-      "w": 121.66999999999999,
-      "h": 50,
+      "x": 80.56,
+      "y": 364,
+      "w": 65.56,
+      "h": 93,
       "columns": 1,
-      "size": 10.1,
-      "leading": 1.42,
       "gap": 0,
       "dropcap": false,
       "indent": false,
       "justify": false,
+      "size": 9.9,
+      "leading": 1.42,
       "text": "About 1593 the Portuguese built a fortress above the harbour of Mombasa, a town on an island, and named it for Jesus; in 1907 the inscription that says so was still over the main entrance. From 15 March 1696 a fleet from Oman closed round the island, and the little garrison held out in the fort for thirty-three months, through plague, treachery and famine, until the last defenders fell in December 1698. “It is pathetic to read,” wrote the railway engineer J. H. Patterson in 1907, “that only two days later a large Portuguese fleet appeared off the harbour, bringing the long-looked-for reinforcements.”"
      }
     },
     {
      "add": {
       "type": "rule",
-      "x": 10,
-      "y": 397.5,
-      "w": 206.67,
-      "h": 1,
-      "orientation": "horizontal",
-      "thickness": 0.3
+      "x": 148.62,
+      "y": 300,
+      "w": 1,
+      "h": 157,
+      "orientation": "v",
+      "thickness": 0.2
      }
     },
     {
      "add": {
       "type": "image",
-      "x": 136.67,
-      "y": 400,
-      "w": 80,
-      "h": 58,
-      "fit": "cover",
+      "x": 151.12,
+      "y": 300,
+      "w": 65.56,
+      "h": 52.9,
+      "fit": "contain",
       "treatment": "none",
       "caption": "“The tent from which Jemadar Ungan Singh was carried off”: Tsavo, as Patterson printed it in 1907.",
       "credit": "J. H. PATTERSON, 1907 · PUBLIC DOMAIN",
       "src": "issues/008-india/images/p16-tent.jpg",
-      "naturalW": 974,
-      "naturalH": 594
+      "naturalW": 804,
+      "naturalH": 490
      }
     },
     {
      "add": {
       "type": "headline",
-      "x": 10,
-      "y": 400,
-      "w": 121.66999999999999,
-      "h": 7,
-      "size": 15,
+      "x": 151.12,
+      "y": 355,
+      "w": 65.56,
+      "h": 8,
+      "size": 16,
       "leading": 1,
       "text": "A bowl from Tsavo"
      }
@@ -4491,17 +4415,17 @@
     {
      "add": {
       "type": "body",
-      "x": 10,
-      "y": 408,
-      "w": 121.66999999999999,
-      "h": 50,
+      "x": 151.12,
+      "y": 364,
+      "w": 65.56,
+      "h": 93,
       "columns": 1,
-      "size": 10.1,
-      "leading": 1.42,
       "gap": 0,
       "dropcap": false,
       "indent": false,
       "justify": false,
+      "size": 9.9,
+      "leading": 1.42,
       "text": "In 1898 the Uganda Railway was being built through Tsavo, many of its workmen from India. For over nine months, in the workmen’s own words, two lions “nightly broke into our tents and took our fellow-workers from our side”. That December they brought the works to a standstill for about three weeks, until that same Patterson shot both. He counted twenty-eight Indian workers killed, and “scores” of Africans “of whom no official record was kept”; in 1926 he put the dead at 135. The men gave him a silver bowl: “We, your Overseer, Timekeepers, Mistaris and Workmen, present you with this bowl as a token of our gratitude”."
      }
     },

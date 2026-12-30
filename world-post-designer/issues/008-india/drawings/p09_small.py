@@ -64,8 +64,8 @@ else:
         text(o, tx, cy + 2.6, t1, 5.2, 'start', 'Oswald', 600, RED, ls=0.2)
         text(o, tx, cy + 6.2, t2, 2.4, 'start', 'Newsreader', 400, INK, italic=True)
     step = W / 3
-    clock(11.0, 20.5, 10.5, 4, 30, 'THE EASTERN TIP', 'Arunachal Pradesh', '4.30 a.m.', 'sunset 5.39 p.m.')
-    clock(11.0 + step, 20.5, 10.5, 5, 50, 'NEW DELHI', 'the capital', '5.50 a.m.', 'sunset 7.00 p.m.')
-    clock(11.0 + 2 * step, 20.5, 10.5, 6, 32, 'THE WESTERN TIP', 'Kutch, Gujarat', '6.32 a.m.', 'sunset 7.30 p.m.')
+    clock(11.0, 20.5, 10.5, 4, 30, 'THE EASTERN TIP', 'Arunachal Pradesh', '4.30 a.m.', 'sunset 5.40 p.m.')
+    clock(11.0 + step, 20.5, 10.5, 5, 50, 'NEW DELHI', 'the capital', '5.50 a.m.', 'sunset 7.01 p.m.')
+    clock(11.0 + 2 * step, 20.5, 10.5, 6, 33, 'THE WESTERN TIP', 'Kutch, Gujarat', '6.33 a.m.', 'sunset 7.31 p.m.')
     text(o, W / 2, H - 1.2, 'Our calculation, for a level horizon, Indian Standard Time', 2.0, 'middle', 'Newsreader', 400, SOFT, italic=True)
     finish(o, OUT, 'p09_clock')

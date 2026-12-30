@@ -211,7 +211,7 @@ Round one confirmed (F-regulars.md Part D): the OM number, the date of 16 July 2
   - Sunsets on 2 August [our calculation, V4_almanac.py]: Delhi 19:11, Mumbai 19:13, Kolkata 18:17, Chennai 18:35.
   - So the eclipse ends between 53 minutes (Chennai) and over two hours (Delhi) before sunset.
 - The other cities (same method): Kanyakumari 16:02–17:00–17:52, magnitude 0.613; Bengaluru 15:59–16:53–17:43, 0.493; Ahmedabad 15:45–16:35–17:22, 0.350; Srinagar 15:49–16:18–16:46, 0.106; Guwahati 16:26–16:40–16:53, 0.028.
-- The eclipse is partial everywhere in India: the deepest is in the far south (Kanyakumari, 61% of the diameter), the shallowest in the north-east.
+- [Corrected in V6: the far north-east misses it, because the Sun sets there first.] The eclipse is partial in most of India: the deepest is in the far south (Kanyakumari, 61% of the diameter), the shallowest in the north-east.
 
 Round one confirmed (F-regulars.md Part D, eclipse table): F's PyEphem times and magnitudes agree with NASA's elements to within one minute and 0.01; the small differences are rounding. F's "over six minutes of totality near Luxor" is confirmed: 6m20s at Luxor, 6m23s at greatest duration. Added: the path countries, Saros 136, obscurations, and that the Sun stays up.
 

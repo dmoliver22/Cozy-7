@@ -1,4 +1,4 @@
-// Issue 008 · page 16 · NEXT MONTH, the back page: Kenya next, in four strips; a clarification to Issue 007's back page;
+// Issue 008 · page 16 · NEXT MONTH, the back page: Kenya next, the pilot's crossing above three short columns; a clarification to Issue 007's back page;
 // letters; subscribe; how the paper is made. Kenya down the left four columns, the house notes down the right, behind a rule.
 // Sources, read directly (research_notes/next-kenya.md has the passages and tags):
 //   Snow: J. L. Krapf, Travels, Researches, and Missionary Labors (Boston, 1860), p. 442, page image: Kivoi, "the chief"; "on
@@ -39,7 +39,6 @@
 //     minutes' silence, then Nehru. Page 1 of this issue tells it in that order.
 const R = 220.67, RW = 101.33;          // the house column
 const LW = 206.67;                      // Kenya, columns 1-4
-const PW = 80, PH = 58, TW = LW - PW - 5;
 const small = { columns: 1, size: 9.4, leading: 1.4, gap: 0.4, dropcap: false, indent: false, justify: false };
 
 const strips = [
@@ -72,19 +71,27 @@ const colophon = `Every story here is researched from the record: the documents 
 The pictures are in the public domain or under open licences, chiefly from the Wellcome Collection and the Internet Archive; the newest photograph was printed in 1931. The maps and diagrams are drawn for the paper, from Natural Earth and GeoNames (CC BY).
 The chief sources: the Constituent Assembly’s record of 14 August 1947; Ramanujan’s Collected Papers, 1927; Epigraphia Indica, 1892; Burrard and Hayden, 1907; Montgomerie, 1868; Caroline Dall, 1888; Hobson-Jobson, 1886 and 1903; and the Ain-i-Akbari, in Blochmann’s translation of 1873. Only the two panels on page 14 are dated. Readers who want the full notes can ask.`;
 
-const SY = 214, SG = 4;                 // the four strips
-const strip = ([title, img, caption, credit, text], i) => {
-  const y = SY + i * (PH + SG);
-  const picLeft = i % 2 === 0;
-  const px = picLeft ? 10 : 10 + LW - PW;
-  const tx = picLeft ? 10 + PW + 5 : 10;
+const [snow, pilot, fort, bowl] = strips;
+const bodyOf = { columns: 1, gap: 0, dropcap: false, indent: false, justify: false };
+// the lead: the pilot, with the crossing drawn large
+const PY = 208, MW = 122, MH = 76.5;
+const lead = [
+  { add: { type: 'rule', x: 10, y: PY - 3.5, w: LW, h: 1, orientation: 'horizontal', thickness: 0.3 } },
+  { add: { type: 'headline', x: 10, y: PY, w: LW - MW - 5, h: 9, size: 21, leading: 1.0, text: pilot[0] } },
+  { add: { type: 'body', x: 10, y: PY + 11, w: LW - MW - 5, h: 76, ...bodyOf, size: 10.4, leading: 1.44, text: pilot[4] } },
+  { add: { type: 'image', x: 10 + LW - MW, y: PY, w: MW, h: MH + 5, img: pilot[1], fit: 'cover', treatment: 'none', caption: pilot[2], credit: pilot[3] } },
+];
+// and three across the foot
+const TY = 300, TG = 5, C3 = +((LW - 2 * TG) / 3).toFixed(2), IH = 40.3;
+const three = [snow, fort, bowl].flatMap(([title, img, caption, credit, text], i) => {
+  const x = +(10 + i * (C3 + TG)).toFixed(2);
   return [
-    ...(i ? [{ add: { type: 'rule', x: 10, y: y - SG / 2 - 0.5, w: LW, h: 1, orientation: 'horizontal', thickness: 0.3 } }] : []),
-    { add: { type: 'image', x: px, y, w: PW, h: PH, img, fit: 'cover', treatment: 'none', caption, credit } },
-    { add: { type: 'headline', x: tx, y, w: TW, h: 7, size: 15, leading: 1.0, text: title } },
-    { add: { type: 'body', x: tx, y: y + 8, w: TW, h: PH - 8, columns: 1, size: 10.1, leading: 1.42, gap: 0, dropcap: false, indent: false, justify: false, text } }
+    ...(i ? [{ add: { type: 'rule', x: x - TG / 2, y: TY, w: 1, h: 157, orientation: 'v', thickness: 0.2 } }] : []),
+    { add: { type: 'image', x, y: TY, w: C3, h: IH + 12.6, img, fit: 'contain', treatment: 'none', caption, credit } },
+    { add: { type: 'headline', x, y: TY + 55, w: C3, h: 8, size: 16, leading: 1.0, text: title } },
+    { add: { type: 'body', x, y: TY + 64, w: C3, h: 93, ...bodyOf, size: 9.9, leading: 1.42, text } },
   ];
-};
+});
 
 const CY = 38;
 const FW = 29.8, FG = (RW - 6 - 3 * 29.8) / 2, FH = +(29.8 * 475 / 332).toFixed(2);
@@ -99,10 +106,12 @@ export default {
     { add: { type: 'kicker', x: 10, y: 38, w: LW, h: 7, text: 'NEXT MONTH · ISSUE 009 · KENYA', color: 'ink' } },
     { add: { type: 'headline', x: 10, y: 46, w: LW, h: 14, size: 32, leading: 1.0, text: 'Kenya, from the coast to the snow' } },
     { add: { type: 'deck', x: 10, y: 61, w: LW, h: 13.5, text: 'Issue 009 goes to Kenya: snow almost on the equator, a pilot who knew the way to India, a fort that waited for a fleet, and a silver bowl.' } },
-    { add: { type: 'image', x: 10, y: 77, w: LW, h: 133, img: 'p16-mombasa', fit: 'cover', treatment: 'none',
+    { add: { type: 'image', x: 10, y: 77, w: LW, h: 124, img: 'p16-mombasa', fit: 'cover', treatment: 'none',
       caption: 'Mombasa in 1905: an old wall with a small domed turret above the water, and a leafless baobab on the slope below. The photographer’s album calls it simply “Mombasa”. Photograph by the Hon. Geoffrey L. Parsons.',
       credit: 'WELLCOME COLLECTION · PUBLIC DOMAIN' } },
-    ...strips.flatMap(strip),
+    ...lead,
+    { add: { type: 'rule', x: 10, y: TY - 3.5, w: LW, h: 1, orientation: 'horizontal', thickness: 0.3 } },
+    ...three,
     { add: { type: 'body', x: 10, y: 459.5, w: LW, h: 5.5, columns: 1, size: 9.5, gap: 0, dropcap: false, indent: false, justify: false, italic: true, text: also } },
 
     // the rule between Kenya and the house column

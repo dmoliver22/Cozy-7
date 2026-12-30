@@ -147,8 +147,9 @@ o.append(f'<path d="{india_d}" fill="none" stroke="{INK}" stroke-width="0.42"/>'
 for g in loc:
     for ln in lines_of(g):
         pts = line_pts(ln)
+        beyond = max(la for lo, la, *_ in ln) > 35.3        # Natural Earth's "indeterminant frontier", north of Chalunka
         o.append(f'<polyline points="{P(pts)}" fill="none" stroke="#fff" stroke-width="1.0"/>')
-        o.append(f'<polyline points="{P(pts)}" fill="none" stroke="{RED}" stroke-width="0.5" stroke-dasharray="1.4,0.8"/>')
+        o.append(f'<polyline points="{P(pts)}" fill="none" stroke="{RED}" stroke-width="0.5" stroke-dasharray="{"0.7,1.1" if beyond else "1.4,0.8"}"/>')
 for g in lac:
     for ln in lines_of(g):
         pts = line_pts(ln)
@@ -216,7 +217,7 @@ x, y = pr(27.0, 71.2); label(x, y, 'THAR DESERT', 3.4, 'Oswald', 400, SOFT, ls=1
 x, y = pr(23.75, 69.9); label(x, y, 'KUTCH', 2.6, 'Oswald', 400, SOFT, ls=0.8, halo=True, hw=0.7)
 x, y = pr(14.1, 75.45); label(x, y, 'WESTERN GHATS', 2.8, 'Oswald', 400, SOFT, ls=0.8, rotate=-73, halo=True, hw=0.8)
 x, y = pr(26.1, 81.6); label(x, y, 'GANGES PLAIN', 2.9, 'Oswald', 400, SOFT, ls=1.0, rotate=-20, halo=True, hw=0.8)
-for nm, la, lo, rot, big in (('Ganges', 25.05, 86.6, 15, True), ('Brahmaputra', 26.62, 94.0, -24, True), ('Indus', 26.9, 68.4, -62, True),
+for nm, la, lo, rot, big in (('Ganges', 25.05, 86.6, 15, True), ('Brahmaputra', 26.80, 94.65, -24, True), ('Indus', 26.9, 68.4, -62, True),
                               ('Narmada', 22.52, 78.6, -8, False), ('Godavari', 18.7, 80.3, 38, False),
                               ('Krishna', 16.4, 77.6, 10, False), ('Kaveri', 11.25, 78.15, 28, False), ('Mahanadi', 20.95, 82.7, 20, False),
                               ('Sutlej', 30.7, 75.5, -40, False)):
@@ -432,8 +433,10 @@ for px, py, pw, cols, title, nums, icons, panel in PANELS:
     bottom = max(col_h)
     if icons:
         iy = bottom + 20
-        for ic, num, dx, cap in icons:
+        for ic, num, dx, cap, *sc in icons:
+            if sc: o.append(f'<g transform="translate({px + dx:.2f} {iy:.2f}) scale({sc[0]}) translate({-px - dx:.2f} {-iy:.2f})">')
             ICONS[ic](px + dx, iy)
+            if sc: o.append('</g>')
             tag(px + dx - TAGX.get(ic, 16), iy - 16, num)
             text(o, px + dx, iy + 5.2, cap, 2.4, 'middle', 'Newsreader', 400, SOFT, italic=True, halo=True)
         bottom = iy + 7
@@ -456,7 +459,7 @@ KX, KY, KW, KH = [float(v) for v in os.environ.get('KEYBOX', '6,352,144,62').spl
 o.append(f'<rect x="{KX:.2f}" y="{KY:.2f}" width="{KW:.2f}" height="{KH:.2f}" fill="#fff" stroke="{INK}" stroke-width="0.35"/>')
 text(o, KX + 3, KY + 5.6, 'HOW TO READ THE MAP', 2.8, 'start', 'Oswald', 500, INK, ls=0.8)
 def krow(i, draw, s1, s2=None):
-    y = KY + 11.2 + i * 7.6; x = KX + 7.5
+    y = KY + 10.8 + i * 7.0; x = KX + 7.5
     draw(x, y)
     text(o, x + 6, y + (0.9 if not s2 else -0.4), s1, 2.4, 'start', 'Newsreader', 400, INK)
     if s2: text(o, x + 6, y + 2.4, s2, 2.4, 'start', 'Newsreader', 400, INK)
@@ -467,9 +470,11 @@ krow(2, lambda x, y: o.append(f'<line x1="{x-4:.2f}" y1="{y:.2f}" x2="{x+3:.2f}"
      'India’s frontier, as', 'India claims it')
 krow(3, lambda x, y: o.append(f'<line x1="{x-4:.2f}" y1="{y:.2f}" x2="{x+3:.2f}" y2="{y:.2f}" stroke="{RED}" stroke-width="0.5" stroke-dasharray="1.4,0.8"/>'),
      'Line of Control: India', 'and Pakistan')
-krow(4, lambda x, y: o.append(f'<line x1="{x-4:.2f}" y1="{y:.2f}" x2="{x+3:.2f}" y2="{y:.2f}" stroke="{RED}" stroke-width="0.5" stroke-dasharray="0.3,0.8"/>'),
+krow(4, lambda x, y: o.append(f'<line x1="{x-4:.2f}" y1="{y:.2f}" x2="{x+3:.2f}" y2="{y:.2f}" stroke="{RED}" stroke-width="0.5" stroke-dasharray="0.7,1.1"/>'),
+     'beyond Chalunka, where', 'the agreed words give out')
+krow(5, lambda x, y: o.append(f'<line x1="{x-4:.2f}" y1="{y:.2f}" x2="{x+3:.2f}" y2="{y:.2f}" stroke="{RED}" stroke-width="0.5" stroke-dasharray="0.3,0.8"/>'),
      'Line of Actual Control:', 'India and China')
-krow(5, lambda x, y: o.append(f'<rect x="{x-4:.2f}" y="{y-1.8:.2f}" width="7" height="3.6" fill="url(#hpk)" stroke="{PALE}" stroke-width="0.2"/>'),
+krow(6, lambda x, y: o.append(f'<rect x="{x-4:.2f}" y="{y-1.8:.2f}" width="7" height="3.6" fill="url(#hpk)" stroke="{PALE}" stroke-width="0.2"/>'),
      'claimed by India, held by', 'Pakistan or China')
 o.append(f'<line x1="{KX+52:.2f}" y1="{KY+8:.2f}" x2="{KX+52:.2f}" y2="{KY+KH-3:.2f}" stroke="{PALE}" stroke-width="0.25"/>')
 c2 = KX + 55

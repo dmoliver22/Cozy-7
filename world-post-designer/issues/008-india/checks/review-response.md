@@ -76,3 +76,41 @@ All corrected. Two need a word:
 
 - The body font draws ī with a dot as well as a bar. "al-Khwārizmī" is now "al-Khwarizmi".
 - Page 14's new table had lost the meaning of its old units. The note under it now explains dáms and the man.
+
+# The third review (30 December 2026): 8.0 out of 10, passed
+
+The same reviewer read all sixteen pages again. The lowest pages scored 7.5 (3, 9, 14 and 16) and the issue reached the 8 it needs, by the smallest margin. Three faults were not to go to press, and all three were made by the rework. The whole list was then worked through, not only the minimum.
+
+## Must fix
+
+| Page | Fault | What was done |
+|---|---|---|
+| 9 | The white ground of the list "The East" cut the Andaman Islands | The list is narrower; every island is whole |
+| 14 | "Rice 100 / 48" set the emperor's Sukhdás rice against ordinary shop rice | The table is gone. A chart shows what a day's pay bought in the 1590s and buys now, with the cheapest rice Abu'l-Fazl names |
+| 9 | A blank corner in Aksai Chin on the sunrise map | The 5.30 line now runs on past it |
+
+## Should fix
+
+| Page | Point | What was done |
+|---|---|---|
+| 9 | Garden time not read at source | Hedged: "By a custom said to go back to the British planters" |
+| 2 | "The flag is going up" beside a bare pole | "The flagpole Mountbatten could not reach"; the pole ends behind the crowd |
+| 14 | A table that said little | The chart compares all seven goods, then and now, and gives the man's weight |
+| 3 | The hedge cut the frame line | The drawings stand on the floor of their squares, inside the frame |
+| 9 | "Assam" clipped "Brahmaputra" | Moved |
+| 8 | Short dashes beyond Chalunka not in the key | They have their own row |
+| 14 | "A khichri for seven" | "A khichri of seven dishes" |
+| 10 | The drawing and the deck disagreed | "Nobody at the towers knew it was the highest" |
+| 15 | 495 and three equal digits | "With three digits, not all the same" |
+| 14 | A sentence about three holidays | Rewritten |
+
+## Small points and taste
+
+- **Done:** the zero's tag on page 6; two leaders and the end figures of the nine planets on page 7; the Mahomed print's cut lettering; no hyphens in the poem and the pledge; the kicker and the pull quote on page 4; more air under Leonardo's figures; the scan edge on page 11; the gap on page 12; new rocket, pillar and crater drawings on page 3; a new page 16, with the pilot's crossing leading.
+- **Left alone:** the man grilling meat on page 14 (the best free picture of a cook at work in India that we found), Yule's "ladder" on page 5, and the yellow of the Krapf page, because pictures are never recoloured.
+
+## Found by us afterwards
+
+- Four of the six sun times on page 9 had been cut instead of rounded. The western tip is 6.33, not 6.32, and quiz answer 13 changed with it.
+- The flagpole's new label ran into the title on page 2, and a label on page 16's map ran into Calicut. Both were caught on the built page.
+- The build's overflow check misread headlines with a line break (`js/render.js`). Corrected.

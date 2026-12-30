@@ -95,7 +95,7 @@ window.WP = window.WP || {};
 
   R.body = (b, issue, pi) => {
     const style = styleText(b, issue, `column-count:${b.columns};column-gap:${b.gutter}mm;column-fill:${b.fill || 'balance'};text-align:${b.justify ? 'justify' : 'left'};--pgap:${b.gap === undefined ? 0.9 : b.gap}em` +
-      (b.columnRules ? `;column-rule:0.2mm solid ${WP.colorOf(b.color, issue)}` : ''));
+      (b.columnRules ? `;column-rule:0.2mm solid ${WP.colorOf(b.color, issue)}` : '') + (b.hyphens === false ? ';hyphens:manual;-webkit-hyphens:manual' : ''));
     return `<div class="body-text text-content${b.indent ? ' indent' : ''}" lang="en" style="${style}">${paragraphsHTML(b.text, issue, pi, b)}${EOT}</div>`;
   };
 
@@ -203,7 +203,8 @@ window.WP = window.WP || {};
       const er = el.getBoundingClientRect(), mr = marker.getBoundingClientRect();
       let over = mr.bottom > er.bottom + tol || mr.left >= er.right - tol;
       const first = marker.parentElement.firstElementChild;
-      if (!over && first && first !== marker) { const fr = first.getBoundingClientRect(); if (fr.top < er.top - tol) over = true; }
+      if (!over && first && first !== marker && first.tagName !== 'BR') {   // a line break's own box says nothing about the fit
+        const fr = first.getBoundingClientRect(); if (fr.top < er.top - tol) over = true; }
       if (over) out.push(el.dataset.id);
     });
     // single-line blocks (datelines, kickers, mastheads, stats) do not wrap: text wider than the box is clipped, so flag that too

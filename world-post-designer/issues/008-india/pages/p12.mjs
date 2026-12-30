@@ -78,7 +78,7 @@ export default {
     { add: { type: 'rule', x: 10, y: 302, w: 312, h: 1, thickness: 0.6 } },
     { add: { type: 'box', x: 10, y: 305, w: 101.33, h: 160, fill: '#f3eee2', border: 0 } },
     { add: { type: 'kicker', x: 14, y: 308.5, w: 93.33, h: 5, color: '#B5121B', text: 'MEANWHILE · CALCUTTA, 1877–1891' } },
-    { add: { type: 'headline', x: 14, y: 314.5, w: 93.33, h: 16, size: 17, text: 'Two women in the Senate House' } },
+    { add: { type: 'headline', x: 14, y: 314, w: 93.33, h: 17.5, size: 21, leading: 1.0, text: 'Two women\nin the Senate House' } },
     { add: { type: 'body', x: 14, y: 332, w: 93.33, h: 130, columns: 2, gutter: 4, size: 9.6, leading: 1.4, justify: false, dropcap: false, text: CALCUTTA } },
     { add: { type: 'body', x: 115.33, y: 305, w: 206.67, h: 160, columns: 3, gutter: 4, size: 9.5, leading: 1.4, justify: false, dropcap: true, text: STORY } },
   ],

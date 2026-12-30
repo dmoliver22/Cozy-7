@@ -49,12 +49,12 @@ export default {
     { add: { type: 'body', x: 168, y: 179, w: 154, h: 139, columns: 3, gutter: 4, size: 9.9, leading: 1.46, dropcap: true, justify: false, text: STORY } },
     { add: { type: 'rule', x: 10, y: 321, w: 312, h: 1, thickness: 0.6 } },
     // the sum, in a box, punchline first
-    { add: { type: 'box', x: 10, y: 325, w: 101.33, h: 94, fill: '#f3eee2', border: 0 } },
+    { add: { type: 'box', x: 10, y: 325, w: 101.33, h: 98.6, fill: '#f3eee2', border: 0 } },
     { add: { type: 'kicker', x: 14, y: 328, w: 93.33, h: 5, color: '#B5121B', text: 'THE BOX · WE DID THE SUM' } },
     { add: { type: 'headline', x: 14, y: 334, w: 93.33, h: 21, size: 21, leading: 1.02, text: 'The stone says Wednesday. Only 1499 fits.' } },
-    { add: { type: 'body', x: 14, y: 358, w: 93.33, h: 60, columns: 2, gutter: 4, size: 9.8, leading: 1.4, justify: false, dropcap: false, text: SUM } },
+    { add: { type: 'body', x: 14, y: 358, w: 93.33, h: 64, columns: 2, gutter: 4, size: 10.4, leading: 1.42, justify: false, dropcap: false, text: SUM } },
     // the nine planets
-    { add: { type: 'image', x: 10, y: 423, w: 101.33, h: 42, img: 'p07-nava', fit: 'cover',
+    { add: { type: 'image', x: 10, y: 427.6, w: 101.33, h: 37.4, img: 'p07-nava', fit: 'cover',
       caption: 'The nine planets in the Adalaj well, printed in 1905. Fourth from the left, in Budha’s place, sits the figure Burgess took for the Buddha; sixth, Śukra holds his pots.',
       credit: 'BURGESS, ARCHITECTURE OF AHMADABAD, 1905 · PUBLIC DOMAIN' } },
     // the Queen's well: the carved wall of the shaft in 1903, then and now, and the story

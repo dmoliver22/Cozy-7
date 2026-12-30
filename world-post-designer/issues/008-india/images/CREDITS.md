@@ -26,7 +26,7 @@ All by The World Post. The script that draws each one is in `../drawings/`, and 
 | 2 · top | p02-crowd.jpg | The crowd in Princes Park, one figure to a thousand people, from Campbell-Johnson (1951). The flag is not pictured | p02_crowd.py |
 | 2 · middle | p02-day.jpg | The day in two cities, Delhi and Calcutta, as a time rule | p02_day.py |
 | 2 · foot | p02-lines.jpg | The two Radcliffe lines through the Punjab and Bengal, with the shares of land and people from V. P. Menon (1957). Outlines from Natural Earth admin-1 (public domain); towns from GeoNames (CC BY 4.0) | p02_lines.py |
-| 3 · nine squares | p03-hedge, -rocket, -ice, -pillar, -lonar, -chess, -tea, -tagore .jpg | The small drawings in STRANGE BUT TRUE | p03_squares.py |
+| 3 · eight squares | p03-hedge, -rocket, -ice, -pillar, -lonar, -chess, -tea, -tagore .jpg | The small drawings in STRANGE BUT TRUE | p03_squares.py |
 | 4 · top | p04-cubes.jpg | 1729, two ways: two piles of cubes | p04_cubes.py |
 | 5 · left | p05-gauge.jpg | How deep the rain at Cherrapunji, from Yule (1844), Hooker (1854) and Blanford (1889) | p05_gauge.py |
 | 5 · middle | p05-grow.jpg | How a root bridge is made, as Yule described it (1844) | p05_grow.py |
@@ -43,11 +43,12 @@ All by The World Post. The script that draws each one is in `../drawings/`, and 
 | 12 · top | p12-questions.jpg | Anandibai Joshee's six questions, from Dall (1888) | p12_questions.py |
 | 13 · middle | p13-glossary.jpg | A little Hobson-Jobson, from Yule and Burnell (1886, ed. Crooke 1903) | p13_glossary.py |
 | 14 · middle | p14-khichri.jpg | Akbar's khichri as a sum, from the Ain-i-Akbari (Blochmann, 1873) | p14_khichri.py |
+| 14 · prices | p14-dayspay.jpg | What a day's pay bought in the 1590s and buys now, from the Ain-i-Akbari (Blochmann, 1873, pp. 62-64 and 225), Delhi's wage order and the government's shop prices | p14_dayspay.py |
 | 14 · month | p14-month.jpg | August 2027, with the partial eclipse of 2 August | p14_month.py |
 | 15 · lead | p15-board.jpg | A chaupar board to play on, from the Ain-i-Akbari | p15_board.py |
 | 15 · puzzle | p15-kaprekar.jpg | Kaprekar's routine for 1947: our calculation | p15_kaprekar.py |
-| 16 · strip | p16-crossing.jpg | Malindi to Calicut, 1498, from Ravenstein (1898). Land from Natural Earth | p16_crossing.py |
-| 16 · strip | p16-siege.jpg | The siege of Mombasa's fort, 1696–98, from Patterson (1907) and Guillain (1856) | p16_siege.py |
+| 16 · columns | p16-crossing.jpg | Malindi to Calicut, 1498, from Ravenstein (1898). Land from Natural Earth | p16_crossing.py |
+| 16 · columns | p16-siege.jpg | The siege of Mombasa's fort, 1696–98, from Patterson (1907) and Guillain (1856) | p16_siege.py |
 | 16 · the collection | p16-f001 to p16-f008 .jpg | The front pages of Issues 001 to 008, reduced | from our own pages |
 
 ## Old pictures
@@ -63,7 +64,7 @@ All by The World Post. The script that draws each one is in `../drawings/`, and 
 | 6 · lead (source) | p06-plate.jpg | The Gwalior inscription of the year 933 | *Epigraphia Indica* I (1892), plate facing p. 160, archive.org `in.ernet.dli.2015.121005` | Public domain |
 | 6 · left | p06-kaye.jpg | The Bakhshali manuscript, plate XII | G. R. Kaye, *The Bakhshālī Manuscript* (Calcutta: Government of India, 1927), archive.org `mpl.091.kay.1105`, leaf 201 | Government work of 1927: public domain |
 | 7 · middle | p07-adalaj.jpg | Women carrying water-pots up the steps at Adalaj | Bourne & Shepherd, in *Photographs of Architecture and Scenery in Gujarat and Rajputana* (Calcutta, 1874), archive.org `photographsofarc00murr` | Public domain |
-| 7 · box | p07-nava.jpg | The nine planets | J. Burgess, *The Muhammadan Architecture of Ahmadabad* I (ASI, 1905), p. 11 | Public domain. Prints at 279 DPI: the scan at full size |
+| 7 · box | p07-nava.jpg | The nine planets | J. Burgess, *The Muhammadan Architecture of Ahmadabad* I (ASI, 1905), p. 11 | Public domain. Cropped to the strip of nine figures, whole; prints at the scan's full size |
 | 7 · foot | p07-rani.jpg | The Queen's well at Patan, 1903 | Archaeological Survey of India, 1903, archive.org `gri_33125010769012`, leaf 55 | Public domain |
 | 10 · middle | p10-schl.jpg | “Gaurisánkar, or Mount Everest”, Hermann de Schlagintweit's watercolour of June 1855, printed in colour in Berlin | Wellcome Collection L0038491 | Public Domain Mark |
 | 10 · box | p10-theo.jpg | The great circle of a Ramsden theodolite, engraved in 1819 | Farey and Lowry, 1819, Wellcome Collection V0025105 | Public Domain Mark |
@@ -76,8 +77,8 @@ All by The World Post. The script that draws each one is in `../drawings/`, and 
 | 14 · lead | p14-cook.jpg | A man cooking meat on an Indian barbecue, gouache on mica, 19th century | Wellcome Collection V0046171 | Public Domain Mark |
 | 15 · right | p15-chaupar.jpg | Couple playing chaupar on a terrace, Kangra school, about 1790–1800 | Cleveland Museum of Art 1936.683, archive.org `clevelandart-1936.683-couple-playing-chaup` | CC0 |
 | 16 · lead | p16-mombasa.jpg | Mombasa, photograph | Hon. Geoffrey L. Parsons, 1905, Wellcome Collection V0038020 | Public Domain Mark |
-| 16 · strip | p16-krapf.jpg | Krapf's account of 3 December 1849 (the red bar is ours) | J. L. Krapf, *Travels, Researches, and Missionary Labours* (Boston, 1860), p. 442, archive.org `travelsresearche00krap` | Public domain |
-| 16 · strip | p16-tent.jpg | "The tent from which Jemadar Ungan Singh was carried off" | J. H. Patterson, *The Man-Eaters of Tsavo* (London, 1907), p. 23, archive.org `maneatersoftsavo00pattiala` | Public domain |
+| 16 · columns | p16-krapf.jpg | Krapf's account of 3 December 1849 (the red bar is ours) | J. L. Krapf, *Travels, Researches, and Missionary Labours* (Boston, 1860), p. 442, archive.org `travelsresearche00krap` | Public domain |
+| 16 · columns | p16-tent.jpg | "The tent from which Jemadar Ungan Singh was carried off" | J. H. Patterson, *The Man-Eaters of Tsavo* (London, 1907), p. 23, archive.org `maneatersoftsavo00pattiala` | Public domain |
 
 ## Map data
 
