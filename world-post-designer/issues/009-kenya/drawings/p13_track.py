@@ -38,7 +38,7 @@ if PART == 'track':
     o.append(f'<path d="M{ax+3:.2f},{ay:.2f} H{ax-14:.2f} m3.4,-2.2 l-3.4,2.2 l3.4,2.2" fill="none" stroke="#fff" stroke-width="0.8"/>')
     print('infield straight', round(xl, 1), round(xr, 1), 'top', round(cy - R, 1), 'bottom', round(cy + R, 1), 'R', round(R, 1))
 else:
-    W, H, o = start('312x60'); del o[2]
+    W, H, o = start('312x42'); del o[2]
     J = json.load(open(os.path.dirname(os.path.abspath(__file__)) + '/p13_week.json'))
     n = len(J['days']); cw = W / n
     for i, d in enumerate(J['days']):
@@ -53,5 +53,5 @@ else:
             text(o, x + 3, 21.0, d['race'], 4.4, 'start', 'Fraunces', 600, INK)
             text(o, x + 3, 27.6, d['round'], 3.0, 'start', 'Oswald', 500, RED, ls=0.3)
             for k, s in enumerate(d['lines']): text(o, x + 3, 33.6 + k * 4.1, s, 3.15, 'start', 'Newsreader', 400, INK)
-        else: text(o, x + 3, 21.0, 'rest', 4.0, 'start', 'Newsreader', 400, PALE, True)
+        else: text(o, x + 3, 21.0, 'no race', 4.0, 'start', 'Newsreader', 400, PALE, True)
 finish(o, sys.argv[1], 'track')

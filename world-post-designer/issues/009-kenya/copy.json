@@ -377,6 +377,466 @@
      }
     }
    ]
+  },
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "THE KEYS OF FORT JESUS",
+      "sub": "Mombasa, 1696 to 1729"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 36.5,
+      "w": 206.67,
+      "h": 17,
+      "size": 46,
+      "leading": 1,
+      "text": "The prince who held the keys"
+     }
+    },
+    {
+     "add": {
+      "type": "deck",
+      "x": 10,
+      "y": 55,
+      "w": 206.67,
+      "h": 12,
+      "size": 13,
+      "text": "A Portuguese fort on the coast of Kenya, with hardly a Portuguese alive in it, was saved by a Swahili prince. A year later he came back to save it again, and was too late."
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 70,
+      "w": 206.67,
+      "h": 145,
+      "columns": 4,
+      "gutter": 4,
+      "size": 9.8,
+      "leading": 1.38,
+      "justify": false,
+      "dropcap": true,
+      "text": "One midnight in September 1697 a messenger came out of Fort Jesus, in Mombasa, to a Portuguese warship that had just fought its way in to save it. He carried a note from Prince Dau of Faza. The governor was dead. So were nearly all his men. The prince was holding the fort for the King of Portugal, with seventeen Swahili, four other Africans, a few women and a Portuguese boy of eleven. The officers thought it was a trick.\nIt was true. The Portuguese had built the fort a century before, to hold the coast. In March 1696 seven ships from Oman, in Arabia, arrived with 3,000 men to throw them out. The governor had fifty soldiers, and orders to let nobody but Christians inside the walls. He let the townspeople in all the same: 2,500 who could carry arms, nearly all of them Swahili Muslims. They held the walls for a Christian king whom none of them had ever seen.\nThe first Prince of Faza was seventeen. He stood wherever the danger was greatest until he was killed. His cousin Dau took his place. Then fever and hunger did what the guns had not. By June 1697 four Portuguese men were alive. In July the besiegers rushed the walls before dawn and lost eighty men; women helped to beat them back. In August the last commander died, asking those who were left to be faithful to the end.\nPrince Dau had better reasons than most to give up. His brother was in the enemy’s camp, and his mother was the enemy’s hostage. He was offered good terms, more than once, and refused them “in short, dry, and resolute words”.\nWhen the rescuers did come ashore, in the dark, Dau held out the keys. Their commander would not take them. The prince had saved the fort, he said, and must stay its governor.\nThe siege went on, with some spirit. One Portuguese officer wore a red coat by day and a white one by night, to give the enemy a better target. When the besiegers captured a boat with the government’s letters in it, they stood below the walls and read them out in good Portuguese, making fun of the orders. They had a point, the fort’s chronicler admitted: some of the orders “were indeed laughable”.\nIt did not last. In January 1698 a new governor was named, “a brutal and tactless man”, in the words of the historian C. R. Boxer. The prince and most of the Swahili left in disgust. The fort held out for eleven months more. By 12 December there were fifteen people in it. The governor, who was ill, told an enslaved boy to go out for herbs. The boy said that he would be caught. “If they take you, tell them that I am waiting for them,” said the governor. “If they are coming tomorrow, they may as well come today.” They came that night, and by the next morning it was over.\nA fleet was on its way, with 1,200 men, and Prince Dau was on board. It came too late: by a day, says one record; by a week, says another. The victors had hung white cloths over the broken walls. From out at sea the general thought that they looked as good as new, so he decided that the fort must have fallen long ago, and turned round. The prince urged him to go in, or at least to find out what had happened. He would not."
+     }
+    },
+    {
+     "add": {
+      "type": "box",
+      "x": 220.67,
+      "y": 37,
+      "w": 101.33,
+      "h": 177,
+      "fill": "#f3eee2",
+      "border": 0
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 224.67,
+      "y": 40,
+      "w": 93.33,
+      "h": 5,
+      "color": "#B5121B",
+      "text": "THIRTY YEARS LATER"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 224.67,
+      "y": 46.5,
+      "w": 93.33,
+      "h": 22,
+      "size": 26,
+      "leading": 1.02,
+      "text": "And how the town got them back"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 224.67,
+      "y": 68.5,
+      "w": 93.33,
+      "h": 40,
+      "fit": "cover",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/009-kenya/images/p12-mortar.jpg",
+      "naturalW": 1102,
+      "naturalH": 472
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 224.67,
+      "y": 110.5,
+      "w": 93.33,
+      "h": 102.5,
+      "columns": 2,
+      "gutter": 4,
+      "size": 9.4,
+      "leading": 1.38,
+      "justify": false,
+      "dropcap": false,
+      "text": "The Portuguese got the fort back in 1728, and before long the town wished that they had not. Mombasa’s own chronicle lists the wrongs. The soldiers made the leading people wait on them. They threw stones at people at prayer. They turned men out of their houses and kept the wives.\nSo some of the townspeople went to the fort with a friendly warning. An army was coming from Oman, they said. Would it not be wise to have all the rice ready? The garrison’s store was still in the husk. Share it out, they said, and we will pound it for you.\nThe Portuguese shared it out. “Every one who had received any paddy to beat out,” says the chronicle, “kept the rice.”\nThen came a Portuguese feast day, and most of the garrison went out to it. The town rose and killed them. By the end of the year the rest had given up the fort and sailed away. “Then the people,” says the chronicle, “seized the keys of the fort, and every tribe placed a man of their own in it, that nothing of what was in it should be lost.”\nPortuguese papers tell of the rising and the surrender. They do not mention the rice."
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 10,
+      "y": 217,
+      "w": 312,
+      "h": 5,
+      "color": "#B5121B",
+      "text": "THIRTY-THREE MONTHS · HOW MANY WERE LEFT INSIDE · IN RED, THE MONTHS WHEN PRINCE DAU WAS GOVERNOR"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 225,
+      "w": 312,
+      "h": 33,
+      "fit": "cover",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/009-kenya/images/p12-months.jpg",
+      "naturalW": 3685,
+      "naturalH": 390
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 261,
+      "w": 312,
+      "h": 184,
+      "fit": "cover",
+      "caption": "Mombasa in 1636, sixty years before the siege: an island in a ring of water, with Fort Jesus at its left-hand end, the town beside it, and trees behind.",
+      "credit": "BOCARRO AND REZENDE, LIVRO DO ESTADO DA INDIA, 1636 · PUBLIC DOMAIN",
+      "src": "issues/009-kenya/images/p12-map.jpg",
+      "naturalW": 3292,
+      "naturalH": 1924
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 16,
+      "y": 407.5,
+      "w": 108,
+      "h": 18,
+      "size": 19.5,
+      "leading": 1.1,
+      "color": "#ffffff",
+      "text": "“Loyalty counted for more with me than ambition or maternal love.”"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 16,
+      "y": 426.5,
+      "w": 100,
+      "h": 5,
+      "columns": 1,
+      "size": 9.4,
+      "leading": 1.3,
+      "justify": false,
+      "dropcap": false,
+      "color": "#ffffff",
+      "text": "Prince Dau to the King of Portugal, 18 November 1698"
+     }
+    }
+   ]
+  },
+  {
+   "template": "blank",
+   "_layout": [
+    {
+     "add": {
+      "type": "sectionhead",
+      "x": 10,
+      "y": 19,
+      "w": 312,
+      "h": 15,
+      "text": "EIGHT DAYS IN MEXICO",
+      "sub": "the Olympic Games, October 1968"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 10,
+      "y": 36.5,
+      "w": 150,
+      "h": 30,
+      "size": 72,
+      "leading": 1,
+      "text": "He got up"
+     }
+    },
+    {
+     "add": {
+      "type": "deck",
+      "x": 168,
+      "y": 43,
+      "w": 154,
+      "h": 18,
+      "size": 13.5,
+      "text": "On the first Sunday he was flat on the grass with an oxygen cylinder. On the second he ran his sixth race of the week, and nobody could catch him."
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 67,
+      "w": 312,
+      "h": 163.2,
+      "fit": "cover",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/009-kenya/images/p13-track.jpg",
+      "naturalW": 3685,
+      "naturalH": 1928
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 95,
+      "y": 90,
+      "w": 142,
+      "h": 118,
+      "columns": 3,
+      "gutter": 4.5,
+      "size": 9.9,
+      "leading": 1.38,
+      "justify": false,
+      "dropcap": true,
+      "text": "Kipchoge Keino lay on the grass beside the track, and two men held an oxygen cylinder to his face. It was Sunday 13 October 1968, the first day of running at the Olympic Games in Mexico City.\nThe evening was beautiful. “The setting sun reddened the clouds and the top of the stands,” wrote Bruno Perucca, a reporter from Turin, and the floodlights “gave the track glints of gold”. Thirty-seven men had set off to run 10,000 metres, twenty-five times round, more than two kilometres above the sea, where the air is thin. Keino, a policeman from Kenya, was one of the great favourites. Near the end he lost touch with the leaders and rolled to the ground.\nThen he got up and ran on. The race was already won. The winner was another Kenyan, Naftali Temu, and when Keino came to him he stopped and put his arms round him. Then he remembered that he had not finished, and set off again.\nNo Kenyan had ever won an Olympic gold medal before Temu. In the confusion his team’s bus left without him, so the new champion started walking to the athletes’ village, with the medal round his neck. Some Soviet athletes saw him and gave him a lift. At the gate at least a thousand people were waiting. They carried him in on their shoulders, and he wept with joy."
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 32,
+      "y": 122,
+      "w": 58,
+      "h": 44,
+      "size": 18.5,
+      "leading": 1.14,
+      "text": "“He stopped once more, to embrace Temu, then set off again; he still had a lap to run.”"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 32,
+      "y": 167,
+      "w": 58,
+      "h": 9,
+      "columns": 1,
+      "size": 9,
+      "leading": 1.3,
+      "justify": false,
+      "dropcap": false,
+      "text": "Bruno Perucca, Stampa Sera, Turin, 14 October 1968"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 245,
+      "y": 113,
+      "w": 56,
+      "h": 13,
+      "size": 30,
+      "leading": 1,
+      "color": "#B5121B",
+      "text": "6 races"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 245,
+      "y": 125.6,
+      "w": 56,
+      "h": 6,
+      "columns": 1,
+      "size": 10.5,
+      "leading": 1.3,
+      "justify": false,
+      "dropcap": false,
+      "text": "in eight days"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 245,
+      "y": 136,
+      "w": 56,
+      "h": 13,
+      "size": 30,
+      "leading": 1,
+      "color": "#B5121B",
+      "text": "2 medals"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 245,
+      "y": 148.6,
+      "w": 56,
+      "h": 6,
+      "columns": 1,
+      "size": 10.5,
+      "leading": 1.3,
+      "justify": false,
+      "dropcap": false,
+      "text": "one silver, one gold"
+     }
+    },
+    {
+     "add": {
+      "type": "headline",
+      "x": 245,
+      "y": 159,
+      "w": 56,
+      "h": 13,
+      "size": 30,
+      "leading": 1,
+      "color": "#B5121B",
+      "text": "1 embrace"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 245,
+      "y": 171.6,
+      "w": 56,
+      "h": 6,
+      "columns": 1,
+      "size": 10.5,
+      "leading": 1.3,
+      "justify": false,
+      "dropcap": false,
+      "text": "with a lap still to run"
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 231.5,
+      "w": 312,
+      "h": 5,
+      "columns": 1,
+      "size": 8.4,
+      "leading": 1.3,
+      "justify": false,
+      "dropcap": false,
+      "color": "#6b665c",
+      "text": "A running track of today’s standard size, to scale. At the finish: how far Keino was ahead of Jim Ryun on the second Sunday, at Ryun’s average speed (our calculation)."
+     }
+    },
+    {
+     "add": {
+      "type": "kicker",
+      "x": 10,
+      "y": 240,
+      "w": 312,
+      "h": 5,
+      "color": "#B5121B",
+      "text": "KEINO’S WEEK · EACH RED BAR IS A RACE, DRAWN TO ITS LENGTH; EACH DIVISION IS ONE LAP"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 10,
+      "y": 248,
+      "w": 312,
+      "h": 42,
+      "fit": "cover",
+      "showCaption": false,
+      "caption": "",
+      "credit": "",
+      "src": "issues/009-kenya/images/p13-week.jpg",
+      "naturalW": 3685,
+      "naturalH": 496
+     }
+    },
+    {
+     "add": {
+      "type": "body",
+      "x": 10,
+      "y": 297,
+      "w": 206.67,
+      "h": 105,
+      "columns": 4,
+      "gutter": 4,
+      "size": 10.2,
+      "leading": 1.38,
+      "justify": false,
+      "dropcap": false,
+      "text": "Two days later Keino ran again. He won his heat of the 5,000 metres on the Tuesday. On the Thursday he lost the final by two-tenths of a second and had a silver medal. At eleven on the Friday morning he was back for the 1,500 metres. On the Saturday he came second in his semi-final, behind Jim Ryun of the United States. Nobody had ever run the distance faster than Ryun. The final was on the Sunday afternoon.\nLater accounts say that Keino was ill all that week with gallbladder trouble. No newspaper we have read from that week mentions it. The story told ever since is that his bus was stuck in traffic on the way to the final, and that he got off and ran to the stadium. The marathon had set off through the city half an hour before his race.\nThey started at half past three. Keino’s team-mate Ben Jipcho tore round the first lap in 56 seconds, with Keino at his shoulder. Jipcho paid for it and came tenth. After two laps Keino was in front, and Ryun was thirty metres behind. Ryun came through the field from ninth place to second, but he could not catch the man in front. Keino won by almost three seconds, in the fastest time ever run at the Olympics.\nThe Standard of Nairobi has reported that his daughter was born that same day. They called her Olympia.\nFour years later, in Munich, he won another gold medal, for the steeplechase, and told the reporters that he was a terrible hurdler. The real runner in the family was his father, he said. He used to chase zebras across the savannah, and now and then he caught one by the tail.\nWhen his racing days were over, he and his wife, Phyllis, gave a home to orphaned children on a farm in western Kenya. In 2016, at the opening of the Games in Rio, he was given the first Olympic Laurel.\nBut look up the 10,000 metres of 1968. The official result still says that he did not finish."
+     }
+    },
+    {
+     "add": {
+      "type": "pullquote",
+      "x": 10,
+      "y": 408,
+      "w": 206.67,
+      "h": 36,
+      "size": 23,
+      "color": "#B5121B",
+      "style": "rules",
+      "text": "He is the fastest man I have ever seen.",
+      "attribution": "Keino on his father, who chased zebras"
+     }
+    },
+    {
+     "add": {
+      "type": "image",
+      "x": 220.67,
+      "y": 297,
+      "w": 101.33,
+      "h": 148,
+      "fit": "cover",
+      "caption": "Kipchoge Keino in 2014.",
+      "credit": "RALF ROLETSCHEK · CC BY 3.0",
+      "placeholder": "PICTURE CHOSEN, NOT YET DOWNLOADED: p13-keino. Save the file in images/ and re-run the build; see images/CREDITS.md for the link."
+     }
+    }
+   ]
   }
  ]
 }

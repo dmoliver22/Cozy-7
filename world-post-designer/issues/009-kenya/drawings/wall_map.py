@@ -56,7 +56,7 @@ o.append(f'<path d="{ND}" fill="{CRUMB}"/>')
 o.append(f'<path d="{ND}" fill="none" stroke="{PALE}" stroke-width="0.3"/>')
 o.append(f'<path d="{KD}" fill="{SAND}" fill-rule="evenodd"/>')
 o.append('<g clip-path="url(#ke)">')
-for e, col in ((500, '#ece4d3'), (1000, CLAY), (1500, GRAVEL), (2000, '#c6bdac'), (3000, PALE)):
+for e, col in ((500, '#f3eee2'), (1000, CLAY), (1500, GRAVEL), (2000, '#d3cbbb'), (3000, PALE)):
     o.append(f'<path d="{gd(rel[e])}" fill="{col}" fill-rule="evenodd"/>')
 o.append(f'<path d="{gd(rel[3000])}" fill="url(#dots)" fill-rule="evenodd"/>')
 o.append(f'<path d="{gd(ilemi)}" fill="{CRUMB}" fill-opacity="0.75"/><path d="{gd(ilemi)}" fill="url(#il)"/>')
