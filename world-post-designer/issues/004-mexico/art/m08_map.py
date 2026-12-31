@@ -4,7 +4,7 @@ python3 -P art/m08_map.py <ne_10m_admin_0_countries.geojson> images poster"""
 import sys, os, math, json
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import numpy as np
-from shapely.geometry import shape, box, LineString
+from shapely.geometry import shape, box, LineString, Point, Polygon
 from shapely.ops import unary_union
 from shapely import transform
 from signs import foot, INK, CREAM, RED
@@ -15,6 +15,7 @@ land = unary_union([shape(f['geometry']).buffer(0).intersection(cl) for f in fs 
 land = transform(land, lambda c: np.array([proj(y, x) for x, y in c])).buffer(.6).buffer(-.6).simplify(.3)
 P = box(10, 18, 654, 465); big = unary_union([g for g in getattr(land, 'geoms', [land]) if g.area > 400]).buffer(0)
 big = big.buffer(2.2).buffer(-3.6).buffer(1.4); big = unary_union([type(g)(g.exterior) for g in getattr(big, 'geoms', [big])])                              # the painter's hand: no small inlets
+big = unary_union([big, Polygon([(594, 450), (700, 440), (700, 540), (640, 540), (624, 482), (612, 467), (602, 459.5)]), Point(597.5, 398.5).buffer(6.5)]).buffer(3).buffer(-3)                      # the coast leaves the sheet cleanly at the foot (it would run along the frame for 25 mm), and no blind inlet at the Gulf of Honduras
 sea = big.buffer(7.2).difference(big).intersection(P); L = big.intersection(P)
 def d(g):
     o = ''

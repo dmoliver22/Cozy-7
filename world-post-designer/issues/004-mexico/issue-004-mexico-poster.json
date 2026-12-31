@@ -14,10 +14,10 @@
  "accent": "#B5121B",
  "pages": [
   {
-   "id": "oow1gwuwxpv",
+   "id": "1x0d4n9dfh3",
    "blocks": [
     {
-     "id": "4hworrb0xp3",
+     "id": "q1kkhni0ffh",
      "type": "masthead",
      "x": 10,
      "y": 10,
@@ -35,7 +35,7 @@
      "color": "ink"
     },
     {
-     "id": "o3o3h5yzxp3",
+     "id": "43u0iytpffh",
      "type": "box",
      "x": 10,
      "y": 55.5,
@@ -51,7 +51,7 @@
      "frame": "none"
     },
     {
-     "id": "y3z5l9m8xp3",
+     "id": "lde4jrqmffh",
      "type": "image",
      "x": 24,
      "y": 59,
@@ -72,7 +72,7 @@
      "naturalH": 14200
     },
     {
-     "id": "i034yq4kxpu",
+     "id": "4dsul9f3fh3",
      "type": "headline",
      "x": 66,
      "y": 83,
@@ -91,7 +91,7 @@
      "fit": false
     },
     {
-     "id": "ftfcjkumxpu",
+     "id": "r2eeg26yfh3",
      "type": "headline",
      "x": 18,
      "y": 361,
@@ -110,7 +110,26 @@
      "fit": true
     },
     {
-     "id": "4h3lroawxpu",
+     "id": "hiqatiutfh3",
+     "type": "headline",
+     "x": 18,
+     "y": 392,
+     "w": 296,
+     "h": 10,
+     "locked": false,
+     "text": "What the stone says in English, and the answer: page 2",
+     "size": 19,
+     "align": "center",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 0.92,
+     "color": "#faf4e6",
+     "fit": false
+    },
+    {
+     "id": "wvoj3fwifh3",
      "type": "headline",
      "x": 10,
      "y": 413,
@@ -129,7 +148,7 @@
      "fit": false
     },
     {
-     "id": "p5q4q72wxpu",
+     "id": "vivdos4tfh3",
      "type": "headline",
      "x": 87,
      "y": 413,
@@ -148,7 +167,7 @@
      "fit": false
     },
     {
-     "id": "8tjk2yl5xpu",
+     "id": "c6p2noq3fh3",
      "type": "headline",
      "x": 164,
      "y": 413,
@@ -167,7 +186,7 @@
      "fit": false
     },
     {
-     "id": "j5elt8g4xpu",
+     "id": "eq4a31ndfh3",
      "type": "headline",
      "x": 243.5,
      "y": 413,
@@ -188,10 +207,10 @@
    ]
   },
   {
-   "id": "uvj5oay3xqg",
+   "id": "afpj4xicfir",
    "blocks": [
     {
-     "id": "pwr4s9bxxpv",
+     "id": "k8eaf8jzfh3",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -207,26 +226,26 @@
      "color": "ink"
     },
     {
-     "id": "toctu01qxpv",
+     "id": "8f1ze7p8fh3",
      "type": "headline",
      "x": 10,
-     "y": 19,
+     "y": 18,
      "w": 312,
-     "h": 90,
+     "h": 80,
      "locked": false,
-     "text": "The judges gave an order: hide a pen\nin a banana, for the prisoner’s sister.",
-     "size": 40,
+     "text": "The judges’ order: hide a pen\nin a banana, and send it\nto the prisoner’s sister.",
+     "size": 68,
      "align": "left",
      "font": "headline",
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 1,
+     "leading": 0.98,
      "color": "ink",
-     "fit": true
+     "fit": false
     },
     {
-     "id": "vg3oe8icxpv",
+     "id": "6cfytdbrfh3",
      "type": "image",
      "x": 10,
      "y": 88,
@@ -247,7 +266,7 @@
      "naturalH": 6140
     },
     {
-     "id": "3wrjvglgxq1",
+     "id": "199a92yxfhe",
      "type": "image",
      "x": 10,
      "y": 214,
@@ -268,7 +287,7 @@
      "naturalH": 2497
     },
     {
-     "id": "lju4b6tuxq4",
+     "id": "bk5fdqcrfi7",
      "type": "body",
      "x": 10,
      "y": 270,
@@ -291,7 +310,7 @@
      "hyphens": false
     },
     {
-     "id": "35yn4dh0xq5",
+     "id": "s3ebw1fyfi7",
      "type": "body",
      "x": 10,
      "y": 275,
@@ -314,7 +333,7 @@
      "hyphens": false
     },
     {
-     "id": "8wvkdkccxq5",
+     "id": "xa2ut4hvfi7",
      "type": "image",
      "x": 73,
      "y": 214,
@@ -335,7 +354,7 @@
      "naturalH": 2497
     },
     {
-     "id": "yk14b7txxq7",
+     "id": "evor5l6zfib",
      "type": "body",
      "x": 73,
      "y": 270,
@@ -358,7 +377,7 @@
      "hyphens": false
     },
     {
-     "id": "x4ttucvqxq7",
+     "id": "pnn66lwrfib",
      "type": "body",
      "x": 73,
      "y": 275,
@@ -381,7 +400,7 @@
      "hyphens": false
     },
     {
-     "id": "fb1f4178xq7",
+     "id": "olow1265fib",
      "type": "image",
      "x": 136,
      "y": 214,
@@ -402,7 +421,7 @@
      "naturalH": 2497
     },
     {
-     "id": "3bjfthzpxqa",
+     "id": "90hu03ynfih",
      "type": "body",
      "x": 136,
      "y": 270,
@@ -425,7 +444,7 @@
      "hyphens": false
     },
     {
-     "id": "dhmpychqxqa",
+     "id": "mc4434jofih",
      "type": "body",
      "x": 136,
      "y": 275,
@@ -448,7 +467,7 @@
      "hyphens": false
     },
     {
-     "id": "lyv5ouh9xqb",
+     "id": "qovx3hvufih",
      "type": "image",
      "x": 199,
      "y": 214,
@@ -469,7 +488,7 @@
      "naturalH": 2497
     },
     {
-     "id": "1oc1lmftxqd",
+     "id": "p3728qy6fil",
      "type": "body",
      "x": 199,
      "y": 270,
@@ -492,7 +511,7 @@
      "hyphens": false
     },
     {
-     "id": "60zxvlqkxqd",
+     "id": "qgcot7vlfil",
      "type": "body",
      "x": 199,
      "y": 275,
@@ -515,7 +534,7 @@
      "hyphens": false
     },
     {
-     "id": "4nnzaw9zxqd",
+     "id": "vfuwmnl1fil",
      "type": "image",
      "x": 262,
      "y": 214,
@@ -536,7 +555,7 @@
      "naturalH": 2497
     },
     {
-     "id": "aluc0turxqg",
+     "id": "q8rze4xafir",
      "type": "body",
      "x": 262,
      "y": 270,
@@ -559,7 +578,7 @@
      "hyphens": false
     },
     {
-     "id": "ycj0z8jpxqg",
+     "id": "lb22sztzfir",
      "type": "body",
      "x": 262,
      "y": 275,
@@ -582,14 +601,14 @@
      "hyphens": false
     },
     {
-     "id": "9knlb8ybxqg",
+     "id": "rb7zqqd5fir",
      "type": "body",
      "x": 10,
      "y": 299,
      "w": 312,
      "h": 165,
      "locked": false,
-     "text": "The jailer had brought the prisoner a melon. Now the prisoner gave it back, already cut into. Would he take it to doña Leonor, his sister, in another cell? Gaspar de los Reyes looked inside first. Among the seeds, wrapped in a scrap of purple taffeta, lay an avocado stone. Words had been pricked into it with a pin. “Patience like Job’s,” they began. “. . . Souls of my heart, may Adonai our Lord visit you . . . I have it, glory to God. I am in irons for my God.”\nIt was a Saturday night in May 1595, in the secret prison of the Inquisition in Mexico City. Luis de Carvajal was about twenty-eight. His mother and his sisters were prisoners there too, scattered through the cells. The family had been baptised, and at home they kept the Jewish faith. The Inquisition had caught them once, punished them, and in 1594 set them free. To be caught twice was death.\nThe next day he sent a banana, with a second stone hidden in the middle. On Tuesday came a third, with some two hundred and twenty words on it.\nThe jailer took every one of them to the judges. Go on, they told him, and leave ink and paper in the cell, as if by accident. “Lives of my soul,” Luis wrote to his sisters, “by a miracle there came to me today an inkwell and a pen.”\nFrom now on the judges had his letters copied, and then delivered. They wanted answers. So they gave the jailer another order: to hide a pen and a sheet of white paper in a banana, for Leonor. A banana had already come to Luis from her. “I could never tell you the comfort,” he wrote, “of seeing in my hands the banana that had been in yours.”\nShe was twenty-one or twenty-two. On Thursday 25 May she answered: a letter among sponge cakes, with a rose, and a smaller one pinned to a piece of cheese.\nHe taught her to make ink from candle soot. He listened for his sisters’ clogs in the passage. “I saw you go by. Why did you not turn your face this way?” To Ana, the youngest, who had a bad throat, he promised strings of pearls for it in Paradise. “Who would not dance in a prison?” In twenty-two days he sent thirty-three messages. The judges kept them for the trial.\nThere were other witnesses, and he told the judges himself what he believed. On 8 December 1596 Luis was put to death in the city with his mother, Francisca, and his sisters Isabel, Catalina and Leonor. Mariana followed in 1601. Ana, who had been promised the pearls, was put to death in 1649. She was about sixty-seven.\nThe letters were sewn into the file. In 1932 they vanished from the National Archive. Somebody had posted them to New York, where nobody called for them. They were found in Mexico City, at the post office, among the letters that could not be delivered.",
+     "text": "The jailer had brought the prisoner a melon. Now the prisoner gave it back, already cut into. Would he take it to doña Leonor, his sister, in another cell? Gaspar de los Reyes looked inside first. Among the seeds, wrapped in a scrap of purple taffeta, lay an avocado stone. Words had been pricked into it with a pin. “Patience like Job’s,” they began. “. . . Souls of my heart, may Adonai our Lord visit you . . . I have it, glory to God. I am in irons for my God.”\nIt was a Saturday night in May 1595, in the secret prison of the Inquisition in Mexico City. Luis de Carvajal was about twenty-eight. His mother and his sisters were prisoners there too, scattered through the cells. The family had been baptised, and at home they kept the Jewish faith. The Inquisition had caught them once, punished them, and in 1594 set them free. To be caught twice was death.\nThe next day he sent a banana, with a second stone hidden in the middle. On Tuesday came a third, with some two hundred and twenty words on it.\nThe jailer took every one of them to the judges. Go on, they told him, and leave ink and paper in the cell, as if by accident. “Lives of my soul,” Luis wrote to his sisters, “by a miracle there came to me today an inkwell and a pen.”\nFrom now on the judges had his letters copied, and then delivered. They wanted answers. So they gave the jailer another order: to hide a pen and a sheet of white paper in a banana, for Leonor. A banana had already come to Luis from her. “I could never tell you the comfort,” he wrote, “of seeing in my hands the banana that had been in yours.”\nShe was twenty-one or twenty-two. On Thursday 25 May she answered: a letter among sponge cakes, with a rose, and a smaller one pinned to a piece of cheese.\nHe taught her to make ink from candle soot. He listened for his sisters’ clogs in the passage. “I saw you go by. Why did you not turn your face this way?” To Ana, the youngest, who was about thirteen and had a bad throat, he promised strings of pearls for it in Paradise. “Who would not dance in a prison?” In twenty-two days he sent thirty-three messages. For the trial the judges kept nearly all of them, or copies.\nThere were other witnesses, and he told the judges himself what he believed. On 8 December 1596 Luis was put to death in the city with his mother, Francisca, and his sisters Isabel, Catalina and Leonor. Mariana followed in 1601. Ana, who had been promised the pearls, was put to death in 1649. She was about sixty-seven.\nThe letters were sewn into the file. In 1932 they vanished from the National Archive. Somebody had posted them to New York, where nobody called for them. They were found in Mexico City, at the post office, among the letters that could not be delivered.",
      "size": 14.5,
      "leading": 1.34,
      "columns": 4,
@@ -606,10 +625,10 @@
    ]
   },
   {
-   "id": "jss4tz5qxsy",
+   "id": "j7afwztcflt",
    "blocks": [
     {
-     "id": "zuv7obs2xqg",
+     "id": "85b1fb8yfir",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -625,7 +644,7 @@
      "color": "ink"
     },
     {
-     "id": "jx27dxtbxqg",
+     "id": "obp9fvuxfir",
      "type": "image",
      "x": 10,
      "y": 17,
@@ -646,7 +665,7 @@
      "naturalH": 2007
     },
     {
-     "id": "f4348xb1xr6",
+     "id": "5hj2yo2ufjm",
      "type": "headline",
      "x": 153,
      "y": 18,
@@ -665,7 +684,7 @@
      "fit": false
     },
     {
-     "id": "jhqita9exr6",
+     "id": "glaquiiefjm",
      "type": "body",
      "x": 153,
      "y": 92.5,
@@ -687,7 +706,7 @@
      "color": "ink"
     },
     {
-     "id": "vlp2cl43xr6",
+     "id": "f3zb451dfjm",
      "type": "body",
      "x": 10,
      "y": 184,
@@ -710,7 +729,7 @@
      "hyphens": false
     },
     {
-     "id": "nr4y2g8gxr6",
+     "id": "teotf9avfjm",
      "type": "rule",
      "x": 10,
      "y": 196,
@@ -723,7 +742,7 @@
      "color": "#141211"
     },
     {
-     "id": "icmp20wdxr6",
+     "id": "7mpmh8z5fjm",
      "type": "headline",
      "x": 10,
      "y": 200,
@@ -742,7 +761,7 @@
      "fit": false
     },
     {
-     "id": "j4cneet0xr6",
+     "id": "v0b3707xfjm",
      "type": "body",
      "x": 10,
      "y": 243.5,
@@ -764,7 +783,7 @@
      "color": "ink"
     },
     {
-     "id": "zlhff4y8xr6",
+     "id": "rv546armfjm",
      "type": "image",
      "x": 172,
      "y": 200,
@@ -789,7 +808,7 @@
      ]
     },
     {
-     "id": "b396d8cdxsy",
+     "id": "p4atja4bflt",
      "type": "body",
      "x": 172,
      "y": 311.5,
@@ -812,7 +831,7 @@
      "hyphens": false
     },
     {
-     "id": "iftfp83bxsy",
+     "id": "6w80dkc8flt",
      "type": "rule",
      "x": 10,
      "y": 320,
@@ -825,34 +844,34 @@
      "color": "#141211"
     },
     {
-     "id": "efrn7w83xsy",
+     "id": "wemgau42flt",
      "type": "headline",
      "x": 10,
      "y": 324,
-     "w": 77.5,
-     "h": 44,
+     "w": 67,
+     "h": 50,
      "locked": false,
-     "text": "The army nearly\ntook the city, and\nwent home. Was it\nbecause of ants?",
+     "text": "The army nearly\ntook the city,\nand went home.\nWas it because\nof ants?",
      "size": 26,
      "align": "left",
      "font": "headline",
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 1.07,
+     "leading": 1.05,
      "color": "ink",
      "fit": false
     },
     {
-     "id": "a690q5ehxsy",
+     "id": "hrktj2tnflt",
      "type": "body",
      "x": 10,
-     "y": 366,
-     "w": 73.5,
-     "h": 98,
+     "y": 375,
+     "w": 63,
+     "h": 89,
      "locked": false,
-     "text": "The Maya of Yucatán had risen against the whites who whipped and taxed them. “If we are killing you now,” they wrote, “you first showed us the way.” By the spring of 1848 they were close to Mérida, the capital.\nHistorians give other reasons. A chief’s son gave this one. Winged ants came out, and that meant it was time to plant. Without maize their children would starve. “I am going,” said one man after another. The city was never taken.",
-     "size": 14,
+     "text": "The Maya of Yucatán had risen against the whites who whipped and taxed them. In the spring of 1848 they were close to Mérida, the capital.\nHistorians give other reasons. A chief’s son gave this one. Winged ants came out: time to plant, or their children would starve. “I am going,” said one man after another. The city was never taken.",
+     "size": 13.6,
      "leading": 1.32,
      "columns": 1,
      "gutter": 7,
@@ -866,34 +885,34 @@
      "color": "ink"
     },
     {
-     "id": "5d333vjqxsy",
+     "id": "je52tyqpflt",
      "type": "headline",
-     "x": 89.5,
+     "x": 79,
      "y": 324,
-     "w": 77.5,
-     "h": 44,
+     "w": 67,
+     "h": 50,
      "locked": false,
-     "text": "You know his waltz\nfrom the circus.\nYou do not know\nhis name.",
+     "text": "You know his\nwaltz from\nthe circus. You\ndo not know\nhis name.",
      "size": 26,
      "align": "left",
      "font": "headline",
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 1.07,
+     "leading": 1.05,
      "color": "ink",
      "fit": false
     },
     {
-     "id": "1kwzwek1xsy",
+     "id": "s479xht5flt",
      "type": "body",
-     "x": 89.5,
-     "y": 366,
-     "w": 73.5,
-     "h": 98,
+     "x": 79,
+     "y": 375,
+     "w": 63,
+     "h": 89,
      "locked": false,
-     "text": "“Over the Waves” is the tune of tightropes and merry-go-rounds. Juventino Rosas, who wrote it, had fiddled in the street as a boy.\nIn 1894 he lay ill in Cuba. He asked his publisher for money to come home, a writer said later, and was told that he still owed six pesos ninety. He died there at 26. Isidro Albayna, a sponge fisher who had sat with him, kept his violin in the place of honour for thirty-six years, until it went home to Mexico.",
-     "size": 14,
+     "text": "“Over the Waves” is the tune of tightropes and merry-go-rounds. Juventino Rosas, who wrote it, had fiddled in the street as a boy.\nIn 1894 he lay ill in Cuba. He asked his publisher for money to come home, a writer said later, and heard that he still owed six pesos ninety. He died there at 26. A sponge fisher kept his violin for thirty-six years.",
+     "size": 13.6,
      "leading": 1.32,
      "columns": 1,
      "gutter": 7,
@@ -907,34 +926,34 @@
      "color": "ink"
     },
     {
-     "id": "su50eyn4xsy",
+     "id": "zae6j1egflt",
      "type": "headline",
-     "x": 169,
+     "x": 148,
      "y": 324,
-     "w": 77.5,
-     "h": 44,
+     "w": 98.5,
+     "h": 54.5,
      "locked": false,
      "text": "Did he steal the\nancient book, or\nbring it home\nto Mexico?",
-     "size": 26,
+     "size": 35.6,
      "align": "left",
      "font": "headline",
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 1.07,
+     "leading": 1.05,
      "color": "ink",
      "fit": false
     },
     {
-     "id": "ca4fdq1oxsy",
+     "id": "9w57jw6wflt",
      "type": "body",
-     "x": 169,
-     "y": 366,
-     "w": 73.5,
-     "h": 98,
+     "x": 148,
+     "y": 379.5,
+     "w": 94.5,
+     "h": 84.5,
      "locked": false,
-     "text": "It is a painted book of days, made in Tlaxcala about five hundred years ago. In 1982 José Luis Castañeda del Valle, 36, asked to see it in the national library in Paris. He put it under his clothes, walked out, and took it to Mexico. Some say that he had meant to sell it.\nMexico held him for a few days, and kept the book. The French were so angry that for a time they let no Mexican into the library.",
-     "size": 14,
+     "text": "It is a book of days, painted in Tlaxcala about five hundred years ago. In the 1740s the Spanish governors took it from the man who had collected it. In 1841 a Frenchman bought it. In time it came to the national library in Paris.\nIn 1982 José Luis Castañeda del Valle, 36, asked to see it there. He put it under his clothes, walked out, and took it to Mexico. Some say that he had meant to sell it.\nMexico held him for a few days, and kept the book. For a time the French let no Mexican into the library.",
+     "size": 13.9,
      "leading": 1.32,
      "columns": 1,
      "gutter": 7,
@@ -948,7 +967,7 @@
      "color": "ink"
     },
     {
-     "id": "7qmq6rtzxsy",
+     "id": "45ze4k98flt",
      "type": "box",
      "x": 248.5,
      "y": 324,
@@ -964,7 +983,7 @@
      "frame": "none"
     },
     {
-     "id": "prosb2gdxsy",
+     "id": "0d3whc5kflt",
      "type": "headline",
      "x": 252,
      "y": 327,
@@ -983,14 +1002,14 @@
      "fit": false
     },
     {
-     "id": "1228i66vxsy",
+     "id": "ehhip1t2flt",
      "type": "body",
      "x": 252,
      "y": 369.5,
      "w": 67,
      "h": 42.5,
      "locked": false,
-     "text": "That is Aguascalientes and Río Frío, so Felipe Muñoz was El Tibio. At its own Olympics, in 1968, Mexico had no gold. Half way he lay fourth. Then he came up, and the crowd began:",
+     "text": "That is Aguascalientes and Río Frío, so Felipe Muñoz was El Tibio. At its own Olympics, in 1968, Mexico had no gold. Halfway he lay fourth. Then he came up, and the crowd began:",
      "size": 12.9,
      "leading": 1.32,
      "columns": 1,
@@ -1005,15 +1024,15 @@
      "color": "#ffffff"
     },
     {
-     "id": "z1cehvzcxsy",
+     "id": "s3wiyrs5flt",
      "type": "headline",
      "x": 250.5,
-     "y": 409.5,
+     "y": 407.5,
      "w": 70,
      "h": 37,
      "locked": false,
      "text": "Mu-ñoz!\nMu-ñoz!",
-     "size": 54,
+     "size": 53,
      "align": "center",
      "font": "headline",
      "weight": 700,
@@ -1024,12 +1043,12 @@
      "fit": false
     },
     {
-     "id": "sa0cyr8lxsy",
+     "id": "hxx8e2gzflt",
      "type": "body",
      "x": 252,
-     "y": 446,
+     "y": 446.5,
      "w": 67,
-     "h": 17,
+     "h": 17.5,
      "locked": false,
      "text": "At 17 he won the 200 metres breaststroke.",
      "size": 13.6,
@@ -1048,10 +1067,10 @@
    ]
   },
   {
-   "id": "uvimjb5bxt7",
+   "id": "bflszvtwfm4",
    "blocks": [
     {
-     "id": "bpddmqoyxsy",
+     "id": "u8gx8sbeflt",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1059,7 +1078,7 @@
      "h": 7,
      "locked": false,
      "left": "The World Post",
-     "center": "A long story. Bring something to eat.",
+     "center": "Listen for the whistle",
      "right": "{Destination} {page}",
      "size": 8.4,
      "style": "poster",
@@ -1067,7 +1086,7 @@
      "color": "ink"
     },
     {
-     "id": "ck0k1987xsy",
+     "id": "k6lgpa99flt",
      "type": "headline",
      "x": 10,
      "y": 17,
@@ -1086,7 +1105,7 @@
      "fit": false
     },
     {
-     "id": "iwu3amyrxsy",
+     "id": "qqdb9wu2flt",
      "type": "image",
      "x": 10,
      "y": 58,
@@ -1108,7 +1127,7 @@
      "fold": true
     },
     {
-     "id": "k99i0ds3xt7",
+     "id": "3o313v3xfm4",
      "type": "headline",
      "x": 22,
      "y": 186,
@@ -1127,7 +1146,7 @@
      "fit": false
     },
     {
-     "id": "jmd4acv9xt7",
+     "id": "45wowis4fm4",
      "type": "body",
      "x": 10,
      "y": 273,
@@ -1136,7 +1155,7 @@
      "locked": false,
      "text": "Bernarda had been sent out early for bread, on credit. She was about twenty. On the way home a goods train cut her off at the crossing, long and heavy and slow, and she stood there with the bag in her hands and waited for it to end.\nTwo men stood on a rusty wagon, dirty and tired, and stretched out their arms. “Give me your bread, mother,” one of them called.\nIn La Patrona, a village in the state of Veracruz, the men on the trains had a name. People called them flies. Nobody could say for certain where they came from, or where they were going.\nBernarda ran along beside the wagon until they had the bag.\nThen she went back to the shop. “What did you forget, girl?” asked doña Juanita.\n“Give me another twelve loaves.”\n“And the ones I gave you? Did you throw them away, or eat them?”\n“They were hungrier than I was.”\nShe had meant well, said the shopkeeper. But they were needy themselves, and could not give away what cost them so much work.\n“A few loaves make us neither richer nor poorer,” said Bernarda. “Please put these on the bill too.”\nAll the way home she prepared a good speech for her mother. When she stood in front of her it was gone, and she told her what had happened.\nHow can I scold you, said her mother, Leonila Vázquez. You did not give that bread to those men. You gave it to Christ. I have some beans there. Help me make some tacos, in case the train comes by again.\nThat was in February 1995. The train came by again.\nThe men, they found out, came from Honduras, from El Salvador, from Guatemala. They wanted to get to the United States and find work. They had no money for a bus, so they climbed on to goods trains and rode on the roofs. Some of them fell.\nLeonila went to ask a neighbour for help. The neighbour’s own daughter had nearly died of thirst and cold in the desert of Arizona, on her own way north, so surely she would understand. She did not. Those men are criminals, she said. One day they could pull you on to the line, and the train will cut off a hand, or a foot.\nThat day the family had twenty-five tacos. More than seventy people were on the train.",
      "size": 16.2,
-     "leading": 1.44,
+     "leading": 1.38,
      "columns": 3,
      "gutter": 7,
      "justify": false,
@@ -1151,10 +1170,10 @@
    ]
   },
   {
-   "id": "f04occs3xtm",
+   "id": "qyogthepfmp",
    "blocks": [
     {
-     "id": "osmqifffxt7",
+     "id": "u48kqfbwfm4",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1170,7 +1189,7 @@
      "color": "ink"
     },
     {
-     "id": "tw3tyzrfxt7",
+     "id": "xylndb4ifm4",
      "type": "headline",
      "x": 10,
      "y": 17,
@@ -1189,7 +1208,7 @@
      "fit": false
     },
     {
-     "id": "pphmgjwmxt7",
+     "id": "zp1kxsmpfm4",
      "type": "image",
      "x": 0,
      "y": 58,
@@ -1211,7 +1230,7 @@
      "fold": true
     },
     {
-     "id": "w7d616bixtf",
+     "id": "rq8p5eoufmg",
      "type": "headline",
      "x": 150,
      "y": 152,
@@ -1230,16 +1249,16 @@
      "fit": false
     },
     {
-     "id": "wmmu6sxzxtf",
+     "id": "f0or3x1gfmg",
      "type": "body",
      "x": 10,
      "y": 273,
      "w": 99.3,
      "h": 191,
      "locked": false,
-     "text": "So another daughter, Norma, went to the market in Córdoba with some photographs from an old camera, and asked for what it was going to throw away. Not one stall said no. The supermarket gave its old bread twice a week, if the women washed the baking trays and swept the storerooms.\nThe train has no timetable. The women listen for it. María Guadalupe Vázquez Meza, a student who came to write down their story, tells how Leonila’s granddaughter Sandra, who was about twelve, ran to the line to feel it tremble under her feet. Then she ran back shouting. A train from the north carries nobody. This one was coming from the south.\nThey stood along the track, five or six metres apart, with crates of bread, rice and cactus, and with water bottles tied by the necks in pairs. The first wagons went by, and nobody took anything. The men did not understand.",
+     "text": "So another daughter, Norma, went to the market in Córdoba with some photographs from an old camera, and asked for what it was going to throw away. Not one stall said no. The supermarket gave its old bread twice a week, if the women washed the baking trays and swept the storerooms.\nThe train has no timetable. The women listen for it. Leonila’s granddaughter Sandra, who was about twelve, ran to the line to feel it tremble under her feet. Then she ran back shouting. A train from the north carries nobody. This one was coming from the south.\nThey stood along the track, five or six metres apart, with crates of bread, rice and cactus, and with water bottles tied by the necks in pairs. The first wagons went by, and nobody took anything. The men did not understand.",
      "size": 16.2,
-     "leading": 1.34,
+     "leading": 1.38,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -1252,16 +1271,16 @@
      "color": "ink"
     },
     {
-     "id": "8kbgce39xtf",
+     "id": "oqyyw97gfmg",
      "type": "body",
      "x": 116.3,
      "y": 273,
      "w": 205.7,
      "h": 108,
      "locked": false,
-     "text": "Then the arms came down, all along the train. “Thank you, mother!” The women shouted back: “Don’t get down! There is more ahead!”\nOn the last wagon was the last man. Leonila had the last crate. He stretched, and she stretched. Their fingers just touched. He had it. It had all taken less than three minutes.\nIn 2013 Norma was given Mexico’s National Human Rights Award. Leonila died in 2025. Fewer people come on the trains now, Norma said in 2026, sometimes not even twenty. Nobody can know beforehand. So they pack milk and biscuits, things that keep, and they listen for the whistle.\nOnce a priest came to see them, and they asked him for a Mass, beside the track. He was on his knees when Norma and her mother heard a whistle, far away, and looked at each other. It came again, nearer. The priest stopped. Was there any food for the travellers? Then he got up. “Everything must stop,” he said, “because Jesus is coming on that train, and he is hungry.”",
+     "text": "Then the arms came down, all along the train. “Thank you, mother!” The women shouted back: “Don’t get down! There is more ahead!”\nOn the last wagon was the last man. Leonila had the last crate. He stretched, and she stretched. Their fingers just touched. He had it. It had all taken less than three minutes.\nIn 2013 Norma was given Mexico’s National Human Rights Award. Leonila died in 2025. Fewer people come on the trains now, Norma said in 2026, sometimes not even twenty. So they pack milk and biscuits, things that keep, and listen for the whistle.\nOnce a priest came to see them, and they asked him for a Mass, beside the track. He was on his knees when Norma and her mother heard a whistle, far away, and looked at each other. It came again, nearer. The priest stopped. Was there any food for the travellers? Then he got up. “Everything must stop,” he said, “because Jesus is coming on that train, and he is hungry.”",
      "size": 16.2,
-     "leading": 1.34,
+     "leading": 1.38,
      "columns": 2,
      "gutter": 7,
      "justify": false,
@@ -1274,7 +1293,7 @@
      "color": "ink"
     },
     {
-     "id": "edzrbf46xtf",
+     "id": "61vwv6b5fmg",
      "type": "image",
      "x": 116.3,
      "y": 382,
@@ -1295,7 +1314,7 @@
      "naturalH": 3456
     },
     {
-     "id": "l8sex5vqxtm",
+     "id": "ahp8blrvfmp",
      "type": "body",
      "x": 116.3,
      "y": 455,
@@ -1320,10 +1339,10 @@
    ]
   },
   {
-   "id": "wplgsq2kxu3",
+   "id": "s6eun3lvfnf",
    "blocks": [
     {
-     "id": "xjpm22pqxtm",
+     "id": "bqsb9pw0fmp",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1339,7 +1358,7 @@
      "color": "ink"
     },
     {
-     "id": "5jldgipbxtm",
+     "id": "u379wamifmp",
      "type": "headline",
      "x": 10,
      "y": 19,
@@ -1358,7 +1377,7 @@
      "fit": false
     },
     {
-     "id": "wi9kdmzkxtm",
+     "id": "uvd44peyfmp",
      "type": "image",
      "x": 222,
      "y": 18,
@@ -1379,16 +1398,16 @@
      "naturalH": 21176
     },
     {
-     "id": "a96c3oirxu3",
+     "id": "9trypzzofnf",
      "type": "body",
      "x": 10,
      "y": 125,
      "w": 205,
-     "h": 30,
+     "h": 36,
      "locked": false,
-     "text": "A birth was a battle, and the mother had won it. She had taken a prisoner. So when a child was born, old Aztecs remembered, the midwife gave the cries of a warrior in war. If the prisoner was a girl, this is what she said to her.",
-     "size": 14.6,
-     "leading": 1.36,
+     "text": "A birth was a battle, and the mother had won it. She had taken a prisoner. So when a child was born, old Aztecs remembered, the midwife gave the cries of a warrior in war. If the prisoner was a girl, this is what she said.",
+     "size": 17.8,
+     "leading": 1.34,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -1401,16 +1420,16 @@
      "color": "#B5121B"
     },
     {
-     "id": "3on72gr8xu3",
+     "id": "96udg28nfnf",
      "type": "body",
      "x": 10,
-     "y": 159,
+     "y": 163,
      "w": 205,
-     "h": 240,
+     "h": 234,
      "locked": false,
-     "text": "“My lady, my dearly loved, you are welcome here. You have had hard work . . . You have come into this world, where your own people live in grief and weariness, where the heat is harsh, and there is cold, and wind . . . My daughter, we do not know if you will live long in this world. Perhaps we do not deserve to have you. We do not know if you will live until you come to know your grandfathers and your grandmothers, or if they will have the joy of you for a few days . . .\nWhat is it that you were adorned with? What is it that you were given, like a thing tied up in cloth, before the sun shone?\nYou are welcome, my daughter. We are glad that you have come, dearly loved girl, precious stone, rich feather, thing of great price. Now you have arrived. Rest, and be still. Here are your grandfathers and your grandmothers, who have been waiting for you. You have come into their hands and their keeping. Do not sigh, do not weep, for you have come. You have arrived, who were so longed for . . .\nThough you are our daughter, surely we do not deserve you. It may be that, small as you are, he who made you will call you. Perhaps you will be like a thing that passes suddenly before our eyes. In one instant we shall see you, and then we shall see you no more. My daughter, my dearly loved, let us hope in our lord.”",
+     "text": "“My lady, my dearly loved, you are welcome here. You have had hard work . . . You have come into this world, where your own people live in grief and weariness, where the heat is harsh, and there is cold, and wind . . . My daughter, we do not know if you will live long in this world. Perhaps we do not deserve to have you. We do not know if you will live until you come to know your grandfathers and your grandmothers, or if they will have the joy of you for a few days . . .\nWhat is it that you were adorned with? What is it that you were given, like a thing tied up in cloth, before the sun shone?\nYou are welcome, my daughter. We are glad that you have come, dearly loved girl, precious stone, rich feather, thing of great price. Now you have arrived. Rest, and be still. Here are your grandfathers and your grandmothers, who have been waiting for you . . . Do not sigh, do not weep . . .\nThough you are our daughter, surely we do not deserve you. It may be that, small as you are, he who made you will call you. Perhaps you will be like a thing that passes suddenly before our eyes. In one instant we shall see you, and then we shall see you no more. My daughter, my dearly loved, let us hope in our lord.”",
      "size": 21.3,
-     "leading": 1.355,
+     "leading": 1.4,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -1423,7 +1442,7 @@
      "color": "ink"
     },
     {
-     "id": "niylk1e2xu3",
+     "id": "ywb0pr9efnf",
      "type": "body",
      "x": 10,
      "y": 404,
@@ -1445,7 +1464,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "wt2jcuo3xu3",
+     "id": "kaur5a2dfnf",
      "type": "body",
      "x": 10,
      "y": 447,
@@ -1470,10 +1489,10 @@
    ]
   },
   {
-   "id": "ffjbcksxxuo",
+   "id": "ydk6pnqefoc",
    "blocks": [
     {
-     "id": "q9sl1797xu3",
+     "id": "jgekbxjkfnf",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1489,7 +1508,7 @@
      "color": "ink"
     },
     {
-     "id": "fq73sejnxu3",
+     "id": "if7hs2p0fnf",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -1505,7 +1524,7 @@
      "frame": "none"
     },
     {
-     "id": "4un714i5xu3",
+     "id": "btbxtafsfnf",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -1526,7 +1545,7 @@
      "naturalH": 21394
     },
     {
-     "id": "vs4e87nbxuo",
+     "id": "kg7x2v1qfoc",
      "type": "headline",
      "x": 34,
      "y": 62,
@@ -1545,14 +1564,14 @@
      "fit": false
     },
     {
-     "id": "hlnll4zvxuo",
+     "id": "vvyjk2vofoc",
      "type": "body",
      "x": 20,
      "y": 266,
      "w": 226,
      "h": 194,
      "locked": false,
-     "text": "Ten in the morning, on the rim of Popocatépetl. Far below, the floor of the crater was burning. Five men had come up for sulphur, and four could still stand. “Each one wished he had not come up.” They drew lots. The lot fell to Francisco Montaño, who had once climbed a volcano on Tenerife for the sake of climbing it.\nIt was late in 1521, or in 1522. Mexico City had fallen, and Hernán Cortés had no gunpowder left. Without sulphur he could not make any, and he was afraid that somebody would find out. “I will reward you above all the others,” he promised Montaño and his gunner. The men promised to bring it, or to stay up there dead.\nNow the others tied Montaño into a loop of hemp and let him down, with a sack lined with deerskin. He was afraid that the rope would break, or that the men above him would grow careless. Now and then the fire threw up burning stones. He went down seven times. A second man went down six. Between them they filled the sacks with about a hundred and forty kilos.\nThe night before, they had dug a hole in the sand to lie in, struck hot rock and lain on it together, holding their noses against the stink. Soon after sunrise the volcano threw out a burning stone as big as a jar. They stopped it with a blanket, and warmed themselves at it. Then one man fell down and could not go on. They left him there, and promised to come back. Do your duty, he said.\nOn the way down they came upon him. He spoke first. “Is it my companions who are coming?” “It is.” “Blessed be God. Today I have been born.”\nThe people waiting below carried them on their shoulders to the canoes. Others walked beside, and sometimes fell over each other from looking at the men’s faces. Cortés told the king that “a Spaniard” had done it. He gave no name.\nNearly all this is Montaño’s own story, as he told it to the man who wrote it down. Would he do it again? Not for all the treasure in the world, he often said. For his part in the wars he had been given the labour of two villages. Then Cortés took them away again, he said, “without any cause”.",
+     "text": "Ten in the morning, on the rim of Popocatépetl. Far below, the floor of the crater was burning. Five men had come up for sulphur, and four could still stand. “Each one wished he had not come up.” They drew lots. The lot fell to Francisco Montaño, who had once climbed a volcano on Tenerife for the sake of climbing it.\nIt was late in 1521, or in 1522. Mexico City had fallen, and Hernán Cortés had no gunpowder left. Without sulphur he could not make any, and he was afraid that somebody would find out. “I will reward you above all the others,” he promised Montaño and his gunner. The men promised to bring it, or to stay up there dead.\nNow the others tied Montaño into a loop of hemp and let him down, with a sack lined with deerskin. He was afraid that the rope would break, or that the men above him would grow careless. Now and then the fire threw up burning stones. He went down seven times. A second man went down six. Between them they filled the sacks with about a hundred and forty kilos.\nThe night before, they had dug a hole in the sand to lie in, struck hot rock and lain on it together, holding their noses against the stink. Soon after sunrise the volcano threw out a burning stone as big as a jar. They stopped it with a blanket, and warmed themselves at it. Then one man fell down and could not go on. They left him there, and promised to come back. Do your duty, he said.\nOn the way down they came upon the man they had left. He spoke first. “Is it my companions who are coming?” “It is.” “Blessed be God. Today I have been born.”\nThe people waiting below carried them on their shoulders to the canoes. Others walked beside, and sometimes fell over each other from looking at the men’s faces. Cortés told the king that “a Spaniard” had done it. He gave no name.\nNearly all this is Montaño’s own story, as he told it to the man who wrote it down. Would he do it again? Not for all the treasure in the world, he often said. For his part in the wars he had been given the labour of two villages. Then Cortés took them away again, he said, “without any cause”.",
      "size": 15.1,
      "leading": 1.33,
      "columns": 3,
@@ -1569,10 +1588,10 @@
    ]
   },
   {
-   "id": "1jyaanz6xv3",
+   "id": "ik29acdofoy",
    "blocks": [
     {
-     "id": "9yi2h6zvxuo",
+     "id": "7rbmgq7dfoc",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1580,7 +1599,7 @@
      "h": 7,
      "locked": false,
      "left": "The World Post",
-     "center": "Follow the footprints",
+     "center": "Follow the footprints from hill to hill",
      "right": "{Destination} {page}",
      "size": 8.4,
      "style": "poster",
@@ -1588,7 +1607,7 @@
      "color": "ink"
     },
     {
-     "id": "8sst55gwxuo",
+     "id": "26qkb27lfoc",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -1610,7 +1629,7 @@
      "fold": true
     },
     {
-     "id": "84dsbv4fxv3",
+     "id": "vtrc4vyufoy",
      "type": "headline",
      "x": 140,
      "y": 25,
@@ -1629,14 +1648,14 @@
      "fit": false
     },
     {
-     "id": "6x1zzaohxv3",
+     "id": "0mzwxv7ffoy",
      "type": "headline",
-     "x": 246,
-     "y": 150,
-     "w": 76,
-     "h": 34,
+     "x": 172,
+     "y": 124,
+     "w": 100,
+     "h": 24,
      "locked": false,
-     "text": "From the north\nwe know of\nno answer.",
+     "text": "From the north we\nknow of no answer.",
      "size": 25,
      "align": "left",
      "font": "headline",
@@ -1648,11 +1667,35 @@
      "fit": false
     },
     {
-     "id": "dnmnwytexv3",
+     "id": "d9kd6pzmfoy",
+     "type": "body",
+     "x": 262,
+     "y": 232,
+     "w": 27,
+     "h": 10,
+     "locked": false,
+     "text": "This shape\nis a hill",
+     "size": 10.4,
+     "leading": 1.3,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "ink",
+     "hyphens": false,
+     "align": "right"
+    },
+    {
+     "id": "z0y9j06zfoy",
      "type": "headline",
-     "x": 18,
-     "y": 184,
-     "w": 82,
+     "x": 239,
+     "y": 160,
+     "w": 83,
      "h": 9,
      "locked": false,
      "text": "[red]1[/] Fresnillo",
@@ -1667,12 +1710,12 @@
      "fit": false
     },
     {
-     "id": "rz17y4zxxv3",
+     "id": "1vnzgj5ofoy",
      "type": "body",
-     "x": 18,
-     "y": 193,
-     "w": 78,
-     "h": 61.7106944,
+     "x": 239,
+     "y": 169,
+     "w": 80,
+     "h": 54.2468576,
      "locked": false,
      "text": "Two peoples here used to fight over their borders and their food. Then we came, wrote the Spanish miners. “Since the Spaniards entered they are friends, and have joined together to do us harm.”",
      "size": 16.4,
@@ -1689,11 +1732,11 @@
      "color": "ink"
     },
     {
-     "id": "tx2g2u8txv3",
+     "id": "9xpn82qrfoy",
      "type": "headline",
-     "x": 18,
-     "y": 260.71069439999997,
-     "w": 82,
+     "x": 190,
+     "y": 255,
+     "w": 61,
      "h": 9,
      "locked": false,
      "text": "[red]2[/] Tamazula",
@@ -1708,12 +1751,12 @@
      "fit": false
     },
     {
-     "id": "uzp7ia5lxv3",
+     "id": "z1hto5jffoy",
      "type": "body",
-     "x": 18,
-     "y": 269.71069439999997,
-     "w": 78,
-     "h": 54.2468576,
+     "x": 190,
+     "y": 264,
+     "w": 57,
+     "h": 76.638368,
      "locked": false,
      "text": "On the hills the priests gave boys’ hearts to a voice. It told them to be strong. People were coming with heads of iron, and horses. Then it would go, and it would be another world.",
      "size": 16.4,
@@ -1730,10 +1773,10 @@
      "color": "ink"
     },
     {
-     "id": "ifodp3r0xv3",
+     "id": "ykozdokxfoy",
      "type": "headline",
      "x": 18,
-     "y": 329.95755199999996,
+     "y": 262,
      "w": 82,
      "h": 9,
      "locked": false,
@@ -1749,10 +1792,10 @@
      "fit": false
     },
     {
-     "id": "b890924txv3",
+     "id": "go5hd4rafoy",
      "type": "body",
      "x": 18,
-     "y": 338.95755199999996,
+     "y": 271,
      "w": 78,
      "h": 54.2468576,
      "locked": false,
@@ -1771,11 +1814,11 @@
      "color": "ink"
     },
     {
-     "id": "9md3g9u6xv3",
+     "id": "mhu6ovtafoy",
      "type": "headline",
-     "x": 104,
-     "y": 258,
-     "w": 78,
+     "x": 18,
+     "y": 331.2468576,
+     "w": 82,
      "h": 9,
      "locked": false,
      "text": "[red]4[/] Cuitzeo",
@@ -1790,14 +1833,14 @@
      "fit": false
     },
     {
-     "id": "oyxu3ghixv3",
+     "id": "mw1v309xfoy",
      "type": "body",
-     "x": 104,
-     "y": 267,
-     "w": 74,
-     "h": 61.7106944,
+     "x": 18,
+     "y": 340.2468576,
+     "w": 78,
+     "h": 54.2468576,
      "locked": false,
-     "text": "We were Purépecha. But in a battle one of us lost his father-in-law, and shouted that word: “Tarasco! Tarasco!” The Spaniards took it for our name. They have called us Tarascans ever since.",
+     "text": "We were Purépecha. But in a battle one of us lost his father-in-law, and shouted the word for one: “Tarasco! Tarasco!” The Spaniards took it for our name. They have called us Tarascans ever since.",
      "size": 16.4,
      "leading": 1.29,
      "columns": 1,
@@ -1812,11 +1855,11 @@
      "color": "ink"
     },
     {
-     "id": "8mfkly2kxv3",
+     "id": "nvxdxl6kfoy",
      "type": "headline",
      "x": 104,
-     "y": 332.7106944,
-     "w": 78,
+     "y": 274,
+     "w": 80,
      "h": 9,
      "locked": false,
      "text": "[red]5[/] Querétaro",
@@ -1831,12 +1874,12 @@
      "fit": false
     },
     {
-     "id": "486aozphxv3",
+     "id": "vd0ghimefoy",
      "type": "body",
      "x": 104,
-     "y": 341.7106944,
-     "w": 74,
-     "h": 61.7106944,
+     "y": 283,
+     "w": 76,
+     "h": 54.2468576,
      "locked": false,
      "text": "When the women cut a maguey they sprinkle its first juice on the fire and on the hinges of the door, a scribe wrote, and say: “Let my husband not weary me, let my husband not weary me.”",
      "size": 16.4,
@@ -1853,11 +1896,11 @@
      "color": "ink"
     },
     {
-     "id": "6oakn7scxv3",
+     "id": "yu2ww9ddfoy",
      "type": "headline",
      "x": 104,
-     "y": 407.42138880000005,
-     "w": 78,
+     "y": 343.2468576,
+     "w": 80,
      "h": 9,
      "locked": false,
      "text": "[red]6[/] Tetela",
@@ -1872,11 +1915,11 @@
      "fit": false
     },
     {
-     "id": "f157w428xv3",
+     "id": "0yebc9vufoy",
      "type": "body",
      "x": 104,
-     "y": 416.42138880000005,
-     "w": 74,
+     "y": 352.2468576,
+     "w": 76,
      "h": 46.783020799999996,
      "locked": false,
      "text": "Why do so many die? “It is a secret of God,” wrote the Spaniard who had to ask. Beside thirteen questions, one after another, he wrote the same word: blank.",
@@ -1894,11 +1937,11 @@
      "color": "ink"
     },
     {
-     "id": "w4j4swjaxv3",
+     "id": "7gadn9kcfoy",
      "type": "headline",
-     "x": 186,
-     "y": 326,
-     "w": 74,
+     "x": 190,
+     "y": 351,
+     "w": 70,
      "h": 9,
      "locked": false,
      "text": "[red]8[/] Ajuchitlán",
@@ -1913,12 +1956,12 @@
      "fit": false
     },
     {
-     "id": "1r5x372pxv3",
+     "id": "hgp3qxwhfoy",
      "type": "body",
-     "x": 186,
-     "y": 335,
-     "w": 70,
-     "h": 69.1745312,
+     "x": 190,
+     "y": 360,
+     "w": 66,
+     "h": 76.638368,
      "locked": false,
      "text": "God made a man and a woman of clay. They went to bathe, and came apart in the water. So he made them again, of ash and metals, and sent them back to the river, and they held. From those two the world began.",
      "size": 16.4,
@@ -1935,7 +1978,7 @@
      "color": "ink"
     },
     {
-     "id": "r58x9epbxv3",
+     "id": "xl240qz5foy",
      "type": "headline",
      "x": 262,
      "y": 386,
@@ -1954,7 +1997,7 @@
      "fit": false
     },
     {
-     "id": "edxeo8bjxv3",
+     "id": "rk3qaucyfoy",
      "type": "body",
      "x": 262,
      "y": 395,
@@ -1976,7 +2019,7 @@
      "color": "ink"
     },
     {
-     "id": "mmzjv35sxv3",
+     "id": "8qft4obofoy",
      "type": "headline",
      "x": 296,
      "y": 229.3,
@@ -1995,7 +2038,7 @@
      "fit": false
     },
     {
-     "id": "6l0xm2fdxv3",
+     "id": "v67fhqwxfoy",
      "type": "headline",
      "x": 288.3,
      "y": 244.2,
@@ -2014,7 +2057,7 @@
      "fit": false
     },
     {
-     "id": "6u72jl7exv3",
+     "id": "3f1134kyfoy",
      "type": "headline",
      "x": 290,
      "y": 302.3,
@@ -2033,7 +2076,7 @@
      "fit": false
     },
     {
-     "id": "nksx0b2pxv3",
+     "id": "vq9j2oqyfoy",
      "type": "headline",
      "x": 283.6,
      "y": 317.2,
@@ -2054,10 +2097,10 @@
    ]
   },
   {
-   "id": "musovbxgxvf",
+   "id": "g1go62b8fpe",
    "blocks": [
     {
-     "id": "u2obuswwxv3",
+     "id": "lov7ntdpfoy",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2073,7 +2116,7 @@
      "color": "ink"
     },
     {
-     "id": "b662gmtzxv3",
+     "id": "17i21zpbfoy",
      "type": "image",
      "x": 0,
      "y": 18,
@@ -2095,14 +2138,14 @@
      "fold": true
     },
     {
-     "id": "tykoopctxvf",
+     "id": "4o3n5tl9fpe",
      "type": "body",
      "x": 10,
      "y": 26,
      "w": 302,
-     "h": 50,
+     "h": 58,
      "locked": false,
-     "text": "In 1577 Philip II of Spain had a sheet of fifty questions printed, and sent it to the lands that he ruled across the ocean. What does the town’s name mean? Which way do the winds blow? On what days does the sun throw no shadow? Number five: are there more people than there used to be, or fewer, and why? Number fifteen: were they healthier in the old days?\nHe was asking the survivors. In sixty years epidemics had killed most of the people of Mexico. Nobody in 1580, neither Spaniard nor native, knew what brought them. In town after town the old people were called together, and asked.",
+     "text": "In 1577 Philip II of Spain had a sheet of fifty questions printed, and sent it to the lands that he ruled across the ocean. What does the town’s name mean? Which way do the winds blow? On what days does the sun throw no shadow? Number five: are there more people than there used to be, or fewer, and why? Number fifteen: were they healthier in the old days?\nHe was asking the survivors. In sixty years epidemics had killed most of the people of Mexico. Nobody in 1580, neither Spaniard nor native, knew what brought them. In town after town the old people were called together, and asked. Here are twelve of the answers. Not all of them are about dying.",
      "size": 16,
      "leading": 1.33,
      "columns": 3,
@@ -2117,7 +2160,7 @@
      "color": "ink"
     },
     {
-     "id": "ivrm4b1ixvf",
+     "id": "hx34cb7ofpe",
      "type": "body",
      "x": 10,
      "y": 414,
@@ -2139,7 +2182,7 @@
      "color": "ink"
     },
     {
-     "id": "6ctrphu5xvf",
+     "id": "5alm9mrnfpe",
      "type": "headline",
      "x": 10,
      "y": 120,
@@ -2158,7 +2201,7 @@
      "fit": false
     },
     {
-     "id": "z32vfivhxvf",
+     "id": "nato8s4afpe",
      "type": "body",
      "x": 10,
      "y": 129,
@@ -2180,7 +2223,7 @@
      "color": "ink"
     },
     {
-     "id": "o0ovygkhxvf",
+     "id": "fex44k93fpe",
      "type": "headline",
      "x": 10,
      "y": 169.319184,
@@ -2199,7 +2242,7 @@
      "fit": false
     },
     {
-     "id": "fnstgd92xvf",
+     "id": "by9vqjuffpe",
      "type": "headline",
      "x": 118,
      "y": 138,
@@ -2218,7 +2261,7 @@
      "fit": false
     },
     {
-     "id": "khh4m0y8xvf",
+     "id": "zawna019fpe",
      "type": "body",
      "x": 118,
      "y": 147,
@@ -2240,7 +2283,7 @@
      "color": "ink"
     },
     {
-     "id": "ct5r8gmaxvf",
+     "id": "l94kvpgofpe",
      "type": "headline",
      "x": 185,
      "y": 138,
@@ -2259,7 +2302,7 @@
      "fit": false
     },
     {
-     "id": "vw62950nxvf",
+     "id": "96gym10kfpe",
      "type": "body",
      "x": 185,
      "y": 147,
@@ -2281,7 +2324,7 @@
      "color": "ink"
     },
     {
-     "id": "arw5do9zxvf",
+     "id": "19k4g1yjfpe",
      "type": "headline",
      "x": 255,
      "y": 138,
@@ -2300,7 +2343,7 @@
      "fit": false
     },
     {
-     "id": "6y22dy73xvf",
+     "id": "iamz9775fpe",
      "type": "body",
      "x": 255,
      "y": 147,
@@ -2322,7 +2365,7 @@
      "color": "ink"
     },
     {
-     "id": "tkds186mxvf",
+     "id": "78pmyqgafpe",
      "type": "headline",
      "x": 19,
      "y": 333.3,
@@ -2341,7 +2384,7 @@
      "fit": false
     },
     {
-     "id": "qhn2nls1xvf",
+     "id": "q97cxh4kfpe",
      "type": "headline",
      "x": 11.299999999999999,
      "y": 348.2,
@@ -2360,7 +2403,7 @@
      "fit": false
     },
     {
-     "id": "xr2958wvxvf",
+     "id": "5eqgeyqafpe",
      "type": "headline",
      "x": 16,
      "y": 299.3,
@@ -2379,7 +2422,7 @@
      "fit": false
     },
     {
-     "id": "v9kupoj7xvf",
+     "id": "4lqan0vdfpe",
      "type": "headline",
      "x": 10.9,
      "y": 314.2,
@@ -2398,7 +2441,7 @@
      "fit": false
     },
     {
-     "id": "64xq3b6oxvf",
+     "id": "5cs692vefpe",
      "type": "headline",
      "x": 48,
      "y": 282.3,
@@ -2417,7 +2460,7 @@
      "fit": false
     },
     {
-     "id": "gzdzlkm8xvf",
+     "id": "c4vvmjdvfpe",
      "type": "headline",
      "x": 40.3,
      "y": 297.2,
@@ -2436,7 +2479,7 @@
      "fit": false
     },
     {
-     "id": "0eh73mj5xvf",
+     "id": "hd8wwdlmfpe",
      "type": "headline",
      "x": 83,
      "y": 312.3,
@@ -2455,7 +2498,7 @@
      "fit": false
     },
     {
-     "id": "x8rwuvxmxvf",
+     "id": "zkveeul4fpe",
      "type": "headline",
      "x": 79.2,
      "y": 327.2,
@@ -2474,7 +2517,7 @@
      "fit": false
     },
     {
-     "id": "cpdoefmoxvf",
+     "id": "kag40ovkfpe",
      "type": "headline",
      "x": 53,
      "y": 317.3,
@@ -2493,7 +2536,7 @@
      "fit": false
     },
     {
-     "id": "pm436ehpxvf",
+     "id": "tlo8xdbufpe",
      "type": "headline",
      "x": 45.3,
      "y": 332.2,
@@ -2512,7 +2555,7 @@
      "fit": false
     },
     {
-     "id": "qmpyppl6xvf",
+     "id": "uiqx4o5rfpe",
      "type": "headline",
      "x": 43,
      "y": 353.3,
@@ -2531,7 +2574,7 @@
      "fit": false
     },
     {
-     "id": "jr07smxpxvf",
+     "id": "0m9972q1fpe",
      "type": "headline",
      "x": 34,
      "y": 368.2,
@@ -2550,7 +2593,7 @@
      "fit": false
     },
     {
-     "id": "6dag13njxvf",
+     "id": "z6j7wrgbfpe",
      "type": "headline",
      "x": 99,
      "y": 371.3,
@@ -2569,7 +2612,7 @@
      "fit": false
     },
     {
-     "id": "4gd6io3xxvf",
+     "id": "rv189t11fpe",
      "type": "headline",
      "x": 80.9,
      "y": 386.2,
@@ -2588,7 +2631,7 @@
      "fit": false
     },
     {
-     "id": "cc4fhqapxvf",
+     "id": "vyuxeli2fpe",
      "type": "headline",
      "x": 242,
      "y": 295.3,
@@ -2607,7 +2650,7 @@
      "fit": false
     },
     {
-     "id": "qu3l2ndexvf",
+     "id": "uwvlnn4nfpe",
      "type": "headline",
      "x": 239.5,
      "y": 310.2,
@@ -2626,7 +2669,7 @@
      "fit": false
     },
     {
-     "id": "vr74ez2txvf",
+     "id": "1fj5347lfpe",
      "type": "headline",
      "x": 272,
      "y": 285.3,
@@ -2645,7 +2688,7 @@
      "fit": false
     },
     {
-     "id": "mmnzfmj1xvf",
+     "id": "l2hog3j3fpe",
      "type": "headline",
      "x": 268.2,
      "y": 300.2,
@@ -2664,7 +2707,7 @@
      "fit": false
     },
     {
-     "id": "4s04n2i8xvf",
+     "id": "unqdv1gzfpe",
      "type": "headline",
      "x": 262,
      "y": 329.3,
@@ -2683,7 +2726,7 @@
      "fit": false
     },
     {
-     "id": "o74mizlyxvf",
+     "id": "ynbzanu5fpe",
      "type": "headline",
      "x": 251.7,
      "y": 344.2,
@@ -2704,10 +2747,10 @@
    ]
   },
   {
-   "id": "fr0klh3wxvt",
+   "id": "lx1jxgjvfps",
    "blocks": [
     {
-     "id": "dzi5ydqcxvf",
+     "id": "6odrcu2gfpe",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2723,7 +2766,7 @@
      "color": "ink"
     },
     {
-     "id": "onyhbhiaxvf",
+     "id": "v4t0tzq9fpe",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -2739,7 +2782,7 @@
      "frame": "none"
     },
     {
-     "id": "p6mlm96nxvf",
+     "id": "05t5wmfzfpe",
      "type": "headline",
      "x": 20,
      "y": 23,
@@ -2758,7 +2801,7 @@
      "fit": false
     },
     {
-     "id": "d4fqtw97xvf",
+     "id": "hf6cti0kfpe",
      "type": "image",
      "x": 17,
      "y": 138,
@@ -2779,7 +2822,7 @@
      "naturalH": 7478
     },
     {
-     "id": "jiboqk2mxvr",
+     "id": "ew2qedk2fpp",
      "type": "box",
      "x": 217,
      "y": 153,
@@ -2795,7 +2838,7 @@
      "frame": "none"
     },
     {
-     "id": "wzrub2fsxvr",
+     "id": "opjx8d60fpp",
      "type": "box",
      "x": 215,
      "y": 151,
@@ -2813,7 +2856,7 @@
      "strokeWidth": 1.2
     },
     {
-     "id": "qtdq9xahxvr",
+     "id": "9gtxnjmmfpp",
      "type": "box",
      "x": 217.6,
      "y": 153.6,
@@ -2831,7 +2874,7 @@
      "strokeWidth": 0.4
     },
     {
-     "id": "aw3p9ag8xvr",
+     "id": "b6yyobvafpp",
      "type": "headline",
      "x": 215,
      "y": 157,
@@ -2850,7 +2893,7 @@
      "fit": false
     },
     {
-     "id": "9lbkz249xvr",
+     "id": "abqnf9fafpp",
      "type": "headline",
      "x": 215,
      "y": 192,
@@ -2869,7 +2912,7 @@
      "fit": false
     },
     {
-     "id": "jdwzulcbxvr",
+     "id": "6ahn0r53fpp",
      "type": "image",
      "x": 176,
      "y": 285,
@@ -2890,14 +2933,14 @@
      "naturalH": 437
     },
     {
-     "id": "aa924q3gxvt",
+     "id": "25o5sl6ifps",
      "type": "body",
      "x": 20,
      "y": 302,
      "w": 292,
      "h": 160,
      "locked": false,
-     "text": "On the night of 6 March 1922, in the port of Veracruz, women carried their beds into the street. Mattresses, chairs, everything. They worked as prostitutes in a tenement yard called San Salvador, and rented their rooms, and the furniture too. They meant to make a great bonfire of it. In the end the police restored order.\nBut next morning it was in the paper. A room in Veracruz had cost ten pesos a month, and now it cost thirty or more, and often there was no water. Yard after yard came out on strike. One was called Forget Me Not. Cards like this one went up on the doors. By the end of May thirty thousand people were paying nothing: more than half the city.\nMaría Luisa Marín was in her twenties, with long black plaits. She and her friends carried police whistles. If anybody was to be put out of a room, an alarm called the other tenants.\nOne evening in July soldiers fired on the tenants, and an officer was stabbed to death. Before dawn both sides were shooting. Seventy died, said the police chief; more than a hundred and fifty, said the tenants.\nMarín went to prison with fifty women and ninety men. The director lent them his gramophone. They hung the walls with red flags, and danced. A few days later she had the women who made the prison’s tortillas out on strike.\nThey were let go in May 1923. The women came out in cream dresses, and straw hats with red ribbons, and there were firecrackers. The tenants had to sign new contracts all the same.\nIn January 1926 the city gave Marín a choice: prison, or Mexico City. She would leave on Monday, she said. She needed the time to sell some of her things.",
+     "text": "On the night of 6 March 1922, in the port of Veracruz, women carried their beds into the street. Mattresses, chairs, everything. They worked as prostitutes in a tenement yard called San Salvador, and rented their rooms, and the furniture too. They meant to make a great bonfire of it. The police stopped them. They could not stop the news.\nNext morning it was in the paper. A room that had cost ten pesos a month now cost thirty or more, and often there was no water. Yard after yard came out on strike. One was called Forget Me Not. Cards like this one went up on the doors.\nMaría Luisa Marín led the women. She was in her twenties, with long black plaits, and she and her friends carried police whistles. If anybody was to be put out of a room, an alarm called the other tenants. By the end of May thirty thousand people, more than half the city, were paying nothing.\nOne evening in July soldiers fired on the tenants, and an officer was stabbed to death. Before dawn both sides were shooting. Seventy died, said the police chief; more than a hundred and fifty, said the tenants.\nMarín went to prison with fifty women and ninety men. They hung the walls with red flags, and danced to a gramophone that the director had lent them. A few days later she had the women who made the prison’s tortillas out on strike.\nThey were let go in May 1923. The women came out in cream dresses, and straw hats with red ribbons, and there were firecrackers. The tenants had to sign new contracts all the same.\nIn January 1926 the city gave Marín a choice: prison, or Mexico City. She would leave on Monday, she said. She needed the time to sell some of her things.",
      "size": 17.4,
      "leading": 1.34,
      "columns": 3,
@@ -2914,10 +2957,10 @@
    ]
   },
   {
-   "id": "ux2fnfqnxw0",
+   "id": "38yu9udxfpz",
    "blocks": [
     {
-     "id": "s5w3buowxvt",
+     "id": "prg8yqnhfps",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2933,7 +2976,7 @@
      "color": "ink"
     },
     {
-     "id": "gokxy0flxvt",
+     "id": "snnohzfkfps",
      "type": "image",
      "x": 10,
      "y": 19,
@@ -2954,7 +2997,7 @@
      "naturalH": 12764
     },
     {
-     "id": "7d12am7hxw0",
+     "id": "evs059wdfpz",
      "type": "headline",
      "x": 29,
      "y": 102,
@@ -2973,7 +3016,7 @@
      "fit": false
     },
     {
-     "id": "tu47srihxw0",
+     "id": "0zjsfwpefpz",
      "type": "headline",
      "x": 194,
      "y": 106,
@@ -2992,7 +3035,7 @@
      "fit": false
     },
     {
-     "id": "5l50zod8xw0",
+     "id": "idqfld9ffpz",
      "type": "body",
      "x": 10,
      "y": 290,
@@ -3016,10 +3059,10 @@
    ]
   },
   {
-   "id": "dnw1h3j3xy3",
+   "id": "dd4xb80qfs2",
    "blocks": [
     {
-     "id": "l5ei2lljxw0",
+     "id": "x783zpg2fpz",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3035,7 +3078,7 @@
      "color": "ink"
     },
     {
-     "id": "zg9eevsixw0",
+     "id": "cbvvspr9fpz",
      "type": "headline",
      "x": 10,
      "y": 17,
@@ -3054,7 +3097,7 @@
      "fit": true
     },
     {
-     "id": "t98de3m6xw0",
+     "id": "zzc3rv97fpz",
      "type": "image",
      "x": 10,
      "y": 69,
@@ -3075,7 +3118,7 @@
      "naturalH": 2908
     },
     {
-     "id": "4m1xb8e4xxz",
+     "id": "v67ew4iefry",
      "type": "image",
      "x": 10,
      "y": 69,
@@ -3096,7 +3139,7 @@
      "naturalH": 11823
     },
     {
-     "id": "2ll6oaqdxy2",
+     "id": "ehx0lqodfs2",
      "type": "headline",
      "x": 81.2,
      "y": 273.1,
@@ -3115,7 +3158,7 @@
      "fit": false
     },
     {
-     "id": "we4ov1eoxy2",
+     "id": "xjmmpmn1fs2",
      "type": "headline",
      "x": 144.8,
      "y": 106.69999999999999,
@@ -3134,7 +3177,7 @@
      "fit": false
     },
     {
-     "id": "p42dpgv2xy2",
+     "id": "0fi93lojfs2",
      "type": "headline",
      "x": 167.1,
      "y": 198.2,
@@ -3153,7 +3196,7 @@
      "fit": false
     },
     {
-     "id": "bi5dgvsaxy2",
+     "id": "n0a2le8rfs2",
      "type": "body",
      "x": 34.544,
      "y": 138.47199999999998,
@@ -3177,7 +3220,7 @@
      "weight": 700
     },
     {
-     "id": "p1gxdnh3xy2",
+     "id": "pmw3p89yfs2",
      "type": "body",
      "x": 64.496,
      "y": 137.64,
@@ -3201,7 +3244,7 @@
      "weight": 700
     },
     {
-     "id": "uqb46ksfxy2",
+     "id": "7vmj3wlwfs2",
      "type": "body",
      "x": 64.496,
      "y": 142.00799999999998,
@@ -3225,7 +3268,7 @@
      "weight": 700
     },
     {
-     "id": "0k7zxq91xy2",
+     "id": "nf1ddwvcfs2",
      "type": "body",
      "x": 87.37599999999999,
      "y": 138.47199999999998,
@@ -3249,7 +3292,7 @@
      "weight": 700
     },
     {
-     "id": "pg7bu15uxy2",
+     "id": "vnn372tbfs2",
      "type": "body",
      "x": 116.496,
      "y": 88.55199999999999,
@@ -3273,7 +3316,7 @@
      "weight": 700
     },
     {
-     "id": "p909z2shxy2",
+     "id": "km9wl1zvfs2",
      "type": "body",
      "x": 116.496,
      "y": 92.92,
@@ -3297,7 +3340,7 @@
      "weight": 700
     },
     {
-     "id": "ywmet6ajxy2",
+     "id": "g1s945lrfs2",
      "type": "body",
      "x": 18.32,
      "y": 196.296,
@@ -3321,7 +3364,7 @@
      "weight": 700
     },
     {
-     "id": "0avi26onxy2",
+     "id": "14vnau07fs2",
      "type": "body",
      "x": 18.32,
      "y": 254.744,
@@ -3345,7 +3388,7 @@
      "weight": 700
     },
     {
-     "id": "6v92ybtpxy3",
+     "id": "tz98bcy6fs2",
      "type": "body",
      "x": 36.208,
      "y": 277,
@@ -3369,7 +3412,7 @@
      "weight": 700
     },
     {
-     "id": "05gd8p2nxy3",
+     "id": "j82rmjgsfs2",
      "type": "body",
      "x": 36.208,
      "y": 281.368,
@@ -3393,7 +3436,7 @@
      "weight": 700
     },
     {
-     "id": "4gr1bwwixy3",
+     "id": "58cx9rl3fs2",
      "type": "body",
      "x": 36.208,
      "y": 285.736,
@@ -3417,10 +3460,10 @@
      "weight": 700
     },
     {
-     "id": "j5jth6qrxy3",
+     "id": "lwvvylkpfs2",
      "type": "body",
-     "x": 261.67999999999995,
-     "y": 193.8,
+     "x": 260.84799999999996,
+     "y": 190.47199999999998,
      "w": 23.056,
      "h": 5,
      "locked": false,
@@ -3441,14 +3484,14 @@
      "weight": 700
     },
     {
-     "id": "oqh8w8nbxy3",
+     "id": "94dp5eslfs2",
      "type": "body",
-     "x": 261.67999999999995,
-     "y": 198.168,
+     "x": 260.84799999999996,
+     "y": 194.83999999999997,
      "w": 23.056,
      "h": 5,
      "locked": false,
-     "text": "of gold, for",
+     "text": "of gold,",
      "size": 9.6,
      "leading": 1.35,
      "columns": 1,
@@ -3465,14 +3508,14 @@
      "weight": 700
     },
     {
-     "id": "bihiyq1fxy3",
+     "id": "ikpyso31fs2",
      "type": "body",
-     "x": 261.67999999999995,
-     "y": 202.536,
+     "x": 260.84799999999996,
+     "y": 199.208,
      "w": 23.056,
      "h": 5,
      "locked": false,
-     "text": "his horse",
+     "text": "for his",
      "size": 9.6,
      "leading": 1.35,
      "columns": 1,
@@ -3489,7 +3532,31 @@
      "weight": 700
     },
     {
-     "id": "uio0uz29xy3",
+     "id": "hve1ehpvfs2",
+     "type": "body",
+     "x": 260.84799999999996,
+     "y": 203.576,
+     "w": 23.056,
+     "h": 5,
+     "locked": false,
+     "text": "horse",
+     "size": 9.6,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "#B5121B",
+     "hyphens": false,
+     "weight": 700
+    },
+    {
+     "id": "g8rw5msbfs2",
      "type": "headline",
      "x": 10,
      "y": 318.5,
@@ -3508,7 +3575,7 @@
      "fit": false
     },
     {
-     "id": "4uo9wi73xy3",
+     "id": "a37reb29fs2",
      "type": "headline",
      "x": 112,
      "y": 318.5,
@@ -3527,7 +3594,7 @@
      "fit": false
     },
     {
-     "id": "qwkzgrf2xy3",
+     "id": "7agp01zgfs2",
      "type": "headline",
      "x": 226,
      "y": 318.5,
@@ -3546,14 +3613,14 @@
      "fit": false
     },
     {
-     "id": "89x8nw9oxy3",
+     "id": "1p01ocyafs2",
      "type": "body",
      "x": 10,
      "y": 339,
      "w": 312,
      "h": 118,
      "locked": false,
-     "text": "“They sold twenty slaves,” said Esteban, “eight men and twelve women.” It was 3 April 1531, and he was standing before a clerk in Mexico City. Before he was a Christian he had been Tochel, “which in the Christian language means rabbit”. He had come over the mountains from Huejotzingo to say what his town had given to the men who governed Mexico for Spain.\nTurkeys, quail, eggs and chile, day after day, he and two others said. Stone, wood and lime, carried on their backs. Maize, over a pass in winter. Some of the carriers fell sick, and he saw them buried. When he did not bring men for a water channel they put him “with his head in the stocks”.\nThen Nuño de Guzmán, the head of the government, set out for a war, and the town gave him a Virgin Mary made of gold, more than half an arm long. It did not have the gold. Merchants gave gold and feathers for the twenty, another witness said: nine feathers each. Who they were, and where they came from, Esteban did not say.\nHe asked for the painting to be brought. This is it.\nIt was Hernán Cortés who had gone to court. The town’s taxes were his, and while he was in Spain others had taken them. Only his side’s witnesses are on record. The other side’s lawyer called them liars. As for the pictures, he said, “they could have painted whatever they wished”.\nTwo days before Christmas the court told two of Guzmán’s colleagues to pay three thousand pesos of gold, to Cortés. They appealed to Spain, and how it ended is not known. To Huejotzingo the court gave nothing.\nThe clerk had written down the name of the rabbit, and of the lord’s brother who needed a horse. Nobody had asked for the names of the twenty.",
+     "text": "“They sold twenty slaves,” said Esteban, “eight men and twelve women.” It was 3 April 1531, and he was standing before a clerk in Mexico City. Before he was a Christian he had been Tochel, “which in the Christian language means rabbit”. He had come over the mountains from Huejotzingo to say what his town had given to the men who governed Mexico for Spain.\nTurkeys, quail, eggs and chile, day after day, he and two others said. Stone, wood and lime, carried on their backs. Maize, over a pass in winter. Some of the carriers fell sick, and he saw them buried. When he did not bring men for a water channel they put him “with his head in the stocks”.\nThen Nuño de Guzmán, the head of the government, set out for a war. The lord’s brother was to go along, and since he could not go on foot, the town bought him a horse. And it gave Guzmán a Virgin Mary made of gold, more than half an arm long. It did not have the gold. Merchants gave gold and feathers for the twenty, another witness said: nine feathers each. Who they were, and where they came from, Esteban did not say.\nHe asked for the painting to be brought. This is it.\nIt was Hernán Cortés who had gone to court, because the town’s taxes were his. Only his witnesses are on record. The other side’s lawyer called them liars. As for the pictures, he said, “they could have painted whatever they wished”.\nTwo days before Christmas the court told two of Guzmán’s colleagues to pay three thousand pesos of gold, to Cortés. To Huejotzingo it gave nothing.\nThe clerk had written down the name of the rabbit, and of the lord’s brother with the horse. Nobody had asked for the names of the twenty.",
      "size": 15.2,
      "leading": 1.31,
      "columns": 4,
@@ -3569,7 +3636,7 @@
      "hyphens": false
     },
     {
-     "id": "pomdr2oxxy3",
+     "id": "38n3t4axfs2",
      "type": "body",
      "x": 10,
      "y": 459,
@@ -3594,10 +3661,10 @@
    ]
   },
   {
-   "id": "1ufnq88jxys",
+   "id": "ts1o7a0tfss",
    "blocks": [
     {
-     "id": "durwlilgxy3",
+     "id": "z08l3b0xfs2",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3613,7 +3680,7 @@
      "color": "ink"
     },
     {
-     "id": "giq3wkwwxy3",
+     "id": "jox2sizvfs2",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -3634,26 +3701,26 @@
      "naturalH": 1920
     },
     {
-     "id": "6nwbqk1wxys",
+     "id": "njdxweygfsr",
      "type": "headline",
      "x": 20,
      "y": 26,
      "w": 160,
      "h": 150,
      "locked": false,
-     "text": "In the middle\nof a war, the\npresident’s\nwife asked for\nhis shirt size.",
-     "size": 77,
+     "text": "An army drove\nthe president\ninto the desert.\nHis wife asked\nhis shirt size.",
+     "size": 73,
      "align": "left",
      "font": "headline",
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 1,
+     "leading": 1.02,
      "color": "#ffffff",
      "fit": false
     },
     {
-     "id": "plhz89aaxys",
+     "id": "aycmehu0fsr",
      "type": "headline",
      "x": 20,
      "y": 219,
@@ -3672,7 +3739,7 @@
      "fit": false
     },
     {
-     "id": "wyrn9wuuxys",
+     "id": "vryerh7mfsr",
      "type": "body",
      "x": 20,
      "y": 247,
@@ -3695,14 +3762,14 @@
      "hyphens": false
     },
     {
-     "id": "xna7eqb5xys",
+     "id": "op1rfcvwfsr",
      "type": "body",
      "x": 10,
      "y": 264,
      "w": 98.6,
      "h": 43.8724208,
      "locked": false,
-     "text": "Mexico, 1865. A French army has put an emperor in the capital, and President Benito Juárez is governing from the far north. His wife, Margarita Maza, is in New York with the children. Two of the boys have died, eight months apart.",
+     "text": "Mexico, 1865. A French army has put an emperor in the capital, and driven President Benito Juárez north, into the desert. His wife, Margarita Maza, is in New York with the children. Two of the boys have died, eight months apart.",
      "size": 15.1,
      "leading": 1.31,
      "columns": 1,
@@ -3717,7 +3784,7 @@
      "color": "ink"
     },
     {
-     "id": "b8mpgt55xys",
+     "id": "3thcqimsfsr",
      "type": "body",
      "x": 223.4,
      "y": 355.9086312,
@@ -3739,7 +3806,7 @@
      "color": "ink"
     },
     {
-     "id": "o4h69j3nxys",
+     "id": "te6r8s7kfsr",
      "type": "body",
      "x": 10,
      "y": 308.1724208,
@@ -3763,7 +3830,7 @@
      "weight": 700
     },
     {
-     "id": "9kz0u0h6xys",
+     "id": "lc48f9qnfsr",
      "type": "body",
      "x": 10,
      "y": 313.5724208,
@@ -3785,7 +3852,7 @@
      "color": "#141211"
     },
     {
-     "id": "nqekng7dxys",
+     "id": "ghknbvrxfsr",
      "type": "body",
      "x": 10,
      "y": 336.8086312,
@@ -3809,7 +3876,7 @@
      "weight": 700
     },
     {
-     "id": "klxq4s99xys",
+     "id": "ly9o044efsr",
      "type": "body",
      "x": 10,
      "y": 342.20863119999996,
@@ -3831,7 +3898,7 @@
      "color": "#141211"
     },
     {
-     "id": "2em4895oxys",
+     "id": "pvzqax68fsr",
      "type": "body",
      "x": 10,
      "y": 393.3597888,
@@ -3855,7 +3922,7 @@
      "weight": 700
     },
     {
-     "id": "ihhky2u6xys",
+     "id": "bih0j6e8fsr",
      "type": "body",
      "x": 10,
      "y": 398.75978879999997,
@@ -3877,7 +3944,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "k83ojbjhxys",
+     "id": "bmowfuxdfsr",
      "type": "body",
      "x": 10,
      "y": 428.974736,
@@ -3901,7 +3968,7 @@
      "weight": 700
     },
     {
-     "id": "dc1wgqbuxys",
+     "id": "87vrb6mrfsr",
      "type": "body",
      "x": 10,
      "y": 434.374736,
@@ -3923,7 +3990,7 @@
      "color": "#141211"
     },
     {
-     "id": "1vpsmeu9xys",
+     "id": "0vth7juzfsr",
      "type": "body",
      "x": 116.7,
      "y": 264,
@@ -3947,7 +4014,7 @@
      "weight": 700
     },
     {
-     "id": "r3evk160xys",
+     "id": "r6mokfh7fsr",
      "type": "body",
      "x": 116.7,
      "y": 269.4,
@@ -3969,7 +4036,7 @@
      "color": "#141211"
     },
     {
-     "id": "yiegpzrdxys",
+     "id": "86nb3h78fsr",
      "type": "body",
      "x": 116.7,
      "y": 306.593684,
@@ -3993,7 +4060,7 @@
      "weight": 700
     },
     {
-     "id": "ezdsas7fxys",
+     "id": "2q8p4l5zfsr",
      "type": "body",
      "x": 116.7,
      "y": 311.993684,
@@ -4015,7 +4082,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "8h30u1f0xys",
+     "id": "vh2kwnlefsr",
      "type": "body",
      "x": 116.7,
      "y": 335.2298944,
@@ -4039,14 +4106,14 @@
      "weight": 700
     },
     {
-     "id": "zam93iznxys",
+     "id": "fbxc33j1fss",
      "type": "body",
      "x": 116.7,
      "y": 340.62989439999996,
      "w": 98.6,
-     "h": 85.7448416,
+     "h": 78.7661048,
      "locked": false,
-     "text": "“You will see in the Herald that I was elegantly dressed, with many diamonds. It is not true. All my elegance was a dress that you bought me in Monterrey . . . Try to send a person who can think.” (In place of his two envoys. One was paying for his sons’ hotels.) “The boys too, I think, are not even related to the people who invented gunpowder . . . I have taken up enough of your time with my foolishness, which will go in at one ear and out at the other.”",
+     "text": "“You will see in the Herald that I was elegantly dressed, with many diamonds. It is not true. All my elegance was a dress that you bought me in Monterrey . . . Try to send a person who can think . . . The boys too [an envoy’s sons], I think, are not even related to the people who invented gunpowder . . . I have taken up enough of your time with my foolishness, which will go in at one ear and out at the other.”",
      "size": 15.1,
      "leading": 1.31,
      "columns": 1,
@@ -4061,7 +4128,7 @@
      "color": "#141211"
     },
     {
-     "id": "dwojjjjvxys",
+     "id": "zc50ip2jfss",
      "type": "body",
      "x": 223.4,
      "y": 264,
@@ -4085,7 +4152,7 @@
      "weight": 700
     },
     {
-     "id": "od2z2g93xys",
+     "id": "5or9z0v4fss",
      "type": "body",
      "x": 223.4,
      "y": 269.4,
@@ -4107,7 +4174,7 @@
      "color": "#141211"
     },
     {
-     "id": "e0xhrfpfxys",
+     "id": "6u25ifljfss",
      "type": "body",
      "x": 223.4,
      "y": 299.6149472,
@@ -4131,7 +4198,7 @@
      "weight": 700
     },
     {
-     "id": "jaohtvgmxys",
+     "id": "o33zwf3wfss",
      "type": "body",
      "x": 223.4,
      "y": 305.0149472,
@@ -4153,7 +4220,7 @@
      "color": "#141211"
     },
     {
-     "id": "kdzzceqjxys",
+     "id": "ock7qzf4fss",
      "type": "body",
      "x": 223.4,
      "y": 328.2511576,
@@ -4177,7 +4244,7 @@
      "weight": 700
     },
     {
-     "id": "xd0qzvc0xys",
+     "id": "utaaui75fss",
      "type": "body",
      "x": 223.4,
      "y": 333.6511576,
@@ -4201,10 +4268,10 @@
    ]
   },
   {
-   "id": "fv3owa82xz5",
+   "id": "3pkpof2lft5",
    "blocks": [
     {
-     "id": "ug7z2uclxys",
+     "id": "uy6bpqmqfss",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -4220,7 +4287,7 @@
      "color": "ink"
     },
     {
-     "id": "vzfrm0a3xys",
+     "id": "z37y97d1fss",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -4241,7 +4308,7 @@
      "naturalH": 14218
     },
     {
-     "id": "jjz9znk5xz5",
+     "id": "ks2jdkynft5",
      "type": "headline",
      "x": 40,
      "y": 77,
@@ -4260,7 +4327,7 @@
      "fit": false
     },
     {
-     "id": "1nltviq1xz5",
+     "id": "q05okbvift5",
      "type": "body",
      "x": 10,
      "y": 319,
@@ -4282,7 +4349,7 @@
      "color": "ink"
     },
     {
-     "id": "lgaj2znwxz5",
+     "id": "olk8rgpaft5",
      "type": "rule",
      "x": 10,
      "y": 419,
@@ -4295,7 +4362,7 @@
      "color": "#141211"
     },
     {
-     "id": "t50ne4z1xz5",
+     "id": "og25eds4ft5",
      "type": "headline",
      "x": 10,
      "y": 421.5,
@@ -4314,7 +4381,7 @@
      "fit": false
     },
     {
-     "id": "81j3qc91xz5",
+     "id": "gdby6g6gft5",
      "type": "body",
      "x": 10,
      "y": 434,
@@ -4337,7 +4404,7 @@
      "hyphens": false
     },
     {
-     "id": "qa3osubaxz5",
+     "id": "ukcinh1mft5",
      "type": "box",
      "x": 221.5,
      "y": 319,
@@ -4353,7 +4420,7 @@
      "frame": "none"
     },
     {
-     "id": "c589vn64xz5",
+     "id": "y5w5rqugft5",
      "type": "body",
      "x": 229,
      "y": 319,
@@ -4376,7 +4443,7 @@
      "hyphens": false
     },
     {
-     "id": "w39gzy3wxz5",
+     "id": "0hvdoi7rft5",
      "type": "headline",
      "x": 229,
      "y": 324.5,
@@ -4395,14 +4462,14 @@
      "fit": false
     },
     {
-     "id": "9x2qivj0xz5",
+     "id": "2ciuhbi1ft5",
      "type": "body",
      "x": 229,
      "y": 354,
      "w": 93,
      "h": 57,
      "locked": false,
-     "text": "Between the tropics, twice a year, the sun stands straight overhead. It never does in London or New York.\nStand a bottle in the sun on this day, at this minute, and its shadow is gone. The king on page 9 had asked his towns to look for it.",
+     "text": "Between the tropics, twice a year, the sun stands straight overhead. It never does in London or New York.\nStand a bottle in the sun on this day, at this minute by the local clock, and its shadow is gone. The king on page 9 had asked his towns to look for it.",
      "size": 15.4,
      "leading": 1.33,
      "columns": 1,
@@ -4418,7 +4485,7 @@
      "hyphens": false
     },
     {
-     "id": "ur4ohi4uxz5",
+     "id": "4uni7vrvft5",
      "type": "body",
      "x": 229,
      "y": 412,
@@ -4441,7 +4508,7 @@
      "hyphens": false
     },
     {
-     "id": "yoo160qyxz5",
+     "id": "uqer0oylft5",
      "type": "body",
      "x": 257,
      "y": 412,
@@ -4464,7 +4531,7 @@
      "hyphens": false
     },
     {
-     "id": "6dsdcxvuxz5",
+     "id": "u5wbivc5ft5",
      "type": "body",
      "x": 306.5,
      "y": 412,
@@ -4487,7 +4554,7 @@
      "hyphens": false
     },
     {
-     "id": "00ijzfbuxz5",
+     "id": "88iv7he3ft5",
      "type": "body",
      "x": 229,
      "y": 419.5,
@@ -4510,7 +4577,7 @@
      "hyphens": false
     },
     {
-     "id": "gnixhb4kxz5",
+     "id": "p2znmfwoft5",
      "type": "body",
      "x": 257,
      "y": 419.5,
@@ -4533,7 +4600,7 @@
      "hyphens": false
     },
     {
-     "id": "mrwlg4dqxz5",
+     "id": "8yd11sc3ft5",
      "type": "body",
      "x": 306.5,
      "y": 419.5,
@@ -4556,7 +4623,7 @@
      "hyphens": false
     },
     {
-     "id": "gx4lnun2xz5",
+     "id": "2xu0ma5eft5",
      "type": "body",
      "x": 229,
      "y": 427,
@@ -4579,7 +4646,7 @@
      "hyphens": false
     },
     {
-     "id": "20sci4s1xz5",
+     "id": "6f0tm9t9ft5",
      "type": "body",
      "x": 257,
      "y": 427,
@@ -4602,7 +4669,7 @@
      "hyphens": false
     },
     {
-     "id": "6s02ckt1xz5",
+     "id": "mnkbtvljft5",
      "type": "body",
      "x": 306.5,
      "y": 427,
@@ -4625,7 +4692,7 @@
      "hyphens": false
     },
     {
-     "id": "l9tvnwmgxz5",
+     "id": "2kmrc56lft5",
      "type": "body",
      "x": 229,
      "y": 434.5,
@@ -4648,7 +4715,7 @@
      "hyphens": false
     },
     {
-     "id": "z7lqpo6wxz5",
+     "id": "xgkjqcx3ft5",
      "type": "body",
      "x": 257,
      "y": 434.5,
@@ -4671,7 +4738,7 @@
      "hyphens": false
     },
     {
-     "id": "5nte6u0mxz5",
+     "id": "28vkdf6mft5",
      "type": "body",
      "x": 306.5,
      "y": 434.5,
@@ -4694,7 +4761,7 @@
      "hyphens": false
     },
     {
-     "id": "9fac6qukxz5",
+     "id": "zygtofj4ft5",
      "type": "body",
      "x": 229,
      "y": 442,
@@ -4717,7 +4784,7 @@
      "hyphens": false
     },
     {
-     "id": "fm527r8bxz5",
+     "id": "61xcqapaft5",
      "type": "body",
      "x": 257,
      "y": 442,
@@ -4740,7 +4807,7 @@
      "hyphens": false
     },
     {
-     "id": "c7qo1hp3xz5",
+     "id": "tr6ktt7aft5",
      "type": "body",
      "x": 306.5,
      "y": 442,
@@ -4763,7 +4830,7 @@
      "hyphens": false
     },
     {
-     "id": "qxdofxxkxz5",
+     "id": "afvzm7foft5",
      "type": "body",
      "x": 229,
      "y": 449.5,
@@ -4786,7 +4853,7 @@
      "hyphens": false
     },
     {
-     "id": "33d5637txz5",
+     "id": "p7v0uosdft5",
      "type": "body",
      "x": 257,
      "y": 449.5,
@@ -4809,7 +4876,7 @@
      "hyphens": false
     },
     {
-     "id": "pj5j1zuzxz5",
+     "id": "mph9rcioft5",
      "type": "body",
      "x": 306.5,
      "y": 449.5,
@@ -4832,7 +4899,7 @@
      "hyphens": false
     },
     {
-     "id": "pdwnboufxz5",
+     "id": "vzh4anlrft5",
      "type": "body",
      "x": 229,
      "y": 457,
@@ -4855,7 +4922,7 @@
      "hyphens": false
     },
     {
-     "id": "g4rclvbvxz5",
+     "id": "cf9s932kft5",
      "type": "body",
      "x": 257,
      "y": 457,
@@ -4878,7 +4945,7 @@
      "hyphens": false
     },
     {
-     "id": "ezeke64qxz5",
+     "id": "9e9tqdizft5",
      "type": "body",
      "x": 306.5,
      "y": 457,
@@ -4903,10 +4970,10 @@
    ]
   },
   {
-   "id": "105wztley06",
+   "id": "pdlzw7w8fu5",
    "blocks": [
     {
-     "id": "dmgv4v2kxz5",
+     "id": "74cpbbu6ft5",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -4922,7 +4989,7 @@
      "color": "ink"
     },
     {
-     "id": "fr836337xz5",
+     "id": "bqly0w3gft5",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -4938,7 +5005,7 @@
      "frame": "none"
     },
     {
-     "id": "1ir8lkjtxz5",
+     "id": "495c163nft5",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -4959,7 +5026,7 @@
      "naturalH": 21394
     },
     {
-     "id": "k38ic9orxzz",
+     "id": "mc5697nzftz",
      "type": "headline",
      "x": 20,
      "y": 25,
@@ -4978,7 +5045,7 @@
      "fit": false
     },
     {
-     "id": "txw8thzxxzz",
+     "id": "w38l70myftz",
      "type": "headline",
      "x": 20,
      "y": 149,
@@ -4997,7 +5064,7 @@
      "fit": false
     },
     {
-     "id": "2jo4oqsaxzz",
+     "id": "epjad596ftz",
      "type": "image",
      "x": 18,
      "y": 174,
@@ -5018,7 +5085,7 @@
      "naturalH": 5399
     },
     {
-     "id": "4moo06azy05",
+     "id": "9n036uzkfu5",
      "type": "body",
      "x": 20.6,
      "y": 176.4,
@@ -5041,7 +5108,7 @@
      "hyphens": false
     },
     {
-     "id": "lpf45fxzy05",
+     "id": "qxhtlu3wfu5",
      "type": "body",
      "x": 69.92999999999999,
      "y": 176.4,
@@ -5064,7 +5131,7 @@
      "hyphens": false
     },
     {
-     "id": "99ed9nfry05",
+     "id": "n6w6zm56fu5",
      "type": "body",
      "x": 119.25999999999999,
      "y": 176.4,
@@ -5087,7 +5154,7 @@
      "hyphens": false
     },
     {
-     "id": "18j9fq73y05",
+     "id": "btyfpm8gfu5",
      "type": "body",
      "x": 168.59,
      "y": 176.4,
@@ -5110,7 +5177,7 @@
      "hyphens": false
     },
     {
-     "id": "539yyapuy05",
+     "id": "ohk838uffu5",
      "type": "body",
      "x": 217.92,
      "y": 176.4,
@@ -5133,7 +5200,7 @@
      "hyphens": false
     },
     {
-     "id": "nwgo82ucy05",
+     "id": "stl7y3flfu5",
      "type": "body",
      "x": 267.25,
      "y": 176.4,
@@ -5156,7 +5223,7 @@
      "hyphens": false
     },
     {
-     "id": "s3av54oby05",
+     "id": "azt23153fu5",
      "type": "body",
      "x": 20.6,
      "y": 232.4,
@@ -5179,7 +5246,7 @@
      "hyphens": false
     },
     {
-     "id": "diqjy2ipy05",
+     "id": "mgt2qi0gfu5",
      "type": "body",
      "x": 69.92999999999999,
      "y": 232.4,
@@ -5202,7 +5269,7 @@
      "hyphens": false
     },
     {
-     "id": "vihgpyzqy05",
+     "id": "xbwvr4ulfu5",
      "type": "body",
      "x": 119.25999999999999,
      "y": 232.4,
@@ -5225,7 +5292,7 @@
      "hyphens": false
     },
     {
-     "id": "nqrtjwkyy05",
+     "id": "vsj25gpcfu5",
      "type": "body",
      "x": 168.59,
      "y": 232.4,
@@ -5248,7 +5315,7 @@
      "hyphens": false
     },
     {
-     "id": "ubrup15ny05",
+     "id": "zlv8hw55fu5",
      "type": "body",
      "x": 217.92,
      "y": 232.4,
@@ -5271,7 +5338,7 @@
      "hyphens": false
     },
     {
-     "id": "nacxkzt5y05",
+     "id": "a7ceta4wfu5",
      "type": "body",
      "x": 267.25,
      "y": 232.4,
@@ -5294,14 +5361,14 @@
      "hyphens": false
     },
     {
-     "id": "pl2fc793y05",
+     "id": "xxfbarocfu5",
      "type": "body",
      "x": 18,
      "y": 290,
      "w": 296,
      "h": 16,
      "locked": false,
-     "text": "The boys of Mexico asked one another these riddles in the 1500s, in Nahuatl. A Spanish friar wrote them down. Twelve of the answers are pictured above. The last two are not: this paper draws no animals.",
+     "text": "The boys of Mexico asked one another these riddles in the 1500s, in Nahuatl. A Spanish friar wrote them down. Twelve of the answers are pictured above. Numbers 13 and 14 are not: this paper draws no animals.",
      "size": 15,
      "leading": 1.31,
      "columns": 1,
@@ -5316,7 +5383,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "gnu8hc5ly05",
+     "id": "hy2d384cfu5",
      "type": "headline",
      "x": 18,
      "y": 309,
@@ -5335,7 +5402,7 @@
      "fit": false
     },
     {
-     "id": "p79dyoxuy05",
+     "id": "0hgilnh4fu5",
      "type": "body",
      "x": 32,
      "y": 310,
@@ -5358,7 +5425,7 @@
      "hyphens": false
     },
     {
-     "id": "uj44lu0sy05",
+     "id": "yjyyleu7fu5",
      "type": "headline",
      "x": 18,
      "y": 335.6,
@@ -5377,7 +5444,7 @@
      "fit": false
     },
     {
-     "id": "zx38ow6uy05",
+     "id": "lnmqve1ofu5",
      "type": "body",
      "x": 32,
      "y": 336.6,
@@ -5400,7 +5467,7 @@
      "hyphens": false
     },
     {
-     "id": "6bxmaulgy05",
+     "id": "vjk9kzdrfu5",
      "type": "headline",
      "x": 18,
      "y": 362.2,
@@ -5419,7 +5486,7 @@
      "fit": false
     },
     {
-     "id": "2stlnykjy05",
+     "id": "ym3blaqgfu5",
      "type": "body",
      "x": 32,
      "y": 363.2,
@@ -5442,7 +5509,7 @@
      "hyphens": false
     },
     {
-     "id": "185poxmry05",
+     "id": "kr87y92lfu5",
      "type": "headline",
      "x": 18,
      "y": 388.8,
@@ -5461,7 +5528,7 @@
      "fit": false
     },
     {
-     "id": "dkrqxfwqy05",
+     "id": "tz4p1dbcfu5",
      "type": "body",
      "x": 32,
      "y": 389.8,
@@ -5484,7 +5551,7 @@
      "hyphens": false
     },
     {
-     "id": "mbs530cmy05",
+     "id": "o1tly46ofu5",
      "type": "headline",
      "x": 18,
      "y": 415.4,
@@ -5503,7 +5570,7 @@
      "fit": false
     },
     {
-     "id": "luibbrozy05",
+     "id": "1wscq0xufu5",
      "type": "body",
      "x": 32,
      "y": 416.4,
@@ -5526,7 +5593,7 @@
      "hyphens": false
     },
     {
-     "id": "ue49yaxfy05",
+     "id": "4x9e32g2fu5",
      "type": "headline",
      "x": 119,
      "y": 309,
@@ -5545,7 +5612,7 @@
      "fit": false
     },
     {
-     "id": "lo81b8j5y05",
+     "id": "yds83uqrfu5",
      "type": "body",
      "x": 133,
      "y": 310,
@@ -5568,7 +5635,7 @@
      "hyphens": false
     },
     {
-     "id": "01qj9ue4y05",
+     "id": "qo8713jhfu5",
      "type": "headline",
      "x": 119,
      "y": 335.6,
@@ -5587,7 +5654,7 @@
      "fit": false
     },
     {
-     "id": "7o6yvfbky05",
+     "id": "rpbh1itjfu5",
      "type": "body",
      "x": 133,
      "y": 336.6,
@@ -5610,7 +5677,7 @@
      "hyphens": false
     },
     {
-     "id": "eyb2lzz6y05",
+     "id": "btjijye2fu5",
      "type": "headline",
      "x": 119,
      "y": 362.2,
@@ -5629,7 +5696,7 @@
      "fit": false
     },
     {
-     "id": "yt66tsxey05",
+     "id": "w4ws2o4efu5",
      "type": "body",
      "x": 133,
      "y": 363.2,
@@ -5652,7 +5719,7 @@
      "hyphens": false
     },
     {
-     "id": "skk9b9fiy05",
+     "id": "78lp4021fu5",
      "type": "headline",
      "x": 119,
      "y": 388.8,
@@ -5671,7 +5738,7 @@
      "fit": false
     },
     {
-     "id": "jkgdf8zby05",
+     "id": "cnbuehn6fu5",
      "type": "body",
      "x": 133,
      "y": 389.8,
@@ -5694,7 +5761,7 @@
      "hyphens": false
     },
     {
-     "id": "x09lij9xy05",
+     "id": "60seb3srfu5",
      "type": "headline",
      "x": 119,
      "y": 415.4,
@@ -5713,7 +5780,7 @@
      "fit": false
     },
     {
-     "id": "tosqusi0y05",
+     "id": "zp8yg05rfu5",
      "type": "body",
      "x": 133,
      "y": 416.4,
@@ -5736,7 +5803,7 @@
      "hyphens": false
     },
     {
-     "id": "refe2n8dy05",
+     "id": "pqgeum9rfu5",
      "type": "headline",
      "x": 220,
      "y": 309,
@@ -5755,7 +5822,7 @@
      "fit": false
     },
     {
-     "id": "mep9k21ey06",
+     "id": "jr2nn2ddfu5",
      "type": "body",
      "x": 234,
      "y": 310,
@@ -5778,7 +5845,7 @@
      "hyphens": false
     },
     {
-     "id": "s6wtdwwpy06",
+     "id": "ophoawj3fu5",
      "type": "headline",
      "x": 220,
      "y": 335.6,
@@ -5797,7 +5864,7 @@
      "fit": false
     },
     {
-     "id": "tymxmcp2y06",
+     "id": "x1kzhnv4fu5",
      "type": "body",
      "x": 234,
      "y": 336.6,
@@ -5820,7 +5887,7 @@
      "hyphens": false
     },
     {
-     "id": "43pdjl42y06",
+     "id": "uow3m2mxfu5",
      "type": "headline",
      "x": 220,
      "y": 362.2,
@@ -5839,7 +5906,7 @@
      "fit": false
     },
     {
-     "id": "1mvuf3vpy06",
+     "id": "5i23kk3ufu5",
      "type": "body",
      "x": 234,
      "y": 363.2,
@@ -5862,7 +5929,7 @@
      "hyphens": false
     },
     {
-     "id": "3q4qc17wy06",
+     "id": "8ftc9gukfu5",
      "type": "headline",
      "x": 220,
      "y": 388.8,
@@ -5881,7 +5948,7 @@
      "fit": false
     },
     {
-     "id": "sh4yp270y06",
+     "id": "anrij8lkfu5",
      "type": "body",
      "x": 234,
      "y": 389.8,
@@ -5904,7 +5971,7 @@
      "hyphens": false
     },
     {
-     "id": "si39caizy06",
+     "id": "npzqr93hfu5",
      "type": "headline",
      "x": 220,
      "y": 415.4,
@@ -5923,7 +5990,7 @@
      "fit": false
     },
     {
-     "id": "ulogrlq0y06",
+     "id": "862qomeqfu5",
      "type": "body",
      "x": 234,
      "y": 416.4,
@@ -5946,16 +6013,16 @@
      "hyphens": false
     },
     {
-     "id": "xgkqck8fy06",
+     "id": "tp46zav6fu5",
      "type": "body",
      "x": 18,
-     "y": 443,
+     "y": 446,
      "w": 296,
-     "h": 18,
+     "h": 15,
      "locked": false,
-     "text": "THE ANSWERS. The bowl is the sky at night, and the popcorn is the stars. 1D a needle and thread. 2K a shirt. 3I a grass fire. 4C an onion. 5H fingernails. 6F a mouth. 7A an eye and its brow. 8G an axe. 9J the posts of a door. 10E a stick, talking to its drum. 11L a bone with notches, played at dances. 12B a ladder. 13 a butterfly. 14 a louse.",
-     "size": 11.4,
-     "leading": 1.36,
+     "text": "THE ANSWERS. The bowl is the night sky, and the popcorn the stars. 1D a needle and thread. 2K a shirt. 3I a grass fire. 4C an onion. 5H fingernails. 6F a mouth. 7A an eye and its brow. 8G an axe. 9J the posts of a door. 10E a stick, talking to its drum. 11L a bone with notches. 12B a ladder. 13 a butterfly. 14 a louse.",
+     "size": 11.1,
+     "leading": 1.38,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -5972,10 +6039,10 @@
    ]
   },
   {
-   "id": "51hjbfroy0a",
+   "id": "7zywifzufu9",
    "blocks": [
     {
-     "id": "zckxaxqly06",
+     "id": "8h8on9u3fu5",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -5991,7 +6058,7 @@
      "color": "ink"
     },
     {
-     "id": "ac2w0luzy06",
+     "id": "t8a2cpqbfu5",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -6012,7 +6079,7 @@
      "naturalH": 11345
     },
     {
-     "id": "zd56ikvhy09",
+     "id": "mcew1k6xfu8",
      "type": "headline",
      "x": 18,
      "y": 24,
@@ -6031,7 +6098,7 @@
      "fit": false
     },
     {
-     "id": "0447wbncy09",
+     "id": "ryui4xnyfu8",
      "type": "headline",
      "x": 18,
      "y": 36,
@@ -6050,7 +6117,7 @@
      "fit": false
     },
     {
-     "id": "d8vck0jby09",
+     "id": "8di7gu4lfu8",
      "type": "headline",
      "x": 18,
      "y": 81,
@@ -6069,7 +6136,7 @@
      "fit": false
     },
     {
-     "id": "psq0x1tjy09",
+     "id": "gd3gd5cxfu8",
      "type": "headline",
      "x": 18,
      "y": 103.5,
@@ -6088,7 +6155,7 @@
      "fit": false
     },
     {
-     "id": "uc5r54pxy09",
+     "id": "ynm7gv2bfu8",
      "type": "body",
      "x": 18,
      "y": 220,
@@ -6110,7 +6177,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "hlxhyld4y09",
+     "id": "uwgxodyqfu8",
      "type": "headline",
      "x": 10,
      "y": 257,
@@ -6129,7 +6196,7 @@
      "fit": true
     },
     {
-     "id": "5d2r64xry09",
+     "id": "yx27rn26fu8",
      "type": "headline",
      "x": 10,
      "y": 291,
@@ -6148,7 +6215,7 @@
      "fit": false
     },
     {
-     "id": "rf4tfz9zy09",
+     "id": "fnmtr4rzfu8",
      "type": "headline",
      "x": 117,
      "y": 260,
@@ -6167,7 +6234,7 @@
      "fit": false
     },
     {
-     "id": "c9f9wbbly09",
+     "id": "an17gu8kfu8",
      "type": "body",
      "x": 117,
      "y": 288,
@@ -6189,7 +6256,7 @@
      "color": "ink"
     },
     {
-     "id": "5paicruwy09",
+     "id": "5ahgobnrfu8",
      "type": "headline",
      "x": 224,
      "y": 260,
@@ -6208,7 +6275,7 @@
      "fit": false
     },
     {
-     "id": "1p2a3842y09",
+     "id": "qbnr2tigfu8",
      "type": "body",
      "x": 224,
      "y": 288,
@@ -6230,7 +6297,7 @@
      "color": "ink"
     },
     {
-     "id": "6gka23kly09",
+     "id": "wdwb2fl2fu8",
      "type": "body",
      "x": 117,
      "y": 304,
@@ -6252,7 +6319,7 @@
      "color": "ink"
     },
     {
-     "id": "h2wbc9p1y09",
+     "id": "vs0yiqulfu8",
      "type": "rule",
      "x": 10,
      "y": 315,
@@ -6265,7 +6332,7 @@
      "color": "#141211"
     },
     {
-     "id": "qjslebv1y09",
+     "id": "jd9cqcqafu9",
      "type": "headline",
      "x": 10,
      "y": 319,
@@ -6284,14 +6351,14 @@
      "fit": false
     },
     {
-     "id": "mb9nlflyy09",
+     "id": "z7b9dd36fu9",
      "type": "body",
      "x": 117,
      "y": 320.5,
      "w": 205,
      "h": 24,
      "locked": false,
-     "text": "Every story comes from a record that you can look up. Where a record gives only one side, or was written down long afterwards, we say so. The English is ours.",
+     "text": "Every story comes from a record that you can look up. Where a record gives only one side, or was written down long afterwards, we say so. The English is ours, except on pages 12 and 14.",
      "size": 14,
      "leading": 1.3,
      "columns": 1,
@@ -6306,7 +6373,7 @@
      "color": "ink"
     },
     {
-     "id": "gd7ww6l2y09",
+     "id": "tivtttudfu9",
      "type": "body",
      "x": 10,
      "y": 345,
@@ -6329,7 +6396,7 @@
      "weight": 700
     },
     {
-     "id": "i0g3tdavy09",
+     "id": "by4f36hhfu9",
      "type": "body",
      "x": 23,
      "y": 345,
@@ -6352,7 +6419,7 @@
      "hyphens": false
     },
     {
-     "id": "z03ae1kuy09",
+     "id": "lzamyzu4fu9",
      "type": "body",
      "x": 10,
      "y": 381.4064672,
@@ -6375,7 +6442,7 @@
      "weight": 700
     },
     {
-     "id": "nvfc9i4ty09",
+     "id": "8ehkm2ocfu9",
      "type": "body",
      "x": 23,
      "y": 381.4064672,
@@ -6398,7 +6465,7 @@
      "hyphens": false
     },
     {
-     "id": "1yusmw2wy09",
+     "id": "kalprbfafu9",
      "type": "body",
      "x": 10,
      "y": 435.016168,
@@ -6421,7 +6488,7 @@
      "weight": 700
     },
     {
-     "id": "h1svkonfy09",
+     "id": "1lg1xdisfu9",
      "type": "body",
      "x": 23,
      "y": 435.016168,
@@ -6444,7 +6511,7 @@
      "hyphens": false
     },
     {
-     "id": "ppa9wkpty09",
+     "id": "jd2ba7w5fu9",
      "type": "body",
      "x": 117,
      "y": 345,
@@ -6467,7 +6534,7 @@
      "weight": 700
     },
     {
-     "id": "jyr86fkqy09",
+     "id": "u870t7sefu9",
      "type": "body",
      "x": 130,
      "y": 345,
@@ -6490,7 +6557,7 @@
      "hyphens": false
     },
     {
-     "id": "1bmx2p1py09",
+     "id": "3c2l5q7ffu9",
      "type": "body",
      "x": 117,
      "y": 364.2032336,
@@ -6513,7 +6580,7 @@
      "weight": 700
     },
     {
-     "id": "pmq2tnz0y09",
+     "id": "jqxnx7e0fu9",
      "type": "body",
      "x": 130,
      "y": 364.2032336,
@@ -6536,7 +6603,7 @@
      "hyphens": false
     },
     {
-     "id": "wdk25f96y09",
+     "id": "90rpxdk3fu9",
      "type": "body",
      "x": 117,
      "y": 389.14087839999996,
@@ -6559,7 +6626,7 @@
      "weight": 700
     },
     {
-     "id": "y133hj1hy09",
+     "id": "k62piyy7fu9",
      "type": "body",
      "x": 130,
      "y": 389.14087839999996,
@@ -6582,7 +6649,7 @@
      "hyphens": false
     },
     {
-     "id": "t3ad11duy09",
+     "id": "bfvwk6e2fu9",
      "type": "body",
      "x": 117,
      "y": 414.07852319999995,
@@ -6605,7 +6672,7 @@
      "weight": 700
     },
     {
-     "id": "0p46c1c2y09",
+     "id": "r4jyireyfu9",
      "type": "body",
      "x": 130,
      "y": 414.07852319999995,
@@ -6628,7 +6695,7 @@
      "hyphens": false
     },
     {
-     "id": "4qsf6qdxy09",
+     "id": "yk1r1dtlfu9",
      "type": "body",
      "x": 117,
      "y": 439.01616799999994,
@@ -6651,7 +6718,7 @@
      "weight": 700
     },
     {
-     "id": "81dhhnpdy09",
+     "id": "wfjwxtk8fu9",
      "type": "body",
      "x": 130,
      "y": 439.01616799999994,
@@ -6674,7 +6741,7 @@
      "hyphens": false
     },
     {
-     "id": "rs643g1zy09",
+     "id": "280pua98fu9",
      "type": "body",
      "x": 224,
      "y": 345,
@@ -6697,14 +6764,14 @@
      "weight": 700
     },
     {
-     "id": "28xnzwzjy09",
+     "id": "ke5etyarfu9",
      "type": "body",
      "x": 237,
      "y": 345,
      "w": 85,
      "h": 24.9376448,
      "locked": false,
-     "text": "The Harkness Collection, Library of Congress, 1974; the paper: Haude and Villafana, 2023. Only one side’s witnesses are on record.",
+     "text": "The Harkness Collection, Library of Congress, 1974, in its English; the paper: Haude and Villafana, 2023. How the appeal ended is not known.",
      "size": 12.6,
      "leading": 1.29,
      "columns": 1,
@@ -6720,7 +6787,7 @@
      "hyphens": false
     },
     {
-     "id": "g104asiky09",
+     "id": "vvqc68stfu9",
      "type": "body",
      "x": 224,
      "y": 369.9376448,
@@ -6743,7 +6810,7 @@
      "weight": 700
     },
     {
-     "id": "x5cq4r4my09",
+     "id": "t21bnb7hfu9",
      "type": "body",
      "x": 237,
      "y": 369.9376448,
@@ -6766,7 +6833,7 @@
      "hyphens": false
     },
     {
-     "id": "9ptxvxfoy09",
+     "id": "fgf9fk43fu9",
      "type": "body",
      "x": 224,
      "y": 383.4064672,
@@ -6789,14 +6856,14 @@
      "weight": 700
     },
     {
-     "id": "zd5xlnony09",
+     "id": "rc5ecb8ofu9",
      "type": "body",
      "x": 237,
      "y": 383.4064672,
      "w": 85,
-     "h": 13.4688224,
+     "h": 19.2032336,
      "locked": false,
-     "text": "Thomas Gage, 1648; Gil González Dávila, 1649. The shadows: our own sum.",
+     "text": "Thomas Gage, 1648, in his own English; Gil González Dávila, 1649. The shadows: our own sum.",
      "size": 12.6,
      "leading": 1.29,
      "columns": 1,
@@ -6812,10 +6879,10 @@
      "hyphens": false
     },
     {
-     "id": "3qjos7l2y09",
+     "id": "w0a38umnfu9",
      "type": "body",
      "x": 224,
-     "y": 396.87528960000003,
+     "y": 402.6097008,
      "w": 13,
      "h": 7.7344112,
      "locked": false,
@@ -6835,10 +6902,10 @@
      "weight": 700
     },
     {
-     "id": "0ai6eptay09",
+     "id": "869siii3fu9",
      "type": "body",
      "x": 237,
-     "y": 396.87528960000003,
+     "y": 402.6097008,
      "w": 85,
      "h": 7.7344112,
      "locked": false,
@@ -6858,10 +6925,10 @@
      "hyphens": false
     },
     {
-     "id": "cb0z9j2zy09",
+     "id": "yob03o4ifu9",
      "type": "body",
      "x": 224,
-     "y": 404.60970080000004,
+     "y": 410.344112,
      "w": 13,
      "h": 7.7344112,
      "locked": false,
@@ -6881,10 +6948,10 @@
      "weight": 700
     },
     {
-     "id": "cpaab2yxy09",
+     "id": "3ebm9xttfu9",
      "type": "body",
      "x": 237,
-     "y": 404.60970080000004,
+     "y": 410.344112,
      "w": 85,
      "h": 13.4688224,
      "locked": false,
@@ -6904,10 +6971,10 @@
      "hyphens": false
     },
     {
-     "id": "lk0jwlmwy09",
+     "id": "89karmypfu9",
      "type": "body",
      "x": 224,
-     "y": 419.57852320000006,
+     "y": 425.3129344,
      "w": 98,
      "h": 7,
      "locked": false,
@@ -6927,12 +6994,12 @@
      "weight": 700
     },
     {
-     "id": "u36wwfa0y09",
+     "id": "i378yfa4fu9",
      "type": "body",
      "x": 224,
-     "y": 425.57852320000006,
+     "y": 431.3129344,
      "w": 98,
-     "h": 39.42147679999994,
+     "h": 33.68706559999998,
      "locked": false,
      "text": "3: Gaylord Music Library, Washington University in St. Louis; Carlos Domínguez-Rodríguez, 2018, CC BY 4.0. 12: Library of Congress. 13: Ramón Casas, in Justo Sierra’s Juárez, 1905. The drawings are ours.",
      "size": 12.6,
@@ -6954,6 +7021,6 @@
  ],
  "library": {
   "key": "004-mexico",
-  "revision": "2026-12-31T12:19:33Z"
+  "revision": "2026-12-31T12:37:02Z"
  }
 }

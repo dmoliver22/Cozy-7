@@ -47,6 +47,16 @@ st = []
 for j, w in [(.07, .9), (.13, .35), (.24, 1), (.30, .35), (.36, .35), (.47, 1), (.53, .35), (.59, .35), (.70, 1), (.76, .35), (.82, .35), (.92, .9)]:
     pts = [((1 - j) * a[0] + j * b[0], (1 - j) * a[1] + j * b[1]) for a, b in zip(*top)]; st.append(swell(pts, [w * 1.7 * (.7 + .3 * math.sin(i * .16 + j * 3)) for i in range(len(pts))], .05))
 o.append(light(st, INK))
+# the chair (bentwood), whole: it stands on the heap with its feet sunk behind the front edge of the top mattress, so it is drawn first
+def tube(p, w): return LineString(p).buffer(w / 2)
+def R(p): c, a, k = (84, 56), math.radians(-5), .90; return [(c[0] - 6 + k * ((x - c[0]) * math.cos(a) - (y - c[1]) * math.sin(a)), c[1] + k * ((x - c[0]) * math.sin(a) + (y - c[1]) * math.cos(a))) for x, y in p]
+E = lambda x, y, a, b, n=60: [(x + a * math.cos(i * 2 * math.pi / n), y + b * math.sin(i * 2 * math.pi / n)) for i in range(n + 1)]
+seat = Polygon(R(E(84, 14, 19, 5.4))); rim = LineString(R(E(84, 15.2, 18.4, 5.2))).buffer(1.5)
+parts = [tube(R(bez([(68, 17), (67, 30), (64, 44), (60, 60)], 24)), 3.4), tube(R(bez([(100, 17), (101, 30), (104, 44), (108, 60)], 24)), 3.4), tube(R(bez([(76, 18), (75.5, 28), (74, 40), (72.6, 58)], 24)), 2.8), tube(R(bez([(93, 18), (93.5, 28), (95, 40), (96.4, 58)], 24)), 2.8), LineString(R(E(84, 33, 16.4, 3.2))).buffer(1.0),
+  tube(R(bez([(69, 12), (63, -16), (66, -27), (84, -27)], 40) + bez([(84, -27), (102, -27), (105, -16), (99, 12)], 40)[1:]), 3.4), tube(R(bez([(76, 9), (72, -10), (74, -17), (84, -17)], 40) + bez([(84, -17), (94, -17), (96, -10), (92, 9)], 40)[1:]), 2.2)]
+o += [P(unary_union([seat, rim, *parts]), INK), P(Polygon(R(E(84, 13.6, 15.6, 3.8))), CREAM)]
+o += [line(R([(84 + u * 3.2 - 1.2, 11 + .12 * u * u), (84 + u * 3.2 + 1.2, 16.2 - .12 * u * u)]), .45) for u in range(-4, 5)] + [line(R([(84 + u * 3.2 + 1.2, 11 + .12 * u * u), (84 + u * 3.2 - 1.2, 16.2 - .12 * u * u)]), .45) for u in range(-4, 5)]
+o.append(light([swell(R(bez([(68.4, 6), (63.6, -16), (66.6, -26), (84, -26.8)], 40)), [.9 * math.sin(math.pi * (i + .5) / 41) for i in range(41)], .05), swell(R(bez([(67.6, 20), (66.6, 31), (63.6, 44), (60, 60)], 30)), [.8 * math.sin(math.pi * (i + .5) / 31) for i in range(31)], .05), swell(R(bez([(99.6, 20), (100.6, 31), (103.6, 44), (107.4, 60)], 30)), [.8 * math.sin(math.pi * (i + .5) / 31) for i in range(31)], .05)]))
 o += slab(bez([(26, 63), (60, 59), (104, 63), (150, 58)]), 16, (.9, .9, .3))
 # a rolled one, tied with string, on the right
 cx, cy, r = 232, 95.5, 21; roll = unary_union([Point(cx, cy).buffer(r, 40), Polygon([(cx, cy - r), (cx + 32, cy - r + 1.2), (cx + 32, cy + r - .6), (cx, cy + r)]), Point(cx + 32, cy).buffer(r - .6, 40)])
@@ -59,16 +69,6 @@ sp = [(cx + (1.6 + q * 2.62) * math.cos(q * 2 * math.pi - .6), cy + (1.6 + q * 2
 o.append(light([swell(sp, [1.0 + .55 * math.sin(i * .021) for i in range(len(sp))], .05)], INK))
 for dx in (10, 26):
     arc = [(cx + dx + r * .34 * math.cos(t) + 6, cy + (r + .9) * math.sin(t)) for t in [-math.pi / 2 + math.pi * i / 30 for i in range(31)]]; o += [line(arc, 2.7, INK), line(arc, 1.3, RED)]
-# the chair, standing on top, not very straight (bentwood)
-def tube(p, w): return LineString(p).buffer(w / 2)
-def R(p): c, a = (84, 30), math.radians(-9); return [(c[0] + (x - c[0]) * math.cos(a) - (y - c[1]) * math.sin(a), c[1] + (x - c[0]) * math.sin(a) + (y - c[1]) * math.cos(a)) for x, y in p]
-E = lambda x, y, a, b, n=60: [(x + a * math.cos(i * 2 * math.pi / n), y + b * math.sin(i * 2 * math.pi / n)) for i in range(n + 1)]
-seat = Polygon(R(E(84, 14, 19, 5.4))); rim = LineString(R(E(84, 15.2, 18.4, 5.2))).buffer(1.5)
-parts = [tube(R(bez([(68, 17), (67, 30), (64, 42), (60, 53)], 24)), 3.4), tube(R(bez([(100, 17), (101, 30), (104, 42), (108, 50)], 24)), 3.4), tube(R(bez([(76, 18), (75.5, 28), (74, 36), (73, 44)], 24)), 2.8), tube(R(bez([(93, 18), (93.5, 28), (95, 36), (96, 43)], 24)), 2.8), LineString(R(E(84, 33, 16.4, 3.2))).buffer(1.0),
-  tube(R(bez([(69, 12), (63, -16), (66, -27), (84, -27)], 40) + bez([(84, -27), (102, -27), (105, -16), (99, 12)], 40)[1:]), 3.4), tube(R(bez([(76, 9), (72, -10), (74, -17), (84, -17)], 40) + bez([(84, -17), (94, -17), (96, -10), (92, 9)], 40)[1:]), 2.2)]
-o += [P(unary_union([seat, rim, *parts]), INK), P(Polygon(R(E(84, 13.6, 15.6, 3.8))), CREAM)]
-o += [line(R([(84 + u * 3.2 - 1.2, 11 + .12 * u * u), (84 + u * 3.2 + 1.2, 16.2 - .12 * u * u)]), .45) for u in range(-4, 5)] + [line(R([(84 + u * 3.2 + 1.2, 11 + .12 * u * u), (84 + u * 3.2 - 1.2, 16.2 - .12 * u * u)]), .45) for u in range(-4, 5)]
-o.append(light([swell(R(bez([(68.4, 6), (63.6, -16), (66.6, -26), (84, -26.8)], 40)), [.9 * math.sin(math.pi * (i + .5) / 41) for i in range(41)], .05), swell(R(bez([(67.6, 20), (66.6, 31), (63.6, 42), (60, 52)], 30)), [.8 * math.sin(math.pi * (i + .5) / 31) for i in range(31)], .05), swell(R(bez([(99.6, 20), (100.6, 31), (103.6, 42), (107.4, 49)], 30)), [.8 * math.sin(math.pi * (i + .5) / 31) for i in range(31)], .05)]))
 open(OUT + '/m10-heap.svg', 'w').write(svg(W, H + 28, ['<g transform="translate(0 28)">', *o, '</g>']))
 # one unlit match, 70 x 9 mm
 q = [f'<path d="M8 2.6L69 3.4V6L8 6.4Z" fill="{CREAM}" stroke="{INK}" stroke-width=".9"/>', light([swell([(12 + 55 * i / 40, 4.6 + .25 * math.sin(i * .5)) for i in range(41)], [.5 * math.sin(math.pi * i / 40) for i in range(41)], .05)], INK), f'<ellipse cx="7" cy="4.5" rx="6.2" ry="3.7" fill="{INK}"/>', light([swell([(3 + 6 * i / 12, 3.1 - .5 * math.sin(math.pi * i / 12)) for i in range(13)], [.8 * math.sin(math.pi * (i + .5) / 13) for i in range(13)], .05)])]

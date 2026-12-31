@@ -279,3 +279,8 @@ Every tone in a drawing is a mix of the ink and the cream, or the one red. Brown
 5. **A map must work with its key covered.** Names on the places, one road without gaps, voices beside their towns, numbers in order, at most twelve.
 6. **Nothing untested goes in a reader's hands.** A recipe nobody has cooked is printed as a document, or not at all.
 7. **Do not join two facts into one scene.** Two bananas are two bananas until a source says otherwise.
+8. **Everything drawn must stand, hang or be held.** Before a drawing goes on a page, ask: what holds it up, is any edge sliced off, does each part join the next, does it look like something else? Look at a repaired drawing as hard as at the first: the worst fault in the second proofs came in with a repair.
+9. **A page about a maker shows what they made.** A painter's painting, a composer's tune, a cook's dish. If no picture may be used, say so in one line, or tell the story from another side.
+10. **If the headline asks one question and the page answers several, say so in one sentence.**
+11. **No more than three people or sides in 350 words.** Give everybody else a job, not a name. Nobody appears for the first time in the last paragraph.
+12. **Sharper than rule 4, and only possible at the start:** no more than five pages from any one hundred years, at least three from living memory, and one whole page of plain happiness.

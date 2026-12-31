@@ -89,7 +89,9 @@ bag = Polygon(bez([(bx - 7, by - 46), (bx - 20, by - 34), (bx - 47, by - 22), (b
 ear1 = Polygon(bez([(bx - 5, by - 46), (bx - 14, by - 62), (bx - 30, by - 72), (bx - 34, by - 58)], 16) + bez([(bx - 34, by - 58), (bx - 26, by - 50), (bx - 14, by - 48), (bx - 4, by - 42)], 16)).buffer(0)
 ear2 = Polygon(bez([(bx + 4, by - 46), (bx + 12, by - 66), (bx + 30, by - 74), (bx + 32, by - 60)], 16) + bez([(bx + 32, by - 60), (bx + 26, by - 50), (bx + 14, by - 46), (bx + 4, by - 42)], 16)).buffer(0)
 back_thumb, s_bt = limb(bez([(428, 190), (440, 168), (436, 148), (424, 134)]), [11, 9, 7.4, 5.6])
-solid(back_thumb, INK, RED, 2)
+arm2, s_a2 = limb(bez([(560, 250), (510, 222), (468, 204), (430, 190)]), [30, 26, 21, 16])
+palm2 = Polygon([(416, 168), (440, 166), (460, 184), (462, 210), (440, 216), (416, 212)]).buffer(6).buffer(-2)
+base0 = unary_union([arm2, palm2]).buffer(-4).buffer(4); base = unary_union([arm2, palm2, back_thumb]).buffer(7).buffer(-11).buffer(4); solid(base, INK, RED, 2)     # thumb, palm and wrist are one piece; the bag lies in front of the thumb
 solid(bag, WHITE, INK, 3.2)
 o.append(f'<clipPath id="b"><path d="{pathd(bag.buffer(-1.2))}"/></clipPath><g clip-path="url(#b)">')
 for q in (loaf(bx - 17, by - 14, 27, 12.5, -.5), loaf(bx + 20, by - 11, 27, 12.5, .55), loaf(bx + 2, by + 8, 30, 13, -.06), loaf(bx - 20, by + 28, 27, 12.5, .35), loaf(bx + 22, by + 27, 27, 12.5, -.42)): o += q
@@ -98,16 +100,14 @@ o.append(light([swell(bez(p, 20), [w * math.sin(math.pi * (i + .5) / 21) for i i
 for e in (ear1, ear2): solid(e, WHITE, INK, 2.6)
 o.append(shape([(bx - 9, by - 50), (bx + 9, by - 50), (bx + 10, by - 41), (bx - 10, by - 41)], INK))
 # the lower hand: fingers over the front of the bag, the arm up from the lower right
-arm2, s_a2 = limb(bez([(560, 250), (510, 222), (468, 204), (430, 190)]), [30, 26, 21, 16])
 G = [([(424, 176), (404, 166), (386, 160), (370, 158)], [8.4, 7.6, 6.8, 5.4]), ([(420, 187), (398, 178), (378, 173), (360, 172)], [8.6, 7.8, 7.0, 5.5]), ([(420, 198), (398, 191), (378, 187), (361, 186)], [8.4, 7.6, 6.7, 5.3]), ([(424, 207), (406, 203), (390, 200), (376, 199)], [7.6, 6.7, 5.8, 4.7])]
 gs = [limb(bez(p), r) for p, r in G]
-palm2 = Polygon([(416, 168), (440, 166), (460, 184), (462, 210), (440, 216), (416, 212)]).buffer(6).buffer(-2)
-base = unary_union([arm2, palm2]); solid(base, INK, RED, 2)
+solid(base0)                                                            # the palm again, over the foot of the bag
 for g in gs[::-1]: solid(g[0], INK, WHITE, 2.0)
-solid(unary_union([base, *[g[0].intersection(box(408, 100, 480, 240)) for g in gs]]))
+solid(unary_union([base0, *[g[0].intersection(box(408, 100, 480, 240)) for g in gs]]))
 cu = []
 for g, pk in zip(gs, (1.25, 1.2, 1.1, .95)): cu += hatch(g[1], -1, -.76, .02, 5, pk, .10, .93, g[0].buffer(-.8))
-cu += hatch(s_a2, -1, -.88, .20, 11, 1.9, .10, .97, base.buffer(-1.2), .3)
+cu += hatch(s_a2, -1, -.88, .20, 11, 1.9, .10, .97, base0.buffer(-1.2), .3)
 o.append(light(cu))
 for g in gs:                                                            # nails
     (x, y), r = g[1][-1]; o.append(shape([(x - r * .45 + 2.9 * math.cos(t), y - r * .18 + 2.1 * math.sin(t)) for t in [i * math.pi / 12 for i in range(24)]], CREAM, INK, .5))

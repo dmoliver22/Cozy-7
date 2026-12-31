@@ -19,12 +19,14 @@ def corn(x, y, r):
         if random.random() < .35: u = a + random.uniform(-.5, .5); L.append((x + (e - q * .1) * math.cos(u), y + (e - q * .1) * math.sin(u), q * .42, None))
         a += random.uniform(.75, 1.05) * (q / r / .42) ** .55 + .22
     g = unary_union([Point(c, e).buffer(q, 9) for c, e, q, _ in L] + [Point(x, y).buffer(r * .42)]); g = g.buffer(r * .03).buffer(-r * .06).buffer(r * .03); s = P(g, WHITE)
-    if r > 2:
-        M = [l for l in L if l[3] is not None]
-        for i, (c, e, q, t) in enumerate(M):                              # each lobe curls over the next: a crease that swells
-            sgn = 1 if i % 2 else -1; arc = [(c + q * .86 * math.cos(t + sgn * (1.0 + k * .19)), e + q * .86 * math.sin(t + sgn * (1.0 + k * .19))) for k in range(10)]; s += sw(arc, r * .10, INK)
-            if q > r * .4 and r > 3.4: s += sw([(c + q * .45 * math.cos(t + sgn * (-.9 + k * .2)), e + q * .45 * math.sin(t + sgn * (-.9 + k * .2))) for k in range(8)], r * .045, INK)
-        u = random.uniform(0, 6.28); s += P(Polygon([(x + r * (.24 * math.cos(v) * math.cos(u) - .13 * math.sin(v) * (1 + .5 * math.cos(v)) * math.sin(u)), y + r * (.24 * math.cos(v) * math.sin(u) + .13 * math.sin(v) * (1 + .5 * math.cos(v)) * math.cos(u))) for v in [k * .35 for k in range(18)]]))
+    if r > 2:                                                               # puffs lying over one another: each is whole where it is on top, and the shade is always below right
+        M = [(c, e, q) for c, e, q, t in L if t is not None]; M.sort(key=lambda m: -m[2]); u = random.uniform(0, 6.28); v = random.uniform(.12, .30); M.append((x + r * v * math.cos(u), y + r * v * math.sin(u), r * random.uniform(.34, .46))); n = len(M); s = P(g, WHITE)
+        for i, (c, e, q) in enumerate(M):
+            above = unary_union([Point(*m[:2]).buffer(m[2], 12) for m in M[i + 1:]]) if i < n - 1 else None
+            edge = Point(c, e).buffer(q, 20).exterior; inside = g.buffer(-r * .05); e2 = edge.intersection(inside); e2 = e2.difference(above) if above is not None else e2
+            for ln in getattr(e2, 'geoms', [e2]):
+                if ln.geom_type != 'LineString' or ln.length < r * .22: continue
+                m = max(8, int(ln.length / (r * .06))); pts = [(p.x, p.y) for p in (ln.interpolate(k / m, normalized=True) for k in range(m + 1))]; ws = [r * .105 * max(0, .30 + .70 * math.cos(math.atan2(b2 - e, a2 - c) - .9)) * math.sin(math.pi * (k + .4) / (m + .8)) ** .5 for k, (a2, b2) in enumerate(pts)]; s += light([swell(pts, ws, r * .012)], INK)          # deep below right, gone above left
     return s
 W, H = 312, 447; avoid = [Polygon([(-5, -5), (112, -5), (124, 16), (158, 38), (168, 66), (180, 92), (196, 106), (198, 128), (180, 144), (172, 153), (-5, 153)]), box(5, 153, 307, 265), box(5, 270, 307, 445)]
 sky = [f'<path d="M0 0H{W}V{H}H0Z" fill="{INK}"/>']; S = []

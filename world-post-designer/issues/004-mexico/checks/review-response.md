@@ -85,3 +85,34 @@ Kept: the coffins (18), which work on the coffins and not in a list; the ants, t
 ## Fact check 3 (after the rewriting): 3 wrong, 10 stretched, 11 unclear
 
 **All 24 points are carried out**, nearly always in the checker's own words. Kept knowingly: that the book was painted in Tlaxcala (Wikipedia on the Aubin Tonalamatl; now named on page 16). The hills that were moved on the map are now owned up to in the note on page 9.
+
+## Independent review 2 (a fresh reviewer): it passes, 8 of 10, no page under 7
+
+**The condition (colour on pages 3 and 12):** settled. The colour rule is for what we draw and set. Photographs and documents are printed in their natural colours, in every issue, so the paper is printed in four colours.
+
+### Its ten changes
+
+| # | Asked | Done? |
+|---|---|---|
+| 1 | Page 11: show one of his portraits | **Not yet.** The picture files can only come from Wikimedia Commons through the owner; direct links were given (self-portrait and the portrait of his wife). Two were asked for; one is enough. The page stands without it. This stays the largest single gain left |
+| 2 | Page 10: chair, first paragraph, Marín earlier | **Done.** The chair is whole and stands in the top mattress. "The police stopped them. They could not stop the news." Marín now opens the third paragraph; prices are one sentence. The July night is not slowed down to one person: our source gives none |
+| 3 | Page 8: first voices beside their hills | **Done.** 1 on the land above its hill, 2 in the white sea beside Tamazula, the northern line moved up |
+| 4 | Pages 8–9: say what we are reading | **Done**, in the reviewer's words |
+| 5 | Page 12: halve the lawsuit, introduce the brother | **Done.** The brother comes in with the war, and with his horse. The other side's lawyer stays, because only one side's witnesses are on record. The appeal is on page 16 |
+| 6 | Page 7: redraw the three men | **Done.** Elbows, bent backs, weight on the heels, the rope at hand height and its tail on the ground |
+| 7 | Page 2: headline, Ana's age | **Done**, both |
+| 8 | Page 13: headline, brackets, her portrait | **Done differently.** "An army drove the president into the desert. His wife asked his shirt size." The bracket is gone. No portrait of her that is free and named was found in the books we have |
+| 9 | Pages 4–5: one spacing, the foot of page 4, the thumb | **Mostly.** One size and one spacing; thumb, palm and wrist are one piece. Page 4 still ends about 20 mm short, because its last line, seventy people and twenty-five tacos, is where the reader should turn to page 5 |
+| 10 | Page 3: one big thing in the bottom row | **Done.** The book is half as wide again, with a bigger headline; ants and waltz are narrower and shorter. It now says how the book left Mexico (taken from its collector in the 1740s, sold in 1841). What each government says today is not printed: no source we could open states it |
+
+### Its errors
+
+1 chair, 2 "gramo-/phone", 3 "the last two", 4 "the English is ours", 5 the coast, 6 kept or delivered, 7 the brother, 8 the label on the gold, 9 "Tarasco", 10 the thumb, 11 the popcorn: **all put right.** 12 colour: settled, above. 13 price, barcode, address, how to order: from the owner; page 16 has room beside "Issue 5". 14 Wikipedia as a source on page 16: **kept**, because it is true. The one book it stands for could not be opened.
+
+### From the page notes
+
+- **1** the question is lower on the red, and under it "What the stone says in English, and the answer: page 2".
+- **2** the banana is higher. **3** "Halfway"; the quotation that belonged to another story is out of the ants. **5** three people in one sentence: now one.
+- **6** 22 words cut from the speech, marked with dots; the opening is as large as the close. **7** "the man they had left".
+- **8** "This shape is a hill" beside the first hill. **14** "by the local clock". **15** the answers end on a full line.
+- **Not done:** 9, a native painter's map (none on disk that we may print); 16, one ship at three sizes (it is far, nearer, near); happiness and the years after 1626, which can only be cured when the stories are chosen, and are now a rule.

@@ -1,9 +1,9 @@
 import { fol, head, set, text, note, pic, INK, RED } from '../../../scripts/poster-kit.mjs';
 // Source: María Guadalupe Vázquez Meza, "Las Patronas, esperanza del migrante centroamericano", UNAM 2010 (ru.dgb.unam.mx, TES01000666194), pp. 17-24, 46-60, read by the editor; IN COPYRIGHT: paraphrase and short quotations, her name printed on page 5. Notes: research_notes/new-look/M.
 // Dates: 14 February 1995 (Wikipedia; the thirtieth anniversary was kept on 14 February 2025). Say nothing about papers or parties. Not "Pedro". Not 300 or 800 lunches a day. The text wavers between six sweet rolls and a dozen loaves: we say "bread", and "another twelve loaves" in her words.
-const T = { size: 16.2, leading: 1.44, gutter: 7 };
+const T = { size: 16.2, leading: 1.38, gutter: 7 };
 export default [
-  fol('A long story. Bring something to eat.'),
+  fol('Listen for the whistle'),
   set(['She was sent to buy bread.'], 10, 17, 312, 41, 82),
   pic('m04-reach-L', 10, 58, 322, 206, { fold: true }),
   set(['“Give me your bread,', 'mother.”'], 22, 186, 190, 40, 47, { color: '#ffffff', leading: 1.0 }),
