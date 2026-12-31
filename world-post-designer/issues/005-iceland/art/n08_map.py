@@ -40,16 +40,18 @@ def smooth(p, n=3):
     for _ in range(n): p = [p[0]] + [q for a, b in zip(p, p[1:]) for q in ((a[0] * .75 + b[0] * .25, a[1] * .75 + b[1] * .25), (a[0] * .25 + b[0] * .75, a[1] * .25 + b[1] * .75))] + [p[-1]]
     return p
 R = smooth([XY(*q) for q in ROAD], 3); S = {'nups': XY(*ROAD[0]), 'skaf': XY(*ROAD[-1])}
-STOPS = [('Hrafnseyri', 65.767, -23.45), ('Langidalur', 65.62, -20.02), ('Melar', 65.10, -21.09), ('Borgarfjörður', 64.545, -22.00), ('Saurbær', 64.40, -21.60), ('Urðir', 65.867, -18.70), ('Bægisá', 65.655, -18.40), ('Möðrudalur', 65.367, -15.883), ('Djúpivogur', 64.656, -14.285), ('Kvísker', 63.980, -16.436), ('Heimaey', 63.435, -20.28), ('Drífandi', 63.562, -19.70)]
+STOPS = [('Hrafnseyri', 65.767, -23.45), ('Borgarfjörður', 64.545, -22.00), ('Saurbær', 64.40, -21.60), ('Heimaey', 63.435, -20.28), ('Drífandi', 63.562, -19.70), ('Urðir', 65.867, -18.70), ('Bægisá', 65.655, -18.40), ('Möðrudalur', 65.367, -15.883), ('Djúpivogur', 64.656, -14.285)]
+TOWNS = {'Reykjavík': (64.147, -21.94), 'Akureyri': (65.684, -18.09), 'Egilsstaðir': (65.265, -14.40), 'Grímsey': (66.545, -18.00)}
 P = [XY(la, lo_) for _, la, lo_ in STOPS]
-MOVE = {4: (-2, -5), 5: (9.5, 5.5), 7: (6, 7.5), 2: (2, -7), 10: (7, -4), 12: (3, 7), 3: (6, 0), 9: (6, 3), 6: (5.5, -4), 8: (6.5, -4), 11: (-5, 4), 1: (0, -5.5)}
+MOVE = {1: (0, -5.5), 2: (-2, -6), 3: (10.5, 3.5), 4: (-9, 6.5), 5: (5, 8), 6: (6, -6.5), 7: (-6, 8), 8: (6.5, -4), 9: (6, 5)}
 RAD = 4.3
 def layer(off):
     pts = 'M' + 'L'.join('%.2f %.2f' % (x - off, y - 18) for x, y in R); s = f'<path d="{pts}" fill="none" stroke="#ffffff" stroke-width="3.6" stroke-linejoin="round"/><path d="{pts}" fill="none" stroke="#B5121B" stroke-width="2.2" stroke-linejoin="round"/>'
     for x, y in S.values(): s += f'<circle cx="{x-off:.2f}" cy="{y-18:.2f}" r="2.9" fill="#ffffff"/><circle cx="{x-off:.2f}" cy="{y-18:.2f}" r="2.1" fill="#B5121B"/>'
+    for x, y in [XY(*q) for q in TOWNS.values()]: s += f'<circle cx="{x-off:.2f}" cy="{y-18:.2f}" r="2.3" fill="#ffffff"/><circle cx="{x-off:.2f}" cy="{y-18:.2f}" r="1.5" fill="#141211"/>'
     for i, (x, y) in enumerate(P, 1):
         dx, dy = MOVE.get(i, (0, 0)); s += f'<path d="M{x-off:.2f} {y-18:.2f}L{x+dx-off:.2f} {y+dy-18:.2f}" stroke="#141211" stroke-width="1"/><circle cx="{x-off:.2f}" cy="{y-18:.2f}" r="1.1" fill="#141211"/><circle cx="{x+dx-off:.2f}" cy="{y+dy-18:.2f}" r="{RAD+.9}" fill="#ffffff"/><circle cx="{x+dx-off:.2f}" cy="{y+dy-18:.2f}" r="{RAD}" fill="#141211"/>'
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 322 447" width="322mm" height="447mm"><defs><clipPath id="c"><rect width="322" height="447"/></clipPath></defs><g clip-path="url(#c)">{s}</g></svg>'
 open(f'{OUT}/n08-road.svg', 'w').write(layer(10)); open(f'{OUT}/n09-road.svg', 'w').write(layer(332))
-json_ = {'stops': [[round(x + MOVE.get(i, (0, 0))[0], 2), round(y + MOVE.get(i, (0, 0))[1], 2)] for i, (x, y) in enumerate(P, 1)], 'nups': S['nups'], 'skaf': S['skaf']}
-open(f'{POST}/n08-places.mjs', 'w').write('// made by art/n08_map.py: where the numbers stand on the spread, in mm\nexport default ' + json.dumps(json_) + ';\n'); print(json_)
+json_ = {'stops': [[round(x + MOVE.get(i, (0, 0))[0], 2), round(y + MOVE.get(i, (0, 0))[1], 2)] for i, (x, y) in enumerate(P, 1)], 'nups': S['nups'], 'skaf': S['skaf'], 'towns': {k: [round(c, 2) for c in XY(*v)] for k, v in TOWNS.items()}}
+open(f'{POST}/n08-places.mjs', 'w').write('// made by art/n08_map.py: where the numbers stand on the spread, in mm\nexport default ' + json.dumps(json_, ensure_ascii=False) + ';\n'); print(json_)

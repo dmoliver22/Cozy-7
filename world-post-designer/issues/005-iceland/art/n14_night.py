@@ -1,5 +1,5 @@
 """Page 14: the nights of May 2027 in Reykjavik, one bar a night, from 9 in the evening to 6 in the morning. Black: dark (sun more than 6 degrees down). Tint: sun down, still light.
-NOAA solar equations; checked against research_notes/verify-regulars.md, part 4. 93 x 44 mm.  python3 -P art/n14_night.py images"""
+NOAA solar equations; checked against research_notes/verify-regulars.md, part 4. 93 x 70 mm.  python3 -P art/n14_night.py images"""
 import sys, os, math
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from engrave import *
@@ -18,9 +18,9 @@ for day in range(1, 32):
     down = [k for k, a in s if a < -.833]; dark = [k for k, a in s if a < -6]; rows.append((day, down[0], down[-1], dark[0] if dark else None, dark[-1] if dark else None))
 f = lambda k: (datetime(2027, 1, 1, 21) + timedelta(minutes=k)).strftime('%H:%M') if k is not None else '-'
 for r in rows: print(r[0], *[f(k) for k in r[1:]])
-W, H, X0 = 93.0, 45.0, 11.0; o = []; bw = (W - X0) / 31; Y = lambda k: H * k / 540
+W, H, X0 = 99.3, 66.0, 11.0; o = []; bw = (W - X0) / 31; Y = lambda k: H * k / 540
 for h in range(0, 10, 3): o.append(line([(0 if h else 0, Y(h * 60)), (W, Y(h * 60))], .18, INK))
 for day, a, b, c, e in rows:
     x = X0 + (day - 1) * bw; o.append(f'<rect x="{x + .2:.2f}" y="{Y(a):.2f}" width="{bw - .4:.2f}" height="{Y(b - a):.2f}" fill="#cfcac0"/>')
     if c is not None: o.append(f'<rect x="{x + .2:.2f}" y="{Y(c):.2f}" width="{bw - .4:.2f}" height="{max(.25, Y(e - c)):.2f}" fill="{INK}"/>')
-open(f'{OUT}/n14-night.svg', 'w').write(svg(W, H, o).replace('viewBox="0 0 93.0 45.0"', 'viewBox="0 0 93 49"'))
+open(f'{OUT}/n14-night.svg', 'w').write(svg(W, H, o).replace('viewBox="0 0 99.3 66.0"', 'viewBox="0 0 99.3 70"'))

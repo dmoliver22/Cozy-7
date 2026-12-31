@@ -2,14 +2,12 @@ import { fol, flood, set, text, note, pic, rule, INK, RED, WHITE, CREAM } from '
 // Sources (research_notes/new-look):
 // Fiske: B section 2 (his letter of July 1852, Memorials of Willard Fiske II, 1920, p. 110; the history sign on Grímsey, panel 8, akureyri.is; Cornell, "Fiske and Iceland"). "It is said" stays with Grimsby. Not: boys called Willard (the sign says Daníel); a set in every home still.
 // Hatter: G story 3 (Bishop Jón Helgason, Þegar Reykjavík var fjórtán vetra, 1916, pp. 90-91). Our English keeps the rhyme.
-// Telephone: B section 5 (Prime Minister's Office, stjornarradid.is). Not "against progress"; the minister's reasons are given.
+// The street: F. W. W. Howell, Vesturgata, about 1900, Cornell University Library, Fiske Icelandic Collection 1923.1.14 (no known copyright restrictions). Howell drowned in the Héraðsvötn in July 1901 (Wikipedia, from the Shepton Mallet Journal, 19 July 1901). Not: that anybody was told to stand still.
 // Aliens: B section 6 (Helgi Hrafn Guðmundsson, Grapevine, 3 April 2014).
 // Bishop: D (Finnur Jónsson, Historia ecclesiastica III, 1775, pp. 624, 633, 643-646; Espólín 1828, pp. 29-30; Guðrún Kvaran, Vísindavefurinn 74530). Neither "she lied" nor "she told the truth".
 // Twelve years: B section 4 (Hallgrímur Sveinsson, Vísindavefurinn 3569). Not that she died of grief.
 const T = { size: 14, leading: 1.33 }, H = { leading: 1.05 };
-const V = { size: 28, leading: 1.16 };
-const COL = (i) => 10 + i * 80;
-const Y = 276;
+const Y = 259.5, L = 152;
 export default [
   fol('Six short ones, all true'),
   set(['He sent a chess set to every', 'home on an island where', 'he never set foot.'], 10, 18, 212, 62, 52.5, { leading: 1.02 }),
@@ -19,30 +17,31 @@ export default [
     'When he died, in 1904, he left Grímsey money, and with it the island built its first school. Boys were christened after him. And every 11 November, his birthday, the island holds a feast for a man who saw it once, from a ship.'], 10, 80, 208, 73, 2, { ...T, size: 13.8 }),
   pic('n03-fiske', 226, 18, 96, 121),
   note(['Willard Fiske, from his own book, Chess in Iceland, 1905.'], 226, 140.5, 96, 5, { size: 9.2 }),
-  flood(10, 156.5, 312, 111, CREAM),
-  set(['Accused of a rude rhyme, he changed four words.'], 18, 159.5, 302, 18, 40),
-  note(['The rhyme'], 18, 178, 140, 6, { size: 11 }), note(['The one he recited at the hearing'], 171, 178, 140, 6, { size: 11 }),
-  set(['The hatter has peat enough and more.', '[red]Rich[/], he gives [red]nothing[/] to the poor.', '[red]Bad[/] is what all the people say,', 'and [red]no[/] fair girl will name the day.'], 18, 184, 150, 46, 25.5, { leading: 1.16 }),
-  set(['The hatter has peat enough and more.', '[red]Poor[/], he gives [red]always[/] to the poor.', '[red]Good[/] is what all the people say,', 'and [red]some[/] fair girl will name the day.'], 171, 184, 150, 46, 25.5, { leading: 1.16 }),
+  flood(10, 156, 312, 98.5, CREAM),
+  set(['Accused of a rude rhyme, he changed four words.'], 18, 158.5, 302, 18, 40),
+  note(['The rhyme'], 18, 176, 140, 6, { size: 11 }), note(['The one he recited at the hearing'], 171, 176, 140, 6, { size: 11 }),
+  set(['The hatter has peat enough and more.', '[red]Rich[/], he gives [red]nothing[/] to the poor.', '[red]Bad[/] is what all the people say,', 'and [red]no[/] fair girl will name the day.'], 18, 181, 150, 42, 24.5, { leading: 1.15 }),
+  set(['The hatter has peat enough and more.', '[red]Poor[/], he gives [red]always[/] to the poor.', '[red]Good[/] is what all the people say,', 'and [red]some[/] fair girl will name the day.'], 171, 181, 150, 42, 24.5, { leading: 1.15 }),
   text(['Pétur Ólafsson of Reykjavík made hats and verses, and in the middle of the 1800s one of the verses was about a hatter. He was summoned. At the hearing he looked puzzled, and said that the verse went like this.',
-    'It had the same hatter in it, and the same peat. Four words had changed their minds. The case was dropped. In his old age Pétur built wooden chests, and painted them in all the colours of the rainbow.'], 18, 230, 296, 29, 2, { ...T, gutter: 10 }),
-  note(['The first in his words: Hattamakarinn hefur hundruð sjö af mó. Engum aumum gefur, er hann ríkur þó. Orð fær slæmt af öllum lýð. Engin vill því eiga hann yngisstúlkan fríð.'], 18, 259.5, 296, 6, { size: 9.2 }),
-  // four columns
-  set(['Why did the', 'farmers fight', 'the telephone?', 'They wanted', 'something newer.'], COL(0), Y, 76, 50, 26, H),
-  text(['In the summer of 1905, in the middle of the hay, more than two hundred farmers put down their scythes and rode to Reykjavík. The minister had ordered a telegraph cable from a Danish company, and a line across the country. They said no. The minister trusted the cable: it was tried, and Denmark would pay most of it. Police kept them out of parliament. The line was built, and news that had taken weeks took hours.',
-    'For generations they were the fools who ran from the scythe to fight the future. In fact they wanted the other offer: Marconi’s new wireless.'], COL(0), Y + 50, 72, 129, 1, { ...T, size: 13.7 }),
-  flood(COL(1) - 1, Y - 1, 74, 180, RED),
-  set(['21.07'], COL(1) + 1, Y + 2, 74, 34, 82, { color: WHITE, leading: 1 }),
-  set(['The aliens were', 'due. 500 people', 'came to meet them.'], COL(1) + 4, Y + 35, 68, 32, 23.6, { ...H, color: WHITE }),
-  text(['They were due at Snæfellsjökull, a glacier on top of a volcano, on Friday 5 November 1993, at seven minutes past nine in the evening. Telepaths all over the world, it was said, had been told. The hotel nearby welcomed “earthlings and aliens”.',
-    'It was a cold night. Seven minutes past came. Then it was eight minutes past. So they had a party, and let off fireworks as a sign of friendship. Some of the faithful thought afterwards that the rockets had scared the visitors away.'], COL(1) + 4, Y + 67, 65, 110, 1, { ...T, size: 13.2, color: WHITE }),
-  set(['The bishop made', 'his daughter swear', 'that no man had', 'touched her.'], COL(2), Y, 76, 41, 26, H),
-  text(['Skálholt, about 1661. Somebody had warned the bishop, Brynjólfur Sveinsson, about his daughter Ragnheiður, nineteen, and the handsome young man who taught her. He made her swear that no man had touched her. About nine months later she had a son.',
+    'It had the same hatter in it, and the same peat. Four words had changed their minds. The case was dropped. In his old age Pétur built wooden chests, and painted them in all the colours of the rainbow.'], 18, 223, 296, 30, 2, { ...T, size: 13.6, gutter: 10 }),
+  // the street and, under it, the glacier
+  pic('n03-street', 10, Y, L, L * 1000 / 1490),
+  set(['The man stood still for the camera.', 'The horse did not.'], 14, Y + 3, 146, 22, 26, { ...H }),
+  note(['Vesturgata, Reykjavík, about 1900. The fish is on the cart, and a hen has the road to herself. The photographer, Frederick Howell, drowned in an Icelandic river in 1901.'], 10, Y + 103.5, L, 10, { size: 9.6 }),
+  flood(10, 375.5, L, 86.5, RED),
+  set(['21.07'], 14, 376, 74, 30, 78, { color: WHITE, leading: 1 }),
+  set(['The aliens were', 'due. 500 people', 'came to meet them.'], 88, 379, 73, 30, 23.4, { ...H, color: WHITE }),
+  text(['They were due at Snæfellsjökull, a glacier on top of a volcano, on Friday 5 November 1993, at seven minutes past nine in the evening. The hotel nearby welcomed “earthlings and aliens”.',
+    'It was a cold night. Seven minutes past came. Then it was eight minutes past. So they had a party, and let off fireworks as a sign of friendship. Some of the faithful thought afterwards that the rockets had scared the visitors away.'], 14, 409, 144, 52, 2, { ...T, size: 13.2, leading: 1.3, gutter: 6, color: WHITE }),
+  // two families
+  set(['The bishop made', 'his daughter swear', 'that no man had', 'touched her.'], 170, Y, 74, 44, 26.6, H),
+  text(['Skálholt, about 1661. Somebody had warned the bishop, Brynjólfur Sveinsson, about his daughter Ragnheiður, who was nineteen, and the handsome young clergyman’s son, Daði Halldórsson, who taught her. He made her swear that no man had touched her. About nine months later she had a son.',
     'Had she lied? The months do not say. Ten years before, the bishop himself had warned judges that they prove little.',
-    'He heard the news in silence. Then he said, in Latin, in the words of a king of Egypt, that the troubles of his house were too great for tears. Icelanders say it still. She was dead at twenty-one. He made the boy his heir, and buried him at eleven.'], COL(2), Y + 41, 72, 138, 1, { ...T, size: 13.7 }),
-  set(['She was engaged to', 'him for twelve years.', 'She outlived him', 'by nine days.'], COL(3), Y, 72, 41, 23.9, { leading: 1.1 }),
-  text(['When Jón Sigurðsson was studying in Copenhagen, a boy asked the University of Iceland’s website, did he never come home to see Ingibjörg?',
-    'No. They were cousins, and engaged, when he sailed in 1833. He did not come back until 1845. That September they were married. She was 41, and he was 34.',
+    'He heard the news in silence. Then he said, in Latin, in the words of a king of Egypt, that the troubles of his house were too great for tears, and Icelanders say it still.',
+    'She was dead at twenty-one. He made the boy his heir, and buried him at eleven.'], 170, Y + 43, 72, 161, 1, { ...T, size: 14.2 }),
+  set(['She was engaged to', 'him for twelve years.', 'She outlived him', 'by nine days.'], 250, Y, 72, 44, 23.4, { leading: 1.13 }),
+  text(['A boy once asked the University of Iceland’s website: when Jón Sigurðsson was studying in Copenhagen, did he never come home to see Ingibjörg?',
+    'No. They were cousins, and engaged, when he sailed in 1833. He did not come back until 1845. That September they were married.',
     'He never took his degree. He led Iceland’s fight for self-government, without a gun, and his birthday is the national day. They had no children, and brought up his sister’s boy.',
-    'He died on 7 December 1879. She died nine days later. They lie together in the old churchyard in Reykjavík.'], COL(3), Y + 41, 72, 138, 1, { ...T, size: 13.7 }),
+    'He died on 7 December 1879. She died nine days later. They lie together in the old churchyard in Reykjavík.'], 250, Y + 43, 72, 161, 1, { ...T, size: 14.2 }),
 ];

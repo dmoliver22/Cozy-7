@@ -1,10 +1,10 @@
-"""Page 11: one hundred and thirteen matches, laid one on another like a wall. Three of them burn. 122 x 447 mm.
+"""Page 11: one hundred and thirteen matches, laid one on another like a wall. Three of them burn. On white paper. 134 x 447 mm.
 python3 -P art/n11_matches.py images"""
 import sys, os, math, random
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from engrave import *
 from shapely.geometry import Point, Polygon
-OUT = sys.argv[1]; W, H = 122.0, 447.0; rnd = random.Random(113); N = 113; P0, P1 = 7.0, 440.0; ST = (P1 - P0) / (N - 1); o = []; LIT = {30, 57, 86}
+OUT = sys.argv[1]; W, H = 134.0, 447.0; rnd = random.Random(113); N = 113; P0, P1 = 7.0, 440.0; ST = (P1 - P0) / (N - 1); o = []; LIT = {30, 57, 86}
 def bez(p, n=18):
     out = []
     for i in range(n + 1):
@@ -15,16 +15,23 @@ def bez(p, n=18):
 flames = []
 for i in range(N):
     y = P0 + i * ST + rnd.uniform(-.12, .12); x0, x1 = 5 + rnd.uniform(-.8, 2.6), 91 + rnd.uniform(-3.4, 3.4); a = rnd.uniform(-.0024, .0024); h = 1.12
-    if i in LIT: x1 += 6
+    if i in LIT: x1 += 18.5
     f = lambda x, e: (x, y + a * (x - 48) + e)
+    k_ = .42; o.append(shape([f(x0 - k_, -h - k_), f(x1, -h - k_), f(x1, h + k_), f(x0 - k_, h + k_)], INK))
     o.append(shape([f(x0, -h + .1), f(x0 + 1.1, -h), f(x1, -h * .96), f(x1, h * .96), f(x0 + .8, h), f(x0, h - .25)], CREAM))
     for e in (-.30, .52): o.append(line([f(x0 + 2 + rnd.random() * 9 + (x1 - x0) * .9 * t / 9, e + .09 * math.sin(t * 1.7 + i)) for t in range(10) if x0 + 2 + (x1 - x0) * .9 * t / 9 + 9 < x1 - 2], .13, INK))
     if i in LIT:
-        ch = [f(x1 - 17 + 17 * t / 9, -h * .96) for t in range(10)] + [f(x1 - 17 + 17 * t / 9, h * .96) for t in range(9, -1, -1)]
-        o.append(shape([f(x1 - 9, -h * .96), f(x1, -h), f(x1, h), f(x1 - 12, h * .96), f(x1 - 8, .2)], INK)); o.append(f'<ellipse cx="{x1 + .8:.2f}" cy="{f(x1, 0)[1]:.2f}" rx="2.6" ry="1.35" fill="{INK}" stroke="{CREAM}" stroke-width=".35"/>'); flames.append((x1 + .8, f(x1, 0)[1]))
+        o.append(shape([f(x1 - 21, -h * .3)] + [f(x1 - 20 + 20 * t / 9, -h - .3 + .25 * math.sin(t * 2.1)) for t in range(10)] + [f(x1 - 24 + 24 * t / 9, h + .3 + .25 * math.sin(t * 1.7)) for t in range(9, -1, -1)], INK)); flames.append((x1 + 2.0, f(x1, 0)[1]))
+        o.append(light([swell([f(x1 - 17 + q * 5.2 + 2.2 * t / 6, -.5 + .9 * (q % 2)) for t in range(7)], [.3 * math.sin(math.pi * (t + .5) / 7) for t in range(7)], .05) for q in range(3)], CREAM))
     else:
         o.append(f'<ellipse cx="{x1 + .9:.2f}" cy="{f(x1, 0)[1]:.2f}" rx="{3.1 + rnd.uniform(-.25, .3):.2f}" ry="1.62" fill="{RED}"/>'); o.append(f'<path d="{swell([f(x1 - .9 + 3.0 * t / 8, -.78 + .10 * abs(t - 4)) for t in range(9)], [.36 * math.sin(math.pi * (t + .5) / 9) for t in range(9)], .05)}" fill="{WHITE}"/>')
-for k, (x, y) in enumerate(flames):                                      # flames lean out to the right and up, over the dark
-    def fl(s, dx=0, dy=0): return bez([(x - 5.5 * s, y + 1.2 * s), (x - 3 * s, y + 6.2 * s), (x + 8 * s, y + 7.2 * s), (x + 11 * s, y - .5 * s)], 20) + bez([(x + 11 * s, y - .5 * s), (x + 12.4 * s, y - 5 * s), (x + 11.2 * s, y - 10 * s), (x + (17.5 + dx) * s, y - (19 + dy) * s)], 20) + bez([(x + (17.5 + dx) * s, y - (19 + dy) * s), (x + 6 * s, y - 15 * s), (x - 1 * s, y - 9 * s), (x - 5.5 * s, y + 1.2 * s)], 24)
-    j = (0, 1.6, -1.4)[k]; o.append(shape(fl(1.12, j, j), INK)); o.append(shape(fl(1.0, j, j), RED)); o.append(shape([(q[0] + 1.6, q[1] + .5) for q in fl(.62, j, j)], CREAM)); o.append(shape([(q[0] + 2.0, q[1] + .6) for q in fl(.30, j, j)], WHITE))
+def flame(x, y, s, lean, fill, up=0.0, k=1.0):                           # it is fed from the match end at x, y: narrow at the foot, wide low down, one long tongue
+    p = lambda a, b: (x + (a * k + lean * max(0, b) / 60 * 9) * s, y - (b * k + up) * s)
+    left = bez([p(-3.2, -1.6), p(-11.5, 7), p(-10.5, 19), p(-4.2, 30)], 18) + bez([p(-4.2, 30), p(-1.0, 36), p(-1.6, 44), p(2.4, 60)], 18)[1:]
+    right = bez([p(2.4, 60), p(4.6, 46), p(14.2, 36), p(12.4, 18)], 20)[1:] + bez([p(12.4, 18), p(11.4, 7), p(7.0, 0), p(-3.2, -1.6)], 18)[1:]
+    o.append(shape(left + right, fill))
+for j, (x, y) in enumerate(flames):
+    s, lean = (1.0, 1.12, .92)[j], (.5, -.2, .9)[j]
+    flame(x, y, s, lean, RED); flame(x, y, s, lean, CREAM, 1.2, .66); flame(x, y, s, lean, WHITE, 1.4, .40)
+    o.append(f'<ellipse cx="{x - .6:.2f}" cy="{y:.2f}" rx="3.0" ry="1.7" fill="{INK}"/>')
 open(f'{OUT}/n11-matches.svg', 'w').write(svg('%g' % W, '%g' % H, o)); print(len(''.join(o)) // 1024, 'KB', N, 'matches', ST)

@@ -14,10 +14,10 @@
  "accent": "#B5121B",
  "pages": [
   {
-   "id": "kggbcchemeu",
+   "id": "u8pr2gya0i6",
    "blocks": [
     {
-     "id": "yl9c721kme3",
+     "id": "q3tqlg660ho",
      "type": "masthead",
      "x": 10,
      "y": 10,
@@ -35,12 +35,33 @@
      "color": "ink"
     },
     {
-     "id": "o01yffoome3",
-     "type": "box",
+     "id": "46oghhgj0ho",
+     "type": "image",
      "x": 10,
      "y": 55.5,
      "w": 312,
-     "h": 351,
+     "h": 212.93430656934308,
+     "locked": false,
+     "src": "issues/005-iceland/images/n01-man.svg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 14976,
+     "naturalH": 10211
+    },
+    {
+     "id": "0ire8yxm0i6",
+     "type": "box",
+     "x": 10,
+     "y": 268.3343065693431,
+     "w": 312,
+     "h": 131.66569343065694,
      "locked": false,
      "fill": "#141211",
      "fillAccent": false,
@@ -51,36 +72,15 @@
      "frame": "none"
     },
     {
-     "id": "i85u5x5tme3",
-     "type": "image",
-     "x": 21,
-     "y": 64,
-     "w": 290,
-     "h": 88.00314465408805,
-     "locked": false,
-     "src": "issues/005-iceland/images/n01-top.svg",
-     "fit": "cover",
-     "posX": 50,
-     "posY": 50,
-     "caption": "",
-     "credit": "",
-     "border": 0,
-     "treatment": "none",
-     "captionSize": 8,
-     "showCaption": false,
-     "naturalW": 13920,
-     "naturalH": 4222
-    },
-    {
-     "id": "rhc26mepmei",
+     "id": "o17ezof80i6",
      "type": "headline",
-     "x": 14,
-     "y": 152.5,
-     "w": 304,
-     "h": 142,
+     "x": 11,
+     "y": 270,
+     "w": 310,
+     "h": 116,
      "locked": false,
-     "text": "He wrote his own\npassport. It said it\nwas safe to lend\nhim money.",
-     "size": 95,
+     "text": "He forged his own\npassport. It said\neverybody loved him.",
+     "size": 101,
      "align": "center",
      "font": "headline",
      "weight": 700,
@@ -91,15 +91,15 @@
      "fit": false
     },
     {
-     "id": "jvmernefmei",
+     "id": "14yqxos80i6",
      "type": "headline",
      "x": 18,
-     "y": 298,
+     "y": 385,
      "w": 296,
      "h": 10,
      "locked": false,
-     "text": "The sheriff’s signature was his own work, too. Page 2",
-     "size": 20,
+     "text": "It also said that it was safe to lend him money. Page 2",
+     "size": 23,
      "align": "center",
      "font": "headline",
      "weight": 700,
@@ -110,109 +110,111 @@
      "fit": false
     },
     {
-     "id": "kqodt17gmej",
-     "type": "image",
-     "x": 21,
-     "y": 309.437106918239,
-     "w": 290,
-     "h": 92.562893081761,
-     "locked": false,
-     "src": "issues/005-iceland/images/n01-bottom.svg",
-     "fit": "cover",
-     "posX": 50,
-     "posY": 50,
-     "caption": "",
-     "credit": "",
-     "border": 0,
-     "treatment": "none",
-     "captionSize": 8,
-     "showCaption": false,
-     "naturalW": 13920,
-     "naturalH": 4454
-    },
-    {
-     "id": "ezjlwy8cmeu",
+     "id": "trcdtkp50i6",
      "type": "headline",
      "x": 10,
-     "y": 413,
+     "y": 406,
      "w": 77,
      "h": 50,
      "locked": false,
      "text": "Sixteen weeks in\nthe same clothes.\nAll he asked for\nwas a bed. [red]4[/]",
-     "size": 23.8,
+     "size": 24.8,
      "align": "left",
      "font": "headline",
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 1.1,
+     "leading": 1.12,
      "color": "ink",
      "fit": false
     },
     {
-     "id": "rq3jw1mgmeu",
+     "id": "zkea55710i6",
      "type": "headline",
      "x": 89,
-     "y": 413,
+     "y": 406,
      "w": 77,
      "h": 50,
      "locked": false,
      "text": "She was asked to\nhelp find four\nrobbers. She did not\nhave to look far. [red]7[/]",
-     "size": 23.8,
+     "size": 24.8,
      "align": "left",
      "font": "headline",
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 1.1,
+     "leading": 1.12,
      "color": "ink",
      "fit": false
     },
     {
-     "id": "pt1b4aghmeu",
+     "id": "4qywq5z30i6",
      "type": "headline",
      "x": 166,
-     "y": 413,
+     "y": 406,
      "w": 77,
      "h": 50,
      "locked": false,
      "text": "One aeroplane,\n700 dollars.\nThe buyers had to\ndig it out. [red]10[/]",
-     "size": 23.8,
+     "size": 24.8,
      "align": "left",
      "font": "headline",
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 1.1,
+     "leading": 1.12,
      "color": "ink",
      "fit": false
     },
     {
-     "id": "mcg1eajymeu",
+     "id": "w4uvv61k0i6",
      "type": "headline",
      "x": 243.5,
-     "y": 413,
+     "y": 406,
      "w": 78.5,
      "h": 50,
      "locked": false,
      "text": "Somebody blew up\nthe dam. Then\neverybody wanted\nthe blame. [red]11[/]",
-     "size": 23.8,
+     "size": 24.8,
      "align": "left",
      "font": "headline",
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 1.1,
+     "leading": 1.12,
      "color": "ink",
      "fit": false
+    },
+    {
+     "id": "c7h0f9jk0i6",
+     "type": "body",
+     "x": 10,
+     "y": 457.5,
+     "w": 312,
+     "h": 6,
+     "locked": false,
+     "text": "The man among flowers is by Sölvi Helgason himself, who wrote the passport. Who he drew, the library that keeps the picture does not say.",
+     "size": 9.6,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "ink",
+     "hyphens": false
     }
    ]
   },
   {
-   "id": "3d27kdtdmfw",
+   "id": "m51tubuj0iy",
    "blocks": [
     {
-     "id": "mcama9z4meu",
+     "id": "aod1m73l0i6",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -228,7 +230,7 @@
      "color": "ink"
     },
     {
-     "id": "aluy8i9ameu",
+     "id": "inu8qtch0i6",
      "type": "headline",
      "x": 10,
      "y": 19,
@@ -247,12 +249,12 @@
      "fit": false
     },
     {
-     "id": "jrtpxw6pmeu",
+     "id": "9i3mlc7m0i6",
      "type": "box",
      "x": 10,
      "y": 90,
      "w": 200,
-     "h": 365,
+     "h": 372,
      "locked": false,
      "fill": "#faf4e6",
      "fillAccent": false,
@@ -263,7 +265,7 @@
      "frame": "none"
     },
     {
-     "id": "uau5e7ttmeu",
+     "id": "81y4bjv20i6",
      "type": "image",
      "x": 18,
      "y": 98,
@@ -284,14 +286,14 @@
      "naturalH": 5257
     },
     {
-     "id": "4ihitylwmfg",
+     "id": "ad8r61fk0if",
      "type": "body",
      "x": 18,
      "y": 209,
      "w": 184,
      "h": 9,
      "locked": false,
-     "text": "Sølve Helgason Sókrates Humboldt Islandus: his own name for himself, in his own lettering, from the cover of one of his notebooks. Socrates and Humboldt he borrowed.",
+     "text": "Sølve Helgason Sókrates Humboldt Islandus: his name for himself, in his own lettering, from the cover of one of his notebooks.",
      "size": 9,
      "leading": 1.35,
      "columns": 1,
@@ -307,7 +309,7 @@
      "hyphens": false
     },
     {
-     "id": "ljma7we7mfg",
+     "id": "kztz3au10if",
      "type": "rule",
      "x": 18,
      "y": 220.5,
@@ -320,15 +322,15 @@
      "color": "#B5121B"
     },
     {
-     "id": "w2jm4bigmfg",
+     "id": "8d1hckzn0if",
      "type": "body",
      "x": 18,
      "y": 226,
      "w": 184,
-     "h": 222,
+     "h": 38.925024,
      "locked": false,
-     "text": "The Sheriff of Norður-Múlasýsla makes known: that Mr Silversmith and Goldsmith, Painter and Haircutter, etc., Sölvi Helgason Guðmundsen, today requests of me a travel pass …\nHe is greater than most craftsmen, and better endowed in soul and body … By swimming he has saved, all told, 18 people who had fallen into rivers, waters swift and still, and the sea.\nAt cartwheels he has been tried against the ablest horses, both in the north and in the east, and has, by the account of others than himself, come out far ahead.\nHe excels others in … outstanding honesty and calm, kindness and humility, modesty and frankness … He is loved by every man, of whatever rank, as is right.\nThis pass is good … even if no official writes on it … to go as fast and as slowly about the country as he pleases …\nIt is safe for any man to help him and lend to him, should he need it, even if he goes away from the one who lent him the money …\nOffice of Norður-Múlasýsla, 1 August 1843.",
-     "size": 21,
+     "text": "The Sheriff of Norður-Múlasýsla makes known: that Mr Silversmith and Goldsmith, Painter and Haircutter, etc., Sölvi Helgason Guðmundsen, today requests of me a travel pass …",
+     "size": 20.4,
      "leading": 1.3,
      "columns": 1,
      "gutter": 7,
@@ -338,21 +340,225 @@
      "fill": "balance",
      "font": "body",
      "indent": false,
-     "gap": 0.4,
+     "gap": 0,
      "color": "ink",
      "hyphens": false
     },
     {
-     "id": "x032wje4mfg",
+     "id": "quuzl8cg0if",
+     "type": "body",
+     "x": 18,
+     "y": 266.44781439999997,
+     "w": 184,
+     "h": 38.925024,
+     "locked": false,
+     "text": "He is greater than most craftsmen, and better endowed in soul and body … By swimming he has saved, all told, 18 people who had fallen into rivers, waters swift and still, and the sea.",
+     "size": 20.4,
+     "leading": 1.3,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": false,
+     "gap": 0,
+     "color": "ink",
+     "hyphens": false
+    },
+    {
+     "id": "yumhjte30if",
+     "type": "body",
+     "x": 18,
+     "y": 306.89562879999994,
+     "w": 184,
+     "h": 20.212512,
+     "locked": false,
+     "text": "At cartwheels he has been tried against the ablest horses, both in the north and in the east, and has,",
+     "size": 20.4,
+     "leading": 1.3,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": false,
+     "gap": 0,
+     "color": "ink",
+     "hyphens": false
+    },
+    {
+     "id": "rvqr3vcn0if",
+     "type": "body",
+     "x": 18,
+     "y": 325.60814079999994,
+     "w": 184,
+     "h": 10.856256,
+     "locked": false,
+     "text": "by the account of others than himself,",
+     "size": 20.4,
+     "leading": 1.3,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": false,
+     "gap": 0,
+     "color": "#B5121B",
+     "hyphens": false,
+     "weight": 700
+    },
+    {
+     "id": "nhulvb5v0if",
+     "type": "body",
+     "x": 18,
+     "y": 334.9643967999999,
+     "w": 184,
+     "h": 10.856256,
+     "locked": false,
+     "text": "come out far ahead.",
+     "size": 20.4,
+     "leading": 1.3,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": false,
+     "gap": 0,
+     "color": "ink",
+     "hyphens": false
+    },
+    {
+     "id": "ctergjiz0if",
+     "type": "body",
+     "x": 18,
+     "y": 347.3434431999999,
+     "w": 184,
+     "h": 29.568768,
+     "locked": false,
+     "text": "He excels others in … outstanding honesty and calm, kindness and humility, modesty and frankness … He is loved by every man, of whatever rank, as is right.",
+     "size": 20.4,
+     "leading": 1.3,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": false,
+     "gap": 0,
+     "color": "ink",
+     "hyphens": false
+    },
+    {
+     "id": "6w0u46kh0if",
+     "type": "body",
+     "x": 18,
+     "y": 378.4350015999999,
+     "w": 184,
+     "h": 20.212512,
+     "locked": false,
+     "text": "This pass is good … even if no official writes on it … to go as fast and as slowly about the country as he pleases …",
+     "size": 20.4,
+     "leading": 1.3,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": false,
+     "gap": 0,
+     "color": "ink",
+     "hyphens": false
+    },
+    {
+     "id": "thawb7p40if",
+     "type": "body",
+     "x": 18,
+     "y": 400.17030399999993,
+     "w": 184,
+     "h": 29.568768,
+     "locked": false,
+     "text": "It is safe for any man to help him and lend to him, should he need it, even if he goes away from the one who lent him the money …",
+     "size": 20.4,
+     "leading": 1.3,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": false,
+     "gap": 0,
+     "color": "ink",
+     "hyphens": false
+    },
+    {
+     "id": "8unkv9nb0if",
+     "type": "body",
+     "x": 18,
+     "y": 431.2618623999999,
+     "w": 184,
+     "h": 10.856256,
+     "locked": false,
+     "text": "Office of Norður-Múlasýsla, 1 August 1843.",
+     "size": 20.4,
+     "leading": 1.3,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": false,
+     "gap": 0,
+     "color": "ink",
+     "hyphens": false
+    },
+    {
+     "id": "1u1onwua0if",
+     "type": "headline",
+     "x": 18,
+     "y": 439.6181183999999,
+     "w": 184,
+     "h": 12,
+     "locked": false,
+     "text": "[red]F. Ch. Valsnöe[/]  (place of the seal)",
+     "size": 27,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 0.92,
+     "color": "ink",
+     "fit": false
+    },
+    {
+     "id": "5c0vvz9a0if",
      "type": "body",
      "x": 218,
      "y": 88.6,
      "w": 104,
-     "h": 264,
+     "h": 252,
      "locked": false,
-     "text": "Sölvi Helgason was twenty-two, and he wanted to walk about Iceland. For that a man needed a pass from the sheriff. So he wrote one, and signed it with the sheriff’s name.\nHe did not stop at the name. He gave himself four trades, eighteen rescues and a victory over horses. The pass runs to seven hundred words, and hardly one of them is needed.\nThe law was not charmed. That winter he was carried through the north as a prisoner, from sheriff to sheriff, charged with forgery and vagrancy. Six bills for moving this one man went all the way to the King’s treasury in Copenhagen, which had to rule on who should check them, and who should pay.\nHe was sentenced, and he walked on. He was sentenced again, for vagrancy and for theft. He was flogged. Once it was three years’ prison in Copenhagen.\nAnd from farm to farm, he made pictures. He covered sheets with flowers, faces and writing so small that it runs to the very edge of the paper. He cut the white leaves on our front page. He signed himself Sólon Islandus, after a wise man of Greece.\nHis own name became an insult. When a newspaper compared a politician with Sölvi, many were indignant. In 1860 it was still remembered.\nHe died in 1895, at seventy-five.\nIn 2019 eighteen pictures of his that nobody had known came home from Denmark, as a gift. In 2026 the National Museum in Reykjavík gave him an exhibition.\nThe man who was passed from sheriff to sheriff now has his place in the National Gallery, the National Library and the National Museum. None of them asks to see his papers.",
-     "size": 13.9,
-     "leading": 1.32,
+     "text": "Sölvi Helgason was twenty-two, and he wanted to walk about Iceland, and for that a man needed a pass from the sheriff. So he wrote one, and signed it with the sheriff’s name.\nHe did not stop at the name. He gave himself four trades, eighteen rescues and a victory over horses. The pass runs to seven hundred words, and hardly one of them is needed.\nThe law was not charmed. That winter he was carried through the north as a prisoner, from sheriff to sheriff, charged with forgery and vagrancy. Six bills for moving this one man went all the way to the King’s treasury in Copenhagen, which had to rule on who should check them, and who should pay.\nHe was sentenced, and he walked on. He was sentenced again, for vagrancy and for theft. He was flogged. Once it was three years’ prison in Copenhagen.\nAnd from farm to farm he made pictures: sheets covered with flowers and faces, and with writing so small that it runs to the very edge of the paper. He signed himself Sólon Islandus, after a wise man of Greece.\nHe died in 1895, at seventy-five. Now he is in the National Gallery, the National Library and the National Museum, and none of them asks to see his papers.",
+     "size": 15,
+     "leading": 1.33,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -366,12 +572,72 @@
      "hyphens": false
     },
     {
-     "id": "fttvvcltmfg",
+     "id": "get5g1qv0if",
+     "type": "box",
+     "x": 218,
+     "y": 303.5,
+     "w": 104,
+     "h": 33,
+     "locked": false,
+     "fill": "#141211",
+     "fillAccent": false,
+     "shape": "rect",
+     "border": 0,
+     "borderColor": "ink",
+     "pattern": "none",
+     "frame": "none"
+    },
+    {
+     "id": "78lpulq30if",
+     "type": "image",
+     "x": 221,
+     "y": 305.2,
+     "w": 98,
+     "h": 29.738993710691823,
+     "locked": false,
+     "src": "issues/005-iceland/images/n01-top.svg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 4704,
+     "naturalH": 1427
+    },
+    {
+     "id": "z0ww7t2j0it",
+     "type": "body",
+     "x": 218,
+     "y": 338,
+     "w": 104,
+     "h": 5,
+     "locked": false,
+     "text": "Leaves he cut from white paper. National Gallery of Iceland",
+     "size": 9,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "ink",
+     "hyphens": false
+    },
+    {
+     "id": "45kq2rgf0it",
      "type": "image",
      "x": 218,
-     "y": 355.3,
-     "w": 79.2,
-     "h": 99.6923076923077,
+     "y": 347,
+     "w": 83,
+     "h": 104.47552447552448,
      "locked": false,
      "src": "issues/005-iceland/images/n02-man.jpg",
      "fit": "cover",
@@ -387,15 +653,15 @@
      "naturalH": 720
     },
     {
-     "id": "65z234opmfw",
+     "id": "jad11cox0iy",
      "type": "body",
-     "x": 300,
-     "y": 411,
-     "w": 22,
-     "h": 45,
+     "x": 303.5,
+     "y": 347,
+     "w": 18.5,
+     "h": 60,
      "locked": false,
-     "text": "A man among flowers, by Sölvi. The library that keeps the picture does not say who he is. National Library of Iceland",
-     "size": 8.8,
+     "text": "The man on our front page, in his own colours. National Library of Iceland",
+     "size": 9,
      "leading": 1.35,
      "columns": 1,
      "gutter": 7,
@@ -412,10 +678,10 @@
    ]
   },
   {
-   "id": "milvdiyqmgs",
+   "id": "eyku68tz0jy",
    "blocks": [
     {
-     "id": "vkygijmpmfw",
+     "id": "8o0vnkvl0iy",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -431,7 +697,7 @@
      "color": "ink"
     },
     {
-     "id": "qxu8nbsfmfw",
+     "id": "892w34pe0iy",
      "type": "headline",
      "x": 10,
      "y": 18,
@@ -450,7 +716,7 @@
      "fit": false
     },
     {
-     "id": "wqy4r2zfmfw",
+     "id": "ohw9h08t0iy",
      "type": "body",
      "x": 10,
      "y": 80,
@@ -472,7 +738,7 @@
      "color": "ink"
     },
     {
-     "id": "6w3n59wbmfw",
+     "id": "nd2v3tc60iy",
      "type": "image",
      "x": 226,
      "y": 18,
@@ -493,7 +759,7 @@
      "naturalH": 2549
     },
     {
-     "id": "1csdfjcimgs",
+     "id": "1ynf1awy0jn",
      "type": "body",
      "x": 226,
      "y": 140.5,
@@ -516,12 +782,12 @@
      "hyphens": false
     },
     {
-     "id": "f5dgmlekmgs",
+     "id": "1uxkcaej0jn",
      "type": "box",
      "x": 10,
-     "y": 156.5,
+     "y": 156,
      "w": 312,
-     "h": 111,
+     "h": 98.5,
      "locked": false,
      "fill": "#faf4e6",
      "fillAccent": false,
@@ -532,10 +798,10 @@
      "frame": "none"
     },
     {
-     "id": "2nwgvi92mgs",
+     "id": "7r37rksa0jn",
      "type": "headline",
      "x": 18,
-     "y": 159.5,
+     "y": 158.5,
      "w": 302,
      "h": 18,
      "locked": false,
@@ -551,10 +817,10 @@
      "fit": false
     },
     {
-     "id": "bzht5ikemgs",
+     "id": "r1asgjns0jn",
      "type": "body",
      "x": 18,
-     "y": 178,
+     "y": 176,
      "w": 140,
      "h": 6,
      "locked": false,
@@ -574,10 +840,10 @@
      "hyphens": false
     },
     {
-     "id": "vnq4ygjumgs",
+     "id": "gwe0ns630jn",
      "type": "body",
      "x": 171,
-     "y": 178,
+     "y": 176,
      "w": 140,
      "h": 6,
      "locked": false,
@@ -597,53 +863,53 @@
      "hyphens": false
     },
     {
-     "id": "o43mugnhmgs",
+     "id": "1lpezs8n0jn",
      "type": "headline",
      "x": 18,
-     "y": 184,
+     "y": 181,
      "w": 150,
-     "h": 46,
+     "h": 42,
      "locked": false,
      "text": "The hatter has peat enough and more.\n[red]Rich[/], he gives [red]nothing[/] to the poor.\n[red]Bad[/] is what all the people say,\nand [red]no[/] fair girl will name the day.",
-     "size": 25.5,
+     "size": 24.5,
      "align": "left",
      "font": "headline",
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 1.16,
+     "leading": 1.15,
      "color": "ink",
      "fit": false
     },
     {
-     "id": "3lu5mso8mgs",
+     "id": "r3xokwml0jn",
      "type": "headline",
      "x": 171,
-     "y": 184,
+     "y": 181,
      "w": 150,
-     "h": 46,
+     "h": 42,
      "locked": false,
      "text": "The hatter has peat enough and more.\n[red]Poor[/], he gives [red]always[/] to the poor.\n[red]Good[/] is what all the people say,\nand [red]some[/] fair girl will name the day.",
-     "size": 25.5,
+     "size": 24.5,
      "align": "left",
      "font": "headline",
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 1.16,
+     "leading": 1.15,
      "color": "ink",
      "fit": false
     },
     {
-     "id": "0xsvcctkmgs",
+     "id": "zoe236o80jn",
      "type": "body",
      "x": 18,
-     "y": 230,
+     "y": 223,
      "w": 296,
-     "h": 29,
+     "h": 30,
      "locked": false,
      "text": "Pétur Ólafsson of Reykjavík made hats and verses, and in the middle of the 1800s one of the verses was about a hatter. He was summoned. At the hearing he looked puzzled, and said that the verse went like this.\nIt had the same hatter in it, and the same peat. Four words had changed their minds. The case was dropped. In his old age Pétur built wooden chests, and painted them in all the colours of the rainbow.",
-     "size": 14,
+     "size": 13.6,
      "leading": 1.33,
      "columns": 2,
      "gutter": 10,
@@ -657,15 +923,55 @@
      "color": "ink"
     },
     {
-     "id": "rikxk1a4mgs",
-     "type": "body",
-     "x": 18,
+     "id": "3h2n2g280jn",
+     "type": "image",
+     "x": 10,
      "y": 259.5,
-     "w": 296,
-     "h": 6,
+     "w": 152,
+     "h": 102.01342281879195,
      "locked": false,
-     "text": "The first in his words: Hattamakarinn hefur hundruð sjö af mó. Engum aumum gefur, er hann ríkur þó. Orð fær slæmt af öllum lýð. Engin vill því eiga hann yngisstúlkan fríð.",
-     "size": 9.2,
+     "src": "issues/005-iceland/images/n03-street.jpg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 1490,
+     "naturalH": 1000
+    },
+    {
+     "id": "u27qcw930jy",
+     "type": "headline",
+     "x": 14,
+     "y": 262.5,
+     "w": 146,
+     "h": 22,
+     "locked": false,
+     "text": "The man stood still for the camera.\nThe horse did not.",
+     "size": 26,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 1.05,
+     "color": "ink",
+     "fit": false
+    },
+    {
+     "id": "tsw369730jy",
+     "type": "body",
+     "x": 10,
+     "y": 363,
+     "w": 152,
+     "h": 10,
+     "locked": false,
+     "text": "Vesturgata, Reykjavík, about 1900. The fish is on the cart, and a hen has the road to herself. The photographer, Frederick Howell, drowned in an Icelandic river in 1901.",
+     "size": 9.6,
      "leading": 1.35,
      "columns": 1,
      "gutter": 7,
@@ -680,53 +986,12 @@
      "hyphens": false
     },
     {
-     "id": "nuedubkmmgs",
-     "type": "headline",
-     "x": 10,
-     "y": 276,
-     "w": 76,
-     "h": 50,
-     "locked": false,
-     "text": "Why did the\nfarmers fight\nthe telephone?\nThey wanted\nsomething newer.",
-     "size": 26,
-     "align": "left",
-     "font": "headline",
-     "weight": 700,
-     "italic": false,
-     "upper": false,
-     "leading": 1.05,
-     "color": "ink",
-     "fit": false
-    },
-    {
-     "id": "ytq413enmgs",
-     "type": "body",
-     "x": 10,
-     "y": 326,
-     "w": 72,
-     "h": 129,
-     "locked": false,
-     "text": "In the summer of 1905, in the middle of the hay, more than two hundred farmers put down their scythes and rode to Reykjavík. The minister had ordered a telegraph cable from a Danish company, and a line across the country. They said no. The minister trusted the cable: it was tried, and Denmark would pay most of it. Police kept them out of parliament. The line was built, and news that had taken weeks took hours.\nFor generations they were the fools who ran from the scythe to fight the future. In fact they wanted the other offer: Marconi’s new wireless.",
-     "size": 13.7,
-     "leading": 1.33,
-     "columns": 1,
-     "gutter": 7,
-     "justify": false,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "body",
-     "indent": true,
-     "gap": 0.9,
-     "color": "ink"
-    },
-    {
-     "id": "rk8d25zxmgs",
+     "id": "6vt71vaq0jy",
      "type": "box",
-     "x": 89,
-     "y": 275,
-     "w": 74,
-     "h": 180,
+     "x": 10,
+     "y": 375.5,
+     "w": 152,
+     "h": 86.5,
      "locked": false,
      "fill": "#B5121B",
      "fillAccent": false,
@@ -737,15 +1002,15 @@
      "frame": "none"
     },
     {
-     "id": "6buthzkmmgs",
+     "id": "uuy9c1b60jy",
      "type": "headline",
-     "x": 91,
-     "y": 278,
+     "x": 14,
+     "y": 376,
      "w": 74,
-     "h": 34,
+     "h": 30,
      "locked": false,
      "text": "21.07",
-     "size": 82,
+     "size": 78,
      "align": "left",
      "font": "headline",
      "weight": 700,
@@ -756,15 +1021,15 @@
      "fit": false
     },
     {
-     "id": "37nd5dlemgs",
+     "id": "uat5i6lb0jy",
      "type": "headline",
-     "x": 94,
-     "y": 311,
-     "w": 68,
-     "h": 32,
+     "x": 88,
+     "y": 379,
+     "w": 73,
+     "h": 30,
      "locked": false,
      "text": "The aliens were\ndue. 500 people\ncame to meet them.",
-     "size": 23.6,
+     "size": 23.4,
      "align": "left",
      "font": "headline",
      "weight": 700,
@@ -775,18 +1040,18 @@
      "fit": false
     },
     {
-     "id": "hew1fonpmgs",
+     "id": "uujyahun0jy",
      "type": "body",
-     "x": 94,
-     "y": 343,
-     "w": 65,
-     "h": 110,
+     "x": 14,
+     "y": 409,
+     "w": 144,
+     "h": 52,
      "locked": false,
-     "text": "They were due at Snæfellsjökull, a glacier on top of a volcano, on Friday 5 November 1993, at seven minutes past nine in the evening. Telepaths all over the world, it was said, had been told. The hotel nearby welcomed “earthlings and aliens”.\nIt was a cold night. Seven minutes past came. Then it was eight minutes past. So they had a party, and let off fireworks as a sign of friendship. Some of the faithful thought afterwards that the rockets had scared the visitors away.",
+     "text": "They were due at Snæfellsjökull, a glacier on top of a volcano, on Friday 5 November 1993, at seven minutes past nine in the evening. The hotel nearby welcomed “earthlings and aliens”.\nIt was a cold night. Seven minutes past came. Then it was eight minutes past. So they had a party, and let off fireworks as a sign of friendship. Some of the faithful thought afterwards that the rockets had scared the visitors away.",
      "size": 13.2,
-     "leading": 1.33,
-     "columns": 1,
-     "gutter": 7,
+     "leading": 1.3,
+     "columns": 2,
+     "gutter": 6,
      "justify": false,
      "dropcap": false,
      "columnRules": false,
@@ -797,15 +1062,15 @@
      "color": "#ffffff"
     },
     {
-     "id": "shag8ev1mgs",
+     "id": "ya1kyrr60jy",
      "type": "headline",
      "x": 170,
-     "y": 276,
-     "w": 76,
-     "h": 41,
+     "y": 259.5,
+     "w": 74,
+     "h": 44,
      "locked": false,
      "text": "The bishop made\nhis daughter swear\nthat no man had\ntouched her.",
-     "size": 26,
+     "size": 26.6,
      "align": "left",
      "font": "headline",
      "weight": 700,
@@ -816,15 +1081,15 @@
      "fit": false
     },
     {
-     "id": "rp2a8xasmgs",
+     "id": "elyje7xl0jy",
      "type": "body",
      "x": 170,
-     "y": 317,
+     "y": 302.5,
      "w": 72,
-     "h": 138,
+     "h": 161,
      "locked": false,
-     "text": "Skálholt, about 1661. Somebody had warned the bishop, Brynjólfur Sveinsson, about his daughter Ragnheiður, nineteen, and the handsome young man who taught her. He made her swear that no man had touched her. About nine months later she had a son.\nHad she lied? The months do not say. Ten years before, the bishop himself had warned judges that they prove little.\nHe heard the news in silence. Then he said, in Latin, in the words of a king of Egypt, that the troubles of his house were too great for tears. Icelanders say it still. She was dead at twenty-one. He made the boy his heir, and buried him at eleven.",
-     "size": 13.7,
+     "text": "Skálholt, about 1661. Somebody had warned the bishop, Brynjólfur Sveinsson, about his daughter Ragnheiður, who was nineteen, and the handsome young clergyman’s son, Daði Halldórsson, who taught her. He made her swear that no man had touched her. About nine months later she had a son.\nHad she lied? The months do not say. Ten years before, the bishop himself had warned judges that they prove little.\nHe heard the news in silence. Then he said, in Latin, in the words of a king of Egypt, that the troubles of his house were too great for tears, and Icelanders say it still.\nShe was dead at twenty-one. He made the boy his heir, and buried him at eleven.",
+     "size": 14.2,
      "leading": 1.33,
      "columns": 1,
      "gutter": 7,
@@ -838,34 +1103,34 @@
      "color": "ink"
     },
     {
-     "id": "5xq1z7nqmgs",
+     "id": "mfwh33nu0jy",
      "type": "headline",
      "x": 250,
-     "y": 276,
+     "y": 259.5,
      "w": 72,
-     "h": 41,
+     "h": 44,
      "locked": false,
      "text": "She was engaged to\nhim for twelve years.\nShe outlived him\nby nine days.",
-     "size": 23.9,
+     "size": 23.4,
      "align": "left",
      "font": "headline",
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 1.1,
+     "leading": 1.13,
      "color": "ink",
      "fit": false
     },
     {
-     "id": "7o3b9cvpmgs",
+     "id": "arav27l00jy",
      "type": "body",
      "x": 250,
-     "y": 317,
+     "y": 302.5,
      "w": 72,
-     "h": 138,
+     "h": 161,
      "locked": false,
-     "text": "When Jón Sigurðsson was studying in Copenhagen, a boy asked the University of Iceland’s website, did he never come home to see Ingibjörg?\nNo. They were cousins, and engaged, when he sailed in 1833. He did not come back until 1845. That September they were married. She was 41, and he was 34.\nHe never took his degree. He led Iceland’s fight for self-government, without a gun, and his birthday is the national day. They had no children, and brought up his sister’s boy.\nHe died on 7 December 1879. She died nine days later. They lie together in the old churchyard in Reykjavík.",
-     "size": 13.7,
+     "text": "A boy once asked the University of Iceland’s website: when Jón Sigurðsson was studying in Copenhagen, did he never come home to see Ingibjörg?\nNo. They were cousins, and engaged, when he sailed in 1833. He did not come back until 1845. That September they were married.\nHe never took his degree. He led Iceland’s fight for self-government, without a gun, and his birthday is the national day. They had no children, and brought up his sister’s boy.\nHe died on 7 December 1879. She died nine days later. They lie together in the old churchyard in Reykjavík.",
+     "size": 14.2,
      "leading": 1.33,
      "columns": 1,
      "gutter": 7,
@@ -881,10 +1146,10 @@
    ]
   },
   {
-   "id": "jv5noaz1mhk",
+   "id": "ytru7yg30kj",
    "blocks": [
     {
-     "id": "pwhotvsdmgs",
+     "id": "rsj43ssb0jy",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -892,7 +1157,7 @@
      "h": 7,
      "locked": false,
      "left": "The World Post",
-     "center": "The long story · ten minutes",
+     "center": "The long story · five minutes",
      "right": "{Destination} {page}",
      "size": 8.4,
      "style": "poster",
@@ -900,7 +1165,7 @@
      "color": "ink"
     },
     {
-     "id": "5osoh777mgs",
+     "id": "bwjvnsb80jy",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -922,7 +1187,7 @@
      "fold": true
     },
     {
-     "id": "3bobalkomhk",
+     "id": "jwalhkwq0kj",
      "type": "headline",
      "x": 18,
      "y": 21.5,
@@ -941,15 +1206,15 @@
      "fit": false
     },
     {
-     "id": "krj5wtyxmhk",
+     "id": "6p0mafcg0kj",
      "type": "body",
      "x": 10,
      "y": 196,
      "w": 312,
      "h": 266,
      "locked": false,
-     "text": "It is evening in Marseille, on 7 November 1627, and an old man is going from door to door. He is over sixty. He has almost no money, and he has not taken off his clothes for sixteen weeks. At each house he asks for a bed, and cries. He has tried more than twenty.\nHis name is Ólafur Egilsson, and in July he was a parish priest on Heimaey, an island off the south coast of Iceland. What follows he wrote down himself.\nOn 17 July raiders from Algiers landed on the island. They had come for people. They took some 240 of them away to sell, and killed about 34. Ólafur fought, and they beat him, and thrust at him with their spears. “What has surprised me most since,” he wrote, “is that they let me live.” They took him with his wife, Ásta, who was about to have a child, his two others, and two maids.\nThe island had a second priest, Jón Þorsteinsson. They found him in a cave by the sea with his household. It is said that one of them asked him, “Shouldn’t you be at home in your church?”\n“I was there this morning.”\n“You will not be there tomorrow.” And they killed him.\nThe captain looked at Ólafur and saw an old man. He could go. But Ásta heard it, and begged him in tears not to leave her. “I promised it gladly,” he wrote, “as you may imagine.” He had been free for as long as that took to say.\nOn board, the raiders hung old sails round the family to make them a room, and lamps burned in it night and day. Ólafur had time to look. People had told him about such men, so he put it right. They have “hands and feet like human beings”, he wrote. They have nails, not claws. No knives stick out of their elbows, no fire burns in their eyes, and they do not spit poison. They drank only water. They made much of the small children. The ones who had done most of the killing were Europeans who had joined them.\nOn 30 July the baby came. Ólafur baptised him himself, half in secret. When the raiders heard a child cry they came crowding in to see, and two of them gave him old shirts. His father called him Jón, after the priest in the cave.\nIn Algiers they were walked to the market. The captain might pick any two. Then the ruler took every eighth. He chose Ólafur’s eldest boy, who was nine in one printing of the book and eleven in another. “Father,” the boy said, “they must do with my body what they like. But my soul I shall keep for my good God.” “I shall remember it as long as I live,” his father wrote.\nÁsta and the two small ones went to another house. The baby was given a cradle. Then a price was named: twelve hundred dollars, for each of them in one printing, for all of them in the other. Somebody would have to ask the King of Denmark for it, and they chose the old man. On 20 September they sent the father home for the money. He begged, and was allowed to say goodbye. His wife and the children were deathly ill. He might not say ten words more to her.\nOn the ship out of Algiers he was so thirsty that he stole the water put out for the lions and the apes. He landed at Livorno, in Italy, and set out on foot for Germany, until an old widow, who had given him a bed for the night, begged him to turn back: the soldiers ahead were killing every traveller. He walked back. In the town he asked for help. Let Luther help you, they said.",
-     "size": 17,
+     "text": "It is evening in Marseille, on 7 November 1627, and an old man is going from door to door. He is over sixty. He has almost no money, and he has not taken off his clothes for sixteen weeks. At each house he asks for a bed, and cries. He has tried more than twenty.\nHis name is Ólafur Egilsson, and in July he was a parish priest on Heimaey, an island off the south coast of Iceland. What follows he wrote down himself.\nOn 17 July raiders from Algiers landed on the island. They had come for people. They took some 240 of them away to sell, and killed about 34. Ólafur fought, and they beat him, and thrust at him with their spears. “What has surprised me most since,” he wrote, “is that they let me live.” They took him with his wife, Ásta, who was about to have a child, his two others, and two maids.\nThe island had a second priest, Jón Þorsteinsson. They found him in a cave by the sea with his household. It is said that one of them asked him, “Shouldn’t you be at home in your church?”\n“I was there this morning.”\n“You will not be there tomorrow.” And they killed him.\nThe captain looked at Ólafur and saw an old man. He could go. But Ásta heard it, and begged him in tears not to leave her. “I promised it gladly,” he wrote, “as you may imagine.” He had been free for as long as that took to say.\nOn board, the raiders hung old sails round the family to make them a room, and lamps burned in it night and day. Ólafur had time to look. People had told him about such men, so he put it right. They have “hands and feet like human beings”, he wrote. They have nails, not claws. No knives stick out of their elbows, no fire burns in their eyes, and they do not spit poison. They drank only water. They made much of the small children. The ones who had done most of the killing were Europeans who had joined them.\nOn 30 July the baby came. Ólafur baptised him himself, half in secret. When the raiders heard a child cry they came crowding in to see, and two of them gave him old shirts. His father called him Jón, after the priest in the cave.\nIn Algiers they were walked to the market. The captain might pick any two. Then the ruler took every eighth. He chose Ólafur’s eldest, a boy of nine or eleven. “Father,” the boy said, “they must do with my body what they like. But my soul I shall keep for my good God.” “I shall remember it as long as I live,” his father wrote.\nÁsta and the two small ones went to another house. The baby was given a cradle. Then a price was named: twelve hundred rix-dollars. Somebody would have to ask the King of Denmark for it, and they chose the old man. On 20 September they sent the father home for the money. He begged, and was allowed to say goodbye. His wife and the children were deathly ill. He was not allowed ten words more with her.\nOn the ship out of Algiers he was so thirsty that he stole the water put out for the lions and the apes. He landed at Livorno, in Italy, and set out on foot for Germany, until an old widow, who had given him a bed for the night, begged him to turn back: the soldiers ahead were killing every traveller. He walked back, and asked the townspeople for help. “Let Luther help you,” they said.",
+     "size": 17.15,
      "leading": 1.32,
      "columns": 3,
      "gutter": 7,
@@ -966,10 +1231,10 @@
    ]
   },
   {
-   "id": "mvvcjj9lmi8",
+   "id": "c6xlpnzb0l5",
    "blocks": [
     {
-     "id": "u30yuovamhk",
+     "id": "q1s6yo4x0kj",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -985,7 +1250,7 @@
      "color": "ink"
     },
     {
-     "id": "w4rw8gm9mhk",
+     "id": "gt78id6d0kj",
      "type": "image",
      "x": 0,
      "y": 18,
@@ -1007,7 +1272,7 @@
      "fold": true
     },
     {
-     "id": "956ttujomi3",
+     "id": "lkqc2gty0l0",
      "type": "headline",
      "x": 14,
      "y": 21.5,
@@ -1026,15 +1291,15 @@
      "fit": false
     },
     {
-     "id": "n0ocelcdmi3",
+     "id": "k08zf9qy0l0",
      "type": "body",
      "x": 10,
      "y": 196,
      "w": 206,
      "h": 266,
      "locked": false,
-     "text": "And so to Marseille, and the doors.\n“Come with me,” said the voice. “I will lend you a house tonight. I am an Icelandic woman, carried off.” He went. It was a wine house, full of people. She asked him what sort of man he was. Then an English spectacle-maker, who knew him, told her: a priest, from Iceland. And she ordered him out, and made to push him through the door. He does not say why.\nA German merchant stood up from the table. The old man would stay, he said, and he would pay. That night Ólafur lay in a good bed, and took off his clothes for the first time in sixteen weeks and a day. The merchant told them all that he did not know how it came about, but he loved him like his own father.\nAfter that, doors opened. In Copenhagen they received him “as if I had been an angel”. On 8 April 1628 he saw the King, and thought he looked kindly on his people. That day he watched the prince ride to church, and ride back. His book does not say that he spoke to the King. Denmark was losing a war.\nHe came home on 6 July, and the poor people who were left took him in “as if they had got their friend back from the dead”.\nAt first the King gave little. Churches in Iceland and Denmark collected, the King added a large sum, and it took nine years. In 1633 another captive wrote home about Ásta: her tears never dry, for want of a letter from those she loves, and for her son.\nIn 1636 the money bought thirty-four people. Twenty-seven of them reached home. Ásta had cost five hundred dollars. The cheapest was sixty. She came in 1637, and none of the three children was with her. The eldest had gone to Tunis with his master. Of the one with the old shirts nothing certain is known.\nThey had not quite two years. Ólafur died in 1639. When he left Algiers the raiders had given him a pass in their own language. It told every ship like theirs, they said, to let this man live, for he was their messenger. “I have it still,” he wrote.",
-     "size": 17,
+     "text": "And so to Marseille, and the doors.\n“Come with me,” said the voice. “I will lend you a house tonight. I am an Icelandic woman, carried off.” He went. It was a wine house, full of people. She asked him what sort of man he was. Then an English spectacle-maker, who knew him, told her: a priest, from Iceland.\nShe ordered him out, and made to push him through the door. He does not say why.\nA German merchant stood up from the table. The old man would stay, he said, and he would pay. That night Ólafur lay in a good bed, and took off his clothes for the first time in sixteen weeks and a day. The merchant told them all that he did not know how it came about, but he loved him like his own father.\nAfter that, doors opened. In Copenhagen they received him “as if I had been an angel”. On 8 April 1628 he saw the King, and thought he looked kindly on his people. That day he watched the prince ride to church, and ride back. His book does not say that he spoke to the King.\nHe came home on 6 July, and the poor people who were left took him in “as if they had got their friend back from the dead”.\nDenmark was losing a war, and at first the King gave little. Churches in Iceland and Denmark collected, the King later added a large sum, and it took nine years. In 1633 another captive wrote home about Ásta: her tears never dry, for want of a letter from those she loves, and for her son.\nIn 1636 the money bought thirty-four people. Twenty-seven of them reached home. Ásta had cost five hundred dollars. The cheapest was sixty. Ásta came home in 1637. None of the three children was with her. The eldest had gone to Tunis with his master. Of the one with the old shirts nothing certain is known.\nThey had not quite two years. Ólafur died in 1639. When he left Algiers the raiders had given him a pass in their own language. It told every ship like theirs, they said, to let this man live, for he was their messenger. “I have it still,” he wrote.",
+     "size": 17.15,
      "leading": 1.32,
      "columns": 2,
      "gutter": 7,
@@ -1049,7 +1314,7 @@
      "hyphens": true
     },
     {
-     "id": "cwyh0wyvmi3",
+     "id": "g3uzx2m80l0",
      "type": "box",
      "x": 224,
      "y": 196,
@@ -1065,7 +1330,7 @@
      "frame": "none"
     },
     {
-     "id": "6tybadp5mi3",
+     "id": "ni4457h70l0",
      "type": "headline",
      "x": 231,
      "y": 201,
@@ -1084,7 +1349,7 @@
      "fit": false
     },
     {
-     "id": "nm4gozwrmi3",
+     "id": "jo0jih7h0l0",
      "type": "rule",
      "x": 231,
      "y": 227,
@@ -1097,7 +1362,7 @@
      "color": "#141211"
     },
     {
-     "id": "amebnolomi3",
+     "id": "nfk3rbgh0l0",
      "type": "body",
      "x": 231,
      "y": 228.6,
@@ -1120,7 +1385,7 @@
      "hyphens": false
     },
     {
-     "id": "jod54gp2mi3",
+     "id": "x0ybl29b0l0",
      "type": "body",
      "x": 231,
      "y": 232.4,
@@ -1143,7 +1408,7 @@
      "hyphens": false
     },
     {
-     "id": "qnd505rwmi3",
+     "id": "skocg2vy0l0",
      "type": "rule",
      "x": 231,
      "y": 248,
@@ -1156,7 +1421,7 @@
      "color": "#141211"
     },
     {
-     "id": "r3asgilmmi3",
+     "id": "5chzw9hp0l0",
      "type": "body",
      "x": 231,
      "y": 249.6,
@@ -1179,7 +1444,7 @@
      "hyphens": false
     },
     {
-     "id": "58191ampmi3",
+     "id": "d347az8w0l0",
      "type": "body",
      "x": 231,
      "y": 253.4,
@@ -1202,7 +1467,7 @@
      "hyphens": false
     },
     {
-     "id": "g7woc9e8mi3",
+     "id": "w9sqfo4c0l0",
      "type": "rule",
      "x": 231,
      "y": 269,
@@ -1215,7 +1480,7 @@
      "color": "#141211"
     },
     {
-     "id": "ebfxc44rmi3",
+     "id": "tzyqp6rw0l0",
      "type": "body",
      "x": 231,
      "y": 270.6,
@@ -1238,7 +1503,7 @@
      "hyphens": false
     },
     {
-     "id": "tt76mh7xmi3",
+     "id": "34mgh0te0l0",
      "type": "body",
      "x": 231,
      "y": 274.4,
@@ -1261,7 +1526,7 @@
      "hyphens": false
     },
     {
-     "id": "ximyxcynmi3",
+     "id": "ssnem6op0l0",
      "type": "rule",
      "x": 231,
      "y": 296,
@@ -1274,7 +1539,7 @@
      "color": "#141211"
     },
     {
-     "id": "ldha64okmi3",
+     "id": "y7w5ktte0l0",
      "type": "body",
      "x": 231,
      "y": 297.6,
@@ -1297,14 +1562,14 @@
      "hyphens": false
     },
     {
-     "id": "wxpaepthmi3",
+     "id": "qgdl57lk0l0",
      "type": "body",
      "x": 231,
      "y": 301.4,
      "w": 84,
      "h": 22,
      "locked": false,
-     "text": "Five dollars in small coins",
+     "text": "Five dollars in small coins, from merchants",
      "size": 13.2,
      "leading": 1.25,
      "columns": 1,
@@ -1320,10 +1585,10 @@
      "hyphens": false
     },
     {
-     "id": "bqjn4ra3mi3",
+     "id": "bshopi2f0l0",
      "type": "rule",
      "x": 231,
-     "y": 311,
+     "y": 317,
      "w": 84,
      "h": 1,
      "locked": false,
@@ -1333,10 +1598,10 @@
      "color": "#141211"
     },
     {
-     "id": "n71jhwb7mi3",
+     "id": "qac59qmg0l0",
      "type": "body",
      "x": 231,
-     "y": 312.6,
+     "y": 318.6,
      "w": 84,
      "h": 5,
      "locked": false,
@@ -1356,10 +1621,10 @@
      "hyphens": false
     },
     {
-     "id": "698zh8r5mi3",
+     "id": "b2xh9yin0l0",
      "type": "body",
      "x": 231,
-     "y": 316.4,
+     "y": 322.4,
      "w": 84,
      "h": 22,
      "locked": false,
@@ -1379,10 +1644,10 @@
      "hyphens": false
     },
     {
-     "id": "cqnuihk4mi3",
+     "id": "wzvyaouq0l0",
      "type": "rule",
      "x": 231,
-     "y": 326,
+     "y": 332,
      "w": 84,
      "h": 1,
      "locked": false,
@@ -1392,10 +1657,10 @@
      "color": "#141211"
     },
     {
-     "id": "b1mtpe4pmi3",
+     "id": "uh7o6f3q0l0",
      "type": "body",
      "x": 231,
-     "y": 327.6,
+     "y": 333.6,
      "w": 84,
      "h": 5,
      "locked": false,
@@ -1415,10 +1680,10 @@
      "hyphens": false
     },
     {
-     "id": "bhcergximi3",
+     "id": "jnreefox0l0",
      "type": "body",
      "x": 231,
-     "y": 331.4,
+     "y": 337.4,
      "w": 84,
      "h": 22,
      "locked": false,
@@ -1438,10 +1703,10 @@
      "hyphens": false
     },
     {
-     "id": "dofbkdzhmi3",
+     "id": "yb34ds8h0l0",
      "type": "rule",
      "x": 231,
-     "y": 347,
+     "y": 353,
      "w": 84,
      "h": 1,
      "locked": false,
@@ -1451,10 +1716,10 @@
      "color": "#141211"
     },
     {
-     "id": "vzseb6pmmi3",
+     "id": "55led4du0l0",
      "type": "body",
      "x": 231,
-     "y": 348.6,
+     "y": 354.6,
      "w": 84,
      "h": 5,
      "locked": false,
@@ -1474,10 +1739,10 @@
      "hyphens": false
     },
     {
-     "id": "crpp92o2mi3",
+     "id": "awnkyvsk0l0",
      "type": "body",
      "x": 231,
-     "y": 352.4,
+     "y": 358.4,
      "w": 84,
      "h": 22,
      "locked": false,
@@ -1497,10 +1762,10 @@
      "hyphens": false
     },
     {
-     "id": "xf4wqg8kmi3",
+     "id": "jbpbjl1c0l0",
      "type": "rule",
      "x": 231,
-     "y": 368,
+     "y": 374,
      "w": 84,
      "h": 1,
      "locked": false,
@@ -1510,10 +1775,10 @@
      "color": "#141211"
     },
     {
-     "id": "76xzh2ugmi3",
+     "id": "ae8zya9i0l0",
      "type": "body",
      "x": 231,
-     "y": 369.6,
+     "y": 375.6,
      "w": 84,
      "h": 5,
      "locked": false,
@@ -1533,10 +1798,10 @@
      "hyphens": false
     },
     {
-     "id": "plwo0077mi3",
+     "id": "c1al1jjk0l0",
      "type": "body",
      "x": 231,
-     "y": 373.4,
+     "y": 379.4,
      "w": 84,
      "h": 22,
      "locked": false,
@@ -1556,7 +1821,7 @@
      "hyphens": false
     },
     {
-     "id": "3tmx2lbpmi3",
+     "id": "jo4fhqvc0l0",
      "type": "image",
      "x": 231,
      "y": 408,
@@ -1577,7 +1842,7 @@
      "naturalH": 428
     },
     {
-     "id": "ketk53j6mi8",
+     "id": "tma9c46u0l5",
      "type": "rule",
      "x": 268.7142857142857,
      "y": 439.62857142857143,
@@ -1590,7 +1855,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "wvnxb3zvmi8",
+     "id": "89hbd0r30l5",
      "type": "body",
      "x": 231,
      "y": 445.6,
@@ -1615,10 +1880,10 @@
    ]
   },
   {
-   "id": "r8gdosgxmif",
+   "id": "wh7xb5i90mj",
    "blocks": [
     {
-     "id": "erfjlturmi8",
+     "id": "qhkan92p0l5",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1626,7 +1891,7 @@
      "h": 7,
      "locked": false,
      "left": "The World Post",
-     "center": "Drawn from life, Reykjavík 1836",
+     "center": "Drawn from life, Iceland 1836",
      "right": "{Destination} {page}",
      "size": 8.4,
      "style": "poster",
@@ -1634,12 +1899,49 @@
      "color": "ink"
     },
     {
-     "id": "4inxj8tmmi8",
+     "id": "uagmop570l5",
      "type": "image",
      "x": 10,
      "y": 18,
-     "w": 192,
-     "h": 261.5061452513967,
+     "w": 312,
+     "h": 195,
+     "locked": false,
+     "src": "issues/005-iceland/images/n06-geysir.jpg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 3200,
+     "naturalH": 1988
+    },
+    {
+     "id": "2v6tuwb10mb",
+     "type": "box",
+     "x": 15.5,
+     "y": 198.5,
+     "w": 105,
+     "h": 141.31284916201116,
+     "locked": false,
+     "fill": "#ffffff",
+     "fillAccent": false,
+     "shape": "rect",
+     "border": 0,
+     "borderColor": "ink",
+     "pattern": "none",
+     "frame": "none"
+    },
+    {
+     "id": "uqnt5too0mb",
+     "type": "image",
+     "x": 18,
+     "y": 201,
+     "w": 100,
+     "h": 136.31284916201116,
      "locked": false,
      "src": "issues/005-iceland/images/n06-malfridur.jpg",
      "fit": "cover",
@@ -1655,47 +1957,15 @@
      "naturalH": 1220
     },
     {
-     "id": "q91eh258mif",
-     "type": "headline",
-     "x": 210,
-     "y": 17,
-     "w": 112,
-     "h": 150,
-     "locked": false,
-     "text": "The French\nsailed home\nwith her\nportrait. In\nspring she\nhad a son.",
-     "size": 61,
-     "align": "left",
-     "font": "headline",
-     "weight": 700,
-     "italic": false,
-     "upper": false,
-     "leading": 1.06,
-     "color": "ink",
-     "fit": false
-    },
-    {
-     "id": "f1ztva56mif",
-     "type": "rule",
-     "x": 210,
-     "y": 192,
-     "w": 112,
-     "h": 1,
-     "locked": false,
-     "orientation": "h",
-     "thickness": 0.8,
-     "style": "solid",
-     "color": "#141211"
-    },
-    {
-     "id": "lslpw4tumif",
+     "id": "rjjb2lr50mj",
      "type": "body",
-     "x": 210,
-     "y": 195,
-     "w": 112,
+     "x": 126,
+     "y": 214.6,
+     "w": 196,
      "h": 5,
      "locked": false,
-     "text": "Reykjavík, 30 August 1836",
-     "size": 10.4,
+     "text": "What the French took home: the great Geysir and Strokkur, from the expedition’s atlas.",
+     "size": 9.2,
      "leading": 1.35,
      "columns": 1,
      "gutter": 7,
@@ -1710,85 +1980,34 @@
      "hyphens": false
     },
     {
-     "id": "10z6j9owmif",
+     "id": "bql4yy3f0mj",
      "type": "headline",
-     "x": 210,
-     "y": 203,
-     "w": 112,
-     "h": 26,
+     "x": 126,
+     "y": 223,
+     "w": 196,
+     "h": 106,
      "locked": false,
-     "text": "A whole ball,\n240 francs",
-     "size": 32,
+     "text": "She named her son\nafter a Frenchman.\nHe had already\nsailed home.",
+     "size": 67.5,
      "align": "left",
      "font": "headline",
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 1.04,
+     "leading": 1.05,
      "color": "ink",
      "fit": false
     },
     {
-     "id": "eof9wbmmmif",
-     "type": "box",
-     "x": 210,
-     "y": 228.5,
-     "w": 112,
-     "h": 9,
-     "locked": false,
-     "fill": "#141211",
-     "fillAccent": false,
-     "shape": "rect",
-     "border": 0,
-     "borderColor": "ink",
-     "pattern": "none",
-     "frame": "none"
-    },
-    {
-     "id": "xzzov7wtmif",
-     "type": "headline",
-     "x": 210,
-     "y": 244,
-     "w": 112,
-     "h": 26,
-     "locked": false,
-     "text": "One doll,\n60 francs",
-     "size": 32,
-     "align": "left",
-     "font": "headline",
-     "weight": 700,
-     "italic": false,
-     "upper": false,
-     "leading": 1.04,
-     "color": "ink",
-     "fit": false
-    },
-    {
-     "id": "ywn53cj5mif",
-     "type": "box",
-     "x": 210,
-     "y": 269.5,
-     "w": 28,
-     "h": 9,
-     "locked": false,
-     "fill": "#B5121B",
-     "fillAccent": false,
-     "shape": "rect",
-     "border": 0,
-     "borderColor": "ink",
-     "pattern": "none",
-     "frame": "none"
-    },
-    {
-     "id": "ejmxoqutmif",
+     "id": "4zsfw9wr0mj",
      "type": "body",
-     "x": 10,
-     "y": 281.0061452513967,
-     "w": 192,
-     "h": 9,
+     "x": 126,
+     "y": 332.5,
+     "w": 196,
+     "h": 5,
      "locked": false,
-     "text": "Málfríður Sveinsdóttir in the dress for great occasions. Lithograph by Bayot after Auguste Mayer, from the atlas of the French expedition, Paris, between 1838 and 1852.",
-     "size": 9.4,
+     "text": "Málfríður Sveinsdóttir. Lithograph by Bayot after Auguste Mayer, from the same atlas, Paris, between 1838 and 1852.",
+     "size": 9.2,
      "leading": 1.35,
      "columns": 1,
      "gutter": 7,
@@ -1803,16 +2022,16 @@
      "hyphens": false
     },
     {
-     "id": "ard9bdn1mif",
+     "id": "i1eu4ln80mj",
      "type": "body",
      "x": 10,
-     "y": 292.5061452513967,
+     "y": 344,
      "w": 312,
-     "h": 169.49385474860333,
+     "h": 119,
      "locked": false,
-     "text": "A French naval officer has come to the Club, the town’s inn and ballroom, to pay for the ball. In his journal he puts down the sum, and then a smaller one. There is a maid here named Fríða, he writes, “who is very pretty”. She has made a doll of a woman in full Icelandic dress, and has sold it to the expedition’s doctor for sixty francs. That is a quarter of the price of the ball.\nFríða was Málfríður Sveinsdóttir. She came from a poor farm at the edge of Reykjavík, and about 1830 the town had thought her its fairest woman. The King of France had sent scholars to Iceland that summer, and a painter, Auguste Mayer. He drew her in the dress that the doll wore: gold and silver braid, a silver collar, a silver belt, shoes of calfskin. In Paris the drawing was printed on a sheet half a metre high, with her name under it. A copy went to the library in Reykjavík. If she still lived there, she could have gone to look at herself.\nOn 21 April 1837 she had a son. She called him Sveinn Xavier, and said that the father was Xavier Marmier, the expedition’s writer. While most of the others rode on round the country, he had come back to town in July, for the libraries.\nBy then he was long gone. That year he brought out his letters from Iceland. He praised its women, and named neither her nor a child. No answer from him has been found.\nThere was a joke about it. In August Jónas Hallgrímsson, whom Iceland now reads as its great poet, wrote to a friend in Copenhagen, where Marmier was expected. Go and see him, he said. “Little Xavier Svend, etc., sends him his fond greetings.” The baby was fifteen weeks old.\nWe found not one word of her own. We know what she could make, and what she could get for it. And we have her face. She is not looking at the painter.",
-     "size": 17.7,
-     "leading": 1.32,
+     "text": "On 21 April 1837 a maid in Reykjavík had a son, and she called him Sveinn Xavier. Sveinn was for her own father. Xavier was for his. He was Xavier Marmier, she said, the writer of the French expedition, which had sailed in September.\nThe King of France had sent them, scholars and a painter. While most of them rode on round the country Marmier came back to town in July, for the libraries. Málfríður Sveinsdóttir worked at the Club, the town’s inn and ballroom. She came from a poor farm at the edge of Reykjavík, and the town had once thought her its fairest woman.\nWhen the French gave a farewell ball there, an officer put the price in his journal, 240 francs, and under it a smaller sum. The maid had made a doll of a woman in full Icelandic dress, and had sold it to the expedition’s doctor for sixty. The painter, Auguste Mayer, drew her in the dress that the doll wore: gold and silver braid, a silver collar, a silver belt, shoes of calfskin. In Paris the drawing was printed on a sheet half a metre high, with her name under it, and a copy went to the library in Reykjavík. If she still lived there, she could have gone to look at herself.\nThat year Marmier brought out his letters from Iceland. He praised its women, and named neither her nor a child. No answer from him has been found.\nThere was a joke about it. In August Jónas Hallgrímsson, whom Iceland now reads as its great poet, wrote to a friend in Copenhagen, where Marmier was expected. Go and see him, he said. “Little Xavier Svend, etc., sends him his fond greetings.” The baby was fifteen weeks old.\nWe found not one word of her own. We know what she could make, and what she could get for it. And we have her face. She is not looking at the painter.",
+     "size": 15.1,
+     "leading": 1.31,
      "columns": 3,
      "gutter": 7,
      "justify": false,
@@ -1827,10 +2046,10 @@
    ]
   },
   {
-   "id": "9n7461clmir",
+   "id": "cfhz8fjr0mv",
    "blocks": [
     {
-     "id": "ixe9ibl8mif",
+     "id": "81cn3l5p0mj",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1846,7 +2065,7 @@
      "color": "ink"
     },
     {
-     "id": "61h51bjvmif",
+     "id": "6vmrtqre0mj",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -1862,7 +2081,7 @@
      "frame": "none"
     },
     {
-     "id": "8d9ncqkhmif",
+     "id": "qekdqz7i0mj",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -1883,7 +2102,7 @@
      "naturalH": 21394
     },
     {
-     "id": "rzsowr3rmir",
+     "id": "txs7qfpw0mv",
      "type": "headline",
      "x": 18,
      "y": 22,
@@ -1902,7 +2121,7 @@
      "fit": false
     },
     {
-     "id": "75g0b7nomir",
+     "id": "b3nixxp20mv",
      "type": "headline",
      "x": 18,
      "y": 153.6,
@@ -1921,14 +2140,14 @@
      "fit": false
     },
     {
-     "id": "3bugdhfzmir",
+     "id": "230qicj80mv",
      "type": "body",
      "x": 18,
      "y": 162,
      "w": 96,
      "h": 60,
      "locked": false,
-     "text": "February 1827, a winter night. Four masked men break into Kambur, a farm on the south coast. They tie up the farmer, two women and a boy of five, and heap bedding, a chest and the frame of a hand-mill on two of them. They take his silver. One of them wants to burn the house.",
+     "text": "February 1827, a winter night. Four masked men break into the farm of Kambur. They tie up the farmer, two women and a boy of five, and heap bedding, a chest and the frame of a hand-mill on two of them. They take his silver. One of them wants to burn the house.",
      "size": 14.4,
      "leading": 1.27,
      "columns": 1,
@@ -1944,7 +2163,7 @@
      "hyphens": true
     },
     {
-     "id": "uf5v02womir",
+     "id": "2w8px2dt0mv",
      "type": "headline",
      "x": 18,
      "y": 227.6,
@@ -1963,7 +2182,7 @@
      "fit": false
     },
     {
-     "id": "q979j78lmir",
+     "id": "rsmrw9wb0mv",
      "type": "body",
      "x": 18,
      "y": 236,
@@ -1986,7 +2205,7 @@
      "hyphens": true
     },
     {
-     "id": "iux63ha7mir",
+     "id": "h7fw9j2v0mv",
      "type": "headline",
      "x": 18,
      "y": 301.6,
@@ -2005,14 +2224,14 @@
      "fit": false
     },
     {
-     "id": "94qvclwtmir",
+     "id": "jtj7y97v0mv",
      "type": "body",
      "x": 18,
      "y": 310,
      "w": 96,
      "h": 60,
      "locked": false,
-     "text": "The sheriff will get her the permit, he says, if she gives him a clue. She looks at the shoe. “She knew her work, the woman who made this.” She gives him two names. Then she asks to be questioned with all the others. If one of the two heard of it, he might kill her.",
+     "text": "The sheriff will get her the permit, he says, if she gives him a clue. She looks at the shoe. “She knew her work, the woman who made this shoe; there is a hand of its own in it.” She gives him two names. Then she asks to be questioned with all the others. If one of the two heard of it, he might kill her.",
      "size": 14.4,
      "leading": 1.27,
      "columns": 1,
@@ -2028,7 +2247,7 @@
      "hyphens": true
     },
     {
-     "id": "968xz4fkmir",
+     "id": "1zrli5sn0mv",
      "type": "headline",
      "x": 18,
      "y": 375.6,
@@ -2047,14 +2266,14 @@
      "fit": false
     },
     {
-     "id": "xrl71jv1mir",
+     "id": "pio4xu320mv",
      "type": "body",
      "x": 18,
      "y": 384,
      "w": 96,
      "h": 60,
      "locked": false,
-     "text": "In court the shoe is put on the foot of Jón Geirmundsson, a smith. It fits. He weeps, and denies it. His wife sews his shoes herself.",
+     "text": "In court the shoe is put on the foot of Jón Geirmundsson, a smith. It fits. He weeps, and denies it. The woman who sews his shoes is his wife.",
      "size": 14.4,
      "leading": 1.27,
      "columns": 1,
@@ -2070,7 +2289,7 @@
      "hyphens": true
     },
     {
-     "id": "gz6ovcmnmir",
+     "id": "mwhxekcr0mv",
      "type": "headline",
      "x": 220,
      "y": 153.6,
@@ -2089,14 +2308,14 @@
      "fit": false
     },
     {
-     "id": "hvahfefimir",
+     "id": "e5mdfzhg0mv",
      "type": "body",
      "x": 220,
      "y": 162,
      "w": 96,
      "h": 60,
      "locked": false,
-     "text": "Two smiths have studied the iron rod, and seen only hammer marks like those on Jón’s. Þuríður calls at Jón’s forge. In his anvil is a small mark left by a chisel, and it has printed itself on his iron. It is on the robbers’ rod too. “The smiths did not look closely!”",
+     "text": "Two smiths have studied the iron rod, and seen only hammer marks like those on Jón’s. Þuríður calls at Jón’s forge. In his anvil is a small mark left by a chisel, and it has printed itself on his iron. It is on the robbers’ rod too. “The smiths did not look closely!” she says.",
      "size": 14.4,
      "leading": 1.27,
      "columns": 1,
@@ -2112,7 +2331,7 @@
      "hyphens": true
     },
     {
-     "id": "g054dbvimir",
+     "id": "khv60e3i0mv",
      "type": "headline",
      "x": 220,
      "y": 227.6,
@@ -2131,14 +2350,14 @@
      "fit": false
     },
     {
-     "id": "impoynsomir",
+     "id": "84ivg4gs0mv",
      "type": "body",
      "x": 220,
      "y": 236,
      "w": 96,
      "h": 60,
      "locked": false,
-     "text": "A blue-striped mitten has also been found at the farm. It is talked of in the hut where her crew sleeps. Soon one of them needs butter, and buys it at Kambur. When he has gone, so has the mitten. She asks for his arrest.",
+     "text": "A blue-striped mitten has also been found at the farm. It is talked of in the hut where her crew sleeps. Soon one of them, Jón Kolbeinsson, needs butter, and buys it at Kambur. When he has gone, so has the mitten. She asks for his arrest.",
      "size": 14.4,
      "leading": 1.27,
      "columns": 1,
@@ -2154,7 +2373,7 @@
      "hyphens": true
     },
     {
-     "id": "3ugeuypjmir",
+     "id": "wwrwhbou0mv",
      "type": "headline",
      "x": 220,
      "y": 301.6,
@@ -2173,14 +2392,14 @@
      "fit": false
     },
     {
-     "id": "i8doc7cnmir",
+     "id": "gt2c9go10mv",
      "type": "body",
      "x": 220,
      "y": 310,
      "w": 96,
      "h": 60,
      "locked": false,
-     "text": "His brother rows with her as well. The sheriff is waiting on the shore when she brings the boat in. She walks up to the sheriff. “As this man’s captain I demand that he be fed before he goes!”",
+     "text": "His brother Hafliði rows with her as well. The sheriff is waiting on the shore when she brings the boat in. She walks up to the sheriff. “As this man’s captain I demand that he be fed before he goes!”",
      "size": 14.4,
      "leading": 1.27,
      "columns": 1,
@@ -2196,7 +2415,7 @@
      "hyphens": true
     },
     {
-     "id": "0ur9rhrymir",
+     "id": "vem92po90mv",
      "type": "headline",
      "x": 220,
      "y": 375.6,
@@ -2215,14 +2434,14 @@
      "fit": false
     },
     {
-     "id": "1w6cg0srmir",
+     "id": "1j7sxnuv0mv",
      "type": "body",
      "x": 220,
      "y": 384,
      "w": 96,
      "h": 60,
      "locked": false,
-     "text": "All four are sent to Denmark, flogged, and put to hard labour. Seven years later the leader is beheaded there, for an attack in the prison. The farmer gets his silver back and, it is said, falls over under the sack. She gets her permit. She never puts on a woman’s garment again.",
+     "text": "The four are flogged, and sent to hard labour in Denmark. The leader, Sigurður Gottsvinsson, attacks somebody in the prison, and is beheaded. The farmer gets back so much silver, it is said, that he falls down under the sack. She gets her permit. She never puts on a woman’s garment again.",
      "size": 14.4,
      "leading": 1.27,
      "columns": 1,
@@ -2238,7 +2457,7 @@
      "hyphens": true
     },
     {
-     "id": "45wxke74mir",
+     "id": "9ib8foca0mv",
      "type": "body",
      "x": 18,
      "y": 76,
@@ -2261,14 +2480,14 @@
      "hyphens": true
     },
     {
-     "id": "43ez1axhmir",
+     "id": "3uhk9gba0mv",
      "type": "body",
      "x": 220,
      "y": 76,
      "w": 94,
      "h": 40,
      "locked": false,
-     "text": "The boat is our drawing. The two in black are the robbers. In white, at the helm, is the captain.",
+     "text": "The boat is our drawing. The two in black are the robbers. In red, at the helm, is the captain.",
      "size": 14.4,
      "leading": 1.27,
      "columns": 1,
@@ -2284,14 +2503,14 @@
      "hyphens": true
     },
     {
-     "id": "nixqppe2mir",
+     "id": "fjhqlu620mv",
      "type": "body",
      "x": 220,
-     "y": 431,
-     "w": 94,
-     "h": 33,
+     "y": 437.5,
+     "w": 95,
+     "h": 27.5,
      "locked": false,
-     "text": "She was captain until she was sixty-six. In 1845 the Austrian traveller Ida Pfeiffer had to whip her horse to keep up with her guide, who was on foot, in men’s clothes. It was Þuríður.",
+     "text": "In 1845 the traveller Ida Pfeiffer had to whip her horse to keep up with her guide, who went on foot, in men’s clothes: Þuríður, in her late sixties.",
      "size": 13,
      "leading": 1.27,
      "columns": 1,
@@ -2307,12 +2526,12 @@
      "hyphens": true
     },
     {
-     "id": "b565c6bgmir",
+     "id": "jrhd37kq0mv",
      "type": "body",
      "x": 18,
-     "y": 431,
+     "y": 438,
      "w": 94,
-     "h": 33,
+     "h": 26,
      "locked": false,
      "text": "Told from the book that Brynjúlfur Jónsson wrote in the 1890s from what she had told him herself, and from the papers of the court.",
      "size": 13,
@@ -2332,10 +2551,10 @@
    ]
   },
   {
-   "id": "5h0q5019mjr",
+   "id": "z4m3gio50nx",
    "blocks": [
     {
-     "id": "a85hyns5mir",
+     "id": "9glyxh4q0mv",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2343,7 +2562,7 @@
      "h": 7,
      "locked": false,
      "left": "The World Post",
-     "center": "Drive the ring, with twelve stops",
+     "center": "Iceland, with nine stops",
      "right": "{Destination} {page}",
      "size": 8.4,
      "style": "poster",
@@ -2351,7 +2570,7 @@
      "color": "ink"
     },
     {
-     "id": "83getj5imir",
+     "id": "u0uvq8go0mv",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -2373,7 +2592,7 @@
      "fold": true
     },
     {
-     "id": "bnmepdavmjn",
+     "id": "tj2863ps0ns",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -2395,7 +2614,7 @@
      "fold": true
     },
     {
-     "id": "4bwpecefmjr",
+     "id": "wcdbtyvt0nx",
      "type": "headline",
      "x": 18,
      "y": 26,
@@ -2414,15 +2633,15 @@
      "fit": false
     },
     {
-     "id": "e300j44lmjr",
+     "id": "vmene2so0nx",
      "type": "headline",
      "x": 18,
-     "y": 104,
-     "w": 99,
-     "h": 8.6,
+     "y": 102,
+     "w": 100,
+     "h": 9.6,
      "locked": false,
      "text": "1  Hrafnseyri, 1815",
-     "size": 20,
+     "size": 22,
      "align": "left",
      "font": "headline",
      "weight": 700,
@@ -2433,16 +2652,16 @@
      "fit": false
     },
     {
-     "id": "s7ypitlcmjr",
+     "id": "zhgxe6ip0nx",
      "type": "body",
      "x": 18,
-     "y": 112.6,
-     "w": 99,
-     "h": 62,
+     "y": 111.6,
+     "w": 100,
+     "h": 62.463840000000005,
      "locked": false,
-     "text": "Over the door it says in Latin: peace to all who come in, safety to all who go out. The priest lies badly hurt inside. The mountain had come down on him as he climbed to a fox’s den. A boy was born at this parsonage four years earlier. His birthday is now Iceland’s national day.",
-     "size": 13.8,
-     "leading": 1.27,
+     "text": "Over the door it says in Latin: peace to all who come in, safety to all who go out. The priest lies badly hurt inside. The mountain had come down on him as he climbed to a fox’s den. Four years earlier a boy was born at this parsonage: Jón Sigurðsson, who kept a bride waiting on page 3.",
+     "size": 15,
+     "leading": 1.28,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -2453,18 +2672,18 @@
      "indent": false,
      "gap": 0.9,
      "color": "#ffffff",
-     "hyphens": true
+     "hyphens": false
     },
     {
-     "id": "s5802c58mjr",
+     "id": "ctdolmtq0nx",
      "type": "headline",
      "x": 18,
-     "y": 178,
-     "w": 99,
-     "h": 8.6,
+     "y": 196,
+     "w": 100,
+     "h": 9.6,
      "locked": false,
-     "text": "2  Langidalur, 1815",
-     "size": 20,
+     "text": "2  Borgarfjörður, 1878",
+     "size": 22,
      "align": "left",
      "font": "headline",
      "weight": 700,
@@ -2475,100 +2694,16 @@
      "fit": false
     },
     {
-     "id": "9h154yl6mjr",
+     "id": "r1xrb4kk0nx",
      "type": "body",
      "x": 18,
-     "y": 186.6,
-     "w": 99,
-     "h": 62,
-     "locked": false,
-     "text": "A man with a train of pack-horses, who seemed rather dull at first, explained to a Scottish traveller why there must be people on Saturn. He was sorry that he could not get to London. He had many questions for Dr Herschel, the astronomer.",
-     "size": 13.8,
-     "leading": 1.27,
-     "columns": 1,
-     "gutter": 7,
-     "justify": false,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "body",
-     "indent": false,
-     "gap": 0.9,
-     "color": "#ffffff",
-     "hyphens": true
-    },
-    {
-     "id": "iwyxnzwcmjr",
-     "type": "headline",
-     "x": 18,
-     "y": 240,
-     "w": 99,
-     "h": 8.6,
-     "locked": false,
-     "text": "3  Melar, 1875",
-     "size": 20,
-     "align": "left",
-     "font": "headline",
-     "weight": 700,
-     "italic": false,
-     "upper": false,
-     "leading": 0.92,
-     "color": "#ffffff",
-     "fit": false
-    },
-    {
-     "id": "2ate39ormjr",
-     "type": "body",
-     "x": 18,
-     "y": 248.6,
-     "w": 99,
-     "h": 62,
-     "locked": false,
-     "text": "The guests came back from fishing. The postman was asleep in one of their beds, and all the neighbours sat in their room while the farmer read out every address. They rode ten miles to dinner. By midnight the room “had now ceased to be a post-office”.",
-     "size": 13.8,
-     "leading": 1.27,
-     "columns": 1,
-     "gutter": 7,
-     "justify": false,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "body",
-     "indent": false,
-     "gap": 0.9,
-     "color": "#ffffff",
-     "hyphens": true
-    },
-    {
-     "id": "xm0kn27xmjr",
-     "type": "headline",
-     "x": 18,
-     "y": 314,
-     "w": 99,
-     "h": 8.6,
-     "locked": false,
-     "text": "4  Borgarfjörður, 1878",
-     "size": 20,
-     "align": "left",
-     "font": "headline",
-     "weight": 700,
-     "italic": false,
-     "upper": false,
-     "leading": 0.92,
-     "color": "#ffffff",
-     "fit": false
-    },
-    {
-     "id": "lsjrjgh5mjr",
-     "type": "body",
-     "x": 18,
-     "y": 322.6,
-     "w": 99,
-     "h": 62,
+     "y": 205.6,
+     "w": 100,
+     "h": 42.14256,
      "locked": false,
      "text": "Water spouted up through the holes in the ferry. How long would she float, the passenger asked, if nobody baled? The farmer at the helm did not have to think. “Oh, twenty minutes!”",
-     "size": 13.8,
-     "leading": 1.27,
+     "size": 15,
+     "leading": 1.28,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -2579,18 +2714,18 @@
      "indent": false,
      "gap": 0.9,
      "color": "#ffffff",
-     "hyphens": true
+     "hyphens": false
     },
     {
-     "id": "asf0cz2kmjr",
+     "id": "g4camukn0nx",
      "type": "headline",
      "x": 18,
-     "y": 374,
-     "w": 99,
-     "h": 8.6,
+     "y": 262,
+     "w": 100,
+     "h": 9.6,
      "locked": false,
-     "text": "5  Saurbær, 1878",
-     "size": 20,
+     "text": "3  Saurbær, 1878",
+     "size": 22,
      "align": "left",
      "font": "headline",
      "weight": 700,
@@ -2601,16 +2736,16 @@
      "fit": false
     },
     {
-     "id": "1sph82ngmjr",
+     "id": "bvbdd1si0nx",
      "type": "body",
      "x": 18,
-     "y": 382.6,
-     "w": 99,
-     "h": 62,
+     "y": 271.6,
+     "w": 100,
+     "h": 69.2376,
      "locked": false,
-     "text": "She had been engaged for less than a week, and was riding north with her betrothed. Her mother had set out with them, “but by this time they had dropped the mother”. In the morning the guest-room was full of men, so she and the traveller took out the window, climbed through, and bathed in a pool below a waterfall.",
-     "size": 13.8,
-     "leading": 1.27,
+     "text": "She had been engaged for less than a week, and was riding north with her betrothed. Her mother had set out with them, “but by this time they had dropped the mother”, says the traveller E. J. Oswald. In the morning the guest-room was full of sleeping men. The two women took out the window, climbed through, and bathed in a pool below a waterfall.",
+     "size": 15,
+     "leading": 1.28,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -2621,18 +2756,18 @@
      "indent": false,
      "gap": 0.9,
      "color": "#ffffff",
-     "hyphens": true
+     "hyphens": false
     },
     {
-     "id": "qx9ybmimmjr",
+     "id": "gszuub050nx",
      "type": "headline",
-     "x": 124,
-     "y": 402,
-     "w": 94,
-     "h": 8.6,
+     "x": 128,
+     "y": 398,
+     "w": 92,
+     "h": 9.6,
      "locked": false,
-     "text": "11  Heimaey, 1847",
-     "size": 20,
+     "text": "4  Heimaey, 1847",
+     "size": 22,
      "align": "left",
      "font": "headline",
      "weight": 700,
@@ -2643,16 +2778,16 @@
      "fit": false
     },
     {
-     "id": "02nnlrjqmjr",
+     "id": "hcmmyn5e0nx",
      "type": "body",
-     "x": 124,
-     "y": 410.6,
-     "w": 94,
-     "h": 52,
+     "x": 128,
+     "y": 407.6,
+     "w": 92,
+     "h": 55.69008,
      "locked": false,
-     "text": "Of every ten babies born alive here, six to eight died of a cramp in their first days. A Danish doctor, Peter Anton Schleisner, put oil on the cut cord. The mothers disliked his birth-house, but the oil stayed. The deaths all but ended.",
-     "size": 13.8,
-     "leading": 1.27,
+     "text": "Of every ten babies born alive here, six to eight died of a cramp in their first days. A Danish doctor, Peter Anton Schleisner, put oil on the cut cord. The mothers disliked his birth-house. The oil stayed, and the deaths all but ended.",
+     "size": 15,
+     "leading": 1.28,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -2663,18 +2798,18 @@
      "indent": false,
      "gap": 0.9,
      "color": "#ffffff",
-     "hyphens": true
+     "hyphens": false
     },
     {
-     "id": "rux6y79omjr",
+     "id": "j6fgr85v0nx",
      "type": "headline",
-     "x": 225,
-     "y": 402,
-     "w": 94,
-     "h": 8.6,
+     "x": 230,
+     "y": 398,
+     "w": 90,
+     "h": 9.6,
      "locked": false,
-     "text": "12  Drífandi, 1814",
-     "size": 20,
+     "text": "5  Drífandi, 1814",
+     "size": 22,
      "align": "left",
      "font": "headline",
      "weight": 700,
@@ -2685,16 +2820,16 @@
      "fit": false
     },
     {
-     "id": "l8a4nx70mjr",
+     "id": "f99wktp70nx",
      "type": "body",
-     "x": 225,
-     "y": 410.6,
-     "w": 94,
-     "h": 52,
+     "x": 230,
+     "y": 407.6,
+     "w": 90,
+     "h": 42.14256,
      "locked": false,
      "text": "A waterfall that gave the forecast. If it fell whole to the ground, fishermen could cross to Heimaey. If the wind carried it back up like a cloud, they knew that the beach was closed.",
-     "size": 13.8,
-     "leading": 1.27,
+     "size": 15,
+     "leading": 1.28,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -2705,10 +2840,10 @@
      "indent": false,
      "gap": 0.9,
      "color": "#ffffff",
-     "hyphens": true
+     "hyphens": false
     },
     {
-     "id": "1e7j2pcrmjr",
+     "id": "gi3jf1gt0nx",
      "type": "headline",
      "x": 167.8,
      "y": 179.45999999999998,
@@ -2727,10 +2862,10 @@
      "fit": false
     },
     {
-     "id": "cz01stj3mjr",
+     "id": "pwuw3ys70nx",
      "type": "headline",
-     "x": 292.29,
-     "y": 190.38,
+     "x": 217.58,
+     "y": 282.21999999999997,
      "w": 12,
      "h": 7,
      "locked": false,
@@ -2746,10 +2881,10 @@
      "fit": false
     },
     {
-     "id": "nkovydb0mjr",
+     "id": "aqu5qq0r0nx",
      "type": "headline",
-     "x": 258.08,
-     "y": 241.32,
+     "x": 244.36,
+     "y": 303.96999999999997,
      "w": 12,
      "h": 7,
      "locked": false,
@@ -2765,10 +2900,10 @@
      "fit": false
     },
     {
-     "id": "mlu3wv4amjr",
+     "id": "gbx5bu1h0nx",
      "type": "headline",
-     "x": 217.58,
-     "y": 283.21999999999997,
+     "x": 272,
+     "y": 388.51,
      "w": 12,
      "h": 7,
      "locked": false,
@@ -2784,10 +2919,10 @@
      "fit": false
     },
     {
-     "id": "yt3lq0tumjr",
+     "id": "ly4ivmwx0nx",
      "type": "headline",
-     "x": 243.36,
-     "y": 305.96999999999997,
+     "x": 306.72,
+     "y": 379.28,
      "w": 12,
      "h": 7,
      "locked": false,
@@ -2803,50 +2938,74 @@
      "fit": false
     },
     {
-     "id": "v3dhewiymjr",
-     "type": "headline",
-     "x": 276,
-     "y": 386.31,
-     "w": 12,
-     "h": 7,
+     "id": "dt2h1hrb0nx",
+     "type": "box",
+     "x": 201.9,
+     "y": 322.2,
+     "w": 20.82,
+     "h": 5.4,
      "locked": false,
-     "text": "11",
-     "size": 14,
-     "align": "center",
-     "font": "headline",
-     "weight": 700,
-     "italic": false,
-     "upper": false,
-     "leading": 0.92,
-     "color": "#ffffff",
-     "fit": false
+     "fill": "#141211",
+     "fillAccent": false,
+     "shape": "rect",
+     "border": 0,
+     "borderColor": "ink",
+     "pattern": "none",
+     "frame": "none"
     },
     {
-     "id": "zqdie50dmjr",
-     "type": "headline",
-     "x": 304.72,
-     "y": 378.58,
-     "w": 12,
-     "h": 7,
+     "id": "5naqbtap0nx",
+     "type": "body",
+     "x": 203.3,
+     "y": 322.75,
+     "w": 24.82,
+     "h": 5,
      "locked": false,
-     "text": "12",
-     "size": 14,
-     "align": "center",
-     "font": "headline",
-     "weight": 700,
-     "italic": false,
-     "upper": false,
-     "leading": 0.92,
+     "text": "Reykjavík",
+     "size": 10.4,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
      "color": "#ffffff",
-     "fit": false
+     "hyphens": false
+    },
+    {
+     "id": "bzkgsbz00nx",
+     "type": "body",
+     "x": 18,
+     "y": 457,
+     "w": 100,
+     "h": 5,
+     "locked": false,
+     "text": "Iceland from space under snow, 28 January 2004. NASA",
+     "size": 9.2,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "#ffffff",
+     "hyphens": false
     }
    ]
   },
   {
-   "id": "5fq8r09umkv",
+   "id": "s6emsl050ov",
    "blocks": [
     {
-     "id": "l0p40cc5mjr",
+     "id": "vwtumxcb0nx",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2862,7 +3021,7 @@
      "color": "ink"
     },
     {
-     "id": "ofz5z54rmjr",
+     "id": "iii1hb8n0nx",
      "type": "image",
      "x": 0,
      "y": 18,
@@ -2884,7 +3043,7 @@
      "fold": true
     },
     {
-     "id": "pof7ljlvmkr",
+     "id": "uyyn0fmk0os",
      "type": "image",
      "x": 0,
      "y": 18,
@@ -2906,7 +3065,7 @@
      "fold": true
     },
     {
-     "id": "lril8bx3mkv",
+     "id": "j95vj61j0ov",
      "type": "headline",
      "x": 14,
      "y": 26,
@@ -2925,7 +3084,7 @@
      "fit": false
     },
     {
-     "id": "3y7smwtamkv",
+     "id": "j2cghg9l0ov",
      "type": "body",
      "x": 22.70996522626649,
      "y": 331.3550000000003,
@@ -2949,7 +3108,7 @@
      "align": "right"
     },
     {
-     "id": "q59ubomxmkv",
+     "id": "haxarj110ov",
      "type": "body",
      "x": 66.49382352769089,
      "y": 325.9749999999998,
@@ -2972,15 +3131,15 @@
      "hyphens": false
     },
     {
-     "id": "e2s3g4esmkv",
+     "id": "v1tyjxla0ov",
      "type": "headline",
-     "x": 52.49382352769089,
+     "x": 50,
      "y": 366,
-     "w": 60,
-     "h": 12,
+     "w": 62,
+     "h": 22,
      "locked": false,
-     "text": "The gap",
-     "size": 30,
+     "text": "30 km",
+     "size": 58,
      "align": "left",
      "font": "headline",
      "weight": 700,
@@ -2991,16 +3150,81 @@
      "fit": false
     },
     {
-     "id": "pyu3t9mkmkv",
+     "id": "g7n236ug0ov",
+     "type": "body",
+     "x": 51,
+     "y": 386.5,
+     "w": 60,
+     "h": 6,
+     "locked": false,
+     "text": "straight across the sand",
+     "size": 10.6,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "#ffffff",
+     "hyphens": false
+    },
+    {
+     "id": "j18yu6sp0ov",
+     "type": "headline",
+     "x": 113,
+     "y": 366,
+     "w": 100,
+     "h": 22,
+     "locked": false,
+     "text": "1,370 km",
+     "size": 58,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 0.92,
+     "color": "#ffffff",
+     "fit": false
+    },
+    {
+     "id": "xvlglnge0ov",
+     "type": "body",
+     "x": 114,
+     "y": 386.5,
+     "w": 98,
+     "h": 6,
+     "locked": false,
+     "text": "by the only road there was",
+     "size": 10.6,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "#ffffff",
+     "hyphens": false
+    },
+    {
+     "id": "c0bqvwk90ov",
      "type": "body",
      "x": 14,
-     "y": 402,
+     "y": 396,
      "w": 192,
-     "h": 62,
+     "h": 67,
      "locked": false,
      "text": "From Núpsstaður to Skaftafell is sand and glacier rivers, and no road had ever crossed it. In 1967 a bridge farther east joined Skaftafell to the road, from the other side. So for seven years you could drive to the neighbour: by Reykjavík, Akureyri and Egilsstaðir, round the whole country.\nOn 14 July 1974 a bridge 904 metres long closed the ring. Everybody went to look. One Sunday that August the shop at Skaftafell sold 1,300 hot dogs, nearly two a minute. In 1996 a flood from the glacier broke the road open again. Seventeen days later cars were crossing again, on a bridge of steel and timber.",
-     "size": 13.8,
-     "leading": 1.27,
+     "size": 14.6,
+     "leading": 1.28,
      "columns": 2,
      "gutter": 7,
      "justify": false,
@@ -3011,18 +3235,18 @@
      "indent": true,
      "gap": 0,
      "color": "#ffffff",
-     "hyphens": true
+     "hyphens": false
     },
     {
-     "id": "gsq4rit0mkv",
+     "id": "tnq8tbhv0ov",
      "type": "headline",
-     "x": 215,
-     "y": 104,
-     "w": 99,
-     "h": 8.6,
+     "x": 214,
+     "y": 102,
+     "w": 100,
+     "h": 9.6,
      "locked": false,
      "text": "6  Urðir, 1815",
-     "size": 20,
+     "size": 22,
      "align": "left",
      "font": "headline",
      "weight": 700,
@@ -3033,16 +3257,16 @@
      "fit": false
     },
     {
-     "id": "yhmt1xu7mkv",
+     "id": "rpglgvev0ov",
      "type": "body",
-     "x": 215,
-     "y": 112.6,
-     "w": 99,
-     "h": 62,
+     "x": 214,
+     "y": 111.6,
+     "w": 100,
+     "h": 69.2376,
      "locked": false,
-     "text": "A stormy night in August, with snow on the mountains. The farmer offered the traveller the church to sleep in. In my country, said the traveller, that is no honour. Nor here, said the farmer, in the daytime; at night there could be no harm in it. The hammock hung from the altar rail to the pulpit.",
-     "size": 13.8,
-     "leading": 1.27,
+     "text": "A stormy night in August, with snow on the mountains. The farmer offered Ebenezer Henderson, who was bringing Bibles to Iceland, the church to sleep in. In my country, said Henderson, that is no honour. Nor here, said the farmer, in the daytime; at night there could be no harm in it. The hammock hung from the altar rail to the pulpit.",
+     "size": 15,
+     "leading": 1.28,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -3053,18 +3277,18 @@
      "indent": false,
      "gap": 0.9,
      "color": "#ffffff",
-     "hyphens": true
+     "hyphens": false
     },
     {
-     "id": "egvdgkt5mkv",
+     "id": "zzi0wpkr0ov",
      "type": "headline",
-     "x": 215,
-     "y": 178,
-     "w": 99,
-     "h": 8.6,
+     "x": 214,
+     "y": 178.3376,
+     "w": 100,
+     "h": 9.6,
      "locked": false,
      "text": "7  Bægisá, 1814",
-     "size": 20,
+     "size": 22,
      "align": "left",
      "font": "headline",
      "weight": 700,
@@ -3075,16 +3299,16 @@
      "fit": false
     },
     {
-     "id": "299626khmkv",
+     "id": "zkktffze0ov",
      "type": "body",
-     "x": 215,
-     "y": 186.6,
-     "w": 99,
-     "h": 62,
+     "x": 214,
+     "y": 187.9376,
+     "w": 100,
+     "h": 55.69008,
      "locked": false,
      "text": "The priest, Jón Þorláksson, had turned the whole of Milton’s Paradise Lost into Icelandic verse. He limped. No wonder, he said: Milton had used him for years as a riding-horse, and had spurred him “through the celestial, chaotic, and infernal regions”.",
-     "size": 13.8,
-     "leading": 1.27,
+     "size": 15,
+     "leading": 1.28,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -3095,18 +3319,18 @@
      "indent": false,
      "gap": 0.9,
      "color": "#ffffff",
-     "hyphens": true
+     "hyphens": false
     },
     {
-     "id": "3gk4za9gmkv",
+     "id": "sq7d1dzo0ov",
      "type": "headline",
-     "x": 215,
-     "y": 245,
-     "w": 99,
-     "h": 8.6,
+     "x": 214,
+     "y": 241.12768,
+     "w": 100,
+     "h": 9.6,
      "locked": false,
      "text": "8  Möðrudalur, 1949",
-     "size": 20,
+     "size": 22,
      "align": "left",
      "font": "headline",
      "weight": 700,
@@ -3117,16 +3341,16 @@
      "fit": false
     },
     {
-     "id": "nkzixkrsmkv",
+     "id": "f666nt6m0ov",
      "type": "body",
-     "x": 215,
-     "y": 253.6,
-     "w": 99,
-     "h": 62,
+     "x": 214,
+     "y": 250.72768,
+     "w": 100,
+     "h": 42.14256,
      "locked": false,
      "text": "Jón Stefánsson, a farmer, built this church in memory of his wife, and painted the altarpiece himself. One January the cold here had reached minus 38 degrees. Iceland has never measured worse.",
-     "size": 13.8,
-     "leading": 1.27,
+     "size": 15,
+     "leading": 1.28,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -3137,18 +3361,18 @@
      "indent": false,
      "gap": 0.9,
      "color": "#ffffff",
-     "hyphens": true
+     "hyphens": false
     },
     {
-     "id": "81rmtvofmkv",
+     "id": "6p06a41r0ov",
      "type": "headline",
-     "x": 215,
-     "y": 312,
-     "w": 99,
-     "h": 8.6,
+     "x": 214,
+     "y": 290.37024,
+     "w": 100,
+     "h": 9.6,
      "locked": false,
      "text": "9  Djúpivogur, 1814",
-     "size": 20,
+     "size": 22,
      "align": "left",
      "font": "headline",
      "weight": 700,
@@ -3159,16 +3383,16 @@
      "fit": false
     },
     {
-     "id": "ahdjq5pxmkv",
+     "id": "8bcu1j5t0ov",
      "type": "body",
-     "x": 215,
-     "y": 320.6,
-     "w": 99,
-     "h": 62,
+     "x": 214,
+     "y": 299.97024000000005,
+     "w": 100,
+     "h": 76.01136,
      "locked": false,
-     "text": "The merchant’s assistant went along the shore with a traveller, to the crystals. He was called Jonathan, the traveller wrote, “a native of the West Indies”. It was surely Hans Jónatan. A court in Copenhagen had ruled that he was to be sent back to the West Indies, a slave. He had got away.",
-     "size": 13.8,
-     "leading": 1.27,
+     "text": "The merchant’s assistant was an escaped slave. “A native of the West Indies,” wrote Henderson, who went along the shore with him to the crystals, and heard him called Jonathan. It was surely Hans Jónatan. In 1802 a court in Copenhagen had ruled that he belonged to the widow who wanted to send him back. He sailed for Iceland instead, married here, and came to run the shop.",
+     "size": 15,
+     "leading": 1.28,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -3179,55 +3403,13 @@
      "indent": false,
      "gap": 0.9,
      "color": "#ffffff",
-     "hyphens": true
+     "hyphens": false
     },
     {
-     "id": "83wvqrvimkv",
+     "id": "3dnoho6f0ov",
      "type": "headline",
-     "x": 215,
-     "y": 385,
-     "w": 99,
-     "h": 8.6,
-     "locked": false,
-     "text": "10  Kvísker, 1943",
-     "size": 20,
-     "align": "left",
-     "font": "headline",
-     "weight": 700,
-     "italic": false,
-     "upper": false,
-     "leading": 0.92,
-     "color": "#ffffff",
-     "fit": false
-    },
-    {
-     "id": "elpdbcjvmkv",
-     "type": "body",
-     "x": 215,
-     "y": 393.6,
-     "w": 99,
-     "h": 62,
-     "locked": false,
-     "text": "The wheel came to this district in 1916. In 1943 Rúna Björnsdóttir sat sewing coats for two of the men out of a balloon that had come down near by. Perhaps no car would get through in time for the birthday, she wrote, but “one has managed to get away from home so far without having a car”.",
-     "size": 13.8,
-     "leading": 1.27,
-     "columns": 1,
-     "gutter": 7,
-     "justify": false,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "body",
-     "indent": false,
-     "gap": 0.9,
-     "color": "#ffffff",
-     "hyphens": true
-    },
-    {
-     "id": "vv9p2fmxmkv",
-     "type": "headline",
-     "x": 10.930000000000007,
-     "y": 172.51,
+     "x": 11.430000000000007,
+     "y": 170.01,
      "w": 12,
      "h": 7,
      "locked": false,
@@ -3243,10 +3425,10 @@
      "fit": false
     },
     {
-     "id": "u4vbyritmkv",
+     "id": "afe1zvwc0ov",
      "type": "headline",
-     "x": 22.139999999999986,
-     "y": 201.92,
+     "x": 10.139999999999986,
+     "y": 202.42,
      "w": 12,
      "h": 7,
      "locked": false,
@@ -3262,7 +3444,7 @@
      "fit": false
     },
     {
-     "id": "fml0y6iwmkv",
+     "id": "qjz28bra0ov",
      "type": "headline",
      "x": 112.52999999999997,
      "y": 214.76,
@@ -3281,10 +3463,10 @@
      "fit": false
     },
     {
-     "id": "fwebd419mkv",
+     "id": "22oyqfvn0ov",
      "type": "headline",
      "x": 169.08999999999997,
-     "y": 281.84,
+     "y": 283.84,
      "w": 12,
      "h": 7,
      "locked": false,
@@ -3300,31 +3482,129 @@
      "fit": false
     },
     {
-     "id": "ythc173bmkv",
-     "type": "headline",
-     "x": 93.27999999999997,
-     "y": 332.26,
-     "w": 12,
-     "h": 7,
+     "id": "0yyybsuz0ov",
+     "type": "box",
+     "x": 36.60999999999998,
+     "y": 182.82000000000002,
+     "w": 18.84,
+     "h": 5.4,
      "locked": false,
-     "text": "10",
-     "size": 14,
-     "align": "center",
-     "font": "headline",
-     "weight": 700,
-     "italic": false,
-     "upper": false,
-     "leading": 0.92,
+     "fill": "#ffffff",
+     "fillAccent": false,
+     "shape": "rect",
+     "border": 0,
+     "borderColor": "ink",
+     "pattern": "none",
+     "frame": "none"
+    },
+    {
+     "id": "7ecx9i0f0ov",
+     "type": "body",
+     "x": 38.00999999999998,
+     "y": 183.37,
+     "w": 22.84,
+     "h": 5,
+     "locked": false,
+     "text": "Akureyri",
+     "size": 10.4,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "#141211",
+     "hyphens": false
+    },
+    {
+     "id": "3e9wcocd0ov",
+     "type": "box",
+     "x": 135.21,
+     "y": 227.73000000000002,
+     "w": 24.78,
+     "h": 5.4,
+     "locked": false,
+     "fill": "#ffffff",
+     "fillAccent": false,
+     "shape": "rect",
+     "border": 0,
+     "borderColor": "ink",
+     "pattern": "none",
+     "frame": "none"
+    },
+    {
+     "id": "hbu5vh780ov",
+     "type": "body",
+     "x": 136.61,
+     "y": 228.28,
+     "w": 28.78,
+     "h": 5,
+     "locked": false,
+     "text": "Egilsstaðir",
+     "size": 10.4,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "#141211",
+     "hyphens": false
+    },
+    {
+     "id": "8jvc5udk0ov",
+     "type": "box",
+     "x": 39.830000000000005,
+     "y": 119.57,
+     "w": 16.86,
+     "h": 5.4,
+     "locked": false,
+     "fill": "#141211",
+     "fillAccent": false,
+     "shape": "rect",
+     "border": 0,
+     "borderColor": "ink",
+     "pattern": "none",
+     "frame": "none"
+    },
+    {
+     "id": "blinqnjs0ov",
+     "type": "body",
+     "x": 41.230000000000004,
+     "y": 120.11999999999999,
+     "w": 20.86,
+     "h": 5,
+     "locked": false,
+     "text": "Grímsey",
+     "size": 10.4,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
      "color": "#ffffff",
-     "fit": false
+     "hyphens": false
     }
    ]
   },
   {
-   "id": "9uv1eyaiml6",
+   "id": "fk6pbk530p8",
    "blocks": [
     {
-     "id": "tyxc420amkv",
+     "id": "or9ozwag0ov",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3340,7 +3620,7 @@
      "color": "ink"
     },
     {
-     "id": "doh201b4mkv",
+     "id": "hpdz9wo40ov",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -3361,7 +3641,30 @@
      "naturalH": 11345
     },
     {
-     "id": "4hu0gycjml6",
+     "id": "svk2vsrs0p8",
+     "type": "body",
+     "x": 10.5,
+     "y": 251,
+     "w": 200,
+     "h": 5,
+     "locked": false,
+     "text": "Our drawing. Men, snow and aeroplane are to one scale.",
+     "size": 9.4,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "ink",
+     "hyphens": false
+    },
+    {
+     "id": "qrdeqxah0p8",
      "type": "headline",
      "x": 17,
      "y": 24,
@@ -3380,16 +3683,142 @@
      "fit": false
     },
     {
-     "id": "jybhvdnfml6",
+     "id": "8gfad9c30p8",
+     "type": "headline",
+     "x": 10,
+     "y": 258,
+     "w": 100,
+     "h": 26,
+     "locked": false,
+     "text": "$700",
+     "size": 62,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 0.92,
+     "color": "#B5121B",
+     "fit": false
+    },
+    {
+     "id": "63e5654l0p8",
+     "type": "headline",
+     "x": 115.7,
+     "y": 258,
+     "w": 100,
+     "h": 26,
+     "locked": false,
+     "text": "29 days",
+     "size": 62,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 0.92,
+     "color": "#B5121B",
+     "fit": false
+    },
+    {
+     "id": "5ltufndr0p8",
+     "type": "headline",
+     "x": 221.3,
+     "y": 258,
+     "w": 100,
+     "h": 26,
+     "locked": false,
+     "text": "$75,000",
+     "size": 62,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 0.92,
+     "color": "#B5121B",
+     "fit": false
+    },
+    {
+     "id": "cgvuu6rg0p8",
+     "type": "body",
+     "x": 10.5,
+     "y": 282,
+     "w": 100,
+     "h": 6,
+     "locked": false,
+     "text": "is what they paid for it, says TIME magazine",
+     "size": 11,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "ink",
+     "hyphens": false
+    },
+    {
+     "id": "hiqsqozd0p8",
+     "type": "body",
+     "x": 116.2,
+     "y": 282,
+     "w": 100,
+     "h": 6,
+     "locked": false,
+     "text": "is what it took to get it off the ice",
+     "size": 11,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "ink",
+     "hyphens": false
+    },
+    {
+     "id": "prho399l0p8",
+     "type": "body",
+     "x": 221.8,
+     "y": 282,
+     "w": 100,
+     "h": 6,
+     "locked": false,
+     "text": "is what the next buyer paid them",
+     "size": 11,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "ink",
+     "hyphens": false
+    },
+    {
+     "id": "wrt9mv470p8",
      "type": "body",
      "x": 10,
-     "y": 262,
+     "y": 293,
      "w": 312,
-     "h": 195,
+     "h": 168,
      "locked": false,
-     "text": "Four days after the airliner vanished, a patrol ship picked up a signal: somewhere on a glacier, and all six alive. In the night of 14 September 1950 Geysir, of the small Icelandic airline Loftleiðir, had flown into the ice of Vatnajökull in a gale. She had turned over and broken. She was carrying watches, cameras, furs and eighteen dogs.\nThe stewardess, Ingigerður Karlsdóttir, was hurt. She sewed. “She had sewn the clothing that kept the crew from freezing,” wrote one of the rescue party. The radio operator, Bolli Gunnarsson, had worked on his broken transmitter for days.\nAn American Dakota landed beside them on skis. Then it could not take off. It was stuck in loose snow, and there were two aeroplanes on the ice and more people to rescue. Nine Icelanders skied seven hours across the glacier and brought everybody down on foot. They pulled Ingigerður on a sledge. The dogs were killed.\nThe Americans gave their aeroplane up. Loftleiðir had lost one, and was in trouble. It bought this one as scrap. TIME magazine later gave the price: 700 dollars.\nIn spring the airline’s own men went up to fetch it. It lay in six metres of snow. They dug it out. Then they had to dig it out again. With a yoke nine metres long they hauled it off the ice to a plain of lava, and set out oil drums to show where it must leave the ground. When it passed the drums it was already high. It had all taken 29 days.\nA crowd was waiting in Reykjavík. They named the aeroplane Jökull, Glacier, and sold it, TIME says, for 75,000 dollars. The airline lived. Twenty years later it was flying young Americans to Europe so cheaply that the magazine called it “the hippie carrier”.\nThe yoke was left behind on the lava. In 2022 the son of one of the men drove up with a companion to bring it home. It weighs 300 kilos. The oil drums were still there as well. They used those to lever it on to the trailer.\nGeysir is still in the ice, and moving. She should come out, in pieces, in a few hundred years, or much sooner if the ice melts fast.",
-     "size": 17.6,
-     "leading": 1.32,
+     "text": "In the spring of 1951 some men from an Icelandic airline went up on the glacier Vatnajökull with shovels, to get the aeroplane they had bought. It was a Dakota on skis, and a winter’s snow had come down on it. They dug it out. Then they had to dig it out again.\nIt was there because of another aeroplane. In the night of 14 September 1950 the airline’s own Geysir, with six people on board, had flown into the ice in a gale and turned over. The radio operator, Bolli Gunnarsson, worked for days on his broken transmitter. The stewardess, Ingigerður Karlsdóttir, was hurt, and sat and sewed: it was the clothing she made, one of the rescuers wrote, “that kept the crew from freezing”. On the fourth day a patrol ship picked up a signal. They were somewhere on a glacier, and all alive.\nAn American Dakota landed beside them on skis, and there it stuck. Nine Icelanders skied seven hours across the ice and brought everybody down on foot, the airmen who had come to the rescue as well. They pulled Ingigerður on a sledge.\nThe Americans gave their aeroplane up. The airline, Loftleiðir, had lost one and was in trouble, and so it bought this one as scrap. When the snow was off, the men hauled it down to a plain of lava, and set out oil drums to show where it must leave the ground. It was high in the air before it passed them.\nA crowd was waiting in Reykjavík. They named it Jökull, Glacier, and sold it for a hundred times what they had paid. The airline lived. Twenty years later it was flying young Americans to Europe so cheaply that TIME called it “the hippie carrier”.\nGeysir is still in the ice, and still travelling: about two and a half kilometres so far. She should come out, in pieces, in a few hundred years.",
+     "size": 17.4,
+     "leading": 1.33,
      "columns": 3,
      "gutter": 7,
      "justify": false,
@@ -3399,17 +3828,102 @@
      "font": "body",
      "indent": true,
      "gap": 0.9,
+     "color": "ink",
+     "hyphens": false
+    }
+   ]
+  },
+  {
+   "id": "7v3yyp920pp",
+   "blocks": [
+    {
+     "id": "b9193pbp0p8",
+     "type": "folio",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 7,
+     "locked": false,
+     "left": "The World Post",
+     "center": "Everybody did it",
+     "right": "{Destination} {page}",
+     "size": 8.4,
+     "style": "poster",
+     "rule": "top",
      "color": "ink"
     },
     {
-     "id": "qyht10kaml6",
-     "type": "body",
+     "id": "z3shu5t10p8",
+     "type": "image",
      "x": 10,
-     "y": 458.5,
-     "w": 312,
+     "y": 18,
+     "w": 134,
+     "h": 447,
+     "locked": false,
+     "src": "issues/005-iceland/images/n11-matches.svg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 6432,
+     "naturalH": 21440
+    },
+    {
+     "id": "f059xb6a0pp",
+     "type": "headline",
+     "x": 146,
+     "y": 20,
+     "w": 176,
+     "h": 150,
+     "locked": false,
+     "text": "Three men\nblew up the\ndam. A hundred\nand thirteen\nsaid they had.",
+     "size": 75,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 1.03,
+     "color": "ink",
+     "fit": false
+    },
+    {
+     "id": "0lidjguc0pp",
+     "type": "body",
+     "x": 146,
+     "y": 178,
+     "w": 176,
+     "h": 282,
+     "locked": false,
+     "text": "They had brought shovels. On the evening of 25 August 1970 a crowd of neighbours stood on a small dam in the north of Iceland, where the river Laxá leaves the lake Mývatn, and took it apart by hand. Then they struck concrete. But there was dynamite lying about. It belonged to the power company. Around midnight, by one account, the dam went up. The film about it is called Hvellur: Bang.\nNobody was hurt. In a way it was the wrong dam. The one they feared had not been built yet. The town of Akureyri and the state wanted cheap electricity for the north, and planned a wall up to 57 metres high farther down the river, which would have put a valley under water. Men from the company had driven from farm to farm with the dates by which people must be gone.\nThe farmers had sued, and written, and driven to Akureyri in a great convoy. The small dam was an easy target, one of them said: it had been built without the permits.\nMany people were questioned. In the end 113 of them said that they had done it. Sixty-five were given suspended sentences. There were fines as well. They were never collected.\nBut who had set the charge? Nobody told the police that. It came out in January 2013, with the film: three men. Two were dead. The third, Arngrímur Geirsson, was asked whether history had proved them right. “I am not going to judge how large a part this one event had in it,” he said, “but people’s whole way of thinking about these things has changed a great deal. Though not enough.”\nThe big dam was never built. River and lake have been protected by law since 1974, and the valley is still farmed. Inside the rock there is a hall, blasted for a turbine that never came. It stands empty.",
+     "size": 17.6,
+     "leading": 1.33,
+     "columns": 2,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "ink",
+     "hyphens": false
+    },
+    {
+     "id": "pllyy2hc0pp",
+     "type": "body",
+     "x": 146,
+     "y": 459,
+     "w": 90,
      "h": 5,
      "locked": false,
-     "text": "Our drawing: men, snow and aeroplane are to one scale.",
+     "text": "113 matches. Three are lit.",
      "size": 9.4,
      "leading": 1.35,
      "columns": 1,
@@ -3427,132 +3941,10 @@
    ]
   },
   {
-   "id": "8uhk6qe2mld",
+   "id": "9dfnisn10pw",
    "blocks": [
     {
-     "id": "ow3zygtlml6",
-     "type": "folio",
-     "x": 10,
-     "y": 10,
-     "w": 312,
-     "h": 7,
-     "locked": false,
-     "left": "The World Post",
-     "center": "Everybody did it",
-     "right": "{Destination} {page}",
-     "size": 8.4,
-     "style": "poster",
-     "rule": "top",
-     "color": "ink"
-    },
-    {
-     "id": "vc491tprml6",
-     "type": "box",
-     "x": 10,
-     "y": 18,
-     "w": 312,
-     "h": 447,
-     "locked": false,
-     "fill": "#141211",
-     "fillAccent": false,
-     "shape": "rect",
-     "border": 0,
-     "borderColor": "ink",
-     "pattern": "none",
-     "frame": "none"
-    },
-    {
-     "id": "hhyml9ttml6",
-     "type": "image",
-     "x": 10,
-     "y": 18,
-     "w": 122,
-     "h": 447,
-     "locked": false,
-     "src": "issues/005-iceland/images/n11-matches.svg",
-     "fit": "cover",
-     "posX": 50,
-     "posY": 50,
-     "caption": "",
-     "credit": "",
-     "border": 0,
-     "treatment": "none",
-     "captionSize": 8,
-     "showCaption": false,
-     "naturalW": 5856,
-     "naturalH": 21424
-    },
-    {
-     "id": "d01asbw6mld",
-     "type": "headline",
-     "x": 138,
-     "y": 24,
-     "w": 181,
-     "h": 150,
-     "locked": false,
-     "text": "Three men\nblew up the\ndam. A hundred\nand thirteen\nsaid they had.",
-     "size": 77,
-     "align": "left",
-     "font": "headline",
-     "weight": 700,
-     "italic": false,
-     "upper": false,
-     "leading": 1.02,
-     "color": "#ffffff",
-     "fit": false
-    },
-    {
-     "id": "3ng8n9mrmld",
-     "type": "body",
-     "x": 138,
-     "y": 182,
-     "w": 176,
-     "h": 276,
-     "locked": false,
-     "text": "They had brought shovels. On the evening of 25 August 1970 a crowd of neighbours stood on a small dam in the north of Iceland, where the river Laxá leaves the lake Mývatn, and took it apart by hand. Then they struck concrete. But there was dynamite lying about. It belonged to the power company.\nNobody was hurt. In a way it was the wrong dam. The one they feared had not been built yet. The town of Akureyri and the state wanted cheap electricity for the north, and planned a wall up to 57 metres high farther down the river. It would have put a valley under water. Men from the company had driven from farm to farm with the dates by which people must be gone.\nThe farmers had sued, and written, and driven to Akureyri in a great convoy. The small dam had been built without the permits, one of them said, and so it “lay well for the blow”.\nMany people were questioned. In the end 113 of them said that they had done it. Sixty-five were given suspended sentences. There were fines as well. They were never collected.\nBut who had set the charge? Nobody told the police that. It came out in January 2013, with a film: three men. Two were dead. The third, Arngrímur Geirsson, was asked whether history had proved them right. “I am not going to judge how large a part this one event had in it,” he said, “but people’s whole way of thinking about these things has changed a great deal. Though not enough.”\nThe big dam was never built. In the rock there is a hall, blasted for a second turbine, that has stood empty ever since. River and lake have been protected by law since 1974, and the valley is still farmed. The argument is alive too. In 2024 a company that wants to build a small power station on the next river asked the people of the district: 57 in a hundred were for it, 24 against.",
-     "size": 17.2,
-     "leading": 1.32,
-     "columns": 2,
-     "gutter": 7,
-     "justify": false,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "body",
-     "indent": true,
-     "gap": 0.9,
-     "color": "#ffffff"
-    },
-    {
-     "id": "uaxywp5jmld",
-     "type": "body",
-     "x": 110.5,
-     "y": 446,
-     "w": 26,
-     "h": 10,
-     "locked": false,
-     "text": "113 matches.\nThree are lit.",
-     "size": 9.4,
-     "leading": 1.35,
-     "columns": 1,
-     "gutter": 7,
-     "justify": false,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "label",
-     "indent": false,
-     "gap": 0,
-     "color": "#ffffff",
-     "hyphens": false
-    }
-   ]
-  },
-  {
-   "id": "rgb9qbeqmlf",
-   "blocks": [
-    {
-     "id": "mncwgn1kmld",
+     "id": "k4f6hdez0pp",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3568,7 +3960,7 @@
      "color": "ink"
     },
     {
-     "id": "63gepaixmld",
+     "id": "msoshaxi0pp",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -3584,7 +3976,7 @@
      "frame": "none"
     },
     {
-     "id": "9lnzd811mld",
+     "id": "y5yyw4no0pp",
      "type": "headline",
      "x": 18,
      "y": 22,
@@ -3603,7 +3995,7 @@
      "fit": false
     },
     {
-     "id": "xmx82wwtmld",
+     "id": "3esvwnai0pp",
      "type": "image",
      "x": 18,
      "y": 100,
@@ -3624,7 +4016,7 @@
      "naturalH": 16779
     },
     {
-     "id": "6ddmuu33mlf",
+     "id": "4i64f9j50pw",
      "type": "headline",
      "x": 145,
      "y": 95.5,
@@ -3643,7 +4035,7 @@
      "fit": false
     },
     {
-     "id": "ex0ojylamlf",
+     "id": "0iuupcn20pw",
      "type": "headline",
      "x": 145,
      "y": 216.5,
@@ -3662,7 +4054,7 @@
      "fit": false
     },
     {
-     "id": "9dny52slmlf",
+     "id": "zguc1vwy0pw",
      "type": "headline",
      "x": 145,
      "y": 337.5,
@@ -3681,7 +4073,7 @@
      "fit": false
     },
     {
-     "id": "qxder9rumlf",
+     "id": "at2b9ksz0pw",
      "type": "headline",
      "x": 146.3,
      "y": 121,
@@ -3700,7 +4092,7 @@
      "fit": false
     },
     {
-     "id": "4srmc7wamlf",
+     "id": "28dfb1g30pw",
      "type": "headline",
      "x": 146.3,
      "y": 242,
@@ -3719,7 +4111,7 @@
      "fit": false
     },
     {
-     "id": "dmkm3rkwmlf",
+     "id": "gnujazlo0pw",
      "type": "headline",
      "x": 146.3,
      "y": 363,
@@ -3738,7 +4130,7 @@
      "fit": false
     },
     {
-     "id": "8y4mb0ivmlf",
+     "id": "9j8lwdvr0pw",
      "type": "body",
      "x": 204,
      "y": 97.5,
@@ -3762,10 +4154,10 @@
    ]
   },
   {
-   "id": "edhbt5kxmmr",
+   "id": "c8c3w6of0r9",
    "blocks": [
     {
-     "id": "pj06d0a8mlf",
+     "id": "4y3jen8a0pw",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3781,7 +4173,7 @@
      "color": "ink"
     },
     {
-     "id": "gt5wyr1kmlf",
+     "id": "auc1todm0pw",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -3802,7 +4194,7 @@
      "naturalH": 1618
     },
     {
-     "id": "mistf828mlu",
+     "id": "smpw7ovj0qe",
      "type": "headline",
      "x": 183,
      "y": 17,
@@ -3821,7 +4213,7 @@
      "fit": false
     },
     {
-     "id": "zrdgo50qmlu",
+     "id": "6a96fb0u0qe",
      "type": "image",
      "x": 183,
      "y": 118,
@@ -3842,7 +4234,7 @@
      "naturalH": 552
     },
     {
-     "id": "3l5xruacmly",
+     "id": "fr8m0nch0qi",
      "type": "body",
      "x": 183,
      "y": 183,
@@ -3865,7 +4257,7 @@
      "hyphens": false
     },
     {
-     "id": "i2mwffm7mly",
+     "id": "vmim8mxq0qi",
      "type": "body",
      "x": 235,
      "y": 116,
@@ -3888,7 +4280,7 @@
      "hyphens": true
     },
     {
-     "id": "jl8x8rkcmly",
+     "id": "ukce6lp70qi",
      "type": "image",
      "x": 10,
      "y": 201,
@@ -3909,7 +4301,7 @@
      "naturalH": 810
     },
     {
-     "id": "ws5v29dmmm3",
+     "id": "5lcpkzy20qn",
      "type": "image",
      "x": 73.2,
      "y": 201,
@@ -3930,7 +4322,7 @@
      "naturalH": 822
     },
     {
-     "id": "frhr89i4mma",
+     "id": "q2w8ncl70qt",
      "type": "image",
      "x": 136.4,
      "y": 201,
@@ -3951,7 +4343,7 @@
      "naturalH": 823
     },
     {
-     "id": "gvx44zajmmg",
+     "id": "d8cz4cg40qy",
      "type": "image",
      "x": 199.60000000000002,
      "y": 201,
@@ -3972,7 +4364,7 @@
      "naturalH": 820
     },
     {
-     "id": "b3t9bfb7mml",
+     "id": "y8yroikk0r3",
      "type": "image",
      "x": 262.8,
      "y": 201,
@@ -3993,7 +4385,7 @@
      "naturalH": 813
     },
     {
-     "id": "hmvrwtijmmr",
+     "id": "me1s5dmy0r9",
      "type": "body",
      "x": 10,
      "y": 269,
@@ -4016,7 +4408,7 @@
      "hyphens": true
     },
     {
-     "id": "oh11zh7cmmr",
+     "id": "kf90zpis0r9",
      "type": "rule",
      "x": 10,
      "y": 425,
@@ -4029,7 +4421,7 @@
      "color": "#141211"
     },
     {
-     "id": "md2r49mwmmr",
+     "id": "kd73rw6h0r9",
      "type": "body",
      "x": 10,
      "y": 429,
@@ -4054,10 +4446,10 @@
    ]
   },
   {
-   "id": "3zzlonqkmnb",
+   "id": "n0d4euqy0rs",
    "blocks": [
     {
-     "id": "g643mxo6mmr",
+     "id": "i8k1im9w0r9",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -4065,7 +4457,7 @@
      "h": 7,
      "locked": false,
      "left": "The World Post",
-     "center": "A dinner to remember",
+     "center": "Two dinners from the sagas",
      "right": "{Destination} {page}",
      "size": 8.4,
      "style": "poster",
@@ -4073,7 +4465,7 @@
      "color": "ink"
     },
     {
-     "id": "0ksz7pokmmr",
+     "id": "xsl33t680r9",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -4094,7 +4486,7 @@
      "naturalH": 9132
     },
     {
-     "id": "wky60i7ymn8",
+     "id": "iehwdhaz0rp",
      "type": "headline",
      "x": 10,
      "y": 209,
@@ -4113,17 +4505,17 @@
      "fit": false
     },
     {
-     "id": "vg7i2yfmmn8",
+     "id": "myiqvmi50rp",
      "type": "body",
      "x": 10,
-     "y": 264,
-     "w": 312,
-     "h": 108,
+     "y": 263,
+     "w": 205.7,
+     "h": 86,
      "locked": false,
-     "text": "It is a hungry year in Iceland. Gunnar, a great man with a bow, has fed all who came to him until he has nothing left himself. He rides to a rich farmer to buy hay and food. The man has both, and will sell him neither. He sells him a slave instead.\nGunnar’s wife, Hallgerður, sends the slave back by night. He is to steal two horse-loads of food, butter and cheese among it, and burn the storehouse. On the way home his shoe-thong snaps. He mends it with his knife, and leaves knife and belt lying on the path.\nGunnar sits down to eat with guests. Cheese is brought in, and he knows there was none in the house. He asks where it came from. “It is no man’s business to trouble himself with housekeeping,” she says. In front of them all he slaps her face. She says she will remember that slap, and pay it back if she can.\nThen the knife is found. A clever man sends women round the farms with small gifts, to see what they are given in return. People, he says, first give away what they have stolen. Hallgerður is the most generous of all. She gives them cheese, in great slices. He asks for the farmer’s own cheese mould, and lays them in. They fit. It is a whole cheese.\nYears pass, and there are killings. At last Gunnar’s enemies come to his house. He keeps them off with his bow, until one of them cuts the string. He asks Hallgerður for two locks of her hair, to twist a new one.\n“Does aught lie on it?” she says. “My life lies on it.” Then, she says, she will call to his mind that slap on the face. “I will ask thee no more for this,” says Gunnar. He wounds eight more men before they kill him.\nSo it stands in Njáls saga, written more than seven hundred years ago about people who lived long before.",
+     "text": "It is a hungry year in Iceland, says Njáls saga, written more than seven hundred years ago. Gunnar, a great man with a bow, has fed all who came to him until nothing is left. He rides to a rich farmer to buy hay and food. The man will sell him neither. He sells him a slave.\nGunnar’s wife, Hallgerður, sends the slave back by night to steal butter and cheese and burn the storehouse. On the way home his shoe-thong snaps. He mends it with his knife, and leaves the knife lying there with his belt.\nGunnar sits down to eat with guests. Cheese is brought in, and he knows there was none in the house. He slaps his wife in front of them all. She will remember that, she says, and pay it back if she can.\nThen the knife is found. A clever man sends women round the farms with small gifts. People, he says, first give away what they have stolen. Hallgerður gives them cheese, in great slices. He lays them in the farmer’s own mould. It is a whole cheese.",
      "size": 14.6,
      "leading": 1.31,
-     "columns": 3,
+     "columns": 2,
      "gutter": 7,
      "justify": false,
      "dropcap": false,
@@ -4132,13 +4524,79 @@
      "font": "body",
      "indent": true,
      "gap": 0,
-     "color": "ink"
+     "color": "ink",
+     "hyphens": false
     },
     {
-     "id": "b7mljdznmn8",
+     "id": "648k4x9h0rp",
+     "type": "body",
+     "x": 222.7,
+     "y": 263,
+     "w": 99.3,
+     "h": 36,
+     "locked": false,
+     "text": "Years pass, and there are killings. At last Gunnar’s enemies come to his house. He keeps them off with his bow, until one of them cuts the string. He asks Hallgerður for two locks of her hair, to twist a new one.",
+     "size": 14.6,
+     "leading": 1.31,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0,
+     "color": "ink",
+     "hyphens": false
+    },
+    {
+     "id": "8reg5fud0rp",
+     "type": "headline",
+     "x": 222.7,
+     "y": 298,
+     "w": 99.3,
+     "h": 24,
+     "locked": false,
+     "text": "“Does aught lie on it?”\n“My life lies on it.”",
+     "size": 25.5,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 1.1,
+     "color": "#B5121B",
+     "fit": false
+    },
+    {
+     "id": "164hyssr0rp",
+     "type": "body",
+     "x": 222.7,
+     "y": 321,
+     "w": 99.3,
+     "h": 28,
+     "locked": false,
+     "text": "Then, she says, she will call to his mind that slap on the face. “I will ask thee no more for this,” says Gunnar. He wounds eight more men before they kill him.",
+     "size": 14.6,
+     "leading": 1.31,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0,
+     "color": "ink",
+     "hyphens": false
+    },
+    {
+     "id": "4qf7jxxb0rp",
      "type": "rule",
      "x": 10,
-     "y": 377,
+     "y": 353,
      "w": 312,
      "h": 1,
      "locked": false,
@@ -4148,15 +4606,15 @@
      "color": "#141211"
     },
     {
-     "id": "xdflmkl8mn8",
+     "id": "4tm8x7rc0rp",
      "type": "headline",
      "x": 10,
-     "y": 380.5,
-     "w": 206,
-     "h": 12,
+     "y": 357,
+     "w": 210,
+     "h": 13,
      "locked": false,
-     "text": "The host said he had no beer. His daughter knew better.",
-     "size": 25,
+     "text": "The host lied about the beer. It cost him his beard.",
+     "size": 26.5,
      "align": "left",
      "font": "headline",
      "weight": 700,
@@ -4167,16 +4625,16 @@
      "fit": false
     },
     {
-     "id": "rwk5p4k5mn8",
+     "id": "afg3b0ed0rp",
      "type": "body",
      "x": 10,
-     "y": 395,
-     "w": 203,
-     "h": 70,
+     "y": 372,
+     "w": 205.7,
+     "h": 92,
      "locked": false,
-     "text": "In Egil’s saga the poet Egil, on a journey to Sweden, comes over a ridge in deep snow, worn out and very thirsty. His host is sorry: there is no beer. He puts down big bowls of skyr, the curds that Iceland still eats, and Egil drinks most of it.\nThe mistress whispers to her daughter, who is ten or eleven. The girl crosses the hall and says a verse. Mother sends word: go easy on your stomach. There is much better coming. Her father hits her for it.\nThen in comes the meat, and after it the strongest ale.",
-     "size": 15.6,
-     "leading": 1.34,
+     "text": "The poet Egil comes over a ridge in deep snow, worn out and very thirsty. The farmer who takes him in is called Ármóðr Beard. He is sorry, he says: he has no beer. He puts down big bowls of curds instead. Then the daughter, who is ten or eleven, comes over with a verse from her mother: go easy on your stomach, there is much better coming. Her father hits her.\nIn comes the meat, and after it the strongest ale. Every horn must be emptied, and fast. Egil drinks his friends’ share as well. Then he walks across the floor, takes the farmer by the shoulders, and is sick in his eyes, his nose and his mouth. For that, they tell him, a man should go outside. He is only doing as the farmer does, says Egil: “He is spewing with all his might, no less than I.” He sits down and asks for more.\nIn the morning he comes with his sword. Wife and daughter beg for the man’s life. For their sakes Egil takes only the beard. And an eye.\nSo it stands in Egil’s saga. Its English translator of 1893 wrote that Egil “spat in his face”.",
+     "size": 14.6,
+     "leading": 1.31,
      "columns": 2,
      "gutter": 7,
      "justify": false,
@@ -4186,14 +4644,15 @@
      "font": "body",
      "indent": true,
      "gap": 0,
-     "color": "ink"
+     "color": "ink",
+     "hyphens": false
     },
     {
-     "id": "4e1nfp1tmn8",
+     "id": "hidjsqwv0rp",
      "type": "body",
-     "x": 229,
-     "y": 381.5,
-     "w": 93,
+     "x": 222.7,
+     "y": 358.5,
+     "w": 99,
      "h": 6,
      "locked": false,
      "text": "MAY 2027, REYKJAVÍK",
@@ -4212,15 +4671,15 @@
      "hyphens": false
     },
     {
-     "id": "tt389yfymn8",
+     "id": "pa07bej80rp",
      "type": "headline",
-     "x": 229,
-     "y": 386.5,
-     "w": 93,
+     "x": 222.7,
+     "y": 363.5,
+     "w": 99,
      "h": 10,
      "locked": false,
-     "text": "The month night goes out",
-     "size": 23.4,
+     "text": "The month the night disappears",
+     "size": 22,
      "align": "left",
      "font": "headline",
      "weight": 700,
@@ -4231,12 +4690,12 @@
      "fit": false
     },
     {
-     "id": "16p9u6fomn8",
+     "id": "bop6vm5t0rp",
      "type": "image",
-     "x": 229,
-     "y": 399,
-     "w": 93,
-     "h": 49,
+     "x": 222.7,
+     "y": 378,
+     "w": 99.3,
+     "h": 70,
      "locked": false,
      "src": "issues/005-iceland/images/n14-night.svg",
      "fit": "cover",
@@ -4248,14 +4707,14 @@
      "treatment": "none",
      "captionSize": 8,
      "showCaption": false,
-     "naturalW": 4464,
-     "naturalH": 2349
+     "naturalW": 4766,
+     "naturalH": 3357
     },
     {
-     "id": "po9ix5exmnb",
+     "id": "cs5ojk400rs",
      "type": "body",
-     "x": 229,
-     "y": 399.3,
+     "x": 222.7,
+     "y": 373.9,
      "w": 10,
      "h": 5,
      "locked": false,
@@ -4275,10 +4734,10 @@
      "hyphens": false
     },
     {
-     "id": "rpwxdb1mmnb",
+     "id": "o7w7su7l0rs",
      "type": "body",
-     "x": 229,
-     "y": 409.9,
+     "x": 222.7,
+     "y": 395.9,
      "w": 10,
      "h": 5,
      "locked": false,
@@ -4298,10 +4757,10 @@
      "hyphens": false
     },
     {
-     "id": "kkvzhvcnmnb",
+     "id": "sgnii5e00rs",
      "type": "body",
-     "x": 229,
-     "y": 424.9,
+     "x": 222.7,
+     "y": 417.9,
      "w": 10,
      "h": 5,
      "locked": false,
@@ -4321,9 +4780,9 @@
      "hyphens": false
     },
     {
-     "id": "8ftxbe46mnb",
+     "id": "1e4bngoz0rs",
      "type": "body",
-     "x": 229,
+     "x": 222.7,
      "y": 439.9,
      "w": 10,
      "h": 5,
@@ -4344,10 +4803,10 @@
      "hyphens": false
     },
     {
-     "id": "mr23l3cemnb",
+     "id": "m1egsxjz0rs",
      "type": "body",
-     "x": 240,
-     "y": 444.6,
+     "x": 233.7,
+     "y": 444.4,
      "w": 14,
      "h": 5,
      "locked": false,
@@ -4364,14 +4823,15 @@
      "indent": false,
      "gap": 0,
      "color": "ink",
-     "hyphens": false
+     "hyphens": false,
+     "align": "left"
     },
     {
-     "id": "eged3nchmnb",
+     "id": "j3c0jrnl0rs",
      "type": "body",
-     "x": 264.6,
-     "y": 444.6,
-     "w": 14,
+     "x": 256.25967741935483,
+     "y": 444.4,
+     "w": 9,
      "h": 5,
      "locked": false,
      "text": "10",
@@ -4387,14 +4847,15 @@
      "indent": false,
      "gap": 0,
      "color": "ink",
-     "hyphens": false
+     "hyphens": false,
+     "align": "center"
     },
     {
-     "id": "i3r1uiaumnb",
+     "id": "nhinm2la0rs",
      "type": "body",
-     "x": 291,
-     "y": 444.6,
-     "w": 14,
+     "x": 284.7435483870968,
+     "y": 444.4,
+     "w": 9,
      "h": 5,
      "locked": false,
      "text": "20",
@@ -4410,14 +4871,15 @@
      "indent": false,
      "gap": 0,
      "color": "ink",
-     "hyphens": false
+     "hyphens": false,
+     "align": "center"
     },
     {
-     "id": "0diypxshmnb",
+     "id": "x8dpgzvq0rs",
      "type": "body",
-     "x": 316,
-     "y": 444.6,
-     "w": 6,
+     "x": 314.47580645161287,
+     "y": 444.4,
+     "w": 9,
      "h": 5,
      "locked": false,
      "text": "31",
@@ -4433,18 +4895,19 @@
      "indent": false,
      "gap": 0,
      "color": "ink",
-     "hyphens": false
+     "hyphens": false,
+     "align": "center"
     },
     {
-     "id": "ozd04z9jmnb",
+     "id": "md4p87hd0rs",
      "type": "body",
-     "x": 229,
+     "x": 222.7,
      "y": 450,
-     "w": 93,
-     "h": 15,
+     "w": 99,
+     "h": 14.8,
      "locked": false,
      "text": "Each bar is a night. Black: too dark to read outdoors. Grey: the sun is down, but it is still light. The last black ends before two in the morning on the 19th.",
-     "size": 9.6,
+     "size": 9.4,
      "leading": 1.35,
      "columns": 1,
      "gutter": 7,
@@ -4461,10 +4924,10 @@
    ]
   },
   {
-   "id": "v4cihzvxmnf",
+   "id": "sozlzkza0rw",
    "blocks": [
     {
-     "id": "v6w5a4semnb",
+     "id": "b582zun20rs",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -4480,7 +4943,7 @@
      "color": "ink"
     },
     {
-     "id": "ozm2d92jmnb",
+     "id": "trq5cvp20rs",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -4496,7 +4959,7 @@
      "frame": "none"
     },
     {
-     "id": "dqnct9kcmnb",
+     "id": "clwtgx540rs",
      "type": "headline",
      "x": 18,
      "y": 23,
@@ -4515,7 +4978,7 @@
      "fit": false
     },
     {
-     "id": "jmw2n3vamnb",
+     "id": "kz9rvh5r0rs",
      "type": "body",
      "x": 208,
      "y": 26,
@@ -4537,7 +5000,7 @@
      "color": "ink"
     },
     {
-     "id": "a4lcz420mnb",
+     "id": "lohd4jyw0rs",
      "type": "image",
      "x": 10,
      "y": 143,
@@ -4558,7 +5021,7 @@
      "naturalH": 4742
     },
     {
-     "id": "kbsf58iimnf",
+     "id": "w2u4spj90rw",
      "type": "box",
      "x": 14,
      "y": 228.2,
@@ -4574,7 +5037,7 @@
      "frame": "none"
     },
     {
-     "id": "7p3axs96mnf",
+     "id": "o5o6xuxy0rw",
      "type": "headline",
      "x": 16,
      "y": 229.2,
@@ -4593,7 +5056,7 @@
      "fit": false
     },
     {
-     "id": "y6swxetpmnf",
+     "id": "d3ht28yd0rw",
      "type": "rule",
      "x": 25,
      "y": 237.4,
@@ -4606,7 +5069,7 @@
      "color": "#141211"
     },
     {
-     "id": "8xg477c6mnf",
+     "id": "a625qs310rw",
      "type": "box",
      "x": 76,
      "y": 228.2,
@@ -4622,7 +5085,7 @@
      "frame": "none"
     },
     {
-     "id": "5o63rdutmnf",
+     "id": "5h5nz25b0rw",
      "type": "headline",
      "x": 78,
      "y": 229.2,
@@ -4641,7 +5104,7 @@
      "fit": false
     },
     {
-     "id": "bbklice0mnf",
+     "id": "24fld3ou0rw",
      "type": "rule",
      "x": 87,
      "y": 237.4,
@@ -4654,7 +5117,7 @@
      "color": "#141211"
     },
     {
-     "id": "ohbqalq6mnf",
+     "id": "umqfw8ci0rw",
      "type": "box",
      "x": 138,
      "y": 228.2,
@@ -4670,7 +5133,7 @@
      "frame": "none"
     },
     {
-     "id": "44ay2ptjmnf",
+     "id": "d3x5gglb0rw",
      "type": "headline",
      "x": 140,
      "y": 229.2,
@@ -4689,7 +5152,7 @@
      "fit": false
     },
     {
-     "id": "zj7qips9mnf",
+     "id": "a2esagw80rw",
      "type": "rule",
      "x": 149,
      "y": 237.4,
@@ -4702,7 +5165,7 @@
      "color": "#141211"
     },
     {
-     "id": "ds5rv7y5mnf",
+     "id": "lmqzsjb00rw",
      "type": "box",
      "x": 200,
      "y": 228.2,
@@ -4718,7 +5181,7 @@
      "frame": "none"
     },
     {
-     "id": "5zynupkbmnf",
+     "id": "2w0hoxwj0rw",
      "type": "headline",
      "x": 202,
      "y": 229.2,
@@ -4737,7 +5200,7 @@
      "fit": false
     },
     {
-     "id": "jrbeejm0mnf",
+     "id": "37c44qle0rw",
      "type": "rule",
      "x": 211,
      "y": 237.4,
@@ -4750,7 +5213,7 @@
      "color": "#141211"
     },
     {
-     "id": "9fpszatymnf",
+     "id": "t017c5mn0rw",
      "type": "box",
      "x": 262,
      "y": 228.2,
@@ -4766,7 +5229,7 @@
      "frame": "none"
     },
     {
-     "id": "xy5ylc98mnf",
+     "id": "hsfnr4cy0rw",
      "type": "headline",
      "x": 264,
      "y": 229.2,
@@ -4785,7 +5248,7 @@
      "fit": false
     },
     {
-     "id": "nfhrdl3amnf",
+     "id": "g8ypctd00rw",
      "type": "rule",
      "x": 273,
      "y": 237.4,
@@ -4798,7 +5261,7 @@
      "color": "#141211"
     },
     {
-     "id": "b9ewp67jmnf",
+     "id": "0hystafe0rw",
      "type": "headline",
      "x": 18,
      "y": 247,
@@ -4817,7 +5280,7 @@
      "fit": false
     },
     {
-     "id": "ouo387tkmnf",
+     "id": "1q6ly1g70rw",
      "type": "body",
      "x": 18,
      "y": 259,
@@ -4839,7 +5302,7 @@
      "color": "ink"
     },
     {
-     "id": "s9k39uttmnf",
+     "id": "a5v9u0m70rw",
      "type": "headline",
      "x": 18,
      "y": 296,
@@ -4858,7 +5321,7 @@
      "fit": false
     },
     {
-     "id": "ei6ai72amnf",
+     "id": "hfspu7b50rw",
      "type": "body",
      "x": 18,
      "y": 308,
@@ -4880,7 +5343,7 @@
      "color": "ink"
     },
     {
-     "id": "0q6fttkamnf",
+     "id": "06kbpqiv0rw",
      "type": "headline",
      "x": 18,
      "y": 374,
@@ -4899,7 +5362,7 @@
      "fit": false
     },
     {
-     "id": "icychri2mnf",
+     "id": "ok5dl1uk0rw",
      "type": "box",
      "x": 172,
      "y": 249,
@@ -4915,7 +5378,7 @@
      "frame": "none"
     },
     {
-     "id": "t2iaye7pmnf",
+     "id": "7b8pk7bl0rw",
      "type": "headline",
      "x": 180,
      "y": 253,
@@ -4934,7 +5397,7 @@
      "fit": false
     },
     {
-     "id": "zr3iyvpgmnf",
+     "id": "j0ot1a680rw",
      "type": "headline",
      "x": 180,
      "y": 266.5,
@@ -4953,7 +5416,7 @@
      "fit": false
     },
     {
-     "id": "ypla5v5wmnf",
+     "id": "7n5hs1yo0rw",
      "type": "headline",
      "x": 180,
      "y": 276.5,
@@ -4972,7 +5435,7 @@
      "fit": false
     },
     {
-     "id": "4l7tk83gmnf",
+     "id": "nf0795v10rw",
      "type": "headline",
      "x": 180,
      "y": 296,
@@ -4991,7 +5454,7 @@
      "fit": false
     },
     {
-     "id": "5wfco1fumnf",
+     "id": "a2grjuee0rw",
      "type": "headline",
      "x": 180,
      "y": 332,
@@ -5010,7 +5473,7 @@
      "fit": false
     },
     {
-     "id": "hmw75oe3mnf",
+     "id": "ggalxdlg0rw",
      "type": "headline",
      "x": 180,
      "y": 376.5,
@@ -5029,7 +5492,7 @@
      "fit": false
     },
     {
-     "id": "4o6gff15mnf",
+     "id": "jwy2a4ox0rw",
      "type": "headline",
      "x": 180,
      "y": 385.5,
@@ -5048,7 +5511,7 @@
      "fit": false
     },
     {
-     "id": "bk8oh62pmnf",
+     "id": "svf90qpe0rw",
      "type": "body",
      "x": 180,
      "y": 400,
@@ -5071,7 +5534,7 @@
      "hyphens": false
     },
     {
-     "id": "7841cqftmnf",
+     "id": "pyibhwim0rw",
      "type": "body",
      "x": 18,
      "y": 389,
@@ -5093,7 +5556,7 @@
      "color": "ink"
     },
     {
-     "id": "4c86sew8mnf",
+     "id": "4enr0vko0rw",
      "type": "rule",
      "x": 18,
      "y": 398.4,
@@ -5106,7 +5569,7 @@
      "color": "#141211"
     },
     {
-     "id": "7u8t7zrmmnf",
+     "id": "wljsykes0rw",
      "type": "body",
      "x": 91,
      "y": 389,
@@ -5128,7 +5591,7 @@
      "color": "ink"
     },
     {
-     "id": "7ok0e88omnf",
+     "id": "fqyt42pp0rw",
      "type": "rule",
      "x": 91,
      "y": 398.4,
@@ -5141,7 +5604,7 @@
      "color": "#141211"
     },
     {
-     "id": "rpps0g9hmnf",
+     "id": "ae2asv8u0rw",
      "type": "body",
      "x": 18,
      "y": 400.4,
@@ -5163,7 +5626,7 @@
      "color": "ink"
     },
     {
-     "id": "bitezobfmnf",
+     "id": "nigztuay0rw",
      "type": "rule",
      "x": 18,
      "y": 409.79999999999995,
@@ -5176,7 +5639,7 @@
      "color": "#141211"
     },
     {
-     "id": "nlrwwfdbmnf",
+     "id": "fyyoinpr0rw",
      "type": "body",
      "x": 91,
      "y": 400.4,
@@ -5198,7 +5661,7 @@
      "color": "ink"
     },
     {
-     "id": "kg5ja7qxmnf",
+     "id": "8zmh6fmq0rw",
      "type": "rule",
      "x": 91,
      "y": 409.79999999999995,
@@ -5211,7 +5674,7 @@
      "color": "#141211"
     },
     {
-     "id": "pzf93m8kmnf",
+     "id": "wxqqfyse0rw",
      "type": "body",
      "x": 18,
      "y": 411.8,
@@ -5233,7 +5696,7 @@
      "color": "ink"
     },
     {
-     "id": "i9n9xwshmnf",
+     "id": "9z01cgk70rw",
      "type": "rule",
      "x": 18,
      "y": 421.2,
@@ -5246,7 +5709,7 @@
      "color": "#141211"
     },
     {
-     "id": "zidkex2smnf",
+     "id": "exhmissv0rw",
      "type": "body",
      "x": 91,
      "y": 411.8,
@@ -5268,7 +5731,7 @@
      "color": "ink"
     },
     {
-     "id": "a388yf5kmnf",
+     "id": "0ysm4zse0rw",
      "type": "rule",
      "x": 91,
      "y": 421.2,
@@ -5281,7 +5744,7 @@
      "color": "#141211"
     },
     {
-     "id": "lymrj9b7mnf",
+     "id": "e23cci0j0rw",
      "type": "body",
      "x": 18,
      "y": 423.2,
@@ -5303,7 +5766,7 @@
      "color": "ink"
     },
     {
-     "id": "9dgckdoimnf",
+     "id": "95swtu5j0rw",
      "type": "rule",
      "x": 18,
      "y": 432.59999999999997,
@@ -5316,7 +5779,7 @@
      "color": "#141211"
     },
     {
-     "id": "vh31outwmnf",
+     "id": "gtpi2i0p0rw",
      "type": "body",
      "x": 91,
      "y": 423.2,
@@ -5338,7 +5801,7 @@
      "color": "ink"
     },
     {
-     "id": "47bciafumnf",
+     "id": "ji7o9evg0rw",
      "type": "rule",
      "x": 91,
      "y": 432.59999999999997,
@@ -5351,7 +5814,7 @@
      "color": "#141211"
     },
     {
-     "id": "cl4tf4i6mnf",
+     "id": "ijzm5lzv0rw",
      "type": "body",
      "x": 18,
      "y": 439,
@@ -5377,10 +5840,10 @@
    ]
   },
   {
-   "id": "h1l4yrfdmnl",
+   "id": "e8t3c7gv0s2",
    "blocks": [
     {
-     "id": "otxzhv0smnf",
+     "id": "xv6fhzx40rw",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -5396,7 +5859,7 @@
      "color": "ink"
     },
     {
-     "id": "1eegl3fpmnf",
+     "id": "yifs0r9x0rw",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -5417,7 +5880,7 @@
      "naturalH": 10852
     },
     {
-     "id": "b1vjmyg3mnl",
+     "id": "28139trx0s2",
      "type": "body",
      "x": 104,
      "y": 178.6,
@@ -5441,7 +5904,7 @@
      "align": "center"
     },
     {
-     "id": "bvsrss9vmnl",
+     "id": "eraymmsp0s2",
      "type": "headline",
      "x": 18,
      "y": 37,
@@ -5460,7 +5923,7 @@
      "fit": false
     },
     {
-     "id": "rzrs3ejnmnl",
+     "id": "u08f5ebn0s2",
      "type": "headline",
      "x": 235,
      "y": 37,
@@ -5479,7 +5942,7 @@
      "fit": false
     },
     {
-     "id": "kcmqbbdlmnl",
+     "id": "ip3kyzpx0s2",
      "type": "body",
      "x": 18,
      "y": 199,
@@ -5501,7 +5964,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "mrs929pxmnl",
+     "id": "0cqkjjec0s2",
      "type": "headline",
      "x": 10,
      "y": 251,
@@ -5520,7 +5983,7 @@
      "fit": true
     },
     {
-     "id": "aafl198hmnl",
+     "id": "37qkmhsc0s2",
      "type": "headline",
      "x": 10,
      "y": 291,
@@ -5539,7 +6002,7 @@
      "fit": false
     },
     {
-     "id": "c3rp7n1hmnl",
+     "id": "7qaiseoe0s2",
      "type": "headline",
      "x": 117,
      "y": 254,
@@ -5558,7 +6021,7 @@
      "fit": false
     },
     {
-     "id": "m1vdwjnhmnl",
+     "id": "e1lclacu0s2",
      "type": "body",
      "x": 117,
      "y": 284,
@@ -5580,7 +6043,7 @@
      "color": "ink"
     },
     {
-     "id": "ml4p1ic2mnl",
+     "id": "64wvampf0s2",
      "type": "headline",
      "x": 224,
      "y": 254,
@@ -5599,7 +6062,7 @@
      "fit": false
     },
     {
-     "id": "dg58xkxymnl",
+     "id": "isw0xp020s2",
      "type": "body",
      "x": 224,
      "y": 284,
@@ -5621,7 +6084,7 @@
      "color": "ink"
     },
     {
-     "id": "f4rdelszmnl",
+     "id": "ignlvle70s2",
      "type": "body",
      "x": 117,
      "y": 302.5,
@@ -5643,7 +6106,7 @@
      "color": "ink"
     },
     {
-     "id": "tmmyatdgmnl",
+     "id": "iz1stngg0s2",
      "type": "rule",
      "x": 10,
      "y": 314,
@@ -5656,7 +6119,7 @@
      "color": "#141211"
     },
     {
-     "id": "z12q7lh1mnl",
+     "id": "f5ao0djr0s2",
      "type": "headline",
      "x": 10,
      "y": 318,
@@ -5675,7 +6138,7 @@
      "fit": false
     },
     {
-     "id": "aj6lgc4qmnl",
+     "id": "pbiiv9un0s2",
      "type": "body",
      "x": 117,
      "y": 319.5,
@@ -5697,7 +6160,7 @@
      "color": "ink"
     },
     {
-     "id": "v86gpk27mnl",
+     "id": "9i519lfu0s2",
      "type": "body",
      "x": 10,
      "y": 345,
@@ -5720,7 +6183,7 @@
      "weight": 700
     },
     {
-     "id": "l7ay9fiwmnl",
+     "id": "5e7qulba0s2",
      "type": "body",
      "x": 23,
      "y": 345,
@@ -5743,7 +6206,7 @@
      "hyphens": false
     },
     {
-     "id": "o8fkv8mimnl",
+     "id": "4kibb7w90s2",
      "type": "body",
      "x": 10,
      "y": 368.845376,
@@ -5766,7 +6229,7 @@
      "weight": 700
     },
     {
-     "id": "m1sywok7mnl",
+     "id": "a1d0iyae0s2",
      "type": "body",
      "x": 23,
      "y": 368.845376,
@@ -5789,7 +6252,7 @@
      "hyphens": false
     },
     {
-     "id": "wxjvf33xmnl",
+     "id": "hexkp11e0s2",
      "type": "body",
      "x": 10,
      "y": 409.074784,
@@ -5812,7 +6275,7 @@
      "weight": 700
     },
     {
-     "id": "gf1mvtzymnl",
+     "id": "rcg9rowa0s2",
      "type": "body",
      "x": 23,
      "y": 409.074784,
@@ -5835,7 +6298,7 @@
      "hyphens": false
     },
     {
-     "id": "3yew466ymnl",
+     "id": "cfbitxdr0s2",
      "type": "body",
      "x": 10,
      "y": 438.381504,
@@ -5858,7 +6321,7 @@
      "weight": 700
     },
     {
-     "id": "uchrlkxwmnl",
+     "id": "t4q4zn0l0s2",
      "type": "body",
      "x": 23,
      "y": 438.381504,
@@ -5881,7 +6344,7 @@
      "hyphens": false
     },
     {
-     "id": "i433qgrqmnl",
+     "id": "qmnkg50x0s2",
      "type": "body",
      "x": 117,
      "y": 345,
@@ -5904,7 +6367,7 @@
      "weight": 700
     },
     {
-     "id": "arbwq72nmnl",
+     "id": "qs7bfx3g0s2",
      "type": "body",
      "x": 130,
      "y": 345,
@@ -5927,7 +6390,7 @@
      "hyphens": false
     },
     {
-     "id": "usszj06umnl",
+     "id": "pv8ev1nh0s2",
      "type": "body",
      "x": 117,
      "y": 357.922688,
@@ -5950,7 +6413,7 @@
      "weight": 700
     },
     {
-     "id": "gk2wpotlmnl",
+     "id": "ekpojdo80s2",
      "type": "body",
      "x": 130,
      "y": 357.922688,
@@ -5973,7 +6436,7 @@
      "hyphens": false
     },
     {
-     "id": "rijgyq48mnl",
+     "id": "xh926hpj0s2",
      "type": "body",
      "x": 117,
      "y": 387.229408,
@@ -5996,7 +6459,7 @@
      "weight": 700
     },
     {
-     "id": "bd0bkrsymnl",
+     "id": "9vebjref0s2",
      "type": "body",
      "x": 130,
      "y": 387.229408,
@@ -6019,7 +6482,7 @@
      "hyphens": false
     },
     {
-     "id": "v5wpeb26mnl",
+     "id": "qqfotm8l0s2",
      "type": "body",
      "x": 117,
      "y": 405.61343999999997,
@@ -6042,7 +6505,7 @@
      "weight": 700
     },
     {
-     "id": "eg2l3hifmnl",
+     "id": "p9vwzmwy0s2",
      "type": "body",
      "x": 130,
      "y": 405.61343999999997,
@@ -6065,7 +6528,7 @@
      "hyphens": false
     },
     {
-     "id": "ygl0bfofmnl",
+     "id": "z2h0ga2m0s2",
      "type": "body",
      "x": 117,
      "y": 418.53612799999996,
@@ -6088,7 +6551,7 @@
      "weight": 700
     },
     {
-     "id": "9q8h6e7mmnl",
+     "id": "elqfn2ok0s2",
      "type": "body",
      "x": 130,
      "y": 418.53612799999996,
@@ -6111,7 +6574,7 @@
      "hyphens": false
     },
     {
-     "id": "q2ycoum0mnl",
+     "id": "p02nfkvt0s2",
      "type": "body",
      "x": 117,
      "y": 431.45881599999996,
@@ -6134,7 +6597,7 @@
      "weight": 700
     },
     {
-     "id": "dccebkcdmnl",
+     "id": "l09g8ft10s2",
      "type": "body",
      "x": 130,
      "y": 431.45881599999996,
@@ -6157,7 +6620,7 @@
      "hyphens": false
     },
     {
-     "id": "oh3ltzwpmnl",
+     "id": "8jrarifo0s2",
      "type": "body",
      "x": 224,
      "y": 345,
@@ -6180,7 +6643,7 @@
      "weight": 700
     },
     {
-     "id": "8r25v5qdmnl",
+     "id": "knvfdwme0s2",
      "type": "body",
      "x": 237,
      "y": 345,
@@ -6203,7 +6666,7 @@
      "hyphens": false
     },
     {
-     "id": "1m0k99kzmnl",
+     "id": "xfqwr75q0s2",
      "type": "body",
      "x": 224,
      "y": 363.384032,
@@ -6226,7 +6689,7 @@
      "weight": 700
     },
     {
-     "id": "2r0f0nyomnl",
+     "id": "nluiql190s2",
      "type": "body",
      "x": 237,
      "y": 363.384032,
@@ -6249,7 +6712,7 @@
      "hyphens": false
     },
     {
-     "id": "sckmrioymnl",
+     "id": "w5tyj0yi0s2",
      "type": "body",
      "x": 224,
      "y": 381.768064,
@@ -6272,7 +6735,7 @@
      "weight": 700
     },
     {
-     "id": "wv5v9uthmnl",
+     "id": "s136n9oj0s2",
      "type": "body",
      "x": 237,
      "y": 381.768064,
@@ -6295,7 +6758,7 @@
      "hyphens": false
     },
     {
-     "id": "fyzr1jgomnl",
+     "id": "eohsdet60s2",
      "type": "body",
      "x": 224,
      "y": 401.652096,
@@ -6318,7 +6781,7 @@
      "weight": 700
     },
     {
-     "id": "l492kpyymnl",
+     "id": "gsgtwo0o0s2",
      "type": "body",
      "x": 224,
      "y": 407.652096,
@@ -6345,6 +6808,6 @@
  ],
  "library": {
   "key": "005-iceland",
-  "revision": "2026-12-31T17:19:28Z"
+  "revision": "2026-12-31T17:43:52Z"
  }
 }
