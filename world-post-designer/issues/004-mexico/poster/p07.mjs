@@ -1,0 +1,15 @@
+import { fol, flood, head, set, text, note, pic, INK, RED, CREAM, WHITE } from '../../../scripts/poster-kit.mjs';
+// Sources: F. Cervantes de Salazar, Cronica de la Nueva Espana (1560s, printed 1914), book VI, ch. VII-XI, pp. 753-761 ("Montano told me many times"); Cortes, Fourth Letter, 15 October 1524; Montano's own claim, F. A. de Icaza, Conquistadores y pobladores I (1923), no. 87. Notes: research_notes/new-look/E, story 1.
+// Not to say: a basket (Prescott's word: it was a hemp sling); one man alone (two went down, thirteen times); the powder that won Mexico City (it had fallen); the first on the summit; a hole in the snow (sand). The lost villages are his side only.
+export default [
+  fol('Look up. This is what he saw'),
+  flood(10, 18, 312, 447, INK), pic('m07-crater', 10, 18, 312, 447),
+  set(['Seven times', 'down a volcano', 'for Cortés. Cortés', 'took his villages.'], 45, 62, 230, 130, 79, { align: 'center', leading: 1.02 }),
+  text(['Ten in the morning, on the rim of Popocatépetl. Far below, the floor of the crater was burning. Five men had come up for sulphur; four could still stand. They had promised Hernán Cortés to bring it, or to stay up there dead. “Each one wished he had not come up.” They drew lots. The lot fell to Francisco Montaño.',
+    'Mexico City had fallen, and Cortés had no gunpowder left. He was afraid that somebody would find out. Montaño had once climbed a volcano on Tenerife for the sake of climbing it. “I will better you among all the others,” Cortés promised him.',
+    'Night caught them on the way up. They dug a hole in the warm sand and lay in it together, holding their noses against the stink. One man slid down a gully and stuck among the icicles. At sunrise the volcano threw out a burning stone as big as a jar. They stopped it with a blanket, and warmed themselves at it. Then one of them fell down and could not go on. Leave me, he said, and they did.',
+    'Now the others tied Montaño into a loop of hemp and let him down, with a sack lined with deerskin. (The basket in the history books came later.) He was afraid that the rope would break, or that the men above him would grow careless. Burning stones came up past him. He went down seven times. A second man went down six. Between them they filled the sacks with about a hundred and forty kilos.',
+    'On the way back they called to the man they had left. “Is it my companions who are coming?” “It is.” “Blessed be God. Today I have been born.”',
+    'The people of the valley carried them home on their shoulders. They kept tripping over each other, because they could not stop looking at the men’s faces. Cortés told the king that “a Spaniard” had done it. He gave no name.',
+    'Some twenty-five years later Montaño, a father of thirteen, put in a claim. He had been given two villages. Cortés, he said, had taken them away “without any cause”. And would he go down again? Not for all the treasure in the world.'], 20, 266, 226, 194, 3, { size: 15.7, leading: 1.33, gutter: 7, color: CREAM }),
+];
