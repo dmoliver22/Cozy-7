@@ -53,3 +53,17 @@ One reader who had seen nothing scored 23 lines and chose between seven pairs. "
 | The foreman wrote down why each man had stayed at home. One was brewing beer. | “Brewing beer”: the foreman’s list of why his men stayed at home. | a third joke of the same kind |
 
 Kept against the reader: POISON in capitals (it is the label on the bottle), “the mob” (it is one), and the watermelon in two sentences, which the reader also preferred. Of the thirteen main headlines six are now two sentences, one starts with “He”, and no two are twins.
+
+## After review 2 and the fact check
+
+| Was | Is | Why |
+|---|---|---|
+| No sober guests, said the sign at the party. (p3) | Party today. Non-drinkers keep out. | the sign bars people who do not drink; every guest arrives sober |
+| Her husband would not set her free, so she sent him her hair. (p6) | She says she sent him her hair. He says she took his robe. | the hair is only in her statement, and the page takes no side |
+| A blind man read with his tongue until the page was red. (p1, p7) | A blind man read with his tongue. The page turned red, they say. | the source says “they say” |
+| After twenty years of catching snowflakes, the lord had to catch a rebel. (p11) | Hold your breath. He is catching snow. | the old one sold the last paragraph |
+| He came home rich. (p12) | He came home with silver. | several hundred coppers are not riches |
+| He wrote to his wife and asked her to leave him alone. She was dead. (p16) | He wrote to his wife to make peace with her. She was dead. | no more than the record says |
+| Fourteen ships were in a canal when war broke out. It stayed shut for eight years. (p16) | The war lasted six days. It left fourteen ships in a lake for eight years. | the pull was in the six days |
+
+They were read cold by the third reviewer, who scored every headline before reading a story: see `review-3.md`.

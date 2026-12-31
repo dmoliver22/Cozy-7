@@ -42,7 +42,8 @@ L = [(c1 + 25*math.sqrt(r.random())*math.cos(a), gy - 31 + 13*math.sqrt(r.random
 for x, y in sorted(L, key=lambda p: p[1]): a = r.uniform(0, 180); o.append(f'<path d="M-2.2 0 Q0 -1.5 2.2 0 Q0 1.5 -2.2 0 Z" transform="translate({x:.1f} {y:.1f}) rotate({a:.0f})" fill="{r.choice((K, K, W, W, W))}" stroke="{K}" stroke-width=".3"/>')
 ln(f'M{c2-10} {gy} C{c2-6} {gy-2} {c2-6.6} {gy-6} {c2-6.6} {gy-10} H{c2+6.6} C{c2+6.6} {gy-6} {c2+6} {gy-2} {c2+10} {gy} Z', .3, K)
 for a, b in ((6.6, 2.4), (4.6, 1.6), (2.6, .9), (.9, .3)): o.append(f'<ellipse cx="{c2}" cy="{gy-10}" rx="{a}" ry="{b}" fill="{W}" stroke="{K}" stroke-width=".6"/>')
-ln(f'M{c2+13} {gy-.6} l14 -5.6 l1 1.8 l-13.4 5 z', .4, K); ln(f'M{c2+25.6} {gy-6.4} l2.4 -3.8 l5 2.6 l-3.6 4.4 z', .5, W)      # the axe
+o.append(f'<g transform="translate({c2+.5} {gy-17.2}) rotate(-24)"><path d="M1.6 -.85 C10 -1.9 18 .6 26.4 -1.5 C27.8 -1.9 28.6 .9 27.2 1.4 C18 3 10 .3 1.6 1 Z" fill="{K}" stroke="{W}" stroke-width=".5"/>'
+  f'<path d="M-2.1 -2.1 H2.3 L2.1 1.9 C2.4 4.6 3.3 6.6 4.6 8.4 C1.6 9.9 -1.9 9.9 -4.9 8.4 C-3.2 6.5 -2.3 4.4 -2.1 1.9 Z" fill="{K}" stroke="{W}" stroke-width=".6"/><path d="M-3.4 7.3 C-1.2 8.2 1.1 8.2 3.2 7.3" fill="none" stroke="{W}" stroke-width=".45"/></g>')      # the axe, left in the stump
 for i in range(26): x = c2 + r.uniform(-22, 12); ln(f'M{x:.1f} {gy-.8-r.uniform(0, 1.6):.1f} l{r.uniform(1, 2.6):.1f} {r.uniform(-1, .6):.1f}', .5)
 o.append(f'<path d="M156 {gy} C158 {gy+7} 164 {gy+9} 171 {gy+9} C178 {gy+9} 184 {gy+7} 186 {gy} Z" fill="{K}"/><ellipse cx="{c3}" cy="{gy}" rx="15" ry="3.4" fill="{W}" stroke="{K}" stroke-width=".9"/>' + ''.join(f'<ellipse cx="{c3+1}" cy="{gy}" rx="{a}" ry="{b}" fill="none" stroke="{K}" stroke-width=".4"/>' for a, b in ((11, 2.3), (7, 1.4), (3, .6))))
 for i in range(22): x = c3 + r.choice((-1, 1))*r.uniform(15.4, 24); ln(f'M{x:.1f} {gy} l{r.uniform(-1.4, 1.4):.1f} {-r.uniform(2, 6):.1f}', .45)

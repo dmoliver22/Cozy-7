@@ -1,10 +1,10 @@
 import { fol, head, deck, set, text, note, pic, rule } from '../../../scripts/poster-kit.mjs';
-// Sources: research_notes/new-look/B, story 4, R1 and R3. The papers of the temple Tōkeiji, printed in Hozumi Shigetō, 離縁状と縁切寺 (1942, NDL 1267423), pp. 96–108, read. The outcome is not recorded.
+// Sources: research_notes/new-look/B, story 4, R1 and R3. The papers of the temple Tōkeiji, printed in Hozumi Shigetō, 離縁状と縁切寺 (1942, NDL 1267423), pp. 96–108, read. How the temple worked: Kukita Kazuko, 武士の離縁と駈込 (Meiji University, 1992), p. 29, read; Hozumi pp. 102–104, and pp. 122–125 for Rei of Kanda (1843), read. The outcome is not recorded.
 // Never print his charge without her denial, nor her charge as proven. His "fourth month" has no year. Hozumi's own prose: paraphrase only. The temple's words and the letter of about 1805 are free.
 export default [
-  fol('Three minutes. Make up your own mind.'),
-  head(['Her husband would not set her free,', '=so she sent him her hair.'], 10, 18, 312, 72, { leading: .98 }),
-  deck('In 1850 only a husband could write the letter that ended a marriage. But there was a temple in Kamakura that could make him write it.', 10, 67, 312, 18, 21, { leading: 1.14 }),
+  fol('Make up your own mind.'),
+  head(['She says she sent him her hair.', '=He says she took his robe.'], 10, 17.5, 312, 78, { leading: .98 }),
+  deck('In 1850 only a husband could write the letter that ended a marriage. But a wife who wanted hers could run to a temple in Kamakura.', 10, 73, 312, 18, 21, { leading: 1.14 }),
   pic('n06-hair', 118, 90, 100, 374),
   set('She says', 10, 96, 110, 18, 46, {}),
   note('Kane, about 21, to the temple in Kamakura. 24 November 1850.', 10, 114.5, 106, 11, { size: 11.4 }),
@@ -17,12 +17,14 @@ export default [
   set('He says', 212, 96, 110, 18, 46, {}),
   note('Kanjirō, her husband, to the magistrate in Edo, today’s Tokyo. 2 January 1851.', 212, 114.5, 106, 11, { size: 11.4 }),
   text(['He saw that his wife was on intimate terms with the matchmaker’s nephew. Then the two of them ran away.',
-    'Six men settled it. He got her back, with a letter of apology under all their seals. Two of her things were at the pawnbroker’s, and he paid for them himself that same night.',
+    'Six men sat down and settled it. She came back, with a letter of apology that the nephew and five others had sealed. Two of her things were at the pawnbroker’s, and he paid for them himself that same night.',
     'The next morning he went out on business. When he came home she was gone. The key to the cupboard was gone too, and his money, and his own lined robe of Yūki silk. So was the letter of apology.',
     'He is suing the nephew. He wants his wife back.',
     'He does not mention the hair.'], 212, 129, 110, 160, 1, { size: 15.8, leading: 1.36 }),
-  set('The judge says', 212, 304, 110, 18, 46, {}),
-  note('The file ends here. There is no judgment in it and no letter of divorce. Nobody knows what became of her.', 212, 440, 106, 18, { size: 11.4 }),
+  set('The temple says', 212, 251, 110, 18, 46, {}),
+  text(['It has sent for both families. Both answer that they will come when the magistrate has decided.', 'When a wife called Rei ran here in 1843, the temple tried to talk her into going home. She would not listen, so her father had to go and bargain with her husband.'], 212, 273.5, 110, 54, 1, { size: 15.8, leading: 1.36 }),
+  set('The judge says', 212, 332, 110, 18, 46, {}),
+  note('Her father answered, and told it as she does. There the papers end. There is no judgment in them and no letter of divorce, and they do not say what became of her.', 212, 440, 106, 18, { size: 11.4 }),
   pic('n06-letter', 10, 372, 88, 92),
-  note('What she needed: three and a half lines from her husband. These are the words of a real letter, from about 1805. The lettering is ours, and the half line is in red. “For reasons of my own I now part from you. Whomever you marry from now on, I have no objection whatever.”', 10, 324, 100, 44, { size: 11.4 }),
+  note('What she needed: three and a half lines. A husband sent these words to another wife in about 1805. “For reasons of my own I now part from you. Whomever you marry from now on, I have no objection whatever.” (Lettering ours.)', 10, 324, 100, 44, { size: 11.4 }),
 ];

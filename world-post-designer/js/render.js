@@ -129,7 +129,7 @@ window.WP = window.WP || {};
   };
 
   R.body = (b, issue, pi) => {
-    const style = styleText(b, issue, `column-count:${b.columns};column-gap:${b.gutter}mm;column-fill:${b.fill || 'balance'};text-align:${b.justify ? 'justify' : 'left'};--pgap:${b.gap === undefined ? 0.9 : b.gap}em` +
+    const style = styleText(b, issue, `column-count:${b.columns};column-gap:${b.gutter}mm;column-fill:${b.fill || 'balance'};text-align:${b.justify ? 'justify' : b.align || 'left'};--pgap:${b.gap === undefined ? 0.9 : b.gap}em` +
       (b.columnRules ? `;column-rule:0.2mm solid ${WP.colorOf(b.color, issue)}` : '') + (b.hyphens === false ? ';hyphens:manual;-webkit-hyphens:manual' : '') + (b.hang ? `;--hang:${+b.hang}em` : ''));
     return `<div class="body-text text-content${b.indent ? ' indent' : ''}${b.hang ? ' hang' : ''}" lang="en" style="${style}">${paragraphsHTML(b.text, issue, pi, b)}${EOT}</div>`;
   };

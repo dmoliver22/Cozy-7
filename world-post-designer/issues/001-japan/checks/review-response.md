@@ -42,3 +42,40 @@ Every point, with what was done. "Differently" says how and why.
 - **One long story.** Not in this issue: the pages were chosen as shorts. It goes into the house rules for the next one.
 - **Women.** Not mended in this issue beyond page 6. Rule for the next.
 - **No photograph of a place or a crowd.** Not mended; see page 2.
+
+---
+
+# Answers to review 2 (8.0) and to the first fact check · 31 December 2026
+
+Every page named here was rebuilt and looked at on the proof by the editor. A third reviewer, who had not seen it, then read the whole issue again (`review-3.md`), and a second fact check went over every changed line (`fact-check-2.md`).
+
+## The ten changes
+
+| | Asked | Answer |
+|---|---|---|
+| 1 | Page 2: a real photograph of the ruined city, full width | **Done.** Found: the Ōsaka Asahi’s book of pictures, 1923 (National Diet Library 987150, frame 11, marked public domain). It shows Tokyo, and the caption says so. The black crowd and the strip of old type are gone; the 290 run the full width in red. |
+| 2 | Page 11: the snow headline back, one crystal enormous | **Done.** The forty-second crystal, ten times the size of the others, on black. |
+| 3 | Page 12: mend the drawing, more legs | **Done, differently.** The rope now hangs beside the text, so nothing can touch it; new silver on a string; the walkers are a third larger. |
+| 4 | Page 14: cook the soup, rebuild the foot | **Half done.** One strip, “Two dates in January”, with the first dated 1873. **The soup has not been cooked:** nobody here can. It stays called “our version”, and the publisher is told. |
+| 5 | Pages 10–13: break the run of one headline shape | **Done.** 11 is two lines of one size under the picture, 12 four short lines at the left. |
+| 6 | Page 7: what was he reading; headline to match the text | **Done.** Music in Braille is in the text, with “they say”; so is the headline’s “they say”, on pages 1 and 7. |
+| 7 | Page 6: how the temple did it | **Done** from two sources: Hozumi (Rei, 1843) and a Meiji University paper. The shoe over the gate and the two years are not printed: the paper calls the popular picture into question. |
+| 8 | Page 1: who is “he”; the promise twice the size | **Done.** |
+| 9 | Pages 8–9: deal the cards in order, close two holes in the rules | **Done.** |
+| 10 | Page 16: how to buy the next one | **Not done.** The address, price, imprint and barcode have to come from the publisher. The ships line and the sources are done. |
+
+## Plainly wrong, 1 to 14
+
+1–5 **done**; 6 **done**; 7 **done**, every page number stands on its own line; 8 **done**, “fourteen ships in a lake”, which is what the record says (a fifteenth lay in another lake); 9 **done**; 10 **not done**, see 4; 11–13 **done**; 14 **open**, it has to come from the publisher.
+
+## The fact check
+
+All 5 wrong and all 11 stretched lines are changed. Of the 31 unclear ones 30 are changed. Kept: “He timed 38 trams to prove you should miss yours”, because the text now gives his advice in full. “Doctor Monster” stays, with a source: Tōyō University’s own magazine calls Inoue 妖怪博士. The widower’s letter on page 16 now says only what a Leiden University thesis records of it, that it was written to appease an angry spirit. It must be read in Gardiner and Sethe’s edition before Issue 002 quotes it.
+
+## Not mended in this issue
+
+- One real woman’s page (6), and no third.
+- No story long enough to sink into, and no page in quite another voice.
+- No photograph of the living country.
+
+All three are in the plan for the next one, before a page is drawn.

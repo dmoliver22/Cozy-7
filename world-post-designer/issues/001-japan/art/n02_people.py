@@ -1,4 +1,4 @@
-"""Page 2: a thousand people outside, and the 290 behind him. Every figure is counted. python3 -I n02_people.py <images>"""
+"""Page 2: the 290 people behind him. Every figure is counted. python3 -I n02_people.py <images>"""
 import sys, random, math
 O = sys.argv[1]; INK = '#141211'; random.seed(1923)
 def poly(p): return 'M' + 'L'.join('%.2f %.2f' % q for q in p) + 'Z'
@@ -30,10 +30,6 @@ def scatter(n, inside, box, k):
                 if best is None or d > best[0]: best = (d, x, y)
         if best: pts.append(best[1:]); cell.setdefault((int(best[1] // 6), int(best[2] // 6)), []).append(best[1:])
     return sorted(pts, key=lambda p: p[1])
-W, H = 312, 84; S = .76
-edge = lambda x: 24 + 9 * math.sin(x / 47 + 1) * math.sin(x / 19) + 5 * math.sin(x / 11)                                   # the back of the crowd is ragged, the front is a line
-P = scatter(1000, lambda x, y: y > edge(x) or random.random() < .05, (2.6, 14, W - 2.8, H - .4), 26); assert len(P) == 1000
-svg('n02-crowd', W, H, ''.join(person(x, y, random.uniform(.93, 1.07), S, random.choices((0, 1, 2), (3, 5, 2))[0], random.random() < .34) for x, y in P))
-w, h = 182, 58; S = .9
-P = scatter(290, lambda x, y: ((x - w / 2) / (w / 2 - 2.8)) ** 2 + ((y - 34) / 23.4) ** 2 < 1, (2.8, 10, w - 2.8, h - .4), 40); assert len(P) == 290
+w, h = 312, 50; S = 1.22
+P = scatter(290, lambda x, y: True, (4, 15.5, w - 4, h - .4), 60); assert len(P) == 290
 svg('n02-inside', w, h, ''.join(person(x, y, .62 if random.random() < .09 else random.uniform(.94, 1.04), S, random.choice((0, 0, 1)), False) for x, y in P), '#B5121B')

@@ -17,11 +17,13 @@ core = mask(HEAD + ROBE, 2.2)
 # loose hair: thinner and thinner dots of paper outward, and every strand that stands out from what lies behind it
 px = np.asarray(im.resize((im.width * S, im.height * S), Image.BICUBIC).filter(ImageFilter.GaussianBlur(1.6)), 'float32'); lo = np.asarray(Image.fromarray(px.astype('uint8')).filter(ImageFilter.GaussianBlur(22)), 'float32')
 near = np.asarray(Image.fromarray((mask(HEAD + ROBE) * 255).astype('uint8')).filter(ImageFilter.GaussianBlur(60)), 'float32') / 255
-L, Rr = (mask(p, 20) for p in HAIR); hl = ((L - .35) * 1.55).clip(0, 1) * (.28 + 1.0 * near + (px - lo) / 26).clip(0, 1); hr = ((Rr - .35) * 1.55).clip(0, 1) * (.42 + .9 * near + np.abs(px - lo) / 24 - .12).clip(0, 1)
+L, Rr = (mask(p, 20) for p in HAIR); hl = ((L - .35) * 1.55).clip(0, 1) * (.28 + 1.0 * near + (px - lo) / 26).clip(0, 1); l2 = np.asarray(Image.fromarray(px.astype('uint8')).filter(ImageFilter.GaussianBlur(9)), 'float32')
+n2 = np.asarray(Image.fromarray((mask(HEAD) * 255).astype('uint8')).filter(ImageFilter.GaussianBlur(26)), 'float32') / 255                              # solid only close to the head
+hr = ((Rr - .30) * 1.6).clip(0, 1) * (1.5 * (n2 - .12).clip(0, 1) + (px - l2 - 1.2) / 9).clip(0, 1)      # on this side only the light strands, no ground between them
 m = Image.fromarray((np.maximum(core, np.maximum(hl, hr)) * 255).astype('uint8'))
 w, h = round(W / 25.4 * dpi), round(H / 25.4 * dpi); box = (X0, Y0, X0 + PW, Y0 + PH)
 g = np.asarray(im.filter(ImageFilter.GaussianBlur(.6)).resize((w, h), Image.BICUBIC, box=box), 'float32'); mk = np.asarray(m.resize((w, h), Image.BICUBIC, box=tuple(v * S for v in box)), 'float32') / 255
-t = ((g - 62) / (206 - 62)).clip(0, 1) ** .92; y = np.arange(h, dtype='float32')[:, None] / dpi * 25.4; x = np.arange(w, dtype='float32')[None, :] / dpi * 25.4
+t = ((g - 62) / (206 - 62)).clip(0, 1) ** .92; hx = np.asarray(Image.fromarray((((Rr - .3) * 1.6).clip(0, 1) * (1 - core) * 255).astype('uint8')).resize((w, h), Image.BICUBIC, box=tuple(v * S for v in box)), 'float32') / 255; t = np.maximum(t, hx * .88); y = np.arange(h, dtype='float32')[:, None] / dpi * 25.4; x = np.arange(w, dtype='float32')[None, :] / dpi * 25.4
 f = ((y - 262) / 26).clip(0, 1); t = t * (1 - f)                                     # the robe goes to solid black under the words
 a = np.deg2rad(ANG); u = (x * np.cos(a) + y * np.sin(a)) / PITCH; v = (y * np.cos(a) - x * np.sin(a)) / PITCH
 s = (np.cos(2 * np.pi * u) + np.cos(2 * np.pi * v)) / 4 + .5                          # 1 in the middle of a dot

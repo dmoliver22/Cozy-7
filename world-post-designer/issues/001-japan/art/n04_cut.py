@@ -1,6 +1,6 @@
 """Pages 4 and 5: the gate cut to the height of the page, and the governor with the prisoners who kneel. python3 -I n04_cut.py <dir with n04_gate_*.png and ink13.png> <images dir>"""
 import sys, numpy as np
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageFilter
 D, O = sys.argv[1:3]; INK = (20, 18, 17)
 for k in 'LR': Image.open(f'{D}/n04_gate_{k}.png').crop((0, 0, 2640, 2510)).save(f'{O}/n04-gate-{k}.png')
 a = Image.open(f'{D}/ink13.png'); s = a.width / 1154                      # places below: pixels of a view at twice 1154 wide, corner at (60, 780)
@@ -11,4 +11,5 @@ def cut(poly):                                                                  
 box = lambda x0, y0, x1, y1: (slice(int((780 + y0 / 2) * s), int((780 + y1 / 2) * s)), slice(int((60 + x0 / 2) * s), int((60 + x1 / 2) * s)))
 m1 = cut(MAN)[box(116, 108, 540, 800)]; m2 = cut(THREE)[box(625, 484, 1116, 1060)]          # set side by side, on one floor
 h, w = m1.shape[0], m1.shape[1] + m2.shape[1] + int(12 * s / 2); al = np.zeros((h, w), 'uint8'); al[:, :m1.shape[1]] = m1; al[h - m2.shape[0]:, w - m2.shape[1]:] = m2
+al = Image.fromarray(al).resize((al.shape[1] * 2, al.shape[0] * 2), Image.LANCZOS).filter(ImageFilter.GaussianBlur(2.6)); al = (np.clip((np.asarray(al, 'float32') / 255 - .20) / .16, 0, 1) * 255).astype('uint8')     # the worn lines of 1661 made whole and a little stronger
 rgb = np.zeros((*al.shape, 4), 'uint8'); rgb[..., :3] = INK; rgb[..., 3] = al; Image.fromarray(rgb).save(f'{O}/n04-governor.png'); print(al.shape)

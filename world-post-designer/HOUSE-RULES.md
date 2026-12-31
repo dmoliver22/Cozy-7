@@ -190,6 +190,14 @@ Where this section and the older "Design" section disagree, this one wins; the o
 7. **If the thing itself cannot be shown, show what it saw**, and say that no picture of it is known. The pilgrims' legs at the height of the dog are better than a pile of ladles.
 8. **An old print gets a local threshold.** Divide the scan by its own paper before cutting it to black. Most "muddy" prints were clean in the library.
 
+## Rules from the review that passed Issue 001, made again
+
+1. **A repair is not done until somebody else has seen it on the proof.** Four repairs reported as done were not on the pages, and three mended pages had new faults.
+2. **The headline sells what most of the page is, and never says more than the text.** If the text says “they say”, so does the headline.
+3. **Lay all sixteen pages out small, side by side, before setting a headline.** No two pages in a row share a headline shape.
+4. **Settle at the planning table what nobody can mend at proof:** a third of the main stories about women, one real photograph of a place, one long story, one page in another voice.
+5. **Try everything the reader will do.** Play the game, work the puzzles, cook the recipe, and buy the next issue using only what is printed in this one.
+
 ## Remarkable design and layout, and easy to read (the editor's decision, 30 December 2026)
 
 Two China pages were rebuilt with the story written round a wheel and in a spiral. The editor turned them down: too weird, hard to read. The design as it stood was going well: keep going that way. And: "the design is what makes it remarkable, and the layout." So:

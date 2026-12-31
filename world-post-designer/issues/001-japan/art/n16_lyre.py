@@ -1,7 +1,7 @@
 """Page 16: a sheet of papyrus with frayed edges, and a Greek lyre with seven strings, both drawn by us.   python3 -I n16_lyre.py <images>"""
 import sys, math, random
 O = sys.argv[1]; K, C, R = '#141211', '#faf4e6', '#B5121B'; r = random.Random(119)
-W, H = 312, 218; o = []; walk = lambda n, a, s: [v for v in (lambda x: [x.__setitem__(0, max(-a, min(a, x[0]*.86 + r.uniform(-s, s)))) or x[0] for _ in range(n)])([0])]
+W, H = 312, 204; o = []; walk = lambda n, a, s: [v for v in (lambda x: [x.__setitem__(0, max(-a, min(a, x[0]*.86 + r.uniform(-s, s)))) or x[0] for _ in range(n)])([0])]
 def edge():
     p = []; n = 150; t = walk(n, 1.6, .9); p += [(3 + (W-6)*i/(n-1), 2.6 + t[i]) for i in range(n)]
     n = 110; t = walk(n, 2.2, 1.3); p += [(W - 3.2 + t[i], 3 + (H-6)*i/(n-1)) for i in range(n)]

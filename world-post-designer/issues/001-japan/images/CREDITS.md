@@ -4,9 +4,9 @@ NDL is the National Diet Library, Tokyo. Everything below is out of copyright by
 
 | Page | File | What it is | From |
 |---|---|---|---|
-| 1, 2 | n01-bottle, n02-bottles | the bottle; the two bottles | drawn by us; nobody wrote down what they looked like |
-| 2 | n02-crowd, n02-inside | a thousand people outside, 290 inside; every figure counted | drawn by us |
-| 2 | n02-heading | printed heading of the Kanagawa police history, 1926 | NDL 981925, 354 |
+| 1 | n01-bottle | the bottle | drawn by us; nobody wrote down what it looked like |
+| 2 | n02-inside | the 290 people he took in; every figure counted | drawn by us |
+| 2 | n02-tokyo | Tokyo after the earthquake, 大震災写真画報 第1輯, Ōsaka Asahi Shimbun, 1923; the two halves joined across the fold, straightened | NDL 987150, 11, marked public domain |
 | 3 | n03-room | the room of six mats, the volcano, trams, tree and snow | drawn by us |
 | 3 | n03-gate | the sign and two guests at Senju, printed in 1916 after an old scroll | NDL 1913031, 277 |
 | 3 | n03-soseki | Natsume Sōseki, photograph before 1917 | NDL Portraits, 0307_3 |

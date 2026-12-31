@@ -5,7 +5,7 @@ from PIL import Image, ImageFilter
 from n08_proj import W, H, HERE
 SRC, O = sys.argv[1:3]; K, C, R = '#141211', '#faf4e6', '#B5121B'; D = json.load(open(HERE + '/geo/sea.json'))
 STOP = [(183,370),(192,334),(174,350),(162,343.5),(174,331),(161,330.5),(213,302),(219,276),(294.7,283.5),(308,280.5),(337,262),(352.5,231),(346,219),(370,186),(386,131.5),(389,248),(354,248),(365,253),(359,266),(352,281),(367,283),(388,277),(371,268),(382.5,262.5)]
-CW, CH = 57, 45; CARD = [(192 + 59*(i % 2) + 141*(i % 4 // 2), 353 + 47*(i // 4), CW, CH) for i in range(8)] + [(136 + 59*(i % 3), 108 + 47*(i // 3), CW, CH) for i in range(6)] + [(452 + 63.4*(i % 3), 259 + 47*(i // 3), 61.2, CH) for i in range(9)] + [(452, 400, 188, CH)]
+CW, CH = 57, 45; CARD = [(192 + 59*(i % 2) + 141*(i // 4), 353 + 47*(i % 4 // 2), CW, CH) for i in range(8)] + [(136 + 59*(i % 3), 108 + 47*(i // 3), CW, CH) for i in range(6)] + [(452 + 63.4*(i % 3), 259 + 47*(i // 3), 61.2, CH) for i in range(9)] + [(452, 400, 188, CH)]
 START = (182, 396); RD = 4.7
 ln = lambda p, w=.7, c=K, z='', f='none': f'<path d="M' + 'L'.join(f'{x:g} {y:g}' for x, y in p) + f'{z}" fill="{f}" stroke="{c}" stroke-width="{w}" stroke-linejoin="round" stroke-linecap="round"/>'
 ci = lambda x, y, r, f='none', c=K, w=.7: f'<circle cx="{x:g}" cy="{y:g}" r="{r:g}" fill="{f}" stroke="{c}" stroke-width="{w}"/>'
