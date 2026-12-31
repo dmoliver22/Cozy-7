@@ -8,7 +8,7 @@ export default [
   pic('n06-geysir', 10, 18, 312, GH),
   flood(15.5, PY - 2.5, PW + 5, PH + 5, WHITE), pic('n06-malfridur', 18, PY, PW, PH),
   note(['What the French took home: the great Geysir and Strokkur, from the expedition’s atlas.'], 126, 18 + GH + 1.6, 196, 5, { size: 9.2 }),
-  set(['She named her son', 'after a Frenchman.', 'He had already', 'sailed home.'], 126, 223, 196, 106, 67.5, { leading: 1.05 }),
+  set(['She named her son', 'after a Frenchman', 'who had already', 'sailed home.'], 126, 223, 196, 106, 67.5, { leading: 1.05 }),
   note(['Málfríður Sveinsdóttir. Lithograph by Bayot after Auguste Mayer, from the same atlas, Paris, between 1838 and 1852.'], 126, 332.5, 196, 5, { size: 9.2 }),
   text([
     'On 21 April 1837 a maid in Reykjavík had a son, and she called him Sveinn Xavier. Sveinn was for her own father. Xavier was for his. He was Xavier Marmier, she said, the writer of the French expedition, which had sailed in September.',

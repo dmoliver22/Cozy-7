@@ -17,3 +17,36 @@ All 22 WRONG points corrected in the words the checkers propose or closer to the
 - Hans Jónatan and the Eurovision points (19, 28, 20, 0, then 124) were read on Wikipedia after the check.
 - Page 13: the picture of the prince was missing. It is in.
 - Page 16 names a source for every page; the list is short on purpose.
+
+## First independent review (independent-review.md, 7.8)
+**The ten changes**
+1. Cover: done. Sölvi's own man among flowers, traced in ink, red and cream, 312 mm wide, over "He forged his own passport. It said everybody loved him." The caption says who drew him and that nobody knows who he is.
+2. The dark run: done. Page 11 is white paper, the matches in black outline, the three flames the only large red.
+3. Egil: done. Read on in Green (1893) and in the Icelandic (1910); the story now runs to the beard and the eye, with the translator's "spat in his face" as the last line.
+4. Show Iceland: done. The two geysers from the French atlas, 312 mm wide, on page 6; Howell's photograph of Vesturgata, about 1900, on page 3. No photograph of ice or eruption: none of the free ones is as strong as the stories.
+5. Page 6: done. The bars are gone, the text opens on 21 April 1837, the portrait is sharp at 100 mm. Headline: "She named her son after a Frenchman who had already sailed home." "He never answered" was not used: we only know that no answer has been found.
+6. Pages 8 and 9: done. 30 km and 1,370 km printed large; Reykjavík, Akureyri, Egilsstaðir and Grímsey on the map; nine stops; the escaped slave has room; E. J. Oswald is named.
+7. Pages 4 and 5: done. The variants stand on page 16.
+8. Page 13: done. The bookshop under the headline, the prince at the foot, each picture over its own part of the tale.
+9. Page 10: done. Opens in the snow, 290 words, hyphens off, three large red figures. The dogs, the yoke and the search for the drums are left out; so is the cargo, so that nothing is hidden that the page raises.
+10. Page 15: done. A red strip 296 mm wide, the eight words beside the letter, each pair of boots over its box.
+
+**Errors**
+- Done: reading time; the telephone (the story is out, the photograph has its place); the boy and the website; Livorno (merchants gave, the town did not); page 16 line 7; the map; the boots; the matches; the captain (hands, a tiller, a red coat); the red box; the night chart; the small pictures.
+- "She was 41, and he was 34": the ages are out.
+- Colour: the pictures by Sölvi and Muggur are printed in their own colours. That is the rule of the paper: ours are black, red and cream; a painting keeps its own.
+- Picture credits: done; the book of 1942 does not name Muggur's photographer, and page 16 says so.
+- "Dollars": "rix-dollars" at the first mention.
+- "It came fourth" twice: page 12 now ends "Only three songs in Europe did better."
+
+**Page by page**
+- Page 2: "by the account of others than himself" in red, the signature F. Ch. Valsnöe added as the print of 1849 has it, the insult and 2019 cut. The portrait stays at 83 mm: he now fills the front page.
+- Page 3: the bishop has more room, the teacher is named.
+- Page 7: the smith's wife, both brothers and the leader are named; Þuríður is named as the speaker. "Þuríður had known the stitching" was not used: the page of the source that says what she knew is missing.
+- Page 12: the Icy in Tab joke is cut. "4th, 1990" at the foot was not added: three equal figures are the joke.
+- Page 14: the red quotation, the saga named in the header and in the first sentence, the chart half as tall again and renamed. No recipe: this page of the issue is two stories.
+- Page 16: "Twelve countries a year, to your door" waits for the address and the price, which only the owner can give. The sources stay at 12 pt: smaller would break the paper's own rule.
+- Page 1: month, price and barcode wait for the owner as well.
+- "She was such a good girl": left as it is. It is the whole tale, and he wrote it.
+
+**Shape of the headlines**: four of the pairs ("He did X. Then Y.") on pages 3 and 6 are now single sentences or a question.

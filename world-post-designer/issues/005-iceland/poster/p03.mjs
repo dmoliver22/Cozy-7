@@ -26,11 +26,11 @@ export default [
     'It had the same hatter in it, and the same peat. Four words had changed their minds. The case was dropped. In his old age Pétur built wooden chests, and painted them in all the colours of the rainbow.'], 18, 223, 296, 30, 2, { ...T, size: 13.6, gutter: 10 }),
   // the street and, under it, the glacier
   pic('n03-street', 10, Y, L, L * 1000 / 1490),
-  set(['The man stood still for the camera.', 'The horse did not.'], 14, Y + 3, 146, 22, 26, { ...H }),
-  note(['Vesturgata, Reykjavík, about 1900. The fish is on the cart, and a hen has the road to herself. The photographer, Frederick Howell, drowned in an Icelandic river in 1901.'], 10, Y + 103.5, L, 10, { size: 9.6 }),
+  set(['Somebody in this picture', 'would not stand still.'], 14, Y + 3, 146, 22, 26, { ...H }),
+  note(['It was the horse. Vesturgata, Reykjavík, about 1900, with fish on the cart and a chicken alone in the road. The photographer, Frederick Howell, drowned in an Icelandic river in 1901.'], 10, Y + 103.5, L, 10, { size: 9.6 }),
   flood(10, 375.5, L, 86.5, RED),
   set(['21.07'], 14, 376, 74, 30, 78, { color: WHITE, leading: 1 }),
-  set(['The aliens were', 'due. 500 people', 'came to meet them.'], 88, 379, 73, 30, 23.4, { ...H, color: WHITE }),
+  set(['500 people', 'came to meet', 'the aliens.'], 92, 378.5, 69, 30, 25.5, { ...H, color: WHITE }),
   text(['They were due at Snæfellsjökull, a glacier on top of a volcano, on Friday 5 November 1993, at seven minutes past nine in the evening. The hotel nearby welcomed “earthlings and aliens”.',
     'It was a cold night. Seven minutes past came. Then it was eight minutes past. So they had a party, and let off fireworks as a sign of friendship. Some of the faithful thought afterwards that the rockets had scared the visitors away.'], 14, 409, 144, 52, 2, { ...T, size: 13.2, leading: 1.3, gutter: 6, color: WHITE }),
   // two families
@@ -39,9 +39,9 @@ export default [
     'Had she lied? The months do not say. Ten years before, the bishop himself had warned judges that they prove little.',
     'He heard the news in silence. Then he said, in Latin, in the words of a king of Egypt, that the troubles of his house were too great for tears, and Icelanders say it still.',
     'She was dead at twenty-one. He made the boy his heir, and buried him at eleven.'], 170, Y + 43, 72, 161, 1, { ...T, size: 14.2 }),
-  set(['She was engaged to', 'him for twelve years.', 'She outlived him', 'by nine days.'], 250, Y, 72, 44, 23.4, { leading: 1.13 }),
-  text(['A boy once asked the University of Iceland’s website: when Jón Sigurðsson was studying in Copenhagen, did he never come home to see Ingibjörg?',
+  set(['“Did he never', 'come home to', 'see her?”', 'asked a boy.'], 250, Y, 72, 44, 26.6, { leading: 1.13 }),
+  text(['He had sent his question to the University of Iceland. It was about Jón Sigurðsson, the national hero, who went to Copenhagen to study, and about Ingibjörg, who waited.',
     'No. They were cousins, and engaged, when he sailed in 1833. He did not come back until 1845. That September they were married.',
-    'He never took his degree. He led Iceland’s fight for self-government, without a gun, and his birthday is the national day. They had no children, and brought up his sister’s boy.',
+    'He never took his degree. He led Iceland’s fight for self-government without a gun, and his birthday is the national day. They had no children, and brought up his sister’s boy.',
     'He died on 7 December 1879. She died nine days later. They lie together in the old churchyard in Reykjavík.'], 250, Y + 43, 72, 161, 1, { ...T, size: 14.2 }),
 ];

@@ -295,3 +295,11 @@ Every tone in a drawing is a mix of the ink and the cream, or the one red. Brown
 6. **A quotation ends where the speaker ends.** If a cut makes somebody milder or harder than they were, put the rest back.
 7. **Give the other side its one sentence.** The minister, the King and the lover who never answered each get their reason, or the fact that none is known.
 8. **If the page says "whole", count.** The whole tale lacked one picture: the prince.
+9. **The cover shows a person, or a thing that can be named from three metres.** Ornament is for frames. The best face in the issue belongs on the front, not in a corner of page 2.
+10. **Not more than two dark or flooded pages in a row.** Look at all sixteen pages as thumbnails before any page is called finished.
+11. **Read one page further on in the source before a story is ended.** The best moment is often there: the beard, the eye, the two brothers. And never end on a poll, a plan or an orchestra.
+12. **Doubt goes on the last page.** Variants between two printings are for "How we know", never for the moment when a father says goodbye. At most one hedge a story.
+13. **Show the country once, very large, as it is.** A photograph or a print of a real place, right across a page. Drawings are the seasoning.
+14. **Nothing is mentioned and then dropped.** If the dogs in the hold cannot be told to the end, the hold is not opened.
+15. **The figure in the headline is printed on the page.** "Round the whole country" needs its 1,370 km, in the largest type after the headline.
+16. **A test for each picture in a puzzle: does it stand over its own box?**
