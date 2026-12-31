@@ -9,7 +9,7 @@ const rows = [
   ['The census', 'of 1841', 'Ten months later somebody looked her up. The census had a form for her parents’ family. Her name was not on it. The pension was stopped.', 'Not found.'],
   ['Her brother', '', 'The next child above her was seventy-four. So she was about seventy-two? No, said the state. Three children had died. They might have come in between.', 'Not enough.'],
   ['Two men', 'over eighty', 'They signed to say that she was old enough. The minister for Ireland, Augustine Birrell, told the House of Commons that such papers were “worthless as evidence”.', 'Worthless.'],
-  ['The census', 'of 1851', 'She claimed again. Somebody looked ten years further on, and there she was. The officer still objected. On 13 July 1910 a board in Dublin decided that she was entitled to it.', 'Found.'],
+  ['The census', 'of 1851', 'She claimed again. Somebody looked ten years further on, and there she was. The officer still objected. On 13 July 1910 a board in Dublin decided that she was entitled to a pension.', 'Found.'],
 ];
 const out = [];
 rows.forEach(([a, b, p, v], i) => {
@@ -22,6 +22,6 @@ export default [
   text(['In 1908 Mary Hickie, a widow near Millstreet in County Cork, asked for a pension: five shillings a week for poor people over seventy.', 'Ireland began to register every birth only in 1864. Hers was not written down. On the night of the Big Wind she had been about two: too small to remember it. What could she show them?'], 230, 21, 92, 76, 1, { ...T, size: 15.4, indent: true }),
   ...out,
   pic('n10-fire', 10, 236, 312, 172),
-  text(['The old census was kept here, at the Four Courts in Dublin. On 30 June 1922, in the civil war, the buildings burned, and almost every page of it burned with them. Nobody can look up Mary Hickie’s family now.'], 10, 414.5, 112, 50, 1, { ...T, size: 16.4 }),
-  set(['For many families, all that is left is', 'what a clerk once copied onto a form,', 'because somebody old had asked', 'for five shillings a week.'], 132, 412, 190, 53, 32.5, { color: RED, leading: 1.09 }),
+  text(['The old census was kept here, at the Four Courts in Dublin. On 30 June 1922, in the civil war, the buildings burned, and almost every page of it burned with them. Nobody can look her up in it now.'], 10, 414.5, 112, 50, 1, { ...T, size: 16.4 }),
+  set(['Somebody old asked for five shillings', 'a week, and a clerk filled in a form.', 'For many families, that form is all', 'that is left of the old census.'], 132, 412, 190, 53, 32.5, { color: RED, leading: 1.09 }),
 ];
