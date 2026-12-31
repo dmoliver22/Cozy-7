@@ -284,3 +284,14 @@ Every tone in a drawing is a mix of the ink and the cream, or the one red. Brown
 10. **If the headline asks one question and the page answers several, say so in one sentence.**
 11. **No more than three people or sides in 350 words.** Give everybody else a job, not a name. Nobody appears for the first time in the last paragraph.
 12. **Sharper than rule 4, and only possible at the start:** no more than five pages from any one hundred years, at least three from living memory, and one whole page of plain happiness.
+
+## Lessons of Issue 005, rebuilt (31 December 2026)
+
+1. **Vary the shape of the headline, not only its words.** In the first list twenty of 26 headlines were two short sentences with a twist, and eleven began with He, She or They. In every issue at least a third are one sentence, a question or a quotation, and most name a thing or a person's trade.
+2. **A front-page line and its inside headline never use the same fact.** The front sells one side of the story, the page another. The front never gives the answer.
+3. **"So" and "but" must be earned.** If a stranger cannot see why the second sentence follows the first, the headline is broken, however good both halves are.
+4. **The first good sentence in the source is usually the headline.** "It is safe to lend him money" was on the page for a day before anybody saw that it was the front.
+5. **When a source is quoted from notes, open the source again before it is printed.** Of 22 mistakes found, most came from our own notes, not from the books: a prince who had become a king, spears that had become guns, a survey about another river.
+6. **A quotation ends where the speaker ends.** If a cut makes somebody milder or harder than they were, put the rest back.
+7. **Give the other side its one sentence.** The minister, the King and the lover who never answered each get their reason, or the fact that none is known.
+8. **If the page says "whole", count.** The whole tale lacked one picture: the prince.
