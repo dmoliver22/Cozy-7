@@ -262,3 +262,10 @@ Every tone in a drawing is a mix of the ink and the cream, or the one red. Brown
 12. **Do yourself whatever the reader is asked to do:** count the men, solve the game, read the hard lines aloud. What only a person can do (bake, print) and has not been done, the page says.
 13. **A game can be won.** Give choices, and say which ones are invented.
 14. **A wall of figures is never one figure repeated.** Change the height, the arms and the head of at least two in three.
+15. **A recipe, a game or a line to say aloud is not finished until a stranger has done it** from the printed page alone. Somebody who did not make it cooks it, plays it or says it, on paper if there is no kitchen, and what they stumble over is mended.
+16. **Give the reader the rule before the surprise.** The exception is only a surprise to somebody who knows what usually happens: the soot on page 2, the judge on page 15.
+17. **Nothing after the ending.** Find the sentence that closes the story, set it large, and cut whatever stands behind it or beside it. No new person arrives after the end.
+18. **When a page says "here", "count them" or "at its real size", check the drawing with a ruler.** A red number stands on the mark itself, not beside its label.
+19. **Choose the issue's one great face before any drawing is begun,** and check how large its scan can be printed. Figures without faces carry at most three pages.
+20. **Count the subjects as well as the stories:** no theme (pensions, trials, shipwrecks) on more than two pages, and somebody dies on at most half of them.
+21. **Do not let the reader think that a drawing is a measurement.** The wind on a map, the rooms in a ship: say that they are drawn.

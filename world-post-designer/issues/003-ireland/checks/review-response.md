@@ -51,3 +51,39 @@ Every page but one was changed after it. The page numbers are the reader's.
 | Page 14 | The pole stands on the ground; the dancers have real hats and hold hands. |
 
 Not done: a long read in a signed voice (kept as a rule for the next issues: HOUSE-RULES.md).
+
+## The second independent review (8.2 of 10, no page under 7: passed)
+
+It passed, and every point was still answered. The numbers are the reader's.
+
+| Point | What we did |
+|---|---|
+| Change 1, page 14, bake the cake | Not baked: nobody here can. The page says so in plain words, and in words that stay true ("We worked this out on paper ... We have not baked it."). The method is written again with everything the reader missed: the soaking, the kind of yeast, the feel of the dough, the covering, both risings with their times, the oven, the foil, the tin off, the butter on the crust. |
+| 2, page 15, the judge | The ordinary rule now stands above each judgment, from Thurneysen's notes to the same six sections. All twelve invented reasons are new, and none of them would hold. The two that were as good as the true ones are gone. |
+| 3, page 3, the elephant and the jewels | The elephant has the red panel, with its title page of 1682 and a headline three times as large. The jewels stay, small: page 16 of Issue 002 promises them. |
+| 4, page 3, the portrait | Cropped from the cap to the pockets: the face is more than twice as large. The scan has no more to give (see before-press.md). The headlines no longer meet. |
+| 5, page 10, the ending | Sarah is cut. The red line is about the families whose only trace is a clerk's copy, and beside it: "Nobody can look up Mary Hickie's family now." |
+| 6, page 2, the soot | The question is asked, in one line. The man who planned the killing was never tried: said, without the name. |
+| 7, page 5, the team | The thirteen have a laced collar, cuffs, a waistband, a hem, stocking tops and boots in thin cream lines. Ryan has nothing. |
+| 8, page 11, saying it aloud | "Laym". Each sound stands directly under its Irish line, the English to the right. The English names are given, as the book of 1892 has them. No Irish speaker has read the sounds. |
+| 9, page 1, the way in | "What he was saying: page 2", in cream above the three words. |
+| 10, page 16, Issue 4 | "Ask for the next one where you found this one." There is no address yet: only the publisher can give one. "An army with no gunpowder left". |
+| Error 1 and 7, page 15 | "A reporter spelt Myles Joyce's words for people who read English. A book of 1910 does the same for these." |
+| Errors 2 and 3, page 5 | The 2 stands on the mark of the old plan. "3, somebody else was killed here." |
+| Error 4, page 11 | The letter is whole again. |
+| Error 5, page 13 | "Names, trades and noses". |
+| Errors 8 and 9 | Both sentences as proposed. |
+| Error 10, page 8 | The canal is out of the headline: "The wind that moved a bog a mile could get you a pension seventy years later." |
+| Error 11, page 16 | Our cut, not the painter's: the first woman has her arm and her rope back. |
+| Error 12, pages 13 and 14 | The waves stop short of the photograph. The women's arms begin at the shoulder. |
+| Error 13, page 4 | "Ryan put on his football boots." is a paragraph of its own. |
+| Page 6 | "Lilian Bland, in overalls, and her engine, July 1910. On the left, the marks of her wheels, drawn by us." |
+| Page 7 | The second telling begins "In another book it ends badly." The swimmer has a shirt with a hem that the water lifts, and short hair. |
+| Pages 8 and 9 | Entries 7 and 10 no longer lean on their headings. Page 16 says that the wind is drawn, not measured. The five larger headings stay at 24 point against 21: half as large again does not fit the boxes. |
+| Page 12 | The arm stops at the wall. The note says that the rooms are our guess too. |
+
+Not done: a face as large as the cake. The best portrait we may print is Margaret Skinnider's, and it is now as large as its scan allows; page 2 waits for the photograph of Myles Joyce. Choosing the face before the first drawing is a house rule from now on. Pensions on three pages and death on ten: noted for the choice of stories in Issue 004.
+
+## The fourth cold read of the headlines
+
+The main lines had 7.4 for CLEAR and 8.0 for PULL. New since then: pages 2, 3 (three), 7, 8, 15 and 16, the headings 4, 6, 10, 11, 13, 15 and 19 on the map, and the red line on page 10.
