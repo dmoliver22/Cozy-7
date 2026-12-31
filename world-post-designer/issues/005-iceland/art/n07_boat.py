@@ -82,18 +82,19 @@ for p in P2: top(*p)
 # ---------- the captain: at the stern, facing the bow (up), one arm along the tiller
 x, y = CX, 408.0
 rud = Polygon([(CX - 1.3, END - 9), (CX + 1.3, END - 9), (CX + 1.0, END + 4), (CX - 1.0, END + 4)]); solid(rud.buffer(.6), INK); solid(rud, CREAM)
-solid(box(CX - half(y + 6) + 2.4, y + 1, CX + half(y + 6) - 2.4, y + 9).buffer(.6), INK); solid(box(CX - half(y + 6) + 2.4, y + 1, CX + half(y + 6) - 2.4, y + 9), CREAM)
+deck = hull.buffer(-2.6).intersection(box(0, y - 11, W, y + 24)); solid(deck.buffer(.8), INK); solid(deck, CREAM)                 # the helmsman's boards, so that her red coat stands on something pale
+o.append(light([sw([(CX - half(yy) + 4 + (2 * half(yy) - 8) * i / 24, yy + .1 * math.sin(i)) for i in range(25)], .6) for yy in [y - 8.2 + 3.7 * k for k in range(8)]], INK))
 til = LineString([(CX, END - 8), (CX + 13.6, y + 4.6)]).buffer(1.1); solid(til.buffer(.7), INK); solid(til, CREAM)
 coat = Polygon([(x + q[0], y - q[1]) for q in bez([(-10.4, 3), (-10.8, -6), (-4, -9.6), (0, -9.6)], 12) + bez([(0, -9.6), (4, -9.6), (10.8, -6), (10.4, 3)], 12) + bez([(10.4, 3), (7.0, 9.6), (-7.0, 9.6), (-10.4, 3)], 16)])
 legs = unary_union([LineString([(x - 4, y - 6), (x - 4.6, y - 19)]).buffer(3.1), LineString([(x + 3.8, y - 6), (x + 4.4, y - 18)]).buffer(3.1)]); feet = unary_union([scale(Point(x - 4.8, y - 23.6).buffer(1), 2.8, 4.2), scale(Point(x + 4.6, y - 22.6).buffer(1), 2.8, 4.2)])
-ra = LineString(bez([(x + 7.6, y - 3.4), (x + 14.5, y - 6.5), (x + 18.0, y + 1.0), (x + 13.0, y + 6.2)], 16)).buffer(2.7); la = LineString(bez([(x - 7.6, y - 3.4), (x - 15.5, y - 5.0), (x - 14.5, y - 11.5), (x - 6.8, y - 13.2)], 16)).buffer(2.7)
-hands = [Polygon([(x + 12.6 + 2.5 * math.cos(t) , y + 6.6 + 2.2 * math.sin(t)) for t in [math.pi * 2 * i / 20 for i in range(20)]]), Polygon([(x - 5.4 + 2.9 * math.cos(t), y - 13.4 + 2.0 * math.sin(t)) for t in [math.pi * 2 * i / 20 for i in range(20)]])]
+ra = LineString(bez([(x + 7.4, y - 3.2), (x + 12.6, y - 4.6), (x + 14.6, y + 1.0), (x + 12.4, y + 6.0)], 16)).buffer(2.5); la = LineString(bez([(x - 7.4, y - 3.2), (x - 12.2, y - 5.2), (x - 11.0, y - 10.6), (x - 5.6, y - 12.6)], 16)).buffer(2.5)
+hands = [Polygon([(x + 12.6 + 2.5 * math.cos(t) , y + 6.6 + 2.2 * math.sin(t)) for t in [math.pi * 2 * i / 20 for i in range(20)]]), Polygon([(x - 4.6 + 2.7 * math.cos(t), y - 13.2 + 2.0 * math.sin(t)) for t in [math.pi * 2 * i / 20 for i in range(20)]])]
 solid(unary_union([legs, feet]).buffer(1), INK); solid(legs, CREAM); solid(feet, CREAM)
 solid(unary_union([ra, la, coat]).buffer(1.15), INK)
 for h in hands: solid(h.buffer(1.0), INK)
 solid(ra, RED); solid(la, RED); solid(coat, RED)
 for h in hands: solid(h, CREAM)
-o.append(light([sw([(x + 11.0 + k * 1.3, y + 5.4 + .9 * i) for i in range(4)], .45) for k in (0, 1, 2)] + [sw([(x - 6.6 + k * 1.3, y - 14.6 + .9 * i) for i in range(4)], .45) for k in (0, 1, 2)], INK))
+o.append(light([sw([(x + 11.0 + k * 1.3, y + 5.4 + .9 * i) for i in range(4)], .45) for k in (0, 1, 2)] + [sw([(x - 5.8 + k * 1.3, y - 14.4 + .9 * i) for i in range(4)], .45) for k in (0, 1, 2)], INK))
 o.append(light([sw(bez([(x + q * 7.0, y - 6.8), (x + q * 9.8, y - 3.2), (x + q * 9.9, y + 1.0), (x + q * 7.4, y + 4.6)], 14), .8) for q in (-1, 1)] + [sw([(x + q * 4.2 + e, y - 10.5 - 6.5 * i / 10) for i in range(11)], .5) for q in (-1, 1) for e in (-1.2, .5)] + [sw([(x + q * 4.6 - 2.1 + 4.2 * i / 8, y - 20.4 + (1 if q > 0 else 0)) for i in range(9)], .7) for q in (-1, 1)], INK))
 brim = scale(Point(x, y + 1.2).buffer(1, 28), 7.6, 8.6); solid(brim.buffer(1.0), INK); solid(brim, CREAM); crown = scale(Point(x, y - .4).buffer(1, 24), 4.6, 4.9); solid(crown.buffer(.7), INK); solid(crown, CREAM)   # a sailor's hat, longer behind
 o.append(light([sw([(x + .1 * math.sin(i), y - 3.6 + 6.2 * i / 10) for i in range(11)], .75)] + [sw(bez([(x + q * 1.7, y - 3.2), (x + q * 3.1, y - 1.6), (x + q * 3.0, y + .8), (x + q * 1.8, y + 2.6)], 10), .5) for q in (-1, 1)], INK))

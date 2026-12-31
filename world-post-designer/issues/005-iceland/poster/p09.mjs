@@ -6,9 +6,10 @@ export default [
   fol('The road that did not meet'),
   pic('n09-right', 0, 18, 322, 447, { fold: true }), pic('n09-road', 0, 18, 322, 447, { fold: true }),
   set(['To visit, you drove', 'round the whole country.'], 14, 26, 308, 60, 78, { color: WHITE, leading: 1.02 }),
-  note(['Núpsstaður'], AT.nups[0] - 332 - 28, AT.nups[1] - 8.5, 26, 5, { size: 10.4, align: 'right', color: INK }), note(['Skaftafell'], AT.skaf[0] - 332 - 6, AT.skaf[1] - 10.5, 26, 5, { size: 10.4, color: INK }),
-  set(['30 km'], 50, 366, 62, 22, 58, { color: WHITE }), note(['straight across the sand'], 51, 386.5, 60, 6, { size: 10.6, color: WHITE }),
-  set(['1,370 km'], 113, 366, 100, 22, 58, { color: WHITE }), note(['by the only road there was'], 114, 386.5, 98, 6, { size: 10.6, color: WHITE }),
+  note(['Núpsstaður'], AT.nups[0] - 332 - 28, AT.nups[1] - 8.5, 26, 5, { size: 10.4, align: 'right', color: INK }), note(['Skaftafell'], AT.skaf[0] - 332 + 4.2, AT.skaf[1] - 8, 26, 5, { size: 10.4, color: INK }),
+  flood(AT.nups[0] - 332 + 2, AT.nups[1] + 1.6, 19, 7.6, WHITE), set(['30 km'], AT.nups[0] - 332 + 1, AT.nups[1] + 1.9, 21, 8, 18, { color: INK, align: 'center' }),
+  set(['1,370 km'], 86, 362, 120, 30, 76, { color: WHITE }), note(['from Núpsstaður to Skaftafell, by the only road there was'], 87, 388.5, 118, 6, { size: 10.6, color: WHITE }),
   text(['From Núpsstaður to Skaftafell is sand and glacier rivers, and no road had ever crossed it. In 1967 a bridge farther east joined Skaftafell to the road, from the other side. So for seven years you could drive to the neighbour: by Reykjavík, Akureyri and Egilsstaðir, round the whole country.', 'On 14 July 1974 a bridge 904 metres long closed the ring. Everybody went to look. One Sunday that August the shop at Skaftafell sold 1,300 hot dogs, nearly two a minute. In 1996 a flood from the glacier broke the road open again. Seventeen days later cars were crossing again, on a bridge of steel and timber.'], 14, 396, 192, 67, 2, { ...T, size: 14.6, gap: 0, indent: true, gutter: 7 }),
   ...side(9), ...nums(9), ...towns(9),
+  note(['Iceland from space under snow, 28 January 2004. NASA'], 214, 455.8, 100, 5, { size: 9.2, color: WHITE }),
 ];

@@ -30,7 +30,7 @@ pit = Polygon([(37, 100), (40, TOP + 9), (47, TOP + 9.6), (50, TOP + 18.4), (87,
 sky = Polygon([(0, 0), (W, 0)] + [(x, surf(x)) for x in xs[::-1]]); air = sky.union(pit).buffer(.6).buffer(-.6); solid(air, INK)
 # ---------- a night of stars, kept away from the words
 c = []
-for x, y, r in ((306, 40, .4), (268, 22, .35), (281, 44, .5), (304, 62, .35), (294, 82, .45), (270, 96, .3)): o.append(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{CREAM}"/>')
+for x, y, r in ((306, 34, .4), (304, 66, .35)): o.append(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{CREAM}"/>')
 # ---------- the snow: a winter's falls, one on another
 snow = box(0, 0, W, H).difference(air)
 A = math.atan2(2.5, 12.4); GX, GY = 4.3, -2.75                          # the attitude on the ground; the main skis
@@ -111,8 +111,9 @@ def man(x, y, pose, flip=1, blob=None):
     o.append(light([sw([up(-.17 + .34 * i / 8, .035) for i in range(9)], .95), sw([up(-.12 + .25 * i / 8, .085) for i in range(9)], .35), sw([up(-.15 + .3 * i / 8, -.125 + .02 * math.sin(i)) for i in range(9)], .75)], INK))
     a, b = P['tor'][0], P['tor'][1]; q = (b[0] - a[0], b[1] - a[1]); o.append(light([sw([m((a[0] - .24 + .48 * i / 10, a[1] + .10 - (.24 - .48 * i / 10) * -q[0] * .9)) for i in range(11)], .7)] + [sw([m((l[-1][0] * .65 + l[1][0] * .35 - .12 + .24 * i / 6, l[-1][1] * .65 + l[1][1] * .35)) for i in range(7)], .6) for l in P['legs']], INK))
     if blob: o.append(''.join(f'<circle cx="{m((bx, by))[0]:.2f}" cy="{m((bx, by))[1]:.2f}" r="{r}" fill="{WHITE}"/>' for bx, by, r in blob))
-man(18, surf(18), 'rest'); man(57, TOP + 18.4, 'dig'); man(112, surf(112), 'throw', 1, [(1.42, 2.02, 1.7), (1.56, 2.12, 1.2), (1.50, 1.90, .9), (1.70, 2.02, .8), (1.78, 2.2, .55), (1.88, 1.94, .5)]); man(158, surf(158), 'dig', -1); man(190, surf(190), 'dig'); man(238, surf(238), 'rest', -1); man(262, surf(262), 'dig', -1); man(292, surf(292), 'point', -1)
+man(18, surf(18), 'rest'); man(57, TOP + 18.4, 'dig'); man(112, surf(112), 'throw', 1, [(1.42, 2.02, 1.7), (1.56, 2.12, 1.2), (1.50, 1.90, .9), (1.70, 2.02, .8), (1.78, 2.2, .55), (1.88, 1.94, .5)]); man(158, surf(158), 'dig', -1); man(190, surf(190), 'dig'); man(238, surf(238), 'rest', -1); man(272, surf(272), 'dig', -1); man(294, surf(292), 'point', -1)
 def heap(x, w, h): solid(Polygon([(x - w / 2, surf(x - w / 2) + .7)] + [(x - w / 2 + w * i / 20, surf(x) + .4 - h * math.sin(math.pi * i / 20) ** .8 * (1 + .09 * math.sin(i * 2.2))) for i in range(1, 20)] + [(x + w / 2, surf(x + w / 2) + .7)]), WHITE)
 heap(146, 26, 7); heap(213, 22, 6); heap(28.5, 13, 4)
 o.append(light([sw([(136 + 18 * i / 12, surf(146) - 1.2 - 1.6 * math.sin(math.pi * i / 12)) for i in range(13)], .5), sw([(205 + 16 * i / 12, surf(213) - 1 - 1.4 * math.sin(math.pi * i / 12)) for i in range(13)], .5)], INK))
+o.append(light([sw([(4.2, surf(4) + 1.5 + (BED - surf(4) - 3) * i / 30) for i in range(31)], .9, .02)] + [sw([(.8 + 6.8 * i / 8, yy) for i in range(9)], 1.0) for yy in (surf(4) + 1.6, BED - 1.2)], INK))   # the measure: six metres, surface to skis
 open(f'{OUT}/n10-plane.svg', 'w').write(svg('%g' % W, '%g' % H, o)); print(len(''.join(o)) // 1024, 'KB', 'bed', BED, 'whole', [round(v, 1) for v in whole.bounds])
