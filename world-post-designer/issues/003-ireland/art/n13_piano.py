@@ -26,8 +26,9 @@ for i in range(16):
     y = HZ + .4 + i * (1.2 + i * .16); 
     if y > G - 6: break
     x = 118 + i * 1.5; 
-    while x < 214 + 3*math.sin(i*1.7):
-        l = R.uniform(6, 22) + i; g = R.uniform(1.2, 5); x1 = min(x + l, 216 + 3*math.sin(i*1.7)); w = .16 + i * .028
+    e = 209 - i*.9 + 4*math.sin(i*1.7) if i < 7 else 194      # the waves stop short of the cut edge of the photograph
+    while x < e - 5:
+        l = R.uniform(6, 22) + i; g = R.uniform(1.2, 5); x1 = min(x + l, e) if e - x - l > 5 else e; x1 = 202 if 192 < x1 < 202 and i < 7 else x1; w = .16 + i * .028
         add(LineString([(x + (x1 - x)*k/12, y + (.25 + i*.07) * math.sin(k/12*math.pi*2 + i)) for k in range(13)]).buffer(w), INK); x = x1 + g
 road = Polygon([(0, 150), (0, G - 2.5)] + [(x, G - 2.2 + 1.5*math.sin(x*.021 + .6) + .5*math.sin(x*.13)) for x in range(0, 313, 3)] + [(312, 150)]); add(road.buffer(1.1), WHITE); add(road, INK)
 # ---- the man, bent double (y up)

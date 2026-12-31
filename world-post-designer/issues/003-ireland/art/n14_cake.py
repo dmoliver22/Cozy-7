@@ -118,7 +118,9 @@ def person(x, y, s, woman, f, k, hands=(), lean=0):
     if woman: p += [Polygon([(-1.3, -9.4), (1.3, -9.4), (.9, -6.6), (3.6, -.9), (1.2, -.5), (-3.0, -1.0), (-.9, -6.6)]).buffer(.2), cap(-.8, -1, -1.6, 0, .4, .35), cap(1.2, -1, 2.2, -.4, .4, .35), Point(-.2, -11.4).buffer(1.05, 10)]
     else: p += [Polygon([(-1.7, -9.4), (1.7, -9.4), (1.2, -5.4), (-1.2, -5.4)]).buffer(.25), cap(-.6, -5.4, -2.2 - st, -1.0, .75, .45), cap(-2.2 - st, -1.0, -3.0, -.5, .4, .35), cap(.6, -5.4, 2.6, -4.0, .75, .55), cap(2.6, -4.0, 2.2 + st, -.6, .55, .4), affinity.scale(Point(0, -11.75).buffer(1, 14), 2.15, .30), Polygon([(-.98, -11.8), (.98, -11.8), (.82, -13.5), (-.82, -13.5)]).buffer(.12)]
     g = unary_union(p).buffer(.1); g = affinity.rotate(affinity.scale(g, f*s, s, origin=(0, 0)), lean, origin=(0, 0)); g = affinity.translate(g, x, y)
-    for hx, hy in hands: g = g.union(unary_union([cap(x + (1.4 if hx > x else -1.4)*s, y - 9.0*s, (x + hx)/2 + (0), (y - 9.0*s + hy)/2 + 1.1*s, .52*s, .42*s), cap((x + hx)/2, (y - 9.0*s + hy)/2 + 1.1*s, hx, hy, .42*s, .34*s)]))      # the arms: every hand holds the next one
+    for hx, hy in hands:
+        sh = affinity.rotate(Point((1.15 if hx > x else -1.15)*s, -8.95*s), lean, origin=(0, 0)); SX, SY = x + sh.x, y + sh.y      # the shoulder, where the leaning body really has it
+        g = g.union(unary_union([cap(SX, SY, (x + hx)/2 + (0), (y - 9.0*s + hy)/2 + 1.1*s, .56*s, .42*s), cap((x + hx)/2, (y - 9.0*s + hy)/2 + 1.1*s, hx, hy, .42*s, .34*s)]))      # the arms: every hand holds the next one
     return g
 GX, GY, GA, GB = CX, FY + 9, 128, 21; ring = []; M = 26; SZ = lambda y: 1.62 + .017*(y - GY)
 for i in range(M):
@@ -129,5 +131,5 @@ for i in range(M):      # where neighbour i and neighbour i + 1 hold hands
     p, q = by[i], by[(i + 1) % M]; sp, sq = SZ(p[0]), SZ(q[0]); hand[i] = ((p[1] + q[1])/2, ((p[0] - 9.6*sp) + (q[0] - 9.6*sq))/2 - (1.6 if i % 2 else .2)*sp)
 def put(rs):
     for y, x, w, f, i in sorted(rs): g = person(x, y, SZ(y), w, f, 0, (hand[i], hand[(i - 1) % M]), 7*f*math.cos(i*1.3)); add(g.buffer(.4), WHITE); add(g, RED if w else INK)
-put(back); add(Polygon([(CX - 3.3, FY - 24), (CX + 3.3, FY - 24), (CX + 2.5, FY + 9.2), (CX - 2.5, FY + 9.2)]), INK); put(front)
+put(back); add(Polygon([(CX - 3.5, FY - 29), (CX + 3.5, FY - 29), (CX + 2.5, FY + 9.2), (CX - 2.5, FY + 9.2)]), INK); put(front)
 open(sys.argv[1], 'w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}mm" height="{H}mm">' + ''.join(out) + '</svg>'); print(len(out), 'shapes')

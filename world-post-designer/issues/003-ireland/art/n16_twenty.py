@@ -14,4 +14,4 @@ def strip(box, poly, wmm, name, dpi=420):
     W = int(wmm/25.4*dpi); H = round(W*c.size[1]/c.size[0]); K = np.asarray(Image.fromarray((k*255).astype('uint8')).resize((W, H), Image.LANCZOS), float)/255; K = np.clip((K - .28)/.44, 0, 1)[..., None]
     Image.fromarray((CREAM*(1 - K) + INK*K).round().astype('uint8')).save(f'{sys.argv[2]}/{name}.png', dpi=(dpi, dpi), optimize=True); print(name, W, H, 'mm', wmm, round(wmm*H/W, 1))
 strip((1024, 1030, 2100, 1300), [(1024, 1030), (2100, 1030), (2100, 1300), (1024, 1300)], 300, 'n16-men')
-strip((526, 1318, 2140, 1668), [(547, 1420), (572, 1420), (572, 1372), (640, 1318), (2140, 1318), (2140, 1668), (547, 1668)], 300, 'n16-women')
+strip((526, 1318, 2140, 1668), [(534.4, 1417), (572, 1417), (572, 1372), (640, 1318), (2140, 1318), (2140, 1668), (549, 1668), (548, 1617), (538.6, 1488), (535.8, 1447)], 300, 'n16-women')

@@ -42,6 +42,7 @@ def crowd(x0, x1, y, n, reds=(), halo=.3, poses=None, jitter=.35):
     xs = [x0 + (x1 - x0) * (i + .5) / n + R.uniform(-jitter, jitter) for i in range(n)]; order = list(range(n)); R.shuffle(order); figs = []
     for i in order: figs.append((i, *man(xs[i], y, pose=(poses or {}).get(i), color=RED if i in reds else INK)))
     for i, g, c in sorted(figs, key=lambda f: f[0] in reds):
+        if x1 == 123.6 and i == n - 1: g = g.intersection(box(0, 0, 123.7, 300))      # his arm stops at the wall
         add(g.buffer(halo), WHITE); add(g, c); count['red' if c == RED else 'ink'] += 1
 SEA = 92.0; K = 111.5                                  # the water line and the keel
 sl = lambda x: SEA - UP + 2.6*math.sin(x/312*2*math.pi*1.9 + 2.4) + 1.1*math.sin(x/312*2*math.pi*4.7)

@@ -14,6 +14,6 @@ d = Image.new('RGBA', (w, h), (0, 0, 0, 0)); g = ImageDraw.Draw(d)
 P = lambda x, y: (((1760 - y) * s - x0) * 2, (x * s - y0) * 2)
 g.line([P(187, 985), P(187, 575)], fill=(181, 18, 27, 255), width=26)
 o.alpha_composite(d); g = ImageDraw.Draw(o); f = w / 1400; from PIL import ImageFont; F = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', int(44 * f))
-for n, (x, y) in enumerate(((352, 906), (668, 1047), (958, 800)), 1):      # beside the hand-written "Man shot here", "Boy shot out of tree", "killed here"
+for n, (x, y) in enumerate(((352, 906), (484, 1014), (958, 800)), 1):      # each just left of the old mark: "Man shot here", "Boy shot out of tree", "Man killed here"
     r = 33 * f; g.ellipse([x * f - r - 5 * f, y * f - r - 5 * f, x * f + r + 5 * f, y * f + r + 5 * f], fill=(255, 255, 255, 255)); g.ellipse([x * f - r, y * f - r, x * f + r, y * f + r], fill=(181, 18, 27, 255)); g.text((x * f, y * f), str(n), font=F, fill='white', anchor='mm')
 o.save(sys.argv[2], optimize=True); v = Image.new('RGB', o.size, 'white'); v.paste(o, (0, 0), o); v.resize((1400, int(1400 * h / w))).save('/tmp/claude-0/s/504754327388/scratchpad/ireland/ex/z.png')

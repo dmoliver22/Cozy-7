@@ -3,17 +3,15 @@ import { fol, flood, head, set, text, note, pic, RED, CREAM } from '../../../scr
 // Not to say: she drank his blood (not in this text); he was an outlaw; Morris was convicted, or died of the wound; the five pounds as a fact ("the story goes"); she wrote it down.
 const T = { size: 15, leading: 1.33, gap: 0, color: '#ffffff' }, V = { color: '#ffffff', leading: 1.16 }, SND = { size: 15, leading: 1.25, gap: 0, indent: false, hyphens: false, color: CREAM };      // the sounds are ours, rough, in the manner of the Galway Express on page 1; léim, capall: P. W. Joyce, 1910
 export default [
-  fol('Read the big lines aloud. The words in quotation marks are roughly how they sound.'),
+  fol('Read the big lines aloud. Under each one is roughly how it sounds.'),
   flood(10, 18, 312, 447, RED),
   head(['Her husband’s horse came home alone.'], 18, 22, 296, 30, { color: '#ffffff' }),
   set(['My steadfast friend,', 'I never believed you dead', 'till your horse came to me', 'with her reins to the ground,', 'and your heart’s blood on her cheek.'], 18, 51, 190, 62, 30, V),
-  text(['This is the song that his wife, it is said, made over him. She was Eibhlín Dubh Ní Chonaill, and he was Art Ó Laoghaire. He was shot in County Cork on 4 May 1773. In the song she takes three leaps, and rides to find him.'], 206, 52, 108, 62, 1, { ...T, size: 17, indent: false }),
-  pic('n11-leap1', 18, 116, 150, 16.9),
-  set(['I gave one leap, quickly,'], 176, 117, 138, 14, 30, V), text(['“Huggas lame gu toppig”'], 176, 131, 138, 7, 1, SND),
-  pic('n11-leap2', 18, 138, 226, 21.1),
-  set(['the second leap to the gate,'], 18, 160.5, 170, 18, 40, V), text(['“un dorra lame', 'gu gatta”'], 252, 143, 62, 16, 1, SND),
-  text(['“’guss un tree-oo lame er mu khoppul”'], 200, 173, 114, 7, 1, { ...SND, align: 'right' }), pic('n11-leap3', 18, 184, 296, 19.9),
-  head(['the third leap', 'onto my horse.'], 18, 201, 296, 116, { color: '#ffffff', leading: 1.0 }),
+  text(['This is the song that his wife, it is said, made over him. She was Eibhlín Dubh Ní Chonaill, and he was Art Ó Laoghaire: in English, Eileen O’Connell and Arthur O’Leary. He was shot in County Cork on 4 May 1773. In the song she takes three leaps, and rides to find him.'], 206, 52, 108, 62, 1, { ...T, size: 16.2, leading: 1.31, indent: false }),
+  pic('n11-leap1', 18, 114, 150, 16.9), text(['“Huggas laym gu toppig”'], 18, 131.5, 150, 7, 1, SND), set(['I gave one leap, quickly,'], 176, 116, 138, 14, 30, V),
+  pic('n11-leap2', 18, 141, 226, 21.1), text(['“un dorra laym gu gatta”'], 18, 162.5, 150, 7, 1, SND), set(['the second leap', 'to the gate,'], 252, 142, 62, 26, 27, V),
+  pic('n11-leap3', 18, 171.5, 296, 19.9), text(['“guss un tree-oo laym er mu khoppul”'], 18, 192, 200, 7, 1, SND),
+  head(['the third leap', 'onto my horse.'], 18, 202, 296, 116, { color: '#ffffff', leading: 1.0 }),
   set(['… till I found you dead before me', 'beside a low little furze bush,', 'no pope, no bishop, no priest', 'to read the psalm over you,'], 18, 322, 150, 48, 27, V),
   set(['only an old, old, worn woman', 'who spread over you', 'the edge of her cloak.'], 174, 322, 140, 38, 27, V),
   text(['She was one of twenty-two children, from a proud house in Kerry. Art had been a captain in the Hungarian hussars. She married him against the will of her family. “Love will not know nor hear reason,” wrote her brother Daniel.',

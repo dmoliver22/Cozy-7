@@ -60,8 +60,28 @@ def man(cx, foot, h, p, shorts=True):
         for a, ln in ((-.24, .040), (-.08, .048), (.08, .049), (.24, .042)):
             c, z = np.cos(a), np.sin(a); fx, fy = dx * c - dy * z, dx * z + dy * c; o = (P[0] + (-dy) * a * .060, P[1] + dx * a * .060); cap(o, (o[0] + fx * ln, o[1] + fy * ln), .0074, .0060, .004)
         c, z = np.cos(1.0 * s), np.sin(1.0 * s); fx, fy = dx * c - dy * z, dx * z + dy * c; cap((T[0] + dx * .008, T[1] + dy * .008), (T[0] + fx * .040, T[1] + fy * .040), .0075, .0062, .004)
-    return i0, i1, j0, j1, np.clip(.5 - f * h / .55, 0, 1)                                                 # edge about half a millimetre soft
-black = np.zeros((ny, nx), 'float32'); red = np.zeros((ny, nx), 'float32'); foot = H + 3
+    ln = np.zeros(u.shape)                                                                                  # what he wears, in light lines: collar, laces, cuffs, the shorts, the stockings, the boots
+    def line(dist, where, w=.0021):
+        nonlocal ln
+        ln = np.maximum(ln, np.clip(.5 + (w - np.abs(dist)) * h / .45, 0, 1) * where)
+    if shorts:
+        inside = f < -.0035; wav = .004 * np.sin(u * 55 + cx)
+        line(np.hypot((u - hx * .3) * 1.0, (v - .855) * 1.35) - .050, inside & (v < .855), .0024)            # collar
+        line(u - hx * .2, inside & (v < .818) & (v > .765), .0015)                                          # its opening, and two laces
+        for y0 in (.803, .784): line(v - y0 - (u - hx * .2) * .25, inside & (np.abs(u - hx * .2) < .011), .0015)
+        line(v - .562 - wav * .5, inside & (np.abs(u) < .085), .0024)                                         # waistband
+        line(u + .001, inside & (v < .55) & (v > .455), .0014)
+        for a, kn in ((-.045, k1), (.045, k2)):
+            m = a * .5 + kn * .5 + (.004 if a > 0 else -.004); line(v - .322 - wav, inside & (np.abs(u - m) < .066), .0024)           # hem of the shorts
+            q = kn * 1.0 + (st if a > 0 else -st) * .15; line(v - .243 - wav * .4, inside & (np.abs(u - q) < .05), .0019); line(v - .231 - wav * .4, inside & (np.abs(u - q) < .05), .0019)      # stocking tops
+            q = kn + (st if a > 0 else -st); line(v - .062 - .15 * np.abs(u - q), inside & (np.abs(u - q) < .045), .0022)              # boot
+            for y0 in (.048, .037): line(v - y0, inside & (np.abs(u - q) < .012), .0014)
+        for s_, e, hd in ((-1, el, hl), (1, er, hr)):                                                       # sleeves, rolled above the elbow or down at the wrist
+            E = (s_ * (.108 + e[0]), .80 + e[1]); T = (E[0] + s_ * hd[0], E[1] + hd[1]); t0 = .22 if (int(cx) + s_) % 3 else .84
+            C_ = (E[0] + (T[0] - E[0]) * t0, E[1] + (T[1] - E[1]) * t0); dx, dy = T[0] - E[0], T[1] - E[1]; q = np.hypot(dx, dy); dx, dy = dx / q, dy / q
+            al = (u - C_[0]) * dx + (v - C_[1]) * dy; ac = -(u - C_[0]) * dy + (v - C_[1]) * dx; line(al, inside & (np.abs(ac) < .045), .0019); line(al + .011, inside & (np.abs(ac) < .045), .0015)
+    return i0, i1, j0, j1, np.clip(.5 - f * h / .55, 0, 1), ln                                             # edge about half a millimetre soft
+lines = np.zeros((ny, nx), 'float32'); black = np.zeros((ny, nx), 'float32'); red = np.zeros((ny, nx), 'float32'); foot = H + 3
 RYAN = 10; HOW = {0: ('high', 147), 2: ('head', 138), 3: ('tired', 149), 5: ('head', 134), 6: ('high', 141), 8: ('high', 147), 9: ('tired', 132), 11: ('head', 149), 12: ('apart', 143), 14: ('head', 136)}
 for k in range(15):
     if k == 7: continue                                                                                      # Hogan's place, at the fold
@@ -72,10 +92,11 @@ for k in range(15):
     if H_ == 'high': p = (p[0], (.018, .135), (.030, .130), (.012, .150), (.004, .152), p[5], p[6])            # arms straight up
     if H_ == 'tired': p = (p[0] + .030, (.080, .010), (.086, -.004), (.004, .138), (.012, .136), .024, 1.6)    # elbows sinking
     if H_ == 'apart': p = (p[0], (.075, .060), (.078, .050), (.030, .140), (.034, .138), .034, -1.2)
-    i0, i1, j0, j1, m = man(cx, foot, h, p, k != RYAN); t = red if k == RYAN else black; t[j0:j1, i0:i1] = np.maximum(t[j0:j1, i0:i1], m)
+    i0, i1, j0, j1, m, ln = man(cx, foot, h, p, k != RYAN); t = red if k == RYAN else black; t[j0:j1, i0:i1] = np.maximum(t[j0:j1, i0:i1], m); lines[j0:j1, i0:i1] = np.maximum(lines[j0:j1, i0:i1] * (1 - m), ln)
 L = light[..., None]; base = INK + (CREAM - INK) * L
 sh = INK + (CREAM - INK) * np.clip((L - .13) * .11, 0, 1)                                                # the stones just show in the shadows
 rd = RED * (.62 + .48 * L)
+sh = sh * (1 - .82 * lines[..., None]) + CREAM * .82 * lines[..., None]
 o = base * (1 - black[..., None]) + sh * black[..., None]; o = o * (1 - red[..., None]) + np.clip(rd, 0, 255) * red[..., None]
 o = np.clip(o, 0, 255).round().astype('uint8')
 for s, a in (('L', o[:, :nx // 2]), ('R', o[:, nx // 2:])): Image.fromarray(a).save(f'{OUT}/n04-wall-{s}.png', dpi=(300, 300)); print(s, a.shape)

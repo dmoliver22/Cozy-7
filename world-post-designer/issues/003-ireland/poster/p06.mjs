@@ -18,6 +18,6 @@ export default [
   pic('n-grass', 10, 260, 196, 205),
   // the photograph: Flight, 16 July 1910, p. 561, photographer not named; she stands in it herself (art/n06_bland.py)
   pic('n06-bland', 214, 260, 108, 132.5),
-  note(['Lilian Bland and her engine, July 1910.'], 214, 394.5, 108, 6, { size: 9.6 }),
-  set(['“Skirts are out of the', 'question with all the', 'wires, &c., not to', 'speak of oil.”'], 214, 407, 108, 58, 37, { leading: 1.08 }),
+  note(['Lilian Bland, in overalls, and her engine, July 1910. On the left, the marks of her wheels, drawn by us.'], 214, 394.5, 108, 10, { size: 9.6 }),
+  set(['“Skirts are out of the', 'question with all the', 'wires, &c., not to', 'speak of oil.”'], 214, 409, 108, 56, 36.5, { leading: 1.07 }),
 ];

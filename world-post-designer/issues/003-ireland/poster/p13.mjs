@@ -11,7 +11,7 @@ const VERSES = [
   [428, 'Now that my task is o’er as I intended', 'I hope no lad or lass has been offended …', 'Old maidens, bachelors, beaus and nymphs divine,', 'As I found out all your names I pray you find out mine.'],
 ];
 export default [
-  fol('Names, streets and noses, all in rhyme.'),
+  fol('Names, trades and noses, all in rhyme.'),
   head(['Still single by spring? Cork', 'printed your name, and', 'whom you ought to marry.'], 10, 208, 294, 93, { leading: 1.04 }),
   pic('n13-hut', 222, 88.5, 100, 106.4),
   pic('n13-piano', 10, 17, 312, 184),
