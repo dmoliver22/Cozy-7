@@ -14,10 +14,339 @@
  "accent": "#B5121B",
  "pages": [
   {
-   "id": "zzxrsj4e95f",
+   "id": "py4ptbbp0qv",
    "blocks": [
     {
-     "id": "ufetx5ll95f",
+     "id": "rb2frhco0ob",
+     "type": "masthead",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 45,
+     "locked": false,
+     "title": "The World Post",
+     "tagline": "",
+     "edition": "Edition No. {issue}: {destination}",
+     "left": "True stories you will not have heard, from one country at a time",
+     "right": "Issue {issueN}",
+     "style": "poster",
+     "titleSize": 110,
+     "invert": false,
+     "color": "ink"
+    },
+    {
+     "id": "e8gwyuwi0ob",
+     "type": "box",
+     "x": 10,
+     "y": 55.5,
+     "w": 312,
+     "h": 380.5,
+     "locked": false,
+     "fill": "#B5121B",
+     "fillAccent": false,
+     "shape": "rect",
+     "border": 0,
+     "borderColor": "ink",
+     "pattern": "none",
+     "frame": "none"
+    },
+    {
+     "id": "osp87h820ob",
+     "type": "headline",
+     "x": 18,
+     "y": 61,
+     "w": 296,
+     "h": 158,
+     "locked": false,
+     "text": "“Father, is it true\nthat you were\npresident?”",
+     "size": 40,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 0.98,
+     "color": "#ffffff",
+     "fit": true,
+     "maxSize": 136
+    },
+    {
+     "id": "s8gtts7z0ob",
+     "type": "image",
+     "x": 10,
+     "y": 220.4,
+     "w": 312,
+     "h": 215.6,
+     "locked": false,
+     "src": "issues/002-egypt/images/n01-cut.png",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 3685,
+     "naturalH": 2546
+    },
+    {
+     "id": "hgxwg3yq0qv",
+     "type": "headline",
+     "x": 100,
+     "y": 342,
+     "w": 92,
+     "h": 28,
+     "locked": false,
+     "text": "Hold this page\nup to the light.",
+     "size": 32,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 1.12,
+     "color": "#141211",
+     "fit": false
+    },
+    {
+     "id": "lbn734pj0qv",
+     "type": "headline",
+     "x": 10,
+     "y": 443,
+     "w": 100,
+     "h": 22,
+     "locked": false,
+     "text": "Hired to mourn a bull, while their own father lay unburied. [red]7[/]",
+     "size": 19.5,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 1.07,
+     "color": "ink",
+     "fit": false
+    },
+    {
+     "id": "ncjvyot90qv",
+     "type": "headline",
+     "x": 116,
+     "y": 443,
+     "w": 112,
+     "h": 22,
+     "locked": false,
+     "text": "A wanted man hid as a monk. They made him preach to the prosecutor. [red]10[/]",
+     "size": 19.5,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 1.07,
+     "color": "ink",
+     "fit": false
+    },
+    {
+     "id": "1kgw4xez0qv",
+     "type": "headline",
+     "x": 236,
+     "y": 443,
+     "w": 86,
+     "h": 22,
+     "locked": false,
+     "text": "“Why don’t you write to me?” A map of letters home. [red]8[/]",
+     "size": 19.5,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 1.07,
+     "color": "ink",
+     "fit": false
+    }
+   ]
+  },
+  {
+   "id": "nvruz0su0se",
+   "blocks": [
+    {
+     "id": "pkxbwjut0qv",
+     "type": "folio",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 7,
+     "locked": false,
+     "left": "The World Post",
+     "center": "He is back to front on purpose. Turn back and see.",
+     "right": "{Destination} {page}",
+     "size": 8.4,
+     "style": "poster",
+     "rule": "top",
+     "color": "ink"
+    },
+    {
+     "id": "2xychpci0qv",
+     "type": "headline",
+     "x": 10,
+     "y": 19,
+     "w": 312,
+     "h": 104,
+     "locked": false,
+     "text": "The president’s son\nopened his schoolbook.\nHis father was not in it.",
+     "size": 40,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 1.06,
+     "color": "ink",
+     "fit": true,
+     "maxSize": 91
+    },
+    {
+     "id": "5qe3whgp0qv",
+     "type": "image",
+     "x": 10,
+     "y": 220.4,
+     "w": 312,
+     "h": 215.6,
+     "locked": false,
+     "src": "issues/002-egypt/images/n02-man.png",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 3685,
+     "naturalH": 2546
+    },
+    {
+     "id": "fs50x26f0s1",
+     "type": "image",
+     "x": 234,
+     "y": 127,
+     "w": 88,
+     "h": 95.3,
+     "locked": false,
+     "src": "issues/002-egypt/images/n02-two.png",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 1134,
+     "naturalH": 1228
+    },
+    {
+     "id": "3715832g0se",
+     "type": "body",
+     "x": 234,
+     "y": 224.5,
+     "w": 88,
+     "h": 14,
+     "locked": false,
+     "text": "Two presidents, 1954. Naguib, left, offers a cigarette to Gamal Abdel Nasser.",
+     "size": 10.6,
+     "leading": 1.32,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "ink",
+     "hyphens": false
+    },
+    {
+     "id": "cwnf84bf0se",
+     "type": "body",
+     "x": 10,
+     "y": 125,
+     "w": 100,
+     "h": 339,
+     "locked": false,
+     "text": "The boy was close to tears. “Father,” said Faruq, “is it true that you were president?”\nMuhammad Naguib made light of it. Yes, my son. Why did he ask? The boy held out his schoolbook. Gamal Abdel Nasser, it said, was the first president of the Republic of Egypt.\n“They passed a death sentence on my name,” Naguib wrote, “while I was still alive.” He never knew which of the two his son believed, his father or the book.\nHe had been the first. He was the general at the head of the officers who sent the king away in 1952. In November 1954 the younger officers told him that he was relieved of office. He left the palace with a Qur’an in his hand, and they drove him to a villa outside Cairo. It would be for a few days, they said.\nTwo years later Britain, France and Israel attacked Egypt. Naguib wrote to Nasser. Let me fight as an ordinary soldier, he asked, under a false name. “I promise you on my honour to return to my detention if I am still alive.” Nasser did not answer.\nSo he sent the army five pounds. It was all he had in the bank, he said. The head of the military police sent the money back, out of pity: “Someone like you needs them more.” Naguib thanked him. He would keep the sum, he wrote, until he could raise it to a level that suited his vast wealth.\nIn midsummer the windows had to stay shut. An officer sat in on every visit and noted what was said. He kept dogs and cats, and one of the dogs nursed a kitten. In 1952 his slogan had been “Unity, Order, Work”. Only the animals, he said, had ever lived by it.\nOnce foreign radio reported his death. Telegrams of condolence came to the villa, and he read them himself.",
+     "size": 15,
+     "leading": 1.31,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 5,
+     "color": "ink"
+    },
+    {
+     "id": "p42wwzk80se",
+     "type": "body",
+     "x": 118,
+     "y": 125,
+     "w": 108,
+     "h": 113,
+     "locked": false,
+     "text": "Two of his sons died in those years, Faruq among them. Not everyone pities him. In 2017 a son of Nasser said that Naguib had blessed a plot to kill his father in 1954. Naguib’s grandson answered that he was still president then, and would not even arrest the men who plotted against him.\nThe last bans were lifted in 1971. He stayed on until 1983, when a court gave the villa back to its owners, and died the next year.\nOne day a letter had come from Denmark. A schoolboy was collecting the signatures of presidents. The young Egyptian who read it to him was puzzled. “How do they know you in Denmark,” he asked, “and we do not know you in Egypt?”",
+     "size": 15,
+     "leading": 1.31,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 5,
+     "color": "ink"
+    },
+    {
+     "id": "g22vd30t0se",
+     "type": "body",
+     "x": 118,
+     "y": 443,
+     "w": 204,
+     "h": 20,
+     "locked": false,
+     "text": "He is printed back to front, so that the light puts him right. Naguib in the port of Alexandria, about 1953. The officer saluting beside him is on page 1.",
+     "size": 11.4,
+     "leading": 1.36,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "ink",
+     "hyphens": false
+    }
+   ]
+  },
+  {
+   "id": "xsvyiae70se",
+   "blocks": [
+    {
+     "id": "kwbuphbq0se",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -35,10 +364,10 @@
    ]
   },
   {
-   "id": "27ziwbnu95f",
+   "id": "rbm6kwp40se",
    "blocks": [
     {
-     "id": "iukk5wbz95f",
+     "id": "bxfsgk3u0se",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -56,10 +385,10 @@
    ]
   },
   {
-   "id": "0imnrq3y95f",
+   "id": "06mr7jyg0se",
    "blocks": [
     {
-     "id": "5esjcbtx95f",
+     "id": "8lyowwjz0se",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -77,52 +406,10 @@
    ]
   },
   {
-   "id": "i792xywg95f",
+   "id": "e2nxjpdt0sh",
    "blocks": [
     {
-     "id": "sjqz8tcp95f",
-     "type": "folio",
-     "x": 10,
-     "y": 10,
-     "w": 312,
-     "h": 7,
-     "locked": false,
-     "left": "The World Post",
-     "center": "",
-     "right": "{Destination} {page}",
-     "size": 8.4,
-     "style": "poster",
-     "rule": "top",
-     "color": "ink"
-    }
-   ]
-  },
-  {
-   "id": "puss0eg795f",
-   "blocks": [
-    {
-     "id": "xrczcuwn95f",
-     "type": "folio",
-     "x": 10,
-     "y": 10,
-     "w": 312,
-     "h": 7,
-     "locked": false,
-     "left": "The World Post",
-     "center": "",
-     "right": "{Destination} {page}",
-     "size": 8.4,
-     "style": "poster",
-     "rule": "top",
-     "color": "ink"
-    }
-   ]
-  },
-  {
-   "id": "5fp1qvw695k",
-   "blocks": [
-    {
-     "id": "xxnizh7595f",
+     "id": "m0ar270s0se",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -138,7 +425,7 @@
      "color": "ink"
     },
     {
-     "id": "wx2qujkr95f",
+     "id": "b5ptriev0se",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -154,7 +441,7 @@
      "frame": "none"
     },
     {
-     "id": "jvfues1g95f",
+     "id": "e8t9mk2j0se",
      "type": "image",
      "x": 14,
      "y": 18,
@@ -175,7 +462,7 @@
      "naturalH": 21466
     },
     {
-     "id": "kv8ukmhg95k",
+     "id": "0tvsiyj20sh",
      "type": "headline",
      "x": 44,
      "y": 40,
@@ -194,7 +481,7 @@
      "fit": false
     },
     {
-     "id": "4bjxvpc995k",
+     "id": "h5ifcieh0sh",
      "type": "headline",
      "x": 134,
      "y": 24,
@@ -214,7 +501,7 @@
      "maxSize": 150
     },
     {
-     "id": "r7d65mvf95k",
+     "id": "awxdhyf40sh",
      "type": "body",
      "x": 134,
      "y": 232,
@@ -238,10 +525,10 @@
    ]
   },
   {
-   "id": "ef7zm72m95p",
+   "id": "m4gxqoaa0sm",
    "blocks": [
     {
-     "id": "bt0ak9cu95k",
+     "id": "tqmfb2wt0sh",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -257,7 +544,7 @@
      "color": "ink"
     },
     {
-     "id": "t20q9cyy95k",
+     "id": "50pcuxsu0sh",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -273,7 +560,7 @@
      "frame": "none"
     },
     {
-     "id": "0s4t8awp95k",
+     "id": "1iq58ub30sh",
      "type": "image",
      "x": 16,
      "y": 24,
@@ -294,7 +581,7 @@
      "naturalH": 9101
     },
     {
-     "id": "0ykinlvv95n",
+     "id": "k4tk48m70sj",
      "type": "image",
      "x": 168,
      "y": 24,
@@ -315,7 +602,7 @@
      "naturalH": 9101
     },
     {
-     "id": "ix5qhodo95p",
+     "id": "rt0hx36t0sm",
      "type": "headline",
      "x": 126,
      "y": 100,
@@ -334,7 +621,7 @@
      "fit": false
     },
     {
-     "id": "vtflvkql95p",
+     "id": "2txxersu0sm",
      "type": "body",
      "x": 126,
      "y": 126,
@@ -358,7 +645,7 @@
      "align": "center"
     },
     {
-     "id": "inppip8295p",
+     "id": "o2izhqu10sm",
      "type": "headline",
      "x": 18,
      "y": 218,
@@ -377,7 +664,7 @@
      "fit": true
     },
     {
-     "id": "t3fvbagm95p",
+     "id": "li9kzvl50sm",
      "type": "body",
      "x": 20,
      "y": 322,
@@ -400,7 +687,7 @@
      "weight": 500
     },
     {
-     "id": "dvm6ty3t95p",
+     "id": "a5yl005y0sm",
      "type": "body",
      "x": 169,
      "y": 322,
@@ -425,10 +712,10 @@
    ]
   },
   {
-   "id": "y6r4hyhq95p",
+   "id": "06f93jry0sm",
    "blocks": [
     {
-     "id": "4e70gdud95p",
+     "id": "wo0dyvg00sm",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -446,10 +733,10 @@
    ]
   },
   {
-   "id": "ulz0j7gc95p",
+   "id": "worgvbw20sm",
    "blocks": [
     {
-     "id": "q2wl484r95p",
+     "id": "edd0rcgo0sm",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -467,10 +754,10 @@
    ]
   },
   {
-   "id": "k0k7v65j95p",
+   "id": "8pr9vy0l0so",
    "blocks": [
     {
-     "id": "nu7rugiu95p",
+     "id": "7vtqm48v0sm",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -478,20 +765,516 @@
      "h": 7,
      "locked": false,
      "left": "The World Post",
-     "center": "",
+     "center": "He would like you to believe every word.",
      "right": "{Destination} {page}",
      "size": 8.4,
      "style": "poster",
      "rule": "top",
      "color": "ink"
+    },
+    {
+     "id": "mg95859x0sm",
+     "type": "headline",
+     "x": 10,
+     "y": 19,
+     "w": 128,
+     "h": 196,
+     "locked": false,
+     "text": "A wanted\nman hid as\na monk. They\nmade him\npreach to the\nprosecutor.",
+     "size": 40,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 1.02,
+     "color": "ink",
+     "fit": true
+    },
+    {
+     "id": "pveicc060sm",
+     "type": "image",
+     "x": 146,
+     "y": 18,
+     "w": 176,
+     "h": 284,
+     "locked": false,
+     "src": "issues/002-egypt/images/n10-face.svg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 8448,
+     "naturalH": 13631
+    },
+    {
+     "id": "9k468sb40so",
+     "type": "headline",
+     "x": 184,
+     "y": 44,
+     "w": 100,
+     "h": 34,
+     "locked": false,
+     "text": "Black hair",
+     "size": 40,
+     "align": "center",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 1,
+     "color": "#faf4e6",
+     "fit": true
+    },
+    {
+     "id": "3drcxpqm0so",
+     "type": "body",
+     "x": 170,
+     "y": 82,
+     "w": 128,
+     "h": 10.450000000000001,
+     "locked": false,
+     "text": "middling forehead",
+     "size": 19,
+     "leading": 1.2,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "#faf4e6",
+     "hyphens": false,
+     "align": "center"
+    },
+    {
+     "id": "k5ltuws80so",
+     "type": "headline",
+     "x": 162,
+     "y": 98,
+     "w": 56,
+     "h": 19,
+     "locked": false,
+     "text": "Eyebrows",
+     "size": 40,
+     "align": "center",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 1,
+     "color": "#faf4e6",
+     "fit": true
+    },
+    {
+     "id": "swwb1qw50so",
+     "type": "headline",
+     "x": 256,
+     "y": 98,
+     "w": 38,
+     "h": 21,
+     "locked": false,
+     "text": "apart",
+     "size": 40,
+     "align": "center",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 1,
+     "color": "#faf4e6",
+     "fit": true
+    },
+    {
+     "id": "e6i4k79d0so",
+     "type": "headline",
+     "x": 164,
+     "y": 121,
+     "w": 52,
+     "h": 28,
+     "locked": false,
+     "text": "honey",
+     "size": 40,
+     "align": "center",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 1,
+     "color": "#faf4e6",
+     "fit": true
+    },
+    {
+     "id": "bdw1yg7z0so",
+     "type": "headline",
+     "x": 252,
+     "y": 121,
+     "w": 52,
+     "h": 28,
+     "locked": false,
+     "text": "honey",
+     "size": 40,
+     "align": "center",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 1,
+     "color": "#faf4e6",
+     "fit": true
+    },
+    {
+     "id": "pcqzrn3d0so",
+     "type": "body",
+     "x": 162,
+     "y": 148,
+     "w": 56,
+     "h": 6.875000000000001,
+     "locked": false,
+     "text": "one eye, sound",
+     "size": 12.5,
+     "leading": 1.2,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "#faf4e6",
+     "hyphens": false,
+     "align": "center"
+    },
+    {
+     "id": "gvfb3grt0so",
+     "type": "body",
+     "x": 250,
+     "y": 148,
+     "w": 56,
+     "h": 6.875000000000001,
+     "locked": false,
+     "text": "the other, sound",
+     "size": 12.5,
+     "leading": 1.2,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "#faf4e6",
+     "hyphens": false,
+     "align": "center"
+    },
+    {
+     "id": "mys6ykn10so",
+     "type": "headline",
+     "x": 216,
+     "y": 146,
+     "w": 36,
+     "h": 23,
+     "locked": false,
+     "text": "large",
+     "size": 40,
+     "align": "center",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 1,
+     "color": "#faf4e6",
+     "fit": true
+    },
+    {
+     "id": "7c8uzzix0so",
+     "type": "headline",
+     "x": 213,
+     "y": 166,
+     "w": 42,
+     "h": 27,
+     "locked": false,
+     "text": "nose",
+     "size": 40,
+     "align": "center",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 1,
+     "color": "#faf4e6",
+     "fit": true
+    },
+    {
+     "id": "geol1lrc0so",
+     "type": "body",
+     "x": 163,
+     "y": 170,
+     "w": 44,
+     "h": 8.8,
+     "locked": false,
+     "text": "wheat-",
+     "size": 16,
+     "leading": 1.2,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "#faf4e6",
+     "hyphens": false,
+     "align": "center"
+    },
+    {
+     "id": "gwnek9we0so",
+     "type": "body",
+     "x": 162,
+     "y": 178.5,
+     "w": 46,
+     "h": 8.8,
+     "locked": false,
+     "text": "coloured skin",
+     "size": 16,
+     "leading": 1.2,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "#faf4e6",
+     "hyphens": false,
+     "align": "center"
+    },
+    {
+     "id": "vos3qbl40so",
+     "type": "body",
+     "x": 258,
+     "y": 189,
+     "w": 48,
+     "h": 7.15,
+     "locked": false,
+     "text": "smallpox marks",
+     "size": 13,
+     "leading": 1.2,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "#faf4e6",
+     "hyphens": false,
+     "align": "center"
+    },
+    {
+     "id": "rasljck40so",
+     "type": "body",
+     "x": 218,
+     "y": 199,
+     "w": 60,
+     "h": 7.9750000000000005,
+     "locked": false,
+     "text": "thin moustache",
+     "size": 14.5,
+     "leading": 1.2,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "#faf4e6",
+     "hyphens": false,
+     "align": "center",
+     "weight": 400
+    },
+    {
+     "id": "aiwonub90so",
+     "type": "body",
+     "x": 170,
+     "y": 200,
+     "w": 40,
+     "h": 7.700000000000001,
+     "locked": false,
+     "text": "a healed scar",
+     "size": 14,
+     "leading": 1.2,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "#B5121B",
+     "hyphens": false,
+     "align": "center",
+     "weight": 700
+    },
+    {
+     "id": "phcb1h900so",
+     "type": "headline",
+     "x": 182,
+     "y": 213,
+     "w": 104,
+     "h": 34,
+     "locked": false,
+     "text": "wide mouth",
+     "size": 40,
+     "align": "center",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 1,
+     "color": "#faf4e6",
+     "fit": true
+    },
+    {
+     "id": "epcyknz90so",
+     "type": "body",
+     "x": 189,
+     "y": 248,
+     "w": 90,
+     "h": 8.525,
+     "locked": false,
+     "text": "beard, shaved",
+     "size": 15.5,
+     "leading": 1.2,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "#faf4e6",
+     "hyphens": false,
+     "align": "center"
+    },
+    {
+     "id": "eatymjso0so",
+     "type": "body",
+     "x": 154,
+     "y": 280,
+     "w": 160,
+     "h": 7.15,
+     "locked": false,
+     "text": "Age: 33. Work: teacher.",
+     "size": 13,
+     "leading": 1.2,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "#faf4e6",
+     "hyphens": false,
+     "align": "center"
+    },
+    {
+     "id": "zjvaxg6s0so",
+     "type": "body",
+     "x": 154,
+     "y": 287.5,
+     "w": 160,
+     "h": 7.15,
+     "locked": false,
+     "text": "Height and build: middling.",
+     "size": 13,
+     "leading": 1.2,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "#faf4e6",
+     "hyphens": false,
+     "align": "center"
+    },
+    {
+     "id": "4evj71sk0so",
+     "type": "deck",
+     "x": 10,
+     "y": 224,
+     "w": 126,
+     "h": 80,
+     "locked": false,
+     "text": "This is how the Cairo police described him in 1916. We have found no photograph. By then he had already been a monk, a rich gentleman and a holy man.",
+     "size": 22,
+     "align": "left",
+     "font": "deck",
+     "italic": true,
+     "leading": 1.22,
+     "color": "ink"
+    },
+    {
+     "id": "sutblg8e0so",
+     "type": "body",
+     "x": 10,
+     "y": 311,
+     "w": 312,
+     "h": 153,
+     "locked": false,
+     "text": "Oil lamps lit the old church, mats covered the floor, and the monks all stood in the same black. Some judges from the city were staying the night. In their honour the abbot wanted his most learned monk, young Brother Philotheos, to preach. Philotheos looked the guests over. Beside the judges sat the chief prosecutor, and he had known him since he was a boy.\nHe said that his kidneys hurt. The abbot said that Christ had hurt more.\nBrother Philotheos was Hafiz Najib, a swindler with several convictions and several escapes. The story is his own. He printed it in 1946, and we have found no other record of that night.\nHe climbed the pulpit slowly, among many candles. He preached that Christianity and the French Revolution wanted the same things: liberty, equality, brotherhood. The prosecutor stood up. He listened, leaning on the back of his chair, said a few low words to his party and went out. “It is certain that the man recognised me.”\nHe finished the sermon and waited for the police. He was given dinner instead. The prosecutor had gone to bed tired, he heard, and did not want to be woken. In the morning the guests were gone. He never learned why.\nHe had come to the monks early in 1908, worn out with running. He cut wood, cooked lentils and taught the novices. One man saw through him, the Patriarch. “You talk too much,” he said. “Off with you, monsieur. Out of my sight.”\nSo he posted his habit back and took rooms in a Cairo hotel as a rich gentleman, until a drunken friend gave him away. In 1912 he was the pious, bearded Sheikh Abdallah. Two books on moderation and the aim of life came out under his wife’s name, from the French, and were much praised. There was no French original. Had he written them himself? “Yes, because I wrote what I believe.”\nPeople lost money to him, and he says so. When the police printed his face in words, the newspapers laughed. Nothing was easier for Hafiz Najib than to change it.",
+     "size": 16,
+     "leading": 1.29,
+     "columns": 4,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 5,
+     "color": "ink"
     }
    ]
   },
   {
-   "id": "838pm3ja9ao",
+   "id": "e195wucf0wn",
    "blocks": [
     {
-     "id": "5xhck02g95p",
+     "id": "s83yde760so",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -507,7 +1290,7 @@
      "color": "ink"
     },
     {
-     "id": "lun88lb595p",
+     "id": "a0e9r6ch0so",
      "type": "headline",
      "x": 10,
      "y": 19,
@@ -526,7 +1309,7 @@
      "fit": true
     },
     {
-     "id": "xmavpesz95p",
+     "id": "xuh9zbur0so",
      "type": "deck",
      "x": 10,
      "y": 127,
@@ -542,7 +1325,7 @@
      "color": "ink"
     },
     {
-     "id": "fwylxp3u95p",
+     "id": "w972dzkn0so",
      "type": "image",
      "x": 10,
      "y": 149,
@@ -563,7 +1346,7 @@
      "naturalH": 3589
     },
     {
-     "id": "ma1vc8ck9ao",
+     "id": "f5jze17r0wn",
      "type": "rule",
      "x": 166,
      "y": 180,
@@ -576,7 +1359,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "tikditym9ao",
+     "id": "owiasxlo0wn",
      "type": "headline",
      "x": 185,
      "y": 170,
@@ -595,7 +1378,7 @@
      "fit": false
     },
     {
-     "id": "afb9vk709ao",
+     "id": "2vvrj16n0wn",
      "type": "body",
      "x": 185,
      "y": 230,
@@ -618,7 +1401,7 @@
      "hyphens": false
     },
     {
-     "id": "a8a9x2h29ao",
+     "id": "4hfabu3t0wn",
      "type": "body",
      "x": 10,
      "y": 317,
@@ -642,10 +1425,10 @@
    ]
   },
   {
-   "id": "jti8784r9as",
+   "id": "4s6jxmv70wq",
    "blocks": [
     {
-     "id": "weptsxt79ao",
+     "id": "4tj4d35q0wn",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -661,7 +1444,7 @@
      "color": "ink"
     },
     {
-     "id": "5uhk685w9ao",
+     "id": "n39ko8gt0wn",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -677,7 +1460,7 @@
      "frame": "none"
     },
     {
-     "id": "xxgvj4529ao",
+     "id": "6qu2lhlf0wn",
      "type": "headline",
      "x": 18,
      "y": 26,
@@ -696,7 +1479,7 @@
      "fit": true
     },
     {
-     "id": "amddhq909ao",
+     "id": "habtvybj0wn",
      "type": "headline",
      "x": 18,
      "y": 124,
@@ -715,7 +1498,7 @@
      "fit": true
     },
     {
-     "id": "vbqsxrpm9ao",
+     "id": "3rtkns190wn",
      "type": "image",
      "x": 166,
      "y": 118,
@@ -736,7 +1519,7 @@
      "naturalH": 16648
     },
     {
-     "id": "gzdmfumx9as",
+     "id": "b1d35vbx0wq",
      "type": "body",
      "x": 196,
      "y": 440,
@@ -760,7 +1543,7 @@
      "align": "center"
     },
     {
-     "id": "608vjjbd9as",
+     "id": "2dj86ak30wq",
      "type": "body",
      "x": 18,
      "y": 178,
@@ -785,10 +1568,10 @@
    ]
   },
   {
-   "id": "h7j58y969au",
+   "id": "15lrnsam0wt",
    "blocks": [
     {
-     "id": "4pwdzjgu9as",
+     "id": "as5mtoyw0wq",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -804,7 +1587,7 @@
      "color": "ink"
     },
     {
-     "id": "bkw15k459as",
+     "id": "ejvtosbu0wq",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -820,7 +1603,7 @@
      "frame": "none"
     },
     {
-     "id": "dv0hsaoa9as",
+     "id": "te1alhht0wq",
      "type": "image",
      "x": 175,
      "y": 18,
@@ -841,7 +1624,7 @@
      "naturalH": 21456
     },
     {
-     "id": "xswhi51u9au",
+     "id": "z2ddjimo0ws",
      "type": "headline",
      "x": 18,
      "y": 26,
@@ -860,7 +1643,7 @@
      "fit": true
     },
     {
-     "id": "cy378gi49au",
+     "id": "u4o0deug0ws",
      "type": "body",
      "x": 18,
      "y": 208,
@@ -883,7 +1666,7 @@
      "weight": 500
     },
     {
-     "id": "0w92qjcz9au",
+     "id": "dj485znb0ws",
      "type": "headline",
      "x": 184,
      "y": 28,
@@ -902,7 +1685,7 @@
      "fit": false
     },
     {
-     "id": "wh3hdcv79au",
+     "id": "veopftlx0ws",
      "type": "body",
      "x": 184,
      "y": 61,
@@ -925,7 +1708,7 @@
      "hyphens": false
     },
     {
-     "id": "ui2linb59au",
+     "id": "2xgbta4d0ws",
      "type": "body",
      "x": 184,
      "y": 80,
@@ -949,7 +1732,7 @@
      "weight": 700
     },
     {
-     "id": "sm3mzb6b9au",
+     "id": "5rs4ha640ws",
      "type": "body",
      "x": 184,
      "y": 87,
@@ -972,7 +1755,7 @@
      "hyphens": false
     },
     {
-     "id": "5i78ydzp9au",
+     "id": "sotvnmm60ws",
      "type": "headline",
      "x": 266,
      "y": 77.4,
@@ -991,7 +1774,7 @@
      "fit": false
     },
     {
-     "id": "2alhwhcn9au",
+     "id": "ffjsdat30ws",
      "type": "body",
      "x": 184,
      "y": 101,
@@ -1015,7 +1798,7 @@
      "weight": 700
     },
     {
-     "id": "3bnuwq629au",
+     "id": "y7fwram60wt",
      "type": "body",
      "x": 184,
      "y": 108,
@@ -1038,7 +1821,7 @@
      "hyphens": false
     },
     {
-     "id": "9c9knqpx9au",
+     "id": "m7d5zyh70wt",
      "type": "headline",
      "x": 266,
      "y": 98.4,
@@ -1057,7 +1840,7 @@
      "fit": false
     },
     {
-     "id": "74no30219au",
+     "id": "akm606bi0wt",
      "type": "body",
      "x": 184,
      "y": 122,
@@ -1081,7 +1864,7 @@
      "weight": 700
     },
     {
-     "id": "t2i40j499au",
+     "id": "u1pt30mz0wt",
      "type": "headline",
      "x": 266,
      "y": 119.4,
@@ -1100,7 +1883,7 @@
      "fit": false
     },
     {
-     "id": "7sug1q969au",
+     "id": "9k4q6clh0wt",
      "type": "body",
      "x": 184,
      "y": 137,
@@ -1124,7 +1907,7 @@
      "weight": 700
     },
     {
-     "id": "7wba39ro9au",
+     "id": "peh604ch0wt",
      "type": "body",
      "x": 184,
      "y": 144,
@@ -1147,7 +1930,7 @@
      "hyphens": false
     },
     {
-     "id": "oajj99k59au",
+     "id": "6ymlrl1u0wt",
      "type": "headline",
      "x": 266,
      "y": 134.4,
@@ -1166,7 +1949,7 @@
      "fit": false
     },
     {
-     "id": "yqo0yndq9au",
+     "id": "61x29b4x0wt",
      "type": "body",
      "x": 184,
      "y": 158,
@@ -1190,7 +1973,7 @@
      "weight": 700
     },
     {
-     "id": "ptusuc819au",
+     "id": "wzgqirkw0wt",
      "type": "headline",
      "x": 266,
      "y": 155.4,
@@ -1209,7 +1992,7 @@
      "fit": false
     },
     {
-     "id": "m8z4vo0d9au",
+     "id": "88emp9iu0wt",
      "type": "body",
      "x": 184,
      "y": 173,
@@ -1233,7 +2016,7 @@
      "weight": 700
     },
     {
-     "id": "61npo7cv9au",
+     "id": "6fpwkqj70wt",
      "type": "headline",
      "x": 266,
      "y": 170.4,
@@ -1252,7 +2035,7 @@
      "fit": false
     },
     {
-     "id": "u7820dks9au",
+     "id": "02eepydu0wt",
      "type": "body",
      "x": 184,
      "y": 188,
@@ -1276,7 +2059,7 @@
      "weight": 700
     },
     {
-     "id": "tzsuzw419au",
+     "id": "hozah2xs0wt",
      "type": "headline",
      "x": 266,
      "y": 185.4,
@@ -1295,7 +2078,7 @@
      "fit": false
     },
     {
-     "id": "0fnxh6mc9au",
+     "id": "fel2zizn0wt",
      "type": "body",
      "x": 184,
      "y": 203,
@@ -1319,7 +2102,7 @@
      "weight": 700
     },
     {
-     "id": "0idl8s3s9au",
+     "id": "9x5j4swl0wt",
      "type": "headline",
      "x": 266,
      "y": 200.4,
@@ -1338,7 +2121,7 @@
      "fit": false
     },
     {
-     "id": "5gua4mkv9au",
+     "id": "8wu1cisk0wt",
      "type": "body",
      "x": 184,
      "y": 218,
@@ -1362,7 +2145,7 @@
      "weight": 700
     },
     {
-     "id": "1ls1godr9au",
+     "id": "43togmow0wt",
      "type": "headline",
      "x": 266,
      "y": 215.4,
@@ -1381,7 +2164,7 @@
      "fit": false
     },
     {
-     "id": "w7r3tlin9au",
+     "id": "qohdp5020wt",
      "type": "body",
      "x": 184,
      "y": 233,
@@ -1405,7 +2188,7 @@
      "weight": 700
     },
     {
-     "id": "tgx2ptto9au",
+     "id": "7o7mpl470wt",
      "type": "body",
      "x": 184,
      "y": 240,
@@ -1428,7 +2211,7 @@
      "hyphens": false
     },
     {
-     "id": "s81k2tar9au",
+     "id": "v832d24e0wt",
      "type": "headline",
      "x": 266,
      "y": 230.4,
@@ -1447,7 +2230,7 @@
      "fit": false
     },
     {
-     "id": "ow01618e9au",
+     "id": "thpyvfya0wt",
      "type": "body",
      "x": 184,
      "y": 263,
@@ -1471,7 +2254,7 @@
      "weight": 700
     },
     {
-     "id": "el6n4wiw9au",
+     "id": "q0xwro9m0wt",
      "type": "body",
      "x": 184,
      "y": 270,
@@ -1494,7 +2277,7 @@
      "hyphens": false
     },
     {
-     "id": "fbgszqut9au",
+     "id": "a045kh2q0wt",
      "type": "headline",
      "x": 266,
      "y": 260.4,
@@ -1513,7 +2296,7 @@
      "fit": false
     },
     {
-     "id": "ovmiumtm9au",
+     "id": "hg3jtwid0wt",
      "type": "body",
      "x": 184,
      "y": 321,
@@ -1537,7 +2320,7 @@
      "weight": 700
     },
     {
-     "id": "rt0jrj7g9au",
+     "id": "cjotapn60wt",
      "type": "body",
      "x": 184,
      "y": 328,
@@ -1560,7 +2343,7 @@
      "hyphens": false
     },
     {
-     "id": "iw88z0099au",
+     "id": "i1nsl3us0wt",
      "type": "headline",
      "x": 266,
      "y": 318.4,
@@ -1579,7 +2362,7 @@
      "fit": false
     },
     {
-     "id": "zyjgs23c9au",
+     "id": "wawlktwi0wt",
      "type": "body",
      "x": 184,
      "y": 350,
@@ -1603,7 +2386,7 @@
      "weight": 700
     },
     {
-     "id": "5om4hu7u9au",
+     "id": "nyxcwle80wt",
      "type": "headline",
      "x": 184,
      "y": 360,
@@ -1622,7 +2405,7 @@
      "fit": false
     },
     {
-     "id": "lgrp2tjv9au",
+     "id": "efevigj00wt",
      "type": "body",
      "x": 184,
      "y": 440,
@@ -1647,10 +2430,10 @@
    ]
   },
   {
-   "id": "341bwxs89au",
+   "id": "jhqjpqyk0wt",
    "blocks": [
     {
-     "id": "dmp7yjuu9au",
+     "id": "c1sw47yc0wt",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1668,10 +2451,10 @@
    ]
   },
   {
-   "id": "pkk9ci249au",
+   "id": "i92j6fp50wt",
    "blocks": [
     {
-     "id": "k6sxbuh49au",
+     "id": "4kr7jmsf0wt",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1689,10 +2472,10 @@
    ]
   },
   {
-   "id": "se12e3ke9au",
+   "id": "1nh3tonq0wt",
    "blocks": [
     {
-     "id": "tqcswnzo9au",
+     "id": "psp0v34j0wt",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1712,6 +2495,6 @@
  ],
  "library": {
   "key": "002-egypt",
-  "revision": "2026-12-31T06:06:33Z"
+  "revision": "2026-12-31T06:14:08Z"
  }
 }
