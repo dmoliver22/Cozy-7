@@ -1,0 +1,25 @@
+import { fol, flood, set, text, note, pic, rule, INK, CREAM, RED } from '../../../scripts/poster-kit.mjs';
+import { T } from './p04.mjs';
+// Sources: see page 4. The gifts: 1852, pp. 25, 29, 31-32, 39-40, 44-45, 48-49, 51.
+const GIFTS = [['On the ship', 'Two old shirts, for the baby'], ['Algiers', 'A cradle. New shoes, and a pot of brandy, from a Frenchman'], ['At sea', 'Crumbs of bread, from four Jewish travellers. Water, apples and cheese, from two Italians'], ['Livorno', 'Five dollars in small coins'], ['Marseille', 'A bed, and all his meals, from a German'], ['On a Dutch ship', 'A coat, hose, shoes, an old hat. Half a jersey: the sailor sold him the other half'], ['Helsingør', 'A dollar and a good hat, from a priest with many children'], ['Copenhagen', 'Clothes for Easter, and eighteen dollars']];
+export default [
+  fol('The long story, continued'),
+  pic('n05-right', 0, 18, 322, 172, { fold: true }),
+  set(['Then somebody', 'said in Icelandic:', '[red]“Come with me.”[/]'], 14, 23, 240, 86, 72, { color: CREAM, leading: 1.0 }),
+  text([
+    'And so to Marseille, and the doors.',
+    '“Come with me,” said the voice. “I will lend you a house tonight. I am an Icelandic woman, carried off.” He went. It was a wine house, full of people. She asked him what sort of man he was. Then an English spectacle-maker, who knew him, told her: a priest, from Iceland. And she ordered him out, and made to push him through the door. He does not say why.',
+    'A German merchant stood up from the table. The old man would stay, he said, and he would pay. That night Ólafur lay in a good bed, and took off his clothes for the first time in sixteen weeks and a day. The merchant told them all that he did not know how it came about, but he loved him like his own father.',
+    'After that, doors opened. In Copenhagen they received him “as if I had been an angel”. On 8 April 1628 he stood and watched the King ride to church, and ride back. It is all his book says of the King. Denmark was losing a war.',
+    'He came home on 6 July, and the poor people who were left took him in “as if they had got their friend back from the dead”.',
+    'The King gave a little. Churches in Iceland and Denmark collected the rest, and it took nine years. In 1633 another captive wrote home about Ásta: her tears never dry, because no letter comes from those she loves.',
+    'In 1636 the money bought thirty-four people. Twenty-seven of them reached home. Ásta had cost five hundred dollars. The cheapest was sixty. She came in 1637, and none of the three children was with her. The eldest had gone to Tunis with his master. Of the one with the two old shirts nothing certain is known.',
+    'They had not quite two years. Ólafur died in 1639. When he left Algiers the raiders had given him a pass in their own language. It told every ship like theirs to let this man live, for he was their messenger. “I have it still,” he wrote.',
+  ], 10, 196, 206, 266, 2, T),
+  flood(224, 196, 98, 259, CREAM),
+  set(['What people gave', 'him on the way'], 231, 201, 88, 24, 29, { leading: 1.05 }),
+  ...GIFTS.flatMap(([p, g], i) => { const y = 227 + [0, 15, 36, 63, 78, 93, 114, 135][i]; return [rule(231, y, 84, { thickness: .35 }), note([p], 231, y + 1.6, 84, 5, { size: 9.4, color: RED }), text([g], 231, y + 5.4, 84, 22, 1, { size: 13.2, leading: 1.25, indent: false, hyphens: false })]; }),
+  pic('n05-page', 231, 408, 84, 84 * 428 / 980),
+  rule(231 + 84 * 440 / 980, 408 + 84 * 369 / 980, 84 * 345 / 980, { thickness: .9, color: RED }),
+  note(['His book, printed in Reykjavík in 1852: “gamlar skyrtur”, old shirts.'], 231, 445.6, 84, 9, { size: 8.8 }),
+];
