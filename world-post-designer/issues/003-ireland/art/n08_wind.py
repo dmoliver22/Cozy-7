@@ -15,7 +15,8 @@ from skimage.measure import find_contours
 G, OUT = sys.argv[1], sys.argv[2]; HERE = os.path.dirname(os.path.abspath(__file__))
 INK, CREAM, RED = '#141211', '#faf4e6', '#B5121B'
 W, H, Y0 = 664.0, 447.0, 18.0
-CFG = json.load(open(os.path.join(HERE, 'n08_boxes.json')))
+CFG = json.load(open(os.path.join(HERE, 'n08_boxes.json'))); ENT = json.load(open(os.path.join(HERE, 'n08_entries.json')))
+CFG['boxes'] = [ENT[k] for k in ('head', 'intro', 'pension', 'famine')] + [e['box'] for e in ENT['entries']]
 LAT0, LON0, X0, YC, MMKM = CFG['lat0'], CFG['lon0'], CFG['x0'], CFG['y0'], CFG['mmkm']
 def P(lat, lon): return (X0 + (lon - LON0) * 111.32 * math.cos(math.radians(53.4)) * MMKM, YC + (LAT0 - lat) * 111.2 * MMKM)
 land = unary_union([shape(f['geometry']).buffer(0).intersection(box(-12, 49, 2, 60)) for f in json.load(open(f'{G}/ne_10m_admin_0_countries.geojson'))['features'] if shape(f['geometry']).intersects(box(-12, 49, 2, 60))])
@@ -27,6 +28,9 @@ IRE = unary_union([ireland] + isl)
 S = 1.0; PADX, PADY = 24, 14                                       # grid of 1 mm, a margin outside the frame
 nx, ny = int((W + 2 * PADX) / S) + 1, int((H + 2 * PADY) / S) + 1
 X = np.arange(nx) * S - PADX; Y = np.arange(ny) * S - PADY; XX, YY = np.meshgrid(X, Y)
+for e in ENT['entries']:                                            # a number on the land, and the name beside it
+    px, py = P(e['lat'], e['lon']); w = 5.6 + len(e['place']) * 2.55; e['at'] = [px, py]
+    CFG['boxes'].append([px - 4 if e['side'] == 'r' else px + 4 - 4.2 - w, py - 3.6, w + 4.2, 7.2, 1.4])
 cx, cy = CFG['low']                                                # the low, in mm, above the page
 r = np.hypot(XX - cx, YY - cy); R0 = np.hypot(W / 2 - cx, H / 2 - cy)
 base = R0 * np.log(r / R0)                                         # harmonic; about 1 mm of psi to 1 mm of paper in the middle
@@ -77,8 +81,9 @@ for m, v in enumerate(np.arange(math.floor(lo / STEP) * STEP, hi, STEP)):
         land_ = np.clip(smp(M, x, y, fs), 0, 1); land_ = land_ * land_ * (3 - 2 * land_)
         # gusts: the thin lines over the sea breathe, and a few give out
         g = .5 + .5 * np.sin(t * .021 + rng.uniform(0, 6.3)) * np.sin(t * .0083 + rng.uniform(0, 6.3))
-        w = gap * (SEA * (.55 + .9 * g) + (LAND - SEA * .9) * land_); w = np.clip(w, .2, 2.6)
-        ins = contains_xy(hard, x, y) | (x < -1) | (x > W + 1) | (y < -1) | (y > H + 1)
+        w = gap * (SEA * (.55 + .9 * g) + (LAND - SEA * .9) * land_); w = np.clip(w, .25, 2.6)
+        need = np.where(gap >= CFG.get('open', .98), 1, np.where(gap >= CFG.get('open', .98) / 2, 2, 4))      # where the lines crowd, every second one stops: newsprint fills in
+        ins = (m % need != 0) | contains_xy(hard, x, y) | (x < -1) | (x > W + 1) | (y < -1) | (y > H + 1)
         tx, ty = np.gradient(x), np.gradient(y); q = np.hypot(tx, ty) + 1e-9; nxn, nyn = -ty / q, tx / q
         run = []
         for i in range(len(x) + 1):
@@ -91,18 +96,19 @@ for m, v in enumerate(np.arange(math.floor(lo / STEP) * STEP, hi, STEP)):
                 up = np.c_[x[a] + nxn[a] * ww, y[a] + nyn[a] * ww]; dn = np.c_[x[a] - nxn[a] * ww, y[a] - nyn[a] * ww][::-1]
                 paths.append(np.r_[up, dn])
             run = []
-def svg(x0):
+def svg(x0, w=322):
     o = []
     for p in paths:
-        if p[:, 0].max() < x0 - 1 or p[:, 0].min() > x0 + 333: continue
-        g = Polygon(p); g = (g if g.is_valid else g.buffer(0)).intersection(box(x0, 0, x0 + 332, H)).simplify(.03)
+        if p[:, 0].max() < x0 - 1 or p[:, 0].min() > x0 + w + 1: continue
+        g = Polygon(p); g = (g if g.is_valid else g.buffer(0)).intersection(box(x0, 0, x0 + w, H)).simplify(.03)
         for h in ([g] if g.geom_type == 'Polygon' else getattr(g, 'geoms', [])):
             if h.geom_type != 'Polygon' or h.area < .3: continue
             for ringc in [h.exterior] + list(h.interiors):
                 o.append('M' + 'L'.join(f'{a - x0:.2f} {b:.2f}' for a, b in ringc.coords) + 'Z')
-    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 332 447" width="332mm" height="447mm"><path fill="{CFG.get("line", CREAM)}" fill-rule="evenodd" d="{"".join(o)}"/></svg>'
+    dots = ''.join(f'<circle cx="{e["at"][0] - x0:.2f}" cy="{e["at"][1]:.2f}" r="3.7" fill="{RED}"/>' for e in ENT['entries'] if x0 - 5 < e['at'][0] < x0 + w + 5)
+    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} 447" width="{w}mm" height="447mm"><path fill="{CREAM}" fill-rule="evenodd" d="{"".join(o)}"/>{dots}</svg>'
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
-    for s, x0 in (('L', 0), ('R', 332)): open(f'{OUT}/n08-wind-{s}.svg', 'w').write(svg(x0))
-    json.dump({k: [round(a, 1) for a in P(*v)] for k, v in CFG.get('places', {}).items()}, open(os.path.join(HERE, 'n08_places_mm.json'), 'w'), indent=0)
+    for s, x0 in (('L', 10), ('R', 332)): open(f'{OUT}/n08-wind-{s}.svg', 'w').write(svg(x0))
+    json.dump({e['place']: [round(a, 1) for a in e['at']] for e in ENT['entries']}, open(os.path.join(HERE, 'n08_places_mm.json'), 'w'), indent=0)
     print(len(paths), 'lines;', K, 'obstacles; Ireland', [round(v) for v in IRE.bounds], {s: os.path.getsize(f'{OUT}/n08-wind-{s}.svg') // 1024 for s in 'LR'}, 'K')
