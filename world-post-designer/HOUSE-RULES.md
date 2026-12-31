@@ -255,3 +255,10 @@ Every tone in a drawing is a mix of the ink and the cream, or the one red. Brown
 5. **A quotation from a general account belongs to one place.** Check which town a newspaper is speaking of before it goes on a map.
 6. **Facing pages do not share a structure**, and a story that runs over two pages has one headline in two halves that can each be read alone.
 7. **In the page files:** `gap` is the space between paragraphs, and only with `indent: false`; `gutter` is the space between columns. There is no `<br>`: every item of the list is a paragraph.
+8. **The picture shows the turn of the story.** Cover the text: if the picture does not show the sentence that people will repeat at dinner, or speaks against it, draw it again.
+9. **One real face or real thing on every spread,** at poster size: a photograph, an engraving, a page, a signature. At most three pages of drawn figures an issue. If it cannot be had, say so in the record.
+10. **The best line on the page is never in the smallest type.** Underline it before the page is made. If it sits in a caption, move it.
+11. **No heading is a name that the reader does not know.** The hook is the heading; the name comes after it. That goes for every number on a map too.
+12. **Do yourself whatever the reader is asked to do:** count the men, solve the game, read the hard lines aloud. What only a person can do (bake, print) and has not been done, the page says.
+13. **A game can be won.** Give choices, and say which ones are invented.
+14. **A wall of figures is never one figure repeated.** Change the height, the arms and the head of at least two in three.

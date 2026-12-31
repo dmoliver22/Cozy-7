@@ -11,7 +11,9 @@ Written 31 December 2026 for the Poster rebuild. The issue is made once and sold
 
 ## Not done, and only a person can do it
 
-- The speckled cake on page 14 has not been baked. The amounts, times and heat are ours, after May Byron (1915).
+- The speckled cake on page 14 has not been baked. The amounts, times and heat are ours, after May Byron (1915). The page says so to the reader; when somebody has baked it, change the last two lines beside the pole.
+- No Irish speaker has read the three rough sound lines on page 11 (they are ours), nor the front page's Irish on page 2 (Kelleher's).
+- Page 10: the photograph of the Four Courts, 30 June 1922, and page 13: the monk's cell on Skellig Michael, both National Library of Ireland on The Commons, "no known copyright restrictions" as read on 31 December 2026. Dust, hairs and one white spot are taken out of the first; the sky is taken out of the second. The first prints at about 158 dots to the inch: soft, like the news photograph that it is.
 - The page of the Galway Express of 16 December 1882 has not been seen by us: the three words on the front page are as Margaret Kelleher prints them. Page 16 says so.
 - Six photographs are asked for (Myles Joyce, Lilian Bland, her aeroplane, the door at Clonmacnoise, the tomb of Art O'Leary, the yard at Kilmainham). A drawing stands in for each; the issue is whole without them.
 - A test print on real newsprint: the black and red pages (1, 8, 9, 11, 12, 15), the fine white lines of the wind and the small white figures.
