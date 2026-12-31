@@ -17,5 +17,5 @@ export default [
     'One evening in July soldiers fired on the tenants, and an officer was stabbed to death. Before dawn both sides were shooting. Seventy died, said the police chief; more than a hundred and fifty, said the tenants.',
     'Marín went to prison with fifty women and ninety men. The director lent them his gramophone. They hung the walls with red flags, and danced. A few days later she had the women who made the prison’s tortillas out on strike.',
     'They were let go in May 1923. The women came out in cream dresses, and straw hats with red ribbons, and there were firecrackers. The tenants had to sign new contracts all the same.',
-    'In January 1926 the police gave Marín a choice: prison, or Mexico City. She would leave on Monday, she said. She needed the time to sell some of her things.'], 20, 302, 292, 160, 3, { size: 17.4, leading: 1.34, color: WHITE, gutter: 8 }),
+    'In January 1926 the city gave Marín a choice: prison, or Mexico City. She would leave on Monday, she said. She needed the time to sell some of her things.'], 20, 302, 292, 160, 3, { size: 17.4, leading: 1.34, color: WHITE, gutter: 8 }),
 ];

@@ -68,3 +68,20 @@ Kept: 4/5, 7, 11, 12, 14, 15 (all 7 or more on both, or the picture carries them
 - *More of modern Mexico:* a matter for the choice of stories, now a rule. Here Lukewarm and the bakers' train have more room.
 - *Break the headline pattern:* done on 7, 10, 13 (as laid out) and for the book on 3; 11, 15 and 16 were already different.
 - *"Aztec" on page 6:* kept, because Sahagún's source is.
+
+## Cold read 4 (23 headlines, a fourth stranger): clear 7.4, pull 7.9; "Would the front page make me buy it? Yes."
+
+| Page | Was | Now |
+|---|---|---|
+| 1 | small lines in page order | the bishop first; "Over seventy people are on the train. The family by the track has 25 tacos."; "He asked to see an ancient Mexican book. He left with it under his clothes." |
+| 2 | "The judges ordered a pen in a banana…" (sounds like a restaurant) | "The judges gave an order: hide a pen in a banana, for the prisoner's sister." |
+| 3 | "They weighed butterflies with stones…" | "One small branch held 6,230 butterflies. They worked it out with stones." |
+| 3 | "Father: Hot Waters…" | "His father came from Hot Waters, his mother from Cold River. They called him Lukewarm." |
+| 6 | "…Then she told the baby about the world." | "The midwife gave a war cry, then told the newborn the truth about the world." |
+| 13 | "He was at war with an emperor. His wife…" (whose wife?) | "In the middle of a war, the president's wife asked for his shirt size." |
+
+Kept: the coffins (18), which work on the coffins and not in a list; the ants, the waltz and the map (each 8 on one of the two). Shirts stand in two headlines (8 and 13), because both stories are about shirts.
+
+## Fact check 3 (after the rewriting): 3 wrong, 10 stretched, 11 unclear
+
+**All 24 points are carried out**, nearly always in the checker's own words. Kept knowingly: that the book was painted in Tlaxcala (Wikipedia on the Aubin Tonalamatl; now named on page 16). The hills that were moved on the map are now owned up to in the note on page 9.

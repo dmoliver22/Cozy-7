@@ -11,7 +11,7 @@ const SHORT = [
     'Historians give other reasons. A chief’s son gave this one. Winged ants came out, and that meant it was time to plant. Without maize their children would starve. “I am going,” said one man after another. The city was never taken.']],
   [['You know his waltz', 'from the circus.', 'You do not know', 'his name.'], ['“Over the Waves” is the tune of tightropes and merry-go-rounds. Juventino Rosas, who wrote it, had fiddled in the street as a boy.',
     'In 1894 he lay ill in Cuba. He asked his publisher for money to come home, a writer said later, and was told that he still owed six pesos ninety. He died there at 26. Isidro Albayna, a sponge fisher who had sat with him, kept his violin in the place of honour for thirty-six years, until it went home to Mexico.']],
-  [['Did he steal the', 'ancient book, or', 'bring it home', 'to Mexico?'], ['It is a painted book of days, made in Tlaxcala about five hundred years ago. In 1982 José Luis Castañeda del Valle, a lawyer of 36, asked to see it in the national library in Paris. He put it under his clothes, walked out, and took it to Mexico. Some say that he had meant to sell it.',
+  [['Did he steal the', 'ancient book, or', 'bring it home', 'to Mexico?'], ['It is a painted book of days, made in Tlaxcala about five hundred years ago. In 1982 José Luis Castañeda del Valle, 36, asked to see it in the national library in Paris. He put it under his clothes, walked out, and took it to Mexico. Some say that he had meant to sell it.',
     'Mexico held him for a few days, and kept the book. The French were so angry that for a time they let no Mexican into the library.']],
 ];
 export default [
@@ -25,7 +25,7 @@ export default [
     'He covered three walls of a room with her diplomas and wreaths. He had the company’s costumes aired against the moths, one opera a month. “Today Lucia, tomorrow Rigoletto . . .” He died in 1902.'], 153, 92.5, 169, 101, 2, { size: 14.1, leading: 1.32 }),
   note(['Ángela Peralta in the book that he printed, Mexico City, 1875. She signs with her first husband’s name, Castera. Lithograph by S. Hernández'], 10, 184, 136, 9, { size: 9.4, leading: 1.3 }),
   rule(10, 196, 312, { thickness: .8 }),
-  set(['They weighed butterflies', 'with stones. 6,230,', 'on one small branch.'], 10, 200, 157, 44, 38, { leading: 1.03 }),
+  set(['One small branch held', '6,230 butterflies. They', 'worked it out with stones.'], 10, 200, 157, 44, 38, { leading: 1.03 }),
   text(['For more than twenty-five years Fred and Norah Urquhart of Toronto tried to find out where Canada’s monarch butterflies go in winter. In 1975 Ken Brugger and Catalina Aguado, searching for them in Mexico, climbed into a forest three thousand metres up. The trees were covered.',
     'A year later the Urquharts came to Mexico. They measured how low one small branch hung. They picked the butterflies off it, and it sprang up. Then they tied on a bag, and put in stones until it hung as low again.',
     'The stones weighed 3.8 kilos, and a monarch weighs 0.61 of a gram. By that sum the branch had held 6,230. There were more than a thousand trees.'], 10, 243.5, 155, 75, 2, T),
@@ -35,8 +35,8 @@ export default [
   ...SHORT.flatMap(([h, t], i) => [set(h, X(i), 324, W + 4, 44, 26, { leading: 1.07 }), text(t, X(i), 366, W, 98, 1, { ...T, size: 14 })]),
   // the shout is the picture
   flood(248.5, 324, 73.5, 140, RED),
-  set(['Father: Hot Waters.', 'Mother: Cold River.', 'They called the', 'boy Lukewarm.'], 252, 327, 70, 42, 23.6, { leading: 1.09, color: WHITE }),
-  text(['His father was from Aguascalientes, his mother from Río Frío. At its own Olympics of 1968 Mexico had no gold. In the 200 metres breaststroke Felipe Muñoz lay fourth. The crowd began:'], 252, 365.5, 68.5, 47, 1, { ...T, size: 12.9, color: WHITE, indent: false }),
+  set(['His father came', 'from Hot Waters, his', 'mother from Cold', 'River. They called', 'him Lukewarm.'], 252, 327, 70, 42, 21.4, { leading: 1.09, color: WHITE }),
+  text(['That is Aguascalientes and Río Frío, so Felipe Muñoz was El Tibio. At its own Olympics, in 1968, Mexico had no gold. Half way he lay fourth. Then he came up, and the crowd began:'], 252, 369.5, 67, 42.5, 1, { ...T, size: 12.9, color: WHITE, indent: false }),
   set(['Mu-ñoz!', 'Mu-ñoz!'], 250.5, 409.5, 70, 37, 54, { leading: .93, color: WHITE, align: 'center' }),
-  text(['At 17 he caught the leader near the end, and won.'], 252, 446, 67, 17, 1, { ...T, size: 13.6, color: WHITE, indent: false }),
+  text(['At 17 he won the 200 metres breaststroke.'], 252, 446, 67, 17, 1, { ...T, size: 13.6, color: WHITE, indent: false }),
 ];

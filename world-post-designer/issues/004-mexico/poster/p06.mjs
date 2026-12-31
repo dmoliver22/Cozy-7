@@ -3,7 +3,7 @@ import { fol, head, set, text, note, pic, rule, INK, RED } from '../../../script
 // Cuts are marked with dots: "creator and redeemer" (the friar), the blighted maize, the thief, food earned with sweat. Not to say: every Aztec baby heard it; a poem; not compared with the Nahuatl.
 export default [
   fol('To be read aloud, quietly'),
-  set(['The midwife gave', 'a war cry. Then she', 'told the baby about', 'the world.'], 10, 19, 208, 104, 69, { leading: 1.0 }),
+  set(['The midwife gave', 'a war cry, then told', 'the newborn the', 'truth about the world.'], 10, 19, 208, 104, 66, { leading: 1.0 }),
   pic('m06-feather', 222, 18, 100, 446),
   text(['A birth was a battle, and the mother had won it. She had taken a prisoner. So when a child was born, old Aztecs remembered, the midwife gave the cries of a warrior in war. If the prisoner was a girl, this is what she said to her.'], 10, 125, 205, 30, 1, { size: 14.6, leading: 1.36, color: RED }),
   text(['“My lady, my dearly loved, you are welcome here. You have had hard work . . . You have come into this world, where your own people live in grief and weariness, where the heat is harsh, and there is cold, and wind . . . My daughter, we do not know if you will live long in this world. Perhaps we do not deserve to have you. We do not know if you will live until you come to know your grandfathers and your grandmothers, or if they will have the joy of you for a few days . . .',
