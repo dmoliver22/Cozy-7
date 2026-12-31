@@ -245,3 +245,13 @@ Every tone in a drawing is a mix of the ink and the cream, or the one red. Brown
 
 - **The designer holds at most 512 files.** It stood at 509 after Issue 001 was rebuilt. When an issue is rebuilt, take its old pictures and old issue files out in the same update.
 - Before taking any out: check that no issue file, script or style names them, and that the copy saved in the owner's account has no edits that still use them. Everything taken out stays in the repository.
+
+## Lessons of Issue 003, rebuilt (31 December 2026)
+
+1. **A teaser and its page never tell the same joke.** The front asks or shows one thing; the page answers with another. Read each pair aloud.
+2. **"It", "he", "here" and "this" in a headline need an owner in the same headline.** Half of the lines that failed the cold read failed on a pronoun.
+3. **A headline says what was at stake.** "She had to prove that she was over seventy" has none; "her pension was stopped" has.
+4. **The word that sounds best is the first to check.** "Stranger", "instead", "everybody", "nobody" and "ordered" were each wrong or stretched, and each had been put in for the sound.
+5. **A quotation from a general account belongs to one place.** Check which town a newspaper is speaking of before it goes on a map.
+6. **Facing pages do not share a structure**, and a story that runs over two pages has one headline in two halves that can each be read alone.
+7. **In the page files:** `gap` is the space between paragraphs, and only with `indent: false`; `gutter` is the space between columns. There is no `<br>`: every item of the list is a paragraph.

@@ -7,6 +7,6 @@ export default [
   flood(0, 18, 322, 447, undefined, { fold: true }),
   pic('n08-wind-R', 0, 18, 322, 447, { fold: true }),
   ...side(9),
-  set(['How it proved you were seventy'], x - 332, y + 18, w, 11, 25, { color: '#ffffff' }),
-  text(['In January 1909, almost exactly seventy years later, the state began to pay a pension to poor people over seventy: five shillings a week. Many had no paper to show how old they were. So the committees that gave out the money found a convenient question. Do you remember the Big Wind? In County Galway a priest took a boy out of school, and sent him round the parish to fetch the old people. The boy was delighted.'], x - 332, y + 30, w, h - 12, 2, SM),
+  set(['Do you remember the Big Wind?'], x - 332, y + 18, w, 19, 45, { color: '#ffffff' }),
+  text(['In January 1909, almost exactly seventy years later, the state began to pay a pension to poor people over seventy: five shillings a week. Many had no paper to show how old they were. So the committees that gave out the money found a convenient question. In County Galway a priest took a boy out of school, and sent him round the parish to fetch the old people. The boy was delighted.'], x - 332, y + 39, w, h - 21, 2, SM),
 ];

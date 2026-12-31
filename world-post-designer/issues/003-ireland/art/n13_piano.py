@@ -21,17 +21,13 @@ def shape(P): return Polygon(cr(P)).buffer(0)
 def soft(g, r): return g.buffer(r, 20).buffer(-2*r, 20).buffer(r, 20)
 U = lambda g: affinity.scale(g, 1, -1, origin=(0, 0))                                   # drawn with y upwards, feet at 0
 # ---- the sea and the rock, far off
-HZ = 104.0
-add(Polygon([(203, HZ + .3), (207, 97), (209, 93.5), (211, 93), (214, 81), (217, 78), (219.5, 70), (222.5, 64), (224.5, 58), (227, 63), (229, 62), (232, 72), (235, 76), (238, 82), (242, 80), (245, 74), (248, 68), (250, 69.5), (253, 77), (256, 82), (259, 91), (264, 97), (269, HZ + .3)]), INK)
-for a in [((224.4, 60), (221, 74), (223, 88), (219, 101)), ((228.8, 66), (231, 80), (229, 92)), ((248, 71), (246, 84), (249, 97)), ((214, 84), (212, 95), (214, 102))]:
-    add(LineString(cr(list(a))).buffer(.42), WHITE)
-add(Polygon([(284, HZ + .3), (287, 97), (290, 92), (292, 86), (294.5, 90), (298, 97), (302, HZ + .3)]), INK)       # the Little Skellig
+HZ = 104.0; CREAM = '#faf4e6'                  # the rock itself is a photograph now (art/n13_hut.py), set at the right
 for i in range(16):
     y = HZ + .4 + i * (1.2 + i * .16); 
     if y > G - 6: break
     x = 118 + i * 1.5; 
-    while x < 311:
-        l = R.uniform(6, 22) + i; g = R.uniform(1.2, 5); x1 = min(x + l, 311.6); w = .16 + i * .028
+    while x < 214 + 3*math.sin(i*1.7):
+        l = R.uniform(6, 22) + i; g = R.uniform(1.2, 5); x1 = min(x + l, 216 + 3*math.sin(i*1.7)); w = .16 + i * .028
         add(LineString([(x + (x1 - x)*k/12, y + (.25 + i*.07) * math.sin(k/12*math.pi*2 + i)) for k in range(13)]).buffer(w), INK); x = x1 + g
 road = Polygon([(0, 150), (0, G - 2.5)] + [(x, G - 2.2 + 1.5*math.sin(x*.021 + .6) + .5*math.sin(x*.13)) for x in range(0, 313, 3)] + [(312, 150)]); add(road.buffer(1.1), WHITE); add(road, INK)
 # ---- the man, bent double (y up)
@@ -69,11 +65,14 @@ put(stick, INK, .7); put(P, INK, .9)
 for g in white: put(g, WHITE)
 for g in ink: put(g, INK)
 put(man_, INK, 1.0); put(stick, INK)
-put(LineString(cr([(92.5, 74), (94, 69.5), (91.5, 65)])).buffer(.01), INK)
+front = Polygon([(90.2, 92), (91.2, 77), (90.6, 71), (88.6, 66), (89.4, 60), (110, 55), (110, 92)])
+face = head.intersection(front).buffer(-.75); put(face, CREAM); put(shape([(88, 68.4), (90.2, 63.4), (93.4, 61.0), (92.6, 65.4), (91.6, 71), (90.6, 74.4), (88, 68.4)]), INK)      # cream skin, dark whiskers
+put(LineString(cr([(98.9, 65.3), (96.8, 65.0), (95.2, 65.9)])).buffer(.33), INK); put(LineString(cr([(94.4, 74.0), (96.6, 74.6), (98.6, 73.6)])).buffer(.36), INK); put(LineString(cr([(94.6, 69.2), (95.6, 68.2), (97.0, 68.0)])).buffer(.22), INK)
+put(hand.buffer(-.7), CREAM); put(LineString([(96.9, 38.6), (101.4, 36.6)]).buffer(.26), INK); put(LineString([(96.9, 36.8), (100.8, 35.2)]).buffer(.26), INK)
 rope = [place(LineString([(24, PH + 3.6), (24, -3.4)]).buffer(1.15)), place(LineString([(72, PH + 3.6), (72, -3.4)]).buffer(1.15))]
 for r in rope: put(r.buffer(.45), INK); put(r, WHITE)
 strap = LineString(cr([(76, 72), (83, 66), (82, 58), (74, 53)])).buffer(1.25); put(strap, WHITE); 
-put(Point(96.2, 70.6).buffer(.75), WHITE)                                                    # his eye
+put(Point(96.4, 71.4).buffer(.72), INK)                                                    # his eye
 put(LineString([(85.0, 82.6), (100.6, 73.6)]).buffer(.75), WHITE)                           # hatband
 for (x, y) in ((104, 76), (107.5, 71.5), (105.5, 82)): put(shape([(x, y + 2.6), (x + 1.3, y - .6), (x, y - 1.7), (x - 1.3, y - .6), (x, y + 2.6)]), INK)   # sweat
 # ---- Miss Power, singing (y up)
@@ -98,12 +97,15 @@ pw(LineString(cr([(-5.4, 57.8), (1, 56.2), (6.6, 57.8)])).buffer(.8), WHITE); pw
 pw(affinity.rotate(LineString(cr([(5.6, 101), (4.8, 95), (1.8, 88.4)])).buffer(.5), 16, origin=(5, 90)), WHITE)
 sheet = affinity.rotate(box(3, 52, 17, 70), -14, origin=(9, 58)); pw(sheet.buffer(.5), INK); pw(sheet, WHITE)
 for i in range(5): pw(affinity.rotate(LineString([(5, 55.6 + i*2.8), (15, 55.6 + i*2.8)]).buffer(.3), -14, origin=(9, 58)), INK)
-pw(affinity.rotate(affinity.scale(Point(8.4, 94).buffer(.8), 1, 1.2), 16, origin=(5, 90)), WHITE)
+rt = lambda g: affinity.rotate(g, 16, origin=(5, 90))
+skin = unary_union([hd.difference(bon.buffer(.5)), limb((3.0, 82.4, 1.9), (3.6, 85, 2.0)).difference(bon.buffer(.4))]).buffer(-.42); pw(skin, CREAM)
+pw(unary_union([hF, limb((36.6, 89, 1.6), (39, 92, 1.7), (41, 97, 1.5))]).buffer(-.36), CREAM); pw(limb((6.4, 56.6, 1.7), (9.6, 58.6, 1.5), (11.4, 60.4, .9)), RED); pw(limb((6.6, 56.8, 1.25), (9.6, 58.6, 1.05), (11.2, 60.2, .55)), CREAM)       # her thumb holds the sheet
+pw(rt(affinity.scale(Point(8.6, 94.2).buffer(.72), 1, 1.2)), INK); pw(rt(LineString(cr([(7.4, 96.8), (8.8, 97.4), (10, 96.8)])).buffer(.26)), INK); pw(rt(affinity.scale(Point(10.0, 88.2).buffer(1.25, 20), 1, 1.0)), INK)      # singing
 # ---- the notes
 def note(x, y, s, two=False):
     h = affinity.rotate(affinity.scale(Point(0, 0).buffer(3.0, 24), 1.25, .9), -22, origin=(0, 0)); g = [h, box(2.7, -19, 3.7, -.8)]
     if two: g += [affinity.translate(h, 13, -2), box(15.7, -21, 16.7, -2.8), Polygon([(2.7, -19), (16.7, -21), (16.7, -17.4), (2.7, -15.4)])]
     else: g += [shape([(3.2, -19), (6, -14), (9.6, -11), (8.4, -4.8), (8.2, -9), (5.6, -11.6), (3.2, -13), (3.2, -19)])]
     add(affinity.translate(affinity.scale(unary_union(g), s, s, origin=(0, 0)), x, y), INK)
-note(206, 41, .62); note(220, 33, .74, True); note(246, 40, .66); note(262, 30, .8, True); note(292, 37, .72)
+note(207, 40, .62); note(220, 33, .66, True); note(245, 30, .6); note(260, 27, .7, True); note(287, 31, .62); note(302, 27, .56)
 open(sys.argv[1], 'w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -34 {W} {H}" width="{W}mm" height="{H}mm">' + ''.join(out) + '</svg>')

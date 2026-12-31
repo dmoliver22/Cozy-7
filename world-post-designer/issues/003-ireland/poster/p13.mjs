@@ -12,15 +12,18 @@ const VERSES = [
 ];
 export default [
   fol('Names, streets and noses, all in rhyme.'),
-  head(['Still single by spring? Cork', 'printed your name, and', 'whom you ought to marry.'], 10, 206, 298, 94, { leading: 1.04 }),
+  head(['Still single by spring? Cork', 'printed your name, and', 'whom you ought to marry.'], 10, 208, 294, 93, { leading: 1.04 }),
+  pic('n13-hut', 222, 88.5, 100, 106.4),
   pic('n13-piano', 10, 17, 312, 184),
-  set(['“He intends on his back', 'the piano to bring,', 'While with him on the road', 'she’ll merrily sing.”'], 184, 22, 138, 46, 26, { leading: 1.08 }),
+  note(['Tall Mr Hart and Miss Power are drawn by us. The stone hut is real: a monk’s cell on Skellig Michael, photographed in about 1900, with a priest at the door.'], 10, 202.4, 312, 5, { size: 9.8, leading: 1.2 }),
+  set(['“The next that appears is tall Kangaroo Hart,', 'Who says from Miss Power he ne’er will depart,', 'He intends on his back the piano to bring,', 'While with him on the road she’ll merrily sing.”'], 176, 21, 146, 34, 19.5, { leading: 1.12 }),
   text(['Shrove Tuesday in Cork, in the south of Ireland, nearly two hundred years ago. Tomorrow is Lent, and for forty days no priest will marry anybody. A man comes down the street selling a printed sheet. Your name is on it. So is the name of the person you are going away with. Nobody has asked you.',
-    'There was one place left to go, people said. The Skelligs are two rocks in the Atlantic, off the west coast. The joke was that the calendar out there ran late. Lent had not begun yet, so a slow couple could still sail out and be married.',
+    'There was one place left to go, people said. The Skelligs are two rocks in the Atlantic, off the south-west coast. The joke was that the calendar out there ran late. Lent had not begun yet, so a slow couple could still sail out and be married.',
     'So the poets of Cork made up the passenger list. They took people who should have been married by now, and sent them off in pairs, with their streets, their trades and their noses.',
     'It was not all fun. Single people could be driven through the streets and into ponds. Tar was put on their houses. Some of them hit back, and attacked the people who sold the sheets. By the 1880s the authorities were trying to stop it.',
-    'We know of no couple who really sailed. And nobody seems to have written down whether tall Mr Hart, the man in our drawing, ever lifted the piano.'], 10, 307, 173, 157, 2, T),
+    'We know of no couple who really sailed. And nobody seems to have written down whether tall Mr Hart ever lifted the piano.'], 10, 307, 173, 157, 2, T),
   flood(190, 306, 132, 159, CREAM),
   pic('n13-title', 197, 313, 118, 10.2),
+  note(['Old spelling kept.'], 197, 456.5, 118, 6, { size: 9.4 }),
   ...VERSES.flatMap(([y, ...l]) => [text(l, 197, y, 122, l.length * 6.1 + 1, 1, V)]),
 ];

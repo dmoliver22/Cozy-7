@@ -44,7 +44,7 @@ def man(cx, foot, h, p, shorts=True):
     cap((hx, .925), (hx * 1.3, .955), .047, .046, .004); cap((0, .84), (hx, .90), .030, .027)                 # head, neck
     cap((hx * 1.2 - .047, .925), (hx * 1.2 - .048, .938), .007, .008, .006); cap((hx * 1.2 + .047, .925), (hx * 1.2 + .048, .938), .007, .008, .006)   # ears
     cap((-.088, .795), (.088, .795), .036, .036); cap((-.05, .76), (-.035, .60), .062, .048); cap((.05, .76), (.035, .60), .062, .048); cap((0, .70), (0, .56), .07, .066)
-    cap((-.036, .56), (-.040, .50), .056, .060); cap((.036, .56), (.040, .50), .056, .060)
+    cap((-.034, .56), (-.038, .50), .050, .053); cap((.034, .56), (.038, .50), .050, .053)
     k1, k2 = -.052 - st, .052 + st
     cap((-.045, .49), (k1, .275), .056, .033); cap((.045, .49), (k2, .275), .056, .033); cap((k1, .275), (k1 - st * .5, .19), .033, .034); cap((k2, .275), (k2 + st * .5, .19), .033, .034)
     cap((k1 - st * .5, .19), (k1 - st, .055), .034, .019); cap((k2 + st * .5, .19), (k2 + st, .055), .034, .019)
@@ -52,21 +52,26 @@ def man(cx, foot, h, p, shorts=True):
     cap((k1 - st, .035), (k1 - st - .030, .016), .021 + b, .015 + b, .008); cap((k2 + st, .035), (k2 + st + .030, .016), .021 + b, .015 + b, .008)
     if shorts:
         for a, kn in ((-.045, k1), (.045, k2)):
-            c0, c1 = (a, .50), (a * .5 + kn * .5 + (.004 if a > 0 else -.004), .355); cap(c0, c1, .060, .062, .008)
+            c0, c1 = (a, .50), (a * .5 + kn * .5 + (.004 if a > 0 else -.004), .355); cap(c0, c1, .054, .050, .008)
         g = v - (.318 + .012 * np.sin(u * 60)); leg = (np.abs(np.abs(u) - .06) < .075) & (v < .42) & (v > .28)
     for s, e, hd in ((-1, el, hl), (1, er, hr)):
         S = (s * .108, .80); E = (s * (.108 + e[0]), .80 + e[1]); T = (E[0] + s * hd[0], E[1] + hd[1]); cap(S, E, .037, .027); cap(E, T, .028, .0175)
         dx, dy = T[0] - E[0], T[1] - E[1]; q = np.hypot(dx, dy); dx, dy = dx / q, dy / q; P = (T[0] + dx * .026, T[1] + dy * .026); cap(T, P, .018, .0205, .006)
-        for a, ln in ((-.42, .040), (-.15, .049), (.10, .050), (.36, .043)):
-            c, z = np.cos(a), np.sin(a); fx, fy = dx * c - dy * z, dx * z + dy * c; o = (P[0] + (-dy) * a * .035, P[1] + dx * a * .035); cap(o, (o[0] + fx * ln, o[1] + fy * ln), .0062, .0052, .003)
+        for a, ln in ((-.24, .040), (-.08, .048), (.08, .049), (.24, .042)):
+            c, z = np.cos(a), np.sin(a); fx, fy = dx * c - dy * z, dx * z + dy * c; o = (P[0] + (-dy) * a * .060, P[1] + dx * a * .060); cap(o, (o[0] + fx * ln, o[1] + fy * ln), .0074, .0060, .004)
         c, z = np.cos(1.0 * s), np.sin(1.0 * s); fx, fy = dx * c - dy * z, dx * z + dy * c; cap((T[0] + dx * .008, T[1] + dy * .008), (T[0] + fx * .040, T[1] + fy * .040), .0075, .0062, .004)
     return i0, i1, j0, j1, np.clip(.5 - f * h / .55, 0, 1)                                                 # edge about half a millimetre soft
 black = np.zeros((ny, nx), 'float32'); red = np.zeros((ny, nx), 'float32'); foot = H + 3
-RYAN = 10
+RYAN = 10; HOW = {0: ('high', 147), 2: ('head', 138), 3: ('tired', 149), 5: ('head', 134), 6: ('high', 141), 8: ('high', 147), 9: ('tired', 132), 11: ('head', 149), 12: ('apart', 143), 14: ('head', 136)}
 for k in range(15):
     if k == 7: continue                                                                                      # Hogan's place, at the fold
     cx = W * (k + .5) / 15 + rng.uniform(-2.5, 2.5); h = rng.uniform(134, 147)
     p = (rng.uniform(-.025, .025), (rng.uniform(.03, .062), rng.uniform(.03, .075)), (rng.uniform(.03, .062), rng.uniform(.03, .075)), (rng.uniform(-.045, .01), rng.uniform(.125, .15)), (rng.uniform(-.045, .01), rng.uniform(.125, .15)), rng.uniform(.0, .02), rng.uniform(-1, 1))
+    H_, hh = HOW.get(k, (None, None)); h = hh or h
+    if H_ == 'head': p = (p[0], (.115, .055), (.115, .062), (-.128, .070), (-.126, .066), p[5], p[6])          # hands on his head
+    if H_ == 'high': p = (p[0], (.018, .135), (.030, .130), (.012, .150), (.004, .152), p[5], p[6])            # arms straight up
+    if H_ == 'tired': p = (p[0] + .030, (.080, .010), (.086, -.004), (.004, .138), (.012, .136), .024, 1.6)    # elbows sinking
+    if H_ == 'apart': p = (p[0], (.075, .060), (.078, .050), (.030, .140), (.034, .138), .034, -1.2)
     i0, i1, j0, j1, m = man(cx, foot, h, p, k != RYAN); t = red if k == RYAN else black; t[j0:j1, i0:i1] = np.maximum(t[j0:j1, i0:i1], m)
 L = light[..., None]; base = INK + (CREAM - INK) * L
 sh = INK + (CREAM - INK) * np.clip((L - .13) * .11, 0, 1)                                                # the stones just show in the shadows

@@ -6,7 +6,7 @@ import sys, numpy as np
 from PIL import Image
 from scipy.ndimage import binary_dilation, distance_transform_edt, label
 D, PROOF, OUT = sys.argv[1:4]; R = 360 / 25.4                       # 360 dpi
-W, H = 312, 292.5; X0, Y0 = 10, 55.5                                  # the picture, in mm on the page
+W, H = 312, 300.0; X0, Y0 = 10, 106.0                                  # the picture, in mm on the page
 PX = lambda mm: int(round(mm * R))
 def page(p, start=None, stop=None):
     a = np.array(Image.open(f'{D}/h{p}-002.png').convert('L')) > 127
@@ -20,7 +20,7 @@ def page(p, start=None, stop=None):
     while wide(b[-1]) < 250: b.pop()
     a = a[b[0][0]:b[-1][1]]
     return a
-SEL = [(89, 1480, None), (90, None, None), (91, None, None), (93, 700, None), (94, None, None), (95, None, 1950)]
+SEL = [(89, 1355, None), (90, None, None), (91, None, None), (93, 700, None), (94, None, None), (95, None, 1950)]
 TINT = float(sys.argv[4]) if len(sys.argv) > 4 else .55
 CW, GUT, TOP = 98, 4.0, 5.0
 strips = []
@@ -30,8 +30,9 @@ gap = PX(3.4); long_ = np.concatenate([np.vstack([np.array(s), np.zeros((gap if 
 print('all', long_.shape[0] / R)
 can = np.zeros((PX(H), PX(W)), 'uint8'); ch = PX(H - TOP - 3); y = 0
 lines = (long_ > 90).sum(1)
+COLS = [1, 2, 0]                                                       # the trial begins at the head of the middle column, where no big letter covers it
 for c in range(3):
-    x = PX(5 + c * (CW + GUT)); e = min(y + ch, long_.shape[0])
+    x = PX(5 + COLS[c] * (CW + GUT)); e = min(y + ch, long_.shape[0])
     while e < long_.shape[0] and lines[e - 1] > 0: e -= 1            # never cut a line of type
     can[PX(TOP):PX(TOP) + e - y, x:x + long_.shape[1]] = long_[y:e]; y = e
 print('used', y / R)
@@ -44,5 +45,9 @@ lab, n = label(can > 90); near = np.unique(lab[(d < 1.7) & (lab > 0)]); keep = n
 soft = np.array(Image.fromarray(((binary_dilation(keep[lab], iterations=2)) * 255).astype('uint8'))) / 255
 v = can / 255 * soft
 ink, cream = np.array([20, 18, 17.]), np.array([250, 244, 230.])
-rgb = ink + (cream - ink) * (v[..., None] * TINT)
+bx, by = PX(5 + CW + GUT), PX(TOP); bw = PX(CW); tint = np.full(v.shape, TINT, 'float32'); LH = strips[0].width / 1848
+B = [273, 327.5, 381.5]; SPAN = [(.908, 1), (0, 1), (0, .238)]          # "he did / not appear to have the slightest knowledge of the language in which his trial / is being conducted": baselines, in rows of the scan below the heading
+for q, (a_, b_) in zip(B, SPAN): tint[by + int((q - 40) * LH):by + int((q + 13) * LH), bx + int(a_ * bw):bx + int(b_ * bw)] = 1.0
+rgb = ink + (cream - ink) * (v[..., None] * tint[..., None])
+for q, (a_, b_) in zip(B, SPAN): rgb[by + int((q + 8) * LH):by + int((q + 14.5) * LH), bx + int(a_ * bw):bx + int(b_ * bw)] = (181, 18, 27)
 Image.fromarray(rgb.round().astype('uint8')).save(OUT, optimize=True, dpi=(360, 360)); print(OUT, can.shape)

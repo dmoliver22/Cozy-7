@@ -1,7 +1,7 @@
 import { fol, head, set, text, note, pic, INK, RED } from '../../../scripts/poster-kit.mjs';
 // Sources: Richard Fitzpatrick, Irish Examiner, 2013 (arid-20253556) and Irish Examiner, 2023 (arid-41299033); Dermot Bolger, Irish Times, 14 May 2016; National Maritime Museum of Ireland, sheet on the Kerlogue. All in copyright: short credited quotations only. Notes: research_notes/new-look/B, section 2.
 // Not to say: the German ships were bombed (they were sunk by the guns of two British cruisers); the oranges saved lives; the Germans tried to take the ship; everybody was saved. The captain wounded in October was not Donohue.
-// Drawing: length 142 ft (43.3 m) = 300 mm. Depth, decks and rooms are ours; 57 in the engine room and 14 in the wheelhouse are on record, the places of the other 97 are a guess: the note says so.
+// Drawing: length 142 ft (43.3 m) = 240 mm. Depth, decks and rooms are ours; 57 in the engine room and 14 in the wheelhouse are on record, the places of the other 97 are a guess: the note says so.
 const T = { size: 15.8, leading: 1.33, gap: 0, color: '#ffffff' };
 export default [
   fol('Count them. There are 168 in black and ten in red.'),
@@ -14,7 +14,7 @@ export default [
     'For ten hours the Irish pulled them out, with their hands and with hooks, and let each wave lift the next man to the rail. The dead were put back, to make room for the living. Fifty-seven men stood in the engine room. The engineer could not get to his engine any more. He made signs, and the Germans worked the engine for him.',
     'At last the ship could hold no more, and there were still men in the water. “Comrade! Comrade!” they called. Gary Roche of the engine room heard them in his sleep for the rest of his life.',
     'The senior German officer asked for a port in France. Donohue refused. The British told him to make for a port in Wales. He did not go there either. He took them to Ireland. Four men had died on the way. The rest were kept in a camp until the war was over.',
-    'In 2023 a granddaughter of one of them, Richard Langer, stood at the memorial in Wexford. He had two children, three grandchildren and six great-grandchildren. “All of us,” she said, “owe our existence to Captain Donohue and his crew.”'], 18, 244, 296, 158, 3, T),
-  head(['“Comrade! Comrade!”'], 18, 404, 296, 48, { color: '#ffffff' }),
-  note(['The Kerlogue was 43 metres long. The engine room held fifty-seven men, and the wheelhouse fourteen. Where the others stood, and how the rooms lay, is our guess.'], 18, 454.5, 296, 8, { size: 9.4, leading: 1.3, color: '#ffffff' }),
+    'In 2023 a granddaughter of one of them, Richard Langer, stood at the memorial in Wexford. He had two children, three grandchildren and six great-grandchildren. “All of us,” she said, “owe our existence to Captain Donohue and his crew.”'], 18, 230, 296, 158, 3, T),
+  head(['“Comrade! Comrade!”'], 18, 376, 200, 34, { color: '#ffffff' }),
+  note(['The Kerlogue was 43 metres long. Fifty-seven men stood in her engine room and fourteen in the wheelhouse. Where the others stood is our guess. The circles are the oranges. The men in the water are drawn, not counted.'], 18, 453, 296, 9, { size: 9.6, leading: 1.3, color: '#ffffff' }),
 ];

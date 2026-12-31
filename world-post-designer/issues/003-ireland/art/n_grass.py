@@ -4,12 +4,12 @@ import sys, math, random
 import numpy as np
 from PIL import Image, ImageDraw
 W, H = (float(sys.argv[2]), float(sys.argv[3])) if len(sys.argv) > 3 else (322.0, 268.0)
-DPI = 360; SS = 2; K = DPI / 25.4 * SS
+SH = float(sys.argv[4]) if len(sys.argv) > 4 else 8.0; DPI = 360; SS = 2; K = DPI / 25.4 * SS
 R = random.Random(1910); INK = 255
 img = Image.new('L', (int(W * K), int(H * K)), 0); d = ImageDraw.Draw(img)
 # camera: eye 1.5 m over the grass, horizon at the very top of the frame; f so that the near edge is 1.15 m away
 EYE, F, HZ = 1.55, 262.0, -6.0           # metres, mm, mm
-def proj(x, z): return W / 2 + 8 + F * x / z, HZ + F * EYE / z
+def proj(x, z): return W / 2 + SH + F * x / z, HZ + F * EYE / z
 Zn = F * EYE / (H + 18 - HZ); Zf = 64.0
 GAUGE, TYRE, END = .62, .075, 9.15 * .72 # half distance between the wheels, half width of a mark, where the marks stop (m from the eye)
 def intrack(x, z):
@@ -22,7 +22,7 @@ while z > Zn * .93:
     sy = F * EYE / z; dz = z * z / (F * EYE) * max(.55, 1.15 * (1.9 / z) ** .5 * 1.7)
     dz = max(dz, z * .006)
     half = (W / 2 + 14) * z / F; n = int(2 * half / (.0150 * z ** .62))
-    for _ in range(n): blades.append((z + R.uniform(-.5, .5) * dz, R.uniform(-half, half) - 8 * z / F))
+    for _ in range(n): blades.append((z + R.uniform(-.5, .5) * dz, R.uniform(-half, half) - SH * z / F))
     z -= dz
 blades.sort(reverse=True)
 def blade(x, z, h, lean, w, bend):
