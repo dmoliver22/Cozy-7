@@ -29,7 +29,7 @@ export default [
   text(['Turin, 1926. A man is taken to an asylum. He has forgotten who he is, and is entered as a number. Then a family knows him again: wife, children, brother, cousins, and a parish priest. He goes home with them. Soon there is a second wife. “The police”, writes a newspaper, “are hopelessly confused.”'], 18, 199, 296, 42, 2, { size: 17.6, leading: 1.32, gap: 0, color: WHITE, indent: false, gutter: 8 }),
   head('Italy', 10, 251, 72, 40, {}),
   set('Issue 6', 10, 291, 60, 11, 25, { color: RED }),
-  set(['Hardened soldiers climbed', 'to her fortress to find out', 'how strong she was.'], 117, 254, 98, 32, 23.6, { leading: 1.07 }),
+  set(['Soldiers climbed to her', 'fortress to find out if she', 'was really so strong.'], 117, 254, 98, 32, 23.6, { leading: 1.07 }),
   text(['Near Naples, 1343. The poet Petrarch went with them, and wrote it down.'], 117, 284, 98, 13, 1, { size: 12.6, leading: 1.27, gap: 0, indent: false }),
   set(['In a plague year, a woman at', 'her window saw a stranger', 'touch a wall.'], 224, 254, 98, 32, 23.6, { leading: 1.07 }),
   text(['Milan, half past four in the morning, 21 June 1630. She told the neighbours.'], 224, 284, 98, 13, 1, { size: 12.6, leading: 1.27, gap: 0, indent: false }),

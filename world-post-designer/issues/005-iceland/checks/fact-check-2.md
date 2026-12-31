@@ -101,3 +101,108 @@ Four days, 14 to 18 September 1950; the patrol ship (Ægir); six alive; "the nig
 ### Confirmed
 25 August 1970, evening; Miðkvísl, where the Laxá leaves Mývatn; shovels and bare hands, then concrete; the builders' own dynamite; nobody hurt; 37 to 57 metres; state and Akureyri; cheap electricity; agents with dates; lawsuit, letters, convoy; 113 (Lund p. 4, after Gizurarson 1991, pp. 144-145); 65 suspended sentences; fines never collected; three men, revealed January 2013, one living then; the empty hall (`visir-2017laxa.html`); the act of 1974 (no. 36). The drawing has 113 matches and three flames (`art/n11_matches.py`: N = 113, LIT = 3).
 
+---
+
+## Page 12: sixteenth, sixteenth, sixteenth
+
+### WRONG
+
+**12-1. Standing question (d): "And in 1990, with twice as many points as in all the other years together, it came fourth."** The sum does not come out. RÚV (`dl-B/ruv_hatara.html`, 2019): „Ísland fékk 124 stig, helmingi meira en samanlagðan stigafjölda fyrri framlaga landsins" . The points of the four years before were 19 (1986), 28 (1987), 20 (1988) and 0 (1989) = **67**; twice 67 is 134, and 124 is **1.85 times**. (124 is in the file; 19, 28 and 20 are from my own memory of the score tables: see "To look up".) „Helmingi meira" is a loose phrase in Icelandic; it can mean twice as much or half as much again. "All the other years" also reads as "all other years ever", and RÚV itself gives 146 points in 1999 and 218 in 2009.
+→ **"And in 1990, with nearly twice as many points as in the four years before put together, it came fourth."**
+
+### STRETCHED
+
+**12-2. "In the bar somebody asked for Icy in Tab, vodka in diet cola."** Glatkistan tells it as a joke that went round, not as a thing that happened: „sá brandari gekk t.a.m. að einhverjir hefðu … beðið um einn Icy í Tabi á barnum" = "the joke went round, for example, that some had … asked for an Icy in Tab at the bar" (`dl-B/glat_icy.html`).
+→ **"The joke went round of somebody at the bar who asked for an Icy in Tab, vodka in diet cola."**
+
+**12-3. "Before one was even chosen, people were discussing which building would do … Some neighbouring country, said the papers, would have to lend a hall."** (small) Two moments in one: the talk of buildings came before the choice; the neighbour came later, when the talk "sprang up again, now half as loud again" after the song had won at home (`dl-B/glat_86.html`: „spratt upp aftur, nú hálfu meira áberandi").
+→ **"By April some neighbouring country, said the papers, would have to lend a hall."** or simply "Later some neighbouring country …".
+
+### Confirmed
+Two victory signs and "makes do with a victory smile on her lips" („Helga lætur sér nægja sigurbros á vör", DV through Glatkistan); 287 songs; Icy, a vodka; sixth thought "needless pessimism"; Eiríkur's fifth to eighth; streets „nánast tómar" (RÚV 2026); several countries before the first points; sixteenth of twenty, 3 May 1986, Bergen; both headlines; the operation and the patient; „í Tabi" and „í tapi" sound alike in the speech of most Icelanders; 1987 and 1988 sixteenth; the high promises of 1988; sixteenth place "to keep" (RÚV: „sögðu sumir"); 1989 no points, last; 1990 fourth; forgiven; the Symphony Orchestra. Brussels (1987) and Dublin (1988) are right but stand in no file on disk. Names: Pálmi Gunnarsson, Helga Möller, Eiríkur Hauksson, Gleðibankinn: right.
+
+---
+
+## Page 13: Dimmalimm
+
+### WRONG
+
+**13-1. "This is the whole book."** It is not. The *text* is complete (I compared it sentence by sentence with the scans and `dl-C/dimma_ocr.txt`), but the book has six story pictures and the page prints five. Left out is the picture of the prince himself, standing beside Dimmalimm in his crown and red cloak (`dl-C/dimma/dimmalimm/0029.jpg`), and also the title picture under the arch of flowers and the little tree with red hearts at the end. A reader who sees "Pétur" and the ambassador will look for exactly that picture.
+→ **"This is the whole story, and five of his pictures."** (Page header "A fairy tale, complete" may stay. Better still: print the prince.)
+
+### STRETCHED
+
+**13-2. "He acted in films, and sang comic songs at parties when he was short of money."** (small) One film is in the sources, *Saga Borgarættarinnar* (library page; jacket: „þegar Muggur lék hlutverk Ormars"). And he sang „á skemmtunum" = at public entertainments, not at parties.
+→ **"He had just acted in a film, and he sang comic songs on the stage when he was short of money."**
+
+**13-3. "Every Icelander knows Dimmalimm now."** (small) No source says it. → **"Iceland has gone on reading Dimmalimm ever since."** (Vísir 2023 reports a new edition and a quarrel about it.)
+
+**13-4. "Helga kept her book."** (small) Nobody says who kept it; she had it printed in 1942, no more. Notes C: the originals have not been traced. → leave the sentence out, or **"Helga did not forget her book."**
+
+**13-5. "No one is as good and kind as Dimma-limma-limm, and no one has such rosy cheeks as Dimma-limma-limm."** (small) „Engin er eins þæg og góð … og engin er eins hýr og rjóð": „hýr" (bright, glad) is lost, and „þæg" is translated "did as she was told" everywhere else.
+→ **"No one is as good as Dimma-limma-limm, and no one so bright and rosy as Dimma-limma-limm."**
+
+### Standing question (b): the prince and the president
+**It holds.** The National Library of Iceland (`dl-C/lbs1536is.html`) gives the model's full name, „Pétur **Jens** Thorsteinsson, síðar sendiherra, sem þá var á fjórða ári" = "later ambassador, then in his fourth year". A search summary of Morgunblaðið's obituaries of April 1995 (mbl.is/greinasafn/grein/191971 and /191117) has "Pétur Jens Thorsteinsson", 1917-1995, ambassador in Moscow and Washington, and says that he stood in the presidential election of 1980; 1917 fits "in his fourth year" in spring 1921. The votes, 18,139 of 129,049, last of four, are in our notes `verify-hofdi-dayoff-1940.md` line 294. So "The prince came fourth" is right (of four). Only the obituary itself remains to be read once.
+
+### Confirmed
+1921, a cargo ship, twenty-nine (born 5 September 1891; the library has March 1921); niece („systurdóttur sinni"); her third birthday (her son, Vísir 2023); the pet name; Pétur of the family („Systursonur Guðrúnar" = son of a sister of Helga's mother Guðrún, so Helga's cousin); died spring 1924 at thirty-two in the sanatorium at Søllerød, Denmark; the bookshop KRON, 1942, at Helga's instance; printed by St Clements Press, London; the photograph is of autumn 1919 (jacket). The translation is otherwise exact, sentence by sentence.
+
+---
+
+## Page 14: the cheese, the curds, the nights
+
+### WRONG
+
+**14-1. Standing question (e), the caption: "Black: dark. Grey: the sun is down, but it is still light. The last true darkness ends before two in the morning on the 19th."** The hours are right; "true darkness" is not. The drawing script calls it dark as soon as the sun is **6 degrees** below the horizon (`art/n14_night.py`, line 21: `a < -6`; `verify-regulars.md` line 123 says "civil darkness"). That is the end of civil twilight, when one begins to need a lamp; the northern sky is still blue and only the brightest stars are out. True darkness (sun 18 degrees down) comes to Reykjavík for the last time in the night of **9 to 10 April** 2027, and even the 12-degree dusk of sailors for the last time in the night of 26 to 27 April. On 1 May the sun goes only 10.6 degrees down at its lowest. So no night in May 2027 is truly dark.
+→ **"Each bar is a night. Black: too dark to read outdoors. Grey: the sun is down, but it is still light. The last black ends before two in the morning on the 19th."**
+
+My own sums (Astronomical Almanac low-precision formula, not the script's; 64.147 N, 21.943 W, Iceland = UTC):
+
+| Night of | Sunset | Dark (−6°) from | to | Sunrise | Lowest sun |
+|---|---|---|---|---|---|
+| 1-2 May | 21:52 | 23:02 | 03:47 | 04:58 | −10.6° |
+| 10-11 May | 22:21 | 23:48 | 02:59 | 04:28 | −8.1° |
+| 15-16 May | 22:37 | 00:23 | 02:25 | 04:11 | −6.8° |
+| **18-19 May** | 22:47 | **00:57** | **01:51** | 04:02 | −6.17° |
+| 19-20 May | 22:50 | never | | 03:59 | −5.96° |
+| 31 May-1 June | 23:27 | never | | 03:24 | −3.9° |
+
+They agree with the script and with the notes to a minute, and the bars, the hour lines and the day numbers of the proof stand in the right places. The margin on the 18th is thin (0.17 of a degree) but the date holds.
+
+### STRETCHED
+
+**14-2. "In Egil's saga the poet Egil comes over a ridge in deep snow … skyr, the curds that Iceland still eats."** (small) On this page everybody will think that we are in Iceland. We are on the road from Norway to Värmland, now in Sweden (Green pp. 156-157, "Journey to Vermaland").
+→ **"In Egil's saga the poet Egil, on a journey to Sweden, comes over a ridge in deep snow, worn out and very thirsty."** (Name the borderland "Värmland" if there is room.)
+
+**14-3. "written some seven hundred years ago"** (small) No date of the saga is in our notes; Dasent (1861) thought about 1200, scholars now say about 1280 [from memory], that is 750 years before 2027.
+→ **"written more than seven hundred years ago"**
+
+### Confirmed
+Cheese, against Dasent I, 147-157 and 243-246: the scarcity; hay and food; "store of both, but I will sell thee neither"; the slave; sent to steal "food enough to load two horses", butter and cheese, and to burn the storehouse; he goes by night; the shoe-thong; knife and belt; the guests; the slap; "repay it if she could"; the knife found first, then Mörður's advice, then the women, the slices, the mould, the whole cheese. (The mould is the farmer's wife's: "the farmer's own" passes.) The bowstring, the two locks. The four quotations are exact: "It is no man's business to trouble himself with housekeeping" (Dasent has "it is", inside a sentence), "Does aught lie on it?", "My life lies on it", "I will ask thee no more for this". Eight more men wounded ("wounds other eight men"), then killed. "Years pass": seven by Dasent's table (983 to 990).
+Egil, Green pp. 157-158: ridge, deep snow, thirst, "sorry he had no beer", large bowls, Egil "drinking far the most", daughter ten or eleven, verse, blow, meat, "beer of the strongest". Green writes "curds"; that the Icelandic has "skyr" is in our notes only.
+
+---
+
+## Page 15: boots and words
+
+### WRONG
+None. **The puzzle is sound.** I let a script try every order of boots, first names and second names: exactly **one** solution, the printed one (A Anna Einarsdóttir, B Helga Jónsdóttir, C Einar Björnsson, D Björn Ólafsson, E Ólafur Einarsson), whether "between" means next to or anywhere between. The baby is Sigríður Einarsdóttir. The drawing fits the clues: C longest, E smallest and red, patch on D, B between A and C.
+
+### STRETCHED
+
+**15-1. "Icelandic likes to build a new word out of old ones. The eight in red are real words, taken to pieces." and "Number-prophetess (tölva)".** Two of the eight do not fit. (a) `vv7.txt` (Vísindavefurinn 1013) does **not** say tölva is number + prophetess; it says „Tölva er myndað eftir orðum eins og slöngva og völva" = "tölva is formed on the pattern of words like slöngva [sling] and völva [prophetess]". "Number-prophetess" is a popular reading of it. (b) sími is not taken to pieces: it is one old word for a thread, given a new job (`vv13.txt`). And ljósmóðir (in print since 1584), hvalreki and grýlukerti are not new.
+→ **"Icelandic likes to make its words out of old ones. The eight in red are real, put into English piece by piece. What are they?"** and in the answers **"Number-prophetess (tölva, made to sound like völva, a prophetess): a computer. Thread (sími, an old word with a new job): a telephone."**
+
+**15-2. "When Jónsson has a son, the boy takes his father's first name, and so it changes again."** (small) It may be the mother's: the Government Offices say „föður- eða móðurnafn" (`verify-p3.md` line 107). And it sounds as if the boy were christened like his father.
+→ **"When Jónsson has a son, the boy's second name is made from his father's first, or his mother's, and so it changes again."**
+
+### UNCLEAR
+
+**15-3. Clue 1: "The largest boots are the father's."** (small) B and D are drawn taller than C. A reader who takes B or D gets stuck (the script finds no solution), so the answer is safe, but the clue can be fairer. → **"1. The longest feet are the father's."**
+
+**15-4. "Window-weather (gluggaveður): lovely to look at, horrible to be out in."** (small) Right as far as I know, but no file has it: the search page we saved says „Ekkert fannst" = nothing found (`vv11.txt`). Look it up once.
+
+### Confirmed
+Most Icelanders have no family name (Government Offices); raf = amber (5588); ljósmóðir (4841; the learned explanation is "woman of the light"); mör = inner fat, gæs = goose (69043); Grýla's candle = icicle, Grýla "devouring naughty children" (Grapevine 2025); hvalreki = a beached whale, "in the olden days … an unexpected surprise", now "rather outdated" (Grapevine 2017): "stroke of luck" may stand. All spellings of names and words right.
+

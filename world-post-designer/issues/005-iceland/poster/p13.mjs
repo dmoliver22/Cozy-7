@@ -5,7 +5,7 @@ const X = (i) => 10 + i * 79.75, W4 = 72.75, T = { size: 12.7, leading: 1.27, in
 export default [
   fol('A fairy tale, complete'),
   pic('n13-swan', 10, 18, 166, 166 * 1618 / 1500),
-  set(['The princess', 'worked in a', 'bookshop. So she', 'had her fairy tale', 'printed.'], 183, 17, 139, 98, 51, { leading: 1.04 }),
+  set(['The woman in', 'the bookshop', 'was the princess', 'in the book.'], 183, 17, 139, 98, 57, { leading: 1.04 }),
   pic('n13-muggur', 183, 118, 46, 46 * 552 / 400),
   note(['Guðmundur Thorsteinsson, called Muggur, 1919'], 183, 183, 46, 12, { size: 8.8 }),
   text(['In 1921, on board a cargo ship, a painter of twenty-nine was making a book. He was called Muggur. He acted in films, and sang comic songs at parties when he was short of money. The book was for his niece, Helga Egilson, who was turning three. At home they called her Dimmalimm. He made her a king’s daughter. The prince is a small boy of the family, Pétur. This is the whole book.'], 235, 116, 87, 80, 1, { ...T, size: 14.2, leading: 1.3 }),
