@@ -5,7 +5,7 @@ Written 31 December 2026 for the Poster rebuild. The issue is made once and sold
 | Page 14 prints | Check against | If it has changed |
 |---|---|---|
 | Sunday 7 March, Mother's Day in Ireland, three weeks before Easter | the date of Easter 2027 | nothing expected |
-| Wednesday 17 March, St Patrick's Day; the pubs once shut for it by law; the bar at the dog show only as "the story goes" | fixed history | keep "the story goes" |
+| Wednesday 17 March, St Patrick's Day; the pubs once shut for it by law; the bar at the dog show only as "the story goes" | fixed history: the Intoxicating Liquor Act of 1927 closed them; the accounts differ on when that ended (1960 to 1973), so no year is given | keep "the story goes" |
 | Saturday 20 March, the equinox (20:24 UT); Loughcrew: the chamber "has been shut for years, but the hill is open" | the Office of Public Works and Meath County Council pages on Loughcrew (Cairn T) | **the one line that can really change:** if the chamber has opened again, say so |
 | Sunday 28 March, Easter Sunday; the clocks go forward the same morning | last Sunday in March; Western Easter 2027 | cut the clause if the clock change is abolished |
 

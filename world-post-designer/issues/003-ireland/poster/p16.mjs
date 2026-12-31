@@ -32,7 +32,7 @@ export default [
   set('Issue 4', 10, 328, 60, 11, 25, { color: RED }),
   set('They drew lots to see who would be let down into the volcano in a basket.', 110, 296, 101, 30, 24, { leading: 1.07 }),
   note('An army short of gunpowder, about 1521', 110, 325, 101, 6, { size: 10.6 }),
-  set('To weigh the butterflies, they took them off a branch and hung stones there instead.', 221, 296, 101, 30, 24, { leading: 1.07 }),
+  set('They weighed the butterflies by hanging stones on the branch in their place.', 221, 296, 101, 30, 24, { leading: 1.07 }),
   note('In the forest of the monarchs, 1976', 221, 325, 101, 6, { size: 10.6 }),
   text(['Then Iceland, Italy, Peru, India, Kenya and China. Ask for the next one where you found this one.'], 110, 332.5, 212, 7, 1, { size: 13, leading: 1.31, gap: 0, indent: false }),
   rule(10, 342, 312, { weight: .6 }),

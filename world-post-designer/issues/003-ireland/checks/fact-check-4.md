@@ -87,3 +87,47 @@ None. British spelling throughout. "Gray dawn" and "saline vapor" on the map sta
 - The volumes of the Ancient Laws are machine-read and full of errors. I did not read them whole, so another ground that makes one of our wrong reasons good in law cannot be ruled out.
 - Proofs: of pages 5, 6, 7 and 12 I looked only at the changed parts, and at page 4 (one new paragraph break) not at all; the others whole.
 - Prescott and the Urquharts for page 16: only through the notes for Issue 004.
+
+# Second round: what is new since commit e598a30
+
+31 December 2026. The files were still being changed while I read them (`p08`, `p10`, `p14`, `p16.mjs` and `n08_entries.json` at 10:14 UTC). This section judges the words **as they stood at 10:16 UTC**. The proofs in `final2/proofs/` are older (10:13): they still show the earlier headline of page 8, the headings of map 6 and 10, the red sentence of page 10, the dog heading of page 14 and the butterflies of page 16. So those five I have read, but not seen as printed.
+
+**Count: 0 WRONG, 3 STRETCHED, 3 UNCLEAR.** The 13 points of the first round are all dealt with.
+
+## Must change
+
+| No. | Page | The words | What is wrong | Source | Correction | Grade |
+|---|---|---|---|---|---|---|
+| 14 | 9 | Map 10, Belfast: "The worst was at about one in the morning." | Only a table in our notes says so (notes E, lines 123 and 167), with no quotation. The sources on disk say something else: "From eleven till half-past four, the gale was so terrific"; "a complete tornado" at about midnight; and at about one o'clock the rain "was succeeded by a perfect hurricane", which then still grew. One o'clock is when it began, in one paper, not when it was worst. | `D/dl-E/spec0112.html` 4956-4959; Espy, `D/dl-E/espy1.txt` 29310-29316, 31594-31596 | "Belfast. It blew from eleven until half past four. Then “the gray dawn of winter broke on the affrighted citizens”." | STRETCHED |
+| 15 | 8 | Map 6, heading: "A man carried off twice" | The fault of the third check (its no. 6) is back. He was not carried off. He was walking before the wind, had "great difficulty" in keeping his feet, and was "twice blown in this way a considerable distance". The text under the heading is right. | Espy, `D/dl-E/espy1.txt` 31929-31932 | "A man blown along, twice" | STRETCHED |
+| 16 | 10 | Red sentence: "For many families, one form is all that is left of the old census. A clerk filled it in when somebody old asked for five shillings a week." | The first half is right now. But the clerk did not fill in the form. The old people (or a priest or solicitor for them) gave their parents' names, the place and their age, and the form was then sent to the record office, where a clerk looked and wrote down what he found. That is the part that comes from the census. | `D/dl-E/nai-csf.html` ("Applicants were required to provide …"); notes E, line 52 | "For many families, one form is all / that is left of the old census. A clerk / wrote their names on it when somebody / old asked for five shillings a week." | STRETCHED |
+| 17 | 10 | Left of it: "Nobody can look her up in it now." | My own words of the first round (no. 2), and they lost the name. "Her" now has nobody in the paragraph to point at; Mary Hickie was last named at the top of the page. | The page | "Nobody can look Mary Hickie up in it now." | UNCLEAR |
+| 18 | 14 | "50 g butter, and some for the tin" | Step 4 ends "Butter the crust." That butter is not in the list. | The page | "50 g butter, and a little extra" | UNCLEAR |
+| 19 | 15 | "On page 2 a reporter writes down Irish as it sounds to people who read English. A book of 1910 does the same." | It says again that English readers heard these words (third check, no. 4). Dr Joyce wrote them down **for** such readers; nobody English heard them. | Joyce 1910, 8097, 8503, 9001 (he gives the Irish and the sound himself) | "On page 2 a reporter writes down Irish as it sounds, for people who read English. A book of 1910 does the same." | UNCLEAR |
+
+## Checked and found right
+
+**Page 2.** "The man said to have planned the killing"; the policeman as "this interpreter"; "The top line is from the Galway Express".
+
+**Page 3.** The captain: Wynne saw "the women and little children … devouring the raw turnips, and mostly half naked, shivering in the snow and sleet", the children "screaming with hunger": "I am a match for anything else I may meet with here, but this I cannot stand" (`D/dl-A/orourke.txt` about 7474-7480). Devlin: £500 "only to tell", "I spurned the rascal's offer" (`D/dl-A/madden1847.txt` about 12775-12792). The new caption of the picture.
+
+**Page 7.** The knife: a citizen of Bristol who had left his wife and children at home; the knife slipped "de manu" far out at sea and came through the window in the roof, "quam lucernariam Angli nominant", onto the table (`D/dl-D/gervase.txt` 4012-4030). Gervase does not say in so many words that the house is in Bristol, but nothing else can be meant.
+
+**Pages 8 and 9.** The headline: the bog "a distance of a mile" (S&F 757-770), "a convenient way" to find the age (S&F about 911-935), 1839 and 1909. "Few roofs left whole": "scarcely a roof … unscathed" (`spec0112.html` 4956-4957). "The lucky town": "not so terrible", because of its "natural shelter" (S&F 335-349).
+
+**Page 10.** "One form is all that is left of the old census" keeps to what the forms are. Row 5 now has its noun.
+
+**Page 11.** "Read the three Irish lines aloud." "Laym" does rhyme with "name", "kh" is the "ch" of "loch", and "guh" and "muh" are better than "gu" and "mu".
+
+**Page 14.** The recipe against itself: apart from no. 18 every ingredient is used. Times: about five hours, or a little less if you knead while the currants lie in the whiskey. 8 g of salt is about 1½ teaspoons, and 7 g is one sachet. The baking order now works (oven on during the second rise). "A sweet bread made with yeast" is true of our cake. "The cold stone leaves the water": word for word, and "the winter's cold is nearly gone" (Joyce 1910, 3645-3647). The dates.
+
+**Page 15.** The instructions. The six rules, now also no. 6 (§ 2, 20488-20493). 1b "given him away as a serf": the father left his son to a lord or a church "in Unfreiheit", "als unfreien Knecht", so that he "nicht im Stande war ihn zu verpflegen" (22345-22375); the answer "A serf is not free to look after anybody" says the same. The new wrong reasons 2b, 3a, 4c and 5a are not grounds in § 36, § 24, § 19 or § 42. 5c "spoke in his place": "Ich plädierte selber für diese Seite" (23200-23210). "“I cannot tell,” says Dr Joyce": "but why so called I cannot tell" (7693). The jig: "There is a fine Irish jig with this name", and no reason given for the name (9001).
+
+**Page 16.** "They weighed the butterflies by hanging stones on the branch in their place" and "An army short of gunpowder" agree with the notes for Issue 004.
+
+## Only in our notes, not in a source on disk
+
+- Page 14: that the pubs were shut by law on St Patrick's Day (`research_notes/warm-hurling-song-shorts-almanac.md` line 152, from Wikipedia: 1927 to 1961), and the bar at the dog show (notes C, line 303, "needs the Acts and a Dáil debate"). "They say" and "the story goes" cover the dogs; nothing covers "by law".
+- Page 16: both Mexico lines (Prescott; the Urquharts' paper of 1976).
+- Page 10: the fire of 1922 and "almost every page".
+- Page 11: the sounds. They are ours; no source and no Irish speaker.

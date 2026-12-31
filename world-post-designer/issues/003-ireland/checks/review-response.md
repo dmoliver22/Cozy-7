@@ -73,7 +73,7 @@ It passed, and every point was still answered. The numbers are the reader's.
 | Error 4, page 11 | The letter is whole again. |
 | Error 5, page 13 | "Names, trades and noses". |
 | Errors 8 and 9 | Both sentences as proposed. |
-| Error 10, page 8 | The canal is out of the headline: "This wind moved a bog a mile. Seventy years later, to remember it was worth a pension." |
+| Error 10, page 8 | The canal is out of the headline: "This wind moved a bog a mile. Seventy years later, the memory of it was worth a pension." |
 | Error 11, page 16 | Our cut, not the painter's: the first woman has her arm and her rope back. |
 | Error 12, pages 13 and 14 | The waves stop short of the photograph. The women's arms begin at the shoulder. |
 | Error 13, page 4 | "Ryan put on his football boots." is a paragraph of its own. |
@@ -103,3 +103,5 @@ A reader who had not seen the issue read the new headlines, played page 15, foll
 ## Fact checks 3 and 4
 
 Check 3 (4 wrong, 5 stretched, 10 unclear, 1 spelling) and check 4 (1 wrong, 6 stretched, 6 unclear) were both corrected line by line. The one wrong line of check 4 was on page 10: "all that is left" of a family is now "all that is left of the old census". On page 2 the man is "said to have planned the killing".
+
+A second round read only the lines written after that (no wrong line, 3 stretched, 3 unclear): corrected on pages 8, 9, 10, 14 and 15. A second cold read of twelve new lines gave 6.9 for CLEAR and 8.2 for PULL; the four main lines at 5 (pages 8, 10, 14 and 16) and two labels on the map were written again after it, and nobody outside has read those six.

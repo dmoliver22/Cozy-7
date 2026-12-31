@@ -7,7 +7,7 @@ export default [
   fol('No coast is drawn on this map. Only the wind.'),
   flood(10, 18, 322, 447, undefined, { fold: true }),
   pic('n08-wind-L', 10, 18, 322, 447, { fold: true }),
-  head(['This wind moved a bog a mile.', 'Seventy years later, to remember', 'it was worth a pension.'], ...b('head'), { color: '#ffffff', leading: 1.05 }),
+  head(['This wind moved a bog a mile.', 'Seventy years later, the memory', 'of it was worth a pension.'], ...b('head'), { color: '#ffffff', leading: 1.05 }),
   text(['In Dublin, Sunday 6 January 1839 began cold and still. In the afternoon it grew strangely warm. By nine at night a gale was blowing from the west, and still it rose. About ninety deaths are documented. One newspaper said more than 300. Those who lived through it called it the Night of the Big Wind.'], ...b('intro'), 2, SM),
   set(['“But what was that to the bitter time', 'of the Famine that came after?”'], E.famine[0], E.famine[1] + 18, 196, 27, 31, { color: '#ffffff', leading: 1.07 }),
   text(['An old neighbour of Lady Gregory’s, in County Galway, remembering the Big Wind.'], E.famine[0], E.famine[1] + 45, 196, 8, 1, SM),
