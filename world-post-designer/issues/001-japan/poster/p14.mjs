@@ -5,12 +5,12 @@ import { fol, head, set, text, note, pic, rule, RED } from '../../../scripts/pos
 const S = { size: 13.4, leading: 1.3 }, F = (x, d, t, b) => [set(d, x, 384.5, 50, 34, 100, { color: RED }), set(t, x, 417, 95, 9, 20, {}), text(b, x, 427.5, 95, 37, 1, { size: 13.4, leading: 1.29 })], C = { size: 11.4 };
 export default [
   fol('Three minutes. Then put the pan on.'),
-  head(['Too ill to stand up.'], 10, 18, 312, 44, {}),
-  pic('n14-tray', 10, 66, 312, 118),
-  note('“Warm soft rice.” Two and a half bowls.', 24, 186.5, 84, 6, C),
-  note('“Miso soup with sweet potato.” Two bowls.', 124, 186.5, 88, 6, C),
-  note('“Raw bonito.” All of it. And a mouthful of brandy.', 218, 186.5, 104, 6, C),
-  head(['Not too ill for lunch.'], 10, 194.5, 312, 42, {}),
+  head(['The poet who could not stand up'], 10, 19, 312, 36, {}),
+  pic('n14-tray', 10, 59, 312, 118),
+  note('“Warm soft rice.” Two and a half bowls.', 24, 180, 84, 6, C),
+  note('“Miso soup with sweet potato.” Two bowls.', 124, 180, 88, 6, C),
+  note('“Raw bonito.” All of it. And a mouthful of brandy.', 218, 180, 104, 6, C),
+  head(['had all this for lunch.'], 10, 189, 312, 46, {}),
   text(['When his mother wanted to clean the room, Masaoka Shiki had to crawl to the other bed. It was less than two metres away, and he went “a tenth of an inch at a time”. It felt, he said, like a journey of a thousand leagues. He was a poet, he was 33, and tuberculosis had got into his spine.',
     'So he wrote about lunch. In October 1900 he had asked the readers of his magazine to describe one ordinary day, and he described his own. The best thing in it came in on a tray. “I love them all,” he wrote, “and they go so well together that it is tremendously good.” Then he peeled two pears, bit the cores and sucked the skins.',
     'For the New Year he printed a dream. He sits in his best clothes and has a second bowl of New Year soup. “Hey, bring me my stick.” Which stick? “You don’t suppose I still use the crutches! Any walking stick will do.” He goes out to call on his friends. What he notices is the cold under his feet.',

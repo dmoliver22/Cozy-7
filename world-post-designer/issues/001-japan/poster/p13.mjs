@@ -7,7 +7,7 @@ export default [
   pic('n13-tanaka', 10, 18, 312, 447),
   pic('n13-mad', 15, 25, 60, 60), note('Mad. The journalist who wrote his petition put this word in. He crossed it out.', 16, 88, 48, 26, F),
   pic('n13-utter', 257, 25, 60, 60), note('Utter. He wrote this over it, so that he begged pardon for his “utter foolishness”.', 266, 88, 50, 26, F),
-  head(['One night in jail for rushing the Emperor.', 'Forty days for a yawn.'], 18, 289.5, 296, 64, { color: CREAM, leading: .975 }),
+  head(['One night in jail for running at the Emperor.', 'Forty days for a yawn.'], 18, 289.5, 296, 64, { color: CREAM, leading: .975 }),
   text(['“I have a request!” An old man with bad legs ran out in front of the Emperor’s carriage, holding up a sheet of paper. A guard turned his lance on him. The old man fell, the guard’s horse fell too, and the carriage drove on. It was 10 December 1901.',
     'His name was Tanaka Shōzō. For ten years he had told Japan’s first parliament that the copper mine at Ashio was poisoning the river Watarase, and killing the fields beside it. The government agreed that the mine was one cause. It did not think that a reason to close it.',
     'So he gave up his seat, and turned to the Emperor. A journalist wrote the petition for him overnight. It said that the whole land was now a waste of yellow reeds. “You mustn’t tell lies,” said Tanaka, and picked up a brush. Some places were a waste, he wrote. Others were not so bad. He was still correcting when a boy opened the door. The Emperor was coming.',

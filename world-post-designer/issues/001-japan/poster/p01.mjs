@@ -9,7 +9,7 @@ export default [
   head(['So he drank it.'], 82, 384, 176, 46, { color: CREAM }),
   deck('Japan, 1923. A crowd marched four men to the police. Here, they said, are the people who poisoned our wells.', 212, 66, 102, 90, 25, { leading: 1.16 }),
   deck('The story is on page 2.', 212, 120, 102, 12, 25, { color: RED }),
-  set('The jailer let his prisoners run, if they would come back. [red]4[/]', 10, 443, 100, 22, 19.5, { leading: 1.07 }),
+  set('With the fire coming, the jailer let his prisoners out on trust. [red]4[/]', 10, 443, 100, 22, 19.5, { leading: 1.07 }),
   set('A blind man read with his tongue until the page was red. [red]7[/]', 118, 443, 100, 22, 19.5, { leading: 1.07 }),
-  set('Inside: a board game with twenty-four ghosts. One is a watermelon. [red]8[/]', 226, 443, 96, 22, 19.5, { leading: 1.07 }),
+  set('Inside: a board game haunted by twenty-four ghosts. [red]8[/]', 226, 443, 96, 22, 19.5, { leading: 1.07 }),
 ];

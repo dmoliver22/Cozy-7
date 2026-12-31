@@ -3,7 +3,7 @@ import { fol, head, deck, set, text, note, pic, rule } from '../../../scripts/po
 // Never print his charge without her denial, nor her charge as proven. His "fourth month" has no year. Hozumi's own prose: paraphrase only. The temple's words and the letter of about 1805 are free.
 export default [
   fol('Three minutes. Make up your own mind.'),
-  head(['She sent her husband her hair.', 'He went to court to make her come home.'], 10, 18, 312, 72, { leading: .98 }),
+  head(['Her husband would not set her free,', '=so she sent him her hair.'], 10, 18, 312, 72, { leading: .98 }),
   deck('In 1850 only a husband could write the letter that ended a marriage. But there was a temple in Kamakura that could make him write it.', 10, 67, 312, 18, 21, { leading: 1.14 }),
   pic('n06-hair', 118, 90, 100, 374),
   set('She says', 10, 96, 110, 18, 46, {}),

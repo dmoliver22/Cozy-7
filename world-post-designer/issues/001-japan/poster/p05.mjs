@@ -2,7 +2,7 @@ import { fol, set, text, note, pic, INK } from '../../../scripts/poster-kit.mjs'
 export default [
   fol('It is still 2 March 1657.'),
   pic('n04-gate-R', 0, 18, 322, 306.1, { fold: true }),
-  set(['Then somebody shouted', 'that they had escaped.'], 10, 329.5, 312, 62, 73, { leading: 1.14 }),
+  set(['Then somebody shouted', 'that they had escaped.'], 10, 331, 312, 60, 69, { leading: 1.16 }),
   text(['Crowds were pushing carts and chests to the Asakusa gate. Beyond it lay open ground, and safety.',
     '“By what devil’s work we cannot tell,” says a book of 1661, there was a cry: “The prisoners have broken out! Do not let them escape!” And the great gate was slammed shut.',
     'Those in front tried to pull out the bar. But the baggage was heaped against the doors, and behind it the crowd pressed on. So people climbed the wall and jumped, until the moat was “like level ground”. The book says that 23,000 people died there. We have only its word for that.',

@@ -6,7 +6,7 @@ export default [
   fol('Three minutes. The page beside it will calm you down.'),
   flood(10, 18, 312, 447, INK),
   pic('n10-burnt', 104, 100, 218, 289.4),
-  head(['He sold his books to feed the hungry.', 'Then he set the city on fire.'], 18, 25, 296, 76, { color: CREAM, leading: .98 }),
+  head(['He sold his books to feed the hungry.', 'Then he set fire to the city.'], 18, 25, 296, 76, { color: CREAM, leading: .98 }),
   text(['Ōshio Heihachirō is selling every book he owns. He is a retired police inspector, and he keeps a school in Osaka. It is 1837. Rice costs more than five times what it used to, and the officials go on shipping it to the shogun in Edo.',
     'He gives the money to ten thousand households. Each gets enough for about four litres of rice. With it comes a message: if there is a fire in Tenma, run to Master Ōshio.',
     'He means to light that fire himself. “If you come late,” he writes to the villages, “all the rich men’s rice and gold will be ash in the fire.” He has the letter cut in strips, five or six characters wide, so that the carver cannot tell what he is carving. Two pupils, 16 and 18, print it by night.',

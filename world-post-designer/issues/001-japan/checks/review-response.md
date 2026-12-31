@@ -9,13 +9,13 @@ Every point, with what was done. "Differently" says how and why.
 | 1 | Cover: tongue story and board game at the foot | **Done.** The three lines are now the prisoners, the tongue and the game. The wrong drum line is gone. |
 | 2 | Page 13: headline, opening, irony | **Done.** "One night in jail for rushing the Emperor. / Forty days for a yawn." It opens on the run. "It was a word he had crossed out himself." |
 | 3 | Page 2: open on the four men and the bottles, draw the bottles, 290 in red | **Done.** |
-| 4 | Page 14 as a food page | **Done.** New headline, tray first, dream last, two dates. The soup has not been cooked: we have no kitchen. It is called "Our version", and cooking it is on the list before press. |
+| 4 | Page 14 as a food page | **Done**, with another headline: "The poet who could not stand up / had all this for lunch." The reviewer's line, "Too ill to stand up. Not too ill for lunch.", sounded to a cold reader like a man skipping work. Tray first, dream last, two dates. The soup has not been cooked: we have no kitchen. It is called "Our version", and cooking it is on the list before press. |
 | 5 | Pages 8–9: Japan the only black shape, route mended | **Done.** Islands that more than one country claims are white, like every coast that is not on the board. |
 | 6 | Pages 4–5: say who is falling | **Done**, on page 4, in the reviewer's words. |
 | 7 | Page 7: island, band, his own words in Braille | **Done.** Nagashima, the Blue Bird. The Braille is now his sentence, and the last line sends the reader back to it. |
 | 8 | Page 12: a dog | **Differently.** The two Hiroshige prints with a pilgrim dog are in collections we could not reach. We went through eleven prints and two volumes of the 1797 guidebook to Ise at the National Diet Library: no dog. So the lower part shows the road from his height, legs and sandals from that guidebook, and says plainly that we have found no picture of him. The tags are a third smaller, with English beside them; the ladles are gone; the wooden tag is in the story. |
 | 9 | Page 6: temple under the headline, one name fewer | **Done.** The deck says what the source supports: only a husband could write the letter, and the temple could make him. |
-| 10 | Break the headline mould | **Partly.** One main headline starts with "He" (it was six). Two short sentences with a turn is still the shape of nine of the thirteen. A third cold reader was asked to choose between one-sentence versions; what came of it is in `headlines.md`. |
+| 10 | Break the headline mould | **Done**, after a third cold reader. Six of the thirteen are two sentences with a turn (it was ten), and one starts with "He" (it was six). See `headlines.md`. |
 
 ## Errors
 

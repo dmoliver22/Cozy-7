@@ -5,7 +5,7 @@ const T = { size: 13.4, leading: 1.29, gap: 1, indent: false }, C = [10, 117, 22
 export default [
   fol('Get a pencil. Or some beans.'),
   pic('n15-ring', 10, 17, 312, 268),
-  head(['One of these thirty children', 'gets everything. Which one?'], 76, 74, 180, 54, { leading: 1.1 }),
+  set(['Which of these thirty children', 'gets everything?'], 76, 78, 180, 40, 40, { leading: 1.1, align: 'center' }),
   text(['A woman had thirty children to bring up. Fifteen were her own, in black. Fifteen were the children of her husband’s first wife, in red. Only one of the thirty could inherit.',
     'So she stood them round the pond. “I shall count,” she said, “and every tenth child is out. The last one left gets everything.”',
     'Count for her. The child at the arrow is “one”. Go clockwise, and skip whoever is already out.',

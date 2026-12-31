@@ -32,3 +32,24 @@ Kept: “They said it was poison. So he drank it.”, “He sold his books to fe
 | He wrote to his father that he would never write again. | “I won’t eat, I won’t drink; there now!” | the boy says it better |
 
 These, and every other line, go to a third cold reader.
+
+## The third cold reader
+
+One reader who had seen nothing scored 23 lines and chose between seven pairs. "One at a time they work. By about the sixth I hear the machine": fifteen of the 23 were a short sentence, a full stop and a twist. So:
+
+| Was | Is | Why |
+|---|---|---|
+| Drinkers only beyond this gate. | No sober guests, said the sign at the party. | 5 and 3: "I would think it was an advert" |
+| They called him Bishop Stump. So he dug up the stump. | The bishop dug up a stump to lose his nickname. | the twin of the front page |
+| The jailer let his prisoners run, if they would come back. | With the fire coming, the jailer let his prisoners out on trust. | why he did it was missing, "and that is the story" |
+| She sent her husband her hair. He went to court to make her come home. | Her husband would not set her free, so she sent him her hair. | the two sentences did not connect |
+| The lord who had to catch a rebel was better at catching snow. | After twenty years of catching snowflakes, the lord had to catch a rebel. | 4 and 4: a riddle |
+| One night in jail for rushing the Emperor. | One night in jail for running at the Emperor. | "rushing" is also hurrying |
+| Then he set the city on fire. | Then he set fire to the city. | the other can mean that he was a sensation |
+| Too ill to stand up. Not too ill for lunch. | The poet who could not stand up / had all this for lunch. | sounded like a man skipping work |
+| One of these thirty children gets everything. Which one? | Which of these thirty children gets everything? | one sentence |
+| Inside: a board game with twenty-four ghosts. One is a watermelon. (front page) | Inside: a board game haunted by twenty-four ghosts. | "never print both: the second kills the joke" |
+| Fourteen ships went into a canal in June. They came out eight years later. | Fourteen ships were in a canal when war broke out. It stayed shut for eight years. | one of the ships was sunk there, so "they came out" was wrong |
+| The foreman wrote down why each man had stayed at home. One was brewing beer. | “Brewing beer”: the foreman’s list of why his men stayed at home. | a third joke of the same kind |
+
+Kept against the reader: POISON in capitals (it is the label on the bottle), “the mob” (it is one), and the watermelon in two sentences, which the reader also preferred. Of the thirteen main headlines six are now two sentences, one starts with “He”, and no two are twins.
