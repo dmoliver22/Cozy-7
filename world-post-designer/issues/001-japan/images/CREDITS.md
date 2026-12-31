@@ -1,3 +1,39 @@
+# Issue 001 · Japan, made again (Poster design) — pictures
+
+NDL is the National Diet Library, Tokyo. Everything below is out of copyright by age, or drawn by The World Post. The number after NDL is the item, then the frame.
+
+| Page | File | What it is | From |
+|---|---|---|---|
+| 1, 2 | n01-bottle, n02-bottles | the bottle; the two bottles | drawn by us; nobody wrote down what they looked like |
+| 2 | n02-crowd, n02-inside | a thousand people outside, 290 inside; every figure counted | drawn by us |
+| 2 | n02-heading | printed heading of the Kanagawa police history, 1926 | NDL 981925, 354 |
+| 3 | n03-room | the room of six mats, the volcano, trams, tree and snow | drawn by us |
+| 3 | n03-gate | the sign and two guests at Senju, printed in 1916 after an old scroll | NDL 1913031, 277 |
+| 3 | n03-soseki | Natsume Sōseki, photograph before 1917 | NDL Portraits, 0307_3 |
+| 4, 5 | n04-gate-L, -R | the Asakusa gate, Musashi abumi, 1661 | NDL 2537561, 16 |
+| 4 | n04-governor | the governor and the prisoners who kneel, same book | NDL 2537561, 13 |
+| 6 | n06-hair, n06-letter | the hair; the words of a letter of about 1805, lettering ours (Yuji Boku, SIL OFL) | drawn by us; words after NDL 1267423, 14 |
+| 7 | n07-drum, n07-braille | the drum after Kondō’s list of parts; his words in Japanese Braille | drawn by us |
+| 8, 9 | n08-board-L, -R | the board; coasts from Natural Earth (public domain) | drawn by us |
+| 9 | n08-watchman | the falling watchman, Inoue Enryō, 1914 | Aozora Bunko, picture to card 49355 |
+| 10 | n10-burnt | map of the fire, Kōda Shigetomo, 1910 | NDL 991732, 158 |
+| 11 | n11-snow | the ninety frames of Sekka zusetsu, 1832 | NDL 2536975 |
+| 12 | n12-collar | the collar and what hung on it (Yuji Boku, SIL OFL) | drawn by us |
+| 12 | n12-legs | walkers on the road to Ise, Ise sangū meisho zue, vol. 4, 1797 | NDL 2555628, 6 |
+| 13 | n13-tanaka | Tanaka Shōzō, photograph before 1914 | NDL Portraits, 0290_1 |
+| 13 | n13-mad, n13-utter | the two characters (Yuji Boku, SIL OFL) | drawn by us |
+| 14 | n14-shiki | Masaoka Shiki, photograph before 1903 | NDL Portraits, 0329_1 |
+| 14 | n14-tray | his lunch of 15 October 1900 | drawn by us |
+| 15 | n15-ring, n15-coins | the children, the coins | drawn by us |
+| 15 | n15-silk, n15-oil | the thieves, the oil, Shinpen Jinkōki, 1600s | NDL 3508170, 52 and 53 |
+| 16 | n16-papyrus, n16-lyre | the sheet, the lyre | drawn by us |
+
+The old photographs were out of copyright in Japan long before 1 January 1996, so the American restoration did not reach them.
+
+---
+
+The list below belongs to the first version of this issue (Society design). Its pictures stay in this folder.
+
 # Issue 001 · Japan — picture credits
 
 Every picture in this folder is in the public domain, under a Creative Commons licence that allows commercial printing, or drawn for the issue from public-domain data. The files here are resized copies of the originals (about 300 DPI at the frame size they fill); the links go to the source pages where the originals and the licence text live. Keep the credit line in print for every CC BY and CC BY-SA picture: attribution is the condition of the licence. CC BY-SA also asks that any *adaptation* of the picture be shared under the same licence; a resize and crop for reproduction in a newspaper is ordinarily treated as use, not adaptation, but a heavily altered version would be.

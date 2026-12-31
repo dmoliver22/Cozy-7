@@ -1,7 +1,7 @@
 """Page 12: what the dog of 1771 wore home, as an engraving. Rope, his owner's tag, the charm, the silver. Characters: Yuji Boku (OFL).
 PYTHONPATH=../010-china/art python3 -P art/n12_collar.py images"""
 import sys, math, random, brush
-O = sys.argv[1]; INK = '#141211'; W, H = 312, 383; random.seed(1771); out = []
+O = sys.argv[1]; INK = '#141211'; W, H = 312, 280; random.seed(1771); out = []
 f2 = lambda p: '%.2f %.2f' % p
 def ribbon(pts, ws):
     """a line whose width changes: polygon round the points"""
@@ -57,28 +57,28 @@ def wraps(x):
     YB = ropey(x)
     for i in range(7): path(f'M{x - 5 + i * 1.55:.2f} {YB - RW - .6:.2f}q1.4 {RW / 2:.2f} 0 {RW + 1.2:.2f}l1.25 0q1.4 {-RW / 2:.2f} 0 {-RW - 1.2:.2f}Z', '#fff', f'stroke="{INK}" stroke-width=".34"')
 # --- the tag
-tx, ty, tw, th = 36, YB + 21, 50, 196; wraps(tx + tw / 2); cord(tx + tw / 2, ropey(tx + tw / 2), tx + tw / 2, ty + 9.5)
+tx, ty, tw, th = 22, YB + 20, 31, 98; wraps(tx + tw / 2); cord(tx + tw / 2, ropey(tx + tw / 2), tx + tw / 2, ty + 9.5)
 tag = f'M{tx + 8} {ty}L{tx + tw - 8} {ty}L{tx + tw} {ty + 9}L{tx + tw} {ty + th}L{tx} {ty + th}L{tx} {ty + 9}Z'
 path(tag, '#fff', f'stroke="{INK}" stroke-width=".7"')
 out.append(f'<clipPath id="t"><path d="{tag}"/></clipPath><g clip-path="url(#t)">')
-for i in range(33):
-    x = tx + 1 + i * 1.52; kx, ky = tx + 35, ty + 168; P, w = [], []
+for i in range(20):
+    x = tx + 1 + i * 1.54; kx, ky = tx + 23, ty + 88; P, w = [], []
     for q in range(60):
-        y = ty + q * th / 59; g = math.exp(-((y - ky) / 9) ** 2); d = x - kx; push = (math.copysign(3.6, d) * math.exp(-abs(d) / 7)) * g; P.append((x + push + .9 * math.sin(y / 23 + i * .16), y)); w.append(.12 + .16 * (.5 + .5 * math.sin(y / 9 + i * 1.7)) + (.14 if i % 5 == 0 else 0))
+        y = ty + q * th / 59; g = math.exp(-((y - ky) / 9) ** 2); d = x - kx; push = (math.copysign(2.6, d) * math.exp(-abs(d) / 5)) * g; P.append((x + push + .9 * math.sin(y / 23 + i * .16), y)); w.append(.12 + .16 * (.5 + .5 * math.sin(y / 9 + i * 1.7)) + (.14 if i % 5 == 0 else 0))
     path(ribbon(P, w))
 path(f'M{tx + tw - 1.6} {ty}h1.6v{th}h-1.6Z')
 out.append('</g>'); path(f'M{tx + tw / 2 - 2.6} {ty + 9}a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0Z', INK); cord(tx + tw / 2, ropey(tx + tw / 2), tx + tw / 2, ty + 8.6)
-for i, ch in enumerate('高田善兵衛'): halo(ch, tx + 9, ty + 24 + i * 33, 32)
+for i, ch in enumerate('高田善兵衛'): halo(ch, tx + 6.5, ty + 14.5 + i * 16.2, 17)
 # --- the charm: a folded paper
-cx, cy, cw, ch_ = 119, YB + 17, 50, 176; wraps(cx + cw / 2); cord(cx + cw / 2, YB, cx + cw / 2, cy + 2)
+cx, cy, cw, ch_ = 122, YB + 16, 31, 92; wraps(cx + cw / 2); cord(cx + cw / 2, YB, cx + cw / 2, cy + 2)
 path(f'M{cx} {cy}L{cx + cw} {cy + 1.5}L{cx + cw - .8} {cy + ch_}L{cx + .6} {cy + ch_ - 1.4}Z', '#fff', f'stroke="{INK}" stroke-width=".7"')
-path(f'M{cx} {cy}L{cx + cw} {cy + 1.5}L{cx + cw * .52} {cy + 17}Z', '#fff', f'stroke="{INK}" stroke-width=".6"')
-for i in range(12): a = i / 12; path(ribbon([(cx + cw * .52 + (cw * .48) * a, cy + 17 - 15.5 * a), (cx + cw * .52 + (cw * .48) * a + .4, cy + 17 - 15.5 * a + 4.2 * (1 - a) + 1.2)], [.32, .08]))
+path(f'M{cx} {cy}L{cx + cw} {cy + 1.5}L{cx + cw * .52} {cy + 12}Z', '#fff', f'stroke="{INK}" stroke-width=".6"')
+for i in range(12): a = i / 12; path(ribbon([(cx + cw * .52 + (cw * .48) * a, cy + 12 - 10.5 * a), (cx + cw * .52 + (cw * .48) * a + .4, cy + 12 - 10.5 * a + 4.2 * (1 - a) + 1.2)], [.32, .08]))
 for i in range(int(ch_ / 1.1)): y = cy + 3 + i * 1.1; path(ribbon([(cx + cw - .5, y), (cx + cw - 3.6 - 1.4 * math.sin(i * .5), y + .3)], [.34, .05]))
-path(ribbon([(cx + 7.3, cy + 9), (cx + 7.6, cy + ch_ - 1.4)], [.22, .22]))
-for i, c in enumerate('御祓'): halo(c, cx + 8.6, cy + 46 + i * 42, 36, 0)
+path(ribbon([(cx + 4.6, cy + 7), (cx + 4.8, cy + ch_ - 1.4)], [.22, .22]))
+for i, c in enumerate('御祓'): halo(c, cx + 6, cy + 28 + i * 25, 21.5, 0)
 # --- the silver
-sx = 249; wraps(sx); Z = 1.3; cord(sx, ropey(sx), sx, YB + 12)
+sx = 230; wraps(sx); Z = 1.28; cord(sx, ropey(sx), sx, YB + 12)
 for x, y, r, q in [(x * Z, y * Z, r * Z, q) for x, y, r, q in [(0, 16, 8.6, .86), (-10.5, 28.5, 7.6, .9), (8.8, 30.5, 9.0, .84), (-3.6, 42.5, 8.2, .9), (13.2, 47, 6.4, .95), (-14, 45.5, 5.2, .95), (4.4, 58, 7.0, .88), (-8.2, 60, 6.0, .92)]][::-1]:
     d = 'M%.2f %.2fa%.2f %.2f 0 1 0 %.2f 0a%.2f %.2f 0 1 0 %.2f 0Z' % (sx + x - r, YB + y, r, r * q, 2 * r, r, r * q, -2 * r); path(d, '#fff'); ball(sx + x, YB + y, r, q, x)
     path('M%.2f %.2fa.9 .7 0 1 0 1.8 0a.9 .7 0 1 0 -1.8 0Z' % (sx + x - .9, YB + y - r * q * .55))

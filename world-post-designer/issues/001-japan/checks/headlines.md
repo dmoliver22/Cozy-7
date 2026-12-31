@@ -20,3 +20,15 @@ Two readers who had seen nothing of the issue, one after the other, marked every
 | They made him a doctor. He sent it back. They sent it back. | They sent him a doctorate. He sent it back. They sent it again. | who sent what? |
 
 Kept: “They said it was poison. So he drank it.”, “He sold his books to feed the hungry. Then he set the city on fire.”, “A dog went on a pilgrimage, alone. He came home rich.” (9 and 9 both times), “The volcano wanted a promotion.”, “You wrote to me and never mentioned the snow.” (quiet, and it should be).
+
+
+## After the first review
+
+| Was | Is | Why |
+|---|---|---|
+| The gaoler let his prisoners run, if they would come back. | The jailer let his prisoners run, if they would come back. | half the readers do not know the spelling |
+| He ran at the Emperor’s carriage, ready to die. They sent him home. | One night in jail for rushing the Emperor. Forty days for a yawn. | the best fact was in the third column |
+| The dying poet gave his illness the sack. | Too ill to stand up. Not too ill for lunch. | nothing said food |
+| He wrote to his father that he would never write again. | “I won’t eat, I won’t drink; there now!” | the boy says it better |
+
+These, and every other line, go to a third cold reader.

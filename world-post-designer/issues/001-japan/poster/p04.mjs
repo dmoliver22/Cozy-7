@@ -5,7 +5,7 @@ export default [
   fol('Three minutes. Hold on to the last man.'),
   pic('n04-gate-L', 10, 18, 322, 306.1, { fold: true }),
   note('The Asakusa gate, in a book of 1661. These are not the prisoners. They are the people who were shut in.', 10, 325.4, 312, 5.5, { size: 11 }),
-  set(['The gaoler let his prisoners', 'run, if they would come back.'], 10, 329.5, 312, 62, 73, { leading: 1.14 }),
+  set(['The jailer let his prisoners', 'run, if they would come back.'], 10, 329.5, 312, 62, 73, { leading: 1.14 }),
   pic('n04-governor', 10, 395, 88.43, 66),
   note('From the same book. The man with the staff is not named. He is probably Ishide.', 106, 459, 216, 5),
   text(['Several hundred prisoners stood behind the bars and watched the fire come. It was 2 March 1657 in Edo, the city we call Tokyo. No rain had fallen for more than eighty days, and the wind was a gale.',

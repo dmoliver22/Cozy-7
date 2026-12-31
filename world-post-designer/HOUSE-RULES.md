@@ -179,6 +179,17 @@ Where this section and the older "Design" section disagree, this one wins; the o
 5. **At most four pages an issue** may be a two-line headline across the top with columns under it.
 6. **Balance crime and death with beauty**: a poem, a painting, a landscape, a tune.
 
+## Rules from the first review of Issue 001, made again
+
+1. **The first sentence is the most human moment, never the date.** Six of nine stories opened on a date or a span of years. The moment comes first, the date in the second sentence.
+2. **Test each picture without the text.** Show it with its headline only and ask what is happening. A wrong answer (are those the prisoners falling?) means another picture, or a caption that is met at the first glance.
+3. **At most three headlines start with the same word, and at most half share a shape.** Two short beats with a turn is one shape. List them side by side.
+4. **At least a third of the main stories belong to women**, as the one who acts. Count while choosing, not at the end.
+5. **Say in plain words what the editor finds obvious**: the island, the name of the band, who "him" is, why the room has six mats. The last reader before press is somebody who knows nothing about the country.
+6. **One longer story in every issue**: a full spread, one person, scenes and talk, about 1,200 words. The rest stay short. And one story in quite another voice: all dialogue, one long breath, or fury.
+7. **If the thing itself cannot be shown, show what it saw**, and say that no picture of it is known. The pilgrims' legs at the height of the dog are better than a pile of ladles.
+8. **An old print gets a local threshold.** Divide the scan by its own paper before cutting it to black. Most "muddy" prints were clean in the library.
+
 ## Remarkable design and layout, and easy to read (the editor's decision, 30 December 2026)
 
 Two China pages were rebuilt with the story written round a wheel and in a spiral. The editor turned them down: too weird, hard to read. The design as it stood was going well: keep going that way. And: "the design is what makes it remarkable, and the layout." So:
