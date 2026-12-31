@@ -4,7 +4,7 @@ Everything below is out of copyright by age (Iceland: the maker's life and seven
 
 | Page | File | What it is | From |
 |---|---|---|---|
-| 1 | n01-man | the man among flowers of page 2, by Sölvi Helgason (1820-1895), traced and printed in the paper's ink, red and cream; cropped at the chest | National Library of Iceland; public domain |
+| 1 | n01-man | the man among flowers of page 2, by Sölvi Helgason (1820-1895), traced and printed in the paper's ink, red and cream, with one grey tint; cropped at the chest | National Library of Iceland; public domain |
 | 2 | n01-top | the leaves of a paper cut by Sölvi Helgason, traced, printed cream on black | National Gallery of Iceland, LÍ-9424; public domain |
 | 2 | n02-name | his own name in his own lettering, from the cover of a notebook, traced | National Library of Iceland; public domain |
 | 2 | n02-man | a man among flowers, by Sölvi Helgason; whole, colours untouched | National Library of Iceland; public domain |
@@ -20,7 +20,7 @@ Everything below is out of copyright by age (Iceland: the maker's life and seven
 | 10 | n10-plane | the aeroplane under the snow | drawn by us |
 | 11 | n11-matches | a hundred and thirteen matches | drawn by us |
 | 12 | n12-sixteen | three sixteens, from the paper's own letters | drawn by us |
-| 13 | n13-swan, -feeding, -lake, -weeping, -thrones | five paintings by Guðmundur Thorsteinsson, called Muggur (1891-1924); whole, colours untouched | Sagan af Dimmalimm, 1942; runeberg.org; the originals are in Iceland; public domain |
+| 13 | n13-swan, -feeding, -lake, -weeping, -prince, -thrones | six paintings by Guðmundur Thorsteinsson, called Muggur (1891-1924); whole, colours untouched | Sagan af Dimmalimm, 1942; runeberg.org; the originals are in Iceland; public domain |
 | 13 | n13-muggur | Muggur, 1919 | the back of the same book; the photographer is not named there. Published abroad in 1942 without a US notice, its maker's term in Iceland long run out by 1996: free in both countries |
 | 14 | n14-cheese, n14-night | the cheese put together again; the nights of May 2027, our own calculation | drawn by us |
 | 15 | n15-boots | five pairs of boots | drawn by us |

@@ -14,7 +14,7 @@ export default [
     'The song was “Gleðibankinn”, the Bank of Joy. Pálmi Gunnarsson, Helga Möller and Eiríkur Hauksson sang it. A British bookmaker said sixth. That was thought needlessly gloomy.',
     'On 3 May the streets of Reykjavík were almost empty. One country voted, and another, and another, and there was nothing for Iceland, and people began to understand. It came sixteenth out of twenty.',
     '“Europe was not ready for Iceland,” said one headline. Another said: “Could have been worse, we could have won.” The head of the delegation compared it to surgery. The operation had gone well, but the patient had not survived. (The song has long been forgiven. The Symphony Orchestra has recorded it.)',
-    'In 1987 Iceland tried again. In 1988 it promised that this time would be better. By then it had won sixteenth place outright, people said, to keep.',
+    'In 1987 Iceland tried again. In 1988 it promised that this time would be better. By then it had won sixteenth place outright, some said, to keep.',
     'In 1989 it came last, with no points at all. And in 1990 it stood up again, and got nearly twice as many points as in all four years before. Only three songs in Europe did better.',
   ], 204, 97.5, 110, 362, 1, { size: 16.8, leading: 1.32, color: WHITE, hyphens: false }),
 ];

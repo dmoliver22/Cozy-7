@@ -61,3 +61,8 @@ Seven of thirteen pass on both scores. The other six were rewritten:
 - Page 16: "Soldiers climbed a hill to test the strength of one woman."
 - "21.07" read as a date: it is now "9.07 pm".
 - Page 6, the geysers unexplained: they have their caption, "What the French took home".
+
+## Fact check 3 (fact-check-3.md): 2 wrong, 9 stretched, 7 unclear
+All eighteen points corrected. In words other than the checker's:
+- Page 3, the photograph: "The horse, for one." It leaves room for the two people with buckets.
+- Page 16: Wikipedia is named as the source for Hans Jónatan, for Howell and for the votes of 1980. We have not read Gísli Pálsson's book, so it is not named.

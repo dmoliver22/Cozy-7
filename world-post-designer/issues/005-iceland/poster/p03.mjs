@@ -27,7 +27,7 @@ export default [
   // the street and, under it, the glacier
   pic('n03-street', 10, Y, L, L * 1000 / 1490),
   set(['Somebody in this picture', 'would not stand still.'], 14, Y + 3, 146, 22, 26, { ...H }),
-  note(['It was the horse. Vesturgata, Reykjavík, about 1900, with fish on the cart and a chicken alone in the road. The photographer, Frederick Howell, drowned in an Icelandic river in 1901.'], 10, Y + 103.5, L, 10, { size: 9.6 }),
+  note(['The horse, for one. Vesturgata, Reykjavík, about 1900, with fish on the cart and a chicken alone in the road. The photographer, Frederick Howell, drowned in an Icelandic river in 1901.'], 10, Y + 103.5, L, 10, { size: 9.6 }),
   flood(10, 375.5, L, 86.5, RED),
   set(['9.07 pm'], 14, 379, 76, 26, 62, { color: WHITE, leading: 1 }),
   set(['500 people', 'came to meet', 'the aliens.'], 92, 378.5, 69, 30, 25.5, { ...H, color: WHITE }),
@@ -42,6 +42,6 @@ export default [
   set(['She waited twelve', 'years for a student', 'who never took', 'his degree.'], 250, Y, 72, 44, 25, { leading: 1.13 }),
   text(['“When Jón Sigurðsson was in Copenhagen studying,” a boy once asked the University of Iceland, “did he never come home to meet Ingibjörg?”',
     'No. They were cousins, and engaged, when he sailed in 1833. He did not come back until 1845. That September they were married.',
-    'But he led Iceland’s fight for self-government, without a gun, and his birthday is the national day. They had no children, and brought up his sister’s boy.',
+    'He led Iceland’s fight for self-government, without a gun, and his birthday is the national day. They had no children, and brought up his sister’s boy.',
     'He died on 7 December 1879. She died nine days later. They lie together in the old churchyard in Reykjavík.'], 250, Y + 43, 72, 161, 1, { ...T, size: 14.2 }),
 ];
