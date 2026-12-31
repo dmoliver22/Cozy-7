@@ -6,7 +6,7 @@ const PH = 312 * 2790 / 2684;
 export default [
   fol('Drawn from life, Iceland 1836'),
   pic('n06-malfridur', 10, 18, 312, PH),
-  set(['The maid’s baby', 'was called Xavier,', 'and so was a', 'Frenchman who', 'had sailed home.'], 16, 25, 150, 138, 58, { leading: 1.09 }),
+  set(['The maid', 'called her baby', 'Xavier, after a', 'Frenchman', 'who had already', 'sailed home.'], 16, 23.5, 150, 140, 59, { leading: 1.06 }),
   text([
     'On 21 April 1837 a maid in Reykjavík had a son, and she called him Sveinn Xavier. Sveinn was for her own father. Xavier was for his. He was Xavier Marmier, she said, the writer of the French expedition, which had sailed home in September.',
     'There was a joke about it. That August Jónas Hallgrímsson, whom Iceland now reads as its great poet, wrote to a friend in Copenhagen, where Marmier was expected. Go and see him, he said. “Little Xavier Svend, etc., sends him his fond greetings.” The baby was fifteen weeks old.',

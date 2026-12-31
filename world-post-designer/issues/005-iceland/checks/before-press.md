@@ -9,6 +9,7 @@ Written 31 December 2026 for the Poster rebuild. The issue is made once and sold
 ## Not done, and only a person can do it
 
 - No Icelander has read the issue. We translate from Icelandic, Danish and French ourselves and say so on page 16.
+- One word for an Icelander: "handahlaup" in the pass of 1843 (page 2, headline). We print "cartwheels", the meaning today; an older sense, running on the hands, is possible.
 - A test print on real newsprint: the black foot of the front, the red page 7, the black pages 8 and 9 with their fine white type, the thin outlines of the matches on page 10, the photographs on pages 3 and 8, the grey sky behind the headline on page 6 and the two paintings in their own colours (pages 2 and 13).
 - Price, barcode, address, publisher and printer: from the owner. Page 16 has room for a selling strip.
 

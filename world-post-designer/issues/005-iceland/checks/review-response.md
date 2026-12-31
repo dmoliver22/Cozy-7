@@ -96,11 +96,11 @@ All eighteen points corrected. In words other than the checker's:
 - "Let one page shout, or gossip, or argue": page 12 is the nearest. A lesson for the plan of the next issue, not a repair to this one.
 - Awe, and the present day: the map and page 6 now carry the land. No free photograph of an eruption is as strong as the stories; the modern voices are on pages 3, 10 and 12.
 
-## Cold headline read 4 (cold-read-4.md, the headlines changed after the second review)
-Six of twelve pass. The other six were rewritten, five of them as single sentences, because this reader began to hear the two-beat shape:
-- Page 2: "This passport says its owner has beaten horses at cartwheels." The quotation stands in the pass itself.
-- Page 3, hatter: "Summoned for a rude rhyme, he changed four words and went home."
-- Page 3, Ingibjörg: "She waited twelve years for the man whose birthday is now a holiday."
-- Page 6: "The maid's baby was called Xavier, and so was a Frenchman who had sailed home." The caption now says that this is the maid, in Icelandic dress.
-- Page 12: "Before its first Eurovision, Iceland was already worrying where to hold the next one." It no longer repeats the line on the cover.
-- Page 13: "This fairy tale was painted on a cargo ship for one small girl." ("The only copy" was not used: we do not know that there was no other.)
+## Cold headline reads 4, 5 and 6 (the headlines changed after the second review)
+Read 4: six of twelve pass. The other six were rewritten and read by a second stranger (read 5): one passes. The last five went to a third stranger in two versions each (read 6), who chose. As printed, with that reader's scores for CLEAR and PULL:
+- Page 2: "His passport says he can cartwheel faster than a horse can run." 9, 9. (Read 5 had heard cruelty in "has beaten horses".)
+- Page 3, hatter: "Summoned for a rude rhyme, he changed four words and went home." 8, 8 in read 5.
+- Page 3, Ingibjörg: "She waited twelve years to marry him. Now all Iceland gets his birthday off." The reader's own line, made from two that scored 9, 6 and 8, 7.
+- Page 6: "The maid called her baby Xavier, after a Frenchman who had already sailed home." 9, 8. The caption now says that this is the maid, in Icelandic dress.
+- Page 12: "Iceland was so certain of winning its first Eurovision, it worried about hosting the next." 9, 8, read as "so sure"; "certain", because the cover says "sure".
+- Page 13: "Her uncle painted her a fairy tale in which the swan dies." 9, 8. ("The only copy" was not used: we do not know that there was no other.)

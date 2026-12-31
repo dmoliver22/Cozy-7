@@ -6,7 +6,7 @@ const S = 20.4, LH = S * .3528 * 1.3, X = 18, W = 184; let y = 226;
 const para = (t, o = {}, gap = .5) => { const h = lines(t, W, S) * LH, b = text([t], X, y, W, h + 1.5, 1, { size: S, leading: 1.3, indent: false, gap: 0, hyphens: false, ...o }); y += h + gap * S * .3528; return b; };
 export default [
   fol('He needed a sheriff’s signature, and wrote it himself.'),
-  set(['This passport says its owner has', 'beaten horses at cartwheels.'], 10, 19, 312, 66, 68.5, { leading: 1.12 }),
+  set(['His passport says he can cartwheel', 'faster than a horse can run.'], 10, 19.5, 312, 66, 62.5, { leading: 1.2 }),
   flood(10, 90, 200, 372, CREAM),
   pic('n02-name', 18, 98, 184, 184 * 304 / 510),
   note('Sølve Helgason Sókrates Humboldt Islandus: his name for himself, in his own lettering, from the cover of one of his notebooks.', 18, 209, 184, 9, { size: 9 }),
