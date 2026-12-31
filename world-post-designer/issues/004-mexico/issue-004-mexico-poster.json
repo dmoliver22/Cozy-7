@@ -14,10 +14,10 @@
  "accent": "#B5121B",
  "pages": [
   {
-   "id": "bvq5fmv87g2",
+   "id": "ilk69e4c2lx",
    "blocks": [
     {
-     "id": "vhx3btfa7ed",
+     "id": "pale0v992la",
      "type": "masthead",
      "x": 10,
      "y": 10,
@@ -35,7 +35,7 @@
      "color": "ink"
     },
     {
-     "id": "iwymoogw7ed",
+     "id": "0nnxwqi62la",
      "type": "box",
      "x": 10,
      "y": 55.5,
@@ -51,12 +51,12 @@
      "frame": "none"
     },
     {
-     "id": "dte1hm067ed",
+     "id": "ei64igq02la",
      "type": "image",
      "x": 10,
-     "y": 62,
+     "y": 60,
      "w": 312,
-     "h": 372,
+     "h": 326,
      "locked": false,
      "src": "issues/004-mexico/images/m01-stone.svg",
      "fit": "cover",
@@ -69,18 +69,18 @@
      "captionSize": 8,
      "showCaption": false,
      "naturalW": 14976,
-     "naturalH": 17829
+     "naturalH": 15600
     },
     {
-     "id": "cndnbkng7g2",
+     "id": "zqvphwd52lx",
      "type": "headline",
      "x": 60,
-     "y": 84,
+     "y": 88,
      "w": 212,
-     "h": 118,
+     "h": 88,
      "locked": false,
-     "text": "He wrote\nto his sister\non an avocado\nstone.",
-     "size": 78,
+     "text": "He wrote to\nhis sister on an\navocado stone.",
+     "size": 73,
      "align": "center",
      "font": "headline",
      "weight": 700,
@@ -89,14 +89,451 @@
      "leading": 1.02,
      "color": "ink",
      "fit": false
+    },
+    {
+     "id": "e7da501s2lx",
+     "type": "headline",
+     "x": 18,
+     "y": 393,
+     "w": 296,
+     "h": 42,
+     "locked": false,
+     "text": "The jailer brought him paper.",
+     "size": 40,
+     "align": "center",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 0.92,
+     "color": "#faf4e6",
+     "fit": true
     }
    ]
   },
   {
-   "id": "bdi65g8l7g2",
+   "id": "crthvluz2nd",
    "blocks": [
     {
-     "id": "kntos96o7g2",
+     "id": "uaz64j3t2lx",
+     "type": "folio",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 7,
+     "locked": false,
+     "left": "The World Post",
+     "center": "A story that travels by fruit",
+     "right": "{Destination} {page}",
+     "size": 8.4,
+     "style": "poster",
+     "rule": "top",
+     "color": "ink"
+    },
+    {
+     "id": "3iq6zswq2lx",
+     "type": "headline",
+     "x": 10,
+     "y": 19,
+     "w": 312,
+     "h": 90,
+     "locked": false,
+     "text": "The judges hid a pen in a banana.\nHis sister wrote back.",
+     "size": 40,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 1,
+     "color": "ink",
+     "fit": true
+    },
+    {
+     "id": "g00oskzh2lx",
+     "type": "image",
+     "x": 10,
+     "y": 88,
+     "w": 312,
+     "h": 128,
+     "locked": false,
+     "src": "issues/004-mexico/images/m02-banana.svg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 14976,
+     "naturalH": 6140
+    },
+    {
+     "id": "2xbryik92mj",
+     "type": "image",
+     "x": 10,
+     "y": 214,
+     "w": 60,
+     "h": 52,
+     "locked": false,
+     "src": "issues/004-mexico/images/m02-1.svg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 2880,
+     "naturalH": 2497
+    },
+    {
+     "id": "pgzpdhx32mp",
+     "type": "body",
+     "x": 10,
+     "y": 270,
+     "w": 58,
+     "h": 6,
+     "locked": false,
+     "text": "Saturday 13 May 1595",
+     "size": 9.4,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "#B5121B",
+     "hyphens": false
+    },
+    {
+     "id": "my8qs3uz2mp",
+     "type": "body",
+     "x": 10,
+     "y": 275,
+     "w": 57,
+     "h": 20,
+     "locked": false,
+     "text": "His first letter, about real size. It went inside a melon.",
+     "size": 10.6,
+     "leading": 1.32,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "ink",
+     "hyphens": false
+    },
+    {
+     "id": "0y7d3nn62mp",
+     "type": "image",
+     "x": 73,
+     "y": 214,
+     "w": 60,
+     "h": 52,
+     "locked": false,
+     "src": "issues/004-mexico/images/m02-3.svg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 2880,
+     "naturalH": 2497
+    },
+    {
+     "id": "7cx5qna72mt",
+     "type": "body",
+     "x": 73,
+     "y": 270,
+     "w": 58,
+     "h": 6,
+     "locked": false,
+     "text": "That week, to his mother",
+     "size": 9.4,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "#B5121B",
+     "hyphens": false
+    },
+    {
+     "id": "p4oa9iia2mt",
+     "type": "body",
+     "x": 73,
+     "y": 275,
+     "w": 57,
+     "h": 20,
+     "locked": false,
+     "text": "A lime leaf, run through. In the family it meant: “I have you run through my heart.”",
+     "size": 10.6,
+     "leading": 1.32,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "ink",
+     "hyphens": false
+    },
+    {
+     "id": "1ho8prnl2mt",
+     "type": "image",
+     "x": 136,
+     "y": 214,
+     "w": 60,
+     "h": 52,
+     "locked": false,
+     "src": "issues/004-mexico/images/m02-2.svg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 2880,
+     "naturalH": 2497
+    },
+    {
+     "id": "z0f8x8g12n3",
+     "type": "body",
+     "x": 136,
+     "y": 270,
+     "w": 58,
+     "h": 6,
+     "locked": false,
+     "text": "Friday 19 May",
+     "size": 9.4,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "#B5121B",
+     "hyphens": false
+    },
+    {
+     "id": "rixphwgw2n3",
+     "type": "body",
+     "x": 136,
+     "y": 275,
+     "w": 57,
+     "h": 20,
+     "locked": false,
+     "text": "“Send me news, my angel,” says the pear.",
+     "size": 10.6,
+     "leading": 1.32,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "ink",
+     "hyphens": false
+    },
+    {
+     "id": "55f2e7we2n3",
+     "type": "image",
+     "x": 199,
+     "y": 214,
+     "w": 60,
+     "h": 52,
+     "locked": false,
+     "src": "issues/004-mexico/images/m02-4.svg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 2880,
+     "naturalH": 2497
+    },
+    {
+     "id": "jkyjo1ri2na",
+     "type": "body",
+     "x": 199,
+     "y": 270,
+     "w": 58,
+     "h": 6,
+     "locked": false,
+     "text": "Thursday 25 May",
+     "size": 9.4,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "#B5121B",
+     "hyphens": false
+    },
+    {
+     "id": "lcvatsyl2na",
+     "type": "body",
+     "x": 199,
+     "y": 275,
+     "w": 57,
+     "h": 20,
+     "locked": false,
+     "text": "Her answer came with sponge cakes and a rose.",
+     "size": 10.6,
+     "leading": 1.32,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "ink",
+     "hyphens": false
+    },
+    {
+     "id": "2hlzhnt72na",
+     "type": "image",
+     "x": 262,
+     "y": 214,
+     "w": 60,
+     "h": 52,
+     "locked": false,
+     "src": "issues/004-mexico/images/m02-5.svg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 2880,
+     "naturalH": 2497
+    },
+    {
+     "id": "ys5wh5j82nd",
+     "type": "body",
+     "x": 262,
+     "y": 270,
+     "w": 58,
+     "h": 6,
+     "locked": false,
+     "text": "The same day",
+     "size": 9.4,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "#B5121B",
+     "hyphens": false
+    },
+    {
+     "id": "dwjsl2ns2nd",
+     "type": "body",
+     "x": 262,
+     "y": 275,
+     "w": 57,
+     "h": 20,
+     "locked": false,
+     "text": "A smaller letter came pinned to a piece of cheese.",
+     "size": 10.6,
+     "leading": 1.32,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "ink",
+     "hyphens": false
+    },
+    {
+     "id": "5j3ff2392nd",
+     "type": "body",
+     "x": 10,
+     "y": 299,
+     "w": 312,
+     "h": 165,
+     "locked": false,
+     "text": "The jailer had brought the prisoner a melon. Now the prisoner gave it back, already cut into. Would he take it to doña Leonor, his sister? Gaspar de los Reyes looked inside first. Among the seeds, wrapped in a scrap of purple taffeta, lay an avocado stone. Words had been pricked into it with a pin. “Patience like Job’s.”\nIt was a Saturday night in May 1595, in the secret prison of the Inquisition in Mexico City. The prisoner, Luis de Carvajal, was about twenty-eight and in leg-irons. His family had been baptised, and at home they kept the Jewish faith. Five years before, the Inquisition had caught them, punished them and let them go. To be caught twice was death.\nThe next day he sent a banana. He had scooped out the middle and put in a second stone. On Tuesday came a third, with some two hundred and twenty words on it. “Blessed be the bread you ate, and the water you drank, and the ground you walked on.”\nThe jailer took every one of them to the judges. Go on, they told him, and leave an inkwell in the cell, as if you had forgotten it. “Lives of my soul,” Luis wrote to them, “by a miracle there came to me today an inkwell and a pen.”\nThe judges had his letters copied, and then they had them delivered. They wanted answers. So they gave the jailer another order. He was to hide a pen and a sheet of white paper in a banana, for Leonor.\nShe was twenty-one or twenty-two. On the Thursday she answered twice. “I could never tell you the comfort,” Luis wrote back, “of seeing in my hands the banana that had been in yours.”\nHe taught her to make ink from candle soot. He listened for his sisters’ clogs in the passage. “I saw you go by. Why did you not turn your face this way?” To Ana, the youngest, who had a bad throat, he promised strings of pearls for it in Paradise. “Who would not dance in a prison?” In twenty-two days he sent thirty-three messages. All of them were copied for the trial.\nThere were other witnesses, and he had never hidden what he believed. On 8 December 1596 Luis was put to death in the city with his mother, Francisca, and his sisters Isabel, Catalina and Leonor. Mariana followed in 1601. The Inquisition came for Ana again when she was about sixty-seven.\nThe letters were sewn into the file. In 1932 they vanished from the National Archive. Somebody had posted them to New York, where nobody called for them. They were found in Mexico City, at the post office, among the letters that could not be delivered.",
+     "size": 15.1,
+     "leading": 1.34,
+     "columns": 4,
+     "gutter": 6,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0.9,
+     "color": "ink"
+    }
+   ]
+  },
+  {
+   "id": "k33x6y342nd",
+   "blocks": [
+    {
+     "id": "6d5sn0p92nd",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -114,10 +551,10 @@
    ]
   },
   {
-   "id": "t8jt8a4p7g2",
+   "id": "kdrbfmv92nd",
    "blocks": [
     {
-     "id": "alv3jafu7g2",
+     "id": "5rmc9i8a2nd",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -135,10 +572,10 @@
    ]
   },
   {
-   "id": "8u0s1oya7g2",
+   "id": "lmdw2swi2nd",
    "blocks": [
     {
-     "id": "dahb0dyy7g2",
+     "id": "t2hjy29r2nd",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -156,10 +593,10 @@
    ]
   },
   {
-   "id": "pzkw2xni7g2",
+   "id": "fw1xirfn2nd",
    "blocks": [
     {
-     "id": "vra94gk17g2",
+     "id": "l96xyf9d2nd",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -177,10 +614,10 @@
    ]
   },
   {
-   "id": "b7twx01v7g2",
+   "id": "spau69xy2nd",
    "blocks": [
     {
-     "id": "lqch3ixn7g2",
+     "id": "ljjumbh82nd",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -198,10 +635,10 @@
    ]
   },
   {
-   "id": "t7rjk9yl7g2",
+   "id": "mfullfud2nd",
    "blocks": [
     {
-     "id": "8u4l2woc7g2",
+     "id": "tr4823dg2nd",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -219,10 +656,10 @@
    ]
   },
   {
-   "id": "q0wpd7xi7g2",
+   "id": "hdx2kt472nd",
    "blocks": [
     {
-     "id": "mjhw7fu87g2",
+     "id": "o7t74vn72nd",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -240,10 +677,10 @@
    ]
   },
   {
-   "id": "x17igq557g2",
+   "id": "1gfbrr1x2nd",
    "blocks": [
     {
-     "id": "2fdyl2ic7g2",
+     "id": "ur77s4nf2nd",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -261,10 +698,10 @@
    ]
   },
   {
-   "id": "h5tpfcwb7g2",
+   "id": "91yo8gxc2nd",
    "blocks": [
     {
-     "id": "le8m445a7g2",
+     "id": "ycgsom052nd",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -282,10 +719,10 @@
    ]
   },
   {
-   "id": "lcykq74b7g2",
+   "id": "ntwwjmh02nd",
    "blocks": [
     {
-     "id": "qsfwc68j7g2",
+     "id": "rtgt56652nd",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -303,10 +740,10 @@
    ]
   },
   {
-   "id": "le5aar4z7g2",
+   "id": "79bbrabv2nd",
    "blocks": [
     {
-     "id": "qaw0wzyq7g2",
+     "id": "aij7wmu92nd",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -324,10 +761,10 @@
    ]
   },
   {
-   "id": "ykw53p2u7g2",
+   "id": "bkez7gxg2nd",
    "blocks": [
     {
-     "id": "theq4e7x7g2",
+     "id": "tohi212e2nd",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -345,10 +782,10 @@
    ]
   },
   {
-   "id": "w7hmvnb77g2",
+   "id": "pdtup4gq2nd",
    "blocks": [
     {
-     "id": "svjb5spg7g2",
+     "id": "dm239tyv2nd",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -366,31 +803,10 @@
    ]
   },
   {
-   "id": "xuikrqkw7g2",
+   "id": "k84voqnm2nd",
    "blocks": [
     {
-     "id": "st2ye5ne7g2",
-     "type": "folio",
-     "x": 10,
-     "y": 10,
-     "w": 312,
-     "h": 7,
-     "locked": false,
-     "left": "The World Post",
-     "center": "",
-     "right": "{Destination} {page}",
-     "size": 8.4,
-     "style": "poster",
-     "rule": "top",
-     "color": "ink"
-    }
-   ]
-  },
-  {
-   "id": "zk4cpmqw7g2",
-   "blocks": [
-    {
-     "id": "pkdc8i287g2",
+     "id": "3cpp4jjo2nd",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -410,6 +826,6 @@
  ],
  "library": {
   "key": "004-mexico",
-  "revision": "2026-12-31T10:42:33Z"
+  "revision": "2026-12-31T10:47:08Z"
  }
 }
