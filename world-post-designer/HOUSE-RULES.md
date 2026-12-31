@@ -155,6 +155,16 @@ Where this section and the older "Design" section disagree, this one wins; the o
 - **Red ink means one thing in an issue.** Where we colour a line of a document ourselves, the caption says so.
 - **An answer to a puzzle is printed in the same issue.**
 
+## Rules from the review that passed Issue 002, rebuilt
+
+1. **Look in our own notes for the last line.** What is the source called, who kept it, what became of the person who asked the question? Page 2's best line, "I Was President of Egypt", stood in a comment that no reader would ever have seen.
+2. **A picture and its caption finish each other.** If a line is red, the caption says what it says. If two men are shown, it says who is who. If we cannot say, the picture goes. A doubt is never printed as a caption.
+3. **When a fact changes, read the headline again,** and the cover line, the running line and the teaser.
+4. **A cover line is a new sentence,** never the inside headline again, and the three strongest stories go on the cover, not the first three.
+5. **Every issue has one page of plain happiness:** somebody in love, at a party, or winning. Not justice at last, not a wry joke after something cruel. It is chosen at the planning table.
+6. **Every page that tells two stories has a sign where the second begins.**
+7. **Two books, two monasteries, two voyages stay two.** Most errors of a rewrite come from folding two events into one sentence to save a line.
+
 ## Five rules from the last review of Issue 009
 
 1. **Hunt for the rhyme.** Two years at university and two years in prison; March 1959 on page 7 and March 1959 on page 11. Before the pages are drawn, read all the stories in one sitting with only that question, and print the match in the biggest type.

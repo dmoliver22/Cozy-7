@@ -30,17 +30,17 @@ The table above is the first plan. What is printed, after the cold read, the fac
 | 1 | “Father, is it true that you were president?” | a hole in the shape of a saluting man |
 | 2 | Egypt’s first president read the telegrams about his own death. | the man himself, behind the hole. At dinner: the head of the military police sent the five pounds back with an insult (not "out of pity") |
 | 3 | There were 27 tins of drugs inside the camel. | the photograph of the camel, 220 mm wide, and one tin at its real size |
-| 4-5 | Egypt drowned his village, and then it needed his language. / “Bring me the sergeant tomorrow, in irons,” said the president. | the lake from orbit across the fold, black, with the code words on it (no flood line; Schildt’s photograph could not be used) |
-| 6 | The ministry said the teacher was mad. The asylum wrote back. | her portrait in a broken pen |
+| 4-5 | Egypt drowned a soldier’s village, and then it needed his language. / “Bring me the sergeant tomorrow, in irons,” said the president. | the lake from orbit across the fold, black, with the code words on it (no flood line; Schildt’s photograph could not be used) |
+| 6 | The ministry said she was mad. The asylum wrote back. | her portrait in a broken pen |
 | 7 | They were hired to mourn a bull, while their own father lay unburied. | two mourners, mirrored |
-| 8-9 | Why don’t you write to me? | 25 numbered letters on a map of red ink; nine of them print the complaint, in red |
-| 10 | The monks made a wanted man preach to the prosecutor. | a face made of the words of the police notice |
+| 8-9 | Why don’t you write to me? | 22 numbered letters on a map of red ink; nine of them print the complaint, in red |
+| 10 | He hid from the police as a monk. Then the prosecutor came to church. | a face made of the words of the police notice |
 | 11 | “I have told you, and these priests will kill me.” | four columns of the roll across the head of the page, one line red |
 | 12 | To keep their sons, mothers cut off this finger. | a right hand at life size |
 | 13 | She invited the neighbours upstairs to catch her with her lover. | her will as a receipt |
-| 14 | Women threw burning money from their windows to the man who woke Cairo. / Break the fast with a glass you eat with a spoon. / You are invited to dinner tomorrow, at the table of a god. | a night panel, a glass at its real size, four invitations at theirs |
+| 14 | In Ramadan women threw burning money from their windows to the man who woke Cairo. / This drink needs a spoon. / You are invited to dinner tomorrow, at the table of a god. / On 22 February the sun reaches the gods. | a night panel, a glass at its real size, four invitations at theirs |
 | 15 | Say a number, and this book will tell your fortune. | five questions, fifty answers; the solutions are read through the page |
-| 16 | “The newspapers … made reference to a naked player. I was the one they referred to.” | a footballer’s empty clothes |
+| 16 | The papers wrote of a naked player. “I was the one they referred to.” | a footballer’s empty clothes |
 
 ## Decided
 

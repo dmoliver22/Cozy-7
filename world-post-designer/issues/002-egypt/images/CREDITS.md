@@ -5,7 +5,6 @@ Everything below is out of copyright by age or by law, free by its maker's rule 
 | Page | File | What it is | From |
 |---|---|---|---|
 | 1, 2 | n01-cut, n02-man | President Naguib on a tour of the port of Alexandria, 1952–54, photographer not named: the picture with him cut out, and he alone, turned round, exactly behind the hole | Muhammad Naguib, Kuntu ra’isan li-Misr, 1984, p. 397, picture 3; screened again by us |
-| 2 | n02-two | Naguib and Nasser, 1954, photographer not named | same book, p. 400, picture 2; screened again by us |
 | 3 | n03-tin, n03-camel | the tin from the camel, at its real size; the men of the Frontiers Administration round the camel, screened again by us | Central Narcotics Intelligence Bureau, Annual Report for the Year 1939, Cairo 1940, plate facing p. 46 |
 | 3 | n03-slips | ten slips of pigeon post | drawn by us |
 | 4, 5 | n04-lake-L, -R | Lake Nasser from the International Space Station, 16 June 2020 | NASA, iss063e028234; turned round, printed in one ink by us |
@@ -21,7 +20,7 @@ Everything below is out of copyright by age or by law, free by its maker's rule 
 | 15, 16 | n15-frame, n16-answers | the empty frame, and the answers in mirror writing exactly behind it | drawn by us |
 | 16 | n16-kit | a footballer’s clothes of about 1920 | drawn by us; no team’s |
 
-The old Egyptian photographs and the state report: published in Egypt; see research_notes/new-look for the terms. The two photographs of Naguib were taken before the end of 1954.
+The old Egyptian photographs and the state report: published in Egypt; see research_notes/new-look for the terms. The photograph of Naguib was taken before the end of 1954.
 
 ---
 

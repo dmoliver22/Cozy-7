@@ -30,4 +30,4 @@ Price, barcode, postal address, publisher, printer. Room is kept for them at the
 
 ## Pictures
 
-The two photographs of Naguib were taken in Egypt between 1952 and 1954 and are free there by age. Sold outside Egypt, they are the two pictures in this issue whose first publication date we do not know. Nothing else is in doubt.
+The photograph of Naguib (pages 1 and 2, one picture) was taken in Egypt between 1952 and 1954 and is free there by age. Sold outside Egypt, it is the one picture in this issue whose first publication date we do not know. The portrait of Nabawiyya Musa on page 6 is an old photograph whose maker is not named; it is taken from the cover of her memoir, Cairo 2003. Nothing else is in doubt.

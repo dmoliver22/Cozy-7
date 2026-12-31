@@ -14,10 +14,10 @@
  "accent": "#B5121B",
  "pages": [
   {
-   "id": "ge981bzf0q6",
+   "id": "rezso7dcqcc",
    "blocks": [
     {
-     "id": "tcy8d8sz0om",
+     "id": "ce97ty86q9y",
      "type": "masthead",
      "x": 10,
      "y": 10,
@@ -35,7 +35,7 @@
      "color": "ink"
     },
     {
-     "id": "iy06ca1o0om",
+     "id": "70nar9p3q9y",
      "type": "box",
      "x": 10,
      "y": 55.5,
@@ -51,7 +51,7 @@
      "frame": "none"
     },
     {
-     "id": "ssb9a9t00om",
+     "id": "pcd6p0mzq9y",
      "type": "headline",
      "x": 18,
      "y": 59,
@@ -71,14 +71,14 @@
      "maxSize": 113
     },
     {
-     "id": "kps8qr1s0om",
+     "id": "qa06mb7yq9y",
      "type": "deck",
      "x": 226,
-     "y": 148,
+     "y": 143,
      "w": 88,
-     "h": 36,
+     "h": 42,
      "locked": false,
-     "text": "A boy asks his father, with a schoolbook in his hand. Egypt, 1950s. Page 2.",
+     "text": "Egypt, 1950s: a boy asks his father. Unfold this page, and hold it up to the light. Page 2.",
      "size": 21,
      "align": "left",
      "font": "deck",
@@ -87,7 +87,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "5rmtoa8o0om",
+     "id": "7txdwz0rq9y",
      "type": "image",
      "x": 10,
      "y": 190.4,
@@ -108,7 +108,7 @@
      "naturalH": 2546
     },
     {
-     "id": "mktu6vpa0q6",
+     "id": "u4qaudvpqcc",
      "type": "headline",
      "x": 100,
      "y": 312,
@@ -127,14 +127,14 @@
      "fit": false
     },
     {
-     "id": "4qxakg1b0q6",
+     "id": "tpnvp9fxqcc",
      "type": "headline",
      "x": 10,
      "y": 413,
      "w": 80,
      "h": 50,
      "locked": false,
-     "text": "They were hired to\nmourn a bull, while\ntheir own father lay\nunburied. [red]7[/]",
+     "text": "Twin girls got a job\nweeping for a bull.\nNobody had buried\ntheir father. [red]7[/]",
      "size": 27,
      "align": "left",
      "font": "headline",
@@ -146,33 +146,33 @@
      "fit": false
     },
     {
-     "id": "pzs07mbr0q6",
+     "id": "ju3zsoauqcc",
      "type": "headline",
-     "x": 96,
+     "x": 93,
+     "y": 413,
+     "w": 82,
+     "h": 50,
+     "locked": false,
+     "text": "She wanted proof, so\nshe asked the\nneighbours up to\nmeet her lover. [red]13[/]",
+     "size": 27,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 1.06,
+     "color": "ink",
+     "fit": false
+    },
+    {
+     "id": "y5kg40otqcc",
+     "type": "headline",
+     "x": 180,
      "y": 413,
      "w": 80,
      "h": 50,
      "locked": false,
-     "text": "The monks made a\nwanted man preach\nto the prosecutor. [red]10[/]",
-     "size": 27,
-     "align": "left",
-     "font": "headline",
-     "weight": 700,
-     "italic": false,
-     "upper": false,
-     "leading": 1.06,
-     "color": "ink",
-     "fit": false
-    },
-    {
-     "id": "z8kaicy90q6",
-     "type": "headline",
-     "x": 184,
-     "y": 413,
-     "w": 76,
-     "h": 50,
-     "locked": false,
-     "text": "Why don’t you\nwrite to me? [red]8[/]",
+     "text": "“Truly, none of us\nhas any trousers!”\nReal letters, from\n245 BC to 1798. [red]8[/]",
      "size": 27,
      "align": "left",
      "font": "headline",
@@ -186,10 +186,10 @@
    ]
   },
   {
-   "id": "h9x3bc0f0ro",
+   "id": "rzmtvr45qdp",
    "blocks": [
     {
-     "id": "i7l8089h0q6",
+     "id": "7lnxgv58qcc",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -205,7 +205,7 @@
      "color": "ink"
     },
     {
-     "id": "u97wvt470q6",
+     "id": "8106a5diqcc",
      "type": "headline",
      "x": 10,
      "y": 19,
@@ -225,7 +225,7 @@
      "maxSize": 88
     },
     {
-     "id": "rqltl9mw0q6",
+     "id": "ard2ymvcqcc",
      "type": "image",
      "x": 10,
      "y": 190.4,
@@ -246,58 +246,14 @@
      "naturalH": 2546
     },
     {
-     "id": "4ywbbawb0rc",
-     "type": "image",
-     "x": 234,
-     "y": 121,
-     "w": 88,
-     "h": 95.3,
-     "locked": false,
-     "src": "issues/002-egypt/images/n02-two.png",
-     "fit": "cover",
-     "posX": 50,
-     "posY": 50,
-     "caption": "",
-     "credit": "",
-     "border": 0,
-     "treatment": "none",
-     "captionSize": 8,
-     "showCaption": false,
-     "naturalW": 1134,
-     "naturalH": 1228
-    },
-    {
-     "id": "v4dxxr5z0ro",
-     "type": "body",
-     "x": 234,
-     "y": 218.5,
-     "w": 88,
-     "h": 16,
-     "locked": false,
-     "text": "The president and the next one, 1954. Naguib is offering Gamal Abdel Nasser a cigarette, says his book.",
-     "size": 10.2,
-     "leading": 1.3,
-     "columns": 1,
-     "gutter": 7,
-     "justify": false,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "label",
-     "indent": false,
-     "gap": 0,
-     "color": "ink",
-     "hyphens": false
-    },
-    {
-     "id": "o5i653gx0ro",
+     "id": "8qwjxdv1qdp",
      "type": "body",
      "x": 10,
      "y": 119,
-     "w": 101,
-     "h": 346,
+     "w": 98,
+     "h": 168,
      "locked": false,
-     "text": "More than once, foreign radio said that he was dead. Telegrams of condolence came to the villa, and Muhammad Naguib, who was not dead, sat and read them.\nHe had been the general at the head of the officers who sent the king away in 1952, and the first president of the new republic. In November 1954 the younger officers told him that he was relieved of office. He left the palace with a Qur’an in his hand, and they drove him to a villa outside Cairo. It would be for a few days, they said.\nOne day his son Faruq came to him, close to tears, with the question on our front page. Yes, my son, said Naguib, making light of it. Why did he ask? The boy held out his schoolbook. The first president of the republic, it said, was Gamal Abdel Nasser.\n“They passed a death sentence on my name,” Naguib wrote, “while I was still alive.” He did not know, that day, whom his son believed: his father, or the book.\nIn 1956 Britain, France and Israel attacked Egypt. Naguib wrote to Nasser. Let me fight as an ordinary soldier, he asked, under a false name. “I promise you on my honour to return to my detention if I am still alive.” Nasser did not answer.\nSo he sent the army five pounds. It was nearly all he had left in the bank, he said. The head of the military police sent them back, with an insult: “Someone like you needs them more.” Naguib answered politely. He would keep the sum, he wrote, until he could raise it to a level that suited his vast wealth.\nIn midsummer they kept the windows shut, against the mosquitoes and the noise that the soldiers made on purpose. For years nobody could visit. He kept dogs and cats, and one of the dogs nursed a kitten. In 1952 his slogan had been “Unity, Order, Work”. Only the animals, he said, had ever lived by it.\nThe last bans were lifted in 1971. Naguib stayed on until 1983, when a court gave the villa back to its owners, and died the next year.",
+     "text": "More than once, foreign radio said that he was dead. Telegrams of condolence came to the villa, and Muhammad Naguib, who was not dead, sat and read them.\nHe had been the general at the head of the officers who sent the king away in 1952, and the first president of the new republic. In November 1954 the younger officers told him that he was relieved of office. He left the palace with a Qur’an in his hand, and they drove him to a villa outside Cairo. It would be for a few days, they said.\nOne day his son Faruq came to him, close to tears, with the question on our front page. Yes, my son, said Naguib, making light of it. Why did he ask? The boy held out his schoolbook. The first president of the republic, it said, was Gamal Abdel Nasser.\n“They passed a death sentence on my name,” Naguib wrote, “while I was still alive.” He did not know, that day, whom his son believed: his father, or the book.",
      "size": 14.6,
      "leading": 1.3,
      "columns": 1,
@@ -312,14 +268,14 @@
      "color": "ink"
     },
     {
-     "id": "uh88121u0ro",
+     "id": "7si3onqrqdp",
      "type": "body",
-     "x": 118,
-     "y": 119,
-     "w": 108,
-     "h": 86,
+     "x": 10,
+     "y": 292,
+     "w": 98,
+     "h": 173,
      "locked": false,
-     "text": "Nasser’s family tells it differently. In 2017 one of his sons said that Naguib had blessed a plot to kill Nasser. A grandson of Naguib’s denied it.\nAnd Faruq grew up. One day the detective who followed him said that his father had never been more than a scarecrow. Faruq hit him. He got five and a half months in prison for it, Naguib wrote.\nThe boy with the schoolbook died before his father did.",
+     "text": "In 1956 Britain, France and Israel attacked Egypt. Naguib wrote to Nasser. Let me fight as an ordinary soldier, he asked, under a false name. “I promise you on my honour to return to my detention if I am still alive.” Nasser did not answer.\nSo he sent the army five pounds. It was nearly all he had left in the bank, he said. The head of the military police sent them back, with an insult: “Someone like you needs them more.” Naguib answered politely. He would keep the sum, he wrote, until he could raise it to a level that suited his vast wealth.\nIn midsummer they kept the windows shut, against the mosquitoes and the noise that the soldiers made on purpose. For years nobody could visit. He kept dogs and cats, and one of the dogs nursed a kitten. In 1952 his slogan had been “Unity, Order, Work”. Only the animals, he said, had ever lived by it.",
      "size": 14.6,
      "leading": 1.3,
      "columns": 1,
@@ -334,35 +290,79 @@
      "color": "ink"
     },
     {
-     "id": "zfa0csck0ro",
+     "id": "v2up58gwqdp",
+     "type": "body",
+     "x": 117,
+     "y": 119,
+     "w": 98,
+     "h": 88,
+     "locked": false,
+     "text": "Why was he shut away? In 2017 one of Nasser’s sons said that Naguib had blessed a plot to kill his father. A grandson of Naguib’s denied it.\nThe last bans were lifted in 1971. Naguib stayed in the villa until 1983, when a court gave it back to its owners.\nOnce a letter came from a Danish schoolboy who collected the signatures of presidents. The young Egyptian who read it out to him was puzzled. “How do",
+     "size": 14.6,
+     "leading": 1.3,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 5,
+     "color": "ink"
+    },
+    {
+     "id": "h12muqalqdp",
+     "type": "body",
+     "x": 224,
+     "y": 119,
+     "w": 98,
+     "h": 88,
+     "locked": false,
+     "text": "they know you in Denmark, and we do not know you in Egypt?”\nAnd Faruq grew up. One day a detective who was following him said that his father had never been more than a scarecrow. Faruq hit him. He got five and a half months in prison for it, Naguib wrote.\nThe boy with the schoolbook died before his father did. Naguib’s memoir came out in 1984, the year he died. It is called:",
+     "size": 14.6,
+     "leading": 1.3,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 5,
+     "color": "ink"
+    },
+    {
+     "id": "6mta77kqqdp",
      "type": "headline",
      "x": 118,
-     "y": 412,
+     "y": 406.5,
      "w": 204,
-     "h": 32,
+     "h": 47,
      "locked": false,
-     "text": "“How do they know you in Denmark,\nand we do not know you in Egypt?”",
-     "size": 38,
+     "text": "“I Was President\nof Egypt.”",
+     "size": 62,
      "align": "left",
      "font": "headline",
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 1.06,
+     "leading": 1.02,
      "color": "#B5121B",
      "fit": false
     },
     {
-     "id": "8norfpen0ro",
+     "id": "6unuwh1sqdp",
      "type": "body",
      "x": 118,
-     "y": 447,
+     "y": 454,
      "w": 204,
-     "h": 18,
+     "h": 11,
      "locked": false,
-     "text": "A Danish schoolboy who collected the signatures of presidents had written to Naguib. The young Egyptian who read the letter to him was puzzled. The large photograph shows Naguib in the port of Alexandria, about 1953. The officer saluting beside him is on page 1.",
-     "size": 11.4,
-     "leading": 1.36,
+     "text": "Naguib in the port of Alexandria, about 1953. We have printed him back to front, so that he faces the right way when you hold page 1 up to the light. The officer who salutes beside him is on page 1.",
+     "size": 11,
+     "leading": 1.34,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -378,10 +378,10 @@
    ]
   },
   {
-   "id": "mtujrd210t9",
+   "id": "fxbv8bj6qf8",
    "blocks": [
     {
-     "id": "19dxqmb00ro",
+     "id": "ci07yr2bqdp",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -389,7 +389,7 @@
      "h": 7,
      "locked": false,
      "left": "The World Post",
-     "center": "The tin is printed at its real size. There were 27.",
+     "center": "The tin is printed at its real size. The first camel held 27.",
      "right": "{Destination} {page}",
      "size": 8.4,
      "style": "poster",
@@ -397,7 +397,7 @@
      "color": "ink"
     },
     {
-     "id": "8xq01wvd0ro",
+     "id": "jhth8tvfqdp",
      "type": "headline",
      "x": 10,
      "y": 19,
@@ -417,7 +417,7 @@
      "maxSize": 78
     },
     {
-     "id": "81g83mlb0ro",
+     "id": "bylb5imfqdp",
      "type": "image",
      "x": 10,
      "y": 80,
@@ -438,7 +438,7 @@
      "naturalH": 1561
     },
     {
-     "id": "3zhe1hj00s8",
+     "id": "x9q6a7f8qe8",
      "type": "image",
      "x": 267,
      "y": 17,
@@ -459,14 +459,14 @@
      "naturalH": 2499
     },
     {
-     "id": "wntp9zhb0t3",
+     "id": "bsk0bw18qf2",
      "type": "body",
-     "x": 236,
-     "y": 180,
-     "w": 86,
-     "h": 7,
+     "x": 267,
+     "y": 177,
+     "w": 55,
+     "h": 12,
      "locked": false,
-     "text": "One of the 27.",
+     "text": "A sample tin, from the\npolice report.",
      "size": 11,
      "leading": 1.36,
      "columns": 1,
@@ -482,7 +482,7 @@
      "hyphens": false
     },
     {
-     "id": "g1r130qs0t3",
+     "id": "4ak6avlvqf2",
      "type": "body",
      "x": 236,
      "y": 195.5,
@@ -505,7 +505,7 @@
      "hyphens": false
     },
     {
-     "id": "7pa8tvu80t3",
+     "id": "2t0htcl8qf2",
      "type": "body",
      "x": 10,
      "y": 216,
@@ -527,7 +527,7 @@
      "color": "ink"
     },
     {
-     "id": "zbqdpwnq0t3",
+     "id": "3t6gb97fqf2",
      "type": "box",
      "x": 10,
      "y": 251,
@@ -543,7 +543,7 @@
      "frame": "none"
     },
     {
-     "id": "5pg4nhpa0t3",
+     "id": "bs6gjjvqqf2",
      "type": "headline",
      "x": 15,
      "y": 254,
@@ -562,7 +562,7 @@
      "fit": false
     },
     {
-     "id": "2o46sn9e0t3",
+     "id": "92usfrrzqf2",
      "type": "body",
      "x": 15,
      "y": 283,
@@ -584,7 +584,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "94nq4xcf0t3",
+     "id": "wk5tnof8qf2",
      "type": "image",
      "x": 102,
      "y": 284,
@@ -605,7 +605,7 @@
      "naturalH": 3697
     },
     {
-     "id": "o8qaw06d0t9",
+     "id": "2qh3048qqf8",
      "type": "headline",
      "x": 168,
      "y": 251,
@@ -624,7 +624,7 @@
      "fit": false
     },
     {
-     "id": "1w67koop0t9",
+     "id": "sfgg85usqf8",
      "type": "headline",
      "x": 168,
      "y": 262.5,
@@ -643,7 +643,7 @@
      "fit": false
     },
     {
-     "id": "gu0mjiqv0t9",
+     "id": "0klqpsumqf8",
      "type": "body",
      "x": 168,
      "y": 341,
@@ -665,7 +665,7 @@
      "color": "ink"
     },
     {
-     "id": "1f8ztrl20t9",
+     "id": "9kbbkqmgqf8",
      "type": "rule",
      "x": 10,
      "y": 370,
@@ -679,7 +679,7 @@
      "weight": 1.2
     },
     {
-     "id": "6k0k9zkc0t9",
+     "id": "92yx329rqf8",
      "type": "rule",
      "x": 116,
      "y": 370,
@@ -693,7 +693,7 @@
      "weight": 1.2
     },
     {
-     "id": "pa4ywiva0t9",
+     "id": "350bihonqf8",
      "type": "rule",
      "x": 222,
      "y": 370,
@@ -707,7 +707,7 @@
      "weight": 1.2
     },
     {
-     "id": "xpl49x2j0t9",
+     "id": "hocd315lqf8",
      "type": "headline",
      "x": 10,
      "y": 373,
@@ -726,14 +726,14 @@
      "fit": false
     },
     {
-     "id": "gy8uxj4z0t9",
+     "id": "s3m948dvqf8",
      "type": "body",
      "x": 10,
      "y": 404.5,
      "w": 100,
      "h": 60.5,
      "locked": false,
-     "text": "The posters went up in 1798, when Napoleon’s army held the city: tomorrow a ship will sail through the air. The historian al-Jabarti went to look. A cloth like a tent, in three colours, filled with smoke and rose. Then the cup of fire fell off, proclamations rained down, and the balloon came after them. The French went red with shame, he wrote. It was a kite, like the ones that servants fly at weddings.",
+     "text": "The posters went up in 1798, when Napoleon’s army held the city: tomorrow a ship will sail through the air. The historian al-Jabarti went to look. A cloth like a tent, in three colours, filled with smoke and rose. Then the cup of fire fell off, proclamations rained down, and the balloon came after them. The French went red with shame. It was a kite, he wrote, like the ones that servants fly at weddings.",
      "size": 13.4,
      "leading": 1.3,
      "columns": 1,
@@ -748,14 +748,14 @@
      "color": "ink"
     },
     {
-     "id": "rjsqhi7f0t9",
+     "id": "op1zudsoqf8",
      "type": "headline",
      "x": 116,
      "y": 373,
      "w": 102,
      "h": 31,
      "locked": false,
-     "text": "A captive soldier talked\nhis way to the ruler\nof Egypt.",
+     "text": "A captive promised his\nowner a fortune to get\nto the ruler of Egypt.",
      "size": 27.5,
      "align": "left",
      "font": "headline",
@@ -767,14 +767,14 @@
      "fit": false
     },
     {
-     "id": "occkboxg0t9",
+     "id": "vjcxf7qoqf8",
      "type": "body",
      "x": 116,
      "y": 404.5,
      "w": 100,
      "h": 60.5,
      "locked": false,
-     "text": "In 1807 captured British soldiers were sold in Cairo. One showed his owner a paper: the French consul, he said, would pay a fortune for it. The owner meant to keep the money, and hurried him there. But the consul would pay only in front of the Pasha. There the soldier confessed. He had done it, he said, just to get into this room. The Pasha gave him money and sent him to his comrades.",
+     "text": "In 1807 captured British soldiers were sold in Cairo. One showed his owner a paper: the French consul, he said, would pay a fortune for it. The owner hurried there with the paper, meaning to keep the money. The consul would pay only in front of the ruler, the Pasha, who sent for the soldier. He confessed. He had done it, he said, just to get to him. The Pasha gave him money and sent him to his comrades.",
      "size": 13.4,
      "leading": 1.3,
      "columns": 1,
@@ -789,7 +789,7 @@
      "color": "ink"
     },
     {
-     "id": "odxbo0yg0t9",
+     "id": "ii1kio64qf8",
      "type": "headline",
      "x": 222,
      "y": 373,
@@ -808,14 +808,14 @@
      "fit": false
     },
     {
-     "id": "o7zbiemt0t9",
+     "id": "suhzxrriqf8",
      "type": "body",
      "x": 222,
      "y": 404.5,
      "w": 100,
      "h": 60.5,
      "locked": false,
-     "text": "They were passing through the Suez Canal in June 1967 when war broke out on its banks. The canal was closed, and they dropped anchor halfway. (A fifteenth lay in a smaller lake.) It opened again in 1975. After a year a British minister said who was paying for it. He named the shipowners, and then “private citizens unfortunate enough to have luggage in the holds”.",
+     "text": "They were passing through the Suez Canal in June 1967 when war broke out on its banks. The canal was closed, and they dropped anchor halfway. (A fifteenth lay in a smaller lake.) It stayed shut until 1975. After the first year a British minister said who was paying for it. He named the shipowners, and then “private citizens unfortunate enough to have luggage in the holds”.",
      "size": 13.4,
      "leading": 1.3,
      "columns": 1,
@@ -832,10 +832,10 @@
    ]
   },
   {
-   "id": "eijgs78a0u3",
+   "id": "n9bhnurgqg2",
    "blocks": [
     {
-     "id": "dxkwyxut0t9",
+     "id": "t1v0dpebqf8",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -851,7 +851,7 @@
      "color": "ink"
     },
     {
-     "id": "bxfbtalm0t9",
+     "id": "bk2fs2m6qf8",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -873,14 +873,14 @@
      "fold": true
     },
     {
-     "id": "x3qx4b620u3",
+     "id": "l8jiz3vrqg2",
      "type": "headline",
      "x": 10,
      "y": 21,
      "w": 312,
      "h": 116,
      "locked": false,
-     "text": "Egypt drowned his village,\nand then it needed\nhis language.",
+     "text": "Egypt drowned a soldier’s\nvillage, and then it\nneeded his language.",
      "size": 40,
      "align": "left",
      "font": "headline",
@@ -893,15 +893,15 @@
      "maxSize": 97
     },
     {
-     "id": "0dmrz6150u3",
+     "id": "9cwhmm9fqg2",
      "type": "body",
      "x": 10,
-     "y": 139,
+     "y": 136,
      "w": 152,
-     "h": 324,
+     "h": 327,
      "locked": false,
-     "text": "The sergeant laughed. Nobody else in the army car had found anything to laugh at for a week.\nIt was about the beginning of 1971. Israel held Sinai, and it could read whatever the Egyptian army said by radio. For seven days, Ahmed Idris remembered, the army could not send itself a message. He was with the brigade commander and the chief of staff, and neither of them knew what to do.\n“They said: why are you laughing? I told them it’s easy. We talk in Nubian.” It was a language that its speakers did not write down. Who could look it up?\nWhat he did not say was where the people who spoke it had gone.\nOld Nubia was a string of villages along the Nile, south of Aswan. Idris was born in one of them, Tomas wa Afya, in about 1937.\nThe water had come for it once before. In 1933 a dam at Aswan was made higher, and for part of every year the river lay on the village’s fields. In 1954 the government took those fields for good. In that same year Idris, who was about seventeen, volunteered for its border guard.\nThen came the High Dam. It would bring water and electric light to the whole country. It would also make one of the largest lakes that people have ever made, and Nubia was where the lake would be.\nIn June 1963 the families of Tomas wa Afya were asked to choose between two places. Some chose one and some the other. So the village was cut in two before the water reached it.\nThe government invited some elders to Aswan and showed them a model house. The new land itself they did not see. It was no different from the soil at home, an official told them. “Carry this mud in your pockets,” he said, by one man’s account, “and take it to your people.” The houses would have a stable inside. “What a funny idea!” said a Nubian woman. “Who thought of that?”\nSome of the young were hopeful. Others packed the old wooden keys of their houses. They were going to come back and open the doors.\nThat spring workmen began to save the temple of Abu Simbel from the same water. They cut it into blocks and put it together again on higher ground. Some fifty countries helped to rescue the monuments of Nubia. The people were put on trains.\nOn 26 May 1964 the first families from the village stepped off a train at Esna. More than fifty thousand Nubians were moved that winter and spring, and their new villages were not ready.",
-     "size": 14.6,
+     "text": "The sergeant laughed. Nobody else in the army car saw anything to laugh at.\nIt was about the beginning of 1971. Israel held Sinai, and it could read whatever the Egyptian army said by radio. For seven days, Ahmed Idris remembered, the army could not send itself a message. He was with the brigade commander and the chief of staff, and neither knew what to do.\n“They said: why are you laughing? I told them it’s easy. We talk in Nubian.” It was a language, he told the president later, to be heard and not read.\nWhat he did not say was where the people who spoke it had gone.\nOld Nubia was a string of villages along the Nile, south of Aswan. Idris was born in one of them, Tomas wa Afya, in about 1937.\nThe water had come before. From 1933, when a dam at Aswan was made higher, the river lay on the village’s fields for part of every year. At about seventeen, Idris volunteered for the border guard.\nThen came the High Dam. It would bring water and electric light to the whole country. It would also make one of the largest lakes that people have ever made, and Nubia was where the lake would be.\nIn June 1963 the families of Tomas wa Afya were asked to choose between two places. Some chose one and some the other. So the village was cut in two before the water came.\nThe government invited some elders to Aswan and showed them a model house. The new land itself they did not see. It was no different from the soil at home, an official told them. “Carry this mud in your pockets,” he said, by one man’s account, “and take it to your people.” The houses would have a stable inside. “What a funny idea!” said a Nubian woman. “Who thought of that?”\nSome of the young were hopeful. Others packed the old wooden keys of their houses. They were going to come back and open the doors.\nIn April 1964 work began to save the temple of Abu Simbel from the same water. It was cut into blocks and put together again on higher ground. Some fifty countries helped to pay. The people were moved.\nOn 26 May 1964 the first families from the village stepped off a train at Esna. More than fifty thousand Nubians were moved that winter and spring, and their new villages were not ready.",
+     "size": 15,
      "leading": 1.31,
      "columns": 2,
      "gutter": 7,
@@ -915,15 +915,15 @@
      "color": "ink"
     },
     {
-     "id": "j86w4e130u3",
+     "id": "1225dm1wqg2",
      "type": "body",
      "x": 172,
-     "y": 139,
+     "y": 136,
      "w": 61,
      "h": 190,
      "locked": false,
-     "text": "In one of them, said a man called Muhammad Abdullah Mubarak, three or four families shared a house, and everybody shared a tap. “We were burying two or three children a day,” he said, “and old people past eighty.” Of the babies born there in 1964, he said, not one was left. When their turn came to start school, there was no class.\nWe do not know where Ahmed Idris’s own family was sent. He had been a soldier for ten years by then, and he went on being one.\nSo the state had what it needed: a language that its speakers did not write down. It had put them on trains.",
-     "size": 14.6,
+     "text": "In one of them, said a man called Muhammad Abdullah Mubarak, three or four families shared a house, and everybody shared a tap. “We were burying two or three children a day,” he said, “and old people past eighty.” Of the babies born there in 1964, he said, not one was left. When their turn came to start school, there was no class.\nWe do not know where Ahmed Idris’s own family was sent. He had been a soldier for ten years by then, and he stayed one.\nSo the state had what it needed, a language to be heard and not read. Seven years before, it had moved its speakers away.",
+     "size": 15,
      "leading": 1.31,
      "columns": 1,
      "gutter": 7,
@@ -937,14 +937,14 @@
      "color": "ink"
     },
     {
-     "id": "a7b5k1fy0u3",
+     "id": "v03iwrxuqg2",
      "type": "body",
-     "x": 171,
-     "y": 361,
-     "w": 31,
-     "h": 26,
+     "x": 170,
+     "y": 356,
+     "w": 33,
+     "h": 32,
      "locked": false,
-     "text": "Under the water here lay Tomas wa Afya.",
+     "text": "Near here, under the water, lay Tomas wa Afya.",
      "size": 12,
      "leading": 1.3,
      "columns": 1,
@@ -961,7 +961,21 @@
      "weight": 700
     },
     {
-     "id": "do5xfrbp0u3",
+     "id": "lsy02wooqg2",
+     "type": "rule",
+     "x": 193,
+     "y": 372.5,
+     "w": 12,
+     "h": 1,
+     "locked": false,
+     "orientation": "h",
+     "thickness": 0.25,
+     "style": "solid",
+     "color": "#B5121B",
+     "weight": 1.4
+    },
+    {
+     "id": "kix84d39qg2",
      "type": "headline",
      "x": 214,
      "y": 397,
@@ -980,7 +994,7 @@
      "fit": false
     },
     {
-     "id": "ctos029g0u3",
+     "id": "hhz2rbsvqg2",
      "type": "body",
      "x": 214,
      "y": 420,
@@ -1004,7 +1018,7 @@
      "align": "center"
     },
     {
-     "id": "czmrplcs0u3",
+     "id": "ue4n8wr3qg2",
      "type": "headline",
      "x": 276,
      "y": 297,
@@ -1023,7 +1037,7 @@
      "fit": false
     },
     {
-     "id": "xqiljshw0u3",
+     "id": "4pxm4qinqg2",
      "type": "body",
      "x": 276,
      "y": 318,
@@ -1049,10 +1063,10 @@
    ]
   },
   {
-   "id": "hzekssnj0vc",
+   "id": "uyyot5c1qhb",
    "blocks": [
     {
-     "id": "qwz8cv9d0u3",
+     "id": "t9k1mrb8qg2",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1068,7 +1082,7 @@
      "color": "ink"
     },
     {
-     "id": "ht5zab9d0u3",
+     "id": "0w1q55ayqg2",
      "type": "image",
      "x": 0,
      "y": 18,
@@ -1090,7 +1104,7 @@
      "fold": true
     },
     {
-     "id": "w5y3yvou0vc",
+     "id": "b70u0s1vqhb",
      "type": "headline",
      "x": 10,
      "y": 20,
@@ -1109,14 +1123,14 @@
      "fit": false
     },
     {
-     "id": "s0er0kog0vc",
+     "id": "rvazrna0qhb",
      "type": "body",
      "x": 10,
      "y": 70,
      "w": 141,
      "h": 146,
      "locked": false,
-     "text": "The commander of the army rang the president. Anwar Sadat asked who else had heard this. Four men, he was told. Then he gave his order. This is the sergeant’s own account.\nIdris was driven in handcuffs to a place he did not know. He thought he had been taken for a spy. “I was terrified,” he said.\nThen a hand was laid on his shoulder. Sit down, my son. The president heard him out, and laughed for a quarter of an hour, and lit his pipe. We will do it, he said.\nIt was the sergeant who made a condition. Those who had come north in the removal, he said, no longer had the language properly. “Bring the people who were brought up in Old Nubia.”\nHe came back from leave and found headquarters full of Nubians. “We began naming the equipment,” he said, “in Nubian.” Some of the words are here, on the water. “Don’t let it out, not even to your wife,” Sadat had said. In October 1973 the army crossed the canal.\nHow much the words helped we cannot say. Idris told nobody in his family for forty years, until another man claimed the idea on television. In 2017 he was given a medal. He died in 2021.\nSeven places are called Tomas wa Afya today. The doors that the keys fit are down there, in the black.",
+     "text": "The commander of the army rang the president. Anwar Sadat asked who else had heard this. Four men, he was told. Then he gave his order. This is the sergeant’s own account.\nIdris was driven in handcuffs to a place he did not know. He thought he had been taken for a spy. Then he was told whom he was going to meet. “I was terrified,” he said.\nThen a hand was laid on his shoulder. Sit down, my son. The president heard him out, and laughed for a quarter of an hour, and lit his pipe. We will do it, he said.\nIt was the sergeant who made a condition. Those who had come north in the removal, he said, no longer had the language properly. “Bring the people who were brought up in Old Nubia.”\nHe came back from leave and found headquarters full of Nubians. “We began naming the equipment,” he said, “in Nubian.” Some of the words are here, on the water. “Don’t let it out, not even to your wife,” Sadat had said. In October 1973 the army crossed the canal.\nHow much the words helped we cannot say. Idris told nobody in his family for forty years, until another man claimed the idea on television. In 2017 he was given a medal. He died in 2021.\nSeven places are called Tomas wa Afya today. The doors that the keys fit are down there, in the black.",
      "size": 13.6,
      "leading": 1.3,
      "columns": 2,
@@ -1131,7 +1145,7 @@
      "color": "ink"
     },
     {
-     "id": "2tsqutc60vc",
+     "id": "e5rlkdvnqhb",
      "type": "headline",
      "x": 11,
      "y": 266,
@@ -1150,7 +1164,7 @@
      "fit": false
     },
     {
-     "id": "cvbz0u150vc",
+     "id": "mjx297lmqhb",
      "type": "body",
      "x": 11,
      "y": 283,
@@ -1174,7 +1188,7 @@
      "align": "center"
     },
     {
-     "id": "kolx7bdi0vc",
+     "id": "d1rog09wqhb",
      "type": "headline",
      "x": 87,
      "y": 298,
@@ -1193,7 +1207,7 @@
      "fit": false
     },
     {
-     "id": "k2ophk0i0vc",
+     "id": "yms27lueqhb",
      "type": "body",
      "x": 87,
      "y": 317,
@@ -1217,7 +1231,7 @@
      "align": "center"
     },
     {
-     "id": "862od7s70vc",
+     "id": "sklfwq8tqhb",
      "type": "headline",
      "x": 197,
      "y": 67,
@@ -1236,7 +1250,7 @@
      "fit": false
     },
     {
-     "id": "7y0chaoc0vc",
+     "id": "28cbqervqhb",
      "type": "body",
      "x": 197,
      "y": 79,
@@ -1260,7 +1274,7 @@
      "align": "center"
     },
     {
-     "id": "iggbd1je0vc",
+     "id": "3ublb65yqhb",
      "type": "headline",
      "x": 172.5,
      "y": 169,
@@ -1279,9 +1293,9 @@
      "fit": false
     },
     {
-     "id": "chmexct10vc",
+     "id": "dwmq3vkgqhb",
      "type": "body",
-     "x": 179,
+     "x": 176,
      "y": 182,
      "w": 32,
      "h": 11,
@@ -1303,7 +1317,7 @@
      "align": "center"
     },
     {
-     "id": "cejporl50vc",
+     "id": "p539428zqhb",
      "type": "body",
      "x": 10,
      "y": 450,
@@ -1328,10 +1342,10 @@
    ]
   },
   {
-   "id": "qynyriu00vp",
+   "id": "i0gu2rc8qhq",
    "blocks": [
     {
-     "id": "ddutr0li0vc",
+     "id": "lz5n25trqhb",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1347,7 +1361,7 @@
      "color": "ink"
     },
     {
-     "id": "s4rt6j1d0vc",
+     "id": "sg449cp7qhb",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -1363,7 +1377,7 @@
      "frame": "none"
     },
     {
-     "id": "dfatw4wm0vc",
+     "id": "762izf1gqhb",
      "type": "image",
      "x": 14,
      "y": 18,
@@ -1384,7 +1398,7 @@
      "naturalH": 21466
     },
     {
-     "id": "iawhrk0l0vf",
+     "id": "046f7x1xqhe",
      "type": "image",
      "x": 50.3,
      "y": 82.8,
@@ -1405,12 +1419,12 @@
      "naturalH": 2854
     },
     {
-     "id": "yioej8z20vp",
+     "id": "12d4tvjyqhp",
      "type": "headline",
      "x": 40,
-     "y": 40,
+     "y": 37,
      "w": 60,
-     "h": 24,
+     "h": 20,
      "locked": false,
      "text": "Nabawiyya\nMusa",
      "size": 22,
@@ -1424,54 +1438,78 @@
      "fit": false
     },
     {
-     "id": "cpudg8z10vp",
+     "id": "ceisa2k9qhp",
+     "type": "body",
+     "x": 40,
+     "y": 55,
+     "w": 60,
+     "h": 6,
+     "locked": false,
+     "text": "headmistress",
+     "size": 11,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "#faf4e6",
+     "hyphens": false,
+     "align": "center"
+    },
+    {
+     "id": "k5iwdf80qhq",
      "type": "headline",
      "x": 134,
-     "y": 23,
+     "y": 24,
      "w": 182,
-     "h": 188,
+     "h": 150,
      "locked": false,
-     "text": "The ministry\nsaid the teacher\nwas mad.\nThe asylum\nwrote back.",
+     "text": "The ministry\nsaid she was mad.\nThe asylum\nwrote back.",
      "size": 40,
      "align": "left",
      "font": "headline",
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 1.025,
+     "leading": 1.055,
      "color": "ink",
      "fit": true,
-     "maxSize": 110
+     "maxSize": 122
     },
     {
-     "id": "912hsj760vp",
+     "id": "595sx4yfqhq",
      "type": "headline",
      "x": 134,
-     "y": 209,
-     "w": 180,
-     "h": 34,
+     "y": 180,
+     "w": 182,
+     "h": 42,
      "locked": false,
      "text": "“It is not possible to prove this lady mad so long as she is, as you say, very clever, able in the work she does, and careful in every way.”",
-     "size": 25,
+     "size": 28,
      "align": "left",
      "font": "headline",
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 1.1,
+     "leading": 1.09,
      "color": "#B5121B",
      "fit": false
     },
     {
-     "id": "uubfq0dm0vp",
+     "id": "qm0xl56cqhq",
      "type": "body",
      "x": 134,
-     "y": 244,
+     "y": 225,
      "w": 180,
-     "h": 218,
+     "h": 237,
      "locked": false,
-     "text": "In 1914 the director of the Cairo asylum had a letter about a headmistress. She had gone mad, it said, and it ran in the family. It came from Douglas Dunlop, the Briton who ran the ministry of education.\nThe headmistress was Nabawiyya Musa, and it was not their first fight. In 1907 she taught in a Cairo school for six pounds a month. The men got twelve. She asked why. The men had passed the boys’ school-leaving examination, said the ministry. Then she would pass it.\nDunlop came to her laughing. Would she promise? Had any of the others promised, she asked. If she failed, he said, she would sink in his eyes. “I stand on the ground today,” she answered, “and you cannot dig under my feet.”\nOne desk stood in the middle of an empty hall. In the geometry paper her nib was broken, and she was refused another. They argued for a quarter of an hour, until a kindly Frenchman handed her a new one. She came, she believed, 43rd of two hundred, and she got her twelve pounds.\nBy 1914 she was running a girls’ school in Mansura. She refused a post in Cairo. English soldiers ringed the building, she wrote, and let everyone out but her. For three nights she would not give in. We have only her own book for this.\nThe director of the asylum, a Dr Warnock, asked for a report in her own hand, and read it. Then, by her account, Dunlop telephoned. She was against the English, he said, and must be locked up for that. Why not arrest her for politics, then, asked Warnock, and he wrote the letter above.\nSo they sent for her brother, a judge. He had children to think of, he told her. For his sake she signed, and became a deputy head in Cairo. “Madness has many forms,” she wrote, “as they say.”\nLater she sent Dunlop a letter. When she was in her bedroom, doors and windows shut, sure that nobody on earth could hear, this was what she said about him: he was worse than a thief, for a thief takes only money. It was her resignation.\nThe ministry replied. As she had proved unfit to be a deputy head, it was making her a head.",
-     "size": 14.3,
+     "text": "In 1914 the director of the Cairo asylum had a letter about a headmistress. She had gone mad, it said, and it ran in the family. It came from Douglas Dunlop, the Briton who ran the ministry of education.\nThe headmistress was Nabawiyya Musa, and it was not their first fight. In 1907 she taught in a Cairo school for six pounds a month. The men got twelve. She asked why. The men had passed the boys’ school-leaving examination, said the ministry. Then she would pass it.\nDunlop came to her laughing. Would she promise? Had any of the others promised, she asked. If she failed, he said, she would sink in his eyes. “I stand on the ground today,” she answered, “and you cannot dig under my feet.”\nShe sat alone in the middle of a hall laid out for a whole school. In the geometry paper her nib was broken, and she was refused another. They argued for a quarter of an hour, until a kindly Frenchman handed her a new one. She came, she believed, 43rd of two hundred, and she got her twelve pounds.\nBy 1914 she was running a girls’ school in Mansura. She refused a post in Cairo. English soldiers ringed the building, she wrote, and let everyone out but her. For three nights she would not give in. We have only her own book for this, and elsewhere in it Dunlop protects her.\nThe director of the asylum, a Dr Warnock, asked for a report in her own hand, and read it. Then, by her account, he told Dunlop on the telephone that she had done nothing wrong. She was against the English, said Dunlop, and must be locked up for that. Why not arrest her for politics, then, asked Warnock. Because she was very clever, said Dunlop, able in her work and careful in every way. So Warnock wrote the letter above.\nSo they sent for her brother, a judge. He had children to think of, he told her. For his sake she signed, and became a deputy head in Cairo. “Madness has many forms,” she wrote, “as they say.”\nLater she sent Dunlop a letter. When she was in her bedroom, doors and windows shut, sure that nobody on earth could hear, this was what she said about him: he was worse than a thief, for a thief takes only money. It was her resignation.\nThe ministry replied. As she had proved unfit to be a deputy head, it was making her a head.",
+     "size": 14.9,
      "leading": 1.3,
      "columns": 2,
      "gutter": 7,
@@ -1487,10 +1525,10 @@
    ]
   },
   {
-   "id": "n9p369r20vw",
+   "id": "vbf9zi3uqhv",
    "blocks": [
     {
-     "id": "p6uumln00vp",
+     "id": "ox3gw0ciqhq",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1506,7 +1544,7 @@
      "color": "ink"
     },
     {
-     "id": "go7tn7w40vp",
+     "id": "3fxj26a3qhq",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -1522,7 +1560,7 @@
      "frame": "none"
     },
     {
-     "id": "imz439fy0vp",
+     "id": "9mxcnk27qhq",
      "type": "image",
      "x": 16,
      "y": 24,
@@ -1543,7 +1581,7 @@
      "naturalH": 9101
     },
     {
-     "id": "ih82vzcz0vs",
+     "id": "paj0ynfnqht",
      "type": "image",
      "x": 168,
      "y": 24,
@@ -1564,7 +1602,7 @@
      "naturalH": 9101
     },
     {
-     "id": "gtqbjj3e0vw",
+     "id": "5uwceag2qhv",
      "type": "headline",
      "x": 126,
      "y": 96,
@@ -1583,7 +1621,7 @@
      "fit": false
     },
     {
-     "id": "ibgfzghq0vw",
+     "id": "1lw6l2suqhv",
      "type": "body",
      "x": 126,
      "y": 122,
@@ -1607,7 +1645,31 @@
      "align": "center"
     },
     {
-     "id": "efhmgcrg0vw",
+     "id": "8qpylekfqhv",
+     "type": "body",
+     "x": 136,
+     "y": 158,
+     "w": 60,
+     "h": 14,
+     "locked": false,
+     "text": "Isis and Nephthys,\nwhom the twins played",
+     "size": 11,
+     "leading": 1.3,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "#faf4e6",
+     "hyphens": false,
+     "align": "center"
+    },
+    {
+     "id": "emp07unfqhv",
      "type": "headline",
      "x": 18,
      "y": 217,
@@ -1626,41 +1688,18 @@
      "fit": true
     },
     {
-     "id": "7iipx0gm0vw",
+     "id": "27swa8rlqhv",
      "type": "body",
      "x": 20,
      "y": 320,
-     "w": 143,
-     "h": 143,
+     "w": 292,
+     "h": 126.5,
      "locked": false,
-     "text": "The man came out of his front door and saw his wife’s lover sitting beside it, with a sword. He ran to the Nile and jumped in.\nIt was about 165 BC, in Memphis, near today’s Cairo. The wife, Nephoris, “did not have the face of a woman who has done wrong”, the twins wrote afterwards. Theirs is the only side we have.\nTheir father swam under water to an island, and a passing boat picked him up. He never dared to go home. In another town, because his girls were not with him, they wrote, he died of despair. His brothers brought the body back to the cemetery. Nephoris did not bury it. She kept the house, let it, and put the twins, Thaues and Taous, out of the door.\nHungry, they walked up to the temple of the god Serapis, to an old friend of their father’s who lived shut up inside. Then the holy bull died.",
+     "text": "The man came out of his front door and saw his wife’s lover sitting beside it, with a sword. He ran to the Nile and jumped in.\nIt was about 165 BC, in Memphis, near today’s Cairo. The wife, Nephoris, “did not have the face of a woman who has done wrong”, the twins wrote afterwards. They called her their mother; one scholar thinks she was their stepmother. Theirs is the only side we have.\nTheir father swam under water to an island, and a passing boat picked him up. He never dared to go home. In another town, because his girls were not with him, they wrote, he died of despair. His brothers brought the body back to the cemetery. Nephoris did not bury it. She kept the house, let it, and put the twins, Thaues and Taous, out of the door.\nHungry, they walked up to the temple of the god Serapis, to an old friend of their father’s who lived shut up inside. Then the holy bull died.\nWhen Egypt’s sacred Apis bull died, it was mourned like a king, and the mourning called for twins, to weep as the goddesses Isis and Nephthys had wept for a god. The girls got the work, and stayed. The pay was oil, and eight loaves a day.\nFriends of Nephoris talked them into taking her son as a servant. He robbed them, collected their oil and went home to his mother. Then the temple stopped the oil and the bread.\nThe king and queen came to Memphis, and the twins handed in a petition, and another. The king said yes. His order went from the governor to his deputy, to the head clerk, to the overseer, to a clerk. They petitioned again, “wasting away as we are through starvation”. The official who had promised to help was, they wrote, “by nature the most unfeeling of all mankind”.\nIn the end the oil came. About the bread the scholars do not agree. And their father? “Even now,” says the draft of their petition, “he is unburied.”",
      "size": 15.2,
      "leading": 1.3,
-     "columns": 2,
-     "gutter": 7,
-     "justify": false,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "body",
-     "indent": true,
-     "gap": 5,
-     "color": "#faf4e6",
-     "weight": 500
-    },
-    {
-     "id": "b64tpd550vw",
-     "type": "body",
-     "x": 169,
-     "y": 320,
-     "w": 143,
-     "h": 143,
-     "locked": false,
-     "text": "When Egypt’s sacred Apis bull died, it was mourned like a king, and the mourning called for twins, to weep as the goddesses Isis and Nephthys had wept for a god. The girls got the work, and stayed. The pay was oil, and eight loaves a day.\nFriends of Nephoris talked them into taking her son as a servant. He robbed them, collected their oil and went home to his mother. Then the temple stopped the oil and the bread.\nThe king and queen came to Memphis, and the twins handed in a petition, and another. The king said yes. His order went from the governor to his deputy, to the head clerk, to the overseer, to a clerk. They petitioned again, “wasting away as we are through starvation”. One official had promised to help. He was, they wrote, “by nature the most unfeeling of all mankind”.\nIn the end the oil came. About the bread the scholars do not agree. And their father? “Even now,” says the draft of their petition, “he is unburied.”",
-     "size": 15.2,
-     "leading": 1.3,
-     "columns": 2,
-     "gutter": 7,
+     "columns": 4,
+     "gutter": 6,
      "justify": false,
      "dropcap": false,
      "columnRules": false,
@@ -1674,10 +1713,10 @@
    ]
   },
   {
-   "id": "hv3l08i20vy",
+   "id": "1ddawgjqqhy",
    "blocks": [
     {
-     "id": "v7e5ail00vw",
+     "id": "myqax0jwqhv",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1693,7 +1732,7 @@
      "color": "ink"
     },
     {
-     "id": "o06f1fe10vw",
+     "id": "r8z3djtxqhv",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -1715,7 +1754,7 @@
      "fold": true
     },
     {
-     "id": "tdbqulg00vy",
+     "id": "at26yr40qhy",
      "type": "headline",
      "x": 118,
      "y": 21,
@@ -1734,14 +1773,14 @@
      "fit": false
     },
     {
-     "id": "fafb8pr60vy",
+     "id": "v4n5d863qhy",
      "type": "body",
      "x": 16,
      "y": 22.5,
      "w": 96,
      "h": 36,
      "locked": false,
-     "text": "Dry sand kept the papyri. A synagogue in Old Cairo kept its waste paper. One ship was captured. So we can still read what ordinary people wrote home. One complaint comes back at least twenty times in the letters we read. We print it in red.",
+     "text": "Dry sand kept the papyri. A synagogue in Old Cairo kept its waste paper. Warships took the mail of Napoleon’s army. So we can still read what ordinary people wrote home. One complaint comes back at least twenty times in the letters we read. We print it in red.",
      "size": 12.8,
      "leading": 1.26,
      "columns": 1,
@@ -1756,7 +1795,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "9hl22gpi0vy",
+     "id": "z7t9n1iaqhy",
      "type": "body",
      "x": 16,
      "y": 98,
@@ -1780,7 +1819,7 @@
      "weight": 700
     },
     {
-     "id": "gy8efkuc0vy",
+     "id": "kbelozyyqhy",
      "type": "headline",
      "x": 16,
      "y": 102.6,
@@ -1799,7 +1838,7 @@
      "fit": false
     },
     {
-     "id": "bohfine50vy",
+     "id": "dps9rnw7qhy",
      "type": "body",
      "x": 16,
      "y": 134.3122,
@@ -1822,14 +1861,14 @@
      "hyphens": false
     },
     {
-     "id": "1ig0s0yz0vy",
+     "id": "x7t5jf6qqhy",
      "type": "body",
      "x": 16,
-     "y": 150,
+     "y": 158,
      "w": 88,
      "h": 5,
      "locked": false,
-     "text": "2. Oxyrhynchus, about AD 200",
+     "text": "2. Oxyrhynchus, 2nd century",
      "size": 10.2,
      "leading": 1.35,
      "columns": 1,
@@ -1846,76 +1885,10 @@
      "weight": 700
     },
     {
-     "id": "n4druohx0vy",
+     "id": "lllvdpyfqhy",
      "type": "headline",
      "x": 16,
-     "y": 154.6,
-     "w": 88,
-     "h": 68.26180000000001,
-     "locked": false,
-     "text": "“If you won’t take me with you to Alexandria I won’t write you a letter or speak to you. Send me a lyre, I implore you. If you don’t, I won’t eat, I won’t drink; there now!”",
-     "size": 25,
-     "align": "left",
-     "font": "headline",
-     "weight": 700,
-     "italic": false,
-     "upper": false,
-     "leading": 1.07,
-     "color": "ink",
-     "fit": false
-    },
-    {
-     "id": "vltenof00vy",
-     "type": "body",
-     "x": 16,
-     "y": 224.0618,
-     "w": 88,
-     "h": 11,
-     "locked": false,
-     "text": "Theon to his father, who is also called Theon. Nobody knows whether he got the lyre.",
-     "size": 10.8,
-     "leading": 1.36,
-     "columns": 1,
-     "gutter": 7,
-     "justify": false,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "label",
-     "indent": false,
-     "gap": 0,
-     "color": "ink",
-     "hyphens": false
-    },
-    {
-     "id": "t4f2jaur0vy",
-     "type": "body",
-     "x": 16,
-     "y": 245,
-     "w": 88,
-     "h": 5,
-     "locked": false,
-     "text": "3. Oxyrhynchus, 2nd century",
-     "size": 10.2,
-     "leading": 1.35,
-     "columns": 1,
-     "gutter": 7,
-     "justify": false,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "label",
-     "indent": false,
-     "gap": 0,
-     "color": "ink",
-     "hyphens": false,
-     "weight": 700
-    },
-    {
-     "id": "f6ddpjf40vy",
-     "type": "headline",
-     "x": 16,
-     "y": 249.6,
+     "y": 162.6,
      "w": 88,
      "h": 58.82440000000001,
      "locked": false,
@@ -1931,10 +1904,10 @@
      "fit": false
     },
     {
-     "id": "mwr50gy40vy",
+     "id": "msecppouqhy",
      "type": "body",
      "x": 16,
-     "y": 309.62440000000004,
+     "y": 222.62440000000004,
      "w": 88,
      "h": 11,
      "locked": false,
@@ -1954,10 +1927,76 @@
      "hyphens": false
     },
     {
-     "id": "wgnhw7b40vy",
+     "id": "dqyrp0cuqhy",
      "type": "body",
      "x": 16,
-     "y": 324,
+     "y": 242,
+     "w": 88,
+     "h": 5,
+     "locked": false,
+     "text": "3. The Fayum, 1st century",
+     "size": 10.2,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "ink",
+     "hyphens": false,
+     "weight": 700
+    },
+    {
+     "id": "ewit3btyqhy",
+     "type": "headline",
+     "x": 16,
+     "y": 246.6,
+     "w": 88,
+     "h": 42.96956800000001,
+     "locked": false,
+     "text": "“You neither answered nor came.”",
+     "size": 36,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 1.07,
+     "color": "#B5121B",
+     "fit": false
+    },
+    {
+     "id": "0uygxbu2qhy",
+     "type": "body",
+     "x": 16,
+     "y": 290.76956800000005,
+     "w": 88,
+     "h": 11,
+     "locked": false,
+     "text": "Hermocrates to his son Chaeras. He was about to lose his piece of land.",
+     "size": 10.8,
+     "leading": 1.36,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "ink",
+     "hyphens": false
+    },
+    {
+     "id": "ebohxor8qhy",
+     "type": "body",
+     "x": 16,
+     "y": 311,
      "w": 88,
      "h": 5,
      "locked": false,
@@ -1978,15 +2017,15 @@
      "weight": 700
     },
     {
-     "id": "14f1z0yp0vy",
+     "id": "8u6deujjqhy",
      "type": "headline",
      "x": 16,
-     "y": 328.6,
+     "y": 315.6,
      "w": 88,
-     "h": 38.43961600000001,
+     "h": 28.247224,
      "locked": false,
      "text": "“Let me hear about our bald friend, how his hair is growing again on the top.”",
-     "size": 24,
+     "size": 23,
      "align": "left",
      "font": "headline",
      "weight": 700,
@@ -1997,10 +2036,10 @@
      "fit": false
     },
     {
-     "id": "cwkcjp1j0vy",
+     "id": "ly0qvbgcqhy",
      "type": "body",
      "x": 16,
-     "y": 368.239616,
+     "y": 345.047224,
      "w": 88,
      "h": 11,
      "locked": false,
@@ -2020,80 +2059,14 @@
      "hyphens": false
     },
     {
-     "id": "rvnsci970vy",
-     "type": "body",
-     "x": 16,
-     "y": 384,
-     "w": 88,
-     "h": 5,
-     "locked": false,
-     "text": "5. The Fayum, 1st century",
-     "size": 10.2,
-     "leading": 1.35,
-     "columns": 1,
-     "gutter": 7,
-     "justify": false,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "label",
-     "indent": false,
-     "gap": 0,
-     "color": "ink",
-     "hyphens": false,
-     "weight": 700
-    },
-    {
-     "id": "u0rx39kt0vy",
-     "type": "headline",
-     "x": 16,
-     "y": 388.6,
-     "w": 88,
-     "h": 42.96956800000001,
-     "locked": false,
-     "text": "“You neither answered nor came.”",
-     "size": 36,
-     "align": "left",
-     "font": "headline",
-     "weight": 700,
-     "italic": false,
-     "upper": false,
-     "leading": 1.07,
-     "color": "#B5121B",
-     "fit": false
-    },
-    {
-     "id": "edlvguk00vy",
-     "type": "body",
-     "x": 16,
-     "y": 432.76956800000005,
-     "w": 88,
-     "h": 11,
-     "locked": false,
-     "text": "Hermocrates to his son Chaeras. He was about to lose his piece of land.",
-     "size": 10.8,
-     "leading": 1.36,
-     "columns": 1,
-     "gutter": 7,
-     "justify": false,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "label",
-     "indent": false,
-     "gap": 0,
-     "color": "ink",
-     "hyphens": false
-    },
-    {
-     "id": "884srqkq0vy",
+     "id": "hsg2fmfbqhy",
      "type": "body",
      "x": 118,
      "y": 124,
      "w": 92,
      "h": 5,
      "locked": false,
-     "text": "6. Karanis, 2nd century",
+     "text": "5. Karanis, 2nd century",
      "size": 10.2,
      "leading": 1.35,
      "columns": 1,
@@ -2110,7 +2083,7 @@
      "weight": 700
     },
     {
-     "id": "11g0228c0vy",
+     "id": "i7ne62sjqhy",
      "type": "headline",
      "x": 118,
      "y": 128.6,
@@ -2129,7 +2102,7 @@
      "fit": false
     },
     {
-     "id": "a0akwn300vy",
+     "id": "n9ttetu9qhy",
      "type": "body",
      "x": 118,
      "y": 159.17971200000002,
@@ -2152,14 +2125,14 @@
      "hyphens": false
     },
     {
-     "id": "4frhjb8h0vy",
+     "id": "7a77apuaqhy",
      "type": "body",
      "x": 118,
      "y": 183,
      "w": 92,
      "h": 5,
      "locked": false,
-     "text": "7. Oxyrhynchus, about AD 300",
+     "text": "6. Oxyrhynchus, about AD 300",
      "size": 10.2,
      "leading": 1.35,
      "columns": 1,
@@ -2176,7 +2149,7 @@
      "weight": 700
     },
     {
-     "id": "k4hq62km0vy",
+     "id": "s7ddpzezqhy",
      "type": "headline",
      "x": 118,
      "y": 187.6,
@@ -2195,7 +2168,7 @@
      "fit": false
     },
     {
-     "id": "ixuv1npw0vy",
+     "id": "v998du9lqhy",
      "type": "body",
      "x": 118,
      "y": 238.187,
@@ -2218,14 +2191,14 @@
      "hyphens": false
     },
     {
-     "id": "6blam65g0vy",
+     "id": "pfhyzqvuqhy",
      "type": "body",
      "x": 118,
-     "y": 254,
+     "y": 256,
      "w": 92,
      "h": 5,
      "locked": false,
-     "text": "8. Oxyrhynchus, 2nd century",
+     "text": "7. Oxyrhynchus, 2nd century",
      "size": 10.2,
      "leading": 1.35,
      "columns": 1,
@@ -2242,10 +2215,10 @@
      "weight": 700
     },
     {
-     "id": "f9g93tuu0vy",
+     "id": "j9jhbi8eqhy",
      "type": "headline",
      "x": 118,
-     "y": 258.6,
+     "y": 260.6,
      "w": 92,
      "h": 37.307128000000006,
      "locked": false,
@@ -2261,10 +2234,10 @@
      "fit": false
     },
     {
-     "id": "kaob10oq0vy",
+     "id": "qdglojsxqhy",
      "type": "body",
      "x": 118,
-     "y": 297.107128,
+     "y": 299.107128,
      "w": 92,
      "h": 11,
      "locked": false,
@@ -2284,14 +2257,14 @@
      "hyphens": false
     },
     {
-     "id": "8k1dp6io0vy",
+     "id": "xymv1xuyqhy",
      "type": "body",
      "x": 118,
-     "y": 319,
+     "y": 318,
      "w": 92,
      "h": 5,
      "locked": false,
-     "text": "9. El-Hiba, about 245 BC",
+     "text": "8. El-Hiba, about 245 BC",
      "size": 10.2,
      "leading": 1.35,
      "columns": 1,
@@ -2308,10 +2281,10 @@
      "weight": 700
     },
     {
-     "id": "blmfv2zx0vy",
+     "id": "clu3tvw3qhy",
      "type": "headline",
      "x": 118,
-     "y": 323.6,
+     "y": 322.6,
      "w": 92,
      "h": 24.094768,
      "locked": false,
@@ -2327,10 +2300,10 @@
      "fit": false
     },
     {
-     "id": "6ftx2igb0vy",
+     "id": "vicvfs4oqhy",
      "type": "body",
      "x": 118,
-     "y": 348.894768,
+     "y": 347.894768,
      "w": 92,
      "h": 11,
      "locked": false,
@@ -2350,80 +2323,14 @@
      "hyphens": false
     },
     {
-     "id": "nwt9qijs0vy",
-     "type": "body",
-     "x": 118,
-     "y": 374,
-     "w": 92,
-     "h": 5,
-     "locked": false,
-     "text": "10. Thebes, about 1950 BC",
-     "size": 10.2,
-     "leading": 1.35,
-     "columns": 1,
-     "gutter": 7,
-     "justify": false,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "label",
-     "indent": false,
-     "gap": 0,
-     "color": "ink",
-     "hyphens": false,
-     "weight": 700
-    },
-    {
-     "id": "h4icv7es0vy",
-     "type": "headline",
-     "x": 118,
-     "y": 378.6,
-     "w": 92,
-     "h": 32.777176000000004,
-     "locked": false,
-     "text": "“Have the housemaid Senen turned out of my house at once.”",
-     "size": 27,
-     "align": "left",
-     "font": "headline",
-     "weight": 700,
-     "italic": false,
-     "upper": false,
-     "leading": 1.07,
-     "color": "ink",
-     "fit": false
-    },
-    {
-     "id": "i754i4zo0vy",
-     "type": "body",
-     "x": 118,
-     "y": 412.577176,
-     "w": 92,
-     "h": 11,
-     "locked": false,
-     "text": "Hekanakht, a farmer on his travels, to his eldest son. It is the oldest letter here.",
-     "size": 10.8,
-     "leading": 1.36,
-     "columns": 1,
-     "gutter": 7,
-     "justify": false,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "label",
-     "indent": false,
-     "gap": 0,
-     "color": "ink",
-     "hyphens": false
-    },
-    {
-     "id": "jjs83bbr0vy",
+     "id": "submp6ziqhy",
      "type": "body",
      "x": 224,
      "y": 146,
      "w": 98,
      "h": 5,
      "locked": false,
-     "text": "11. Alexandria, 17 June 1 BC",
+     "text": "9. Oxyrhynchus, about AD 200",
      "size": 10.2,
      "leading": 1.35,
      "columns": 1,
@@ -2440,14 +2347,14 @@
      "weight": 700
     },
     {
-     "id": "n30b10y00vy",
+     "id": "i4u3gjrrqhy",
      "type": "headline",
      "x": 224,
      "y": 150.6,
      "w": 98,
-     "h": 52.029472000000005,
+     "h": 114.31631200000001,
      "locked": false,
-     "text": "“If it is a boy, let it live. If it is a girl, leave it outside. How can I forget you?”",
+     "text": "“If you won’t take me with you to Alexandria I won’t write you a letter or speak to you. Send me a lyre, I implore you. If you don’t, I won’t eat, I won’t drink; there now!”",
      "size": 33,
      "align": "left",
      "font": "headline",
@@ -2459,14 +2366,14 @@
      "fit": false
     },
     {
-     "id": "b8fjuznm0vy",
+     "id": "xxqab9yjqhy",
      "type": "body",
      "x": 224,
-     "y": 203.829472,
+     "y": 266.116312,
      "w": 98,
      "h": 11,
      "locked": false,
-     "text": "Hilarion, a worker, to his wife Alis, who was pregnant. A baby left outside died, unless a stranger took it.",
+     "text": "Theon to his father, who is also called Theon. Nobody knows whether he got the lyre.",
      "size": 10.8,
      "leading": 1.36,
      "columns": 1,
@@ -2482,14 +2389,14 @@
      "hyphens": false
     },
     {
-     "id": "bdo2buo00vy",
+     "id": "d30evtwgqhy",
      "type": "body",
      "x": 224,
-     "y": 230,
+     "y": 304,
      "w": 98,
      "h": 5,
      "locked": false,
-     "text": "12. The Fayum, 9th century",
+     "text": "10. The Fayum, 9th century",
      "size": 10.2,
      "leading": 1.35,
      "columns": 1,
@@ -2506,10 +2413,10 @@
      "weight": 700
     },
     {
-     "id": "eek03gqh0vy",
+     "id": "sqshx35wqhy",
      "type": "headline",
      "x": 224,
-     "y": 234.6,
+     "y": 308.6,
      "w": 98,
      "h": 30.889696,
      "locked": false,
@@ -2525,10 +2432,10 @@
      "fit": false
     },
     {
-     "id": "m269r2ej0vy",
+     "id": "gpbpr7woqhy",
      "type": "body",
      "x": 224,
-     "y": 266.689696,
+     "y": 340.689696,
      "w": 98,
      "h": 11,
      "locked": false,
@@ -2548,14 +2455,14 @@
      "hyphens": false
     },
     {
-     "id": "nu06505g0vy",
+     "id": "syr7s7ufqhy",
      "type": "body",
-     "x": 224,
-     "y": 294,
-     "w": 98,
+     "x": 16,
+     "y": 364,
+     "w": 302,
      "h": 5,
      "locked": false,
-     "text": "13. El-Lahun, about 1800 BC",
+     "text": "11. Alexandria, 17 June 1 BC",
      "size": 10.2,
      "leading": 1.35,
      "columns": 1,
@@ -2572,15 +2479,15 @@
      "weight": 700
     },
     {
-     "id": "cd93r87p0vy",
+     "id": "b1yst0jsqhy",
      "type": "headline",
-     "x": 224,
-     "y": 298.6,
-     "w": 98,
-     "h": 39.572104,
+     "x": 16,
+     "y": 368.6,
+     "w": 302,
+     "h": 81.47416,
      "locked": false,
-     "text": "“Ill may be thine hearing, and a plague.”",
-     "size": 33,
+     "text": "“If it is a boy, let it live.\nIf it is a girl, leave it outside.\nHow can I forget you?”",
+     "size": 70,
      "align": "left",
      "font": "headline",
      "weight": 700,
@@ -2591,14 +2498,14 @@
      "fit": false
     },
     {
-     "id": "0u13b6qu0vy",
+     "id": "bldhb454qhy",
      "type": "body",
-     "x": 224,
-     "y": 339.37210400000004,
-     "w": 98,
-     "h": 11,
+     "x": 16,
+     "y": 451.27416,
+     "w": 302,
+     "h": 6,
      "locked": false,
-     "text": "An answer to a rude letter. The writer took red ink for it.",
+     "text": "Hilarion, a worker, to his wife Alis, who was pregnant. A baby left outside died, unless a stranger took it.",
      "size": 10.8,
      "leading": 1.36,
      "columns": 1,
@@ -2614,73 +2521,7 @@
      "hyphens": false
     },
     {
-     "id": "4zbsz0y40vy",
-     "type": "body",
-     "x": 224,
-     "y": 360,
-     "w": 98,
-     "h": 5,
-     "locked": false,
-     "text": "14. Kharga oasis, about 300",
-     "size": 10.2,
-     "leading": 1.35,
-     "columns": 1,
-     "gutter": 7,
-     "justify": false,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "label",
-     "indent": false,
-     "gap": 0,
-     "color": "ink",
-     "hyphens": false,
-     "weight": 700
-    },
-    {
-     "id": "2np10nxw0vy",
-     "type": "headline",
-     "x": 224,
-     "y": 364.6,
-     "w": 98,
-     "h": 61.08937600000001,
-     "locked": false,
-     "text": "“I have handed her over to the good and true men among the grave-diggers, that they may take care of her, until her son Nilus arrives.”",
-     "size": 26,
-     "align": "left",
-     "font": "headline",
-     "weight": 700,
-     "italic": false,
-     "upper": false,
-     "leading": 1.07,
-     "color": "ink",
-     "fit": false
-    },
-    {
-     "id": "5mtag6810vy",
-     "type": "body",
-     "x": 224,
-     "y": 426.889376,
-     "w": 98,
-     "h": 11,
-     "locked": false,
-     "text": "Psenosiris, a priest, about a woman who was banished to the desert.",
-     "size": 10.8,
-     "leading": 1.36,
-     "columns": 1,
-     "gutter": 7,
-     "justify": false,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "label",
-     "indent": false,
-     "gap": 0,
-     "color": "ink",
-     "hyphens": false
-    },
-    {
-     "id": "n404akj30vy",
+     "id": "g5irrlimqhy",
      "type": "body",
      "x": 264,
      "y": 123.4,
@@ -2707,10 +2548,10 @@
    ]
   },
   {
-   "id": "8jfjgi7u0w4",
+   "id": "4kkkqnhwqi4",
    "blocks": [
     {
-     "id": "76fhmwk70vy",
+     "id": "x3q3stb6qhy",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2726,7 +2567,7 @@
      "color": "ink"
     },
     {
-     "id": "kfjhi4wl0vy",
+     "id": "g4rfr9lpqhy",
      "type": "image",
      "x": 0,
      "y": 18,
@@ -2748,14 +2589,14 @@
      "fold": true
     },
     {
-     "id": "33cn6nhn0w4",
+     "id": "f3gq4irxqi4",
      "type": "body",
      "x": 14,
      "y": 30,
      "w": 124,
      "h": 5,
      "locked": false,
-     "text": "15. From Italy to Philadelphia, in the Fayum, 2nd century",
+     "text": "12. From Italy to Philadelphia, in the Fayum, 2nd century",
      "size": 10.2,
      "leading": 1.35,
      "columns": 1,
@@ -2772,7 +2613,7 @@
      "weight": 700
     },
     {
-     "id": "si1b7ktn0w4",
+     "id": "pbo0ydbrqi4",
      "type": "headline",
      "x": 14,
      "y": 34.6,
@@ -2791,7 +2632,7 @@
      "fit": false
     },
     {
-     "id": "1xtro4qt0w4",
+     "id": "m1jl26hiqi4",
      "type": "body",
      "x": 14,
      "y": 74.23961600000001,
@@ -2814,14 +2655,14 @@
      "hyphens": false
     },
     {
-     "id": "w4pgsy5x0w4",
+     "id": "g1ji2samqi4",
      "type": "body",
      "x": 190,
      "y": 24,
      "w": 130,
      "h": 5,
      "locked": false,
-     "text": "16. From Raqqa, on the Euphrates, to Cairo, 11th century",
+     "text": "13. From Raqqa, on the Euphrates, to Cairo, 11th century",
      "size": 10.2,
      "leading": 1.35,
      "columns": 1,
@@ -2838,7 +2679,7 @@
      "weight": 700
     },
     {
-     "id": "uw8y7vpu0w4",
+     "id": "9vwh9w5dqi4",
      "type": "headline",
      "x": 190,
      "y": 28.6,
@@ -2857,10 +2698,29 @@
      "fit": false
     },
     {
-     "id": "wfrqlw8g0w4",
+     "id": "6b37z82hqi4",
+     "type": "headline",
+     "x": 190,
+     "y": 85.89444800000001,
+     "w": 130,
+     "h": 22,
+     "locked": false,
+     "text": "“I am weary of writing to you, my son, and no answer reaches me from you.”",
+     "size": 23.5,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 1.07,
+     "color": "#B5121B",
+     "fit": false
+    },
+    {
+     "id": "3hve4e2mqi4",
      "type": "body",
      "x": 190,
-     "y": 84.094448,
+     "y": 105.694448,
      "w": 130,
      "h": 6,
      "locked": false,
@@ -2880,33 +2740,14 @@
      "hyphens": false
     },
     {
-     "id": "ymo7gg890w4",
-     "type": "headline",
-     "x": 190,
-     "y": 98,
-     "w": 130,
-     "h": 22,
-     "locked": false,
-     "text": "“I am weary of writing to you, my son, and no answer reaches me from you.”",
-     "size": 23.5,
-     "align": "left",
-     "font": "headline",
-     "weight": 700,
-     "italic": false,
-     "upper": false,
-     "leading": 1.07,
-     "color": "#B5121B",
-     "fit": false
-    },
-    {
-     "id": "0dnbq85j0w4",
+     "id": "zul7xatlqi4",
      "type": "body",
      "x": 190,
      "y": 132,
      "w": 126,
      "h": 5,
      "locked": false,
-     "text": "17. Cairo, 28 July 1798",
+     "text": "14. Cairo, 28 July 1798",
      "size": 10.2,
      "leading": 1.35,
      "columns": 1,
@@ -2923,15 +2764,15 @@
      "weight": 700
     },
     {
-     "id": "83pbaueb0w4",
+     "id": "8qnx7lu9qi4",
      "type": "headline",
      "x": 190,
      "y": 136.6,
      "w": 126,
-     "h": 24.094768,
+     "h": 31.644688000000002,
      "locked": false,
-     "text": "“I have not received a single line from you.”",
-     "size": 29,
+     "text": "“Since your letter of the 12th of May … I have not received a single line from you.”",
+     "size": 26,
      "align": "left",
      "font": "headline",
      "weight": 700,
@@ -2942,14 +2783,14 @@
      "fit": false
     },
     {
-     "id": "ay74btg60w4",
+     "id": "2lmktheyqi4",
      "type": "body",
      "x": 190,
-     "y": 161.894768,
+     "y": 169.444688,
      "w": 126,
      "h": 11,
      "locked": false,
-     "text": "Le Turcq, an officer in Napoleon’s army, to his father. The British navy took the ship, and read the letter first.",
+     "text": "Le Turcq, an officer in Napoleon’s army, to his father. An enemy warship stopped the post, and London printed the letter.",
      "size": 10.8,
      "leading": 1.36,
      "columns": 1,
@@ -2965,14 +2806,14 @@
      "hyphens": false
     },
     {
-     "id": "mvd6vguh0w4",
+     "id": "4mx8t0zxqi4",
      "type": "body",
      "x": 202,
      "y": 196,
      "w": 118,
      "h": 5,
      "locked": false,
-     "text": "18. To Memphis, 168 BC",
+     "text": "15. To Memphis, 168 BC",
      "size": 10.2,
      "leading": 1.35,
      "columns": 1,
@@ -2989,7 +2830,7 @@
      "weight": 700
     },
     {
-     "id": "qbsck62u0w4",
+     "id": "zec19x0zqi4",
      "type": "headline",
      "x": 202,
      "y": 200.6,
@@ -3008,14 +2849,14 @@
      "fit": false
     },
     {
-     "id": "0dmyz60k0w4",
+     "id": "ehjamogjqi4",
      "type": "body",
      "x": 202,
      "y": 224.38478400000002,
      "w": 118,
      "h": 17,
      "locked": false,
-     "text": "Isias to her husband Hephaestion, who was living shut up in a temple. She was alone with their child, and corn had become too dear.",
+     "text": "Isias to her husband Hephaestion, who was living shut up in the temple of page 7. She had brought their child through a bad time, and corn had become too dear.",
      "size": 10.8,
      "leading": 1.36,
      "columns": 1,
@@ -3031,14 +2872,14 @@
      "hyphens": false
     },
     {
-     "id": "ix4cj14c0w4",
+     "id": "rjvr2wkoqi4",
      "type": "body",
      "x": 222,
      "y": 258,
      "w": 98,
      "h": 5,
      "locked": false,
-     "text": "19. Oxyrhynchus, 3rd century",
+     "text": "16. Oxyrhynchus, 3rd century",
      "size": 10.2,
      "leading": 1.35,
      "columns": 1,
@@ -3055,7 +2896,7 @@
      "weight": 700
     },
     {
-     "id": "8sdblf9v0w4",
+     "id": "izksdzpxqi4",
      "type": "headline",
      "x": 222,
      "y": 262.6,
@@ -3074,7 +2915,7 @@
      "fit": false
     },
     {
-     "id": "mlemumin0w4",
+     "id": "qc6j2jp5qi4",
      "type": "body",
      "x": 222,
      "y": 294.878444,
@@ -3097,14 +2938,14 @@
      "hyphens": false
     },
     {
-     "id": "mla4uns90w4",
+     "id": "db94dua2qi4",
      "type": "body",
      "x": 252,
      "y": 318,
      "w": 69,
      "h": 5,
      "locked": false,
-     "text": "20. Oxyrhynchus, about AD 200",
+     "text": "17. Oxyrhynchus, about AD 200",
      "size": 10.2,
      "leading": 1.35,
      "columns": 1,
@@ -3121,7 +2962,7 @@
      "weight": 700
     },
     {
-     "id": "x7yq86av0w4",
+     "id": "y5hd2i3lqi4",
      "type": "headline",
      "x": 252,
      "y": 322.6,
@@ -3140,7 +2981,7 @@
      "fit": false
     },
     {
-     "id": "jne7mn140w4",
+     "id": "flrp45hvqi4",
      "type": "body",
      "x": 252,
      "y": 375.829472,
@@ -3163,14 +3004,14 @@
      "hyphens": false
     },
     {
-     "id": "d58aknoc0w4",
+     "id": "ze6vwos1qi4",
      "type": "body",
      "x": 28,
      "y": 238,
      "w": 74,
      "h": 5,
      "locked": false,
-     "text": "21. Oxyrhynchus, 3rd century",
+     "text": "18. Oxyrhynchus, 3rd century",
      "size": 10.2,
      "leading": 1.35,
      "columns": 1,
@@ -3187,7 +3028,7 @@
      "weight": 700
     },
     {
-     "id": "0uw9qyii0w4",
+     "id": "m9vdxnp6qi4",
      "type": "headline",
      "x": 28,
      "y": 242.6,
@@ -3206,14 +3047,14 @@
      "fit": false
     },
     {
-     "id": "dqsbtjob0w4",
+     "id": "kfp3ugu8qi4",
      "type": "body",
      "x": 28,
      "y": 270.914736,
      "w": 74,
      "h": 11,
      "locked": false,
-     "text": "A man called Kousenna to a weaver.",
+     "text": "Kousenna to a weaver.",
      "size": 10.8,
      "leading": 1.36,
      "columns": 1,
@@ -3229,14 +3070,14 @@
      "hyphens": false
     },
     {
-     "id": "69tluoi80w4",
+     "id": "4q4ip9utqi4",
      "type": "body",
      "x": 66,
      "y": 284,
      "w": 62,
      "h": 5,
      "locked": false,
-     "text": "22. Thebes, about 600",
+     "text": "19. Thebes, about 600",
      "size": 10.2,
      "leading": 1.35,
      "columns": 1,
@@ -3253,7 +3094,7 @@
      "weight": 700
     },
     {
-     "id": "wr029xev0w4",
+     "id": "s5dpf3utqi4",
      "type": "headline",
      "x": 66,
      "y": 288.6,
@@ -3272,7 +3113,7 @@
      "fit": false
     },
     {
-     "id": "sy9pyvsb0w4",
+     "id": "j0kej0sdqi4",
      "type": "body",
      "x": 66,
      "y": 312.951028,
@@ -3295,14 +3136,14 @@
      "hyphens": false
     },
     {
-     "id": "b27dc1wj0w4",
+     "id": "5luxhhf0qi4",
      "type": "body",
-     "x": 94,
+     "x": 96.5,
      "y": 338,
      "w": 54,
      "h": 5,
      "locked": false,
-     "text": "23. Thebes, about 600",
+     "text": "20. Thebes, about 600",
      "size": 10.2,
      "leading": 1.35,
      "columns": 1,
@@ -3319,9 +3160,9 @@
      "weight": 700
     },
     {
-     "id": "qkbxcnka0w4",
+     "id": "zqtbdluoqi4",
      "type": "headline",
-     "x": 94,
+     "x": 96.5,
      "y": 342.6,
      "w": 54,
      "h": 22.584784000000003,
@@ -3338,14 +3179,14 @@
      "fit": false
     },
     {
-     "id": "3132bd2i0w4",
+     "id": "q744dfqfqi4",
      "type": "body",
-     "x": 94,
+     "x": 96.5,
      "y": 366.384784,
      "w": 54,
-     "h": 11,
+     "h": 16,
      "locked": false,
-     "text": "Someone with six children. The reading is partly a guess.",
+     "text": "Someone with children, six mouths in all. The reading is partly a guess.",
      "size": 10.8,
      "leading": 1.36,
      "columns": 1,
@@ -3361,14 +3202,14 @@
      "hyphens": false
     },
     {
-     "id": "vccasyiu0w4",
+     "id": "rbp897epqi4",
      "type": "body",
      "x": 98,
      "y": 388,
      "w": 66,
      "h": 5,
      "locked": false,
-     "text": "24. Aswan, 11th or 12th century",
+     "text": "21. Aswan, 11th or 12th century",
      "size": 10.2,
      "leading": 1.35,
      "columns": 1,
@@ -3385,7 +3226,7 @@
      "weight": 700
     },
     {
-     "id": "7oovoux10w4",
+     "id": "2hixececqi4",
      "type": "headline",
      "x": 98,
      "y": 392.6,
@@ -3404,7 +3245,7 @@
      "fit": false
     },
     {
-     "id": "yhl6ew8k0w4",
+     "id": "kldxznmbqi4",
      "type": "body",
      "x": 98,
      "y": 432.239616,
@@ -3427,14 +3268,14 @@
      "hyphens": false
     },
     {
-     "id": "gjz21ex50w4",
+     "id": "xorx1a4xqi4",
      "type": "body",
      "x": 197,
      "y": 400,
      "w": 65,
      "h": 5,
      "locked": false,
-     "text": "25. Aydhab, farther south, 1170",
+     "text": "22. Aydhab, far to the south, c. 1170",
      "size": 10.2,
      "leading": 1.35,
      "columns": 1,
@@ -3451,7 +3292,7 @@
      "weight": 700
     },
     {
-     "id": "qovfop0w0w4",
+     "id": "tanw170sqi4",
      "type": "headline",
      "x": 197,
      "y": 404.6,
@@ -3470,7 +3311,7 @@
      "fit": false
     },
     {
-     "id": "udpmmnah0w4",
+     "id": "kena2vr2qi4",
      "type": "body",
      "x": 197,
      "y": 430.64976,
@@ -3493,7 +3334,7 @@
      "hyphens": false
     },
     {
-     "id": "ult4uqme0w4",
+     "id": "qejisb5uqi4",
      "type": "body",
      "x": 14,
      "y": 21,
@@ -3516,7 +3357,7 @@
      "hyphens": false
     },
     {
-     "id": "lpdy2o4m0w4",
+     "id": "29zpz07vqi4",
      "type": "body",
      "x": 146,
      "y": 290,
@@ -3540,14 +3381,14 @@
      "align": "center"
     },
     {
-     "id": "aj02oizg0w4",
+     "id": "2k2frn6yqi4",
      "type": "body",
      "x": 38,
      "y": 170,
      "w": 40,
      "h": 5,
      "locked": false,
-     "text": "Cairo 16, 17",
+     "text": "Cairo 1, 13, 14",
      "size": 9.8,
      "leading": 1.35,
      "columns": 1,
@@ -3564,14 +3405,14 @@
      "weight": 700
     },
     {
-     "id": "6h3neyfd0w4",
+     "id": "ncyas0hdqi4",
      "type": "body",
      "x": 38,
      "y": 175.5,
      "w": 40,
      "h": 5,
      "locked": false,
-     "text": "Memphis 18",
+     "text": "Memphis 15",
      "size": 9.8,
      "leading": 1.35,
      "columns": 1,
@@ -3588,14 +3429,14 @@
      "weight": 700
     },
     {
-     "id": "chcskvmb0w4",
+     "id": "es509049qi4",
      "type": "body",
      "x": 40,
      "y": 186,
      "w": 40,
      "h": 5,
      "locked": false,
-     "text": "Karanis 6",
+     "text": "Karanis 5",
      "size": 9.8,
      "leading": 1.35,
      "columns": 1,
@@ -3612,14 +3453,14 @@
      "weight": 700
     },
     {
-     "id": "qv2n0s800w4",
+     "id": "wdhxhrloqi4",
      "type": "body",
      "x": 40,
      "y": 191,
      "w": 40,
      "h": 5,
      "locked": false,
-     "text": "Philadelphia 15",
+     "text": "Philadelphia 12",
      "size": 9.8,
      "leading": 1.35,
      "columns": 1,
@@ -3636,14 +3477,14 @@
      "weight": 700
     },
     {
-     "id": "4ey1rf8j0w4",
+     "id": "j3zzo8e9qi4",
      "type": "body",
      "x": 40,
      "y": 196,
      "w": 40,
      "h": 5,
      "locked": false,
-     "text": "The Fayum 5, 12",
+     "text": "The Fayum 3, 10",
      "size": 9.8,
      "leading": 1.35,
      "columns": 1,
@@ -3660,38 +3501,14 @@
      "weight": 700
     },
     {
-     "id": "zqgjl9jc0w4",
-     "type": "body",
-     "x": 40,
-     "y": 201,
-     "w": 40,
-     "h": 5,
-     "locked": false,
-     "text": "El-Lahun 13",
-     "size": 9.8,
-     "leading": 1.35,
-     "columns": 1,
-     "gutter": 7,
-     "justify": false,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "label",
-     "indent": false,
-     "gap": 0,
-     "color": "ink",
-     "hyphens": false,
-     "weight": 700
-    },
-    {
-     "id": "r7ys47090w4",
+     "id": "fn56bcpkqi4",
      "type": "body",
      "x": 27,
      "y": 217,
      "w": 40,
      "h": 5,
      "locked": false,
-     "text": "El-Hiba 9",
+     "text": "El-Hiba 8",
      "size": 9.8,
      "leading": 1.35,
      "columns": 1,
@@ -3708,14 +3525,14 @@
      "weight": 700
     },
     {
-     "id": "lpcj54u20w4",
+     "id": "xcy2sd75qi4",
      "type": "body",
      "x": 24,
      "y": 227,
      "w": 60,
      "h": 5,
      "locked": false,
-     "text": "Oxyrhynchus 2, 3, 7, 8, 19, 20, 21",
+     "text": "Oxyrhynchus 2, 6, 7, 9, 16, 17, 18",
      "size": 9.8,
      "leading": 1.35,
      "columns": 1,
@@ -3732,14 +3549,14 @@
      "weight": 700
     },
     {
-     "id": "8gnw5tyi0w4",
+     "id": "9nwehe1rqi4",
      "type": "body",
      "x": 36,
      "y": 337,
      "w": 40,
      "h": 5,
      "locked": false,
-     "text": "Thebes 10, 22, 23",
+     "text": "Thebes 19, 20",
      "size": 9.8,
      "leading": 1.35,
      "columns": 1,
@@ -3757,14 +3574,14 @@
      "align": "right"
     },
     {
-     "id": "0izn26kp0w4",
+     "id": "72psuogaqi4",
      "type": "body",
      "x": 48,
      "y": 401,
      "w": 40,
      "h": 5,
      "locked": false,
-     "text": "Aswan 24",
+     "text": "Aswan 21",
      "size": 9.8,
      "leading": 1.35,
      "columns": 1,
@@ -3782,38 +3599,14 @@
      "align": "right"
     },
     {
-     "id": "niqwd5r40w4",
-     "type": "body",
-     "x": 18,
-     "y": 382,
-     "w": 40,
-     "h": 5,
-     "locked": false,
-     "text": "Kharga 14",
-     "size": 9.8,
-     "leading": 1.35,
-     "columns": 1,
-     "gutter": 7,
-     "justify": false,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "label",
-     "indent": false,
-     "gap": 0,
-     "color": "ink",
-     "hyphens": false,
-     "weight": 700
-    },
-    {
-     "id": "4ud6026s0w4",
+     "id": "p44bkyjpqi4",
      "type": "body",
      "x": 14,
      "y": 410,
      "w": 42,
      "h": 44,
      "locked": false,
-     "text": "We have shortened the letters, and put some of them into today’s English. The number of each letter stands on the map, where it was written or where it was going.",
+     "text": "We have shortened the letters, and put some of them into today’s English. The numbers stand on the map where the letters were written, or where they were going.",
      "size": 10.2,
      "leading": 1.36,
      "columns": 1,
@@ -3831,10 +3624,10 @@
    ]
   },
   {
-   "id": "1ucknk430w6",
+   "id": "bszpsdwyqi7",
    "blocks": [
     {
-     "id": "z0k3aaek0w4",
+     "id": "njnyqnbfqi4",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3850,14 +3643,14 @@
      "color": "ink"
     },
     {
-     "id": "cx1mzq3x0w4",
+     "id": "m6cd6984qi4",
      "type": "headline",
      "x": 10,
      "y": 19,
      "w": 128,
-     "h": 196,
+     "h": 226,
      "locked": false,
-     "text": "The monks\nmade a\nwanted man\npreach to the\nprosecutor.",
+     "text": "He hid from\nthe police\nas a monk.\nThen the\nprosecutor\ncame to\nchurch.",
      "size": 40,
      "align": "left",
      "font": "headline",
@@ -3867,10 +3660,10 @@
      "leading": 1.02,
      "color": "ink",
      "fit": true,
-     "maxSize": 118
+     "maxSize": 90
     },
     {
-     "id": "uhlwka1z0w4",
+     "id": "dvxzizclqi4",
      "type": "image",
      "x": 146,
      "y": 18,
@@ -3891,7 +3684,7 @@
      "naturalH": 13631
     },
     {
-     "id": "modegmv30w6",
+     "id": "yelio0gyqi7",
      "type": "headline",
      "x": 184,
      "y": 44,
@@ -3910,7 +3703,7 @@
      "fit": true
     },
     {
-     "id": "z7kcxswk0w6",
+     "id": "x2u0jfbhqi7",
      "type": "body",
      "x": 170,
      "y": 82,
@@ -3934,7 +3727,7 @@
      "align": "center"
     },
     {
-     "id": "lq5piva30w6",
+     "id": "bvk3b25oqi7",
      "type": "headline",
      "x": 162,
      "y": 98,
@@ -3953,7 +3746,7 @@
      "fit": true
     },
     {
-     "id": "4x8dy2h00w6",
+     "id": "prmx8qcqqi7",
      "type": "headline",
      "x": 256,
      "y": 98,
@@ -3972,7 +3765,7 @@
      "fit": true
     },
     {
-     "id": "fgqmn2j60w6",
+     "id": "jc85x972qi7",
      "type": "headline",
      "x": 164,
      "y": 121,
@@ -3991,7 +3784,7 @@
      "fit": true
     },
     {
-     "id": "wqj2whc40w6",
+     "id": "e5umn193qi7",
      "type": "headline",
      "x": 252,
      "y": 121,
@@ -4010,7 +3803,7 @@
      "fit": true
     },
     {
-     "id": "5ny45mg80w6",
+     "id": "ztb4491nqi7",
      "type": "body",
      "x": 162,
      "y": 148,
@@ -4034,7 +3827,7 @@
      "align": "center"
     },
     {
-     "id": "i6ld1jg50w6",
+     "id": "qex92z09qi7",
      "type": "body",
      "x": 250,
      "y": 148,
@@ -4058,7 +3851,7 @@
      "align": "center"
     },
     {
-     "id": "1ph52jnx0w6",
+     "id": "8tqkjh9kqi7",
      "type": "headline",
      "x": 216,
      "y": 146,
@@ -4077,7 +3870,7 @@
      "fit": true
     },
     {
-     "id": "hlm9u91z0w6",
+     "id": "27cyuesnqi7",
      "type": "headline",
      "x": 213,
      "y": 166,
@@ -4096,7 +3889,7 @@
      "fit": true
     },
     {
-     "id": "cwb2iw160w6",
+     "id": "81dvy7acqi7",
      "type": "body",
      "x": 163,
      "y": 170,
@@ -4120,7 +3913,7 @@
      "align": "center"
     },
     {
-     "id": "k5ur1lrg0w6",
+     "id": "gmt37i7hqi7",
      "type": "body",
      "x": 162,
      "y": 178.5,
@@ -4144,7 +3937,7 @@
      "align": "center"
     },
     {
-     "id": "a51bqlan0w6",
+     "id": "gzwmnk0qqi7",
      "type": "body",
      "x": 258,
      "y": 189,
@@ -4168,7 +3961,7 @@
      "align": "center"
     },
     {
-     "id": "fp09sijm0w6",
+     "id": "g78jshzfqi7",
      "type": "body",
      "x": 218,
      "y": 199,
@@ -4193,7 +3986,7 @@
      "weight": 400
     },
     {
-     "id": "dusi0u5d0w6",
+     "id": "1ky75zj6qi7",
      "type": "body",
      "x": 168,
      "y": 194,
@@ -4212,13 +4005,13 @@
      "font": "label",
      "indent": false,
      "gap": 0,
-     "color": "#B5121B",
+     "color": "#faf4e6",
      "hyphens": false,
      "align": "center",
      "weight": 700
     },
     {
-     "id": "engag3l40w6",
+     "id": "98zw2upnqi7",
      "type": "body",
      "x": 168,
      "y": 201.5,
@@ -4237,13 +4030,13 @@
      "font": "label",
      "indent": false,
      "gap": 0,
-     "color": "#B5121B",
+     "color": "#faf4e6",
      "hyphens": false,
      "align": "center",
      "weight": 700
     },
     {
-     "id": "n7hsbsu20w6",
+     "id": "m3tgokcsqi7",
      "type": "headline",
      "x": 182,
      "y": 213,
@@ -4262,7 +4055,7 @@
      "fit": true
     },
     {
-     "id": "0ndzg34u0w6",
+     "id": "zwyhae2yqi7",
      "type": "body",
      "x": 189,
      "y": 248,
@@ -4286,7 +4079,7 @@
      "align": "center"
     },
     {
-     "id": "6ogne4pz0w6",
+     "id": "bs9hr13fqi7",
      "type": "body",
      "x": 154,
      "y": 280,
@@ -4310,7 +4103,7 @@
      "align": "center"
     },
     {
-     "id": "dcx7ypx60w6",
+     "id": "zujfe9c0qi7",
      "type": "body",
      "x": 154,
      "y": 287.5,
@@ -4334,14 +4127,14 @@
      "align": "center"
     },
     {
-     "id": "ntcg1ywz0w6",
+     "id": "pyhq7yp6qi7",
      "type": "deck",
      "x": 10,
-     "y": 206,
+     "y": 250,
      "w": 126,
-     "h": 96,
+     "h": 52,
      "locked": false,
-     "text": "This is part of how the police described him in 1916. We have found no photograph. By then he had been a monk, a rich gentleman and a holy man, and it was all the same person.",
+     "text": "The face is part of how the police described him in 1916. We have found no photograph.",
      "size": 27,
      "align": "left",
      "font": "deck",
@@ -4350,14 +4143,14 @@
      "color": "ink"
     },
     {
-     "id": "yx4jti730w6",
+     "id": "ck00hgthqi7",
      "type": "body",
      "x": 10,
      "y": 311,
      "w": 312,
      "h": 153,
      "locked": false,
-     "text": "Some judges from the city were staying the night in the monastery. In their honour the abbot wanted his most learned monk to preach, young Brother Philotheos. Philotheos stayed in bed and said that his kidneys hurt. The abbot said that Christ had hurt more, and held out his habit.\nOil lamps lit the old church. The monks sat on mats, all in the same black. Philotheos looked the guests over. Beside the judges sat the chief prosecutor, an old friend of his uncle’s, who had known him years before.\nBrother Philotheos was Hafiz Najib, a swindler with several convictions and several escapes. We have the story from him, and only from him.\nHe climbed the pulpit slowly, among many candles. He preached that Christianity and the French Revolution wanted the same things: liberty, equality, brotherhood. The prosecutor stood up. He listened, leaning on the back of his chair, said a few low words to his party and went out. “It is certain that the man recognised me.”\nHe finished the sermon and waited for the police. He was given dinner instead. The prosecutor had gone to bed tired, he heard, and did not want to be woken. In the morning the guests were gone. He does not say that he ever learned why.\nHe had come to the monks early in 1908, worn out with running. He cut wood, cooked lentils and taught the novices. The Patriarch did not care for learned monks. “You talk too much,” he said. “Off with you, monsieur. Out of my sight.”\nSo he posted his habit back and took rooms in a Cairo hotel as a rich gentleman, until a drunken friend gave him away. In 1912 he was the pious, bearded Sheikh Abdallah. A much praised book on the aim of life came out under his wife’s name. Had he written it himself? “Yes,” he said, “because I wrote what I believe.”\nPeople lost money to him, and he says so. When the police printed his face in words, the newspapers objected: he was older than that, and had changed in everything. Nothing was easier for Hafiz Najib, one historian wrote, than to change it.",
+     "text": "Some judges from the city were staying the night in the monastery. In their honour the abbot wanted his most learned monk to preach, young Brother Philotheos. Philotheos stayed in bed and said that his kidneys hurt. The abbot said that Christ had hurt more, and held out his habit.\nOil lamps lit the old church. The monks sat on mats, all in the same black. Philotheos looked the guests over. Beside the judges sat the chief prosecutor, an old friend of his uncle’s, who had known him years before.\nBrother Philotheos was Hafiz Najib, a swindler with several convictions and several escapes. We have the story from him, and only from him.\nHe climbed the pulpit slowly, among many candles. He preached that Christianity and the French Revolution wanted the same things: liberty, equality, brotherhood. The prosecutor stood up. He listened, leaning on the back of his chair, said a few low words to his party and went out. “It is certain that the man recognised me.”\nHe finished the sermon and waited for the police. He was given dinner instead. The prosecutor had gone to bed tired, he heard, and did not want to be woken. In the morning the guests were gone. He does not say that he ever learned why.\nHe had come to the monks early in 1908, worn out with running. The idea came from a novel, in which a girl loves the king of France and flees to a convent. There was one difficulty. He was not a Christian. “I am a man without a creed,” he told himself, and went. In one monastery he cut wood and cooked lentils. In the next, this one, he taught the novices. The Patriarch did not care for learned monks. “You talk too much,” he said. “Off with you, monsieur. Out of my sight.”\nSo he sent his habit back with a railway porter. In 1912 he was the pious, bearded Sheikh Abdallah. Two books on how to live came out, translated from the French, it said, by his wife. The papers praised the first. Had he written them himself? “Yes,” he said, “because I wrote what I believe.”\nPeople lost money to him, and he says so. When the police printed his face in words, the newspapers objected: he was older than that, and had changed in everything. Nothing was easier for Hafiz Najib, one historian wrote, than to change it.",
      "size": 15.4,
      "leading": 1.29,
      "columns": 4,
@@ -4374,10 +4167,10 @@
    ]
   },
   {
-   "id": "8zosgevg0wv",
+   "id": "9km4m145qix",
    "blocks": [
     {
-     "id": "ura7rq2p0w6",
+     "id": "13nv8d87qi7",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -4393,7 +4186,7 @@
      "color": "ink"
     },
     {
-     "id": "w659yyg30w6",
+     "id": "r1kl4h87qi7",
      "type": "image",
      "x": 10,
      "y": 19,
@@ -4414,7 +4207,7 @@
      "naturalH": 1207
     },
     {
-     "id": "7mchhp2i0wv",
+     "id": "xv0qq0baqix",
      "type": "box",
      "x": 157.75,
      "y": 33.6,
@@ -4430,14 +4223,14 @@
      "frame": "none"
     },
     {
-     "id": "ggg2hntn0wv",
+     "id": "1ibpdnipqix",
      "type": "body",
      "x": 166,
      "y": 98,
      "w": 156,
      "h": 11,
      "locked": false,
-     "text": "Four columns of a roll that is more than four metres long. It reads from right to left. We have printed one line in red.",
+     "text": "Four columns of a roll that is more than four metres long, read from right to left. The line in red says: “I have told you, and these priests will kill me.”",
      "size": 11.4,
      "leading": 1.34,
      "columns": 1,
@@ -4453,7 +4246,7 @@
      "hyphens": false
     },
     {
-     "id": "sdzg5cnu0wv",
+     "id": "uf3wq2e9qix",
      "type": "headline",
      "x": 10,
      "y": 110,
@@ -4472,14 +4265,14 @@
      "fit": true
     },
     {
-     "id": "t5ntozqe0wv",
+     "id": "p6x5ghssqix",
      "type": "deck",
      "x": 10,
      "y": 190,
      "w": 312,
      "h": 19,
      "locked": false,
-     "text": "Egypt, about 513 BC. An official finds a temple’s grain store empty, and asks how the town was ruined. Only old Petiese, the temple scribe, will tell him the truth, says the chief priest. Here is what Petiese wrote.",
+     "text": "Egypt, about 513 BC. An official comes to a temple for his pay, and finds the grain store empty. What has ruined this town? Only the old scribe Petiese will tell you, says the chief priest. This is what he wrote.",
      "size": 20.5,
      "align": "left",
      "font": "deck",
@@ -4488,16 +4281,16 @@
      "color": "ink"
     },
     {
-     "id": "h51dyc5t0wv",
+     "id": "7v2g37q8qix",
      "type": "body",
      "x": 10,
-     "y": 215,
+     "y": 214,
      "w": 312,
-     "h": 236,
+     "h": 98,
      "locked": false,
-     "text": "Ahmosi, the official, had me called. “Tell me, I pray, how this town was ruined.” I said: “I shall not be able to tell you.” He had me put on to his ship. He said: “I have not beaten you, because you are an old man, and you would have died.”\nHe set two men to keep me: “Let him stay in the sun until he tells me everything.” I suffered greatly in the sun, and I said: “Let me have a sheet of papyrus, that I may write for you everything that happened.”\nAhmosi read it. He cried aloud: “By the sun god, it is you who were in the right!” I said: “I have told you, and these priests will kill me.” He sealed the papyrus and had it sent to the Governor.\nOnly a few days had passed when another officer, Pkoip, came to our town, Teuzoi, and brought that same papyrus to the priests.\nI was seized, with my son and my four brothers. On a feast day everyone was drinking beer, and our guards drank beer and went to sleep. The new head of the temple came with his brothers and their staves. They beat us until they said: “They are dead.” They carried us to an old tower and threw us in, to pull it down on top of us.\nA man came, crying aloud: “Are you about to murder men in broad daylight?” So I was carried to my house. For four days I did not know where in the land I was. For three months I was in the hands of the doctors.\nI went aboard a timber boat by night, and came to Memphis. For seven months I pleaded with the Governor and his great men. The priests were sent for, and were given fifty strokes each, for coming late. The things I told were many, said the Governor. I was to go into a house and write down everything that had happened to my fathers.\nSo I wrote. More than a hundred years ago my forefather raised this temple up again, and a fifth part of its income was given to his daughter’s husband. One harvest the priests said: “Shall he still take the fifth?” They told some young men: “Come in the evening with your staves. Lie down on the heap of grain, and bury your staves in it till the morning.”\nIn the morning the daughter’s two boys came to the temple. “Let the fifth part be measured,” they said. The young men drew their staves out of the grain. The boys fled up to the holy place, and at the entrance of the shrine they were beaten to death.\nMy forefather had two old priests punished, and let the others go. “A time may come,” he told them, “when a son of mine who is here is weaker than you.” He was going down to his ship when his daughter wept before him. “The boys who were killed are in the temple,” she said. “They have not been brought out.”\nWhen I had written it all, the priests were gone. They had paid a great man at court, and he had had them sent home. I wept before him. I did not know that he was the one.\nOn my way home, travellers asked me: “Are you Petiese? Are you going to Teuzoi? Do not tire yourself. Your house has been set on fire.”",
-     "size": 16.7,
-     "leading": 1.31,
+     "text": "Ahmosi, the official, had me called. “Tell me, I pray, how this town was ruined.” I said: “I shall not be able to tell you.” He set two men to keep me: “Let him stay in the sun until he tells me everything.” I suffered greatly in the sun, and I said: “Let me have a sheet of papyrus, that I may write it for you.”\nAhmosi read it. He cried aloud: “By the sun god, it is you who were in the right!” I said: “I have told you, and these priests will kill me.” He sealed the papyrus and had it sent to the Governor. But another officer brought that same papyrus to our town, and to the priests.\nI was seized, with my son and my four brothers. On a feast day our guards drank beer and went to sleep. The new head of the temple came with his brothers and their staves. They beat us until they said: “They are dead.” They carried us to an old tower and threw us in, to pull it down on top of us.\nA man came, crying aloud: “Are you about to murder men in broad daylight?” So I was carried to my house. For three months I was in the hands of the doctors.\nI went aboard a timber boat by night, and came to Memphis. For seven months I pleaded with the Governor and his great men. The priests were sent for. The things I told were many, said the Governor. I was to go into a house and write down everything that had happened to my fathers.",
+     "size": 15.8,
+     "leading": 1.3,
      "columns": 3,
      "gutter": 7,
      "justify": false,
@@ -4510,15 +4303,113 @@
      "color": "ink"
     },
     {
-     "id": "s4eebd770wv",
+     "id": "yq8pe3g6qix",
+     "type": "box",
+     "x": 10,
+     "y": 313,
+     "w": 312,
+     "h": 93,
+     "locked": false,
+     "fill": "#faf4e6",
+     "fillAccent": false,
+     "shape": "rect",
+     "border": 0,
+     "borderColor": "ink",
+     "pattern": "none",
+     "frame": "none"
+    },
+    {
+     "id": "e4fkooe4qix",
+     "type": "headline",
+     "x": 16,
+     "y": 317,
+     "w": 300,
+     "h": 14,
+     "locked": false,
+     "text": "What he wrote in that house",
+     "size": 32,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 0.92,
+     "color": "#B5121B",
+     "fit": false
+    },
+    {
+     "id": "057n55eiqix",
+     "type": "body",
+     "x": 16,
+     "y": 334,
+     "w": 300,
+     "h": 66.5,
+     "locked": false,
+     "text": "More than a hundred years ago my forefather raised this temple up again, and a fifth of its income went to his daughter’s husband. One harvest the priests said: “Shall he still take the fifth?” They told some young men: “Come in the evening with your staves. Lie down on the heap of grain, and bury your staves in it till the morning.”\nIn the morning the daughter’s two boys, who were grown up, came to the temple. “Let the fifth part be measured,” they said. The young men drew their staves out of the grain. The boys fled up to the holy place, and at the entrance of the shrine they were beaten to death.\nIn my father’s time the king’s officer took away the temple’s island and its corn. And the priests pulled down my father’s house. They brought a stonemason to scrape our name from the stone. “Leave it,” said one of them about the last tablet. “Nobody sees it.”",
+     "size": 15.8,
+     "leading": 1.3,
+     "columns": 3,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 5,
+     "color": "ink"
+    },
+    {
+     "id": "5g9l2e0sqix",
      "type": "body",
      "x": 10,
-     "y": 453,
-     "w": 312,
-     "h": 11,
+     "y": 410,
+     "w": 97,
+     "h": 46,
      "locked": false,
-     "text": "Nobody has found the other side, and some scholars take the roll for a draft, or for a story. It was dug up, we are told, in a pot in the same town. After F. Ll. Griffith, 1909. We have cut his translation and put it into today’s English.",
-     "size": 11.4,
+     "text": "When I had written it all, the priests were gone. They had paid a great man at court, and he had had them sent home. I wept before him. I did not know that he was the one. I was on my way home when travellers asked me:",
+     "size": 15.8,
+     "leading": 1.3,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 5,
+     "color": "ink"
+    },
+    {
+     "id": "rcw8hlb4qix",
+     "type": "headline",
+     "x": 117,
+     "y": 411,
+     "w": 205,
+     "h": 42,
+     "locked": false,
+     "text": "“Are you Petiese? Are you going to Teuzoi?\nDo not tire yourself. Your house\nhas been set on fire.”",
+     "size": 34,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 1.09,
+     "color": "#B5121B",
+     "fit": false
+    },
+    {
+     "id": "7yti3xfnqix",
+     "type": "body",
+     "x": 10,
+     "y": 458,
+     "w": 312,
+     "h": 6,
+     "locked": false,
+     "text": "Nobody has found the other side, and some scholars take the roll for a draft, or for a story. After F. Ll. Griffith, 1909, cut and put into today’s English.",
+     "size": 11,
      "leading": 1.34,
      "columns": 1,
      "gutter": 7,
@@ -4535,10 +4426,10 @@
    ]
   },
   {
-   "id": "x0t6m1qf0wy",
+   "id": "zudf1d6vqj0",
    "blocks": [
     {
-     "id": "nq3qumzh0wv",
+     "id": "tlkuxal3qix",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -4554,7 +4445,7 @@
      "color": "ink"
     },
     {
-     "id": "yotu3an70wv",
+     "id": "tqhdq7qmqix",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -4570,7 +4461,7 @@
      "frame": "none"
     },
     {
-     "id": "e2on0e2u0wv",
+     "id": "2bau3goiqix",
      "type": "headline",
      "x": 18,
      "y": 26,
@@ -4589,7 +4480,7 @@
      "fit": true
     },
     {
-     "id": "gmsazaah0wv",
+     "id": "zs9ugf2fqix",
      "type": "headline",
      "x": 18,
      "y": 124,
@@ -4608,7 +4499,7 @@
      "fit": true
     },
     {
-     "id": "6wkxbnd70wv",
+     "id": "a03ud1jgqix",
      "type": "image",
      "x": 166,
      "y": 118,
@@ -4629,7 +4520,7 @@
      "naturalH": 16648
     },
     {
-     "id": "nrm5q6gi0wy",
+     "id": "189uy0a6qj0",
      "type": "body",
      "x": 196,
      "y": 440,
@@ -4653,14 +4544,14 @@
      "align": "center"
     },
     {
-     "id": "bv2bl0mz0wy",
+     "id": "w2lgipklqj0",
      "type": "body",
      "x": 18,
      "y": 178,
      "w": 146,
      "h": 282,
      "locked": false,
-     "text": "Early in 1838 a boy was working in the garden of a hotel in Cairo. He was ten at most. As a joke, somebody told him that the Pasha’s officers were coming. He ran for a trowel and set it on his finger, and his sister, who was younger still, chopped it off with a stone. He held it up like a trophy. He never made a sound, wrote a guest at the hotel, William Wilde, later the father of Oscar.\nEven children knew what officers came for. Muhammad Ali Pasha, who ruled Egypt, was building a new army out of peasants. Soldiers fell on a village and led the men away tied, their mothers walking behind them, wailing.\nA soldier needed a forefinger for the trigger, front teeth to bite the cartridge open and an eye to aim. So those were what the villages destroyed. Many men did it to themselves. Old women did it for a living. Often, wrote the Pasha’s own French doctor, it was the mothers.\nIn 1828 the Pasha ordered that wives and mothers who helped be hanged at the entrance to their village. In 1830 a woman put out the eyes of two men, a deserter and her own son. He ordered her drowned in the Nile. The deserter went to prison. The son was pardoned.\nThen maiming stopped helping. Men without fingers were sent to a gunpowder store. Men without front teeth were taken anyway: the manual, said the Pasha, did not say which teeth must bite the cartridge.\nIn 1848 one more mother cut off her son’s finger. This time it was not the army that wanted him. He was to go back to one of the Pasha’s schools. She was given two hundred lashes.",
+     "text": "Early in 1838 a boy was working in the garden of a hotel in Cairo. He was ten at most. As a joke, somebody told him that the Pasha’s officers were coming. He ran for a trowel and set it on his finger, and his sister, who was younger still, chopped it off with a stone. He held it up like a trophy. He never made a sound, wrote a guest at the hotel, William Wilde, later the father of Oscar.\nEven children knew what officers came for. Muhammad Ali Pasha, who ruled Egypt, was building a new army out of peasants. Soldiers fell on a village and led the men away tied, their mothers walking behind them, wailing.\nA soldier needed a forefinger for the trigger, front teeth to bite the cartridge open and an eye to aim. So those were what the villages destroyed. Many men did it to themselves. Old women did it for a living. Often, wrote the Pasha’s own French doctor, it was the mothers.\nIn 1828 the Pasha ordered that wives and mothers who helped should hang at the entrance to their village. In 1830 a woman put out the eyes of two men, a deserter and her own son. The Pasha ordered her drowned in the Nile. The deserter went to prison. The son was pardoned.\nThen maiming stopped helping. Men without fingers were sent to a gunpowder store. Men without front teeth were taken anyway: the manual, said the Pasha, did not say which teeth must bite the cartridge.\nIn 1848 one more mother cut off her son’s finger. This time it was not the army that wanted him. He was to go back to one of the Pasha’s schools. She was given two hundred lashes.",
      "size": 17,
      "leading": 1.31,
      "columns": 2,
@@ -4678,10 +4569,10 @@
    ]
   },
   {
-   "id": "y2v4ti4z0x1",
+   "id": "vlmbyd6dqj2",
    "blocks": [
     {
-     "id": "8ysu7esg0wy",
+     "id": "1u24c11rqj0",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -4689,7 +4580,7 @@
      "h": 7,
      "locked": false,
      "left": "The World Post",
-     "center": "Read the bill to the last line.",
+     "center": "Read the will to the last line.",
      "right": "{Destination} {page}",
      "size": 8.4,
      "style": "poster",
@@ -4697,7 +4588,7 @@
      "color": "ink"
     },
     {
-     "id": "uzvyxyxw0wy",
+     "id": "qxaeddq4qj0",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -4713,7 +4604,7 @@
      "frame": "none"
     },
     {
-     "id": "chu1kxs50wy",
+     "id": "kc0sm0bkqj0",
      "type": "image",
      "x": 175,
      "y": 18,
@@ -4734,7 +4625,7 @@
      "naturalH": 21456
     },
     {
-     "id": "gfyff04d0x0",
+     "id": "9roy14n7qj1",
      "type": "headline",
      "x": 18,
      "y": 26,
@@ -4753,14 +4644,14 @@
      "fit": true
     },
     {
-     "id": "0i80j5it0x0",
+     "id": "xepd899cqj1",
      "type": "body",
      "x": 18,
      "y": 208,
      "w": 146,
      "h": 252,
      "locked": false,
-     "text": "She went down the stairs and asked the cantor who lived below, and a man from Jerusalem, to come up “for something”. They followed her to the top floor. There sat Hassun of Ascalon, with wine and perfume before him.\nThat was what she wanted them to see. She was Jewish, she was pregnant by him, and their contract, she said, had been made before Muslims. “I am afraid that he will deny me the child,” she had told another cantor. His advice was: “Go, gather people to surprise you with him, so that your word is proved.”\nOld Cairo called her al-Wuhsha: the one you long for, says one scholar, or the untamed one, says another. Her name was Karima, and she was a broker. She lent money on pledges and went to law with a merchant of the India trade. When a judge once summoned her for a fraction of a dinar, she said, more or less: such a fuss, for that?\nShe paid for the evening upstairs. One Day of Atonement the head of the Jewish community saw her in the synagogue and put her out.\nShe had a boy. When she made her will, about the year 1100, more than half of the gold was for him, and a teacher to live in the house. She also held notes for eighty dinars that the boy’s father owed. He was to have them back, with ten dinars, only if the boy died. The will survived among the waste paper of a synagogue.\nYears after her death, two men went to court and told what had happened on the top floor: the boy was Hassun’s. Her plan was still working.",
+     "text": "She went down the stairs and asked the cantor who lived below, and a man from Jerusalem, to come up “for something”. They followed her to the top floor. There sat Hassun of Ascalon, with wine and perfume before him.\nThat was what she wanted them to see. She was Jewish, she was pregnant by him, and their contract, she said, had been made before Muslims. “I am afraid that he will deny me the child,” she had told another cantor. His advice was: “Go, gather people to surprise you with him, so that your word is proved.”\nIn Old Cairo they called her al-Wuhsha: the one you pine for, say some scholars, or the untamed one. Her name was Karima, and she was a broker. She lent money on pledges and went to law with a merchant of the India trade. When a judge once summoned her for a fraction of a dinar, she said, more or less: such a fuss, for that?\nShe paid for the evening upstairs. One Day of Atonement the head of the Jewish community saw her in the synagogue and put her out.\nShe had a boy. When she made her will, about the year 1100, more than half of the gold was for him, and a teacher to live in the house. She also held notes for eighty dinars that the boy’s father owed. He was to have them back, with ten dinars, only if the boy died. The will survived among the waste paper of a synagogue.\nYears after her death, two men went to court and told what had happened on the top floor: the boy was Hassun’s. Her plan was still working.",
      "size": 16.2,
      "leading": 1.29,
      "columns": 2,
@@ -4776,7 +4667,7 @@
      "weight": 500
     },
     {
-     "id": "va85kvkt0x0",
+     "id": "dung8n08qj2",
      "type": "headline",
      "x": 184,
      "y": 28,
@@ -4795,7 +4686,7 @@
      "fit": false
     },
     {
-     "id": "d5p6ev110x0",
+     "id": "gtcwsflqqj2",
      "type": "body",
      "x": 184,
      "y": 61,
@@ -4818,7 +4709,7 @@
      "hyphens": false
     },
     {
-     "id": "9sp3mln70x0",
+     "id": "jdirwn6nqj2",
      "type": "body",
      "x": 184,
      "y": 80,
@@ -4842,7 +4733,7 @@
      "weight": 700
     },
     {
-     "id": "vcjsjz3g0x0",
+     "id": "jnmtp7blqj2",
      "type": "body",
      "x": 184,
      "y": 87,
@@ -4865,7 +4756,7 @@
      "hyphens": false
     },
     {
-     "id": "ftn86tkn0x0",
+     "id": "hc4iryg3qj2",
      "type": "headline",
      "x": 266,
      "y": 77.4,
@@ -4884,7 +4775,7 @@
      "fit": false
     },
     {
-     "id": "3323kkpd0x0",
+     "id": "ccv2ol6zqj2",
      "type": "body",
      "x": 184,
      "y": 101,
@@ -4908,7 +4799,7 @@
      "weight": 700
     },
     {
-     "id": "4vqzu45u0x0",
+     "id": "8pz6vtoeqj2",
      "type": "body",
      "x": 184,
      "y": 108,
@@ -4931,7 +4822,7 @@
      "hyphens": false
     },
     {
-     "id": "4od17y260x0",
+     "id": "ufkkieanqj2",
      "type": "headline",
      "x": 266,
      "y": 98.4,
@@ -4950,7 +4841,7 @@
      "fit": false
     },
     {
-     "id": "b14san350x0",
+     "id": "6h8mzl1iqj2",
      "type": "body",
      "x": 184,
      "y": 122,
@@ -4974,7 +4865,7 @@
      "weight": 700
     },
     {
-     "id": "2juo3qjk0x0",
+     "id": "ifuaykvgqj2",
      "type": "headline",
      "x": 266,
      "y": 119.4,
@@ -4993,7 +4884,7 @@
      "fit": false
     },
     {
-     "id": "qs0wug4w0x0",
+     "id": "1qyr3o4lqj2",
      "type": "body",
      "x": 184,
      "y": 137,
@@ -5017,7 +4908,7 @@
      "weight": 700
     },
     {
-     "id": "yqghx98t0x0",
+     "id": "ikuo2hrmqj2",
      "type": "body",
      "x": 184,
      "y": 144,
@@ -5040,7 +4931,7 @@
      "hyphens": false
     },
     {
-     "id": "prz5jd4y0x0",
+     "id": "b4oozipeqj2",
      "type": "headline",
      "x": 266,
      "y": 134.4,
@@ -5059,7 +4950,7 @@
      "fit": false
     },
     {
-     "id": "5w33ppfa0x0",
+     "id": "xeknbk9sqj2",
      "type": "body",
      "x": 184,
      "y": 158,
@@ -5083,7 +4974,7 @@
      "weight": 700
     },
     {
-     "id": "vpy8buuo0x1",
+     "id": "19axye0iqj2",
      "type": "headline",
      "x": 266,
      "y": 155.4,
@@ -5102,7 +4993,7 @@
      "fit": false
     },
     {
-     "id": "82zo7u330x1",
+     "id": "t1fc38peqj2",
      "type": "body",
      "x": 184,
      "y": 173,
@@ -5126,7 +5017,7 @@
      "weight": 700
     },
     {
-     "id": "r7xma3w00x1",
+     "id": "orvshhr6qj2",
      "type": "headline",
      "x": 266,
      "y": 170.4,
@@ -5145,7 +5036,7 @@
      "fit": false
     },
     {
-     "id": "md8w68cp0x1",
+     "id": "7b4cihkhqj2",
      "type": "body",
      "x": 184,
      "y": 188,
@@ -5169,7 +5060,7 @@
      "weight": 700
     },
     {
-     "id": "ftvamjjw0x1",
+     "id": "iab2xfidqj2",
      "type": "headline",
      "x": 266,
      "y": 185.4,
@@ -5188,7 +5079,7 @@
      "fit": false
     },
     {
-     "id": "yawgx0100x1",
+     "id": "ry1rhsc9qj2",
      "type": "body",
      "x": 184,
      "y": 203,
@@ -5212,7 +5103,7 @@
      "weight": 700
     },
     {
-     "id": "5y8vaq6a0x1",
+     "id": "33f0fm9yqj2",
      "type": "headline",
      "x": 266,
      "y": 200.4,
@@ -5231,7 +5122,7 @@
      "fit": false
     },
     {
-     "id": "bxkkbfcw0x1",
+     "id": "xz9jc4seqj2",
      "type": "body",
      "x": 184,
      "y": 218,
@@ -5255,7 +5146,7 @@
      "weight": 700
     },
     {
-     "id": "9vgzjv000x1",
+     "id": "m9rpzgtkqj2",
      "type": "headline",
      "x": 266,
      "y": 215.4,
@@ -5274,7 +5165,7 @@
      "fit": false
     },
     {
-     "id": "xktylc0l0x1",
+     "id": "w3y5ks4xqj2",
      "type": "body",
      "x": 184,
      "y": 233,
@@ -5298,7 +5189,7 @@
      "weight": 700
     },
     {
-     "id": "x0b4a20j0x1",
+     "id": "cuja7ji5qj2",
      "type": "body",
      "x": 184,
      "y": 240,
@@ -5321,7 +5212,7 @@
      "hyphens": false
     },
     {
-     "id": "w4khac630x1",
+     "id": "qypue5jwqj2",
      "type": "headline",
      "x": 266,
      "y": 230.4,
@@ -5340,7 +5231,7 @@
      "fit": false
     },
     {
-     "id": "i3pdrg5a0x1",
+     "id": "u6mgnwa4qj2",
      "type": "body",
      "x": 184,
      "y": 263,
@@ -5364,7 +5255,7 @@
      "weight": 700
     },
     {
-     "id": "4p6be4wf0x1",
+     "id": "1w9h16nzqj2",
      "type": "body",
      "x": 184,
      "y": 270,
@@ -5387,7 +5278,7 @@
      "hyphens": false
     },
     {
-     "id": "e6w7u0sp0x1",
+     "id": "ia6i75zmqj2",
      "type": "headline",
      "x": 266,
      "y": 260.4,
@@ -5406,10 +5297,10 @@
      "fit": false
     },
     {
-     "id": "hh0phzq90x1",
+     "id": "78mzt2uhqj2",
      "type": "body",
      "x": 184,
-     "y": 321,
+     "y": 307,
      "w": 92,
      "h": 7,
      "locked": false,
@@ -5430,10 +5321,10 @@
      "weight": 700
     },
     {
-     "id": "u3wreu8m0x1",
+     "id": "9jklbm8oqj2",
      "type": "body",
      "x": 184,
-     "y": 328,
+     "y": 314,
      "w": 92,
      "h": 7,
      "locked": false,
@@ -5453,10 +5344,10 @@
      "hyphens": false
     },
     {
-     "id": "n9lc1tk90x1",
+     "id": "xw3845dvqj2",
      "type": "headline",
      "x": 266,
-     "y": 318.4,
+     "y": 304.4,
      "w": 38,
      "h": 14,
      "locked": false,
@@ -5472,10 +5363,10 @@
      "fit": false
     },
     {
-     "id": "ngeohs590x1",
+     "id": "cl9511kjqj2",
      "type": "body",
      "x": 184,
-     "y": 350,
+     "y": 334,
      "w": 92,
      "h": 8,
      "locked": false,
@@ -5496,15 +5387,15 @@
      "weight": 700
     },
     {
-     "id": "lo8v79xb0x1",
+     "id": "j7mjn5b8qj2",
      "type": "headline",
      "x": 184,
-     "y": 360,
-     "w": 122,
-     "h": 66,
+     "y": 345,
+     "w": 126,
+     "h": 80,
      "locked": false,
      "text": "“not one\ngrain”",
-     "size": 82,
+     "size": 98,
      "align": "left",
      "font": "headline",
      "weight": 700,
@@ -5515,7 +5406,7 @@
      "fit": false
     },
     {
-     "id": "ycfhohmd0x1",
+     "id": "s2ekg59bqj2",
      "type": "body",
      "x": 184,
      "y": 436,
@@ -5540,10 +5431,10 @@
    ]
   },
   {
-   "id": "c0ftf7s00x6",
+   "id": "f2zd2bk0qj7",
    "blocks": [
     {
-     "id": "7b7v1etx0x1",
+     "id": "j7px0tknqj2",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -5559,7 +5450,7 @@
      "color": "ink"
     },
     {
-     "id": "lcu4zni50x1",
+     "id": "gtyiz0w4qj2",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -5580,34 +5471,34 @@
      "naturalH": 21466
     },
     {
-     "id": "yqkg8zck0x3",
+     "id": "ctxejz1nqj4",
      "type": "headline",
      "x": 18,
      "y": 24,
      "w": 84,
-     "h": 148,
+     "h": 158,
      "locked": false,
-     "text": "Women\nthrew burning\nmoney from\ntheir windows\nto the man\nwho woke\nCairo.",
+     "text": "In Ramadan\nwomen threw\nburning\nmoney from\ntheir windows\nto the man\nwho woke\nCairo.",
      "size": 40,
      "align": "left",
      "font": "headline",
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 1.06,
+     "leading": 1.05,
      "color": "#ffffff",
      "fit": true,
-     "maxSize": 66
+     "maxSize": 58
     },
     {
-     "id": "jm4huj0m0x3",
+     "id": "0l0ftaztqj4",
      "type": "body",
      "x": 18,
-     "y": 176,
+     "y": 184,
      "w": 84,
-     "h": 196,
+     "h": 200,
      "locked": false,
-     "text": "Every night in Ramadan, two hours after sunset, he set out with a small drum. A boy walked beside him with lamps. Every little district of Cairo had its own man, and he had found out the names of everyone in it.\nHe stopped, beat the drum, and greeted the people inside by name. “The most happy of nights to thee!”\nBehind many windows, women were waiting. They wrapped a small coin in paper, set fire to the paper, and threw it down, so that he could see in the dark where it fell. Then he told them a story. Some of his stories were very rude. Before dawn he came again, and woke them to eat.\nEdward Lane, an Englishman in Cairo in the 1830s, wrote it all down. The man with the drum passed by the houses of the poor, he saw. There was one more kind of house that he passed by. It was a house where somebody had died.",
+     "text": "Every night in Ramadan, two hours after sunset, he set out with a small drum. A boy walked beside him with lamps. Every little district of Cairo had its own man, and he had found out the names of everyone in it.\nHe stopped, beat the drum, and greeted the master of the house by name, and then his brothers, his sons and his unmarried daughters. “The most happy of nights to thee!” The other women he did not name.\nBut behind many windows the women were waiting. They wrapped a small coin in paper, set fire to the paper, and threw it down, so that he could see in the dark where it fell. Then he told them a story. Some of his stories were very rude. Before dawn he came again, and woke them to eat.\nEdward Lane, an Englishman in Cairo in the 1830s, wrote it all down. The man with the drum passed by the houses of the poor, he saw. There was one more kind of house that he passed by. It was a house where somebody had died.",
      "size": 14.4,
      "leading": 1.31,
      "columns": 1,
@@ -5622,14 +5513,14 @@
      "color": "#ffffff"
     },
     {
-     "id": "4eosgq0v0x3",
+     "id": "uz5azuylqj4",
      "type": "headline",
      "x": 132,
      "y": 19,
      "w": 96,
      "h": 92,
      "locked": false,
-     "text": "Break the fast\nwith a glass\nyou eat with\na spoon.",
+     "text": "This drink\nneeds a\nspoon.",
      "size": 40,
      "align": "left",
      "font": "headline",
@@ -5639,10 +5530,10 @@
      "leading": 1.03,
      "color": "#B5121B",
      "fit": true,
-     "maxSize": 66
+     "maxSize": 78
     },
     {
-     "id": "4mwzc26p0x3",
+     "id": "cc6yez5bqj4",
      "type": "image",
      "x": 230,
      "y": 18,
@@ -5663,7 +5554,7 @@
      "naturalH": 10164
     },
     {
-     "id": "hciiju310x6",
+     "id": "9z1w41b4qj7",
      "type": "body",
      "x": 132,
      "y": 116,
@@ -5685,7 +5576,7 @@
      "color": "ink"
     },
     {
-     "id": "m2c6wght0x6",
+     "id": "r8jr4lbkqj7",
      "type": "rule",
      "x": 132,
      "y": 236,
@@ -5699,7 +5590,7 @@
      "weight": 1.2
     },
     {
-     "id": "px6e14fk0x6",
+     "id": "3q8vb4ffqj7",
      "type": "headline",
      "x": 132,
      "y": 240,
@@ -5719,7 +5610,7 @@
      "maxSize": 37
     },
     {
-     "id": "2je0y6gs0x6",
+     "id": "xxj2qepbqj7",
      "type": "box",
      "x": 132,
      "y": 276,
@@ -5735,7 +5626,7 @@
      "frame": "none"
     },
     {
-     "id": "kahh21wf0x6",
+     "id": "h2gkyg1nqj7",
      "type": "body",
      "x": 135,
      "y": 278.4,
@@ -5758,7 +5649,7 @@
      "hyphens": false
     },
     {
-     "id": "swhafdan0x6",
+     "id": "jcoyd4d5qj7",
      "type": "box",
      "x": 203,
      "y": 276,
@@ -5774,7 +5665,7 @@
      "frame": "none"
     },
     {
-     "id": "cakzm87h0x6",
+     "id": "z3txnrtyqj7",
      "type": "body",
      "x": 206,
      "y": 278.4,
@@ -5797,7 +5688,7 @@
      "hyphens": false
     },
     {
-     "id": "6bka9vqd0x6",
+     "id": "fw6e6hzeqj7",
      "type": "box",
      "x": 132,
      "y": 328,
@@ -5813,7 +5704,7 @@
      "frame": "none"
     },
     {
-     "id": "znhdsh860x6",
+     "id": "02jk9xmzqj7",
      "type": "body",
      "x": 135,
      "y": 330.4,
@@ -5836,7 +5727,7 @@
      "hyphens": false
     },
     {
-     "id": "myv45q7f0x6",
+     "id": "dgqrtucjqj7",
      "type": "box",
      "x": 193,
      "y": 328,
@@ -5852,7 +5743,7 @@
      "frame": "none"
     },
     {
-     "id": "yjdi8is70x6",
+     "id": "2s8fm66wqj7",
      "type": "body",
      "x": 196,
      "y": 330.4,
@@ -5860,7 +5751,7 @@
      "h": 25,
      "locked": false,
      "text": "Heratheon invites you to dine with him, on the occasion of his examination, at his house tomorrow, the 5th, at the 9th hour.",
-     "size": 8.8,
+     "size": 9.2,
      "leading": 1.24,
      "columns": 1,
      "gutter": 7,
@@ -5875,14 +5766,14 @@
      "hyphens": false
     },
     {
-     "id": "uvmyv38l0x6",
+     "id": "gsmp8qgoqj7",
      "type": "body",
      "x": 193,
      "y": 359,
      "w": 49,
      "h": 10,
      "locked": false,
-     "text": "Heratheon was about\nthirteen.",
+     "text": "Heratheon was probably\nabout thirteen.",
      "size": 10.4,
      "leading": 1.34,
      "columns": 1,
@@ -5898,14 +5789,14 @@
      "hyphens": false
     },
     {
-     "id": "mlbuelct0x6",
+     "id": "y5kxg7o3qj7",
      "type": "body",
      "x": 250,
      "y": 324,
      "w": 72,
      "h": 56,
      "locked": false,
-     "text": "Four real invitations, about 1,800 years old, from the ruins and rubbish heaps of Egyptian towns. Not one says who the guest is. The lord Sarapis is the Serapis of page 7, a god, and people dined at his table in his temple. Nine o’clock was the ninth hour of daylight. Come at about three.",
+     "text": "Four real invitations, about 1,800 years old, from the ruins and rubbish heaps of Egyptian towns. Three do not say who the guest is. The lord Sarapis is the Serapis of page 7, a god, and people dined at his table in his temple. Nine o’clock was the ninth hour of daylight. Come at about three.",
      "size": 12.8,
      "leading": 1.3,
      "columns": 1,
@@ -5920,7 +5811,7 @@
      "color": "ink"
     },
     {
-     "id": "0adnadsl0x6",
+     "id": "5xhbtm43qj7",
      "type": "rule",
      "x": 132,
      "y": 387,
@@ -5934,14 +5825,37 @@
      "weight": 1.2
     },
     {
-     "id": "p6j2g0lm0x6",
+     "id": "zk4zp90wqj7",
+     "type": "body",
+     "x": 132,
+     "y": 390,
+     "w": 80,
+     "h": 6,
+     "locked": false,
+     "text": "FEBRUARY 2027",
+     "size": 10,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "#B5121B",
+     "hyphens": false
+    },
+    {
+     "id": "zmwu8py3qj7",
      "type": "headline",
      "x": 132,
-     "y": 391,
+     "y": 396,
      "w": 190,
      "h": 13,
      "locked": false,
-     "text": "February 2027",
+     "text": "On 22 February the sun reaches the gods.",
      "size": 30,
      "align": "left",
      "font": "headline",
@@ -5953,12 +5867,12 @@
      "fit": false
     },
     {
-     "id": "9g9stos80x6",
+     "id": "jzgm5fa5qj7",
      "type": "body",
      "x": 132,
-     "y": 406,
+     "y": 411.5,
      "w": 190,
-     "h": 58,
+     "h": 53,
      "locked": false,
      "text": "Monday 8. Ramadan is expected to begin, if the moon is seen. On the same day the Coptic month of Amshir begins, known for its winds.\nMonday 22. At sunrise the light goes right through the great temple at Abu Simbel, and falls on the gods at the back for about twenty minutes. One of them, Ptah, stays in the dark.\nMonday 22 to Wednesday 24. Copts fast for three days, as Nineveh did when Jonah warned it.",
      "size": 13.4,
@@ -5977,10 +5891,10 @@
    ]
   },
   {
-   "id": "t6n5y7w60x9",
+   "id": "9sikj7q4qja",
    "blocks": [
     {
-     "id": "e36kmyho0x6",
+     "id": "efup8pvaqj7",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -5996,7 +5910,7 @@
      "color": "ink"
     },
     {
-     "id": "lzoma6kd0x6",
+     "id": "t5rmvgq3qj7",
      "type": "headline",
      "x": 10,
      "y": 19,
@@ -6016,7 +5930,7 @@
      "maxSize": 84
     },
     {
-     "id": "3chmk5qq0x6",
+     "id": "hdy2whbcqj7",
      "type": "box",
      "x": 10,
      "y": 82,
@@ -6032,7 +5946,7 @@
      "frame": "none"
     },
     {
-     "id": "9kky321e0x6",
+     "id": "okvr81iuqj7",
      "type": "body",
      "x": 16,
      "y": 87,
@@ -6054,7 +5968,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "hkjtjdla0x6",
+     "id": "ms2xwll7qj7",
      "type": "headline",
      "x": 114,
      "y": 87,
@@ -6073,7 +5987,7 @@
      "fit": false
     },
     {
-     "id": "81cnsfkv0x6",
+     "id": "mawkl9rsqj7",
      "type": "headline",
      "x": 114,
      "y": 116.5,
@@ -6092,7 +6006,7 @@
      "fit": false
     },
     {
-     "id": "2pa1djuj0x6",
+     "id": "n56fswlgqj7",
      "type": "headline",
      "x": 114,
      "y": 131.9,
@@ -6111,7 +6025,7 @@
      "fit": false
     },
     {
-     "id": "wpqpzqso0x6",
+     "id": "tvt551eqqj7",
      "type": "headline",
      "x": 183,
      "y": 87,
@@ -6130,7 +6044,7 @@
      "fit": false
     },
     {
-     "id": "zml9fq760x6",
+     "id": "rfnzddf7qj7",
      "type": "headline",
      "x": 183,
      "y": 116.5,
@@ -6149,7 +6063,7 @@
      "fit": false
     },
     {
-     "id": "q7m3ak2t0x6",
+     "id": "woeujet9qj7",
      "type": "headline",
      "x": 183,
      "y": 131.9,
@@ -6168,7 +6082,7 @@
      "fit": false
     },
     {
-     "id": "1w1ey2qv0x6",
+     "id": "z1fznnsmqj7",
      "type": "headline",
      "x": 256,
      "y": 87,
@@ -6187,7 +6101,7 @@
      "fit": false
     },
     {
-     "id": "9n67grj10x6",
+     "id": "a824wlz1qj7",
      "type": "headline",
      "x": 256,
      "y": 116.5,
@@ -6206,7 +6120,7 @@
      "fit": false
     },
     {
-     "id": "obr90fva0x6",
+     "id": "5jp3ashzqj7",
      "type": "headline",
      "x": 256,
      "y": 131.9,
@@ -6225,7 +6139,7 @@
      "fit": false
     },
     {
-     "id": "fs6dnwlh0x6",
+     "id": "crve5tg5qj7",
      "type": "headline",
      "x": 10,
      "y": 158.8,
@@ -6244,7 +6158,7 @@
      "fit": false
     },
     {
-     "id": "anydr1zd0x6",
+     "id": "hxgb92f4qj7",
      "type": "body",
      "x": 19,
      "y": 161,
@@ -6268,7 +6182,7 @@
      "weight": 700
     },
     {
-     "id": "kxecfzwd0x6",
+     "id": "d3hxuop6qj7",
      "type": "headline",
      "x": 165,
      "y": 158.8,
@@ -6287,7 +6201,7 @@
      "fit": false
     },
     {
-     "id": "v9ebfxq50x6",
+     "id": "qr89x93nqj7",
      "type": "body",
      "x": 174,
      "y": 161,
@@ -6311,7 +6225,7 @@
      "weight": 700
     },
     {
-     "id": "7427v8wx0x6",
+     "id": "mqrhg5k7qj7",
      "type": "headline",
      "x": 245,
      "y": 158.8,
@@ -6330,7 +6244,7 @@
      "fit": false
     },
     {
-     "id": "du228v5w0x6",
+     "id": "nzosumpgqj7",
      "type": "body",
      "x": 254,
      "y": 161,
@@ -6354,7 +6268,7 @@
      "weight": 700
     },
     {
-     "id": "2au9s0l50x6",
+     "id": "8jnwlr76qj7",
      "type": "rule",
      "x": 10,
      "y": 236.5,
@@ -6368,7 +6282,7 @@
      "weight": 1.2
     },
     {
-     "id": "tpw1tqq10x6",
+     "id": "6hwz2mudqj7",
      "type": "headline",
      "x": 10,
      "y": 239.3,
@@ -6387,14 +6301,14 @@
      "fit": false
     },
     {
-     "id": "73qw1hgm0x6",
+     "id": "3w8k9dpfqj7",
      "type": "body",
      "x": 19,
      "y": 241.5,
      "w": 303,
      "h": 12.6,
      "locked": false,
-     "text": "Find that red number below, and read the line with the number you said.",
+     "text": "Find that red number below, and read the line with the number you said. So: question 21, and you say 3. That makes 24. Go to list 27, line 3.",
      "size": 12.6,
      "leading": 1.32,
      "columns": 1,
@@ -6411,7 +6325,7 @@
      "weight": 700
     },
     {
-     "id": "2cp02f8l0x6",
+     "id": "mzt848xoqj7",
      "type": "headline",
      "x": 10,
      "y": 173,
@@ -6430,7 +6344,7 @@
      "fit": false
     },
     {
-     "id": "y7no1d5b0x6",
+     "id": "w7s9zbbnqj7",
      "type": "headline",
      "x": 26,
      "y": 173,
@@ -6449,7 +6363,7 @@
      "fit": false
     },
     {
-     "id": "j938byyl0x6",
+     "id": "o0anm4m2qj7",
      "type": "headline",
      "x": 10,
      "y": 185,
@@ -6468,7 +6382,7 @@
      "fit": false
     },
     {
-     "id": "30d9vvq70x6",
+     "id": "32erv4n9qj7",
      "type": "headline",
      "x": 26,
      "y": 185,
@@ -6487,7 +6401,7 @@
      "fit": false
     },
     {
-     "id": "fmidus460x6",
+     "id": "ntmsx9btqj7",
      "type": "headline",
      "x": 10,
      "y": 197,
@@ -6506,7 +6420,7 @@
      "fit": false
     },
     {
-     "id": "r4i7x36n0x6",
+     "id": "phdd62wiqj7",
      "type": "headline",
      "x": 26,
      "y": 197,
@@ -6525,7 +6439,7 @@
      "fit": false
     },
     {
-     "id": "qeijf5ds0x6",
+     "id": "j1wk8u48qj7",
      "type": "headline",
      "x": 10,
      "y": 209,
@@ -6544,7 +6458,7 @@
      "fit": false
     },
     {
-     "id": "ukb20owz0x6",
+     "id": "ncltqvr1qj7",
      "type": "headline",
      "x": 26,
      "y": 209,
@@ -6563,7 +6477,7 @@
      "fit": false
     },
     {
-     "id": "80dq1pbw0x6",
+     "id": "spmh8j63qj7",
      "type": "headline",
      "x": 10,
      "y": 221,
@@ -6582,7 +6496,7 @@
      "fit": false
     },
     {
-     "id": "yqirlblu0x6",
+     "id": "4y5gqrbyqj7",
      "type": "headline",
      "x": 26,
      "y": 221,
@@ -6601,7 +6515,7 @@
      "fit": false
     },
     {
-     "id": "6i43kixy0x6",
+     "id": "1dknhy4mqj7",
      "type": "box",
      "x": 165,
      "y": 174.5,
@@ -6617,7 +6531,7 @@
      "frame": "none"
     },
     {
-     "id": "h4yfuml60x6",
+     "id": "joyo79j7qj7",
      "type": "headline",
      "x": 166.5,
      "y": 175.8,
@@ -6636,7 +6550,7 @@
      "fit": false
     },
     {
-     "id": "j1v5i3wj0x6",
+     "id": "ph6cvxfeqj7",
      "type": "headline",
      "x": 178,
      "y": 175.8,
@@ -6655,7 +6569,7 @@
      "fit": false
     },
     {
-     "id": "wsd1io550x6",
+     "id": "lw7c06dwqj7",
      "type": "box",
      "x": 196.8,
      "y": 174.5,
@@ -6671,7 +6585,7 @@
      "frame": "none"
     },
     {
-     "id": "nhffu5p20x6",
+     "id": "i57r1vp9qj7",
      "type": "headline",
      "x": 198.3,
      "y": 175.8,
@@ -6690,7 +6604,7 @@
      "fit": false
     },
     {
-     "id": "hrxjyvcj0x6",
+     "id": "guz4y4f8qj7",
      "type": "headline",
      "x": 209.8,
      "y": 175.8,
@@ -6709,7 +6623,7 @@
      "fit": false
     },
     {
-     "id": "l84hr8560x6",
+     "id": "tiqqx4deqj7",
      "type": "box",
      "x": 228.6,
      "y": 174.5,
@@ -6725,7 +6639,7 @@
      "frame": "none"
     },
     {
-     "id": "eafyvlgk0x6",
+     "id": "w36j4ht0qj7",
      "type": "headline",
      "x": 230.1,
      "y": 175.8,
@@ -6744,7 +6658,7 @@
      "fit": false
     },
     {
-     "id": "qza275t60x6",
+     "id": "gjezg319qj7",
      "type": "headline",
      "x": 241.6,
      "y": 175.8,
@@ -6763,7 +6677,7 @@
      "fit": false
     },
     {
-     "id": "ukeh4zi70x6",
+     "id": "dkzrtfenqj7",
      "type": "box",
      "x": 260.4,
      "y": 174.5,
@@ -6779,7 +6693,7 @@
      "frame": "none"
     },
     {
-     "id": "tkd8qnva0x6",
+     "id": "lc4ze6ueqj7",
      "type": "headline",
      "x": 261.9,
      "y": 175.8,
@@ -6798,7 +6712,7 @@
      "fit": false
     },
     {
-     "id": "py987oli0x6",
+     "id": "2j2bc5fdqj7",
      "type": "headline",
      "x": 273.4,
      "y": 175.8,
@@ -6817,7 +6731,7 @@
      "fit": false
     },
     {
-     "id": "9nncm79d0x6",
+     "id": "fhvj1cnsqj7",
      "type": "box",
      "x": 292.2,
      "y": 174.5,
@@ -6833,7 +6747,7 @@
      "frame": "none"
     },
     {
-     "id": "29xi3v6u0x6",
+     "id": "hojjol3fqj7",
      "type": "headline",
      "x": 293.7,
      "y": 175.8,
@@ -6852,7 +6766,7 @@
      "fit": false
     },
     {
-     "id": "1tqzs1sp0x6",
+     "id": "6r4sg3puqj7",
      "type": "headline",
      "x": 305.2,
      "y": 175.8,
@@ -6871,7 +6785,7 @@
      "fit": false
     },
     {
-     "id": "s7j5tjk70x6",
+     "id": "x54d05t5qj7",
      "type": "box",
      "x": 165,
      "y": 189.3,
@@ -6887,7 +6801,7 @@
      "frame": "none"
     },
     {
-     "id": "tpo2rgdp0x6",
+     "id": "hx0643cxqj7",
      "type": "headline",
      "x": 166.5,
      "y": 190.60000000000002,
@@ -6906,7 +6820,7 @@
      "fit": false
     },
     {
-     "id": "ze3ylhh90x6",
+     "id": "nswylnkbqj7",
      "type": "headline",
      "x": 178,
      "y": 190.60000000000002,
@@ -6925,7 +6839,7 @@
      "fit": false
     },
     {
-     "id": "696zu0jf0x6",
+     "id": "lbilyv94qj7",
      "type": "box",
      "x": 196.8,
      "y": 189.3,
@@ -6941,7 +6855,7 @@
      "frame": "none"
     },
     {
-     "id": "5ty8w9k40x6",
+     "id": "1ongply6qj7",
      "type": "headline",
      "x": 198.3,
      "y": 190.60000000000002,
@@ -6960,7 +6874,7 @@
      "fit": false
     },
     {
-     "id": "jkn4hno40x6",
+     "id": "qrgwd492qj7",
      "type": "headline",
      "x": 209.8,
      "y": 190.60000000000002,
@@ -6979,7 +6893,7 @@
      "fit": false
     },
     {
-     "id": "e1jagqe60x6",
+     "id": "xcht77n7qj7",
      "type": "box",
      "x": 228.6,
      "y": 189.3,
@@ -6995,7 +6909,7 @@
      "frame": "none"
     },
     {
-     "id": "4hg029f90x6",
+     "id": "ciwh66izqj7",
      "type": "headline",
      "x": 230.1,
      "y": 190.60000000000002,
@@ -7014,7 +6928,7 @@
      "fit": false
     },
     {
-     "id": "6vp0dn0c0x6",
+     "id": "lcv5ys1vqj7",
      "type": "headline",
      "x": 241.6,
      "y": 190.60000000000002,
@@ -7033,7 +6947,7 @@
      "fit": false
     },
     {
-     "id": "oxcdsyfu0x6",
+     "id": "494eri9sqj7",
      "type": "box",
      "x": 260.4,
      "y": 189.3,
@@ -7049,7 +6963,7 @@
      "frame": "none"
     },
     {
-     "id": "ava0alww0x6",
+     "id": "az0zdx8tqj7",
      "type": "headline",
      "x": 261.9,
      "y": 190.60000000000002,
@@ -7068,7 +6982,7 @@
      "fit": false
     },
     {
-     "id": "bu6rbb0o0x6",
+     "id": "uwx3msx8qj7",
      "type": "headline",
      "x": 273.4,
      "y": 190.60000000000002,
@@ -7087,7 +7001,7 @@
      "fit": false
     },
     {
-     "id": "smhjiqex0x6",
+     "id": "8f91rrbiqj7",
      "type": "box",
      "x": 292.2,
      "y": 189.3,
@@ -7103,7 +7017,7 @@
      "frame": "none"
     },
     {
-     "id": "956zlxx30x6",
+     "id": "lqyqm2b2qj7",
      "type": "headline",
      "x": 293.7,
      "y": 190.60000000000002,
@@ -7122,7 +7036,7 @@
      "fit": false
     },
     {
-     "id": "tij7t7yu0x6",
+     "id": "vdogc5ctqj7",
      "type": "headline",
      "x": 305.2,
      "y": 190.60000000000002,
@@ -7141,7 +7055,7 @@
      "fit": false
     },
     {
-     "id": "vbpjb3s50x6",
+     "id": "cv2ga6w9qj7",
      "type": "box",
      "x": 165,
      "y": 204.1,
@@ -7157,7 +7071,7 @@
      "frame": "none"
     },
     {
-     "id": "f85ep2xj0x6",
+     "id": "924kjtm4qj7",
      "type": "headline",
      "x": 166.5,
      "y": 205.4,
@@ -7176,7 +7090,7 @@
      "fit": false
     },
     {
-     "id": "06e2zfi60x6",
+     "id": "vohx8124qj7",
      "type": "headline",
      "x": 178,
      "y": 205.4,
@@ -7195,7 +7109,7 @@
      "fit": false
     },
     {
-     "id": "tyjye4ur0x6",
+     "id": "xhk3rrelqj7",
      "type": "box",
      "x": 196.8,
      "y": 204.1,
@@ -7211,7 +7125,7 @@
      "frame": "none"
     },
     {
-     "id": "jea95a600x6",
+     "id": "of8q87hdqj7",
      "type": "headline",
      "x": 198.3,
      "y": 205.4,
@@ -7230,7 +7144,7 @@
      "fit": false
     },
     {
-     "id": "ei337an40x6",
+     "id": "3wxx18ptqj7",
      "type": "headline",
      "x": 209.8,
      "y": 205.4,
@@ -7249,7 +7163,7 @@
      "fit": false
     },
     {
-     "id": "2z3fiu1w0x6",
+     "id": "mkk9i2ndqj7",
      "type": "box",
      "x": 228.6,
      "y": 204.1,
@@ -7265,7 +7179,7 @@
      "frame": "none"
     },
     {
-     "id": "fyulggub0x6",
+     "id": "ov4qkgotqj7",
      "type": "headline",
      "x": 230.1,
      "y": 205.4,
@@ -7284,7 +7198,7 @@
      "fit": false
     },
     {
-     "id": "gml32gcv0x6",
+     "id": "equ1f0ajqj7",
      "type": "headline",
      "x": 241.6,
      "y": 205.4,
@@ -7303,7 +7217,7 @@
      "fit": false
     },
     {
-     "id": "wyoaz3zd0x6",
+     "id": "iwq5514kqj7",
      "type": "box",
      "x": 260.4,
      "y": 204.1,
@@ -7319,7 +7233,7 @@
      "frame": "none"
     },
     {
-     "id": "y2r36jw10x6",
+     "id": "pinauazmqj7",
      "type": "headline",
      "x": 261.9,
      "y": 205.4,
@@ -7338,7 +7252,7 @@
      "fit": false
     },
     {
-     "id": "65b8l53w0x6",
+     "id": "p2korydqqj7",
      "type": "headline",
      "x": 273.4,
      "y": 205.4,
@@ -7357,7 +7271,7 @@
      "fit": false
     },
     {
-     "id": "6dv6yfoz0x6",
+     "id": "50ydm0pvqj7",
      "type": "box",
      "x": 292.2,
      "y": 204.1,
@@ -7373,7 +7287,7 @@
      "frame": "none"
     },
     {
-     "id": "w18j20xv0x6",
+     "id": "wmsm05xwqj7",
      "type": "headline",
      "x": 293.7,
      "y": 205.4,
@@ -7392,7 +7306,7 @@
      "fit": false
     },
     {
-     "id": "i5wj1qqh0x6",
+     "id": "xj2r899gqj7",
      "type": "headline",
      "x": 305.2,
      "y": 205.4,
@@ -7411,7 +7325,7 @@
      "fit": false
     },
     {
-     "id": "x651ay9i0x6",
+     "id": "x5hn5k31qj7",
      "type": "box",
      "x": 165,
      "y": 218.9,
@@ -7427,7 +7341,7 @@
      "frame": "none"
     },
     {
-     "id": "iethpet50x6",
+     "id": "13w9rnqrqj7",
      "type": "headline",
      "x": 166.5,
      "y": 220.20000000000002,
@@ -7446,7 +7360,7 @@
      "fit": false
     },
     {
-     "id": "nbj64g700x6",
+     "id": "4pv7de76qj7",
      "type": "headline",
      "x": 178,
      "y": 220.20000000000002,
@@ -7465,7 +7379,7 @@
      "fit": false
     },
     {
-     "id": "wu0gh33b0x6",
+     "id": "u7zyy0quqj7",
      "type": "box",
      "x": 196.8,
      "y": 218.9,
@@ -7481,7 +7395,7 @@
      "frame": "none"
     },
     {
-     "id": "xs0w6e6b0x6",
+     "id": "2wxer8ptqj7",
      "type": "headline",
      "x": 198.3,
      "y": 220.20000000000002,
@@ -7500,7 +7414,7 @@
      "fit": false
     },
     {
-     "id": "l2lbsp1d0x6",
+     "id": "7010esaoqj7",
      "type": "headline",
      "x": 209.8,
      "y": 220.20000000000002,
@@ -7519,7 +7433,7 @@
      "fit": false
     },
     {
-     "id": "3u2s7uxd0x6",
+     "id": "7bvx0fpmqj7",
      "type": "box",
      "x": 228.6,
      "y": 218.9,
@@ -7535,7 +7449,7 @@
      "frame": "none"
     },
     {
-     "id": "9a90tioq0x6",
+     "id": "xshewxktqj7",
      "type": "headline",
      "x": 230.1,
      "y": 220.20000000000002,
@@ -7554,7 +7468,7 @@
      "fit": false
     },
     {
-     "id": "pub68our0x6",
+     "id": "9njh9xccqj7",
      "type": "headline",
      "x": 241.6,
      "y": 220.20000000000002,
@@ -7573,7 +7487,7 @@
      "fit": false
     },
     {
-     "id": "a5ohvmsx0x6",
+     "id": "ix1bp4q1qj7",
      "type": "box",
      "x": 260.4,
      "y": 218.9,
@@ -7589,7 +7503,7 @@
      "frame": "none"
     },
     {
-     "id": "z3s34c0k0x6",
+     "id": "js4d7kztqj7",
      "type": "headline",
      "x": 261.9,
      "y": 220.20000000000002,
@@ -7608,7 +7522,7 @@
      "fit": false
     },
     {
-     "id": "xgsa3zno0x6",
+     "id": "zx4yk7k1qj7",
      "type": "headline",
      "x": 273.4,
      "y": 220.20000000000002,
@@ -7627,7 +7541,7 @@
      "fit": false
     },
     {
-     "id": "1hm2l5pw0x6",
+     "id": "13ycubaiqj7",
      "type": "box",
      "x": 292.2,
      "y": 218.9,
@@ -7643,7 +7557,7 @@
      "frame": "none"
     },
     {
-     "id": "wvlx2qzz0x6",
+     "id": "8tvfydikqj7",
      "type": "headline",
      "x": 293.7,
      "y": 220.20000000000002,
@@ -7662,7 +7576,7 @@
      "fit": false
     },
     {
-     "id": "3h8ln2tf0x6",
+     "id": "jhu580stqj7",
      "type": "headline",
      "x": 305.2,
      "y": 220.20000000000002,
@@ -7681,7 +7595,7 @@
      "fit": false
     },
     {
-     "id": "9u2xnanw0x6",
+     "id": "p3l2nje3qj7",
      "type": "headline",
      "x": 10,
      "y": 251.4,
@@ -7700,7 +7614,7 @@
      "fit": false
     },
     {
-     "id": "sput3t0b0x6",
+     "id": "rp4px7iuqj7",
      "type": "body",
      "x": 25.2,
      "y": 252.1,
@@ -7724,7 +7638,7 @@
      "weight": 700
     },
     {
-     "id": "f6gtcd5p0x6",
+     "id": "dn37w1pjqj7",
      "type": "body",
      "x": 31.3,
      "y": 252,
@@ -7747,7 +7661,7 @@
      "hyphens": false
     },
     {
-     "id": "304n3wxk0x6",
+     "id": "o69bd4hxqj7",
      "type": "body",
      "x": 25.2,
      "y": 269.3332664,
@@ -7771,7 +7685,7 @@
      "weight": 700
     },
     {
-     "id": "v9zq9v2s0x6",
+     "id": "1eltcpxhqj7",
      "type": "body",
      "x": 31.3,
      "y": 269.2332664,
@@ -7794,7 +7708,7 @@
      "hyphens": false
     },
     {
-     "id": "0n0j62h70x6",
+     "id": "16668mh8qj7",
      "type": "rule",
      "x": 10,
      "y": 280.94072586666664,
@@ -7808,7 +7722,7 @@
      "weight": 0.5
     },
     {
-     "id": "bpyppc3y0x6",
+     "id": "5dcm4qt1qj7",
      "type": "headline",
      "x": 10,
      "y": 281.5260077333333,
@@ -7827,7 +7741,7 @@
      "fit": false
     },
     {
-     "id": "67iut9qs0x6",
+     "id": "zd0satcnqj7",
      "type": "body",
      "x": 25.2,
      "y": 282.22600773333335,
@@ -7851,7 +7765,7 @@
      "weight": 700
     },
     {
-     "id": "01n6pr780x6",
+     "id": "d041p16sqj7",
      "type": "body",
      "x": 31.3,
      "y": 282.1260077333333,
@@ -7874,7 +7788,7 @@
      "hyphens": false
     },
     {
-     "id": "f2l270oo0x6",
+     "id": "ude1gql8qj7",
      "type": "body",
      "x": 25.2,
      "y": 299.45927413333334,
@@ -7898,7 +7812,7 @@
      "weight": 700
     },
     {
-     "id": "zau4tb0p0x6",
+     "id": "7imsfiuaqj7",
      "type": "body",
      "x": 31.3,
      "y": 299.3592741333333,
@@ -7921,7 +7835,7 @@
      "hyphens": false
     },
     {
-     "id": "3lrpm09m0x6",
+     "id": "8hsy6t1dqj7",
      "type": "rule",
      "x": 10,
      "y": 311.06673359999996,
@@ -7935,7 +7849,7 @@
      "weight": 0.5
     },
     {
-     "id": "3hig2em70x6",
+     "id": "ulv8fb1zqj7",
      "type": "headline",
      "x": 10,
      "y": 311.6520154666666,
@@ -7954,7 +7868,7 @@
      "fit": false
     },
     {
-     "id": "kw62zpr90x6",
+     "id": "09nah2mbqj7",
      "type": "body",
      "x": 25.2,
      "y": 312.35201546666667,
@@ -7978,7 +7892,7 @@
      "weight": 700
     },
     {
-     "id": "hsufi7x10x6",
+     "id": "6q7m2sv4qj7",
      "type": "body",
      "x": 31.3,
      "y": 312.25201546666665,
@@ -8001,7 +7915,7 @@
      "hyphens": false
     },
     {
-     "id": "9xtp3hk20x6",
+     "id": "2aazpw1eqj7",
      "type": "body",
      "x": 25.2,
      "y": 324.0741930666667,
@@ -8025,7 +7939,7 @@
      "weight": 700
     },
     {
-     "id": "y3litmmg0x6",
+     "id": "uas7sehwqj7",
      "type": "body",
      "x": 31.3,
      "y": 323.97419306666666,
@@ -8048,7 +7962,7 @@
      "hyphens": false
     },
     {
-     "id": "xf24xx7p0x7",
+     "id": "ui828oq7qj7",
      "type": "body",
      "x": 25.2,
      "y": 335.7963706666667,
@@ -8072,7 +7986,7 @@
      "weight": 700
     },
     {
-     "id": "2sjvgsdu0x7",
+     "id": "svw9s7c9qj7",
      "type": "body",
      "x": 31.3,
      "y": 335.69637066666667,
@@ -8095,7 +8009,7 @@
      "hyphens": false
     },
     {
-     "id": "61ltdn3h0x7",
+     "id": "vyevwvieqj7",
      "type": "body",
      "x": 25.2,
      "y": 347.5185482666667,
@@ -8119,7 +8033,7 @@
      "weight": 700
     },
     {
-     "id": "mtuk3niq0x7",
+     "id": "ruvfvy7sqj7",
      "type": "body",
      "x": 31.3,
      "y": 347.4185482666667,
@@ -8142,7 +8056,7 @@
      "hyphens": false
     },
     {
-     "id": "0tkg1xpl0x7",
+     "id": "qf408a2eqj7",
      "type": "rule",
      "x": 10,
      "y": 364.6370965333333,
@@ -8156,7 +8070,7 @@
      "weight": 0.5
     },
     {
-     "id": "gvtj6m5v0x7",
+     "id": "4rxf0bfmqj7",
      "type": "headline",
      "x": 10,
      "y": 365.22237839999997,
@@ -8175,7 +8089,7 @@
      "fit": false
     },
     {
-     "id": "ej9hr17x0x7",
+     "id": "cg2cfjvgqj7",
      "type": "body",
      "x": 25.2,
      "y": 365.9223784,
@@ -8199,7 +8113,7 @@
      "weight": 700
     },
     {
-     "id": "f5ho14fk0x7",
+     "id": "nxco88ttqj7",
      "type": "body",
      "x": 31.3,
      "y": 365.8223784,
@@ -8222,7 +8136,7 @@
      "hyphens": false
     },
     {
-     "id": "ez9n4vug0x7",
+     "id": "pa7kpcljqj7",
      "type": "body",
      "x": 25.2,
      "y": 383.1556448,
@@ -8246,7 +8160,7 @@
      "weight": 700
     },
     {
-     "id": "h9f4q48p0x7",
+     "id": "v0use90zqj7",
      "type": "body",
      "x": 31.3,
      "y": 383.0556448,
@@ -8269,7 +8183,7 @@
      "hyphens": false
     },
     {
-     "id": "ete5z28i0x7",
+     "id": "b625fwerqj7",
      "type": "body",
      "x": 25.2,
      "y": 394.8778224,
@@ -8293,7 +8207,7 @@
      "weight": 700
     },
     {
-     "id": "tjcljqeq0x7",
+     "id": "1evovvdnqj7",
      "type": "body",
      "x": 31.3,
      "y": 394.7778224,
@@ -8316,7 +8230,7 @@
      "hyphens": false
     },
     {
-     "id": "ybeepszm0x7",
+     "id": "ybp9xdhrqj7",
      "type": "headline",
      "x": 73.1,
      "y": 251.4,
@@ -8335,7 +8249,7 @@
      "fit": false
     },
     {
-     "id": "1au929kz0x7",
+     "id": "h8n31bamqj7",
      "type": "body",
      "x": 88.3,
      "y": 252.1,
@@ -8359,7 +8273,7 @@
      "weight": 700
     },
     {
-     "id": "lmowml1w0x7",
+     "id": "8eq6k7zgqj7",
      "type": "body",
      "x": 94.39999999999999,
      "y": 252,
@@ -8382,7 +8296,7 @@
      "hyphens": false
     },
     {
-     "id": "jg8meszs0x7",
+     "id": "n43zmlzqqj7",
      "type": "body",
      "x": 88.3,
      "y": 269.3332664,
@@ -8406,7 +8320,7 @@
      "weight": 700
     },
     {
-     "id": "zni5hjwo0x7",
+     "id": "mngo9mt2qj8",
      "type": "body",
      "x": 94.39999999999999,
      "y": 269.2332664,
@@ -8429,7 +8343,7 @@
      "hyphens": false
     },
     {
-     "id": "7e60iabu0x7",
+     "id": "gh1b0dojqj8",
      "type": "body",
      "x": 88.3,
      "y": 292.07762160000004,
@@ -8453,7 +8367,7 @@
      "weight": 700
     },
     {
-     "id": "z7n6qua90x7",
+     "id": "ha9ldhq5qj8",
      "type": "body",
      "x": 94.39999999999999,
      "y": 291.9776216,
@@ -8476,7 +8390,7 @@
      "hyphens": false
     },
     {
-     "id": "jzrtyhun0x7",
+     "id": "8is8w1jsqj8",
      "type": "rule",
      "x": 73.1,
      "y": 306.5572921333333,
@@ -8490,7 +8404,7 @@
      "weight": 0.5
     },
     {
-     "id": "hcmujl220x7",
+     "id": "rw9mcgm4qj8",
      "type": "headline",
      "x": 73.1,
      "y": 310.01478506666666,
@@ -8509,7 +8423,7 @@
      "fit": false
     },
     {
-     "id": "nj6c1nxa0x7",
+     "id": "str8f2c5qj8",
      "type": "body",
      "x": 88.3,
      "y": 310.7147850666667,
@@ -8533,7 +8447,7 @@
      "weight": 700
     },
     {
-     "id": "oxa4f6vk0x7",
+     "id": "49e9aenhqj8",
      "type": "body",
      "x": 94.39999999999999,
      "y": 310.6147850666667,
@@ -8556,7 +8470,7 @@
      "hyphens": false
     },
     {
-     "id": "ih7lyb840x7",
+     "id": "tbgsy1b3qj8",
      "type": "body",
      "x": 88.3,
      "y": 333.45914026666674,
@@ -8580,7 +8494,7 @@
      "weight": 700
     },
     {
-     "id": "l5qqzbph0x7",
+     "id": "zrd2xddsqj8",
      "type": "body",
      "x": 94.39999999999999,
      "y": 333.3591402666667,
@@ -8603,7 +8517,7 @@
      "hyphens": false
     },
     {
-     "id": "3hvixhwk0x7",
+     "id": "i2jukyxgqj8",
      "type": "body",
      "x": 88.3,
      "y": 345.18131786666675,
@@ -8627,7 +8541,7 @@
      "weight": 700
     },
     {
-     "id": "5138ccp40x7",
+     "id": "r74mkcfzqj8",
      "type": "body",
      "x": 94.39999999999999,
      "y": 345.0813178666667,
@@ -8650,7 +8564,7 @@
      "hyphens": false
     },
     {
-     "id": "l7vwxlff0x7",
+     "id": "hlheu5rmqj8",
      "type": "rule",
      "x": 73.1,
      "y": 354.14989959999997,
@@ -8664,7 +8578,7 @@
      "weight": 0.5
     },
     {
-     "id": "n84is78d0x7",
+     "id": "0tr7ds50qj8",
      "type": "headline",
      "x": 73.1,
      "y": 357.6073925333333,
@@ -8683,7 +8597,7 @@
      "fit": false
     },
     {
-     "id": "lvzn0pre0x7",
+     "id": "6wtm6w2yqj8",
      "type": "body",
      "x": 88.3,
      "y": 358.30739253333337,
@@ -8707,7 +8621,7 @@
      "weight": 700
     },
     {
-     "id": "zk3xpksb0x7",
+     "id": "lstxxidbqj8",
      "type": "body",
      "x": 94.39999999999999,
      "y": 358.20739253333335,
@@ -8730,7 +8644,7 @@
      "hyphens": false
     },
     {
-     "id": "fuy6noss0x7",
+     "id": "t6ybc23iqj8",
      "type": "body",
      "x": 88.3,
      "y": 375.54065893333336,
@@ -8754,7 +8668,7 @@
      "weight": 700
     },
     {
-     "id": "4wb0qkh00x7",
+     "id": "qgh1aoivqj8",
      "type": "body",
      "x": 94.39999999999999,
      "y": 375.44065893333334,
@@ -8777,7 +8691,7 @@
      "hyphens": false
     },
     {
-     "id": "9w7ztcv80x7",
+     "id": "ae2p5b6nqj8",
      "type": "rule",
      "x": 73.1,
      "y": 390.0203294666666,
@@ -8791,7 +8705,7 @@
      "weight": 0.5
     },
     {
-     "id": "itv9hbwa0x7",
+     "id": "qubua12aqj8",
      "type": "headline",
      "x": 73.1,
      "y": 393.4778224,
@@ -8810,7 +8724,7 @@
      "fit": false
     },
     {
-     "id": "p84n2p5s0x7",
+     "id": "76durs3fqj8",
      "type": "body",
      "x": 88.3,
      "y": 394.1778224,
@@ -8834,7 +8748,7 @@
      "weight": 700
     },
     {
-     "id": "830q9tce0x7",
+     "id": "3s4s3f40qj8",
      "type": "body",
      "x": 94.39999999999999,
      "y": 394.0778224,
@@ -8857,7 +8771,7 @@
      "hyphens": false
     },
     {
-     "id": "u1a5hgzd0x7",
+     "id": "bpzew9e7qj8",
      "type": "body",
      "x": 88.3,
      "y": 400.38891120000005,
@@ -8881,7 +8795,7 @@
      "weight": 700
     },
     {
-     "id": "w4y4am360x7",
+     "id": "b91jixy2qj8",
      "type": "body",
      "x": 94.39999999999999,
      "y": 400.28891120000003,
@@ -8904,7 +8818,7 @@
      "hyphens": false
     },
     {
-     "id": "9o7k2h2g0x7",
+     "id": "dttp98knqj8",
      "type": "headline",
      "x": 136.2,
      "y": 251.4,
@@ -8923,7 +8837,7 @@
      "fit": false
     },
     {
-     "id": "m7rrjmbe0x7",
+     "id": "qbo9pf4pqj8",
      "type": "body",
      "x": 151.39999999999998,
      "y": 252.1,
@@ -8947,7 +8861,7 @@
      "weight": 700
     },
     {
-     "id": "p43k5w0z0x7",
+     "id": "ye49cmxtqj8",
      "type": "body",
      "x": 157.5,
      "y": 252,
@@ -8970,7 +8884,7 @@
      "hyphens": false
     },
     {
-     "id": "k9eqa8oz0x7",
+     "id": "x2qusakkqj8",
      "type": "body",
      "x": 151.39999999999998,
      "y": 263.82217760000003,
@@ -8994,7 +8908,7 @@
      "weight": 700
     },
     {
-     "id": "s6uuvxgi0x7",
+     "id": "6xx8dpyeqj8",
      "type": "body",
      "x": 157.5,
      "y": 263.7221776,
@@ -9017,7 +8931,7 @@
      "hyphens": false
     },
     {
-     "id": "rz30dm1m0x7",
+     "id": "fpot0udhqj8",
      "type": "body",
      "x": 151.39999999999998,
      "y": 275.54435520000004,
@@ -9041,7 +8955,7 @@
      "weight": 700
     },
     {
-     "id": "cayed11a0x7",
+     "id": "27lnnssgqj8",
      "type": "body",
      "x": 157.5,
      "y": 275.4443552,
@@ -9064,7 +8978,7 @@
      "hyphens": false
     },
     {
-     "id": "35rkfc3y0x7",
+     "id": "1sm1he34qj8",
      "type": "body",
      "x": 151.39999999999998,
      "y": 292.77762160000003,
@@ -9088,7 +9002,7 @@
      "weight": 700
     },
     {
-     "id": "gq84owbn0x7",
+     "id": "ijykzz3kqj8",
      "type": "body",
      "x": 157.5,
      "y": 292.6776216,
@@ -9111,7 +9025,7 @@
      "hyphens": false
     },
     {
-     "id": "3pk1ib3i0x7",
+     "id": "a09e5nryqj8",
      "type": "rule",
      "x": 136.2,
      "y": 306.23049419999995,
@@ -9125,7 +9039,7 @@
      "weight": 0.5
     },
     {
-     "id": "naufdau10x7",
+     "id": "ni9nvkbmqj8",
      "type": "headline",
      "x": 136.2,
      "y": 308.66118919999997,
@@ -9144,7 +9058,7 @@
      "fit": false
     },
     {
-     "id": "yy2pp4vv0x7",
+     "id": "6ezbvw6aqj8",
      "type": "body",
      "x": 151.39999999999998,
      "y": 309.3611892,
@@ -9168,7 +9082,7 @@
      "weight": 700
     },
     {
-     "id": "d10mx5yx0x7",
+     "id": "yltabrqtqj8",
      "type": "body",
      "x": 157.5,
      "y": 309.2611892,
@@ -9191,7 +9105,7 @@
      "hyphens": false
     },
     {
-     "id": "2fa0wv970x7",
+     "id": "4hd7yr75qj8",
      "type": "body",
      "x": 151.39999999999998,
      "y": 326.5944556,
@@ -9215,7 +9129,7 @@
      "weight": 700
     },
     {
-     "id": "zolmh8m50x7",
+     "id": "qeirdelhqj8",
      "type": "body",
      "x": 157.5,
      "y": 326.4944556,
@@ -9238,7 +9152,7 @@
      "hyphens": false
     },
     {
-     "id": "a4dfa24f0x7",
+     "id": "6pqs4xxvqj8",
      "type": "body",
      "x": 151.39999999999998,
      "y": 338.3166332,
@@ -9262,7 +9176,7 @@
      "weight": 700
     },
     {
-     "id": "2xwt0fq30x7",
+     "id": "cyaqqzsjqj8",
      "type": "body",
      "x": 157.5,
      "y": 338.2166332,
@@ -9285,7 +9199,7 @@
      "hyphens": false
     },
     {
-     "id": "mey1oic50x7",
+     "id": "b048ftbaqj8",
      "type": "rule",
      "x": 136.2,
      "y": 357.2805946,
@@ -9299,7 +9213,7 @@
      "weight": 0.5
     },
     {
-     "id": "jps8k7f80x7",
+     "id": "oqhj93chqj8",
      "type": "headline",
      "x": 136.2,
      "y": 359.7112896,
@@ -9318,7 +9232,7 @@
      "fit": false
     },
     {
-     "id": "4w7mluko0x7",
+     "id": "9mmt0wg3qj8",
      "type": "body",
      "x": 151.39999999999998,
      "y": 360.41128960000003,
@@ -9342,7 +9256,7 @@
      "weight": 700
     },
     {
-     "id": "w9lld8ja0x7",
+     "id": "lb4j5jkmqj8",
      "type": "body",
      "x": 157.5,
      "y": 360.3112896,
@@ -9365,7 +9279,7 @@
      "hyphens": false
     },
     {
-     "id": "cfikq1ix0x7",
+     "id": "v5gcrxi9qj8",
      "type": "body",
      "x": 151.39999999999998,
      "y": 372.13346720000004,
@@ -9389,7 +9303,7 @@
      "weight": 700
     },
     {
-     "id": "2s3vwzq20x7",
+     "id": "vxpnw16mqj8",
      "type": "body",
      "x": 157.5,
      "y": 372.0334672,
@@ -9412,7 +9326,7 @@
      "hyphens": false
     },
     {
-     "id": "mp5x2dbk0x7",
+     "id": "3uec76jsqj8",
      "type": "body",
      "x": 151.39999999999998,
      "y": 389.36673360000003,
@@ -9436,7 +9350,7 @@
      "weight": 700
     },
     {
-     "id": "cwdrl09q0x7",
+     "id": "ttxzxw61qj8",
      "type": "body",
      "x": 157.5,
      "y": 389.2667336,
@@ -9459,7 +9373,7 @@
      "hyphens": false
     },
     {
-     "id": "p1w38nrg0x7",
+     "id": "784dbux9qj8",
      "type": "headline",
      "x": 199.3,
      "y": 251.4,
@@ -9478,7 +9392,7 @@
      "fit": false
     },
     {
-     "id": "bcd2557x0x7",
+     "id": "r5o94p8xqj8",
      "type": "body",
      "x": 214.5,
      "y": 252.1,
@@ -9502,7 +9416,7 @@
      "weight": 700
     },
     {
-     "id": "9mtoxp410x7",
+     "id": "1e8xtfjyqj8",
      "type": "body",
      "x": 220.60000000000002,
      "y": 252,
@@ -9525,7 +9439,7 @@
      "hyphens": false
     },
     {
-     "id": "bc84jpef0x7",
+     "id": "3jozh2p7qj8",
      "type": "body",
      "x": 214.5,
      "y": 269.3332664,
@@ -9549,7 +9463,7 @@
      "weight": 700
     },
     {
-     "id": "5w6mhinf0x7",
+     "id": "fiesght0qj8",
      "type": "body",
      "x": 220.60000000000002,
      "y": 269.2332664,
@@ -9572,7 +9486,7 @@
      "hyphens": false
     },
     {
-     "id": "ii7jogyt0x7",
+     "id": "b4a9yyq8qj8",
      "type": "rule",
      "x": 199.3,
      "y": 283.9296036,
@@ -9586,7 +9500,7 @@
      "weight": 0.5
     },
     {
-     "id": "r8l9oudg0x7",
+     "id": "thd1bjq5qj8",
      "type": "headline",
      "x": 199.3,
      "y": 287.5037632,
@@ -9605,7 +9519,7 @@
      "fit": false
     },
     {
-     "id": "fyl1lkmt0x7",
+     "id": "bmok3ebiqj8",
      "type": "body",
      "x": 214.5,
      "y": 288.2037632,
@@ -9629,7 +9543,7 @@
      "weight": 700
     },
     {
-     "id": "0u6nf9vp0x7",
+     "id": "v7rp7jrlqj8",
      "type": "body",
      "x": 220.60000000000002,
      "y": 288.1037632,
@@ -9652,7 +9566,7 @@
      "hyphens": false
     },
     {
-     "id": "5nxu3pqd0x7",
+     "id": "tjgkx3ylqj8",
      "type": "rule",
      "x": 199.3,
      "y": 308.3111892,
@@ -9666,7 +9580,7 @@
      "weight": 0.5
     },
     {
-     "id": "mex27dz30x7",
+     "id": "7mjxvkqrqj8",
      "type": "headline",
      "x": 199.3,
      "y": 311.8853488,
@@ -9685,7 +9599,7 @@
      "fit": false
     },
     {
-     "id": "ggbqc9oy0x7",
+     "id": "agnmau3vqj8",
      "type": "body",
      "x": 214.5,
      "y": 312.5853488,
@@ -9709,7 +9623,7 @@
      "weight": 700
     },
     {
-     "id": "dxv6my9m0x7",
+     "id": "u9meyn4fqj8",
      "type": "body",
      "x": 220.60000000000002,
      "y": 312.4853488,
@@ -9732,7 +9646,7 @@
      "hyphens": false
     },
     {
-     "id": "ntuoy7w90x7",
+     "id": "gl19shq3qj8",
      "type": "body",
      "x": 214.5,
      "y": 324.30752640000003,
@@ -9756,7 +9670,7 @@
      "weight": 700
     },
     {
-     "id": "3xhrv7gf0x7",
+     "id": "tw0f8cnyqj8",
      "type": "body",
      "x": 220.60000000000002,
      "y": 324.2075264,
@@ -9779,7 +9693,7 @@
      "hyphens": false
     },
     {
-     "id": "gnr85k8m0x7",
+     "id": "24vmyq1bqj8",
      "type": "body",
      "x": 214.5,
      "y": 341.5407928,
@@ -9803,7 +9717,7 @@
      "weight": 700
     },
     {
-     "id": "le4wabx60x7",
+     "id": "e5xckqdoqj8",
      "type": "body",
      "x": 220.60000000000002,
      "y": 341.4407928,
@@ -9826,7 +9740,7 @@
      "hyphens": false
     },
     {
-     "id": "rfimihhy0x7",
+     "id": "9gftg081qj8",
      "type": "body",
      "x": 214.5,
      "y": 358.7740592,
@@ -9850,7 +9764,7 @@
      "weight": 700
     },
     {
-     "id": "w3ggyc640x7",
+     "id": "v9x9e5tuqj8",
      "type": "body",
      "x": 220.60000000000002,
      "y": 358.6740592,
@@ -9873,7 +9787,7 @@
      "hyphens": false
     },
     {
-     "id": "z0xuxmkn0x7",
+     "id": "st0f5ofiqj8",
      "type": "rule",
      "x": 199.3,
      "y": 378.8814852,
@@ -9887,7 +9801,7 @@
      "weight": 0.5
     },
     {
-     "id": "23sw6r1p0x7",
+     "id": "woqqd0mqqj8",
      "type": "headline",
      "x": 199.3,
      "y": 382.45564479999996,
@@ -9906,7 +9820,7 @@
      "fit": false
     },
     {
-     "id": "amiumpx10x7",
+     "id": "s6err7rzqj8",
      "type": "body",
      "x": 214.5,
      "y": 383.1556448,
@@ -9930,7 +9844,7 @@
      "weight": 700
     },
     {
-     "id": "xcmq9lx70x7",
+     "id": "gg1pvh6lqj8",
      "type": "body",
      "x": 220.60000000000002,
      "y": 383.0556448,
@@ -9953,7 +9867,7 @@
      "hyphens": false
     },
     {
-     "id": "k8xjl6q60x7",
+     "id": "248t50qeqj8",
      "type": "body",
      "x": 214.5,
      "y": 394.8778224,
@@ -9977,7 +9891,7 @@
      "weight": 700
     },
     {
-     "id": "aawnrmxc0x7",
+     "id": "euzpzolaqj8",
      "type": "body",
      "x": 220.60000000000002,
      "y": 394.7778224,
@@ -10000,7 +9914,7 @@
      "hyphens": false
     },
     {
-     "id": "7mkmeve90x7",
+     "id": "sxzb6lufqj8",
      "type": "headline",
      "x": 262.4,
      "y": 251.4,
@@ -10019,7 +9933,7 @@
      "fit": false
     },
     {
-     "id": "zwgfrrwo0x7",
+     "id": "i3nxii3mqj8",
      "type": "body",
      "x": 277.59999999999997,
      "y": 252.1,
@@ -10043,7 +9957,7 @@
      "weight": 700
     },
     {
-     "id": "hje6onyd0x7",
+     "id": "8tsekiexqj8",
      "type": "body",
      "x": 283.7,
      "y": 252,
@@ -10066,7 +9980,7 @@
      "hyphens": false
     },
     {
-     "id": "qi1cv4qd0x7",
+     "id": "gqh8vuzkqj8",
      "type": "body",
      "x": 277.59999999999997,
      "y": 263.82217760000003,
@@ -10090,7 +10004,7 @@
      "weight": 700
     },
     {
-     "id": "yeif27nz0x7",
+     "id": "ylvl4t1sqj8",
      "type": "body",
      "x": 283.7,
      "y": 263.7221776,
@@ -10113,7 +10027,7 @@
      "hyphens": false
     },
     {
-     "id": "ttc3axrp0x7",
+     "id": "4ibm4dcvqj8",
      "type": "body",
      "x": 277.59999999999997,
      "y": 281.055444,
@@ -10137,7 +10051,7 @@
      "weight": 700
     },
     {
-     "id": "ehgnbflz0x7",
+     "id": "60uip7vkqj8",
      "type": "body",
      "x": 283.7,
      "y": 280.955444,
@@ -10160,7 +10074,7 @@
      "hyphens": false
     },
     {
-     "id": "gp9zvsv10x7",
+     "id": "ajmid3g8qj8",
      "type": "rule",
      "x": 262.4,
      "y": 298.8040579,
@@ -10174,7 +10088,7 @@
      "weight": 0.5
     },
     {
-     "id": "nm0mhdmo0x7",
+     "id": "rm20h623qj8",
      "type": "headline",
      "x": 262.4,
      "y": 300.0194054,
@@ -10193,7 +10107,7 @@
      "fit": false
     },
     {
-     "id": "cx68ma9m0x7",
+     "id": "qc6wzeutqj8",
      "type": "body",
      "x": 277.59999999999997,
      "y": 300.7194054,
@@ -10217,7 +10131,7 @@
      "weight": 700
     },
     {
-     "id": "jikqmfgm0x7",
+     "id": "5juvdjs8qj8",
      "type": "body",
      "x": 283.7,
      "y": 300.6194054,
@@ -10240,7 +10154,7 @@
      "hyphens": false
     },
     {
-     "id": "v40qnr0a0x7",
+     "id": "i0pfcs2sqj8",
      "type": "body",
      "x": 277.59999999999997,
      "y": 317.9526718,
@@ -10264,7 +10178,7 @@
      "weight": 700
     },
     {
-     "id": "2gpx7kwu0x7",
+     "id": "5p4ksj2qqj8",
      "type": "body",
      "x": 283.7,
      "y": 317.8526718,
@@ -10287,7 +10201,7 @@
      "hyphens": false
     },
     {
-     "id": "qg5plln90x7",
+     "id": "qiixhzoeqj8",
      "type": "rule",
      "x": 262.4,
      "y": 330.1901969,
@@ -10301,7 +10215,7 @@
      "weight": 0.5
     },
     {
-     "id": "1b51z0n40x7",
+     "id": "bjyrus3gqj8",
      "type": "headline",
      "x": 262.4,
      "y": 331.4055444,
@@ -10320,7 +10234,7 @@
      "fit": false
     },
     {
-     "id": "93ufadql0x7",
+     "id": "ampvwx0eqj8",
      "type": "body",
      "x": 277.59999999999997,
      "y": 332.10554440000004,
@@ -10344,7 +10258,7 @@
      "weight": 700
     },
     {
-     "id": "jpb1jnjv0x7",
+     "id": "lflbwsp5qj8",
      "type": "body",
      "x": 283.7,
      "y": 332.0055444,
@@ -10367,7 +10281,7 @@
      "hyphens": false
     },
     {
-     "id": "2kanr0oz0x7",
+     "id": "p45qmuugqj8",
      "type": "rule",
      "x": 262.4,
      "y": 344.3430695,
@@ -10381,7 +10295,7 @@
      "weight": 0.5
     },
     {
-     "id": "usmr3u270x7",
+     "id": "d3u8gi7uqj8",
      "type": "headline",
      "x": 262.4,
      "y": 345.558417,
@@ -10400,7 +10314,7 @@
      "fit": false
     },
     {
-     "id": "2zhbfnn90x7",
+     "id": "n8o2z07nqj8",
      "type": "body",
      "x": 277.59999999999997,
      "y": 346.25841700000007,
@@ -10424,7 +10338,7 @@
      "weight": 700
     },
     {
-     "id": "acq3rb330x7",
+     "id": "94gu5b3vqj8",
      "type": "body",
      "x": 283.7,
      "y": 346.15841700000004,
@@ -10447,7 +10361,7 @@
      "hyphens": false
     },
     {
-     "id": "38sokcqx0x7",
+     "id": "o16ieu30qj8",
      "type": "rule",
      "x": 262.4,
      "y": 358.49594210000004,
@@ -10461,7 +10375,7 @@
      "weight": 0.5
     },
     {
-     "id": "861rg4710x7",
+     "id": "i0tle7mkqj8",
      "type": "headline",
      "x": 262.4,
      "y": 359.71128960000004,
@@ -10480,7 +10394,7 @@
      "fit": false
     },
     {
-     "id": "ub8s4p2h0x7",
+     "id": "2hcgd0boqj8",
      "type": "body",
      "x": 277.59999999999997,
      "y": 360.4112896000001,
@@ -10504,7 +10418,7 @@
      "weight": 700
     },
     {
-     "id": "1dhng5ic0x7",
+     "id": "epflcsa9qj8",
      "type": "body",
      "x": 283.7,
      "y": 360.31128960000007,
@@ -10527,7 +10441,7 @@
      "hyphens": false
     },
     {
-     "id": "49n133uz0x7",
+     "id": "ldyl52nzqj8",
      "type": "body",
      "x": 277.59999999999997,
      "y": 377.6445560000001,
@@ -10551,7 +10465,7 @@
      "weight": 700
     },
     {
-     "id": "mhk0vs790x7",
+     "id": "cje5t2ewqj8",
      "type": "body",
      "x": 283.7,
      "y": 377.54455600000006,
@@ -10574,7 +10488,7 @@
      "hyphens": false
     },
     {
-     "id": "1fquv7pq0x7",
+     "id": "gro7eiv6qj8",
      "type": "body",
      "x": 277.59999999999997,
      "y": 389.3667336000001,
@@ -10598,7 +10512,7 @@
      "weight": 700
     },
     {
-     "id": "u2tom7930x7",
+     "id": "a2sixbu8qj8",
      "type": "body",
      "x": 283.7,
      "y": 389.26673360000007,
@@ -10621,7 +10535,7 @@
      "hyphens": false
     },
     {
-     "id": "77kurg7q0x7",
+     "id": "e2sieca4qj8",
      "type": "rule",
      "x": 10,
      "y": 410,
@@ -10635,7 +10549,7 @@
      "weight": 1.2
     },
     {
-     "id": "03cijxu50x7",
+     "id": "3fgb3ik2qj8",
      "type": "headline",
      "x": 10,
      "y": 414,
@@ -10654,14 +10568,14 @@
      "fit": false
     },
     {
-     "id": "5tav17xp0x7",
+     "id": "qghc77paqj8",
      "type": "body",
      "x": 10,
      "y": 428,
      "w": 78,
      "h": 37,
      "locked": false,
-     "text": "Four lines from pages 8 and 9. Put them in order of age, and do not turn back.\nAnd one of the fifty answers above makes no sense. A copyist slipped, centuries ago. Which?",
+     "text": "Four lines from pages 8 and 9. Put them in order of age, and do not turn back.\nAnd one of the fifty answers above answers the wrong question. A copyist slipped, centuries ago. Which?",
      "size": 12.6,
      "leading": 1.26,
      "columns": 1,
@@ -10676,7 +10590,7 @@
      "color": "ink"
     },
     {
-     "id": "enimigo50x7",
+     "id": "v0wrdrjvqj8",
      "type": "headline",
      "x": 96,
      "y": 427.5,
@@ -10695,7 +10609,7 @@
      "fit": false
     },
     {
-     "id": "nsg10tqf0x7",
+     "id": "s56l15u1qj8",
      "type": "headline",
      "x": 248,
      "y": 414,
@@ -10714,7 +10628,7 @@
      "fit": false
     },
     {
-     "id": "m7j1f6jn0x7",
+     "id": "m0b4rxepqj8",
      "type": "image",
      "x": 248,
      "y": 428,
@@ -10735,7 +10649,7 @@
      "naturalH": 1433
     },
     {
-     "id": "24jqa9ya0x9",
+     "id": "xpt8w50rqja",
      "type": "body",
      "x": 248,
      "y": 459,
@@ -10761,10 +10675,10 @@
    ]
   },
   {
-   "id": "ar2bxird0xe",
+   "id": "heqosejkqjf",
    "blocks": [
     {
-     "id": "sbjne6vl0x9",
+     "id": "6tc0keqkqja",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -10780,7 +10694,7 @@
      "color": "ink"
     },
     {
-     "id": "ybvzuukk0x9",
+     "id": "682zsx8jqja",
      "type": "headline",
      "x": 10,
      "y": 18,
@@ -10799,16 +10713,16 @@
      "fit": false
     },
     {
-     "id": "otjij8on0x9",
+     "id": "tm9nc7faqja",
      "type": "body",
      "x": 10,
-     "y": 36,
+     "y": 34,
      "w": 74,
-     "h": 26,
+     "h": 24,
      "locked": false,
      "text": "Every story comes from a record that you can look up. Where a record gives only one side, we say so.",
      "size": 12,
-     "leading": 1.29,
+     "leading": 1.27,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -10822,10 +10736,10 @@
      "hyphens": false
     },
     {
-     "id": "4bburpvm0x9",
+     "id": "yxe2b819qja",
      "type": "rule",
      "x": 10,
-     "y": 69,
+     "y": 60,
      "w": 74,
      "h": 1,
      "locked": false,
@@ -10836,16 +10750,16 @@
      "weight": 0.6
     },
     {
-     "id": "c3ocyein0x9",
+     "id": "ut6m8lkwqja",
      "type": "body",
      "x": 10,
-     "y": 73.5,
+     "y": 63.5,
      "w": 13,
-     "h": 7.2422552,
+     "h": 7.0274,
      "locked": false,
      "text": "1, 2",
-     "size": 11.7,
-     "leading": 1.27,
+     "size": 11.4,
+     "leading": 1.25,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -10859,16 +10773,16 @@
      "weight": 700
     },
     {
-     "id": "nrdmplbn0x9",
+     "id": "owsdbi70qja",
      "type": "body",
      "x": 23,
-     "y": 73.5,
+     "y": 63.5,
      "w": 61,
-     "h": 22.9690208,
+     "h": 17.0822,
      "locked": false,
-     "text": "Muhammad Naguib’s memoir, 1984, with facsimiles of his letters; the newspaper Youm7, 2017.",
-     "size": 11.7,
-     "leading": 1.27,
+     "text": "Muhammad Naguib, “I Was President of Egypt”, 1984; the newspaper Youm7, 2017.",
+     "size": 11.4,
+     "leading": 1.25,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -10882,16 +10796,16 @@
      "hyphens": false
     },
     {
-     "id": "wdgrxz1b0x9",
+     "id": "eh1ax7d1qja",
      "type": "body",
      "x": 10,
-     "y": 96.6690208,
+     "y": 80.7822,
      "w": 13,
-     "h": 7.2422552,
+     "h": 7.0274,
      "locked": false,
      "text": "3",
-     "size": 11.7,
-     "leading": 1.27,
+     "size": 11.4,
+     "leading": 1.25,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -10905,16 +10819,16 @@
      "weight": 700
     },
     {
-     "id": "0g99fn6e0x9",
+     "id": "dih3q59zqja",
      "type": "body",
      "x": 23,
-     "y": 96.6690208,
+     "y": 80.7822,
      "w": 61,
-     "h": 28.211275999999998,
+     "h": 27.137,
      "locked": false,
-     "text": "The Cairo drug police report for 1939; Quatremère, 1845; al-Jabarti, who lived then; a slab of limestone in the British Museum, EA 5634; Hansard, 1968.",
-     "size": 11.7,
-     "leading": 1.27,
+     "text": "The Cairo drug police report for 1939; al-Jabarti, who lived then; Quatremère, 1845; a slab of limestone in the British Museum, EA 5634; Hansard, 1968.",
+     "size": 11.4,
+     "leading": 1.25,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -10928,16 +10842,16 @@
      "hyphens": false
     },
     {
-     "id": "d12hpbiy0x9",
+     "id": "fu4amskeqja",
      "type": "body",
      "x": 10,
-     "y": 125.0802968,
+     "y": 108.1192,
      "w": 13,
-     "h": 7.2422552,
+     "h": 7.0274,
      "locked": false,
      "text": "4, 5",
-     "size": 11.7,
-     "leading": 1.27,
+     "size": 11.4,
+     "leading": 1.25,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -10951,16 +10865,16 @@
      "weight": 700
     },
     {
-     "id": "c3w8mtti0x9",
+     "id": "wswhrl10qja",
      "type": "body",
      "x": 23,
-     "y": 125.0802968,
+     "y": 108.1192,
      "w": 61,
-     "h": 17.7267656,
+     "h": 17.0822,
      "locked": false,
      "text": "Ahmed Idris’s own words to Youm7; Maher Habbob, in the journal Dotawo, 2026.",
-     "size": 11.7,
-     "leading": 1.27,
+     "size": 11.4,
+     "leading": 1.25,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -10974,16 +10888,16 @@
      "hyphens": false
     },
     {
-     "id": "8cz2fjuq0x9",
+     "id": "1h42u7e1qja",
      "type": "body",
      "x": 10,
-     "y": 143.0070624,
+     "y": 125.40140000000001,
      "w": 13,
-     "h": 7.2422552,
+     "h": 7.0274,
      "locked": false,
      "text": "6",
-     "size": 11.7,
-     "leading": 1.27,
+     "size": 11.4,
+     "leading": 1.25,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -10997,16 +10911,16 @@
      "weight": 700
     },
     {
-     "id": "a2p3r3qd0x9",
+     "id": "3wsujaltqja",
      "type": "body",
      "x": 23,
-     "y": 143.0070624,
+     "y": 125.40140000000001,
      "w": 61,
-     "h": 12.4845104,
+     "h": 12.0548,
      "locked": false,
-     "text": "Nabawiyya Musa’s memoir, written for her own magazine.",
-     "size": 11.7,
-     "leading": 1.27,
+     "text": "Nabawiyya Musa, “My History, by My Pen”.",
+     "size": 11.4,
+     "leading": 1.25,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -11020,16 +10934,16 @@
      "hyphens": false
     },
     {
-     "id": "nsuixshn0x9",
+     "id": "24kelv8nqja",
      "type": "body",
      "x": 10,
-     "y": 155.6915728,
+     "y": 137.6562,
      "w": 13,
-     "h": 7.2422552,
+     "h": 7.0274,
      "locked": false,
      "text": "7",
-     "size": 11.7,
-     "leading": 1.27,
+     "size": 11.4,
+     "leading": 1.25,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -11043,16 +10957,16 @@
      "weight": 700
     },
     {
-     "id": "fwp7u1lt0x9",
+     "id": "c5191bgoqja",
      "type": "body",
      "x": 23,
-     "y": 155.6915728,
+     "y": 137.6562,
      "w": 61,
-     "h": 22.9690208,
+     "h": 22.1096,
      "locked": false,
      "text": "The twins’ petitions, now in London and Paris, as printed by Kenyon, Milligan and Brunet de Presle.",
-     "size": 11.7,
-     "leading": 1.27,
+     "size": 11.4,
+     "leading": 1.25,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -11066,16 +10980,16 @@
      "hyphens": false
     },
     {
-     "id": "3v6gb7t10x9",
+     "id": "gqgcm6kpqja",
      "type": "body",
      "x": 10,
-     "y": 178.8605936,
+     "y": 159.9658,
      "w": 13,
-     "h": 7.2422552,
+     "h": 7.0274,
      "locked": false,
      "text": "8, 9",
-     "size": 11.7,
-     "leading": 1.27,
+     "size": 11.4,
+     "leading": 1.25,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -11089,16 +11003,16 @@
      "weight": 700
     },
     {
-     "id": "6o601qle0x9",
+     "id": "6x3b6chuqja",
      "type": "body",
      "x": 23,
-     "y": 178.8605936,
+     "y": 159.9658,
      "w": 61,
-     "h": 49.1802968,
+     "h": 52.274,
      "locked": false,
-     "text": "The papyri that Grenfell and Hunt dug out of the rubbish heaps of Oxyrhynchus. The letters that Nelson’s fleet took in 1798. The papers of a synagogue, the Cairo Geniza, in Cambridge. And letters printed by Milligan, Griffith, Crum, Karabacek, Winlock and Khan.",
-     "size": 11.7,
-     "leading": 1.27,
+     "text": "The papyri that Grenfell and Hunt dug up, most of them from the rubbish heaps of Oxyrhynchus. The letters that Nelson’s fleet took in 1798. The papers of a synagogue, the Cairo Geniza, in Cambridge. And letters printed by Milligan, Griffith, Crum, Karabacek, Winlock and Khan.",
+     "size": 11.4,
+     "leading": 1.25,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -11112,16 +11026,16 @@
      "hyphens": false
     },
     {
-     "id": "ctthm9g50x9",
+     "id": "qtuaq1ayqja",
      "type": "body",
      "x": 10,
-     "y": 228.24089039999998,
+     "y": 212.4398,
      "w": 13,
-     "h": 7.2422552,
+     "h": 7.0274,
      "locked": false,
      "text": "10",
-     "size": 11.7,
-     "leading": 1.27,
+     "size": 11.4,
+     "leading": 1.25,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -11135,16 +11049,16 @@
      "weight": 700
     },
     {
-     "id": "ypw6ivme0x9",
+     "id": "ow8syr1mqja",
      "type": "body",
      "x": 23,
-     "y": 228.24089039999998,
+     "y": 212.4398,
      "w": 61,
-     "h": 17.7267656,
+     "h": 17.0822,
      "locked": false,
      "text": "Hafiz Najib’s Confessions, 1946, and the newspaper al-Mahrusa, 9 April 1916, as quoted there.",
-     "size": 11.7,
-     "leading": 1.27,
+     "size": 11.4,
+     "leading": 1.25,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -11158,16 +11072,16 @@
      "hyphens": false
     },
     {
-     "id": "syn8z62w0x9",
+     "id": "bjxnwivnqja",
      "type": "body",
      "x": 10,
-     "y": 246.167656,
+     "y": 229.72199999999998,
      "w": 13,
-     "h": 7.2422552,
+     "h": 7.0274,
      "locked": false,
      "text": "11",
-     "size": 11.7,
-     "leading": 1.27,
+     "size": 11.4,
+     "leading": 1.25,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -11181,16 +11095,16 @@
      "weight": 700
     },
     {
-     "id": "dedw1r490x9",
+     "id": "5dcfnsg2qja",
      "type": "body",
      "x": 23,
-     "y": 246.167656,
+     "y": 229.72199999999998,
      "w": 61,
-     "h": 12.4845104,
+     "h": 12.0548,
      "locked": false,
      "text": "Griffith, 1909. The papyrus is in Manchester.",
-     "size": 11.7,
-     "leading": 1.27,
+     "size": 11.4,
+     "leading": 1.25,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -11204,16 +11118,16 @@
      "hyphens": false
     },
     {
-     "id": "03523p4a0x9",
+     "id": "f3chpqlcqja",
      "type": "body",
      "x": 10,
-     "y": 258.8521664,
+     "y": 241.97679999999997,
      "w": 13,
-     "h": 7.2422552,
+     "h": 7.0274,
      "locked": false,
      "text": "12",
-     "size": 11.7,
-     "leading": 1.27,
+     "size": 11.4,
+     "leading": 1.25,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -11227,16 +11141,16 @@
      "weight": 700
     },
     {
-     "id": "z4wjizuq0x9",
+     "id": "2636t514qja",
      "type": "body",
      "x": 23,
-     "y": 258.8521664,
+     "y": 241.97679999999997,
      "w": 61,
-     "h": 22.9690208,
+     "h": 22.1096,
      "locked": false,
      "text": "Khaled Fahmy’s work in the state archives, 1998, and three men who were there: Wilde, Lane and the doctor Clot Bey.",
-     "size": 11.7,
-     "leading": 1.27,
+     "size": 11.4,
+     "leading": 1.25,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -11250,16 +11164,16 @@
      "hyphens": false
     },
     {
-     "id": "itbjisst0x9",
+     "id": "birc46exqja",
      "type": "body",
      "x": 10,
-     "y": 282.0211872,
+     "y": 264.28639999999996,
      "w": 13,
-     "h": 7.2422552,
+     "h": 7.0274,
      "locked": false,
      "text": "13",
-     "size": 11.7,
-     "leading": 1.27,
+     "size": 11.4,
+     "leading": 1.25,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -11273,16 +11187,16 @@
      "weight": 700
     },
     {
-     "id": "p8cd93q90x9",
+     "id": "k3ugqmozqja",
      "type": "body",
      "x": 23,
-     "y": 282.0211872,
+     "y": 264.28639999999996,
      "w": 61,
-     "h": 17.7267656,
+     "h": 17.0822,
      "locked": false,
      "text": "Her will and two more papers from the Geniza, through Princeton. Our translation.",
-     "size": 11.7,
-     "leading": 1.27,
+     "size": 11.4,
+     "leading": 1.25,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -11296,16 +11210,16 @@
      "hyphens": false
     },
     {
-     "id": "hkexnbol0x9",
+     "id": "zr522j00qja",
      "type": "body",
      "x": 10,
-     "y": 299.9479528,
+     "y": 281.56859999999995,
      "w": 13,
-     "h": 7.2422552,
+     "h": 7.0274,
      "locked": false,
      "text": "14",
-     "size": 11.7,
-     "leading": 1.27,
+     "size": 11.4,
+     "leading": 1.25,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -11319,16 +11233,16 @@
      "weight": 700
     },
     {
-     "id": "9v8mx3a80x9",
+     "id": "1x8zz8zaqja",
      "type": "body",
      "x": 23,
-     "y": 299.9479528,
+     "y": 281.56859999999995,
      "w": 61,
-     "h": 17.7267656,
+     "h": 17.0822,
      "locked": false,
      "text": "Edward Lane’s book on the Cairo of the 1830s; Grenfell and Hunt again.",
-     "size": 11.7,
-     "leading": 1.27,
+     "size": 11.4,
+     "leading": 1.25,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -11342,16 +11256,16 @@
      "hyphens": false
     },
     {
-     "id": "wms76to90x9",
+     "id": "827hmza3qja",
      "type": "body",
      "x": 10,
-     "y": 317.8747184,
+     "y": 298.85079999999994,
      "w": 13,
-     "h": 7.2422552,
+     "h": 7.0274,
      "locked": false,
      "text": "15",
-     "size": 11.7,
-     "leading": 1.27,
+     "size": 11.4,
+     "leading": 1.25,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -11365,16 +11279,16 @@
      "weight": 700
     },
     {
-     "id": "cw5dp2ia0x9",
+     "id": "wvkfrlbnqja",
      "type": "body",
      "x": 23,
-     "y": 317.8747184,
+     "y": 298.85079999999994,
      "w": 61,
-     "h": 17.7267656,
+     "h": 22.1096,
      "locked": false,
-     "text": "Hercher’s edition of the book, 1863, and the scrap printed by Grenfell and Hunt, 1916.",
-     "size": 11.7,
-     "leading": 1.27,
+     "text": "Hercher’s edition of the book, 1863, and the scrap printed by Grenfell and Hunt, 1916. “Am I to be sold?” is our translation.",
+     "size": 11.4,
+     "leading": 1.25,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -11388,16 +11302,16 @@
      "hyphens": false
     },
     {
-     "id": "bojocr7w0x9",
+     "id": "uokxhqh9qja",
      "type": "body",
      "x": 10,
-     "y": 335.801484,
+     "y": 321.1603999999999,
      "w": 13,
-     "h": 7.2422552,
+     "h": 7.0274,
      "locked": false,
      "text": "16",
-     "size": 11.7,
-     "leading": 1.27,
+     "size": 11.4,
+     "leading": 1.25,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -11411,16 +11325,16 @@
      "weight": 700
     },
     {
-     "id": "5tidmbb40x9",
+     "id": "rnkh2et7qja",
      "type": "body",
      "x": 23,
-     "y": 335.801484,
+     "y": 321.1603999999999,
      "w": 61,
-     "h": 12.4845104,
+     "h": 32.1644,
      "locked": false,
-     "text": "Ireland’s Bureau of Military History, statement 783.",
-     "size": 11.7,
-     "leading": 1.27,
+     "text": "Ireland’s Bureau of Military History, statement 783; Hansard, 12 December 1912; Captain Wynne’s letter, in O’Rourke, 1875; Shields and Fitzgerald on the storm, 1989.",
+     "size": 11.4,
+     "leading": 1.25,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -11434,16 +11348,16 @@
      "hyphens": false
     },
     {
-     "id": "zdcigu3g0x9",
+     "id": "gb79ei3nqja",
      "type": "body",
      "x": 10,
-     "y": 377,
+     "y": 370,
      "w": 74,
-     "h": 40,
+     "h": 38,
      "locked": false,
      "text": "Pictures. Pages 1, 2: Naguib’s memoir. 3: the drug police report. 4, 5: NASA, from the space station, 16 June 2020. 6: the cover of Musa’s memoir. 7: drawn after the Papyrus of Ani. 8, 9: Natural Earth. 11: Griffith’s plates. The other drawings are ours.",
      "size": 11,
-     "leading": 1.27,
+     "leading": 1.25,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -11457,10 +11371,10 @@
      "hyphens": false
     },
     {
-     "id": "ycg1fsmw0x9",
+     "id": "rexrnke9qja",
      "type": "rule",
      "x": 10,
-     "y": 419,
+     "y": 410,
      "w": 74,
      "h": 1,
      "locked": false,
@@ -11471,10 +11385,10 @@
      "weight": 0.6
     },
     {
-     "id": "y1w0jhko0x9",
+     "id": "hks8yrq5qja",
      "type": "body",
      "x": 10,
-     "y": 421.5,
+     "y": 412,
      "w": 74,
      "h": 6,
      "locked": false,
@@ -11494,7 +11408,7 @@
      "hyphens": false
     },
     {
-     "id": "jhu6ls0k0x9",
+     "id": "p7t4g9jvqja",
      "type": "image",
      "x": 10,
      "y": 428,
@@ -11515,7 +11429,7 @@
      "naturalH": 1433
     },
     {
-     "id": "hwm1ve590xc",
+     "id": "6gy3edi9qjd",
      "type": "box",
      "x": 94,
      "y": 18,
@@ -11531,14 +11445,14 @@
      "frame": "none"
     },
     {
-     "id": "hsm2vm870xc",
+     "id": "kp7lqy52qjd",
      "type": "headline",
      "x": 102,
      "y": 24,
      "w": 212,
-     "h": 154,
+     "h": 152,
      "locked": false,
-     "text": "“The newspapers …\nmade reference to\na naked player.\nI was the one\nthey referred to.”",
+     "text": "The papers wrote of\na naked player.\n“I was the one\nthey referred to.”",
      "size": 40,
      "align": "left",
      "font": "headline",
@@ -11548,10 +11462,10 @@
      "leading": 1.03,
      "color": "#ffffff",
      "fit": true,
-     "maxSize": 88
+     "maxSize": 104
     },
     {
-     "id": "44btor290xc",
+     "id": "qmkdhd62qjd",
      "type": "image",
      "x": 98,
      "y": 180,
@@ -11572,7 +11486,7 @@
      "naturalH": 6034
     },
     {
-     "id": "8ziellf20xe",
+     "id": "e6paptpnqjf",
      "type": "body",
      "x": 102,
      "y": 308,
@@ -11595,7 +11509,7 @@
      "hyphens": false
     },
     {
-     "id": "9zea096w0xe",
+     "id": "7x10vjo0qjf",
      "type": "headline",
      "x": 94,
      "y": 338,
@@ -11614,7 +11528,7 @@
      "fit": true
     },
     {
-     "id": "lhqmxm300xe",
+     "id": "t2p67jzlqjf",
      "type": "headline",
      "x": 94,
      "y": 379,
@@ -11633,7 +11547,7 @@
      "fit": false
     },
     {
-     "id": "htbbpivi0xe",
+     "id": "r30621t0qjf",
      "type": "body",
      "x": 94,
      "y": 393,
@@ -11655,7 +11569,7 @@
      "color": "ink"
     },
     {
-     "id": "79c0vzcf0xe",
+     "id": "uagqcvjwqjf",
      "type": "body",
      "x": 210,
      "y": 341,
@@ -11678,7 +11592,7 @@
      "hyphens": false
     },
     {
-     "id": "v3ps3ivh0xe",
+     "id": "biold46gqjf",
      "type": "headline",
      "x": 210,
      "y": 346,
@@ -11697,7 +11611,7 @@
      "fit": false
     },
     {
-     "id": "hda3rq340xe",
+     "id": "dykeulobqjf",
      "type": "headline",
      "x": 210,
      "y": 389,
@@ -11716,7 +11630,7 @@
      "fit": false
     },
     {
-     "id": "r3k9cnt90xe",
+     "id": "20z4aelgqjf",
      "type": "body",
      "x": 210,
      "y": 415,
@@ -11739,7 +11653,7 @@
      "hyphens": false
     },
     {
-     "id": "uuf3u32x0xe",
+     "id": "kvm0r4ooqjf",
      "type": "headline",
      "x": 210,
      "y": 426,
@@ -11758,7 +11672,7 @@
      "fit": false
     },
     {
-     "id": "mvn5pzxi0xe",
+     "id": "k0udfjr1qjf",
      "type": "body",
      "x": 210,
      "y": 451.5,
@@ -11785,6 +11699,6 @@
  ],
  "library": {
   "key": "002-egypt",
-  "revision": "2026-12-31T07:07:01Z"
+  "revision": "2026-12-31T07:25:27Z"
  }
 }

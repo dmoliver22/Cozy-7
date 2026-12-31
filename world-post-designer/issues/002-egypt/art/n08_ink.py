@@ -63,9 +63,13 @@ def path(g, o=0):
     for q in polys:
         for r in [q.exterior, *q.interiors]: d += 'M' + 'L'.join(f'{x - o:.2f} {y:.2f}' for x, y in r.coords[:-1]) + 'Z'
     return d
-PLACES = {'Alexandria': (31.20, 29.92), 'Cairo': (30.01, 31.23), 'Memphis': (29.87, 31.21), 'Karanis': (29.52, 30.90), 'Philadelphia': (29.45, 31.08), 'Fayum': (29.31, 30.84), 'El-Lahun': (29.24, 30.97), 'El-Hiba': (28.80, 30.92), 'Oxyrhynchus': (28.54, 30.66), 'Thebes': (25.73, 32.60), 'Kharga': (24.58, 30.72), 'Aswan': (24.09, 32.90)}
+PLACES = {'Alexandria': (31.20, 29.92), 'Cairo': (30.01, 31.23), 'Memphis': (29.87, 31.21), 'Karanis': (29.52, 30.90), 'Philadelphia': (29.45, 31.08), 'Fayum': (29.31, 30.84), 'El-Hiba': (28.80, 30.92), 'Oxyrhynchus': (28.54, 30.66), 'Thebes': (25.73, 32.60), 'Aswan': (24.09, 32.90)}
+LEAD = {'Karanis': (38.8, 170.2), 'Philadelphia': (38.8, 175.3), 'Fayum': (38.8, 180.3), 'Oxyrhynchus': (22.6, 211.3)}   # a hairline from the dot to its name, page 9 (names: poster/letters.mjs)
 def dots(o):
     r = ''
+    for n, (u, v) in LEAD.items():
+        x, y = P(*PLACES[n])
+        if o: r += f'<path d="M{x - o:.2f} {y:.2f}L{u} {v}" stroke="{INK}" stroke-width=".45"/>'
     for n, (a, b) in PLACES.items():
         x, y = P(a, b)
         if -3 < x - o < 335: r += f'<circle cx="{x - o:.2f}" cy="{y:.2f}" r="1.75" fill="{INK}" stroke="{CREAM}" stroke-width=".7"/>'
