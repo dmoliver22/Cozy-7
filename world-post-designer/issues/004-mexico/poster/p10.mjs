@@ -4,9 +4,9 @@ import { fol, head, set, text, note, pic, RED, INK, CREAM, WHITE } from '../../.
 export default [
   fol('On every door'),
   pic('m10-door', 10, 18, 312, 447),
-  head(['Estoy en huelga', 'y no pago renta'], 42, 45, 240, 92, { color: INK, leading: .98 }),
-  set(['“I am on strike and I pay no rent.”'], 42, 149, 240, 14, 35, { color: RED, align: 'center' }),
-  head(['They dragged their beds', '=into the street. Then half', 'the city stopped paying rent.'], 22, 190.5, 230, 79.5, { color: WHITE, leading: 1.0 }),
+  head(['Estoy en huelga', 'y no pago renta'], 46, 45, 240, 92, { color: INK, leading: .98 }),
+  set(['“I am on strike and I pay no rent.”'], 46, 149, 240, 14, 35, { color: RED, align: 'center' }),
+  set(['They dragged their beds', 'into the street. Then half', 'the city stopped paying rent.'], 22, 191, 240, 78, 58.5, { color: WHITE, leading: 1.12 }),
   pic('m10-whistle', 249, 175, 70, 90),
   text(['A room in the port of Veracruz had cost ten pesos a month. By 1922 it cost thirty or more, and often there was no water in the yard. On 27 February some eighty women were walking home from a speech about it when they met the man who collected the rent. They threw stones at him.',
     'A week later, at night, women who worked in the brothels carried what they had to rent out of their rooms, mattresses, chairs, all of it, and into the street. They meant to make a great bonfire. The police stopped them. But next morning it was in the paper, and yard after yard came out on strike. One yard was called Forget Me Not. Cards like this one went up on the doors.',

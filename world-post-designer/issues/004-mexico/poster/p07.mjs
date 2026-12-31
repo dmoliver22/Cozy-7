@@ -4,7 +4,7 @@ import { fol, flood, head, set, text, note, pic, INK, RED, CREAM, WHITE } from '
 export default [
   fol('Look up. This is what he saw'),
   flood(10, 18, 312, 447, INK), pic('m07-crater', 10, 18, 312, 447),
-  set(['Seven times', 'down a volcano', 'for Cortés. Cortés', 'took his villages.'], 45, 62, 230, 130, 79, { align: 'center', leading: 1.02 }),
+  set(['He went down a', 'volcano for Cortés,', 'seven times. Would', 'he do it again?'], 40, 62, 240, 130, 76, { align: 'center', leading: 1.02 }),
   text(['Ten in the morning, on the rim of Popocatépetl. Far below, the floor of the crater was burning. Five men had come up for sulphur; four could still stand. They had promised Hernán Cortés to bring it, or to stay up there dead. “Each one wished he had not come up.” They drew lots. The lot fell to Francisco Montaño.',
     'Mexico City had fallen, and Cortés had no gunpowder left. He was afraid that somebody would find out. Montaño had once climbed a volcano on Tenerife for the sake of climbing it. “I will better you among all the others,” Cortés promised him.',
     'Night caught them on the way up. They dug a hole in the warm sand and lay in it together, holding their noses against the stink. One man slid down a gully and stuck among the icicles. At sunrise the volcano threw out a burning stone as big as a jar. They stopped it with a blanket, and warmed themselves at it. Then one of them fell down and could not go on. Leave me, he said, and they did.',

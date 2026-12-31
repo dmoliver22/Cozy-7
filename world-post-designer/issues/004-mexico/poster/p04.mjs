@@ -4,7 +4,7 @@ import { fol, head, set, text, note, pic, INK, RED } from '../../../scripts/post
 const T = { size: 16.2, leading: 1.44, gutter: 7 };
 export default [
   fol('A long story. Bring something to eat.'),
-  set(['The train does not stop.'], 10, 16, 312, 38, 93),
+  set(['How do you feed a train'], 10, 15, 312, 42, 91),
   pic('m04-reach-L', 10, 58, 322, 206, { fold: true }),
   set(['“Give me your bread,', 'mother.”'], 22, 186, 190, 40, 47, { color: '#ffffff', leading: 1.0 }),
   text(['Bernarda had been sent out early for bread, on credit. She was about twenty. On the way home a goods train cut her off at the crossing, long and heavy and slow, and she stood there with the bag in her hands and waited for it to end.',

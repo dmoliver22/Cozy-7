@@ -37,3 +37,11 @@ Women who act: 2, 4–5, 10, 13 (and 3, 11). Death at the centre of: 2, 9, 12 (t
 12: twenty enslaved people sold by the town, never townspeople; two witnesses differ on who asked for a Virgin; money to Cortés; nobody has shown that it was paid; one side's witnesses only.
 13: no "very ugly but very good"; not "foundling"; not that the boys lie in the garden.
 14: "people said"; about 1626; one hostile witness; recipe contains nuts, and has not been cooked yet.
+
+
+## Changes while making it (31 December 2026)
+
+- Page 3 is led by Ángela Peralta, with the lithograph from her own album of 1875; the butterflies are second. Six stories as planned.
+- Page 5 carries twelve drawn water bottles instead of a photograph; the photograph can still take their place.
+- Page 11 is two coffins with the story under them; page 15 is black (a night sky of popcorn); page 16 is cream above, white below, with a shore and three ships (the cave was too close to the crater of page 7).
+- Headlines changed after the first cold read: pages 1 (small lines), 2, 3, 4 to 5, 6, 7, 8, 12, 13, 15 and 16.

@@ -3,7 +3,7 @@ import { fol, head, set, text, note, pic, rule, INK, RED } from '../../../script
 const T = { size: 16.2, leading: 1.34, gutter: 7 };
 export default [
   fol('How to feed a train'),
-  set(['They feed it anyway.'], 10, 16, 312, 38, 93),
+  set(['that will not stop?'], 10, 15, 312, 42, 91),
   pic('m04-reach-R', 0, 58, 322, 206, { fold: true }),
   set(['“They were hungrier', 'than I was.”'], 150, 116, 172, 40, 47, { color: '#ffffff', leading: 1.0 }),
   text(['So another daughter, Norma, went to the market in the next town with some photographs from an old camera, and asked for what it was going to throw away. Not one stall said no. The supermarket gave its old bread twice a week, if the women washed the baking trays and swept the stores.',
@@ -13,7 +13,6 @@ export default [
     'On the last wagon was the last man. Leonila had one bag left. He stretched, and she stretched. Their fingers just touched. He had it. It had all taken less than three minutes.',
     'Once a priest came to say Mass for them, at an altar beside the track. He was on his knees when Norma and her mother heard a whistle, far away, and looked at each other. It came again, nearer. The priest stopped. Was there any food for the travellers? Then he got up. “Everything must stop,” he said, “because Jesus is coming on that train, and he is hungry.”',
     'In 2013 Mexico gave the women its National Human Rights Award. Leonila died in 2025, aged eighty-nine. Fewer people come on the trains now, Norma said in 2026, sometimes not even twenty. Nobody can know beforehand. So they pack milk and biscuits, things that keep, and they listen for the whistle.'], 116.3, 273, 205.7, 108, 2, T),
-  // STAND-IN: File:Las Patronas, Veracruz.jpg, Pequeño mar, CC BY-SA 4.0, 6 April 2018 (asked from the user)
-  pic('m05-women', 116.3, 383, 205.7, 70),
-  note(['Lunch for the train: women of La Patrona beside the track, April 2018. Photograph: Pequeño mar, CC BY-SA 4.0. They told their story to María Guadalupe Vázquez Meza, for her university study of 2010.'], 116.3, 455, 205.7, 9, { size: 9.2, leading: 1.3 }),
+  pic('m05-bottles', 116.3, 382, 205.7, 72),
+  note(['Water for the train, tied by the necks in pairs. The women told their story to María Guadalupe Vázquez Meza, who wrote it down for the National University of Mexico in 2010. We tell it after her.'], 116.3, 455, 205.7, 9, { size: 9.2, leading: 1.3 }),
 ];

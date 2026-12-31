@@ -26,7 +26,7 @@ def corn(x, y, r):
             if q > r * .4 and r > 3.4: s += sw([(c + q * .45 * math.cos(t + sgn * (-.9 + k * .2)), e + q * .45 * math.sin(t + sgn * (-.9 + k * .2))) for k in range(8)], r * .045, INK)
         u = random.uniform(0, 6.28); s += P(Polygon([(x + r * (.24 * math.cos(v) * math.cos(u) - .13 * math.sin(v) * (1 + .5 * math.cos(v)) * math.sin(u)), y + r * (.24 * math.cos(v) * math.sin(u) + .13 * math.sin(v) * (1 + .5 * math.cos(v)) * math.cos(u))) for v in [k * .35 for k in range(18)]]))
     return s
-W, H = 312, 447; avoid = [box(0, 0, 118, 40), box(0, 38, 176, 72), box(0, 70, 152, 104), box(0, 102, 152, 143), box(5, 153, 307, 265), box(5, 270, 307, 445)]
+W, H = 312, 447; avoid = [box(0, 0, 118, 40), box(0, 38, 176, 72), box(0, 70, 150, 106), box(0, 102, 210, 143), box(5, 153, 307, 265), box(5, 270, 307, 445)]
 sky = [f'<path d="M0 0H{W}V{H}H0Z" fill="{INK}"/>']; S = []
 def lane(x, y): return math.exp(-((x * .42 + y - 168) / 46) ** 2)                 # a milky way, from upper right to lower left
 for r, n in ((13, 3), (9.5, 5), (6.6, 9), (4.4, 18), (2.9, 34), (1.9, 60), (1.1, 130), (.7, 230)):

@@ -22,7 +22,7 @@ console.log('p13 last column', c, 'ends', y.toFixed(1));
 export default [
   fol('The president’s wife, in her own words'),
   pic('m13-shirt', 10, 18, 312, 447),
-  head(['“What size are your shirts?”', '=she asked the president.'], 18, 21, 296, 58, { color: WHITE, leading: .99, align: 'center' }),
+  head(['“What size are your shirts?”', '=she wrote to the president.'], 18, 21, 296, 58, { color: WHITE, leading: .99, align: 'center' }),
   note(['Here the number', 'was unpicked.'], 240, 88, 62, 12, { size: 10.4, color: CREAM }),
   text(['A French army had taken Mexico’s capital, and President Benito Juárez was governing from the far north. Margarita Maza, his wife, was in New York with the children. Two of the boys had died within nine months.'], 37, 190, 116, 34, 1, { size: 13.4, leading: 1.3, indent: false, gap: 0 }),
   text(['In July 1867 the French were gone, and an American steamer brought her into the harbour of Veracruz by moonlight. They had three and a half years. When she died, on 2 January 1871, the president himself laid her in the coffin.'], 179, y + 7, 116, 60, 1, { size: 17.4, leading: 1.33, indent: false, gap: 0 }),

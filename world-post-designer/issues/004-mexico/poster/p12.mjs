@@ -4,7 +4,7 @@ import { fol, head, set, text, note, pic, rule, RED, WHITE } from '../../../scri
 const Y = 69, H = 246.2, D = { color: WHITE, align: 'center', leading: 1 };
 export default [
   fol('Exhibit five'),
-  head(['The town painted its bill for the', 'judges. Twenty people are on it.'], 10, 17, 312, 54, { leading: .98 }),
+  head(['This painting was evidence in court.', 'The twenty people in it had been sold.'], 10, 17, 312, 52, { leading: .98 }),
   pic('m12-sheet', 10, Y, 312, H),
   pic('m12-lines', 10, Y, 312, H),
   set(['1'], 81.2, Y + 208 - 3.9, 10, 8, 19, D), set(['2'], 144.8, Y + 41.6 - 3.9, 10, 8, 19, D), set(['3'], 167.1, Y + 133.1 - 3.9, 10, 8, 19, D),

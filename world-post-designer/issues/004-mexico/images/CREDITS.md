@@ -1,3 +1,34 @@
+# Issue 004 · Mexico, made again (Poster design): pictures
+
+Everything below is out of copyright by age, under a Creative Commons licence that allows commercial printing, or drawn by The World Post. Each file is made by the script of the same number in ../art/.
+
+| Page | File | What it is | From |
+|---|---|---|---|
+| 1 | m01-stone | half an avocado; on the stone the readable words of the first letter, in our hand | drawn by us; the words: Riva Palacio, El libro rojo, 1870 |
+| 2 | m02-banana, m02-1 to m02-5 | the pen in the banana; stone, lime leaf, pear, sponge cakes and rose, cheese | drawn by us |
+| 3 | m03-peralta | Ángela Peralta, lithograph by S. Hernández, printed by H. Iriarte; paper tint taken out, nothing in the face touched | Album musical de Ángela Peralta, Mexico City 1875; Gaylord Music Library, Washington University in St. Louis; archive.org/details/b10644908, Public Domain Mark |
+| 3 | p10-sky | monarch butterflies over the firs, Michoacán, December 2018; CC BY 4.0 | Carlos Domínguez-Rodríguez (see p10-sky.jpg below) |
+| 4, 5 | m04-reach-L, -R | the hands, the bag of bread, the train | drawn by us |
+| 5 | m05-bottles | twelve water bottles, tied by the necks in pairs | drawn by us, after the thesis of M. G. Vázquez Meza, p. 58 |
+| 6 | m06-feather | a rich feather, a cord, a precious stone | drawn by us |
+| 7 | m07-crater | the crater of Popocatépetl from inside | drawn by us |
+| 8, 9 | m08-map-L, -R | the land, the water, the hills and the road, in the signs of the maps of 1580; the shape of the land from Natural Earth (public domain) | drawn by us |
+| 10 | m10-door, m10-whistle | the door, the card, the whistle | drawn by us |
+| 11 | m11-coffins | two coffins and the window between | drawn by us |
+| 12 | m12-sheet, m12-lines | sheet 5 of the Huexotzinco Codex, 1531; the red lines are ours | Library of Congress, Harkness Collection, public domain |
+| 13 | m13-shirt | a shirt with its number unpicked | drawn by us |
+| 14 | m14-cup | the cup from above, and what goes into it | drawn by us |
+| 15 | m15-sky, m15-things | popcorn stars; twelve answers | drawn by us |
+| 16 | m16-shore | three ships and the lava shore | drawn by us |
+
+Asked from the owner, not needed for the issue to be whole: the portraits by Hermenegildo Bustos (Wikimedia Commons, public domain), two photographs of Las Patronas by Pequeño mar (CC BY-SA 4.0), one by JavierGM1 (CC BY-SA 4.0), Juventino Rosas (1894).
+
+No coat of arms, flag, coin, note, pyramid or museum piece held in Mexico is shown (research_notes/new-look/L-law-notes.md).
+
+---
+
+The list below belongs to the first version of this issue (Society design). Its pictures stay in this folder and are no longer sent to the designer.
+
 # Issue 004 · Mexico — picture credits
 
 Every picture in this folder meets the paper's rule. It is in the public domain, or under a Creative Commons licence that allows commercial printing (CC0 or CC BY; never NC or ND), or drawn for the issue from public-domain data. The files here are resized copies of the originals: about 300 DPI at the size of the frame they fill. The links go to the source pages, where the originals and the licence text live. Keep the credit line under each picture as printed. The CC BY pictures must keep the photographer's name and the licence in the credit.

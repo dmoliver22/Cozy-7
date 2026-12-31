@@ -27,7 +27,7 @@ o.append(f'<path d="M{x+3} {y+4}h{w}v{h}h-{w}z" fill="{INK}"/><path d="M{x} {y}h
 o.append(f'<circle cx="156" cy="{y+3.2}" r="3.4" fill="{INK}"/><circle cx="155" cy="{y+2.2}" r="1" fill="{WHITE}"/>')
 open(OUT + '/m10-door.svg', 'w').write(svg(W, H, o))
 # the whistle, on its own so that it can hang over the card's edge: 60 x 95 mm
-w2 = []; cord = [(30 + 7 * math.sin(t * 2.6) * t, 0 + 52 * t) for t in [i / 40 for i in range(41)]]
+w2 = []; cord = [(30 + 7 * math.sin(t * 2.6) * t - 9.6 * t, 0 + 48.5 * t) for t in [i / 40 for i in range(41)]]
 w2.append(line(cord, 2.2, INK)); w2.append(line(cord, .9, CREAM))
 g = f'<g transform="translate(33 68) rotate(14)">'
 g += f'<path d="M-6 -13.5H27V-1.5H12.6A13.5 13.5 0 1 1 -6 -13.5Z" fill="{CREAM}" stroke="{INK}" stroke-width="1.5" stroke-linejoin="round"/>'
