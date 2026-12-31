@@ -30,4 +30,4 @@ for r in (3,):
 rgb = rgb * (1 - s[..., None]) + col * s[..., None]
 al = np.asarray(Image.fromarray((sheet * 255).astype('uint8')).filter(ImageFilter.GaussianBlur(3)), 'float32'); al = ((al - 90) / 75).clip(0, 1) * 255
 im = Image.fromarray(np.dstack([rgb, al]).clip(0, 255).astype('uint8'), 'RGBA'); b = im.getchannel('A').getbbox(); im = im.crop(b); print('box', b, im.size, 'rows as part of the height', [round((v - b[1]) / im.height, 4) for v in ROWS])
-im.save(out + '/n11-petiese.png', dpi=(360, 360))
+im.quantize(200, method=Image.Quantize.FASTOCTREE, dither=Image.Dither.NONE).save(out + '/n11-petiese.png', dpi=(360, 360), optimize=True)                # a small palette: the file is a quarter of the size

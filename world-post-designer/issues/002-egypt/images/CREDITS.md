@@ -1,3 +1,30 @@
+# Issue 002 · Egypt, made again (Poster design): pictures
+
+Everything below is out of copyright by age or by law, free by its maker's rule (NASA), or drawn by The World Post. Each file is made by the script of the same number in ../art/; the sources it needs are in ../art/src/.
+
+| Page | File | What it is | From |
+|---|---|---|---|
+| 1, 2 | n01-cut, n02-man | President Naguib on a tour of the port of Alexandria, 1952–54, photographer not named: the picture with him cut out, and he alone, turned round, exactly behind the hole | Muhammad Naguib, Kuntu ra’isan li-Misr, 1984, p. 397, picture 3; screened again by us |
+| 2 | n02-two | Naguib and Nasser, 1954, photographer not named | same book, p. 400, picture 2; screened again by us |
+| 3 | n03-tin, n03-police | the tin from the camel, at its real size; the police round the camel | Central Narcotics Intelligence Bureau, Annual Report for the Year 1939, Cairo 1940, plate facing p. 46 |
+| 3 | n03-slips | ten slips of pigeon post | drawn by us |
+| 4, 5 | n04-lake-L, -R | Lake Nasser from the International Space Station, 16 June 2020 | NASA, iss063e028234; turned round, printed in one ink by us |
+| 6 | n06-nib | the broken pen | drawn by us; nobody described hers |
+| 7 | n07-isis, n07-nephthys | the two mourners | drawn by us over the Papyrus of Ani, plates 33 and 34, facsimile edited by E. A. Wallis Budge, 1913 |
+| 8, 9 | n08-ink-L, -R | the map of ink; coast, Nile and Red Sea from Natural Earth (public domain) | drawn by us |
+| 10 | n10-face | the frame of the portrait in words | drawn by us |
+| 11 | n11-petiese | Papyrus Rylands 9, column 2 | F. Ll. Griffith, Catalogue of the Demotic Papyri in the John Rylands Library, vol. I, 1909, plate XXIV; fibres and stains made pale and line 3 made red by us |
+| 12 | n12-hand | a right hand, life size | drawn by us |
+| 13 | n13-receipt | the paper of the bill | drawn by us |
+| 14 | n14-night | the drum, at the size Lane gives, and the burning coins | drawn by us |
+| 16 | n16-kit | a footballer’s clothes of about 1920 | drawn by us; no team’s |
+
+The old Egyptian photographs and the state report: published in Egypt; see research_notes/new-look for the terms. The two photographs of Naguib were taken before the end of 1954.
+
+---
+
+The list below belongs to the first version of this issue (Society design). Its pictures stay in this folder and are no longer sent to the designer.
+
 # Issue 002 · Egypt — picture credits
 
 Every picture in this folder is in the public domain, under a Creative Commons licence that allows commercial printing, or drawn for the issue from public-domain data. The files here are resized copies of the originals (about 300 DPI at the frame size they fill); the links go to the source pages where the originals and the licence text live. Keep the credit line in print for every CC BY and CC BY-SA picture: attribution is the condition of the licence.
