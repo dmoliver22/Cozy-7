@@ -1,0 +1,51 @@
+# Issue 002 · Egypt: third fact check
+
+31 December 2026. Only what changed after the second check was read. The text of that check (`review2/words`) was compared with the text as it stands (`final/words`, the same as `poster/`), and every changed sentence was read in its place on the page and in the proofs (`final/proofs`), then compared with its source on disk. No web use. Nothing but this file was changed.
+
+**Result: 1 WRONG, 4 STRETCHED, 4 UNCLEAR.** The two texts differ in 150 pieces (a piece is a sentence, or one line of a headline or a caption; a program counted them). 138 are right. The other 12 carry the nine findings below. Only the first is an error of fact. The heaviest after it are the captive's headline on page 3 and the stonemason on page 11.
+
+Short names are those of the earlier checks: `dl-A` to `dl-E` and `dl-M` are the folders under `/tmp/claude-0/s/504754327388/scratchpad/egypt/`. "Character" means the place in the text file.
+
+## 1. Findings
+
+| No. | Page | The words | What is wrong | Source | Correction, ready to print | How bad |
+|---|---|---|---|---|---|---|
+| 1 | 16 | Line "8, 9": "And letters printed by Milligan, Griffith, Crum, Karabacek, Winlock and Khan." | The letters that Griffith (El-Lahun) and Winlock (Thebes, 1950 BC) printed are no longer on pages 8 and 9. | `poster/letters.mjs`: 22 letters, none from the Kahun papyri or from Hekanakht | And letters printed by Milligan, Crum, Karabacek and Khan. | WRONG |
+| 2 | 3 | Headline: "A captive promised his owner a fortune to get to the ruler of Egypt." | He promised his owner nothing. He said that he had a bill of twenty purses to cash at the consul's, and the owner secretly meant to keep the money. The text under the headline tells it correctly, so the two disagree. | al-Jabarti, French edition, vol. VIII, p. 118 (dl-E/jab8.txt, about character 246,900): "il l'emporta dans l'intention d'encaisser la somme et de la garder pour lui" | A captive invented a / fortune, just to get / to the ruler of Egypt. | STRETCHED |
+| 3 | 11 | "They brought a stonemason to scrape our name from the stone. “Leave it,” said one of them about the last tablet." | There were two tablets. The mason was made to deface the first, all of it, not a name. The words were said about the second, by a priest, after the mason had said that his tools could not do it. "One of them" can be read as a mason. | Griffith, vol. III, pp. 102–103, column 18, lines 14–18 (dl-C/ryl3.txt, about characters 532,700 to 534,200): "made him deface the tablet which Peteêsi … had caused to be made"; "And a priest said, ‘Let it alone: behold, no man seeth it’" | They brought a stonemason to deface my forefather's tablet. “Leave it,” said a priest about the second one. (“Nobody sees it.” stays.) | STRETCHED |
+| 4 | 11 | "In my father's time the king's officer took away the temple's island and its corn." | True, but not the end of it. About half of the land was made good on the mainland, and the corn was remitted. | Griffith, p. 102, columns 17/20 to 18/4 (dl-C/ryl3.txt, about characters 529,900 to 530,700) | In my father's time the king's officer took away the temple's island and its corn. Only part of it came back. | STRETCHED, light |
+| 5 | 4 | "So the state had what it needed, a language to be heard and not read." | These are Idris's words to Sadat. The second time they stand as the paper's own statement about Nubian, which was written for centuries in the Middle Ages (finding 16 of the first check, 7 of the second). | dl-A/y7-last.html (تسمع ولا تقرأ) | So the state had what it needed, a language, as he said, to be heard and not read. | STRETCHED, light |
+| 6 | 16 | Line "3": "The Cairo drug police report for 1939; al-Jabarti, who lived then;" | The order was changed, and "then" now points to 1939. He wrote about 1798 and 1807. | al-Jabarti on the balloon, vol. VI, p. 68 (dl-E/jab6.txt, about character 142,500): "J'y étais aussi" | The Cairo drug police report for 1939; al-Jabarti, who saw the balloon; | UNCLEAR |
+| 7 | 14 | "Three do not say who the guest is." | All four are printed above, and none names the guest. The reader looks for the fourth in vain. (The possible name is on the back of Heratheon's.) | P. Oxy. VI 926 (dl-D/ox06.txt, about character 792,600); the four texts on the page | Not one names the guest in its text. | UNCLEAR |
+| 8 | 11 | Deck: "Only the old scribe Petiese will tell you, says the chief priest. This is what he wrote." | "He" reads as the chief priest. | Griffith, pp. 65–67 | Only the old scribe Petiese will tell you, says the chief priest. This is what Petiese wrote. | UNCLEAR |
+| 9 | 3 | "(A fifteenth lay in a smaller lake.) It stayed shut until 1975." | "It" follows the lake, not the canal. | The page itself | (A fifteenth lay in a smaller lake.) The canal stayed shut until 1975. | UNCLEAR, very light |
+
+## 2. Checked and found right
+
+- **Page 1.** The deck and the three teasers agree with pages 7, 8 and 13. "245 BC to 1798" is right now that the two oldest letters are gone: number 8 is the oldest, number 14 the youngest.
+- **Page 2.** The detective who followed him and said "scarecrow" (memoir p. 360, dl-M/nag0361.jpg). The title of the book (cover, dl-M/nag0000.jpg), 1984 and his death in the same year. The son of Nasser in 2017 (dl-A/y7-hafid.html). The Danish schoolboy (pp. 370–371). The villa until 1983. The caption fits the picture on page 1. The ending claims nothing that the book does not say.
+- **Page 3.** The captive's text, all but the headline. The kite: "un simple cerf-volant", and the French "rougirent de honte" (vol. VI, pp. 68–69). The two tin captions. The ships and the minister's words (dl-D/hansard68.html).
+- **Pages 4 and 5.** The headline. The two officers who did not know what to do. The volunteer of 1954, ten years a soldier by 1964, seven years before 1971. The fields under water for part of every year after 1933 (*Dotawo* 9, dl-A/dot9.txt, about character 385,400). "I was terrified" now stands in the right place. The sentences on Abu Simbel say no more than the comment in the file: April 1964, some fifty countries, help with the money.
+- **Page 6.** The hall laid out for a whole school (memoir p. 84). The telephone conversation, its order, Dunlop's reasons and the letter (p. 192). "Elsewhere in it Dunlop protects her": yes, in her own words, "Mr Dunlop, who used to protect me" (dl-B/nab.txt, about character 496,200).
+- **Page 7.** "They called her their mother" (Brunet de Presle p. 262, "leur mère … selon leur dire"); "one scholar thinks" (Kenyon p. 2, "probably their stepmother"). The official who had promised to help and "by nature the most unfeeling of all mankind" are one and the same man (Milligan no. 5). The caption.
+- **Pages 8 and 9.** After the renumbering all numbers stand at the right town: Cairo 1, 13, 14; Memphis 15; Karanis 5; Philadelphia 12; the Fayum 3, 10; El-Hiba 8; Oxyrhynchus 2, 6, 7, 9, 16, 17, 18; Thebes 19, 20; Aswan 21; Alexandria 4, 11. Only 22, Aydhab, has no dot, and its heading says "far to the south", which is enough. The captions of 14, 15, 18, 20 and 22 and "Warships took the mail". Number 15 lived shut up in the Serapeum at Memphis, which is the temple of page 7 (Milligan no. 4).
+- **Page 10.** The novel with the king of France and the girl who flees to a convent; "I am a man without a creed" and that he was not a Christian (dl-E/conf.txt, about characters 266,000 to 267,800). Wood and lentils in the first monastery, the novices in the next, which is al-Muharraq. The porter. The two books, translated "by his wife"; the papers praised the first; "Yes, because I wrote what I believe" answers a question about both (p. 405).
+- **Page 11.** The order of the three parts is right, and so is who speaks. The red line on the picture is line 3 of column 2. The guards' beer, the summons of the priests, the two boys, now "grown up", the father's house, the bribe, "I did not know that he was the one", and the travellers' last words. The page says "cut and put into today's English", and the words are his, except in findings 3 and 4.
+- **Page 12.** The order of 1828 to hang wives and mothers at the village entrance; the Pasha who had the woman drowned (Fahmy, pp. 431–432).
+- **Page 13.** The new line at the top fits. The sentence on the nickname says no more than its comment: two meanings, "some scholars".
+- **Page 14.** The headline and the drummer (Lane, pp. 439–441): coins in burning paper, "at many houses", the unmarried daughters named, the other women not. "Probably about thirteen". The dates.
+- **Page 15.** The worked example is right on the printed page: 21 and 3 make 24, 24 leads to list 27, and line 3 reads "You will marry the one you know, soon, if you want to." The hint is right: only question 21 with number 1 (list 46, "You will inherit from your parents") answers another question. `node checks/oracle.mjs`: "50 of 50 paths right; lines never used: 0".
+- **Page 16.** The mirrored answers fit page 15 and the new letters: B 245 BC, A 1 BC, D 9th century, C 1798. The headline gives Ryan's own words, "I was the one they referred to" (`003-ireland/research_notes/letter-odonovan-bmh-famine.md`, line 70). Hansard 1912, O'Rourke 1875, and Shields and Fitzgerald 1989 agree with the Irish notes. "Most of them from the rubbish heaps of Oxyrhynchus" is right.
+
+## 3. Not on the pages, but worth putting right
+
+- The comment in `poster/p10.mjs` gives pp. 312–313 for "a man without a creed". The printed page numbers are 297–298.
+- The comment in `poster/letters.mjs` still lists the two letters that were taken out (Griffith, Winlock).
+- `checks/before-press.md` still speaks of two photographs of Naguib. Page 2 no longer has the second one.
+
+## 4. Could not be checked
+
+- **Page 4:** the date of the work at Abu Simbel and the fifty countries. The source is named only in the comment (UNESCO, by web search). The exact spot of Tomas wa Afya under the water.
+- **Page 13:** the two meanings of the nickname. The two encyclopaedias are named only in the comment (by web search).
+- **Page 16:** the Irish originals. They were compared with the notes of issue 003.
+- **On paper only:** whether the answers on page 16 and the picture on page 2 show through at the right place, and the real sizes.

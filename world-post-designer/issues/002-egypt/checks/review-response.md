@@ -70,7 +70,7 @@ The review passed the issue at 8.2 (lowest page: 7, page 11). Every point was ta
 | 5 | The map | **Done.** Letters 10, 13 and 14 are out, 22 are left. Hairlines join the Fayum dots to their names. The mother's two sentences stand together. Hilarion is the giant of page 8. |
 | 6 | "This drink needs a spoon." | **Done.** The recipe has still not been cooked by us: see before-press.md. |
 | 7 | Page 6: "She was mad" | **Done**, with "headmistress" under her name. The plate has no hair to show, and we do not invent any. |
-| 8 | Page 10: headline, and was he a Christian? | **Done.** The headline is the one proposed. He says himself that he was a man without a creed (Confessions, pp. 312–313), and the page quotes that. |
+| 8 | Page 10: headline, and was he a Christian? | **Done.** The headline is the one proposed. He says himself that he was a man without a creed (Confessions, pp. 297–298), and the page quotes that. |
 | 9 | Page 7: who was Nephoris? A caption for the drawing | **Done**, both. |
 | 10 | Four sentences on pages 3, 4 and 12 | **Done.** |
 
@@ -84,3 +84,13 @@ All done: the general "back to front", the quarrel of 2017 with its question, "N
 ## Fact check 2: 29 rows
 
 All 29 corrected on the pages, in the words proposed or shorter ones. Two that needed a source outside our folders were looked up on the web on 31 December 2026: the two meanings of al-Wuhsha's nickname (Encyclopaedia Judaica; Jewish Women's Archive), and the moving of Abu Simbel (UNESCO). Sources stand in the comments of p13.mjs and p04.mjs. The changed sentences were checked once more: `fact-check-3.md`.
+
+# Answer to the last reader and to the third fact check
+
+A fresh reader saw the headlines cold and then read all sixteen pages (31 December 2026): 8.5 for the whole issue, no page under 7, page 12 clean. The third fact check compared 150 changed passages with their sources: 1 wrong, 4 stretched, 4 unclear. All nine are corrected.
+
+**Cold headline read:** averages CLEAR 7.9, PULL 8.0. Changed after it: the cover line about the lover, the pigeons, the captive, the sun at Abu Simbel. Kept on purpose: "Why don't you write to me?" (the page answers it 22 times) and "This drink needs a spoon." (a recipe). The four new lines have not been read cold again.
+
+**Corrected from the reader's list:** the guest in the invitations; AD on the early letters; whose medal; nine letters in red; Teuzoi in the first line of page 11; the 27 tins and the lake in the text; Ahmed Idris named as the sergeant; the contract "with the Muslims" explained as no Jewish marriage; "The rest is in Issue 3"; loose pronouns on pages 2, 6, 7, 10 and 14; the pigeon slips no longer cut; the crocodile and the red pointer line on pages 4 and 5; the recipe's amounts named as ours on page 16.
+
+**Not done:** price, barcode, date, address and publisher on page 1 and page 16 (the owner's); the recipe is not cooked; the small line on page 1 repeats "hold it up to the light", because the big one lies below the fold.

@@ -9,6 +9,6 @@ export default [
   pic('n01-cut', 10, 190.4, 312, 215.6),
   set(['Hold this page', 'up to the light.'], 100, 312, 92, 28, 32, { color: INK, leading: 1.12 }),
   set(['Twin girls got a job', 'weeping for a bull.', 'Nobody had buried', 'their father. [red]7[/]'], 10, 413, 80, 50, 27, { leading: 1.06 }),
-  set(['She wanted proof, so', 'she asked the', 'neighbours up to', 'meet her lover. [red]13[/]'], 93, 413, 82, 50, 27, { leading: 1.06 }),
-  set(['“Truly, none of us', 'has any trousers!”', 'Real letters, from', '245 BC to 1798. [red]8[/]'], 180, 413, 80, 50, 27, { leading: 1.06 }),
+  set(['Her lover might deny', 'the child, so she', 'asked the neighbours', 'upstairs. [red]13[/]'], 93, 413, 82, 50, 27, { leading: 1.06 }),
+  set(['“Truly, none of us', 'has any trousers!”', 'Real letters, from', '245 BC to 1798. [red]8[/]'], 185, 413, 78, 50, 27, { leading: 1.06 }),
 ];

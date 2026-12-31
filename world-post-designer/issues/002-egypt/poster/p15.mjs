@@ -33,24 +33,24 @@ Q.forEach(([n, q], i) => { const y = 173 + i * 12; b.push(set(String(n), 10, y, 
 // 3: black sum, red list
 Object.entries(SUM).forEach(([s, l], i) => { const x = 165 + (i % 5) * 31.8, y = 174.5 + Math.floor(i / 5) * 14.8; b.push(flood(x, y, 29.8, 13.6, CREAM), set(s, x + 1.5, y + 1.3, 12.6, 12, 26, { align: 'center' }), set(String(l), x + 13, y + 1.3, 16, 12, 26, { align: 'center', color: RED })); });
 // 4: the lists, five columns, every list set close: a red number, then its lines
-const S = 12.3, LH = S * .3528 * 1.27, CW = 59.5, GX = 3.6, NW = 15.5, est = t => lines(t, CW - NW - 5.8, S), Y0 = 252, Y1 = 406.5;
+const S = 12.2, LH = S * .3528 * 1.25, CW = 59.5, GX = 3.6, NW = 15.5, est = t => lines(t, CW - NW - 5.8, S), Y0 = 252, Y1 = 406.5;
 const cols = [[3, 8, 15, 18], [24, 27, 34, 35], [37, 38, 46], [50, 53, 56, 68], [71, 76, 79, 93, 102]];
 cols.forEach((c, i) => {
   const x = 10 + i * (CW + GX), hs = c.map(k => Math.max(11.4, Object.values(LIST[k]).reduce((a, t) => a + est(t) * LH + .7, 0))), free = Y1 - Y0 - hs.reduce((a, v) => a + v, 0), gap = free / Math.max(1, c.length - 1); let y = Y0;
   console.log('p15 column', i + 1, 'gap', gap.toFixed(1));
   c.forEach((k, j) => {
     if (j) b.push(rule(x, y - gap / 2 - .6, CW, { weight: .5 })); b.push(set(String(k), x, y - .6, NW + 1, 13, k > 99 ? 25 : 31, { color: RED }));
-    let yy = y; for (const [n, t] of Object.entries(LIST[k])) { const h = est(t) * LH; b.push(note(n, x + NW - .3, yy + .1, 6, LH + .6, { size: S - .6, leading: 1.27, weight: 700 }), text([t], x + NW + 5.8, yy, CW - NW - 5.8, h + 1, 1, { size: S, leading: 1.27, hyphens: false })); yy += h + .7; }
+    let yy = y; for (const [n, t] of Object.entries(LIST[k])) { const h = est(t) * LH; b.push(note(n, x + NW - .3, yy + .1, 6, LH + .6, { size: S - .6, leading: 1.25, weight: 700 }), text([t], x + NW + 5.8, yy, CW - NW - 5.8, h + 1, 1, { size: S, leading: 1.25, hyphens: false })); yy += h + .7; }
     y += hs[j] + gap;
   });
 });
 const ask = (x, w, q, a) => [set(q, x, 87, w, 26, 27, { color: WHITE, leading: 1.09 }), ...a.map((s, i) => set(s, x, 116.5 + i * 15.4, w, 21, 16.4, { color: WHITE, leading: 1.12 }))];
 export default [
-  fol('For your amusement, though its owner would never have said so'),
+  fol('For your amusement, though its owner would never have said so.'),
   head(['Say a number, and this book', 'will tell your fortune.'], 10, 19, 312, 62, { leading: 1.03, maxSize: 84 }),
   // the questions that were no game, with answers from the same book
   flood(10, 82, 312, 73, RED),
-  text(['About the year 300 somebody in Oxyrhynchus turned over an old list of payments and copied out, by number, the things that people asked the gods. It was a page of a fortune-teller’s book. The whole book survived in medieval copies, with its answers.', 'Some who asked were enslaved. We have left their questions out of the game, which has five of the ninety-two.'], 16, 87, 90, 66, 1, { size: 13, leading: 1.28, gap: .5, indent: false, color: WHITE }),
+  text(['About the year 300 somebody in the town of Oxyrhynchus turned over an old list of payments and copied out, by number, the things that people asked the gods. It was a page of a fortune-teller’s book. The whole book survived in medieval copies, with its answers.', 'Some who asked were enslaved. We have left their questions out of the game, which has five of the ninety-two.'], 16, 87, 90, 66, 1, { size: 13, leading: 1.28, gap: .5, indent: false, color: WHITE }),
   ...ask(114, 62, ['“Am I to', 'be sold?”'], ['You will not be sold. You will be set free.', 'You will be sold, and not set free.']),
   ...ask(183, 66, ['“Is the person', 'abroad alive?”'], ['He is alive, and he is coming. Do not worry.', 'He is not alive. He was poisoned.']),
   ...ask(256, 62, ['“Have I been', 'poisoned?”'], ['You have been poisoned. Help yourself.', 'You have not been poisoned. You have been bewitched.']),

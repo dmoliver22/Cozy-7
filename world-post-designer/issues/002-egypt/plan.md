@@ -38,7 +38,7 @@ The table above is the first plan. What is printed, after the cold read, the fac
 | 11 | “I have told you, and these priests will kill me.” | four columns of the roll across the head of the page, one line red |
 | 12 | To keep their sons, mothers cut off this finger. | a right hand at life size |
 | 13 | She invited the neighbours upstairs to catch her with her lover. | her will as a receipt |
-| 14 | In Ramadan women threw burning money from their windows to the man who woke Cairo. / This drink needs a spoon. / You are invited to dinner tomorrow, at the table of a god. / On 22 February the sun reaches the gods. | a night panel, a glass at its real size, four invitations at theirs |
+| 14 | In Ramadan women threw burning money from their windows to the man who woke Cairo. / This drink needs a spoon. / You are invited to dinner tomorrow, at the table of a god. / On 22 February the sun lights the gods, all but one. | a night panel, a glass at its real size, four invitations at theirs |
 | 15 | Say a number, and this book will tell your fortune. | five questions, fifty answers; the solutions are read through the page |
 | 16 | The papers wrote of a naked player. “I was the one they referred to.” | a footballer’s empty clothes |
 
