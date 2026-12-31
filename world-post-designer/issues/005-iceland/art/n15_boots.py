@@ -50,6 +50,7 @@ def mother(x, front):
     top, s0, s1, an, ft = 80, 0, 25, 24, 51
     b, s = put([outline(top, s0, s1, an, ft, 5.5), sole(s0, ft, 5.5, 12)], x); solid(b, INK, CREAM, .5); solid(s, mix(.45), INK, .5); lights(shine(top, s0, s1, an, ft, 1.0 if front else .5), x, CREAM if front else mix(.6))
     st, = put([outline(top, s0, s1, an, ft, 5.5).intersection(box(-5, -73, 60, -67.5)).buffer(.35)], x); solid(st, mix(.52), INK, .4)
+    rim, hole = put([scale(Point((s0 + s1) / 2, -top).buffer(1, 40), (s1 - s0) / 2 + .7, 2.9), scale(Point((s0 + s1) / 2, -top + .1).buffer(1, 40), (s1 - s0) / 2 - 1.1, 1.7)], x); solid(rim, mix(.52 if front else .40), INK, .5); solid(hole, INK)      # the open top
     if front: bk = box(x + 14.5, FL - 74.2, x + 20.5, FL - 66.4).buffer(.6); solid(bk.difference(box(x + 16, FL - 72.6, x + 19, FL - 68)), CREAM, INK, .4)
 # ---------- 3 the father's: the largest, leather, laced
 def father(x, front):
@@ -65,7 +66,7 @@ def father(x, front):
         if i < 5: q.append(line([edge[i], eyes[i + 1]], 1.5, INK)); q.append(line([edge[i], eyes[i + 1]], .9, CREAM))
         q.append(f'<circle cx="{eyes[i][0]:.2f}" cy="{eyes[i][1]:.2f}" r="1.05" fill="{INK}"/><circle cx="{eyes[i][0]:.2f}" cy="{eyes[i][1]:.2f}" r=".45" fill="{CREAM}"/>')
     if front:                                                           # the bow, hanging
-        for p in (bez([edge[0], (s1 + 12, -top - 6), (s1 + 15, -top + 7), edge[0]], 20), bez([edge[0], (s1 + 6, -top + 16), (s1 + 13, -top + 20), (s1 + 9, -top + 27)], 16)): q += [line(p, 1.5, INK), line(p, .9, CREAM)]
+        for p in (bez([eyes[0], (s1 - 21, -top - 1), (s1 - 25, -top + 15), eyes[0]], 24), bez([eyes[0], (s1 - 13, -top + 9), (s1 - 16, -top + 17), (s1 - 13.5, -top + 26)], 16), bez([eyes[0], (s1 - 9, -top + 8), (s1 - 10.5, -top + 14), (s1 - 8.6, -top + 21)], 16)): q += [line(p, 1.5, INK), line(p, .9, CREAM)]
     c = [sw(bez([(4, -top + 6), (4, -top * .6), (7, -an * 1.1)], 20), .9), sw(bez([(ft - 11, -17), (ft - 5, -16), (ft - 2.6, -10)], 14), 1.4), sw(bez([(12, -9.5), (30, -10.5), (ft - 19, -9.5)], 20), .5)] + [sw(bez([(12 + i, -top + 9 + i * 7), (18 + i, -top + 10 + i * 7), (24 + i * .6, -top + 8 + i * 7)], 12), .5) for i in range(5)]
     o.append(f'<g transform="translate({x} {FL})">{light(c, CREAM if front else mix(.7))}{"".join(q)}</g>')
 # ---------- 4 the grandfather's: old sea-boots, the tops turned down, one of them patched
@@ -90,7 +91,7 @@ def boy(x, front):
 # ---------- the hall: skirting board, floor, a row of pairs
 o.append(f'<rect x="0" y="{FL - 17}" width="{W}" height="17" fill="{mix(.80)}"/>'); o.append(line([(0, FL - 17), (W, FL - 17)], .6, INK)); o.append(line([(0, FL - 14.4), (W, FL - 14.4)], .3, INK))
 o.append(f'<rect x="0" y="{FL - 2.4}" width="{W}" height="{H - FL + 2.4}" fill="{mix(.70)}"/>'); o.append(line([(0, FL - 2.4), (W, FL - 2.4)], .6, INK))
-for f, x, dx, s0, ft in ((girl, 12, 9, 0, 40), (mother, 78, 11, 0, 51), (father, 156, 11, 0, 76), (grandpa, 262, 9, 0, 60)):
+for f, x, dx, s0, ft in ((girl, 15, 9, 0, 40), (mother, 84.5, 11, 0, 51), (father, 147, 11, 0, 76), (grandpa, 238, 9, 0, 60)):
     shadow(x + dx / 2, s0, ft + dx); f(x + dx, False); f(x, True)
-shadow(346, 0, 26); boy(348, True); boy(342, True)
+shadow(333, 0, 26); boy(335, True); boy(329, True)
 open(f'{OUT}/n15-boots.svg', 'w').write(svg(W, H, o)); print(os.path.getsize(f'{OUT}/n15-boots.svg'))

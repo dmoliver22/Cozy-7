@@ -4,13 +4,16 @@ Everything below is out of copyright by age (Iceland: the maker's life and seven
 
 | Page | File | What it is | From |
 |---|---|---|---|
-| 1 | n01-top, n01-bottom | a paper cut by Sölvi Helgason (1820-1895), traced, opened along its middle line, printed cream on black | National Gallery of Iceland, LÍ-9424; public domain |
+| 1 | n01-man | the man among flowers of page 2, by Sölvi Helgason (1820-1895), traced and printed in the paper's ink, red and cream; cropped at the chest | National Library of Iceland; public domain |
+| 2 | n01-top | the leaves of a paper cut by Sölvi Helgason, traced, printed cream on black | National Gallery of Iceland, LÍ-9424; public domain |
 | 2 | n02-name | his own name in his own lettering, from the cover of a notebook, traced | National Library of Iceland; public domain |
 | 2 | n02-man | a man among flowers, by Sölvi Helgason; whole, colours untouched | National Library of Iceland; public domain |
 | 3 | n03-fiske | Willard Fiske (1831-1904), the portrait at the front of his own book; cropped at the head and foot, printed in grey, nothing in the face touched | Chess in Iceland and in Icelandic Literature, Florence 1905; archive.org/details/chessinicelandin00fiskuoft (University of Toronto), leaf 10; public domain |
+| 3 | n03-street | Vesturgata, Reykjavík, about 1900, by Frederick W. W. Howell (1857-1901); cropped, printed in grey | Cornell University Library, accession 1923.1.14, on Flickr Commons (item 4558950406) by way of archive.org: "no known U.S. copyright restrictions"; the library asks to be named. The maker died in 1901 |
 | 4, 5 | n04-left, n05-right | twenty-four doors, one of them open | drawn by us |
 | 5 | n05-page | eight lines of Ólafur Egilsson's book in the print of Reykjavík, 1852; the red line is ours | public domain |
-| 6 | n06-malfridur | Málfríður Sveinsdóttir, lithograph by Bayot after Auguste Mayer (1805-1890) | Voyage en Islande et au Groënland, Atlas historique I, Paris, about 1840; archive.org, VoyageenIslandee000129738v10GaimReyk (National Library of Iceland); public domain. The file now in place is a small copy; a larger scan of the same plate is on Wikimedia Commons (Gaimard12.jpg) |
+| 6 | n06-geysir | the great Geysir and Strokkur, lithograph after Auguste Mayer (1805-1890), pl. 42 of the atlas; printed in grey | Voyage en Islande et au Groënland, Atlas historique, Paris, 1838-1852; archive.org (National Library of Iceland); public domain |
+| 6 | n06-malfridur | Málfríður Sveinsdóttir, lithograph by Bayot after Auguste Mayer; contrast evened, printed in grey | the same atlas, Atlas historique I; archive.org, VoyageenIslandee000129738v10GaimReyk; public domain. A larger scan is on Wikimedia Commons (Gaimard12.jpg); at 100 mm wide it is not needed |
 | 7 | n07-boat | an eight-oared boat from above | drawn by us |
 | 8, 9 | n08-left, n09-right | Iceland under snow, 28 January 2004, Aqua/MODIS | NASA EOSDIS GIBS, public domain; the coast from Natural Earth, public domain |
 | 8, 9 | n08-road, n09-road | the ring road as it was from 1967 to 1974 | drawn by us in outline, not to be driven by |
