@@ -3,9 +3,9 @@ import { fol, head, set, text, note, pic, rule, INK, RED } from '../../../script
 const T = { size: 16.2, leading: 1.34, gutter: 7 };
 export default [
   fol('How to feed a train'),
-  set(['that will not stop?'], 10, 15, 312, 42, 91),
+  set(['that will not stop?'], 10, 16.5, 312, 41, 91),
   pic('m04-reach-R', 0, 58, 322, 206, { fold: true }),
-  set(['“They were hungrier', 'than I was.”'], 150, 116, 172, 40, 47, { color: '#ffffff', leading: 1.0 }),
+  set(['“They were hungrier', 'than I was.”'], 150, 152, 172, 40, 47, { color: '#ffffff', leading: 1.0 }),
   text(['So another daughter, Norma, went to the market in the next town with some photographs from an old camera, and asked for what it was going to throw away. Not one stall said no. The supermarket gave its old bread twice a week, if the women washed the baking trays and swept the stores.',
     'The train has no timetable. The women listen for it. One day the student who wrote this down watched Leonila’s granddaughter Sandra, who was twelve, run to the line to feel it tremble under her feet. Then she ran back shouting. A train from the north is empty. This one was coming from the south.',
     'They stood along the track, five or six metres apart, with crates of bread, rice and cactus, and with water bottles tied by the necks in pairs. The first wagons went by, and nobody took anything. The men did not understand.'], 10, 273, 99.3, 191, 1, T),

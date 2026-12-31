@@ -8,6 +8,6 @@ export default [
   head(['The jailer brought him paper.'], 18, 361, 296, 42, { color: CREAM, align: 'center' }),
   set(['Two men on a train', 'asked for her bread.', 'Her village has fed', 'the trains since. [red]4[/]'], 10, 413, 78, 50, 24.5, { leading: 1.06 }),
   set(['They had run out of', 'gunpowder. One man', 'would have to go', 'down the volcano. [red]7[/]'], 89, 413, 78, 50, 24.5, { leading: 1.06 }),
-  set(['A stolen Aztec book', 'was missing in Paris.', 'It turned up at home,', 'in Mexico. [red]3[/]'], 168, 413, 78, 50, 24.5, { leading: 1.06 }),
+  set(['An Aztec book', 'vanished in Paris.', 'It turned up at home,', 'in Mexico. [red]3[/]'], 168, 413, 78, 50, 24.5, { leading: 1.06 }),
   set(['The bishop is dead.', 'The doctors say', 'poison. The town', 'says chocolate. [red]14[/]'], 246, 413, 76, 50, 24.5, { leading: 1.06 }),
 ];
