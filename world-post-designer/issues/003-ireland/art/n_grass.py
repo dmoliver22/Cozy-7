@@ -21,7 +21,7 @@ z = Zf
 while z > Zn * .93:
     sy = F * EYE / z; dz = z * z / (F * EYE) * max(.55, 1.15 * (1.9 / z) ** .5 * 1.7)
     dz = max(dz, z * .006)
-    half = (W / 2 + 14) * z / F; n = int(2 * half / (.0165 * z ** .62))
+    half = (W / 2 + 14) * z / F; n = int(2 * half / (.0150 * z ** .62))
     for _ in range(n): blades.append((z + R.uniform(-.5, .5) * dz, R.uniform(-half, half) - 8 * z / F))
     z -= dz
 blades.sort(reverse=True)
@@ -42,10 +42,10 @@ for z, x in blades:
         continue
     h = R.gauss(.105, .028) * (1.12 if edge else 1); lean = R.gauss(.10, .24); side = (1 if abs(x) > GAUGE else -1) * (1 if x > 0 else -1)
     if edge: lean += .42 * side
-    pts = blade(x, z, max(.03, h), lean, R.uniform(.0032, .0062), R.gauss(.1, .3))
+    pts = blade(x, z, max(.03, h), lean, R.uniform(.0036, .0072), R.gauss(.1, .3))
     # a paper-white blade first now and then: the light in wet grass
     q = R.random()
-    if q < .36: d.polygon(pts, fill=0)
+    if q < .24: d.polygon(pts, fill=0)
     else: d.polygon(pts, fill=INK)
 img = img.resize((img.width // SS, img.height // SS), Image.LANCZOS)
 a = np.asarray(img).astype(np.float32); a = np.clip((a - 70) / 120, 0, 1) * 255
