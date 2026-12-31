@@ -22,7 +22,7 @@ export default [
   n('beard, shaved', 189, 248, 90, 15.5),
   n('Age: 33. Work: teacher.', 154, 280, 160, 13),
   n('Height and build: middling.', 154, 287.5, 160, 13),
-  deck('This is part of how the police described him in 1916. We have found no photograph. By then he had been a monk, a rich gentleman and a holy man, and it was all the same person.', 10, 224, 126, 80, 22, { leading: 1.22 }),
+  deck('This is part of how the police described him in 1916. We have found no photograph. By then he had been a monk, a rich gentleman and a holy man, and it was all the same person.', 10, 206, 126, 96, 27, { leading: 1.22 }),
   text(['Some judges from the city were staying the night in the monastery. In their honour the abbot wanted his most learned monk to preach, young Brother Philotheos. Philotheos stayed in bed and said that his kidneys hurt. The abbot said that Christ had hurt more, and held out his habit.',
     'Oil lamps lit the old church. The monks sat on mats, all in the same black. Philotheos looked the guests over. Beside the judges sat the chief prosecutor, an old friend of his uncle’s, who had known him years before.',
     'Brother Philotheos was Hafiz Najib, a swindler with several convictions and several escapes. We have the story from him, and only from him.',

@@ -31,7 +31,7 @@ const L = [
 ];
 const R = [
   ...letter(14, 30, 124, 'Philadelphia', 'From Italy to Philadelphia, in the Fayum, 2nd century', '“I received my travelling money from Caesar, three gold pieces. And I am well.”', 32, 'Apion, a new recruit in the Roman fleet near Naples, to his father.', { color: WHITE, n: 3 }),
-  ...letter(190, 24, 130, 'Cairo', 'From Raqqa, on the Euphrates, to Cairo, 11th century', '“By God, send me some of your worn shirts, in their dirt, so that with them I may bring back my soul.”', 36, 'A mother to her son Dosa. Beware of drink, she adds.', { who: 6, n: 4 }),
+  ...letter(190, 24, 130, 'Cairo', 'From Raqqa, on the Euphrates, to Cairo, 11th century', '“By God, send me some of your worn shirts, in their dirt, so that with them I may bring back my soul.”', 34.5, 'A mother to her son Dosa. Beware of drink, she adds.', { who: 6, n: 4 }),
   set('“I am weary of writing to you, my son, and no answer reaches me from you.”', 190, 98, 130, 22, 23.5, { leading: 1.07, color: RED }),
   ...letter(190, 132, 126, 'Cairo', 'Cairo, 28 July 1798', '“I have not received a single line from you.”', 29, 'Le Turcq, an officer in Napoleon’s army, to his father. The British navy took the ship, and read the letter first.', { ...C, n: 2 }),
   ...letter(202, 196, 118, 'Memphis', 'To Memphis, 168 BC', '“You have never even thought of returning.”', 27, 'Isias to her husband Hephaestion, who was living shut up in a temple. She was alone with their child, and corn had become too dear.', { who: 17, n: 2 }),
