@@ -11,3 +11,11 @@ g = np.asarray(t, 'float32'); v = ((g - 38) / (212 - 38)).clip(0, 1) ** 1.02; in
 Image.fromarray(np.dstack([ink + (wh - ink) * v[..., None], np.asarray(m)]).astype('uint8'), 'RGBA').save(out + '/n03-tin.png', dpi=(DPI, DPI)); print('tin', round(420 * K, 2), 'x', round(1240 * K, 2), 'mm')
 p = np.asarray(im.crop((1446, 1270, 2300, 1803)), 'float32'); v = ((p - np.percentile(p, .5)) / (np.percentile(p, 99.3) - np.percentile(p, .5))).clip(0, 1) ** .92
 Image.fromarray((ink + (wh - ink) * v[..., None]).astype('uint8')).save(out + '/n03-police.png'); print('police', 854 / 533)
+# the police round the camel, large: 220 mm wide, in round dots .8 mm apart, so that the small print of 1939 can be this big
+def big(box, W_MM, name, P=.8, DPI=300):
+    S = DPI / 25.4; a = np.asarray(im.crop(box).filter(ImageFilter.GaussianBlur(1.1)), 'float32'); lo, hi = np.percentile(a, .8), np.percentile(a, 99.2); w = round(W_MM * S); h = round(w * a.shape[0] / a.shape[1])
+    v = np.asarray(Image.fromarray(((a - lo) / (hi - lo)).clip(0, 1) ** .84).resize((w, h), Image.BICUBIC)); y, x = np.mgrid[0:h, 0:w].astype('float32'); p = P * S; r = np.pi / 4
+    u, z = (x * np.cos(r) + y * np.sin(r)) / p * 2 * np.pi, (-x * np.sin(r) + y * np.cos(r)) / p * 2 * np.pi; t = (np.cos(u) + np.cos(z)) / 4 + .5; s = np.sort(t[:500, :500].ravel())
+    c = ((np.interp(t, s, np.linspace(0, 1, s.size)) - v) * p * .9 + .5).clip(0, 1)[..., None]
+    Image.fromarray((255 - c * (255 - ink)).astype('uint8')).convert('L').save(f'{out}/{name}.png', dpi=(DPI, DPI), optimize=True); print(name, W_MM, 'x', round(h / S, 1), 'mm')
+big((1446, 1290, 2300, 1803), 220, 'n03-camel')

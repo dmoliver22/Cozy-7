@@ -8,15 +8,12 @@ def outline(tipL=(55.2, 436), brk=((74.5, 330), (68, 341), (66.5, 334), (60.5, 3
     return L + ' ' + Rr
 g = []
 g.append(f'<path d="{outline()}" fill="{K}"/>')
-# light along the left edge and a thin one on the right
+# light along the left edge
 g.append(f'<path d="M33 0 C33 27 36 48 30 77 C25 99 12.500 114 11.500 146 C11 183 27 210 38 250 C46.500 286 51 330 53 388 C47.500 330 42 288 33 254 C22.500 214 7.500 186 8 146 C8.500 113 21 98 26.500 75 C32 47 29.500 26 29.500 0 Z" fill="{C}"/>')
-g.append(f'<path d="M81.500 0 C81.500 26 79 48 84.500 76 C90 97 103 113 104 146" fill="none" stroke="{C}" stroke-width=".7"/>')
-# half-moon cuts at the shoulders, the slit, the eye
-g.append(f'<path d="M28 150 C36 140 36 122 29 112 C44 122 44 141 28 150 Z M84 150 C76 140 76 122 83 112 C68 122 68 141 84 150 Z" fill="{C}"/>')
-g.append(f'<path d="M55.600 214 L56.400 214 L56 346 Z" fill="{C}" stroke="{C}" stroke-width=".5"/>')
-g.append(f'<circle cx="56" cy="196" r="19.500" fill="{C}"/><circle cx="56" cy="196" r="17" fill="none" stroke="{K}" stroke-width=".6"/>')
+# the slit and its hole, where her tie ends (art/n06_face.py)
+g.append(f'<path d="M55.400 246 L56.600 246 L56 346 Z" fill="{C}" stroke="{C}" stroke-width=".5"/><circle cx="56" cy="245" r="3.4" fill="{C}"/>')
 # engraved rings at the top
-for y in (14, 16.4, 60, 62.4): g.append(f'<path d="M{33 if y<30 else 32.5} {y} Q56 {y+5} {79 if y<30 else 79.5} {y}" fill="none" stroke="{C}" stroke-width=".7"/>')
+for y in (8, 10.4): g.append(f'<path d="M33 {y} Q56 {y+5} 79 {y}" fill="none" stroke="{C}" stroke-width=".7"/>')
 # the broken point, lying beside it
 g.append(f'<g transform="translate(86 398) rotate(24)"><path d="M-7 -44 L-2 -34 L0 -41 L4 -27 L6.500 -36 L8 -30 C6 -8 2 16 -2.600 42 L-3.600 42 C-4.200 14 -5.500 -18 -7 -44 Z" fill="{K}"/><path d="M-4.600 -36 C-3.400 -14 -2.900 4 -2.900 26" fill="none" stroke="{C}" stroke-width=".7"/></g>')
 # a blot where it broke

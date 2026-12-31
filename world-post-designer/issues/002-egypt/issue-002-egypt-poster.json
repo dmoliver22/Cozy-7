@@ -14,10 +14,10 @@
  "accent": "#B5121B",
  "pages": [
   {
-   "id": "8wwnvicvzod",
+   "id": "vrsxqrmmnvl",
    "blocks": [
     {
-     "id": "9xfx7os9zm3",
+     "id": "w1afrxzwntw",
      "type": "masthead",
      "x": 10,
      "y": 10,
@@ -35,12 +35,12 @@
      "color": "ink"
     },
     {
-     "id": "24gmo6cfzm3",
+     "id": "kx58ft9entw",
      "type": "box",
      "x": 10,
      "y": 55.5,
      "w": 312,
-     "h": 380.5,
+     "h": 350.5,
      "locked": false,
      "fill": "#B5121B",
      "fillAccent": false,
@@ -51,12 +51,12 @@
      "frame": "none"
     },
     {
-     "id": "0es6i5c1zm3",
+     "id": "q9nvbpt5ntw",
      "type": "headline",
      "x": 18,
-     "y": 61,
+     "y": 59,
      "w": 296,
-     "h": 158,
+     "h": 128,
      "locked": false,
      "text": "“Father, is it true\nthat you were\npresident?”",
      "size": 40,
@@ -65,21 +65,21 @@
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 1.03,
+     "leading": 1.02,
      "color": "#ffffff",
      "fit": true,
-     "maxSize": 134
+     "maxSize": 113
     },
     {
-     "id": "fejdcgr6zm3",
+     "id": "ubi4nh4dntw",
      "type": "deck",
-     "x": 246,
-     "y": 166,
-     "w": 70,
-     "h": 50,
+     "x": 226,
+     "y": 148,
+     "w": 88,
+     "h": 36,
      "locked": false,
-     "text": "asked his son, with a schoolbook in his hand. Egypt, 1950s. The story is on page 2.",
-     "size": 20,
+     "text": "A boy asks his father, with a schoolbook in his hand. Egypt, 1950s. Page 2.",
+     "size": 21,
      "align": "left",
      "font": "deck",
      "italic": true,
@@ -87,10 +87,10 @@
      "color": "#ffffff"
     },
     {
-     "id": "w3aw4z6uzm3",
+     "id": "913hp87wntw",
      "type": "image",
      "x": 10,
-     "y": 220.4,
+     "y": 190.4,
      "w": 312,
      "h": 215.6,
      "locked": false,
@@ -108,10 +108,10 @@
      "naturalH": 2546
     },
     {
-     "id": "5mptrqgczod",
+     "id": "k1yfyadrnvl",
      "type": "headline",
      "x": 100,
-     "y": 342,
+     "y": 312,
      "w": 92,
      "h": 28,
      "locked": false,
@@ -127,93 +127,15 @@
      "fit": false
     },
     {
-     "id": "9rsirb41zod",
+     "id": "s8hzdz0cnvl",
      "type": "headline",
      "x": 10,
-     "y": 443,
-     "w": 100,
-     "h": 22,
+     "y": 413,
+     "w": 80,
+     "h": 50,
      "locked": false,
-     "text": "Hired to mourn a bull, while their own father lay unburied. [red]7[/]",
-     "size": 19.5,
-     "align": "left",
-     "font": "headline",
-     "weight": 700,
-     "italic": false,
-     "upper": false,
-     "leading": 1.07,
-     "color": "ink",
-     "fit": false
-    },
-    {
-     "id": "vigxkphazod",
-     "type": "headline",
-     "x": 116,
-     "y": 443,
-     "w": 112,
-     "h": 22,
-     "locked": false,
-     "text": "A wanted man hid as a monk. They made him preach to the prosecutor. [red]10[/]",
-     "size": 19.5,
-     "align": "left",
-     "font": "headline",
-     "weight": 700,
-     "italic": false,
-     "upper": false,
-     "leading": 1.07,
-     "color": "ink",
-     "fit": false
-    },
-    {
-     "id": "omoq5j4zzod",
-     "type": "headline",
-     "x": 236,
-     "y": 443,
-     "w": 86,
-     "h": 22,
-     "locked": false,
-     "text": "“Why don’t you write to me?” A map of letters home. [red]8[/]",
-     "size": 19.5,
-     "align": "left",
-     "font": "headline",
-     "weight": 700,
-     "italic": false,
-     "upper": false,
-     "leading": 1.07,
-     "color": "ink",
-     "fit": false
-    }
-   ]
-  },
-  {
-   "id": "f1nqpkuizq3",
-   "blocks": [
-    {
-     "id": "rm6pdry1zod",
-     "type": "folio",
-     "x": 10,
-     "y": 10,
-     "w": 312,
-     "h": 7,
-     "locked": false,
-     "left": "The World Post",
-     "center": "He is back to front on purpose. Turn back and see.",
-     "right": "{Destination} {page}",
-     "size": 8.4,
-     "style": "poster",
-     "rule": "top",
-     "color": "ink"
-    },
-    {
-     "id": "hvus7075zod",
-     "type": "headline",
-     "x": 10,
-     "y": 19,
-     "w": 312,
-     "h": 104,
-     "locked": false,
-     "text": "The president’s son\nopened his schoolbook.\nHis father was not in it.",
-     "size": 40,
+     "text": "They were hired to\nmourn a bull, while\ntheir own father lay\nunburied. [red]7[/]",
+     "size": 27,
      "align": "left",
      "font": "headline",
      "weight": 700,
@@ -221,14 +143,92 @@
      "upper": false,
      "leading": 1.06,
      "color": "ink",
-     "fit": true,
-     "maxSize": 91
+     "fit": false
     },
     {
-     "id": "yut7tfafzod",
+     "id": "hwms04n8nvl",
+     "type": "headline",
+     "x": 96,
+     "y": 413,
+     "w": 80,
+     "h": 50,
+     "locked": false,
+     "text": "The monks made a\nwanted man preach\nto the prosecutor. [red]10[/]",
+     "size": 27,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 1.06,
+     "color": "ink",
+     "fit": false
+    },
+    {
+     "id": "0ajtlimjnvl",
+     "type": "headline",
+     "x": 184,
+     "y": 413,
+     "w": 76,
+     "h": 50,
+     "locked": false,
+     "text": "“Why don’t you\nwrite to me?” [red]8[/]",
+     "size": 27,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 1.06,
+     "color": "ink",
+     "fit": false
+    }
+   ]
+  },
+  {
+   "id": "ns7kxk14nx3",
+   "blocks": [
+    {
+     "id": "8w6sdtm8nvl",
+     "type": "folio",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 7,
+     "locked": false,
+     "left": "The World Post",
+     "center": "Now turn back, and hold the front page up to the light.",
+     "right": "{Destination} {page}",
+     "size": 8.4,
+     "style": "poster",
+     "rule": "top",
+     "color": "ink"
+    },
+    {
+     "id": "azfhij0invl",
+     "type": "headline",
+     "x": 10,
+     "y": 19,
+     "w": 312,
+     "h": 100,
+     "locked": false,
+     "text": "Egypt’s first president\nread the telegrams\nabout his own death.",
+     "size": 40,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 1.05,
+     "color": "ink",
+     "fit": true,
+     "maxSize": 88
+    },
+    {
+     "id": "rl0fqk7unvl",
      "type": "image",
      "x": 10,
-     "y": 220.4,
+     "y": 190.4,
      "w": 312,
      "h": 215.6,
      "locked": false,
@@ -246,10 +246,10 @@
      "naturalH": 2546
     },
     {
-     "id": "9k0idervzps",
+     "id": "z6opswcjnwq",
      "type": "image",
      "x": 234,
-     "y": 127,
+     "y": 121,
      "w": 88,
      "h": 95.3,
      "locked": false,
@@ -267,14 +267,14 @@
      "naturalH": 1228
     },
     {
-     "id": "n92u1156zq3",
+     "id": "3aw91n0jnx2",
      "type": "body",
      "x": 234,
-     "y": 224,
+     "y": 218.5,
      "w": 88,
-     "h": 15.5,
+     "h": 16,
      "locked": false,
-     "text": "The president and the next one, 1954. Naguib, in uniform, offers a cigarette to Gamal Abdel Nasser.",
+     "text": "The president and the next one, 1954. Naguib is offering Gamal Abdel Nasser a cigarette, says his book.",
      "size": 10.2,
      "leading": 1.3,
      "columns": 1,
@@ -290,16 +290,16 @@
      "hyphens": false
     },
     {
-     "id": "hxbdu6r0zq3",
+     "id": "c3mmhcj2nx2",
      "type": "body",
      "x": 10,
-     "y": 125,
-     "w": 100,
-     "h": 339,
+     "y": 119,
+     "w": 101,
+     "h": 346,
      "locked": false,
-     "text": "The boy was close to tears. “Father,” said Faruq, “is it true that you were president?”\nMuhammad Naguib made light of it. Yes, my son. Why did he ask? The boy held out his schoolbook. Gamal Abdel Nasser, it said, was the first president of the Republic of Egypt.\n“They passed a death sentence on my name,” Naguib wrote, “while I was still alive.” He never knew which of the two his son believed, his father or the book.\nHe had been the first. He was the general at the head of the officers who sent the king away in 1952. In November 1954 the younger officers told him that he was relieved of office. He left the palace with a Qur’an in his hand, and they drove him to a villa outside Cairo. It would be for a few days, they said.\nTwo years later Britain, France and Israel attacked Egypt. Naguib wrote to Nasser. Let me fight as an ordinary soldier, he asked, under a false name. “I promise you on my honour to return to my detention if I am still alive.” Nasser did not answer.\nSo he sent the army five pounds. It was all he had in the bank, he said. The head of the military police sent the money back, out of pity: “Someone like you needs them more.” Naguib thanked him. He would keep the sum, he wrote, until he could raise it to a level that suited his vast wealth.\nIn midsummer the windows had to stay shut. An officer sat in on every visit and noted what was said. He kept dogs and cats, and one of the dogs nursed a kitten. In 1952 his slogan had been “Unity, Order, Work”. Only the animals, he said, had ever lived by it.\nOnce foreign radio reported his death. Telegrams of condolence came to the villa, and he read them himself.",
-     "size": 15,
-     "leading": 1.31,
+     "text": "More than once, foreign radio said that he was dead. Telegrams of condolence came to the villa, and Muhammad Naguib, who was not dead, sat and read them.\nHe had been the general at the head of the officers who sent the king away in 1952, and the first president of the new republic. In November 1954 the younger officers told him that he was relieved of office. He left the palace with a Qur’an in his hand, and they drove him to a villa outside Cairo. It would be for a few days, they said.\nOne day his son Faruq came to him, close to tears, with the question on our front page. Yes, my son, said Naguib, making light of it. Why did he ask? The boy held out his schoolbook. The first president of the republic, it said, was Gamal Abdel Nasser.\n“They passed a death sentence on my name,” Naguib wrote, “while I was still alive.” He did not know, that day, whom his son believed: his father, or the book.\nIn 1956 Britain, France and Israel attacked Egypt. Naguib wrote to Nasser. Let me fight as an ordinary soldier, he asked, under a false name. “I promise you on my honour to return to my detention if I am still alive.” Nasser did not answer.\nSo he sent the army five pounds. It was nearly all he had left in the bank, he said. The head of the military police sent them back, with an insult: “Someone like you needs them more.” Naguib answered politely. He would keep the sum, he wrote, until he could raise it to a level that suited his vast wealth.\nIn midsummer they kept the windows shut, against the mosquitoes and the noise that the soldiers made on purpose. For years nobody could visit. He kept dogs and cats, and one of the dogs nursed a kitten. In 1952 his slogan had been “Unity, Order, Work”. Only the animals, he said, had ever lived by it.\nThe last bans were lifted in 1971. Naguib stayed on until 1983, when a court gave the villa back to its owners, and died the next year.",
+     "size": 14.6,
+     "leading": 1.3,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -312,16 +312,16 @@
      "color": "ink"
     },
     {
-     "id": "m8ucrcx4zq3",
+     "id": "z1idtsranx2",
      "type": "body",
      "x": 118,
-     "y": 125,
+     "y": 119,
      "w": 108,
-     "h": 113,
+     "h": 86,
      "locked": false,
-     "text": "Two of his sons died in those years, Faruq among them. Not everyone pities him. In 2017 a son of Nasser said that Naguib had blessed a plot to kill his father in 1954. Naguib’s grandson answered that he was still president then, and would not even arrest the men who plotted against him.\nThe last bans were lifted in 1971. He stayed on until 1983, when a court gave the villa back to its owners, and died the next year.\nOne day a letter had come from Denmark. A schoolboy was collecting the signatures of presidents. The young Egyptian who read it to him was puzzled. “How do they know you in Denmark,” he asked, “and we do not know you in Egypt?”",
-     "size": 15,
-     "leading": 1.31,
+     "text": "Nasser’s family tells it differently. In 2017 one of his sons said that Naguib had blessed a plot to kill Nasser. A grandson of Naguib’s denied it.\nAnd Faruq grew up. One day the detective who followed him said that his father had never been more than a scarecrow. Faruq hit him. He got five and a half months in prison for it, Naguib wrote.\nThe boy with the schoolbook died before his father did.",
+     "size": 14.6,
+     "leading": 1.3,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -334,14 +334,33 @@
      "color": "ink"
     },
     {
-     "id": "xo1vp3vrzq3",
+     "id": "2g5qvieunx2",
+     "type": "headline",
+     "x": 118,
+     "y": 412,
+     "w": 204,
+     "h": 32,
+     "locked": false,
+     "text": "“How do they know you in Denmark,\nand we do not know you in Egypt?”",
+     "size": 38,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 1.06,
+     "color": "#B5121B",
+     "fit": false
+    },
+    {
+     "id": "of7f0kaunx3",
      "type": "body",
      "x": 118,
-     "y": 443,
+     "y": 447,
      "w": 204,
-     "h": 20,
+     "h": 18,
      "locked": false,
-     "text": "He is printed back to front, so that the light puts him right. Naguib in the port of Alexandria, about 1953. The officer saluting beside him is on page 1.",
+     "text": "A Danish schoolboy who collected the signatures of presidents had written to Naguib. The young Egyptian who read the letter to him was puzzled. The large photograph shows Naguib in the port of Alexandria, about 1953. The officer saluting beside him is on page 1.",
      "size": 11.4,
      "leading": 1.36,
      "columns": 1,
@@ -359,10 +378,10 @@
    ]
   },
   {
-   "id": "kgkqtffnzr9",
+   "id": "6xsu9r6fnyo",
    "blocks": [
     {
-     "id": "ihzbxhdizq3",
+     "id": "4ul1b18fnx3",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -370,7 +389,7 @@
      "h": 7,
      "locked": false,
      "left": "The World Post",
-     "center": "The tin is printed at its real size. So was the surprise.",
+     "center": "The tin is printed at its real size. There were 27.",
      "right": "{Destination} {page}",
      "size": 8.4,
      "style": "poster",
@@ -378,14 +397,14 @@
      "color": "ink"
     },
     {
-     "id": "da6v5qhuzq3",
+     "id": "c2p02qc7nx3",
      "type": "headline",
      "x": 10,
      "y": 19,
      "w": 250,
-     "h": 90,
+     "h": 60,
      "locked": false,
-     "text": "The police cut open\none camel, and hoped\nthey were right.",
+     "text": "There were 27 tins of\ndrugs inside the camel.",
      "size": 40,
      "align": "left",
      "font": "headline",
@@ -395,10 +414,31 @@
      "leading": 1.04,
      "color": "ink",
      "fit": true,
-     "maxSize": 80
+     "maxSize": 78
     },
     {
-     "id": "4bij582nzq3",
+     "id": "r3ta6sl6nx3",
+     "type": "image",
+     "x": 10,
+     "y": 80,
+     "w": 220,
+     "h": 132.2,
+     "locked": false,
+     "src": "issues/002-egypt/images/n03-camel.png",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 2598,
+     "naturalH": 1561
+    },
+    {
+     "id": "kdz5znadnxm",
      "type": "image",
      "x": 267,
      "y": 17,
@@ -419,38 +459,63 @@
      "naturalH": 2499
     },
     {
-     "id": "4fcduna7zqv",
-     "type": "image",
-     "x": 10,
-     "y": 114,
-     "w": 108.5,
-     "h": 67.7,
+     "id": "qxvfc6lknyh",
+     "type": "body",
+     "x": 236,
+     "y": 180,
+     "w": 86,
+     "h": 7,
      "locked": false,
-     "src": "issues/002-egypt/images/n03-police.png",
-     "fit": "cover",
-     "posX": 50,
-     "posY": 50,
-     "caption": "",
-     "credit": "",
-     "border": 0,
-     "treatment": "none",
-     "captionSize": 8,
-     "showCaption": false,
-     "naturalW": 854,
-     "naturalH": 533
+     "text": "One of the tins, printed at its real size.",
+     "size": 11,
+     "leading": 1.36,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "ink",
+     "hyphens": false
     },
     {
-     "id": "4ier8hqdzr3",
+     "id": "ray6qxrpnyh",
      "type": "body",
-     "x": 125,
-     "y": 112.5,
-     "w": 136,
-     "h": 73,
+     "x": 236,
+     "y": 195.5,
+     "w": 86,
+     "h": 18,
      "locked": false,
-     "text": "In 1939 the police heard that drugs were crossing Sinai inside camels. More than thirty thousand camels came that way each year. Which ones?\nOne owner refused ten pounds for a miserable camel not worth three. That was a clue. But camels cost money, so the police slaughtered just one. If they were wrong, they would sell the meat.\nOn 3 October they opened it. It held 27 soldered tins like this one, full of hashish or opium. So did 17 more camels.\nEleven men went to prison, with fines of up to a thousand pounds. “Of course they cannot pay,” says the police report.",
+     "text": "Men of the Frontiers Administration open a camel to look for tins. Those they have found lie on its stomach.",
+     "size": 11,
+     "leading": 1.36,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "ink",
+     "hyphens": false
+    },
+    {
+     "id": "afyxjxkdnyh",
+     "type": "body",
+     "x": 10,
+     "y": 216,
+     "w": 312,
+     "h": 32,
+     "locked": false,
+     "text": "In 1939 the police heard that drugs were crossing Sinai inside camels. Which camels? Some thirty thousand came that way each year. One owner refused ten pounds for a miserable animal not worth three. That was a clue. But camels cost money, so the police slaughtered just one. If they were wrong, they would sell the meat. On 3 October they opened it. The tins were full of hashish or opium. Seventeen more camels were carrying tins too. Eleven men went to prison, with fines of up to a thousand pounds. “Of course they cannot pay,” says the police report.",
      "size": 13.4,
      "leading": 1.3,
-     "columns": 2,
+     "columns": 3,
      "gutter": 6,
      "justify": false,
      "dropcap": false,
@@ -462,12 +527,12 @@
      "color": "ink"
     },
     {
-     "id": "bremqxx9zr3",
+     "id": "98n99vpznyh",
      "type": "box",
      "x": 10,
-     "y": 189,
+     "y": 251,
      "w": 150,
-     "h": 146,
+     "h": 114,
      "locked": false,
      "fill": "#B5121B",
      "fillAccent": false,
@@ -478,35 +543,34 @@
      "frame": "none"
     },
     {
-     "id": "e4zupn06zr3",
+     "id": "0zffic84nyh",
      "type": "headline",
      "x": 15,
-     "y": 192,
-     "w": 140,
-     "h": 48,
+     "y": 254,
+     "w": 142,
+     "h": 27,
      "locked": false,
-     "text": "Ten pigeons carried\nthe news that the pigeons\nhad arrived.",
-     "size": 40,
+     "text": "Ten pigeons carried the news\nthat the pigeons had arrived.",
+     "size": 33.5,
      "align": "left",
      "font": "headline",
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 1.02,
+     "leading": 1.06,
      "color": "#ffffff",
-     "fit": true,
-     "maxSize": 41.5
+     "fit": false
     },
     {
-     "id": "wutve9yizr3",
+     "id": "m1xfkp6rnyh",
      "type": "body",
      "x": 15,
-     "y": 245,
-     "w": 78,
-     "h": 88,
+     "y": 283,
+     "w": 82,
+     "h": 81,
      "locked": false,
      "text": "The sultan in Cairo had a pigeon post. Only he might lift the letter from the bird. If one came while he slept, they woke him.\nIn the autumn of 1289 some forty pigeons came to Cairo from a castle in Syria. Nothing happened that was worth a letter. But the birds had to fly home. So ten set off to report that they had come.\nTwo came down too soon. Their letters were opened, and everybody laughed.",
-     "size": 13.4,
+     "size": 13,
      "leading": 1.3,
      "columns": 1,
      "gutter": 7,
@@ -520,12 +584,12 @@
      "color": "#ffffff"
     },
     {
-     "id": "10h2x8slzr3",
+     "id": "p8ze84ignyh",
      "type": "image",
-     "x": 97,
-     "y": 244,
-     "w": 60,
-     "h": 88,
+     "x": 102,
+     "y": 284,
+     "w": 52.5,
+     "h": 77,
      "locked": false,
      "src": "issues/002-egypt/images/n03-slips.svg",
      "fit": "cover",
@@ -537,19 +601,19 @@
      "treatment": "none",
      "captionSize": 8,
      "showCaption": false,
-     "naturalW": 2880,
-     "naturalH": 4225
+     "naturalW": 2520,
+     "naturalH": 3697
     },
     {
-     "id": "z0w1s9ddzr8",
+     "id": "qg5chi25nyo",
      "type": "headline",
      "x": 168,
-     "y": 189,
+     "y": 251,
      "w": 154,
-     "h": 13,
+     "h": 11,
      "locked": false,
-     "text": "Why the men did not come to work",
-     "size": 29,
+     "text": "Why the men were not at work, about 1250 BC",
+     "size": 23,
      "align": "left",
      "font": "headline",
      "weight": 700,
@@ -560,34 +624,34 @@
      "fit": false
     },
     {
-     "id": "wn977hsczr9",
+     "id": "va3wo9zunyo",
      "type": "headline",
      "x": 168,
-     "y": 202,
+     "y": 262.5,
      "w": 154,
-     "h": 95,
+     "h": 78,
      "locked": false,
      "text": "Brewing beer.\nStung by a scorpion.\nEmbalming his brother.\nSacrificing to the god.\nHis daughter was bleeding.\nIll. Ill. Ill. Ill.",
-     "size": 39,
+     "size": 34,
      "align": "left",
      "font": "headline",
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 1.09,
+     "leading": 1.07,
      "color": "#B5121B",
      "fit": false
     },
     {
-     "id": "gop0chfozr9",
+     "id": "mcynl1khnyo",
      "type": "body",
      "x": 168,
-     "y": 298,
+     "y": 341,
      "w": 154,
-     "h": 38,
+     "h": 25,
      "locked": false,
-     "text": "A foreman kept this list on a slab of limestone in about 1250 BC, for the men who were probably cutting the king’s tomb. There are forty-odd names, with the days each man was missing. He wrote the reasons in red ink, so we have kept them red. Bleeding means what it says: when a wife or a daughter had her period, a man could stay at home.",
-     "size": 13.4,
+     "text": "A foreman wrote this list on a slab of limestone. His men were probably cutting the king’s tomb. The red ink was his. Bleeding means what it says: when a wife or a daughter had her period, a man could stay at home.",
+     "size": 13,
      "leading": 1.3,
      "columns": 2,
      "gutter": 6,
@@ -601,10 +665,10 @@
      "color": "ink"
     },
     {
-     "id": "1leif41kzr9",
+     "id": "ycza0jyvnyo",
      "type": "rule",
      "x": 10,
-     "y": 343,
+     "y": 370,
      "w": 100,
      "h": 1,
      "locked": false,
@@ -615,10 +679,10 @@
      "weight": 1.2
     },
     {
-     "id": "zlb33s85zr9",
+     "id": "29rnm7mlnyo",
      "type": "rule",
      "x": 116,
-     "y": 343,
+     "y": 370,
      "w": 100,
      "h": 1,
      "locked": false,
@@ -629,10 +693,10 @@
      "weight": 1.2
     },
     {
-     "id": "dkdk54x8zr9",
+     "id": "ssocl0t9nyo",
      "type": "rule",
      "x": 222,
-     "y": 343,
+     "y": 370,
      "w": 100,
      "h": 1,
      "locked": false,
@@ -643,33 +707,33 @@
      "weight": 1.2
     },
     {
-     "id": "qafk00ekzr9",
+     "id": "9tba7tolnyo",
      "type": "headline",
      "x": 10,
-     "y": 346,
+     "y": 373,
      "w": 102,
-     "h": 36,
+     "h": 31,
      "locked": false,
-     "text": "The French promised\nCairo a flying ship.\nCairo saw a kite.",
-     "size": 31,
+     "text": "The French promised\nCairo a flying ship,\nand Cairo saw a kite.",
+     "size": 27.5,
      "align": "left",
      "font": "headline",
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 1.04,
+     "leading": 1.05,
      "color": "ink",
      "fit": false
     },
     {
-     "id": "g3ctxjndzr9",
+     "id": "oqrn8l9lnyo",
      "type": "body",
      "x": 10,
-     "y": 385,
+     "y": 404.5,
      "w": 100,
-     "h": 80,
+     "h": 60.5,
      "locked": false,
-     "text": "The posters went up in 1798, when Napoleon’s army held the city. Tomorrow a ship will sail through the air. Al-Jabarti, who wrote the history of those years, went to look. He saw a cloth like a tent, in three colours, filling with smoke. It rose. Then the cup of fire dropped off, a shower of proclamations fell out, and the balloon came down after them.\nThe French went red with shame, he wrote. It was no ship. It was a kite, like the ones our servants fly at weddings.",
+     "text": "The posters went up in 1798, when Napoleon’s army held the city: tomorrow a ship will sail through the air. The historian al-Jabarti went to look. A cloth like a tent, in three colours, filled with smoke and rose. Then the cup of fire fell off, proclamations rained down, and the balloon came after them. The French went red with shame, he wrote. It was a kite, like the ones that servants fly at weddings.",
      "size": 13.4,
      "leading": 1.3,
      "columns": 1,
@@ -684,33 +748,33 @@
      "color": "ink"
     },
     {
-     "id": "ukddmy7fzr9",
+     "id": "kj7fjoa6nyo",
      "type": "headline",
      "x": 116,
-     "y": 346,
+     "y": 373,
      "w": 102,
-     "h": 36,
+     "h": 31,
      "locked": false,
-     "text": "His owner could not\nread the paper. The\ncaptive counted on it.",
-     "size": 31,
+     "text": "A captive soldier talked\nhis way to the ruler\nof Egypt.",
+     "size": 27.5,
      "align": "left",
      "font": "headline",
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 1.04,
+     "leading": 1.05,
      "color": "ink",
      "fit": false
     },
     {
-     "id": "a7nng4zmzr9",
+     "id": "v9yb0iqunyo",
      "type": "body",
      "x": 116,
-     "y": 385,
+     "y": 404.5,
      "w": 100,
-     "h": 80,
+     "h": 60.5,
      "locked": false,
-     "text": "Britain lost a battle in Egypt in 1807, and captured soldiers were sold in Cairo. One showed his owner a paper. The French consul, he said, would pay a fortune for it.\nThe owner hurried him there. He meant to keep the money. The consul said that he could pay only before the Pasha himself. So they went to the Pasha. There the soldier confessed. He had made it up, to be brought to this room.\nThe Pasha gave him some money and sent him to join his comrades.",
+     "text": "In 1807 captured British soldiers were sold in Cairo. One showed his owner a paper: the French consul, he said, would pay a fortune for it. The owner meant to keep the money, and hurried him there. But the consul would pay only in front of the Pasha. There the soldier confessed. He had done it, he said, just to get into this room. The Pasha gave him money and sent him to his comrades.",
      "size": 13.4,
      "leading": 1.3,
      "columns": 1,
@@ -725,33 +789,33 @@
      "color": "ink"
     },
     {
-     "id": "ebzhbjpzzr9",
+     "id": "fd9jjf9onyo",
      "type": "headline",
      "x": 222,
-     "y": 346,
+     "y": 373,
      "w": 100,
-     "h": 36,
+     "h": 31,
      "locked": false,
-     "text": "The war took six days.\nThe ships were stuck\nfor eight years.",
-     "size": 31,
+     "text": "A six-day war left\nfourteen ships in a lake\nfor eight years.",
+     "size": 27.5,
      "align": "left",
      "font": "headline",
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 1.04,
+     "leading": 1.05,
      "color": "ink",
      "fit": false
     },
     {
-     "id": "9bypr5ljzr9",
+     "id": "fyg1ij9wnyo",
      "type": "body",
      "x": 222,
-     "y": 385,
+     "y": 404.5,
      "w": 100,
-     "h": 80,
+     "h": 60.5,
      "locked": false,
-     "text": "In June 1967 fourteen ships were passing through the Suez Canal when war broke out on its banks. The canal was closed, and they dropped anchor in a lake halfway. It opened again in 1975.\nAfter a year a British minister listed the people who were paying for it. He spoke of the shipowners, and then of “private citizens unfortunate enough to have luggage in the holds”.\nSomewhere, then, people were waiting for a suitcase. We wish we knew who they were.",
+     "text": "They were passing through the Suez Canal in June 1967 when war broke out on its banks. The canal was closed, and they dropped anchor halfway. (A fifteenth lay in a smaller lake.) It opened again in 1975. After a year a British minister said who was paying for it. He named the shipowners, and then “private citizens unfortunate enough to have luggage in the holds”.",
      "size": 13.4,
      "leading": 1.3,
      "columns": 1,
@@ -768,10 +832,10 @@
    ]
   },
   {
-   "id": "5b29oryrzs2",
+   "id": "yom845sanzj",
    "blocks": [
     {
-     "id": "3skyj3u0zr9",
+     "id": "z05ghq7gnyo",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -787,7 +851,7 @@
      "color": "ink"
     },
     {
-     "id": "r1mlpiudzr9",
+     "id": "eane8y5enyo",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -809,14 +873,14 @@
      "fold": true
     },
     {
-     "id": "81vzys13zs2",
+     "id": "0akbwpounzj",
      "type": "headline",
      "x": 10,
      "y": 21,
      "w": 312,
-     "h": 142,
+     "h": 116,
      "locked": false,
-     "text": "The army’s secret code\nwas the language\nof the villages\nunder the lake.",
+     "text": "Egypt drowned his village,\nand then it needed\nhis language.",
      "size": 40,
      "align": "left",
      "font": "headline",
@@ -829,15 +893,15 @@
      "maxSize": 97
     },
     {
-     "id": "vbdjg36ezs2",
+     "id": "rvylxbp4nzj",
      "type": "body",
      "x": 10,
-     "y": 169,
+     "y": 139,
      "w": 152,
-     "h": 293,
+     "h": 324,
      "locked": false,
-     "text": "The sergeant laughed. Nobody else in the army car had found anything to laugh at for a week.\nIt was about the beginning of 1971. Israel held Sinai, and it could read whatever the Egyptian army said by radio. For seven days, Ahmed Idris remembered, the army could not send itself a message. He was with the brigade commander and the chief of staff, and neither of them knew what to do.\n“They said: why are you laughing? I told them it’s easy. We talk in Nubian.” It was a language that its speakers did not write down. Who could look it up?\nWhat he did not say was where the people who spoke it had gone.\nOld Nubia was a string of villages along the Nile, south of Aswan. Idris was born in one of them, Tomas wa Afya, in about 1937. The name, says a scholar with family from there, means something like “good son”.\nThe water had come for it once before. In 1933, in the days of a king, a dam at Aswan was made higher, and for part of every year the river lay on the village’s fields. The owners were paid half of what the land was worth. A law took away their right to sue. In 1954 the government took the fields for good. In that same year Idris, who was about seventeen, volunteered for its border guard.\nThen came the High Dam. It would bring water and electric light to the whole country. It would also make one of the largest lakes that people have ever made, and Nubia was where the lake would be.\nIn June 1963 the families of Tomas wa Afya were asked where they wanted to go. There were two places to choose from: 364 families chose Kom Ombo, and 999 chose Esna. So the village was cut in two before the water reached it.\nSome of the men went ahead to look at the new land. It was no different from the soil at home, an official told them, or so one man remembered. “Carry this mud in your pockets,” he said, “and take it to your people.” The government’s houses would have a stable inside. “What a funny idea!” said a Nubian woman. “Who thought of that?”\nSome of the young were hopeful. Some women looked forward to seeing more of their husbands, who worked far off in the cities. Others packed the big wooden keys of their houses. They were going to come back and open the doors.\nOn 26 May 1964 the first families from the village stepped off a train at Esna. More than fifty thousand Nubians were moved that winter and spring, and their new villages were not ready. In one of them, said a man called Muhammad Abdullah Mubarak, three or four families shared a house, and everybody shared a tap.",
-     "size": 14,
+     "text": "The sergeant laughed. Nobody else in the army car had found anything to laugh at for a week.\nIt was about the beginning of 1971. Israel held Sinai, and it could read whatever the Egyptian army said by radio. For seven days, Ahmed Idris remembered, the army could not send itself a message. He was with the brigade commander and the chief of staff, and neither of them knew what to do.\n“They said: why are you laughing? I told them it’s easy. We talk in Nubian.” It was a language that its speakers did not write down. Who could look it up?\nWhat he did not say was where the people who spoke it had gone.\nOld Nubia was a string of villages along the Nile, south of Aswan. Idris was born in one of them, Tomas wa Afya, in about 1937.\nThe water had come for it once before. In 1933 a dam at Aswan was made higher, and for part of every year the river lay on the village’s fields. In 1954 the government took those fields for good. In that same year Idris, who was about seventeen, volunteered for its border guard.\nThen came the High Dam. It would bring water and electric light to the whole country. It would also make one of the largest lakes that people have ever made, and Nubia was where the lake would be.\nIn June 1963 the families of Tomas wa Afya were asked to choose between two places. Some chose one and some the other. So the village was cut in two before the water reached it.\nThe government invited some elders to Aswan and showed them a model house. The new land itself they did not see. It was no different from the soil at home, an official told them. “Carry this mud in your pockets,” he said, by one man’s account, “and take it to your people.” The houses would have a stable inside. “What a funny idea!” said a Nubian woman. “Who thought of that?”\nSome of the young were hopeful. Others packed the old wooden keys of their houses. They were going to come back and open the doors.\nThat spring workmen began to save the temple of Abu Simbel from the same water. They cut it into blocks and put it together again on higher ground. Some fifty countries helped to rescue the monuments of Nubia. The people were put on trains.\nOn 26 May 1964 the first families from the village stepped off a train at Esna. More than fifty thousand Nubians were moved that winter and spring, and their new villages were not ready.",
+     "size": 14.6,
      "leading": 1.31,
      "columns": 2,
      "gutter": 7,
@@ -851,15 +915,15 @@
      "color": "ink"
     },
     {
-     "id": "rm6f9uyyzs2",
+     "id": "elpf6woynzj",
      "type": "body",
      "x": 172,
-     "y": 169,
+     "y": 139,
      "w": 61,
-     "h": 172,
+     "h": 190,
      "locked": false,
-     "text": "“We were burying two or three children a day,” he said, “and old people past eighty.” Of the babies born there in 1964, he said, not one was left. When their turn came to start school, there was no class.\nWe do not know where Ahmed Idris’s own family was sent. He had been a soldier for ten years by then, and he went on being one.\nSo the state had what it needed: a language that nobody could look up. It had put the people who spoke it on trains.",
-     "size": 14,
+     "text": "In one of them, said a man called Muhammad Abdullah Mubarak, three or four families shared a house, and everybody shared a tap. “We were burying two or three children a day,” he said, “and old people past eighty.” Of the babies born there in 1964, he said, not one was left. When their turn came to start school, there was no class.\nWe do not know where Ahmed Idris’s own family was sent. He had been a soldier for ten years by then, and he went on being one.\nSo the state had what it needed: a language that its speakers did not write down. It had put them on trains.",
+     "size": 14.6,
      "leading": 1.31,
      "columns": 1,
      "gutter": 7,
@@ -873,7 +937,7 @@
      "color": "ink"
     },
     {
-     "id": "a5yivhmkzs2",
+     "id": "sg6oj5nknzj",
      "type": "body",
      "x": 171,
      "y": 361,
@@ -897,15 +961,15 @@
      "weight": 700
     },
     {
-     "id": "sw87oq38zs2",
+     "id": "539n9jgcnzj",
      "type": "headline",
-     "x": 221,
-     "y": 398,
-     "w": 50,
-     "h": 22,
+     "x": 214,
+     "y": 397,
+     "w": 60,
+     "h": 24,
      "locked": false,
      "text": "gor",
-     "size": 52,
+     "size": 60,
      "align": "center",
      "font": "headline",
      "weight": 700,
@@ -916,11 +980,11 @@
      "fit": false
     },
     {
-     "id": "cv8s2zqrzs2",
+     "id": "lj5p84sqnzj",
      "type": "body",
-     "x": 216,
-     "y": 421,
-     "w": 56,
+     "x": 214,
+     "y": 420,
+     "w": 60,
      "h": 6,
      "locked": false,
      "text": "ant. In the code, a tank",
@@ -940,15 +1004,15 @@
      "align": "center"
     },
     {
-     "id": "c1klb9obzs2",
+     "id": "bbset3xjnzj",
      "type": "headline",
-     "x": 258,
-     "y": 325,
-     "w": 40,
-     "h": 15,
+     "x": 276,
+     "y": 297,
+     "w": 46,
+     "h": 22,
      "locked": false,
      "text": "osko",
-     "size": 36,
+     "size": 54,
      "align": "center",
      "font": "headline",
      "weight": 700,
@@ -959,11 +1023,11 @@
      "fit": false
     },
     {
-     "id": "qm60hy3lzs2",
+     "id": "xqa4sztpnzj",
      "type": "body",
-     "x": 258,
-     "y": 339,
-     "w": 40,
+     "x": 276,
+     "y": 318,
+     "w": 46,
      "h": 6,
      "locked": false,
      "text": "move!",
@@ -985,10 +1049,10 @@
    ]
   },
   {
-   "id": "m60epuyqzta",
+   "id": "3acsgwpqo0t",
    "blocks": [
     {
-     "id": "065a9xvfzs2",
+     "id": "ra3k76tvnzj",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1004,7 +1068,7 @@
      "color": "ink"
     },
     {
-     "id": "th7lpzwpzs2",
+     "id": "wwbggdyqnzk",
      "type": "image",
      "x": 0,
      "y": 18,
@@ -1026,15 +1090,15 @@
      "fold": true
     },
     {
-     "id": "8jg2v5vvzta",
+     "id": "cbloibjxo0t",
      "type": "headline",
      "x": 10,
-     "y": 21,
-     "w": 158,
-     "h": 36,
+     "y": 20,
+     "w": 150,
+     "h": 50,
      "locked": false,
-     "text": "“Bring me the sergeant\ntomorrow, in irons.”",
-     "size": 46,
+     "text": "“Bring me the sergeant\ntomorrow, in irons,”\nsaid the president.",
+     "size": 43,
      "align": "left",
      "font": "headline",
      "weight": 700,
@@ -1045,18 +1109,18 @@
      "fit": false
     },
     {
-     "id": "tw4oe9gpzta",
+     "id": "wt73j4eco0t",
      "type": "body",
      "x": 10,
-     "y": 59,
-     "w": 146,
-     "h": 149,
+     "y": 70,
+     "w": 143,
+     "h": 146,
      "locked": false,
-     "text": "The commander of the army rang the president. Anwar Sadat asked who else had heard this. Four men, he was told. Then he gave his order.\nIdris was driven in handcuffs to a place he did not know. He thought he had been taken for a spy. He waited an hour and more. “I was terrified,” he said.\nThen a hand was laid on his shoulder. Sit down, my son. The president heard him out, and laughed for a quarter of an hour, and lit his pipe. We will do it, he said.\nIt was the sergeant who made a condition. The children who had grown up since 1964 had lost the language. “Bring the people who were brought up in Old Nubia.”\nHe came back from leave and found headquarters full of Nubians. “We began naming the equipment,” he said, “in Nubian.” Some of the words are here, on the water. “Don’t let it out, not even to your wife,” Sadat had said. In October 1973 the army crossed the canal.\nWe cannot say how much the words helped, and for that room we have only the sergeant’s word. He told nobody in his family for forty years, until another man claimed the idea on television. In 2017 he was given a medal. He died in 2021.\nSeven places are called Tomas wa Afya today. The doors that the keys fit are down there, in the black.",
-     "size": 14,
-     "leading": 1.31,
+     "text": "The commander of the army rang the president. Anwar Sadat asked who else had heard this. Four men, he was told. Then he gave his order. This is the sergeant’s own account.\nIdris was driven in handcuffs to a place he did not know. He thought he had been taken for a spy. “I was terrified,” he said.\nThen a hand was laid on his shoulder. Sit down, my son. The president heard him out, and laughed for a quarter of an hour, and lit his pipe. We will do it, he said.\nIt was the sergeant who made a condition. Those who had come north in the removal, he said, no longer had the language properly. “Bring the people who were brought up in Old Nubia.”\nHe came back from leave and found headquarters full of Nubians. “We began naming the equipment,” he said, “in Nubian.” Some of the words are here, on the water. “Don’t let it out, not even to your wife,” Sadat had said. In October 1973 the army crossed the canal.\nHow much the words helped we cannot say. Idris told nobody in his family for forty years, until another man claimed the idea on television. In 2017 he was given a medal. He died in 2021.\nSeven places are called Tomas wa Afya today. The doors that the keys fit are down there, in the black.",
+     "size": 13.6,
+     "leading": 1.3,
      "columns": 2,
-     "gutter": 7,
+     "gutter": 6,
      "justify": false,
      "dropcap": false,
      "columnRules": false,
@@ -1067,15 +1131,15 @@
      "color": "ink"
     },
     {
-     "id": "eiwhlwfuzta",
+     "id": "g94cixi4o0t",
      "type": "headline",
-     "x": 10,
-     "y": 263,
-     "w": 58,
-     "h": 22,
+     "x": 11,
+     "y": 266,
+     "w": 64,
+     "h": 18,
      "locked": false,
-     "text": "olum",
-     "size": 52,
+     "text": "zandanabi",
+     "size": 40,
      "align": "center",
      "font": "headline",
      "weight": 700,
@@ -1086,14 +1150,14 @@
      "fit": false
     },
     {
-     "id": "dsvlaka7zta",
+     "id": "0otu298go0t",
      "type": "body",
-     "x": 10,
+     "x": 11,
      "y": 283,
-     "w": 58,
+     "w": 64,
      "h": 6,
      "locked": false,
-     "text": "crocodile. Also a tank",
+     "text": "mosquito. In the code, an aircraft",
      "size": 11.5,
      "leading": 1.35,
      "columns": 1,
@@ -1110,15 +1174,15 @@
      "align": "center"
     },
     {
-     "id": "dpzlei92zta",
+     "id": "dlfyhdf0o0t",
      "type": "headline",
-     "x": 88,
-     "y": 294,
-     "w": 74,
-     "h": 15,
+     "x": 87,
+     "y": 298,
+     "w": 58,
+     "h": 20,
      "locked": false,
      "text": "aslangi",
-     "size": 36,
+     "size": 48,
      "align": "center",
      "font": "headline",
      "weight": 700,
@@ -1129,11 +1193,11 @@
      "fit": false
     },
     {
-     "id": "0zcasammzta",
+     "id": "rpo0rpy6o0t",
      "type": "body",
-     "x": 88,
-     "y": 308,
-     "w": 74,
+     "x": 87,
+     "y": 317,
+     "w": 58,
      "h": 6,
      "locked": false,
      "text": "snake. Anything on tracks",
@@ -1153,15 +1217,15 @@
      "align": "center"
     },
     {
-     "id": "0g0truulzta",
+     "id": "ni9ufk9wo0t",
      "type": "headline",
-     "x": 178,
-     "y": 96,
-     "w": 32,
-     "h": 11,
+     "x": 197,
+     "y": 67,
+     "w": 33,
+     "h": 13,
      "locked": false,
      "text": "oshria",
-     "size": 25,
+     "size": 29,
      "align": "center",
      "font": "headline",
      "weight": 700,
@@ -1172,11 +1236,11 @@
      "fit": false
     },
     {
-     "id": "ciupqyydzta",
+     "id": "mudvmlcxo0t",
      "type": "body",
-     "x": 178,
-     "y": 107,
-     "w": 32,
+     "x": 197,
+     "y": 79,
+     "w": 33,
      "h": 6,
      "locked": false,
      "text": "strike!",
@@ -1196,15 +1260,15 @@
      "align": "center"
     },
     {
-     "id": "j83mpr3pzta",
+     "id": "6thexh22o0t",
      "type": "headline",
-     "x": 187,
-     "y": 242,
-     "w": 36,
-     "h": 9,
+     "x": 176,
+     "y": 169,
+     "w": 32,
+     "h": 14,
      "locked": false,
-     "text": "zandanabi",
-     "size": 20,
+     "text": "olum",
+     "size": 32,
      "align": "center",
      "font": "headline",
      "weight": 700,
@@ -1215,14 +1279,14 @@
      "fit": false
     },
     {
-     "id": "t1v8opl3zta",
+     "id": "6rwgyo7lo0t",
      "type": "body",
-     "x": 187,
-     "y": 250.5,
-     "w": 36,
+     "x": 176,
+     "y": 182,
+     "w": 32,
      "h": 11,
      "locked": false,
-     "text": "mosquito.\nAn aircraft",
+     "text": "crocodile.\nAlso a tank",
      "size": 11.5,
      "leading": 1.3,
      "columns": 1,
@@ -1239,7 +1303,7 @@
      "align": "center"
     },
     {
-     "id": "0gdknrjrzta",
+     "id": "i3rhm7eqo0t",
      "type": "body",
      "x": 10,
      "y": 450,
@@ -1264,10 +1328,10 @@
    ]
   },
   {
-   "id": "7mjjf06hztc",
+   "id": "9mpvpih1o16",
    "blocks": [
     {
-     "id": "0fnvcfibzta",
+     "id": "9e9e2slio0t",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1275,7 +1339,7 @@
      "h": 7,
      "locked": false,
      "left": "The World Post",
-     "center": "Look neither right nor left. Those were the rules.",
+     "center": "Look neither right nor left. Those were the rules of the examination.",
      "right": "{Destination} {page}",
      "size": 8.4,
      "style": "poster",
@@ -1283,7 +1347,7 @@
      "color": "ink"
     },
     {
-     "id": "la5p55qgzta",
+     "id": "91qgem7ao0t",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -1299,7 +1363,7 @@
      "frame": "none"
     },
     {
-     "id": "bvdksed0zta",
+     "id": "u5tf44j3o0t",
      "type": "image",
      "x": 14,
      "y": 18,
@@ -1320,31 +1384,52 @@
      "naturalH": 21466
     },
     {
-     "id": "2evq0shtztc",
+     "id": "fo1wizb8o0w",
+     "type": "image",
+     "x": 50.3,
+     "y": 82.8,
+     "w": 66.1,
+     "h": 181.2,
+     "locked": false,
+     "src": "issues/002-egypt/images/n06-face.png",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 1041,
+     "naturalH": 2854
+    },
+    {
+     "id": "vg5d47gxo16",
      "type": "headline",
-     "x": 44,
+     "x": 40,
      "y": 40,
-     "w": 52,
+     "w": 60,
      "h": 24,
      "locked": false,
-     "text": "Cairo\n1907",
-     "size": 24,
+     "text": "Nabawiyya\nMusa",
+     "size": 22,
      "align": "center",
      "font": "headline",
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 1,
+     "leading": 1.04,
      "color": "#faf4e6",
      "fit": false
     },
     {
-     "id": "c7g2j33uztc",
+     "id": "ig70ty9no16",
      "type": "headline",
      "x": 134,
-     "y": 24,
+     "y": 23,
      "w": 182,
-     "h": 202,
+     "h": 186,
      "locked": false,
      "text": "The ministry\nsaid the teacher\nwas mad.\nThe asylum\nwrote back.",
      "size": 40,
@@ -1353,22 +1438,41 @@
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 1.02,
+     "leading": 1,
      "color": "ink",
      "fit": true,
-     "maxSize": 150
+     "maxSize": 112
     },
     {
-     "id": "ecimlj88ztc",
+     "id": "i0qc9tavo16",
+     "type": "headline",
+     "x": 134,
+     "y": 209,
+     "w": 180,
+     "h": 34,
+     "locked": false,
+     "text": "“It is not possible to prove this lady mad so long as she is, as you say, very clever, able in the work she does, and careful in every way.”",
+     "size": 25,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 1.1,
+     "color": "#B5121B",
+     "fit": false
+    },
+    {
+     "id": "6uih46weo16",
      "type": "body",
      "x": 134,
-     "y": 232,
+     "y": 244,
      "w": 180,
-     "h": 228,
+     "h": 218,
      "locked": false,
-     "text": "One desk stood in the middle of an empty hall. There was nobody beside her, but a kindly Frenchman still pointed to the rule on the paper: look neither right nor left.\nIt was 1907, and Nabawiyya Musa was sitting the boys’ school-leaving examination. She taught in a Cairo school for six pounds a month. The men got twelve. She had asked why, and the ministry had said: they have the certificate. Then she would get it.\nDouglas Dunlop, the Briton who ran the ministry, came to her laughing. Would she promise to pass? Had any of the others promised, she asked. If she failed, he said, she would sink in his eyes. “I stand on the ground today,” she answered, “and you cannot dig under my feet.”\nIn the geometry examination her nib was broken. The headmistress refused her another. They argued for a quarter of an hour, until the Frenchman handed her a new one.\nShe came, she believed, 43rd of two hundred. The newspapers put “Miss” before her name, in case readers took her for a man. She got her twelve pounds.\nSeven years later, she wrote, she refused a post in Cairo. English soldiers ringed the school and let everyone out but her. For three nights she would not sign. Dunlop wrote to the director of the asylum, a Dr Warnock, that she had gone mad, and that it ran in the family.\nWarnock asked for a report in her own hand. He read it and found her right. On the telephone, Dunlop said that she was against the English and must be locked up for that. Then why not arrest her for politics, said Warnock. He wrote: “It is not possible to prove this lady mad so long as she is, as you say, very clever, able in the work she does, and careful in every way.”\nIn the end she signed, for her brother’s sake: he was a judge, with children. “Madness has many forms,” she wrote, “as they say.”\nLater she sent Dunlop a letter. When she was in her bedroom, doors and windows shut, sure that nobody on earth could hear, this was what she said about him: he was worse than a thief, for a thief takes only money. It was her resignation.\nThe ministry replied. As she had proved unfit to be a deputy head, it was making her a head.",
-     "size": 14.2,
-     "leading": 1.31,
+     "text": "In 1914 the director of the Cairo asylum had a letter about a headmistress. She had gone mad, it said, and it ran in the family. It came from Douglas Dunlop, the Briton who ran the ministry of education.\nThe headmistress was Nabawiyya Musa, and it was not their first fight. In 1907 she taught in a Cairo school for six pounds a month. The men got twelve. She asked why. The men had passed the boys’ school-leaving examination, said the ministry. Then she would pass it.\nDunlop came to her laughing. Would she promise? Had any of the others promised, she asked. If she failed, he said, she would sink in his eyes. “I stand on the ground today,” she answered, “and you cannot dig under my feet.”\nOne desk stood in the middle of an empty hall. In the geometry paper her nib was broken, and she was refused another. They argued for a quarter of an hour, until a kindly Frenchman handed her a new one. She came, she believed, 43rd of two hundred, and she got her twelve pounds.\nBy 1914 she was running a girls’ school in Mansura. She refused a post in Cairo. English soldiers ringed the building, she wrote, and let everyone out but her. For three nights she would not give in. We have only her own book for this.\nThe director of the asylum, a Dr Warnock, asked for a report in her own hand, and read it. Then, by her account, Dunlop telephoned. She was against the English, he said, and must be locked up for that. Why not arrest her for politics, then, asked Warnock, and he wrote the letter above.\nSo they sent for her brother, a judge. He had children to think of, he told her. For his sake she signed, and became a deputy head in Cairo. “Madness has many forms,” she wrote, “as they say.”\nLater she sent Dunlop a letter. When she was in her bedroom, doors and windows shut, sure that nobody on earth could hear, this was what she said about him: he was worse than a thief, for a thief takes only money. It was her resignation.\nThe ministry replied. As she had proved unfit to be a deputy head, it was making her a head.",
+     "size": 14.3,
+     "leading": 1.3,
      "columns": 2,
      "gutter": 7,
      "justify": false,
@@ -1383,10 +1487,10 @@
    ]
   },
   {
-   "id": "g4orcuo1zth",
+   "id": "9oqaarfxo1b",
    "blocks": [
     {
-     "id": "svkqxebzztc",
+     "id": "3t2uzoduo16",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1402,7 +1506,7 @@
      "color": "ink"
     },
     {
-     "id": "vznne053ztc",
+     "id": "bxjkyp0bo16",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -1418,7 +1522,7 @@
      "frame": "none"
     },
     {
-     "id": "bx8irg5pztc",
+     "id": "6vnr3noso16",
      "type": "image",
      "x": 16,
      "y": 24,
@@ -1439,7 +1543,7 @@
      "naturalH": 9101
     },
     {
-     "id": "cx3ftsizztf",
+     "id": "1rv2ewejo18",
      "type": "image",
      "x": 168,
      "y": 24,
@@ -1460,10 +1564,10 @@
      "naturalH": 9101
     },
     {
-     "id": "3p1so7g0zth",
+     "id": "b4xpv3u6o1b",
      "type": "headline",
      "x": 126,
-     "y": 100,
+     "y": 96,
      "w": 80,
      "h": 27,
      "locked": false,
@@ -1475,20 +1579,20 @@
      "italic": false,
      "upper": false,
      "leading": 0.92,
-     "color": "#B5121B",
+     "color": "#faf4e6",
      "fit": false
     },
     {
-     "id": "mt44isd4zth",
+     "id": "txqsvajbo1b",
      "type": "body",
      "x": 126,
-     "y": 126,
+     "y": 122,
      "w": 80,
-     "h": 24,
+     "h": 28,
      "locked": false,
-     "text": "loaves of bread\nthe temple\nowed them",
-     "size": 15,
-     "leading": 1.22,
+     "text": "loaves of bread\nthe temple owed them:\nnearly a year’s pay,\nby our count",
+     "size": 14,
+     "leading": 1.24,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -1503,35 +1607,35 @@
      "align": "center"
     },
     {
-     "id": "lj1omau7zth",
+     "id": "jiu2cg5ao1b",
      "type": "headline",
      "x": 18,
-     "y": 218,
+     "y": 217,
      "w": 296,
-     "h": 104,
+     "h": 100,
      "locked": false,
-     "text": "Hired to mourn a bull,\nwhile their own father\n=lay unburied.",
+     "text": "They were hired to mourn\na bull, while their own\n=father lay unburied.",
      "size": 40,
      "align": "center",
      "font": "headline",
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 0.92,
+     "leading": 1.02,
      "color": "#faf4e6",
      "fit": true
     },
     {
-     "id": "l5afq93vzth",
+     "id": "7cuhbw72o1b",
      "type": "body",
      "x": 20,
-     "y": 322,
+     "y": 320,
      "w": 143,
-     "h": 138,
+     "h": 143,
      "locked": false,
-     "text": "The man came out of his front door, saw who was sitting beside it, and understood. He ran to the Nile and jumped in.\nIt was about 165 BC, in Memphis, near today’s Cairo. The one at the door had a sword, and he was living with the wife, Nephoris. She “did not have the face of a woman who has done wrong”, her daughters wrote afterwards. Theirs is the only side we have.\nTheir father swam under water to an island, and a passing boat picked him up. He never dared to go home. In another town, because his girls were not with him, they wrote, he died of despair. His brothers brought the body back to the cemetery. Nephoris left it there. She kept the house, let it, and put the twins, Thaues and Taous, out of the door.\nHungry, they walked up to the temple of the god Serapis, to an old friend of their father’s who lived shut up inside. Then the holy bull died.",
-     "size": 14.6,
-     "leading": 1.31,
+     "text": "The man came out of his front door and saw his wife’s lover sitting beside it, with a sword. He ran to the Nile and jumped in.\nIt was about 165 BC, in Memphis, near today’s Cairo. The wife, Nephoris, “did not have the face of a woman who has done wrong”, the twins wrote afterwards. Theirs is the only side we have.\nTheir father swam under water to an island, and a passing boat picked him up. He never dared to go home. In another town, because his girls were not with him, they wrote, he died of despair. His brothers brought the body back to the cemetery. Nephoris did not bury it. She kept the house, let it, and put the twins, Thaues and Taous, out of the door.\nHungry, they walked up to the temple of the god Serapis, to an old friend of their father’s who lived shut up inside. Then the holy bull died.",
+     "size": 15.2,
+     "leading": 1.3,
      "columns": 2,
      "gutter": 7,
      "justify": false,
@@ -1540,21 +1644,21 @@
      "fill": "balance",
      "font": "body",
      "indent": true,
-     "gap": 6,
+     "gap": 5,
      "color": "#faf4e6",
      "weight": 500
     },
     {
-     "id": "k7fhifegzth",
+     "id": "k34oe0eho1b",
      "type": "body",
      "x": 169,
-     "y": 322,
+     "y": 320,
      "w": 143,
-     "h": 138,
+     "h": 143,
      "locked": false,
-     "text": "When Egypt’s sacred Apis bull died, it was mourned like a king, and the mourning called for twins, to weep as the goddesses Isis and Nephthys had wept for a god. The girls got the work, and stayed. The pay was oil and bread.\nFriends of Nephoris talked them into taking her son as a servant. He robbed them, collected their oil and went home to his mother. Then the temple stopped the bread.\nThe king and queen came to Memphis, and the twins handed in a petition. The king said yes. His order went from the governor to his deputy, to the head clerk, to the overseer, to a clerk. They petitioned again, “wasting away as we are through starvation”. One official had promised to help. He was, they wrote, “by nature the most unfeeling of all mankind”.\nIn the end the oil came. About the bread the papers do not agree. And their father? “Even now,” says the draft of their petition, “he is unburied.”",
-     "size": 14.6,
-     "leading": 1.31,
+     "text": "When Egypt’s sacred Apis bull died, it was mourned like a king, and the mourning called for twins, to weep as the goddesses Isis and Nephthys had wept for a god. The girls got the work, and stayed. The pay was oil, and eight loaves a day.\nFriends of Nephoris talked them into taking her son as a servant. He robbed them, collected their oil and went home to his mother. Then the temple stopped the oil and the bread.\nThe king and queen came to Memphis, and the twins handed in a petition, and another. The king said yes. His order went from the governor to his deputy, to the head clerk, to the overseer, to a clerk. They petitioned again, “wasting away as we are through starvation”. One official had promised to help. He was, they wrote, “by nature the most unfeeling of all mankind”.\nIn the end the oil came. About the bread the scholars do not agree. And their father? “Even now,” says the draft of their petition, “he is unburied.”",
+     "size": 15.2,
+     "leading": 1.3,
      "columns": 2,
      "gutter": 7,
      "justify": false,
@@ -1563,17 +1667,17 @@
      "fill": "balance",
      "font": "body",
      "indent": true,
-     "gap": 6,
+     "gap": 5,
      "color": "#faf4e6",
      "weight": 500
     }
    ]
   },
   {
-   "id": "el9rvc0eztj",
+   "id": "0g5j56e6o1e",
    "blocks": [
     {
-     "id": "z6eb6imxzth",
+     "id": "k22axsr4o1b",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1589,7 +1693,7 @@
      "color": "ink"
     },
     {
-     "id": "b0awrrbczth",
+     "id": "1et36esio1b",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -1611,7 +1715,7 @@
      "fold": true
     },
     {
-     "id": "l53v5zysztj",
+     "id": "3ev9w7jbo1e",
      "type": "headline",
      "x": 104,
      "y": 21,
@@ -1630,7 +1734,7 @@
      "fit": false
     },
     {
-     "id": "rflhcuciztj",
+     "id": "dljxbfxwo1e",
      "type": "body",
      "x": 16,
      "y": 23,
@@ -1652,7 +1756,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "03m9f7g2ztj",
+     "id": "tcamdjjho1e",
      "type": "body",
      "x": 16,
      "y": 102,
@@ -1676,7 +1780,7 @@
      "weight": 700
     },
     {
-     "id": "g47ayd2fztj",
+     "id": "kk5vjieso1e",
      "type": "headline",
      "x": 16,
      "y": 106.4,
@@ -1695,7 +1799,7 @@
      "fit": false
     },
     {
-     "id": "x9jqqvkbztj",
+     "id": "jtvim56to1e",
      "type": "body",
      "x": 16,
      "y": 136.77971200000002,
@@ -1718,7 +1822,7 @@
      "hyphens": false
     },
     {
-     "id": "qai6my5jztj",
+     "id": "3v9byb33o1e",
      "type": "body",
      "x": 16,
      "y": 166,
@@ -1742,7 +1846,7 @@
      "weight": 700
     },
     {
-     "id": "l98a5p1oztj",
+     "id": "5mj348ewo1e",
      "type": "headline",
      "x": 16,
      "y": 170.4,
@@ -1761,7 +1865,7 @@
      "fit": false
     },
     {
-     "id": "e98qk6xrztj",
+     "id": "0m2r9j7io1e",
      "type": "body",
      "x": 16,
      "y": 239.66180000000003,
@@ -1784,7 +1888,7 @@
      "hyphens": false
     },
     {
-     "id": "st31pbp5ztj",
+     "id": "hsmtdqn7o1e",
      "type": "body",
      "x": 16,
      "y": 270,
@@ -1808,7 +1912,7 @@
      "weight": 700
     },
     {
-     "id": "ln78gkojztj",
+     "id": "g9qozvbyo1e",
      "type": "headline",
      "x": 16,
      "y": 274.4,
@@ -1827,7 +1931,7 @@
      "fit": false
     },
     {
-     "id": "h9h28ijzztj",
+     "id": "7lnafkfyo1e",
      "type": "body",
      "x": 16,
      "y": 295.719808,
@@ -1850,7 +1954,7 @@
      "hyphens": false
     },
     {
-     "id": "emluzou6ztj",
+     "id": "rnp5m2p6o1e",
      "type": "body",
      "x": 16,
      "y": 332,
@@ -1874,7 +1978,7 @@
      "weight": 700
     },
     {
-     "id": "zxy1hceuztj",
+     "id": "upk8db4uo1e",
      "type": "headline",
      "x": 16,
      "y": 336.4,
@@ -1893,7 +1997,7 @@
      "fit": false
     },
     {
-     "id": "f5ihkvasztj",
+     "id": "z35nricio1e",
      "type": "body",
      "x": 16,
      "y": 357.719808,
@@ -1916,7 +2020,7 @@
      "hyphens": false
     },
     {
-     "id": "s7p837ygztj",
+     "id": "g1ki92hko1e",
      "type": "body",
      "x": 16,
      "y": 392,
@@ -1940,7 +2044,7 @@
      "weight": 700
     },
     {
-     "id": "jzz1fopyztj",
+     "id": "qkmfw40fo1e",
      "type": "headline",
      "x": 16,
      "y": 396.4,
@@ -1959,7 +2063,7 @@
      "fit": false
     },
     {
-     "id": "tr5rarl0ztj",
+     "id": "bao55ktio1e",
      "type": "body",
      "x": 16,
      "y": 435.839616,
@@ -1982,7 +2086,7 @@
      "hyphens": false
     },
     {
-     "id": "48ic9hovztj",
+     "id": "hw1i1eh2o1e",
      "type": "body",
      "x": 118,
      "y": 124,
@@ -2006,7 +2110,7 @@
      "weight": 700
     },
     {
-     "id": "135x5cf5ztj",
+     "id": "hs806p0yo1e",
      "type": "headline",
      "x": 118,
      "y": 128.4,
@@ -2025,7 +2129,7 @@
      "fit": false
     },
     {
-     "id": "lrem3jxdztj",
+     "id": "vdr6har5o1e",
      "type": "body",
      "x": 118,
      "y": 158.77971200000002,
@@ -2048,7 +2152,7 @@
      "hyphens": false
     },
     {
-     "id": "2rjsg8luztj",
+     "id": "3ro8lalgo1e",
      "type": "body",
      "x": 118,
      "y": 190,
@@ -2072,7 +2176,7 @@
      "weight": 700
     },
     {
-     "id": "il808wahztj",
+     "id": "1pz7l14vo1e",
      "type": "headline",
      "x": 118,
      "y": 194.4,
@@ -2091,7 +2195,7 @@
      "fit": false
     },
     {
-     "id": "sae9047lztj",
+     "id": "ta4aeynio1e",
      "type": "body",
      "x": 118,
      "y": 232.707128,
@@ -2114,7 +2218,7 @@
      "hyphens": false
     },
     {
-     "id": "ebxgdtrmztj",
+     "id": "plcdrpmfo1e",
      "type": "body",
      "x": 118,
      "y": 262,
@@ -2138,7 +2242,7 @@
      "weight": 700
     },
     {
-     "id": "k7lh6yvmztj",
+     "id": "zearu257o1e",
      "type": "headline",
      "x": 118,
      "y": 266.4,
@@ -2157,7 +2261,7 @@
      "fit": false
     },
     {
-     "id": "v3ziiu3hztj",
+     "id": "94c24ml6o1e",
      "type": "body",
      "x": 118,
      "y": 291.49476799999997,
@@ -2180,7 +2284,7 @@
      "hyphens": false
     },
     {
-     "id": "iu3lflb6ztj",
+     "id": "01ah85dno1e",
      "type": "body",
      "x": 118,
      "y": 326,
@@ -2204,7 +2308,7 @@
      "weight": 700
     },
     {
-     "id": "mh8ha81uztj",
+     "id": "sunw0iu1o1e",
      "type": "headline",
      "x": 118,
      "y": 330.4,
@@ -2223,7 +2327,7 @@
      "fit": false
     },
     {
-     "id": "6az7cyrtztj",
+     "id": "h8gt9op2o1e",
      "type": "body",
      "x": 118,
      "y": 364.177176,
@@ -2246,7 +2350,7 @@
      "hyphens": false
     },
     {
-     "id": "k31p0t01ztj",
+     "id": "ua2253kto1e",
      "type": "body",
      "x": 118,
      "y": 398,
@@ -2270,7 +2374,7 @@
      "weight": 700
     },
     {
-     "id": "cldxfgykztj",
+     "id": "1nx4zew3o1e",
      "type": "headline",
      "x": 118,
      "y": 402.4,
@@ -2289,7 +2393,7 @@
      "fit": false
     },
     {
-     "id": "es3jr427ztj",
+     "id": "aw2s1igro1e",
      "type": "body",
      "x": 118,
      "y": 425.984784,
@@ -2312,7 +2416,7 @@
      "hyphens": false
     },
     {
-     "id": "kkckdln0ztj",
+     "id": "eyl1xowgo1e",
      "type": "body",
      "x": 224,
      "y": 150,
@@ -2336,7 +2440,7 @@
      "weight": 700
     },
     {
-     "id": "b9qaha2nztj",
+     "id": "piq4u7zqo1e",
      "type": "headline",
      "x": 224,
      "y": 154.4,
@@ -2355,7 +2459,7 @@
      "fit": false
     },
     {
-     "id": "x81942ibztj",
+     "id": "w2dbvhi2o1e",
      "type": "body",
      "x": 224,
      "y": 183.26972800000001,
@@ -2378,7 +2482,7 @@
      "hyphens": false
     },
     {
-     "id": "o7fhgaceztj",
+     "id": "qxsidd4ro1e",
      "type": "body",
      "x": 224,
      "y": 218,
@@ -2402,7 +2506,7 @@
      "weight": 700
     },
     {
-     "id": "xa7u0j8mztj",
+     "id": "d878etmso1e",
      "type": "headline",
      "x": 224,
      "y": 222.4,
@@ -2421,7 +2525,7 @@
      "fit": false
     },
     {
-     "id": "kjpzxfwiztj",
+     "id": "lxv0h1tzo1e",
      "type": "body",
      "x": 224,
      "y": 270.89952,
@@ -2444,7 +2548,7 @@
      "hyphens": false
     },
     {
-     "id": "v95irfo3ztj",
+     "id": "our88pu3o1e",
      "type": "body",
      "x": 224,
      "y": 302,
@@ -2468,7 +2572,7 @@
      "weight": 700
     },
     {
-     "id": "0jqzupyvztj",
+     "id": "nd47kd2ro1e",
      "type": "headline",
      "x": 224,
      "y": 306.4,
@@ -2487,7 +2591,7 @@
      "fit": false
     },
     {
-     "id": "m89ev4c6ztj",
+     "id": "pwd2y23yo1e",
      "type": "body",
      "x": 224,
      "y": 346.972104,
@@ -2510,7 +2614,7 @@
      "hyphens": false
     },
     {
-     "id": "ed4ap2hdztj",
+     "id": "ln0jxeilo1e",
      "type": "body",
      "x": 224,
      "y": 384,
@@ -2534,7 +2638,7 @@
      "weight": 700
     },
     {
-     "id": "a9443n8sztj",
+     "id": "fgb6v4eoo1e",
      "type": "headline",
      "x": 224,
      "y": 388.4,
@@ -2553,7 +2657,7 @@
      "fit": false
     },
     {
-     "id": "wecdlwmcztj",
+     "id": "ysuunstzo1e",
      "type": "body",
      "x": 224,
      "y": 422.177176,
@@ -2578,10 +2682,10 @@
    ]
   },
   {
-   "id": "d7lvh1amztp",
+   "id": "xumw5c3do1k",
    "blocks": [
     {
-     "id": "5v3dnjrlztj",
+     "id": "f2cpy66oo1e",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2597,7 +2701,7 @@
      "color": "ink"
     },
     {
-     "id": "fe5g6zf3ztj",
+     "id": "tahuwxbxo1e",
      "type": "image",
      "x": 0,
      "y": 18,
@@ -2619,7 +2723,7 @@
      "fold": true
     },
     {
-     "id": "z46lybzkztp",
+     "id": "9j2qj9kno1k",
      "type": "body",
      "x": 14,
      "y": 32,
@@ -2643,7 +2747,7 @@
      "weight": 700
     },
     {
-     "id": "o985rxbyztp",
+     "id": "cdb4rb6eo1k",
      "type": "headline",
      "x": 14,
      "y": 36.4,
@@ -2662,7 +2766,7 @@
      "fit": false
     },
     {
-     "id": "zqsardcnztp",
+     "id": "bmilqr8fo1k",
      "type": "body",
      "x": 14,
      "y": 76.972104,
@@ -2685,7 +2789,7 @@
      "hyphens": false
     },
     {
-     "id": "k2c2kpd1ztp",
+     "id": "wzp4lqybo1k",
      "type": "body",
      "x": 190,
      "y": 24,
@@ -2709,7 +2813,7 @@
      "weight": 700
     },
     {
-     "id": "ohcbjcy6ztp",
+     "id": "1n0uy7pwo1k",
      "type": "headline",
      "x": 190,
      "y": 28.4,
@@ -2728,7 +2832,7 @@
      "fit": false
     },
     {
-     "id": "gisvi81vztp",
+     "id": "ovs1ycv6o1k",
      "type": "body",
      "x": 190,
      "y": 101.43675999999999,
@@ -2751,7 +2855,7 @@
      "hyphens": false
     },
     {
-     "id": "i6dgaz93ztp",
+     "id": "0pj0h2cpo1k",
      "type": "body",
      "x": 190,
      "y": 132,
@@ -2775,7 +2879,7 @@
      "weight": 700
     },
     {
-     "id": "pm9vdepbztp",
+     "id": "f9rsjmooo1k",
      "type": "headline",
      "x": 190,
      "y": 136.4,
@@ -2794,7 +2898,7 @@
      "fit": false
     },
     {
-     "id": "s3btm7klztp",
+     "id": "qgwcv2hfo1k",
      "type": "body",
      "x": 190,
      "y": 161.494768,
@@ -2817,7 +2921,7 @@
      "hyphens": false
     },
     {
-     "id": "ucdroy1yztp",
+     "id": "odu49n0go1k",
      "type": "body",
      "x": 202,
      "y": 194,
@@ -2841,7 +2945,7 @@
      "weight": 700
     },
     {
-     "id": "3mekj4t7ztp",
+     "id": "spda8zdko1k",
      "type": "headline",
      "x": 202,
      "y": 198.4,
@@ -2860,7 +2964,7 @@
      "fit": false
     },
     {
-     "id": "smt0x7m2ztp",
+     "id": "o2i1bfryo1k",
      "type": "body",
      "x": 202,
      "y": 221.98478400000002,
@@ -2883,7 +2987,7 @@
      "hyphens": false
     },
     {
-     "id": "s0c4w6hhztp",
+     "id": "4iivny40o1k",
      "type": "body",
      "x": 222,
      "y": 258,
@@ -2907,7 +3011,7 @@
      "weight": 700
     },
     {
-     "id": "spaebnn7ztp",
+     "id": "2bpxtrnzo1k",
      "type": "headline",
      "x": 222,
      "y": 262.4,
@@ -2926,7 +3030,7 @@
      "fit": false
     },
     {
-     "id": "wm4c0qzsztp",
+     "id": "fmv5t6yjo1k",
      "type": "body",
      "x": 222,
      "y": 294.47844399999997,
@@ -2949,7 +3053,7 @@
      "hyphens": false
     },
     {
-     "id": "6hkinonqztp",
+     "id": "47aeupo0o1k",
      "type": "body",
      "x": 250,
      "y": 322,
@@ -2973,7 +3077,7 @@
      "weight": 700
     },
     {
-     "id": "5a7y9xaeztp",
+     "id": "xx4l3m4vo1k",
      "type": "headline",
      "x": 250,
      "y": 326.4,
@@ -2992,7 +3096,7 @@
      "fit": false
     },
     {
-     "id": "aia6z76hztp",
+     "id": "wiurpd15o1k",
      "type": "body",
      "x": 250,
      "y": 349.984784,
@@ -3015,7 +3119,7 @@
      "hyphens": false
     },
     {
-     "id": "173or2qeztp",
+     "id": "67j9ynmjo1k",
      "type": "body",
      "x": 28,
      "y": 236,
@@ -3039,7 +3143,7 @@
      "weight": 700
     },
     {
-     "id": "ng0ywaxfztp",
+     "id": "8v63cld0o1k",
      "type": "headline",
      "x": 28,
      "y": 240.4,
@@ -3058,7 +3162,7 @@
      "fit": false
     },
     {
-     "id": "cmd0qoogztp",
+     "id": "zxgwesumo1k",
      "type": "body",
      "x": 28,
      "y": 268.514736,
@@ -3081,7 +3185,7 @@
      "hyphens": false
     },
     {
-     "id": "mbrl6dqoztp",
+     "id": "p2msvordo1k",
      "type": "body",
      "x": 63,
      "y": 283,
@@ -3105,7 +3209,7 @@
      "weight": 700
     },
     {
-     "id": "c0xrn2bqztp",
+     "id": "9sxkvbjpo1k",
      "type": "headline",
      "x": 63,
      "y": 287.4,
@@ -3124,7 +3228,7 @@
      "fit": false
     },
     {
-     "id": "6exseyxuztp",
+     "id": "7b7lhdxso1k",
      "type": "body",
      "x": 63,
      "y": 312.683516,
@@ -3147,7 +3251,7 @@
      "hyphens": false
     },
     {
-     "id": "uzh6xyu8ztp",
+     "id": "tk649fteo1k",
      "type": "body",
      "x": 94,
      "y": 338,
@@ -3171,7 +3275,7 @@
      "weight": 700
     },
     {
-     "id": "x24310sfztp",
+     "id": "kfuw7v70o1k",
      "type": "headline",
      "x": 94,
      "y": 342.4,
@@ -3190,7 +3294,7 @@
      "fit": false
     },
     {
-     "id": "12bfq7raztp",
+     "id": "6f2rwm42o1k",
      "type": "body",
      "x": 94,
      "y": 365.984784,
@@ -3213,7 +3317,7 @@
      "hyphens": false
     },
     {
-     "id": "53sn74hcztp",
+     "id": "ik4956z6o1k",
      "type": "body",
      "x": 98,
      "y": 388,
@@ -3237,7 +3341,7 @@
      "weight": 700
     },
     {
-     "id": "tyc0vi5pztp",
+     "id": "q9d3b8loo1k",
      "type": "headline",
      "x": 98,
      "y": 392.4,
@@ -3256,7 +3360,7 @@
      "fit": false
     },
     {
-     "id": "dera7psxztp",
+     "id": "09o6ivq0o1k",
      "type": "body",
      "x": 98,
      "y": 431.839616,
@@ -3279,7 +3383,7 @@
      "hyphens": false
     },
     {
-     "id": "tkeyt3y2ztp",
+     "id": "0dlkvmiio1k",
      "type": "body",
      "x": 192,
      "y": 396,
@@ -3303,7 +3407,7 @@
      "weight": 700
     },
     {
-     "id": "a1yly5b5ztp",
+     "id": "29yxas7mo1k",
      "type": "headline",
      "x": 192,
      "y": 400.4,
@@ -3322,7 +3426,7 @@
      "fit": false
     },
     {
-     "id": "cjs3ju06ztp",
+     "id": "1zka2z7oo1k",
      "type": "body",
      "x": 192,
      "y": 426.24976,
@@ -3345,7 +3449,7 @@
      "hyphens": false
     },
     {
-     "id": "n934sjggztp",
+     "id": "wdklaorso1k",
      "type": "body",
      "x": 38,
      "y": 170,
@@ -3369,7 +3473,7 @@
      "weight": 700
     },
     {
-     "id": "7pmwtwqyztp",
+     "id": "8642njwio1k",
      "type": "body",
      "x": 38,
      "y": 196,
@@ -3393,7 +3497,7 @@
      "weight": 700
     },
     {
-     "id": "kbxdu3z5ztp",
+     "id": "l9xd5itto1k",
      "type": "body",
      "x": 27,
      "y": 217,
@@ -3417,7 +3521,7 @@
      "weight": 700
     },
     {
-     "id": "c3ct5sj0ztp",
+     "id": "ujgiwkrpo1k",
      "type": "body",
      "x": 24,
      "y": 228,
@@ -3441,7 +3545,7 @@
      "weight": 700
     },
     {
-     "id": "28jur0puztp",
+     "id": "e1jcjrpgo1k",
      "type": "body",
      "x": 36,
      "y": 337,
@@ -3466,7 +3570,7 @@
      "align": "right"
     },
     {
-     "id": "nlr190tqztp",
+     "id": "kfl91drto1k",
      "type": "body",
      "x": 78,
      "y": 401,
@@ -3490,7 +3594,7 @@
      "weight": 700
     },
     {
-     "id": "906sxiniztp",
+     "id": "82b4t6guo1k",
      "type": "body",
      "x": 18,
      "y": 382,
@@ -3516,10 +3620,10 @@
    ]
   },
   {
-   "id": "kh6mrqfzztr",
+   "id": "dh3mf2yno1m",
    "blocks": [
     {
-     "id": "tskpnyrnztp",
+     "id": "arrv50c7o1k",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3535,7 +3639,7 @@
      "color": "ink"
     },
     {
-     "id": "sobya696ztp",
+     "id": "lrfa56aro1k",
      "type": "headline",
      "x": 10,
      "y": 19,
@@ -3554,7 +3658,7 @@
      "fit": true
     },
     {
-     "id": "avy490xjztp",
+     "id": "wf3i9s6fo1k",
      "type": "image",
      "x": 146,
      "y": 18,
@@ -3575,7 +3679,7 @@
      "naturalH": 13631
     },
     {
-     "id": "1dlsttalztr",
+     "id": "bc2y2kjao1m",
      "type": "headline",
      "x": 184,
      "y": 44,
@@ -3594,7 +3698,7 @@
      "fit": true
     },
     {
-     "id": "3ne1wb28ztr",
+     "id": "y9ulb2fio1m",
      "type": "body",
      "x": 170,
      "y": 82,
@@ -3618,7 +3722,7 @@
      "align": "center"
     },
     {
-     "id": "d1qqhwliztr",
+     "id": "yn0yt1j6o1m",
      "type": "headline",
      "x": 162,
      "y": 98,
@@ -3637,7 +3741,7 @@
      "fit": true
     },
     {
-     "id": "30tnbqvvztr",
+     "id": "8xe2qqhko1m",
      "type": "headline",
      "x": 256,
      "y": 98,
@@ -3656,7 +3760,7 @@
      "fit": true
     },
     {
-     "id": "5efk2igjztr",
+     "id": "bp8vc8i0o1m",
      "type": "headline",
      "x": 164,
      "y": 121,
@@ -3675,7 +3779,7 @@
      "fit": true
     },
     {
-     "id": "cf6qxuwpztr",
+     "id": "x36sqsa2o1m",
      "type": "headline",
      "x": 252,
      "y": 121,
@@ -3694,7 +3798,7 @@
      "fit": true
     },
     {
-     "id": "mtp8kwstztr",
+     "id": "eds5y18po1m",
      "type": "body",
      "x": 162,
      "y": 148,
@@ -3718,7 +3822,7 @@
      "align": "center"
     },
     {
-     "id": "noz8sa0hztr",
+     "id": "8ea7b488o1m",
      "type": "body",
      "x": 250,
      "y": 148,
@@ -3742,7 +3846,7 @@
      "align": "center"
     },
     {
-     "id": "e4yapta9ztr",
+     "id": "ee3y6dsdo1m",
      "type": "headline",
      "x": 216,
      "y": 146,
@@ -3761,7 +3865,7 @@
      "fit": true
     },
     {
-     "id": "0xzsvyu9ztr",
+     "id": "x6b8i7u2o1m",
      "type": "headline",
      "x": 213,
      "y": 166,
@@ -3780,7 +3884,7 @@
      "fit": true
     },
     {
-     "id": "t4vu8ebbztr",
+     "id": "7y5d6iz3o1m",
      "type": "body",
      "x": 163,
      "y": 170,
@@ -3804,7 +3908,7 @@
      "align": "center"
     },
     {
-     "id": "stryczvgztr",
+     "id": "26rlcexio1m",
      "type": "body",
      "x": 162,
      "y": 178.5,
@@ -3828,7 +3932,7 @@
      "align": "center"
     },
     {
-     "id": "a9195x7eztr",
+     "id": "f31o2pkfo1m",
      "type": "body",
      "x": 258,
      "y": 189,
@@ -3852,7 +3956,7 @@
      "align": "center"
     },
     {
-     "id": "fang84ooztr",
+     "id": "a14l8fsao1m",
      "type": "body",
      "x": 218,
      "y": 199,
@@ -3877,7 +3981,7 @@
      "weight": 400
     },
     {
-     "id": "otuet0tlztr",
+     "id": "gl9vlatzo1m",
      "type": "body",
      "x": 170,
      "y": 200,
@@ -3902,7 +4006,7 @@
      "weight": 700
     },
     {
-     "id": "nt3l88q4ztr",
+     "id": "j7n8g8bzo1m",
      "type": "headline",
      "x": 182,
      "y": 213,
@@ -3921,7 +4025,7 @@
      "fit": true
     },
     {
-     "id": "8lj4tu3hztr",
+     "id": "dyeulwt7o1m",
      "type": "body",
      "x": 189,
      "y": 248,
@@ -3945,7 +4049,7 @@
      "align": "center"
     },
     {
-     "id": "m3bdxechztr",
+     "id": "maxbzncdo1m",
      "type": "body",
      "x": 154,
      "y": 280,
@@ -3969,7 +4073,7 @@
      "align": "center"
     },
     {
-     "id": "9mak2fpbztr",
+     "id": "g2ld6a2co1m",
      "type": "body",
      "x": 154,
      "y": 287.5,
@@ -3993,7 +4097,7 @@
      "align": "center"
     },
     {
-     "id": "q7oaggh9ztr",
+     "id": "xb4nf1v1o1m",
      "type": "deck",
      "x": 10,
      "y": 224,
@@ -4009,7 +4113,7 @@
      "color": "ink"
     },
     {
-     "id": "v8no5iq7ztr",
+     "id": "48lm1furo1m",
      "type": "body",
      "x": 10,
      "y": 311,
@@ -4033,10 +4137,10 @@
    ]
   },
   {
-   "id": "h7nt9pq2zxp",
+   "id": "ulr6guefo2r",
    "blocks": [
     {
-     "id": "qxfufif9ztr",
+     "id": "3wx1hthqo1m",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -4052,7 +4156,7 @@
      "color": "ink"
     },
     {
-     "id": "502tgsztztr",
+     "id": "be4a0trro1m",
      "type": "headline",
      "x": 10,
      "y": 19,
@@ -4072,7 +4176,7 @@
      "maxSize": 98
     },
     {
-     "id": "8vq7zxo4ztr",
+     "id": "rn6i3zrco1m",
      "type": "deck",
      "x": 10,
      "y": 130,
@@ -4088,7 +4192,7 @@
      "color": "ink"
     },
     {
-     "id": "eh76r40dztr",
+     "id": "s29ag9ejo1m",
      "type": "image",
      "x": 10,
      "y": 151,
@@ -4109,7 +4213,7 @@
      "naturalH": 3589
     },
     {
-     "id": "v6knsv4lzxp",
+     "id": "w99heoypo2r",
      "type": "rule",
      "x": 165,
      "y": 181.6,
@@ -4122,7 +4226,7 @@
      "color": "#B5121B"
     },
     {
-     "id": "y0irnpubzxp",
+     "id": "rb19ys5do2r",
      "type": "headline",
      "x": 185,
      "y": 170,
@@ -4141,7 +4245,7 @@
      "fit": false
     },
     {
-     "id": "lcckd1vhzxp",
+     "id": "n75n6xcno2r",
      "type": "body",
      "x": 185,
      "y": 230,
@@ -4164,7 +4268,7 @@
      "hyphens": false
     },
     {
-     "id": "ou9insvozxp",
+     "id": "j1t3lptqo2r",
      "type": "body",
      "x": 10,
      "y": 317,
@@ -4188,10 +4292,10 @@
    ]
   },
   {
-   "id": "dlcu7b0czxs",
+   "id": "29oj8sqwo2u",
    "blocks": [
     {
-     "id": "cyp5lq0gzxp",
+     "id": "0837cl0ho2r",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -4207,7 +4311,7 @@
      "color": "ink"
     },
     {
-     "id": "esaryv9izxp",
+     "id": "5vme5odro2r",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -4223,7 +4327,7 @@
      "frame": "none"
     },
     {
-     "id": "4sw8lkd5zxp",
+     "id": "9yzxw15io2r",
      "type": "headline",
      "x": 18,
      "y": 26,
@@ -4242,7 +4346,7 @@
      "fit": true
     },
     {
-     "id": "8p3xikupzxp",
+     "id": "hs9i7aydo2r",
      "type": "headline",
      "x": 18,
      "y": 124,
@@ -4261,7 +4365,7 @@
      "fit": true
     },
     {
-     "id": "q9rfbf1gzxp",
+     "id": "k9frwkvco2r",
      "type": "image",
      "x": 166,
      "y": 118,
@@ -4282,7 +4386,7 @@
      "naturalH": 16648
     },
     {
-     "id": "sgnm7uhczxs",
+     "id": "igukskxho2u",
      "type": "body",
      "x": 196,
      "y": 440,
@@ -4306,7 +4410,7 @@
      "align": "center"
     },
     {
-     "id": "euw7qjxjzxs",
+     "id": "rt546x8bo2u",
      "type": "body",
      "x": 18,
      "y": 178,
@@ -4331,10 +4435,10 @@
    ]
   },
   {
-   "id": "s2g3u005zxu",
+   "id": "4yh54x2co2w",
    "blocks": [
     {
-     "id": "mluw34iszxs",
+     "id": "6xbov68ko2u",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -4350,7 +4454,7 @@
      "color": "ink"
     },
     {
-     "id": "iigj957ozxs",
+     "id": "dwp267vvo2u",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -4366,7 +4470,7 @@
      "frame": "none"
     },
     {
-     "id": "5a1wmtz4zxs",
+     "id": "d27th66ko2u",
      "type": "image",
      "x": 175,
      "y": 18,
@@ -4387,7 +4491,7 @@
      "naturalH": 21456
     },
     {
-     "id": "qmjw6ndozxu",
+     "id": "fe607ig5o2w",
      "type": "headline",
      "x": 18,
      "y": 26,
@@ -4406,7 +4510,7 @@
      "fit": true
     },
     {
-     "id": "f6ler0qfzxu",
+     "id": "x7qyiftqo2w",
      "type": "body",
      "x": 18,
      "y": 208,
@@ -4429,7 +4533,7 @@
      "weight": 500
     },
     {
-     "id": "bkk8wuo0zxu",
+     "id": "geak6xrwo2w",
      "type": "headline",
      "x": 184,
      "y": 28,
@@ -4448,7 +4552,7 @@
      "fit": false
     },
     {
-     "id": "rx5rj072zxu",
+     "id": "sk8fobkuo2w",
      "type": "body",
      "x": 184,
      "y": 61,
@@ -4471,7 +4575,7 @@
      "hyphens": false
     },
     {
-     "id": "gsnzfqxozxu",
+     "id": "bo1wlm78o2w",
      "type": "body",
      "x": 184,
      "y": 80,
@@ -4495,7 +4599,7 @@
      "weight": 700
     },
     {
-     "id": "cebanmiyzxu",
+     "id": "6i87nik8o2w",
      "type": "body",
      "x": 184,
      "y": 87,
@@ -4518,7 +4622,7 @@
      "hyphens": false
     },
     {
-     "id": "nzakxvlrzxu",
+     "id": "u5efh18ao2w",
      "type": "headline",
      "x": 266,
      "y": 77.4,
@@ -4537,7 +4641,7 @@
      "fit": false
     },
     {
-     "id": "wm556nwizxu",
+     "id": "0z2sp5mmo2w",
      "type": "body",
      "x": 184,
      "y": 101,
@@ -4561,7 +4665,7 @@
      "weight": 700
     },
     {
-     "id": "z8maaicizxu",
+     "id": "r6t55o87o2w",
      "type": "body",
      "x": 184,
      "y": 108,
@@ -4584,7 +4688,7 @@
      "hyphens": false
     },
     {
-     "id": "hdtws4yczxu",
+     "id": "unqu2u3do2w",
      "type": "headline",
      "x": 266,
      "y": 98.4,
@@ -4603,7 +4707,7 @@
      "fit": false
     },
     {
-     "id": "yf2iu1oxzxu",
+     "id": "1n1tj439o2w",
      "type": "body",
      "x": 184,
      "y": 122,
@@ -4627,7 +4731,7 @@
      "weight": 700
     },
     {
-     "id": "nouje1j8zxu",
+     "id": "nd59p5gro2w",
      "type": "headline",
      "x": 266,
      "y": 119.4,
@@ -4646,7 +4750,7 @@
      "fit": false
     },
     {
-     "id": "y48cfj92zxu",
+     "id": "ofkw307ro2w",
      "type": "body",
      "x": 184,
      "y": 137,
@@ -4670,7 +4774,7 @@
      "weight": 700
     },
     {
-     "id": "kvtdw9l7zxu",
+     "id": "tc70eyg4o2w",
      "type": "body",
      "x": 184,
      "y": 144,
@@ -4693,7 +4797,7 @@
      "hyphens": false
     },
     {
-     "id": "b623x22vzxu",
+     "id": "rig62aj0o2w",
      "type": "headline",
      "x": 266,
      "y": 134.4,
@@ -4712,7 +4816,7 @@
      "fit": false
     },
     {
-     "id": "il9magvwzxu",
+     "id": "ove8syxno2w",
      "type": "body",
      "x": 184,
      "y": 158,
@@ -4736,7 +4840,7 @@
      "weight": 700
     },
     {
-     "id": "477jz9vhzxu",
+     "id": "fs9o88qho2w",
      "type": "headline",
      "x": 266,
      "y": 155.4,
@@ -4755,7 +4859,7 @@
      "fit": false
     },
     {
-     "id": "m0p1bsapzxu",
+     "id": "q1kaw3ggo2w",
      "type": "body",
      "x": 184,
      "y": 173,
@@ -4779,7 +4883,7 @@
      "weight": 700
     },
     {
-     "id": "r6hxcbb1zxu",
+     "id": "eo7g9nsao2w",
      "type": "headline",
      "x": 266,
      "y": 170.4,
@@ -4798,7 +4902,7 @@
      "fit": false
     },
     {
-     "id": "j8584uzczxu",
+     "id": "srvo0xwwo2w",
      "type": "body",
      "x": 184,
      "y": 188,
@@ -4822,7 +4926,7 @@
      "weight": 700
     },
     {
-     "id": "hyvqsm1izxu",
+     "id": "k6zb8t81o2w",
      "type": "headline",
      "x": 266,
      "y": 185.4,
@@ -4841,7 +4945,7 @@
      "fit": false
     },
     {
-     "id": "xpsor24ezxu",
+     "id": "im1083ydo2w",
      "type": "body",
      "x": 184,
      "y": 203,
@@ -4865,7 +4969,7 @@
      "weight": 700
     },
     {
-     "id": "aw0brf27zxu",
+     "id": "z42raxdmo2w",
      "type": "headline",
      "x": 266,
      "y": 200.4,
@@ -4884,7 +4988,7 @@
      "fit": false
     },
     {
-     "id": "x4atpr05zxu",
+     "id": "c8r3ktdro2w",
      "type": "body",
      "x": 184,
      "y": 218,
@@ -4908,7 +5012,7 @@
      "weight": 700
     },
     {
-     "id": "vdjoofu3zxu",
+     "id": "8094l333o2w",
      "type": "headline",
      "x": 266,
      "y": 215.4,
@@ -4927,7 +5031,7 @@
      "fit": false
     },
     {
-     "id": "qo16bgudzxu",
+     "id": "qd0urdy0o2w",
      "type": "body",
      "x": 184,
      "y": 233,
@@ -4951,7 +5055,7 @@
      "weight": 700
     },
     {
-     "id": "g08ym5pvzxu",
+     "id": "tgtlnrbuo2w",
      "type": "body",
      "x": 184,
      "y": 240,
@@ -4974,7 +5078,7 @@
      "hyphens": false
     },
     {
-     "id": "rpa13x47zxu",
+     "id": "rit1f7auo2w",
      "type": "headline",
      "x": 266,
      "y": 230.4,
@@ -4993,7 +5097,7 @@
      "fit": false
     },
     {
-     "id": "szm5d7ybzxu",
+     "id": "bdwfqsebo2w",
      "type": "body",
      "x": 184,
      "y": 263,
@@ -5017,7 +5121,7 @@
      "weight": 700
     },
     {
-     "id": "m7cmmm68zxu",
+     "id": "9b2whj31o2w",
      "type": "body",
      "x": 184,
      "y": 270,
@@ -5040,7 +5144,7 @@
      "hyphens": false
     },
     {
-     "id": "dbyp1qqgzxu",
+     "id": "z9eprspko2w",
      "type": "headline",
      "x": 266,
      "y": 260.4,
@@ -5059,7 +5163,7 @@
      "fit": false
     },
     {
-     "id": "r86tjqmozxu",
+     "id": "8ol2l6gno2w",
      "type": "body",
      "x": 184,
      "y": 321,
@@ -5083,7 +5187,7 @@
      "weight": 700
     },
     {
-     "id": "huc92uybzxu",
+     "id": "ikza99x0o2w",
      "type": "body",
      "x": 184,
      "y": 328,
@@ -5106,7 +5210,7 @@
      "hyphens": false
     },
     {
-     "id": "uyzywj3pzxu",
+     "id": "vjtc73lqo2w",
      "type": "headline",
      "x": 266,
      "y": 318.4,
@@ -5125,7 +5229,7 @@
      "fit": false
     },
     {
-     "id": "lpo0qdslzxu",
+     "id": "6pz7bbilo2w",
      "type": "body",
      "x": 184,
      "y": 350,
@@ -5149,7 +5253,7 @@
      "weight": 700
     },
     {
-     "id": "4uebw69czxu",
+     "id": "38rveqveo2w",
      "type": "headline",
      "x": 184,
      "y": 360,
@@ -5168,7 +5272,7 @@
      "fit": false
     },
     {
-     "id": "9zqd4jdnzxu",
+     "id": "xu1mftmso2w",
      "type": "body",
      "x": 184,
      "y": 440,
@@ -5193,10 +5297,10 @@
    ]
   },
   {
-   "id": "2m2e2wtzzxx",
+   "id": "abpxb5opo2z",
    "blocks": [
     {
-     "id": "l3ui97hkzxu",
+     "id": "5vut9ekto2w",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -5212,7 +5316,7 @@
      "color": "ink"
     },
     {
-     "id": "yjkkp1hrzxu",
+     "id": "9ebpsgtmo2w",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -5233,7 +5337,7 @@
      "naturalH": 13058
     },
     {
-     "id": "frah1f53zxx",
+     "id": "odlt83xdo2z",
      "type": "headline",
      "x": 18,
      "y": 23,
@@ -5253,7 +5357,7 @@
      "maxSize": 72
     },
     {
-     "id": "ozrj97xkzxx",
+     "id": "oh6fwr6mo2z",
      "type": "body",
      "x": 18,
      "y": 113,
@@ -5275,7 +5379,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "o4rnklspzxx",
+     "id": "3bd553m3o2z",
      "type": "headline",
      "x": 10,
      "y": 294,
@@ -5294,7 +5398,7 @@
      "fit": false
     },
     {
-     "id": "ot9r5evhzxx",
+     "id": "zmlnkbfho2z",
      "type": "box",
      "x": 10,
      "y": 325,
@@ -5310,7 +5414,7 @@
      "frame": "none"
     },
     {
-     "id": "xd1lyvf2zxx",
+     "id": "l36tosgvo2z",
      "type": "body",
      "x": 13,
      "y": 327.4,
@@ -5333,7 +5437,7 @@
      "hyphens": false
     },
     {
-     "id": "gcojl6cxzxx",
+     "id": "cl3bcd78o2z",
      "type": "box",
      "x": 82,
      "y": 325,
@@ -5349,7 +5453,7 @@
      "frame": "none"
     },
     {
-     "id": "d5qfteaszxx",
+     "id": "xmsuwan4o2z",
      "type": "body",
      "x": 85,
      "y": 327.4,
@@ -5372,7 +5476,7 @@
      "hyphens": false
     },
     {
-     "id": "dz0hv0j1zxx",
+     "id": "h7h593b2o2z",
      "type": "box",
      "x": 10,
      "y": 377,
@@ -5388,7 +5492,7 @@
      "frame": "none"
     },
     {
-     "id": "9feeod0wzxx",
+     "id": "eg1k4biyo2z",
      "type": "body",
      "x": 13,
      "y": 379.4,
@@ -5411,7 +5515,7 @@
      "hyphens": false
     },
     {
-     "id": "un9nt3djzxx",
+     "id": "4h8wlj2jo2z",
      "type": "body",
      "x": 10,
      "y": 408,
@@ -5434,7 +5538,7 @@
      "hyphens": false
     },
     {
-     "id": "rfdofhvbzxx",
+     "id": "fmopqh9bo2z",
      "type": "box",
      "x": 67,
      "y": 377,
@@ -5450,7 +5554,7 @@
      "frame": "none"
     },
     {
-     "id": "9s592xe2zxx",
+     "id": "tucs5njoo2z",
      "type": "body",
      "x": 70,
      "y": 379.4,
@@ -5473,7 +5577,7 @@
      "hyphens": false
     },
     {
-     "id": "9if9ty9izxx",
+     "id": "nrmvs803o2z",
      "type": "box",
      "x": 129,
      "y": 377,
@@ -5489,7 +5593,7 @@
      "frame": "none"
     },
     {
-     "id": "tn21qu9fzxx",
+     "id": "1l9tvoj5o2z",
      "type": "body",
      "x": 132,
      "y": 379.4,
@@ -5512,7 +5616,7 @@
      "hyphens": false
     },
     {
-     "id": "29emi3qlzxx",
+     "id": "0oy0eshlo2z",
      "type": "body",
      "x": 129,
      "y": 419,
@@ -5535,7 +5639,7 @@
      "hyphens": false
     },
     {
-     "id": "8ua8ebnrzxx",
+     "id": "addhnkbwo2z",
      "type": "body",
      "x": 10,
      "y": 434,
@@ -5557,7 +5661,7 @@
      "color": "ink"
     },
     {
-     "id": "my4qczdjzxx",
+     "id": "0gysaeoyo2z",
      "type": "headline",
      "x": 212,
      "y": 294,
@@ -5576,7 +5680,7 @@
      "fit": false
     },
     {
-     "id": "5qjfr50tzxx",
+     "id": "bmpyulilo2z",
      "type": "body",
      "x": 212,
      "y": 321,
@@ -5598,7 +5702,7 @@
      "color": "ink"
     },
     {
-     "id": "fc16n62jzxx",
+     "id": "r6olj3s4o2z",
      "type": "rule",
      "x": 212,
      "y": 385,
@@ -5612,7 +5716,7 @@
      "weight": 1.2
     },
     {
-     "id": "0juy7x04zxx",
+     "id": "gk3bsp9to2z",
      "type": "headline",
      "x": 212,
      "y": 388,
@@ -5631,7 +5735,7 @@
      "fit": false
     },
     {
-     "id": "0gumv37wzxx",
+     "id": "0fserqmxo2z",
      "type": "body",
      "x": 212,
      "y": 401,
@@ -5655,10 +5759,10 @@
    ]
   },
   {
-   "id": "cyhsw2vqzxy",
+   "id": "ykzd396wo30",
    "blocks": [
     {
-     "id": "53l6tvgszxx",
+     "id": "tnjnuc24o2z",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -5674,7 +5778,7 @@
      "color": "ink"
     },
     {
-     "id": "q3wzls3jzxx",
+     "id": "mt3aaw7io2z",
      "type": "headline",
      "x": 10,
      "y": 19,
@@ -5693,7 +5797,7 @@
      "fit": true
     },
     {
-     "id": "p3q0u4iyzxx",
+     "id": "wqnsjitlo2z",
      "type": "body",
      "x": 10,
      "y": 92,
@@ -5715,7 +5819,7 @@
      "color": "ink"
     },
     {
-     "id": "hikftvyhzxx",
+     "id": "tkqw3d7so2z",
      "type": "headline",
      "x": 116,
      "y": 92,
@@ -5734,7 +5838,7 @@
      "fit": false
     },
     {
-     "id": "lgjgsuhvzxx",
+     "id": "7e9hsh71o2z",
      "type": "body",
      "x": 226,
      "y": 92,
@@ -5756,7 +5860,7 @@
      "color": "ink"
     },
     {
-     "id": "m9uiktv0zxx",
+     "id": "yroysqyqo2z",
      "type": "rule",
      "x": 10,
      "y": 152.5,
@@ -5770,7 +5874,7 @@
      "weight": 1.2
     },
     {
-     "id": "8rmfisdyzxx",
+     "id": "n6j1kxx3o2z",
      "type": "rule",
      "x": 10,
      "y": 243,
@@ -5784,7 +5888,7 @@
      "weight": 1.2
     },
     {
-     "id": "4okit187zxx",
+     "id": "m1j3fb2oo2z",
      "type": "headline",
      "x": 10,
      "y": 157,
@@ -5803,7 +5907,7 @@
      "fit": false
     },
     {
-     "id": "sejuztvhzxx",
+     "id": "svktewfeo2z",
      "type": "headline",
      "x": 26,
      "y": 157,
@@ -5822,7 +5926,7 @@
      "fit": false
     },
     {
-     "id": "oc0erhwfzxx",
+     "id": "ozeojm3po2z",
      "type": "headline",
      "x": 10,
      "y": 168.4,
@@ -5841,7 +5945,7 @@
      "fit": false
     },
     {
-     "id": "ed1xdr6qzxx",
+     "id": "hr4ynozko2z",
      "type": "headline",
      "x": 26,
      "y": 168.4,
@@ -5860,7 +5964,7 @@
      "fit": false
     },
     {
-     "id": "3ba1m6htzxx",
+     "id": "knfla3ebo2z",
      "type": "headline",
      "x": 10,
      "y": 179.8,
@@ -5879,7 +5983,7 @@
      "fit": false
     },
     {
-     "id": "1tkmibuxzxx",
+     "id": "53glkymlo2z",
      "type": "headline",
      "x": 26,
      "y": 179.8,
@@ -5898,7 +6002,7 @@
      "fit": false
     },
     {
-     "id": "rs08ulc3zxx",
+     "id": "dcmti3sxo2z",
      "type": "headline",
      "x": 10,
      "y": 191.2,
@@ -5917,7 +6021,7 @@
      "fit": false
     },
     {
-     "id": "v0k4nt9yzxx",
+     "id": "63596967o2z",
      "type": "headline",
      "x": 26,
      "y": 191.2,
@@ -5936,7 +6040,7 @@
      "fit": false
     },
     {
-     "id": "ispt79qpzxx",
+     "id": "j5soicp6o2z",
      "type": "headline",
      "x": 10,
      "y": 202.6,
@@ -5955,7 +6059,7 @@
      "fit": false
     },
     {
-     "id": "g0dgz3qkzxx",
+     "id": "3fenshjzo2z",
      "type": "headline",
      "x": 26,
      "y": 202.6,
@@ -5974,7 +6078,7 @@
      "fit": false
     },
     {
-     "id": "t3hepcsczxx",
+     "id": "hpn1pfulo2z",
      "type": "headline",
      "x": 10,
      "y": 214,
@@ -5993,7 +6097,7 @@
      "fit": false
     },
     {
-     "id": "h5aeg8szzxx",
+     "id": "doe45rd9o2z",
      "type": "headline",
      "x": 26,
      "y": 214,
@@ -6012,7 +6116,7 @@
      "fit": false
     },
     {
-     "id": "0jdc3wrjzxx",
+     "id": "mmwctidno2z",
      "type": "headline",
      "x": 10,
      "y": 225.4,
@@ -6031,7 +6135,7 @@
      "fit": false
     },
     {
-     "id": "vurm46smzxx",
+     "id": "7e494er2o2z",
      "type": "headline",
      "x": 26,
      "y": 225.4,
@@ -6050,7 +6154,7 @@
      "fit": false
     },
     {
-     "id": "yvzs5jhizxx",
+     "id": "vbqrnnrvo2z",
      "type": "box",
      "x": 163,
      "y": 157,
@@ -6066,7 +6170,7 @@
      "frame": "none"
     },
     {
-     "id": "b9w1pffbzxx",
+     "id": "990yvp00o2z",
      "type": "headline",
      "x": 164.5,
      "y": 160.1,
@@ -6085,7 +6189,7 @@
      "fit": false
     },
     {
-     "id": "t5fvk8ytzxx",
+     "id": "devonqu1o2z",
      "type": "headline",
      "x": 176,
      "y": 160.1,
@@ -6104,7 +6208,7 @@
      "fit": false
     },
     {
-     "id": "lltx8xypzxx",
+     "id": "omsfl5exo2z",
      "type": "box",
      "x": 195.3,
      "y": 157,
@@ -6120,7 +6224,7 @@
      "frame": "none"
     },
     {
-     "id": "39o4tn0zzxx",
+     "id": "gn8yhabzo2z",
      "type": "headline",
      "x": 196.8,
      "y": 160.1,
@@ -6139,7 +6243,7 @@
      "fit": false
     },
     {
-     "id": "cahjntkqzxx",
+     "id": "xeikhj2ko2z",
      "type": "headline",
      "x": 208.3,
      "y": 160.1,
@@ -6158,7 +6262,7 @@
      "fit": false
     },
     {
-     "id": "ctxasva3zxx",
+     "id": "ot21fb9po2z",
      "type": "box",
      "x": 227.6,
      "y": 157,
@@ -6174,7 +6278,7 @@
      "frame": "none"
     },
     {
-     "id": "b7nmaiuxzxx",
+     "id": "gnzczr5ko2z",
      "type": "headline",
      "x": 229.1,
      "y": 160.1,
@@ -6193,7 +6297,7 @@
      "fit": false
     },
     {
-     "id": "zq43womszxx",
+     "id": "dba0tbvpo2z",
      "type": "headline",
      "x": 240.6,
      "y": 160.1,
@@ -6212,7 +6316,7 @@
      "fit": false
     },
     {
-     "id": "ev1yclw0zxx",
+     "id": "zvjatwrlo2z",
      "type": "box",
      "x": 259.9,
      "y": 157,
@@ -6228,7 +6332,7 @@
      "frame": "none"
     },
     {
-     "id": "b1v3eqerzxx",
+     "id": "foarkmnvo2z",
      "type": "headline",
      "x": 261.4,
      "y": 160.1,
@@ -6247,7 +6351,7 @@
      "fit": false
     },
     {
-     "id": "73tqe7nrzxx",
+     "id": "5voq3r16o2z",
      "type": "headline",
      "x": 272.9,
      "y": 160.1,
@@ -6266,7 +6370,7 @@
      "fit": false
     },
     {
-     "id": "28bbolcmzxx",
+     "id": "cug6ol7ro2z",
      "type": "box",
      "x": 292.2,
      "y": 157,
@@ -6282,7 +6386,7 @@
      "frame": "none"
     },
     {
-     "id": "r6v7u3lszxx",
+     "id": "km8b227bo2z",
      "type": "headline",
      "x": 293.7,
      "y": 160.1,
@@ -6301,7 +6405,7 @@
      "fit": false
     },
     {
-     "id": "vjtcmecnzxx",
+     "id": "ok4ndt6no2z",
      "type": "headline",
      "x": 305.2,
      "y": 160.1,
@@ -6320,7 +6424,7 @@
      "fit": false
     },
     {
-     "id": "4igqs38qzxx",
+     "id": "vu4ujxyyo2z",
      "type": "box",
      "x": 163,
      "y": 177,
@@ -6336,7 +6440,7 @@
      "frame": "none"
     },
     {
-     "id": "5l1i89jqzxx",
+     "id": "33sfpinno2z",
      "type": "headline",
      "x": 164.5,
      "y": 180.1,
@@ -6355,7 +6459,7 @@
      "fit": false
     },
     {
-     "id": "iyyj4tijzxx",
+     "id": "4b5i4upto2z",
      "type": "headline",
      "x": 176,
      "y": 180.1,
@@ -6374,7 +6478,7 @@
      "fit": false
     },
     {
-     "id": "mniqs0p5zxx",
+     "id": "j2g0dh0lo2z",
      "type": "box",
      "x": 195.3,
      "y": 177,
@@ -6390,7 +6494,7 @@
      "frame": "none"
     },
     {
-     "id": "rr6f02wszxx",
+     "id": "mtjtwwrho2z",
      "type": "headline",
      "x": 196.8,
      "y": 180.1,
@@ -6409,7 +6513,7 @@
      "fit": false
     },
     {
-     "id": "nia2lg2nzxx",
+     "id": "xicxu18co2z",
      "type": "headline",
      "x": 208.3,
      "y": 180.1,
@@ -6428,7 +6532,7 @@
      "fit": false
     },
     {
-     "id": "99gw9w44zxx",
+     "id": "98q81lsuo2z",
      "type": "box",
      "x": 227.6,
      "y": 177,
@@ -6444,7 +6548,7 @@
      "frame": "none"
     },
     {
-     "id": "9guvizcizxx",
+     "id": "itumqybeo2z",
      "type": "headline",
      "x": 229.1,
      "y": 180.1,
@@ -6463,7 +6567,7 @@
      "fit": false
     },
     {
-     "id": "b8e14sw6zxx",
+     "id": "tkzu7s2ko2z",
      "type": "headline",
      "x": 240.6,
      "y": 180.1,
@@ -6482,7 +6586,7 @@
      "fit": false
     },
     {
-     "id": "hsqvj4r2zxx",
+     "id": "xehq9m9bo2z",
      "type": "box",
      "x": 259.9,
      "y": 177,
@@ -6498,7 +6602,7 @@
      "frame": "none"
     },
     {
-     "id": "1uv3h6b1zxx",
+     "id": "kuctg7rgo2z",
      "type": "headline",
      "x": 261.4,
      "y": 180.1,
@@ -6517,7 +6621,7 @@
      "fit": false
     },
     {
-     "id": "8bfwp937zxx",
+     "id": "eevkkx1po2z",
      "type": "headline",
      "x": 272.9,
      "y": 180.1,
@@ -6536,7 +6640,7 @@
      "fit": false
     },
     {
-     "id": "g14qoemazxx",
+     "id": "d3nrs1p9o2z",
      "type": "box",
      "x": 292.2,
      "y": 177,
@@ -6552,7 +6656,7 @@
      "frame": "none"
     },
     {
-     "id": "7doag6k2zxx",
+     "id": "399kh2umo2z",
      "type": "headline",
      "x": 293.7,
      "y": 180.1,
@@ -6571,7 +6675,7 @@
      "fit": false
     },
     {
-     "id": "cjnw9brnzxx",
+     "id": "izijhz2so2z",
      "type": "headline",
      "x": 305.2,
      "y": 180.1,
@@ -6590,7 +6694,7 @@
      "fit": false
     },
     {
-     "id": "ju69xjoizxx",
+     "id": "01qzakzzo2z",
      "type": "box",
      "x": 163,
      "y": 197,
@@ -6606,7 +6710,7 @@
      "frame": "none"
     },
     {
-     "id": "yg5lvz6tzxx",
+     "id": "jlcpnnf8o2z",
      "type": "headline",
      "x": 164.5,
      "y": 200.1,
@@ -6625,7 +6729,7 @@
      "fit": false
     },
     {
-     "id": "ew94wdwtzxx",
+     "id": "u3jpv4ujo2z",
      "type": "headline",
      "x": 176,
      "y": 200.1,
@@ -6644,7 +6748,7 @@
      "fit": false
     },
     {
-     "id": "x0duundlzxx",
+     "id": "6hvwsgbso2z",
      "type": "box",
      "x": 195.3,
      "y": 197,
@@ -6660,7 +6764,7 @@
      "frame": "none"
     },
     {
-     "id": "2p9cl3g3zxx",
+     "id": "elv9gig3o2z",
      "type": "headline",
      "x": 196.8,
      "y": 200.1,
@@ -6679,7 +6783,7 @@
      "fit": false
     },
     {
-     "id": "zwu1hp5vzxx",
+     "id": "sgh2ioxjo2z",
      "type": "headline",
      "x": 208.3,
      "y": 200.1,
@@ -6698,7 +6802,7 @@
      "fit": false
     },
     {
-     "id": "tubl91rszxx",
+     "id": "2xcayof4o2z",
      "type": "box",
      "x": 227.6,
      "y": 197,
@@ -6714,7 +6818,7 @@
      "frame": "none"
     },
     {
-     "id": "6ayimbh4zxx",
+     "id": "btwj72fno2z",
      "type": "headline",
      "x": 229.1,
      "y": 200.1,
@@ -6733,7 +6837,7 @@
      "fit": false
     },
     {
-     "id": "rnvozzpezxx",
+     "id": "d8fwlyu5o2z",
      "type": "headline",
      "x": 240.6,
      "y": 200.1,
@@ -6752,7 +6856,7 @@
      "fit": false
     },
     {
-     "id": "wug5hwkfzxx",
+     "id": "d6puem64o2z",
      "type": "box",
      "x": 259.9,
      "y": 197,
@@ -6768,7 +6872,7 @@
      "frame": "none"
     },
     {
-     "id": "jwk7fl4zzxx",
+     "id": "0zrlhrdco2z",
      "type": "headline",
      "x": 261.4,
      "y": 200.1,
@@ -6787,7 +6891,7 @@
      "fit": false
     },
     {
-     "id": "87hma9tszxx",
+     "id": "6gjj4emoo2z",
      "type": "headline",
      "x": 272.9,
      "y": 200.1,
@@ -6806,7 +6910,7 @@
      "fit": false
     },
     {
-     "id": "4ilrfguwzxx",
+     "id": "7qzzim1oo2z",
      "type": "box",
      "x": 292.2,
      "y": 197,
@@ -6822,7 +6926,7 @@
      "frame": "none"
     },
     {
-     "id": "uixjraj9zxx",
+     "id": "1pw9iwajo2z",
      "type": "headline",
      "x": 293.7,
      "y": 200.1,
@@ -6841,7 +6945,7 @@
      "fit": false
     },
     {
-     "id": "h7eldx3rzxx",
+     "id": "ctg7215qo2z",
      "type": "headline",
      "x": 305.2,
      "y": 200.1,
@@ -6860,7 +6964,7 @@
      "fit": false
     },
     {
-     "id": "pxhb7e2ozxx",
+     "id": "jfbfh6w7o2z",
      "type": "box",
      "x": 163,
      "y": 217,
@@ -6876,7 +6980,7 @@
      "frame": "none"
     },
     {
-     "id": "5ver9n2zzxx",
+     "id": "two7f5p3o2z",
      "type": "headline",
      "x": 164.5,
      "y": 220.1,
@@ -6895,7 +6999,7 @@
      "fit": false
     },
     {
-     "id": "zh9nc8g8zxx",
+     "id": "hvlbtcj0o2z",
      "type": "headline",
      "x": 176,
      "y": 220.1,
@@ -6914,7 +7018,7 @@
      "fit": false
     },
     {
-     "id": "s8oz0y0fzxx",
+     "id": "km2gj7eko2z",
      "type": "box",
      "x": 195.3,
      "y": 217,
@@ -6930,7 +7034,7 @@
      "frame": "none"
     },
     {
-     "id": "6nqa5r5gzxx",
+     "id": "av4z3rpco2z",
      "type": "headline",
      "x": 196.8,
      "y": 220.1,
@@ -6949,7 +7053,7 @@
      "fit": false
     },
     {
-     "id": "x6672x9kzxx",
+     "id": "dwal4ki3o2z",
      "type": "headline",
      "x": 208.3,
      "y": 220.1,
@@ -6968,7 +7072,7 @@
      "fit": false
     },
     {
-     "id": "xxtau3wnzxx",
+     "id": "8vxnvq32o2z",
      "type": "box",
      "x": 227.6,
      "y": 217,
@@ -6984,7 +7088,7 @@
      "frame": "none"
     },
     {
-     "id": "4bwzqj4jzxx",
+     "id": "p4oqdvg8o2z",
      "type": "headline",
      "x": 229.1,
      "y": 220.1,
@@ -7003,7 +7107,7 @@
      "fit": false
     },
     {
-     "id": "jlb2ol5azxx",
+     "id": "b95hbkwjo2z",
      "type": "headline",
      "x": 240.6,
      "y": 220.1,
@@ -7022,7 +7126,7 @@
      "fit": false
     },
     {
-     "id": "l5j5s898zxx",
+     "id": "yyq0khg2o2z",
      "type": "box",
      "x": 259.9,
      "y": 217,
@@ -7038,7 +7142,7 @@
      "frame": "none"
     },
     {
-     "id": "m887qsa1zxx",
+     "id": "7t0aqi55o2z",
      "type": "headline",
      "x": 261.4,
      "y": 220.1,
@@ -7057,7 +7161,7 @@
      "fit": false
     },
     {
-     "id": "6rt5gj10zxx",
+     "id": "il3tn2gro2z",
      "type": "headline",
      "x": 272.9,
      "y": 220.1,
@@ -7076,7 +7180,7 @@
      "fit": false
     },
     {
-     "id": "t2nche95zxx",
+     "id": "di4j70lyo2z",
      "type": "box",
      "x": 292.2,
      "y": 217,
@@ -7092,7 +7196,7 @@
      "frame": "none"
     },
     {
-     "id": "zuykvfq1zxx",
+     "id": "wulen033o2z",
      "type": "headline",
      "x": 293.7,
      "y": 220.1,
@@ -7111,7 +7215,7 @@
      "fit": false
     },
     {
-     "id": "c3l7fscvzxx",
+     "id": "gxp31zgqo2z",
      "type": "headline",
      "x": 305.2,
      "y": 220.1,
@@ -7130,7 +7234,7 @@
      "fit": false
     },
     {
-     "id": "gdbxkpzzzxx",
+     "id": "kzit1yido2z",
      "type": "headline",
      "x": 10,
      "y": 248.6,
@@ -7149,7 +7253,7 @@
      "fit": false
     },
     {
-     "id": "hl4trfwzzxx",
+     "id": "unepd8e0o2z",
      "type": "body",
      "x": 24,
      "y": 249,
@@ -7173,7 +7277,7 @@
      "weight": 700
     },
     {
-     "id": "6jp5yg3hzxx",
+     "id": "p5ctg641o2z",
      "type": "body",
      "x": 30,
      "y": 249,
@@ -7196,7 +7300,7 @@
      "hyphens": false
     },
     {
-     "id": "8xu6y11zzxx",
+     "id": "a2prt8z0o2z",
      "type": "body",
      "x": 24,
      "y": 265.66118240000003,
@@ -7220,7 +7324,7 @@
      "weight": 700
     },
     {
-     "id": "x6rupxk1zxx",
+     "id": "g82d8l1vo2z",
      "type": "body",
      "x": 30,
      "y": 265.66118240000003,
@@ -7243,7 +7347,7 @@
      "hyphens": false
     },
     {
-     "id": "2292sf62zxx",
+     "id": "1xaa4q9po2z",
      "type": "body",
      "x": 24,
      "y": 277.03530400000005,
@@ -7267,7 +7371,7 @@
      "weight": 700
     },
     {
-     "id": "lf1tm65ezxx",
+     "id": "30p1wkpao2z",
      "type": "body",
      "x": 30,
      "y": 277.03530400000005,
@@ -7290,7 +7394,7 @@
      "hyphens": false
     },
     {
-     "id": "u5imsva7zxx",
+     "id": "mrkf2c06o2z",
      "type": "body",
      "x": 24,
      "y": 293.6964864,
@@ -7314,7 +7418,7 @@
      "weight": 700
     },
     {
-     "id": "zbo2cme5zxx",
+     "id": "71l0i7rzo2z",
      "type": "body",
      "x": 30,
      "y": 293.6964864,
@@ -7337,7 +7441,7 @@
      "hyphens": false
     },
     {
-     "id": "hmrzo2cjzxx",
+     "id": "5vxnoiheo2z",
      "type": "rule",
      "x": 10,
      "y": 334.59528720000003,
@@ -7351,7 +7455,7 @@
      "weight": 0.5
     },
     {
-     "id": "xerpo8j2zxx",
+     "id": "5s5yng29o2z",
      "type": "headline",
      "x": 10,
      "y": 335.99528720000006,
@@ -7370,7 +7474,7 @@
      "fit": false
     },
     {
-     "id": "fy4lrpgzzxx",
+     "id": "htx75nzfo2z",
      "type": "body",
      "x": 24,
      "y": 336.39528720000004,
@@ -7394,7 +7498,7 @@
      "weight": 700
     },
     {
-     "id": "rhattyg0zxx",
+     "id": "fla1uj2ho2z",
      "type": "body",
      "x": 30,
      "y": 336.39528720000004,
@@ -7417,7 +7521,7 @@
      "hyphens": false
     },
     {
-     "id": "2hxpjhq5zxx",
+     "id": "58auvpg1o2z",
      "type": "body",
      "x": 24,
      "y": 353.0564696,
@@ -7441,7 +7545,7 @@
      "weight": 700
     },
     {
-     "id": "g9twyk3wzxx",
+     "id": "p670886oo2z",
      "type": "body",
      "x": 30,
      "y": 353.0564696,
@@ -7464,7 +7568,7 @@
      "hyphens": false
     },
     {
-     "id": "0p3t3v0hzxx",
+     "id": "wryf4tgqo2z",
      "type": "rule",
      "x": 10,
      "y": 388.6682096,
@@ -7478,7 +7582,7 @@
      "weight": 0.5
     },
     {
-     "id": "7iw1eg68zxx",
+     "id": "250txl7so2z",
      "type": "headline",
      "x": 10,
      "y": 390.06820960000005,
@@ -7497,7 +7601,7 @@
      "fit": false
     },
     {
-     "id": "2vmqo7azzxx",
+     "id": "z9wv34yio2z",
      "type": "body",
      "x": 24,
      "y": 390.4682096,
@@ -7521,7 +7625,7 @@
      "weight": 700
     },
     {
-     "id": "w0zmhecmzxx",
+     "id": "6fnqv9rso2z",
      "type": "body",
      "x": 30,
      "y": 390.4682096,
@@ -7544,7 +7648,7 @@
      "hyphens": false
     },
     {
-     "id": "repx1v1azxx",
+     "id": "6ghme5gpo2z",
      "type": "body",
      "x": 24,
      "y": 401.84233120000005,
@@ -7568,7 +7672,7 @@
      "weight": 700
     },
     {
-     "id": "hzq0c7otzxx",
+     "id": "3qac1djqo2z",
      "type": "body",
      "x": 30,
      "y": 401.84233120000005,
@@ -7591,7 +7695,7 @@
      "hyphens": false
     },
     {
-     "id": "29plvtwhzxx",
+     "id": "pcrjm51to2z",
      "type": "body",
      "x": 24,
      "y": 413.21645280000007,
@@ -7615,7 +7719,7 @@
      "weight": 700
     },
     {
-     "id": "powaj0ezzxx",
+     "id": "c1tpg3vjo2z",
      "type": "body",
      "x": 30,
      "y": 413.21645280000007,
@@ -7638,7 +7742,7 @@
      "hyphens": false
     },
     {
-     "id": "06sa9yv6zxx",
+     "id": "mlw8b8y7o2z",
      "type": "body",
      "x": 24,
      "y": 424.5905744000001,
@@ -7662,7 +7766,7 @@
      "weight": 700
     },
     {
-     "id": "e9d9to0hzxx",
+     "id": "qixtixgro2z",
      "type": "body",
      "x": 30,
      "y": 424.5905744000001,
@@ -7685,7 +7789,7 @@
      "hyphens": false
     },
     {
-     "id": "2nnzu54uzxx",
+     "id": "2s4fr4nao2z",
      "type": "body",
      "x": 24,
      "y": 435.9646960000001,
@@ -7709,7 +7813,7 @@
      "weight": 700
     },
     {
-     "id": "tyh7tfr4zxx",
+     "id": "mmsex94co2z",
      "type": "body",
      "x": 30,
      "y": 435.9646960000001,
@@ -7732,7 +7836,7 @@
      "hyphens": false
     },
     {
-     "id": "r86qaqonzxx",
+     "id": "k0tsb3muo2z",
      "type": "body",
      "x": 24,
      "y": 447.33881760000014,
@@ -7756,7 +7860,7 @@
      "weight": 700
     },
     {
-     "id": "1q8gcoflzxy",
+     "id": "bnvd0eibo2z",
      "type": "body",
      "x": 30,
      "y": 447.33881760000014,
@@ -7779,7 +7883,7 @@
      "hyphens": false
     },
     {
-     "id": "p4lzr7v6zxy",
+     "id": "17zihedlo2z",
      "type": "headline",
      "x": 73.1,
      "y": 248.6,
@@ -7798,7 +7902,7 @@
      "fit": false
     },
     {
-     "id": "hsevb0ghzxy",
+     "id": "em0kg9njo2z",
      "type": "body",
      "x": 87.1,
      "y": 249,
@@ -7822,7 +7926,7 @@
      "weight": 700
     },
     {
-     "id": "hw7l27ttzxy",
+     "id": "fq6h2snro2z",
      "type": "body",
      "x": 93.1,
      "y": 249,
@@ -7845,7 +7949,7 @@
      "hyphens": false
     },
     {
-     "id": "13zjyiuczxy",
+     "id": "uz9disnbo2z",
      "type": "body",
      "x": 87.1,
      "y": 260.3741216,
@@ -7869,7 +7973,7 @@
      "weight": 700
     },
     {
-     "id": "j0gq8z0uzxy",
+     "id": "sgmelgrzo2z",
      "type": "body",
      "x": 93.1,
      "y": 260.3741216,
@@ -7892,7 +7996,7 @@
      "hyphens": false
     },
     {
-     "id": "yk1f2c9hzxy",
+     "id": "i4av3v0mo2z",
      "type": "body",
      "x": 87.1,
      "y": 271.74824320000005,
@@ -7916,7 +8020,7 @@
      "weight": 700
     },
     {
-     "id": "6b5oae1rzxy",
+     "id": "btnq5f2ko2z",
      "type": "body",
      "x": 93.1,
      "y": 271.74824320000005,
@@ -7939,7 +8043,7 @@
      "hyphens": false
     },
     {
-     "id": "ba32ggxyzxy",
+     "id": "5vxksizgo2z",
      "type": "body",
      "x": 87.1,
      "y": 288.4094256000001,
@@ -7963,7 +8067,7 @@
      "weight": 700
     },
     {
-     "id": "eww2wiajzxy",
+     "id": "5zls7bmno2z",
      "type": "body",
      "x": 93.1,
      "y": 288.4094256000001,
@@ -7986,7 +8090,7 @@
      "hyphens": false
     },
     {
-     "id": "zl4j4ihqzxy",
+     "id": "33e9hxo9o2z",
      "type": "body",
      "x": 87.1,
      "y": 299.7835472000001,
@@ -8010,7 +8114,7 @@
      "weight": 700
     },
     {
-     "id": "575uorvdzxy",
+     "id": "o0w2zosmo2z",
      "type": "body",
      "x": 93.1,
      "y": 299.7835472000001,
@@ -8033,7 +8137,7 @@
      "hyphens": false
     },
     {
-     "id": "v5ky4x1ozxy",
+     "id": "1iw5xaj7o2z",
      "type": "rule",
      "x": 73.1,
      "y": 311.5505856000001,
@@ -8047,7 +8151,7 @@
      "weight": 0.5
     },
     {
-     "id": "99zp7yr9zxy",
+     "id": "n86ei7i9o2z",
      "type": "headline",
      "x": 73.1,
      "y": 312.9505856000001,
@@ -8066,7 +8170,7 @@
      "fit": false
     },
     {
-     "id": "yreynom9zxy",
+     "id": "wtykx4a9o2z",
      "type": "body",
      "x": 87.1,
      "y": 313.3505856000001,
@@ -8090,7 +8194,7 @@
      "weight": 700
     },
     {
-     "id": "sirzi8wzzxy",
+     "id": "7uu6l0eoo2z",
      "type": "body",
      "x": 93.1,
      "y": 313.3505856000001,
@@ -8113,7 +8217,7 @@
      "hyphens": false
     },
     {
-     "id": "op4jkqsgzxy",
+     "id": "8ds3sh8fo2z",
      "type": "body",
      "x": 87.1,
      "y": 330.0117680000001,
@@ -8137,7 +8241,7 @@
      "weight": 700
     },
     {
-     "id": "txypz6d8zxy",
+     "id": "rdeucwsoo2z",
      "type": "body",
      "x": 93.1,
      "y": 330.0117680000001,
@@ -8160,7 +8264,7 @@
      "hyphens": false
     },
     {
-     "id": "ms49jmw0zxy",
+     "id": "6x1kc7pqo2z",
      "type": "body",
      "x": 87.1,
      "y": 351.96001120000005,
@@ -8184,7 +8288,7 @@
      "weight": 700
     },
     {
-     "id": "3tpgdbjazxy",
+     "id": "o1obx9dio2z",
      "type": "body",
      "x": 93.1,
      "y": 351.96001120000005,
@@ -8207,7 +8311,7 @@
      "hyphens": false
     },
     {
-     "id": "8sp6ehu5zxy",
+     "id": "04pdc9x2o2z",
      "type": "rule",
      "x": 73.1,
      "y": 363.72704960000004,
@@ -8221,7 +8325,7 @@
      "weight": 0.5
     },
     {
-     "id": "82klqah9zxy",
+     "id": "mpt65eovo2z",
      "type": "headline",
      "x": 73.1,
      "y": 365.1270496000001,
@@ -8240,7 +8344,7 @@
      "fit": false
     },
     {
-     "id": "3x9743sbzxy",
+     "id": "2qhhu46do2z",
      "type": "body",
      "x": 87.1,
      "y": 365.52704960000005,
@@ -8264,7 +8368,7 @@
      "weight": 700
     },
     {
-     "id": "w1r63dfvzxy",
+     "id": "mbw22rb2o2z",
      "type": "body",
      "x": 93.1,
      "y": 365.52704960000005,
@@ -8287,7 +8391,7 @@
      "hyphens": false
     },
     {
-     "id": "ftwv0xsezxy",
+     "id": "44rvcfjco2z",
      "type": "body",
      "x": 87.1,
      "y": 376.9011712000001,
@@ -8311,7 +8415,7 @@
      "weight": 700
     },
     {
-     "id": "dynz8zy5zxy",
+     "id": "q4fusge9o2z",
      "type": "body",
      "x": 93.1,
      "y": 376.9011712000001,
@@ -8334,7 +8438,7 @@
      "hyphens": false
     },
     {
-     "id": "1fji070ozxy",
+     "id": "h1fxzjblo2z",
      "type": "body",
      "x": 87.1,
      "y": 393.56235360000005,
@@ -8358,7 +8462,7 @@
      "weight": 700
     },
     {
-     "id": "2axj8slzzxy",
+     "id": "boh5x0l8o2z",
      "type": "body",
      "x": 93.1,
      "y": 393.56235360000005,
@@ -8381,7 +8485,7 @@
      "hyphens": false
     },
     {
-     "id": "biiqgbmkzxy",
+     "id": "cm7a62xyo2z",
      "type": "body",
      "x": 87.1,
      "y": 404.9364752000001,
@@ -8405,7 +8509,7 @@
      "weight": 700
     },
     {
-     "id": "v8tkg3txzxy",
+     "id": "k0h1iwzoo2z",
      "type": "body",
      "x": 93.1,
      "y": 404.9364752000001,
@@ -8428,7 +8532,7 @@
      "hyphens": false
     },
     {
-     "id": "lx30bhlazxy",
+     "id": "go7fo06mo2z",
      "type": "rule",
      "x": 73.1,
      "y": 411.41645280000006,
@@ -8442,7 +8546,7 @@
      "weight": 0.5
     },
     {
-     "id": "x4uf6sf5zxy",
+     "id": "u4t0zzvco2z",
      "type": "headline",
      "x": 73.1,
      "y": 412.8164528000001,
@@ -8461,7 +8565,7 @@
      "fit": false
     },
     {
-     "id": "saamtv4jzxy",
+     "id": "1mephsx8o2z",
      "type": "body",
      "x": 87.1,
      "y": 413.21645280000007,
@@ -8485,7 +8589,7 @@
      "weight": 700
     },
     {
-     "id": "qr1boxx3zxy",
+     "id": "mfcgj4bro2z",
      "type": "body",
      "x": 93.1,
      "y": 413.21645280000007,
@@ -8508,7 +8612,7 @@
      "hyphens": false
     },
     {
-     "id": "okcpwjarzxy",
+     "id": "877qw4dfo2z",
      "type": "body",
      "x": 87.1,
      "y": 429.8776352000001,
@@ -8532,7 +8636,7 @@
      "weight": 700
     },
     {
-     "id": "ulzqh2g3zxy",
+     "id": "ja7o1qb7o2z",
      "type": "body",
      "x": 93.1,
      "y": 429.8776352000001,
@@ -8555,7 +8659,7 @@
      "hyphens": false
     },
     {
-     "id": "vs0a66x5zxy",
+     "id": "c42uvpg2o2z",
      "type": "body",
      "x": 87.1,
      "y": 441.2517568000001,
@@ -8579,7 +8683,7 @@
      "weight": 700
     },
     {
-     "id": "rgqqqiobzxy",
+     "id": "dmrk1ir4o2z",
      "type": "body",
      "x": 93.1,
      "y": 441.2517568000001,
@@ -8602,7 +8706,7 @@
      "hyphens": false
     },
     {
-     "id": "7dn5rvprzxy",
+     "id": "s5n98xa3o2z",
      "type": "body",
      "x": 87.1,
      "y": 452.62587840000015,
@@ -8626,7 +8730,7 @@
      "weight": 700
     },
     {
-     "id": "r6t5ru93zxy",
+     "id": "isgsbqwmo2z",
      "type": "body",
      "x": 93.1,
      "y": 452.62587840000015,
@@ -8649,7 +8753,7 @@
      "hyphens": false
     },
     {
-     "id": "5v63zl2fzxy",
+     "id": "y3ywigxwo2z",
      "type": "headline",
      "x": 136.2,
      "y": 248.6,
@@ -8668,7 +8772,7 @@
      "fit": false
     },
     {
-     "id": "02qefeoizxy",
+     "id": "06m7c9tro2z",
      "type": "body",
      "x": 150.2,
      "y": 249,
@@ -8692,7 +8796,7 @@
      "weight": 700
     },
     {
-     "id": "9elaan7tzxy",
+     "id": "ab1g0jqeo2z",
      "type": "body",
      "x": 156.2,
      "y": 249,
@@ -8715,7 +8819,7 @@
      "hyphens": false
     },
     {
-     "id": "k8k8q06tzxy",
+     "id": "mjgo6g6co2z",
      "type": "body",
      "x": 150.2,
      "y": 255.0870608,
@@ -8739,7 +8843,7 @@
      "weight": 700
     },
     {
-     "id": "gq2km3auzxy",
+     "id": "27s659v9o2z",
      "type": "body",
      "x": 156.2,
      "y": 255.0870608,
@@ -8762,7 +8866,7 @@
      "hyphens": false
     },
     {
-     "id": "7sjwgwjezxy",
+     "id": "3u7fco5ko2z",
      "type": "rule",
      "x": 136.2,
      "y": 265.09174559999997,
@@ -8776,7 +8880,7 @@
      "weight": 0.5
     },
     {
-     "id": "fmnye628zxy",
+     "id": "o1is3fnbo2z",
      "type": "headline",
      "x": 136.2,
      "y": 266.4917456,
@@ -8795,7 +8899,7 @@
      "fit": false
     },
     {
-     "id": "3puv2ro8zxy",
+     "id": "wqawn4a7o2z",
      "type": "body",
      "x": 150.2,
      "y": 266.8917456,
@@ -8819,7 +8923,7 @@
      "weight": 700
     },
     {
-     "id": "h18ixhibzxy",
+     "id": "f8tp9fjeo2z",
      "type": "body",
      "x": 156.2,
      "y": 266.8917456,
@@ -8842,7 +8946,7 @@
      "hyphens": false
     },
     {
-     "id": "b3opdxqfzxy",
+     "id": "wsxwljt7o2z",
      "type": "body",
      "x": 150.2,
      "y": 278.2658672,
@@ -8866,7 +8970,7 @@
      "weight": 700
     },
     {
-     "id": "huvf40sizxy",
+     "id": "ds7y6muio2z",
      "type": "body",
      "x": 156.2,
      "y": 278.2658672,
@@ -8889,7 +8993,7 @@
      "hyphens": false
     },
     {
-     "id": "eehcxkhczxy",
+     "id": "t55b29g1o2z",
      "type": "body",
      "x": 150.2,
      "y": 289.6399888,
@@ -8913,7 +9017,7 @@
      "weight": 700
     },
     {
-     "id": "xjo2f755zxy",
+     "id": "l183qwl5o2z",
      "type": "body",
      "x": 156.2,
      "y": 289.6399888,
@@ -8936,7 +9040,7 @@
      "hyphens": false
     },
     {
-     "id": "9zy4s9rhzxy",
+     "id": "d7uqckvno2z",
      "type": "body",
      "x": 150.2,
      "y": 306.3011712,
@@ -8960,7 +9064,7 @@
      "weight": 700
     },
     {
-     "id": "ne0b4oa3zxy",
+     "id": "ck7tpjifo2z",
      "type": "body",
      "x": 156.2,
      "y": 306.3011712,
@@ -8983,7 +9087,7 @@
      "hyphens": false
     },
     {
-     "id": "fwu35rhwzxy",
+     "id": "w08gq5fso2z",
      "type": "body",
      "x": 150.2,
      "y": 317.6752928,
@@ -9007,7 +9111,7 @@
      "weight": 700
     },
     {
-     "id": "7e7nchj6zxy",
+     "id": "213w67v5o2z",
      "type": "body",
      "x": 156.2,
      "y": 317.6752928,
@@ -9030,7 +9134,7 @@
      "hyphens": false
     },
     {
-     "id": "n8l75w18zxy",
+     "id": "kvzaryn2o2z",
      "type": "body",
      "x": 150.2,
      "y": 334.3364752,
@@ -9054,7 +9158,7 @@
      "weight": 700
     },
     {
-     "id": "hpswth6szxy",
+     "id": "1qxtr9gno2z",
      "type": "body",
      "x": 156.2,
      "y": 334.3364752,
@@ -9077,7 +9181,7 @@
      "hyphens": false
     },
     {
-     "id": "canxyu2mzxy",
+     "id": "dvjr52ado2z",
      "type": "rule",
      "x": 136.2,
      "y": 349.6282208,
@@ -9091,7 +9195,7 @@
      "weight": 0.5
     },
     {
-     "id": "gvcvmq2fzxy",
+     "id": "mgj457gro2z",
      "type": "headline",
      "x": 136.2,
      "y": 351.02822080000004,
@@ -9110,7 +9214,7 @@
      "fit": false
     },
     {
-     "id": "g0g9si04zxy",
+     "id": "b0rylr1eo2z",
      "type": "body",
      "x": 150.2,
      "y": 351.4282208,
@@ -9134,7 +9238,7 @@
      "weight": 700
     },
     {
-     "id": "rkg3lmbazxy",
+     "id": "54jdvo0so2z",
      "type": "body",
      "x": 156.2,
      "y": 351.4282208,
@@ -9157,7 +9261,7 @@
      "hyphens": false
     },
     {
-     "id": "xz031t5yzxy",
+     "id": "yrun7iauo2z",
      "type": "body",
      "x": 150.2,
      "y": 368.0894032,
@@ -9181,7 +9285,7 @@
      "weight": 700
     },
     {
-     "id": "qox01ez7zxy",
+     "id": "5il84uhdo2z",
      "type": "body",
      "x": 156.2,
      "y": 368.0894032,
@@ -9204,7 +9308,7 @@
      "hyphens": false
     },
     {
-     "id": "j545ifh4zxy",
+     "id": "wxffgk8bo2z",
      "type": "body",
      "x": 150.2,
      "y": 379.4635248,
@@ -9228,7 +9332,7 @@
      "weight": 700
     },
     {
-     "id": "izay7694zxy",
+     "id": "ib8vis7ko2z",
      "type": "body",
      "x": 156.2,
      "y": 379.4635248,
@@ -9251,7 +9355,7 @@
      "hyphens": false
     },
     {
-     "id": "xlv1849jzxy",
+     "id": "75hetkyio2z",
      "type": "body",
      "x": 150.2,
      "y": 390.83764640000004,
@@ -9275,7 +9379,7 @@
      "weight": 700
     },
     {
-     "id": "mphcedl9zxy",
+     "id": "1ale3daco2z",
      "type": "body",
      "x": 156.2,
      "y": 390.83764640000004,
@@ -9298,7 +9402,7 @@
      "hyphens": false
     },
     {
-     "id": "9np75c85zxy",
+     "id": "kz5gyskuo30",
      "type": "body",
      "x": 150.2,
      "y": 407.49882880000007,
@@ -9322,7 +9426,7 @@
      "weight": 700
     },
     {
-     "id": "uodjco8bzxy",
+     "id": "lkc0yrkco30",
      "type": "body",
      "x": 156.2,
      "y": 407.49882880000007,
@@ -9345,7 +9449,7 @@
      "hyphens": false
     },
     {
-     "id": "491yrb1kzxy",
+     "id": "bcs7odqxo30",
      "type": "rule",
      "x": 136.2,
      "y": 428.0776352000001,
@@ -9359,7 +9463,7 @@
      "weight": 0.5
     },
     {
-     "id": "1d3604iuzxy",
+     "id": "txy2xt25o30",
      "type": "headline",
      "x": 136.2,
      "y": 429.4776352000001,
@@ -9378,7 +9482,7 @@
      "fit": false
     },
     {
-     "id": "qxv29epfzxy",
+     "id": "8xzxfxrvo30",
      "type": "body",
      "x": 150.2,
      "y": 429.8776352000001,
@@ -9402,7 +9506,7 @@
      "weight": 700
     },
     {
-     "id": "yj1uewrszxy",
+     "id": "jmq93xhyo30",
      "type": "body",
      "x": 156.2,
      "y": 429.8776352000001,
@@ -9425,7 +9529,7 @@
      "hyphens": false
     },
     {
-     "id": "ct8nvigezxy",
+     "id": "616wof9wo30",
      "type": "body",
      "x": 150.2,
      "y": 441.2517568000001,
@@ -9449,7 +9553,7 @@
      "weight": 700
     },
     {
-     "id": "dhc65jzszxy",
+     "id": "pv4ywibvo30",
      "type": "body",
      "x": 156.2,
      "y": 441.2517568000001,
@@ -9472,7 +9576,7 @@
      "hyphens": false
     },
     {
-     "id": "fsd963w6zxy",
+     "id": "gzh02qxdo30",
      "type": "body",
      "x": 150.2,
      "y": 452.62587840000015,
@@ -9496,7 +9600,7 @@
      "weight": 700
     },
     {
-     "id": "7d3dyhdjzxy",
+     "id": "jfpxyi4uo30",
      "type": "body",
      "x": 156.2,
      "y": 452.62587840000015,
@@ -9519,7 +9623,7 @@
      "hyphens": false
     },
     {
-     "id": "lmosmbwpzxy",
+     "id": "eo7qxlymo30",
      "type": "headline",
      "x": 199.3,
      "y": 248.6,
@@ -9538,7 +9642,7 @@
      "fit": false
     },
     {
-     "id": "u224heetzxy",
+     "id": "w765gg40o30",
      "type": "body",
      "x": 213.3,
      "y": 249,
@@ -9562,7 +9666,7 @@
      "weight": 700
     },
     {
-     "id": "9sktka11zxy",
+     "id": "dc0sq0lmo30",
      "type": "body",
      "x": 219.3,
      "y": 249,
@@ -9585,7 +9689,7 @@
      "hyphens": false
     },
     {
-     "id": "7pg8qptmzxy",
+     "id": "nmrfact4o30",
      "type": "body",
      "x": 213.3,
      "y": 265.66118240000003,
@@ -9609,7 +9713,7 @@
      "weight": 700
     },
     {
-     "id": "zteizm2bzxy",
+     "id": "z9vnn3hwo30",
      "type": "body",
      "x": 219.3,
      "y": 265.66118240000003,
@@ -9632,7 +9736,7 @@
      "hyphens": false
     },
     {
-     "id": "uoithy25zxy",
+     "id": "ueaaiq3zo30",
      "type": "rule",
      "x": 199.3,
      "y": 294.3560698666667,
@@ -9646,7 +9750,7 @@
      "weight": 0.5
     },
     {
-     "id": "y9tt7semzxy",
+     "id": "y42m58hho30",
      "type": "headline",
      "x": 199.3,
      "y": 295.75606986666673,
@@ -9665,7 +9769,7 @@
      "fit": false
     },
     {
-     "id": "4vvsli78zxy",
+     "id": "7fawapyso30",
      "type": "body",
      "x": 213.3,
      "y": 296.1560698666667,
@@ -9689,7 +9793,7 @@
      "weight": 700
     },
     {
-     "id": "niga9gvvzxy",
+     "id": "fd0pbkmco30",
      "type": "body",
      "x": 219.3,
      "y": 296.1560698666667,
@@ -9712,7 +9816,7 @@
      "hyphens": false
     },
     {
-     "id": "zxielqctzxy",
+     "id": "bsk4c7gfo30",
      "type": "rule",
      "x": 199.3,
      "y": 324.8509573333334,
@@ -9726,7 +9830,7 @@
      "weight": 0.5
     },
     {
-     "id": "fy9qo9o5zxy",
+     "id": "opw7sjvao30",
      "type": "headline",
      "x": 199.3,
      "y": 326.2509573333334,
@@ -9745,7 +9849,7 @@
      "fit": false
     },
     {
-     "id": "e690c9ihzxy",
+     "id": "lu2q9apco30",
      "type": "body",
      "x": 213.3,
      "y": 326.6509573333334,
@@ -9769,7 +9873,7 @@
      "weight": 700
     },
     {
-     "id": "0tgm6vkuzxy",
+     "id": "yokadg07o30",
      "type": "body",
      "x": 219.3,
      "y": 326.6509573333334,
@@ -9792,7 +9896,7 @@
      "hyphens": false
     },
     {
-     "id": "7j49fa4szxy",
+     "id": "ja0ksvqfo30",
      "type": "body",
      "x": 213.3,
      "y": 338.0250789333334,
@@ -9816,7 +9920,7 @@
      "weight": 700
     },
     {
-     "id": "k42dt0qczxy",
+     "id": "0b3fwe3co30",
      "type": "body",
      "x": 219.3,
      "y": 338.0250789333334,
@@ -9839,7 +9943,7 @@
      "hyphens": false
     },
     {
-     "id": "zpqa404pzxy",
+     "id": "rc5rqwmro30",
      "type": "body",
      "x": 213.3,
      "y": 354.6862613333334,
@@ -9863,7 +9967,7 @@
      "weight": 700
     },
     {
-     "id": "bt6xelljzxy",
+     "id": "eogg6xs8o30",
      "type": "body",
      "x": 219.3,
      "y": 354.6862613333334,
@@ -9886,7 +9990,7 @@
      "hyphens": false
     },
     {
-     "id": "pxeflr5rzxy",
+     "id": "ifn25ky9o30",
      "type": "body",
      "x": 213.3,
      "y": 366.0603829333334,
@@ -9910,7 +10014,7 @@
      "weight": 700
     },
     {
-     "id": "th10xzkszxy",
+     "id": "dcqbfcu4o30",
      "type": "body",
      "x": 219.3,
      "y": 366.0603829333334,
@@ -9933,7 +10037,7 @@
      "hyphens": false
     },
     {
-     "id": "ykx8p6pazxy",
+     "id": "dy2hpboqo30",
      "type": "body",
      "x": 213.3,
      "y": 377.43450453333344,
@@ -9957,7 +10061,7 @@
      "weight": 700
     },
     {
-     "id": "3kcw4iwozxy",
+     "id": "47eocwklo30",
      "type": "body",
      "x": 219.3,
      "y": 377.43450453333344,
@@ -9980,7 +10084,7 @@
      "hyphens": false
     },
     {
-     "id": "28ro1qizzxy",
+     "id": "sweh4y9fo30",
      "type": "body",
      "x": 213.3,
      "y": 394.09568693333347,
@@ -10004,7 +10108,7 @@
      "weight": 700
     },
     {
-     "id": "gfmp477izxy",
+     "id": "ireqjcxuo30",
      "type": "body",
      "x": 219.3,
      "y": 394.09568693333347,
@@ -10027,7 +10131,7 @@
      "hyphens": false
     },
     {
-     "id": "brnljmhlzxy",
+     "id": "zbwuznkbo30",
      "type": "rule",
      "x": 199.3,
      "y": 422.79057440000014,
@@ -10041,7 +10145,7 @@
      "weight": 0.5
     },
     {
-     "id": "ghurs6iwzxy",
+     "id": "37cpntoto30",
      "type": "headline",
      "x": 199.3,
      "y": 424.1905744000002,
@@ -10060,7 +10164,7 @@
      "fit": false
     },
     {
-     "id": "0x5cnsunzxy",
+     "id": "3rr9idp0o30",
      "type": "body",
      "x": 213.3,
      "y": 424.59057440000015,
@@ -10084,7 +10188,7 @@
      "weight": 700
     },
     {
-     "id": "yk4gf4xvzxy",
+     "id": "t9dniyx8o30",
      "type": "body",
      "x": 219.3,
      "y": 424.59057440000015,
@@ -10107,7 +10211,7 @@
      "hyphens": false
     },
     {
-     "id": "yvegaysnzxy",
+     "id": "8clq1734o30",
      "type": "body",
      "x": 213.3,
      "y": 435.9646960000002,
@@ -10131,7 +10235,7 @@
      "weight": 700
     },
     {
-     "id": "rf51vovpzxy",
+     "id": "j7w7ryuyo30",
      "type": "body",
      "x": 219.3,
      "y": 435.9646960000002,
@@ -10154,7 +10258,7 @@
      "hyphens": false
     },
     {
-     "id": "1i6rlgtezxy",
+     "id": "0ex7vxs3o30",
      "type": "body",
      "x": 213.3,
      "y": 447.3388176000002,
@@ -10178,7 +10282,7 @@
      "weight": 700
     },
     {
-     "id": "j8a6m244zxy",
+     "id": "dpzcq5hjo30",
      "type": "body",
      "x": 219.3,
      "y": 447.3388176000002,
@@ -10201,7 +10305,7 @@
      "hyphens": false
     },
     {
-     "id": "ocer2bj5zxy",
+     "id": "8dkfoqrpo30",
      "type": "headline",
      "x": 262.4,
      "y": 248.6,
@@ -10220,7 +10324,7 @@
      "fit": false
     },
     {
-     "id": "hza0tra2zxy",
+     "id": "356n54v8o30",
      "type": "body",
      "x": 276.4,
      "y": 249,
@@ -10244,7 +10348,7 @@
      "weight": 700
     },
     {
-     "id": "v6l7uzixzxy",
+     "id": "h3tk7862o30",
      "type": "body",
      "x": 282.4,
      "y": 249,
@@ -10267,7 +10371,7 @@
      "hyphens": false
     },
     {
-     "id": "rqkys7i1zxy",
+     "id": "c3yn129so30",
      "type": "body",
      "x": 276.4,
      "y": 265.66118240000003,
@@ -10291,7 +10395,7 @@
      "weight": 700
     },
     {
-     "id": "pzxh1hu7zxy",
+     "id": "sr5o72fto30",
      "type": "body",
      "x": 282.4,
      "y": 265.66118240000003,
@@ -10314,7 +10418,7 @@
      "hyphens": false
     },
     {
-     "id": "u5ejzlo3zxy",
+     "id": "2pi1izdko30",
      "type": "body",
      "x": 276.4,
      "y": 277.03530400000005,
@@ -10338,7 +10442,7 @@
      "weight": 700
     },
     {
-     "id": "xumuj1f8zxy",
+     "id": "nugpgonuo30",
      "type": "body",
      "x": 282.4,
      "y": 277.03530400000005,
@@ -10361,7 +10465,7 @@
      "hyphens": false
     },
     {
-     "id": "zmam2835zxy",
+     "id": "mdqdcmtto30",
      "type": "body",
      "x": 276.4,
      "y": 293.6964864,
@@ -10385,7 +10489,7 @@
      "weight": 700
     },
     {
-     "id": "z5m1xhoezxy",
+     "id": "knvnygtso30",
      "type": "body",
      "x": 282.4,
      "y": 293.6964864,
@@ -10408,7 +10512,7 @@
      "hyphens": false
     },
     {
-     "id": "izhgh2kqzxy",
+     "id": "wco99z1ro30",
      "type": "rule",
      "x": 262.4,
      "y": 311.92412160000003,
@@ -10422,7 +10526,7 @@
      "weight": 0.5
     },
     {
-     "id": "ajs6eiafzxy",
+     "id": "hooh6koeo30",
      "type": "headline",
      "x": 262.4,
      "y": 313.32412160000007,
@@ -10441,7 +10545,7 @@
      "fit": false
     },
     {
-     "id": "adc2pnjgzxy",
+     "id": "d3wasyzmo30",
      "type": "body",
      "x": 276.4,
      "y": 313.72412160000005,
@@ -10465,7 +10569,7 @@
      "weight": 700
     },
     {
-     "id": "bgsbs5n8zxy",
+     "id": "h430asdeo30",
      "type": "body",
      "x": 282.4,
      "y": 313.72412160000005,
@@ -10488,7 +10592,7 @@
      "hyphens": false
     },
     {
-     "id": "0y3r92x9zxy",
+     "id": "ygg9fgxjo30",
      "type": "body",
      "x": 276.4,
      "y": 325.09824320000007,
@@ -10512,7 +10616,7 @@
      "weight": 700
     },
     {
-     "id": "pfm8pvjezxy",
+     "id": "k7hl0ouzo30",
      "type": "body",
      "x": 282.4,
      "y": 325.09824320000007,
@@ -10535,7 +10639,7 @@
      "hyphens": false
     },
     {
-     "id": "oloogzi1zxy",
+     "id": "cl4kd8ydo30",
      "type": "body",
      "x": 276.4,
      "y": 336.4723648000001,
@@ -10559,7 +10663,7 @@
      "weight": 700
     },
     {
-     "id": "ne4lca16zxy",
+     "id": "ylfj82bno30",
      "type": "body",
      "x": 282.4,
      "y": 336.4723648000001,
@@ -10582,7 +10686,7 @@
      "hyphens": false
     },
     {
-     "id": "644xvzdzzxy",
+     "id": "ig39ram9o30",
      "type": "rule",
      "x": 262.4,
      "y": 359.98706080000005,
@@ -10596,7 +10700,7 @@
      "weight": 0.5
     },
     {
-     "id": "vbd5etrazxy",
+     "id": "vipls1s6o30",
      "type": "headline",
      "x": 262.4,
      "y": 361.3870608000001,
@@ -10615,7 +10719,7 @@
      "fit": false
     },
     {
-     "id": "5xkdxzyrzxy",
+     "id": "fcpf274wo30",
      "type": "body",
      "x": 276.4,
      "y": 361.78706080000006,
@@ -10639,7 +10743,7 @@
      "weight": 700
     },
     {
-     "id": "t29msws8zxy",
+     "id": "u1b2hglvo30",
      "type": "body",
      "x": 282.4,
      "y": 361.78706080000006,
@@ -10662,7 +10766,7 @@
      "hyphens": false
     },
     {
-     "id": "x7jvdz4pzxy",
+     "id": "og9wh2imo30",
      "type": "rule",
      "x": 262.4,
      "y": 380.0146960000001,
@@ -10676,7 +10780,7 @@
      "weight": 0.5
     },
     {
-     "id": "v4sqqdp7zxy",
+     "id": "622240bho30",
      "type": "headline",
      "x": 262.4,
      "y": 381.4146960000001,
@@ -10695,7 +10799,7 @@
      "fit": false
     },
     {
-     "id": "3qqosgdbzxy",
+     "id": "8oqgpggyo30",
      "type": "body",
      "x": 276.4,
      "y": 381.8146960000001,
@@ -10719,7 +10823,7 @@
      "weight": 700
     },
     {
-     "id": "wd5m7mknzxy",
+     "id": "pe1x49vjo30",
      "type": "body",
      "x": 282.4,
      "y": 381.8146960000001,
@@ -10742,7 +10846,7 @@
      "hyphens": false
     },
     {
-     "id": "lqgyu8ftzxy",
+     "id": "2xm5akm0o30",
      "type": "rule",
      "x": 262.4,
      "y": 394.7552704000001,
@@ -10756,7 +10860,7 @@
      "weight": 0.5
     },
     {
-     "id": "6jlh5145zxy",
+     "id": "ifyizeswo30",
      "type": "headline",
      "x": 262.4,
      "y": 396.1552704000001,
@@ -10775,7 +10879,7 @@
      "fit": false
     },
     {
-     "id": "z2y5s4ckzxy",
+     "id": "v71tfat3o30",
      "type": "body",
      "x": 276.4,
      "y": 396.5552704000001,
@@ -10799,7 +10903,7 @@
      "weight": 700
     },
     {
-     "id": "3twr7iz9zxy",
+     "id": "mfaljfano30",
      "type": "body",
      "x": 282.4,
      "y": 396.5552704000001,
@@ -10822,7 +10926,7 @@
      "hyphens": false
     },
     {
-     "id": "us93ctc4zxy",
+     "id": "urxqwpano30",
      "type": "body",
      "x": 276.4,
      "y": 413.21645280000007,
@@ -10846,7 +10950,7 @@
      "weight": 700
     },
     {
-     "id": "uz4rulk2zxy",
+     "id": "rm9d1qsto30",
      "type": "body",
      "x": 282.4,
      "y": 413.21645280000007,
@@ -10869,7 +10973,7 @@
      "hyphens": false
     },
     {
-     "id": "75urf80gzxy",
+     "id": "an9mrxtqo30",
      "type": "body",
      "x": 276.4,
      "y": 424.5905744000001,
@@ -10893,7 +10997,7 @@
      "weight": 700
     },
     {
-     "id": "zdk37eufzxy",
+     "id": "bw7lir4lo30",
      "type": "body",
      "x": 282.4,
      "y": 424.5905744000001,
@@ -10916,7 +11020,7 @@
      "hyphens": false
     },
     {
-     "id": "bxziz7kazxy",
+     "id": "vsdlhlaro30",
      "type": "body",
      "x": 276.4,
      "y": 441.25175680000007,
@@ -10940,7 +11044,7 @@
      "weight": 700
     },
     {
-     "id": "bm8iiv5rzxy",
+     "id": "l7fddb2so30",
      "type": "body",
      "x": 282.4,
      "y": 441.25175680000007,
@@ -10963,7 +11067,7 @@
      "hyphens": false
     },
     {
-     "id": "ro4otzq0zxy",
+     "id": "zqumsf9to30",
      "type": "body",
      "x": 276.4,
      "y": 452.6258784000001,
@@ -10987,7 +11091,7 @@
      "weight": 700
     },
     {
-     "id": "2eczqgeyzxy",
+     "id": "9gqluvw5o30",
      "type": "body",
      "x": 282.4,
      "y": 452.6258784000001,
@@ -11012,10 +11116,10 @@
    ]
   },
   {
-   "id": "ngkpnlntzy0",
+   "id": "xoq1ye2to32",
    "blocks": [
     {
-     "id": "sst0bd44zxy",
+     "id": "okmerk9io30",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -11031,7 +11135,7 @@
      "color": "ink"
     },
     {
-     "id": "e4xlwgi6zxy",
+     "id": "548ayer6o30",
      "type": "headline",
      "x": 10,
      "y": 18,
@@ -11050,7 +11154,7 @@
      "fit": false
     },
     {
-     "id": "j530zlhlzxy",
+     "id": "0ll95a6ho30",
      "type": "body",
      "x": 10,
      "y": 51,
@@ -11073,7 +11177,7 @@
      "hyphens": false
     },
     {
-     "id": "zr392ajxzxy",
+     "id": "lkxpm33eo30",
      "type": "rule",
      "x": 10,
      "y": 78.5,
@@ -11087,7 +11191,7 @@
      "weight": 0.6
     },
     {
-     "id": "sb1i58m4zxy",
+     "id": "e8mmo7fuo30",
      "type": "body",
      "x": 10,
      "y": 83,
@@ -11110,7 +11214,7 @@
      "weight": 700
     },
     {
-     "id": "85btz73yzxy",
+     "id": "0ik04koko30",
      "type": "body",
      "x": 23,
      "y": 83,
@@ -11133,7 +11237,7 @@
      "hyphens": false
     },
     {
-     "id": "hbxdzxk2zxy",
+     "id": "cee88e5to30",
      "type": "body",
      "x": 10,
      "y": 108.045376,
@@ -11156,7 +11260,7 @@
      "weight": 700
     },
     {
-     "id": "6pcvezqjzxy",
+     "id": "b7dn9bygo30",
      "type": "body",
      "x": 23,
      "y": 108.045376,
@@ -11179,7 +11283,7 @@
      "hyphens": false
     },
     {
-     "id": "msxhf5lizxy",
+     "id": "cem59fbyo30",
      "type": "body",
      "x": 10,
      "y": 138.552096,
@@ -11202,7 +11306,7 @@
      "weight": 700
     },
     {
-     "id": "lh5ykribzxy",
+     "id": "yih85xlzo30",
      "type": "body",
      "x": 23,
      "y": 138.552096,
@@ -11225,7 +11329,7 @@
      "hyphens": false
     },
     {
-     "id": "t488ey2mzxy",
+     "id": "tsf3mhygo30",
      "type": "body",
      "x": 10,
      "y": 158.136128,
@@ -11248,7 +11352,7 @@
      "weight": 700
     },
     {
-     "id": "hsgaac91zxy",
+     "id": "vh9xmqv9o30",
      "type": "body",
      "x": 23,
      "y": 158.136128,
@@ -11271,7 +11375,7 @@
      "hyphens": false
     },
     {
-     "id": "r02i3j0qzxy",
+     "id": "cn5gkda0o30",
      "type": "body",
      "x": 10,
      "y": 172.25881600000002,
@@ -11294,7 +11398,7 @@
      "weight": 700
     },
     {
-     "id": "nmzijfzozxy",
+     "id": "352oimago30",
      "type": "body",
      "x": 23,
      "y": 172.25881600000002,
@@ -11317,7 +11421,7 @@
      "hyphens": false
     },
     {
-     "id": "vzhe6eyfzxy",
+     "id": "gmirde8do30",
      "type": "body",
      "x": 10,
      "y": 191.84284800000003,
@@ -11340,7 +11444,7 @@
      "weight": 700
     },
     {
-     "id": "v9wx3ozqzxy",
+     "id": "h66lsh1lo30",
      "type": "body",
      "x": 23,
      "y": 191.84284800000003,
@@ -11363,7 +11467,7 @@
      "hyphens": false
     },
     {
-     "id": "yk4eah0wzxy",
+     "id": "j39x5mywo30",
      "type": "body",
      "x": 10,
      "y": 216.88822400000004,
@@ -11386,7 +11490,7 @@
      "weight": 700
     },
     {
-     "id": "mw60klulzxy",
+     "id": "xhsqz0qwo30",
      "type": "body",
      "x": 23,
      "y": 216.88822400000004,
@@ -11409,7 +11513,7 @@
      "hyphens": false
     },
     {
-     "id": "t1k25l1lzxy",
+     "id": "jimzi4ggo30",
      "type": "body",
      "x": 10,
      "y": 236.47225600000004,
@@ -11432,7 +11536,7 @@
      "weight": 700
     },
     {
-     "id": "ulp2xlpszxy",
+     "id": "q5ljips6o30",
      "type": "body",
      "x": 23,
      "y": 236.47225600000004,
@@ -11455,7 +11559,7 @@
      "hyphens": false
     },
     {
-     "id": "hr1345iozxy",
+     "id": "00t1douso30",
      "type": "body",
      "x": 10,
      "y": 250.59494400000005,
@@ -11478,7 +11582,7 @@
      "weight": 700
     },
     {
-     "id": "eipcbkgszxy",
+     "id": "haamkfheo30",
      "type": "body",
      "x": 23,
      "y": 250.59494400000005,
@@ -11501,7 +11605,7 @@
      "hyphens": false
     },
     {
-     "id": "2zcs31k4zxy",
+     "id": "gcd8c65co30",
      "type": "body",
      "x": 10,
      "y": 270.17897600000003,
@@ -11524,7 +11628,7 @@
      "weight": 700
     },
     {
-     "id": "j36hbl9vzxy",
+     "id": "attb4qz5o30",
      "type": "body",
      "x": 23,
      "y": 270.17897600000003,
@@ -11547,7 +11651,7 @@
      "hyphens": false
     },
     {
-     "id": "pcwru5anzxy",
+     "id": "c8c4sov8o30",
      "type": "body",
      "x": 10,
      "y": 289.763008,
@@ -11570,7 +11674,7 @@
      "weight": 700
     },
     {
-     "id": "eykfosakzxy",
+     "id": "53jizbzso30",
      "type": "body",
      "x": 23,
      "y": 289.763008,
@@ -11593,7 +11697,7 @@
      "hyphens": false
     },
     {
-     "id": "r6ddrg9gzxy",
+     "id": "e5o5eyp5o30",
      "type": "body",
      "x": 10,
      "y": 298.424352,
@@ -11616,7 +11720,7 @@
      "weight": 700
     },
     {
-     "id": "kzsgyiayzxy",
+     "id": "lil5x6nfo30",
      "type": "body",
      "x": 23,
      "y": 298.424352,
@@ -11639,7 +11743,7 @@
      "hyphens": false
     },
     {
-     "id": "klq2ugy3zxy",
+     "id": "94q47keio30",
      "type": "body",
      "x": 10,
      "y": 318.008384,
@@ -11662,7 +11766,7 @@
      "weight": 700
     },
     {
-     "id": "yw9rj2uwzxy",
+     "id": "qepxji1fo30",
      "type": "body",
      "x": 23,
      "y": 318.008384,
@@ -11685,7 +11789,7 @@
      "hyphens": false
     },
     {
-     "id": "5xqza2dszxy",
+     "id": "zw53md8bo30",
      "type": "body",
      "x": 10,
      "y": 429,
@@ -11708,7 +11812,7 @@
      "hyphens": false
     },
     {
-     "id": "8vx8t05nzxy",
+     "id": "0zxfs650o30",
      "type": "box",
      "x": 94,
      "y": 18,
@@ -11724,7 +11828,7 @@
      "frame": "none"
     },
     {
-     "id": "9fdiysd5zxy",
+     "id": "le0pvve1o30",
      "type": "headline",
      "x": 102,
      "y": 25,
@@ -11743,7 +11847,7 @@
      "fit": false
     },
     {
-     "id": "ps5rpahrzxy",
+     "id": "x2pvck3io30",
      "type": "headline",
      "x": 102,
      "y": 93,
@@ -11762,7 +11866,7 @@
      "fit": true
     },
     {
-     "id": "19jr9olpzxy",
+     "id": "oxnsx6yto30",
      "type": "image",
      "x": 98,
      "y": 178,
@@ -11783,7 +11887,7 @@
      "naturalH": 6034
     },
     {
-     "id": "7jzarn2hzy0",
+     "id": "zchplz0to32",
      "type": "body",
      "x": 102,
      "y": 308,
@@ -11806,7 +11910,7 @@
      "hyphens": false
     },
     {
-     "id": "que0zjumzy0",
+     "id": "7gmrb4zso32",
      "type": "headline",
      "x": 94,
      "y": 338,
@@ -11825,7 +11929,7 @@
      "fit": true
     },
     {
-     "id": "i587aopkzy0",
+     "id": "wgcqgfxwo32",
      "type": "headline",
      "x": 94,
      "y": 383,
@@ -11844,7 +11948,7 @@
      "fit": false
     },
     {
-     "id": "sjo94hdzzy0",
+     "id": "s2vap87wo32",
      "type": "body",
      "x": 94,
      "y": 397,
@@ -11866,7 +11970,7 @@
      "color": "ink"
     },
     {
-     "id": "4p13orvtzy0",
+     "id": "pittx0gco32",
      "type": "body",
      "x": 222,
      "y": 341,
@@ -11889,7 +11993,7 @@
      "hyphens": false
     },
     {
-     "id": "2cbuwknizy0",
+     "id": "5vzxxmmho32",
      "type": "headline",
      "x": 222,
      "y": 347,
@@ -11908,7 +12012,7 @@
      "fit": false
     },
     {
-     "id": "qyscjfkpzy0",
+     "id": "iw0bwanbo32",
      "type": "body",
      "x": 222,
      "y": 376,
@@ -11931,7 +12035,7 @@
      "hyphens": false
     },
     {
-     "id": "ztxra40lzy0",
+     "id": "40e81jtko32",
      "type": "headline",
      "x": 222,
      "y": 390,
@@ -11950,7 +12054,7 @@
      "fit": false
     },
     {
-     "id": "opbxgzb2zy0",
+     "id": "tb5ioy54o32",
      "type": "headline",
      "x": 222,
      "y": 424,
@@ -11969,7 +12073,7 @@
      "fit": false
     },
     {
-     "id": "urc599n9zy0",
+     "id": "u3iuacbxo32",
      "type": "body",
      "x": 222,
      "y": 453,
@@ -11996,6 +12100,6 @@
  ],
  "library": {
   "key": "002-egypt",
-  "revision": "2026-12-31T06:33:33Z"
+  "revision": "2026-12-31T06:55:51Z"
  }
 }

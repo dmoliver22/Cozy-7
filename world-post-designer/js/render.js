@@ -81,6 +81,7 @@ window.WP = window.WP || {};
     const col = WP.colorOf(b.color, issue);
     const sc = b.style === 'smallcaps';
     const txt = sc ? smallcapsHTML : inlineHTML;
+    if (b.style === 'poster' && pi % 2 === 1) b = { ...b, left: b.right, right: b.left };   // left-hand pages: the page number sits at the outer edge, where the thumb is
     return `<div class="folio rule-${esc(b.rule)}${sc ? ' folio-smallcaps' : ''}${b.style === 'poster' ? ' folio-poster' : ''}" style="font-size:${b.size}pt;color:${col};--rule:${col}">
       <span class="f-left">${txt(b.left, issue, pi)}</span><span class="f-center">${txt(b.center, issue, pi)}</span><span class="f-right">${txt(b.right, issue, pi)}</span></div>`;
   };

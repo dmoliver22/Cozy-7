@@ -137,7 +137,7 @@
 .dateline.dl-smallcaps::before { content: ''; display: inline-block; width: 0.55em; height: 0.55em; background: var(--accent); margin-right: 0.4em; align-self: center; }
 .dateline.dl-smallcaps .dl-sep { opacity: 1; color: var(--accent); font-weight: 700; }
 
-.body-text { hyphens: auto; -webkit-hyphens: auto; overflow-wrap: break-word; widows: 2; orphans: 2; }
+.body-text { hyphens: auto; -webkit-hyphens: auto; hyphenate-limit-chars: 6 3 3; overflow-wrap: break-word; widows: 2; orphans: 2; }
 .body-text p { margin: 0 0 var(--pgap, 0.9em); }
 .body-text.indent p { margin: 0; }
 .body-text.indent p + p { text-indent: 1.4em; }
@@ -208,7 +208,7 @@
 .sheet[data-design="poster"] .headline { font-weight: 700; letter-spacing: -0.012em; }
 .sheet[data-design="poster"] .blk:has(> .headline), .sheet[data-design="poster"] .blk:has(> .deck) { overflow: visible; }   /* tight leading puts the tail of a g below its box: never slice it */
 .folio.folio-poster { align-items: flex-start; text-transform: none; letter-spacing: 0; font-weight: 400; border-top-width: 0.5mm; padding-top: 1.5mm; }
-.folio.folio-poster .f-left { font-weight: 700; }
+.folio.folio-poster .f-left, .folio.folio-poster .f-right { font-weight: 700; }
 .sheet[data-design="poster"] .img-frame { background: none; }
 .sheet[data-design="poster"] .body-text.indent p + p { text-indent: 1.1em; }
 .sheet[data-design="poster"] .kicker .text-content { letter-spacing: 0; text-transform: none; }

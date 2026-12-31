@@ -30,7 +30,10 @@ ink = np.array((20, 18, 17), 'float32')
 c = screen(tone(g, lo, hi, .82)) * (1 - mask)
 rgb = np.empty((h, w, 3), 'float32'); rgb[:] = ink; white = mask[..., None]; rgb = rgb * (1 - white) + 255 * white; al = np.maximum(c, mask)
 Image.fromarray(np.dstack([rgb, al * 255]).clip(0, 255).astype('uint8'), 'RGBA').save(out + '/n01-cut.png', dpi=(DPI, DPI))
-gm = g[mask > .9]; c2 = screen(tone(g, np.percentile(gm, .6), np.percentile(gm, 96), .8)) * mask                                           # his own tones, a little fuller
+# trapping: the man is 1.4 mm fuller than the hole all round, so that a small shift between the two sides of the sheet shows no white rim; the rim carries on his own tones
+from scipy import ndimage as nd
+gm = g[mask > .9]; far, (iy, ix) = nd.distance_transform_edt(mask < .5, return_indices=True); g = g[iy, ix]; mask = np.clip(1.4 * S - far + .5, 0, 1); mask = np.maximum(mask, nd.gaussian_filter(mask, 6) > .5).astype('float32')
+c2 = screen(tone(g, np.percentile(gm, .6), np.percentile(gm, 96), .8)) * mask                                           # his own tones, a little fuller
 edge = mask - np.asarray(Image.fromarray((mask * 255).astype('uint8')).filter(ImageFilter.MinFilter(5)), 'float32') / 255; c2 = np.maximum(c2, edge.clip(0, 1) * .95)
 man = np.dstack([np.broadcast_to(ink, (h, w, 3)), c2 * 255]).clip(0, 255).astype('uint8')[:, ::-1]
 Image.fromarray(man, 'RGBA').save(out + '/n02-man.png', dpi=(DPI, DPI)); Image.fromarray((mask * 255).astype('uint8')).save('/tmp/claude-0/s/504754327388/scratchpad/egypt/mask.png')
