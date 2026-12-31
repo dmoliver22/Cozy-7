@@ -19,11 +19,12 @@ The khushaf on page 14 has not been made by us. Somebody should make it once bef
 
 ## Not known yet: only the owner can say
 
-Price, barcode, postal address, publisher, printer. No room is kept for them on page 1.
+Price, barcode, postal address, publisher, printer. Room is kept for them at the lower right of page 1, about 78 × 50 mm.
 
 ## To try on the real paper
 
 - Hold a proof of pages 1 and 2 up to a window. The man must land in the hole, right way round. He is printed exactly behind it; a shift of more than about 2 mm between the two sides shows.
+- The same with pages 15 and 16: the answers must stand inside the dashed frame and be readable against the light. If the paper is too thick for that, print them upside down on page 16 instead.
 - Large black areas on pages 5 and 7, large red ones on pages 1, 8, 9 and 16: rub them, and look at the other side.
 - Small white type on black and red: pages 5, 7, 10 and 14.
 

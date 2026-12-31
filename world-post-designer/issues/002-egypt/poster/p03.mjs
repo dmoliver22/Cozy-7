@@ -8,7 +8,7 @@ export default [
   head(['There were 27 tins of', 'drugs inside the camel.'], 10, 19, 250, 60, { leading: 1.04, maxSize: 78 }),
   pic('n03-camel', 10, 80, 220, 132.2),
   pic('n03-tin', 267, 17, 53.75, 158.7),
-  note(['One of the tins, printed at its real size.'], 236, 180, 86, 7, { size: 11, leading: 1.36 }),
+  note(['One of the 27.'], 236, 180, 86, 7, { size: 11, leading: 1.36 }),
   note(['Men of the Frontiers Administration open a camel to look for tins. Those they have found lie on its stomach.'], 236, 195.5, 86, 18, { size: 11, leading: 1.36 }),
   text(['In 1939 the police heard that drugs were crossing Sinai inside camels. Which camels? Some thirty thousand came that way each year. One owner refused ten pounds for a miserable animal not worth three. That was a clue. But camels cost money, so the police slaughtered just one. If they were wrong, they would sell the meat. On 3 October they opened it. The tins were full of hashish or opium. Seventeen more camels were carrying tins too. Eleven men went to prison, with fines of up to a thousand pounds. “Of course they cannot pay,” says the police report.'], 10, 216, 312, 32, 3, { ...T, gutter: 6 }),
   flood(10, 251, 150, 114, RED),

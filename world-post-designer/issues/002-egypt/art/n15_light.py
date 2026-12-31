@@ -6,4 +6,4 @@ out = sys.argv[1]; W, H = 74, 30; INK = '#141211'
 T = ['Oldest first: B, A, D, C. That is', '245 BC, 1 BC, 9th century, 1798.', 'The copyist’s slip: question 21,', 'number 1. Asked about marriage,', 'the book speaks of an inheritance.']
 svg = lambda b: f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}mm" height="{H}mm">{b}</svg>'
 open(out + '/n15-frame.svg', 'w').write(svg(f'<rect x=".4" y=".4" width="{W-.8}" height="{H-.8}" fill="#ffffff" stroke="{INK}" stroke-width=".6" stroke-dasharray="2.4 1.6"/>'))
-open(out + '/n16-answers.svg', 'w').write(svg(f'<g transform="translate({W} 0) scale(-1 1)">' + ''.join(word(t, 4, 6.6 + i * 5.3, 4.15, INK, 'start', 'WPLabel-700') for i, t in enumerate(T)) + '</g>'))
+open(out + '/n16-answers.svg', 'w').write(svg(f'<g transform="translate({W} 0) scale(-1 1)">' + ''.join(word(t, 4.5, 6.5 + i * 5.2, 3.85, INK, 'start', 'WPLabel-700') for i, t in enumerate(T)) + '</g>'))

@@ -143,6 +143,18 @@ Where this section and the older "Design" section disagree, this one wins; the o
 - **Look at the PDF's own pages after the very last change**, however small. In Issue 009 a last touch to one label put a slice of running track where the race days belong; the build saw nothing wrong.
 - The designer: `node --check`, and the issue loads with every picture.
 
+## Lessons of Issue 002, rebuilt
+
+- **The title of a spread is a contract.** If a page asks one question, at least a third of what is on it answers that question, and the eye can pick those answers out.
+- **Find the heaviest sentence of the story** and give it a paragraph, a headline or a picture of its own. Never leave a death, a child or a reversal in a subordinate clause.
+- **At least five pages carry a real face, document or object, large.** Drawings are the paper’s voice; photographs and documents are its proof. If a story has one astonishing photograph, that photograph is the page.
+- **Page 2 does not retell page 1.** The front, the headline and the first paragraph get three different moments.
+- **Every name has a role, every picture a caption that touches it, every dot on a map a label.**
+- **“We have only his word” is said once a page**, after the reader is hooked, never in the first lines and never twice.
+- **Two pictures may work through the paper** (page 1 with 2, page 15 with 16): the one behind is about 1.5 mm fuller all round, and x behind is 332 minus x.
+- **Red ink means one thing in an issue.** Where we colour a line of a document ourselves, the caption says so.
+- **An answer to a puzzle is printed in the same issue.**
+
 ## Five rules from the last review of Issue 009
 
 1. **Hunt for the rhyme.** Two years at university and two years in prison; March 1959 on page 7 and March 1959 on page 11. Before the pages are drawn, read all the stories in one sitting with only that question, and print the match in the biggest type.

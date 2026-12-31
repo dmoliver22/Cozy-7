@@ -4,21 +4,21 @@ import { lines } from './read-widths.mjs';
 // Not said: "the government made the Big Wind the official test". The clothes (art/n16_kit.py) carry no badge and no team colours: we do not know them. The answers in mirror writing lie behind the frame on page 15 (art/n15_light.py): do not move them.
 const HK = [
   ['1, 2', 'Muhammad Naguib’s memoir, 1984, with facsimiles of his letters; the newspaper Youm7, 2017.'],
-  ['3', 'The Cairo drug police report for 1939; Quatremère, 1845; al-Jabarti, who lived then; a slab of limestone in the British Museum, EA 5634; Hansard, 1968.'],
-  ['4, 5', 'Ahmed Idris’s own words to Youm7; Maher Habbob, in Dotawo, 2026.'],
+  ['3', 'The Cairo drug police report for 1939; Quatremère, 1845; al-Jabarti, who lived then; a slab of limestone in the British Museum, EA 5634; Hansard, 1968.', 5],
+  ['4, 5', 'Ahmed Idris’s own words to Youm7; Maher Habbob, in the journal Dotawo, 2026.'],
   ['6', 'Nabawiyya Musa’s memoir, written for her own magazine.'],
-  ['7', 'The twins’ petitions, now in London and Paris, in Kenyon, Milligan and Brunet de Presle.'],
-  ['8, 9', 'Grenfell and Hunt; Milligan; Griffith; Crum; Karabacek; Winlock, 1922; Copies of Original Letters, 1798; Khan, 2024; letters from the Cairo Geniza in Cambridge.'],
-  ['10', 'Hafiz Najib’s Confessions, 1946, and the newspaper al-Mahrusa, 9 April 1916, as quoted there.'],
+  ['7', 'The twins’ petitions, now in London and Paris, as printed by Kenyon, Milligan and Brunet de Presle.'],
+  ['8, 9', 'The papyri that Grenfell and Hunt dug out of the rubbish heaps of Oxyrhynchus. The letters that Nelson’s fleet took in 1798. The papers of a synagogue, the Cairo Geniza, in Cambridge. And letters printed by Milligan, Griffith, Crum, Karabacek, Winlock and Khan.'],
+  ['10', 'Hafiz Najib’s Confessions, 1946, and the newspaper al-Mahrusa, 9 April 1916, as quoted there.'],
   ['11', 'Griffith, 1909. The papyrus is in Manchester.'],
-  ['12', 'Khaled Fahmy’s work in the state archives, 1998; Wilde; Clot Bey; Lane.'],
+  ['12', 'Khaled Fahmy’s work in the state archives, 1998, and three men who were there: Wilde, Lane and the doctor Clot Bey.'],
   ['13', 'Her will and two more papers from the Geniza, through Princeton. Our translation.'],
-  ['14', 'Lane; Grenfell and Hunt.'],
+  ['14', 'Edward Lane’s book on the Cairo of the 1830s; Grenfell and Hunt again.'],
   ['15', 'Hercher’s edition of the book, 1863, and the scrap printed by Grenfell and Hunt, 1916.'],
   ['16', 'Ireland’s Bureau of Military History, statement 783.'],
 ];
 const S = 11.7, LD = 1.27, L = S * .3528 * LD, X = 10, W = 74, IN = 13, n = t => lines(t, W - IN, S);
-const list = () => { const o = []; let y = 73.5; for (const [p, t] of HK) { const h = n(t) * L; o.push(text([p], X, y, IN, L + 2, 1, { size: S, leading: LD, gap: 0, indent: false, weight: 700, color: RED }), text([t], X + IN, y, W - IN, h + 2, 1, { size: S, leading: LD, gap: 0, indent: false, hyphens: false })); y += h + 2.2; } console.log('p16 list ends', y.toFixed(1)); return o; };
+const list = () => { const o = []; let y = 73.5; for (const [p, t, k] of HK) { const h = (k || n(t)) * L; o.push(text([p], X, y, IN, L + 2, 1, { size: S, leading: LD, gap: 0, indent: false, weight: 700, color: RED }), text([t], X + IN, y, W - IN, h + 2, 1, { size: S, leading: LD, gap: 0, indent: false, hyphens: false })); y += h + 2.2; } console.log('p16 list ends', y.toFixed(1)); return o; };
 export default [
   fol('Next month: Ireland'),
   // the ledger of sources, the whole height of the page

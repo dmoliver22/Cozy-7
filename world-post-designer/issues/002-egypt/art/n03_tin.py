@@ -10,7 +10,6 @@ m = Image.new('L', (w * 3, h * 3), 0); ImageDraw.Draw(m).polygon([(x * S * 3, y 
 g = np.asarray(t, 'float32'); v = ((g - 38) / (212 - 38)).clip(0, 1) ** 1.02; ink, wh = np.array((20, 18, 17)), np.array((255, 255, 255))
 Image.fromarray(np.dstack([ink + (wh - ink) * v[..., None], np.asarray(m)]).astype('uint8'), 'RGBA').save(out + '/n03-tin.png', dpi=(DPI, DPI)); print('tin', round(420 * K, 2), 'x', round(1240 * K, 2), 'mm')
 p = np.asarray(im.crop((1446, 1270, 2300, 1803)), 'float32'); v = ((p - np.percentile(p, .5)) / (np.percentile(p, 99.3) - np.percentile(p, .5))).clip(0, 1) ** .92
-Image.fromarray((ink + (wh - ink) * v[..., None]).astype('uint8')).save(out + '/n03-police.png'); print('police', 854 / 533)
 # the police round the camel, large: 220 mm wide, in round dots .8 mm apart, so that the small print of 1939 can be this big
 def big(box, W_MM, name, P=.8, DPI=300):
     S = DPI / 25.4; a = np.asarray(im.crop(box).filter(ImageFilter.GaussianBlur(1.1)), 'float32'); lo, hi = np.percentile(a, .8), np.percentile(a, 99.2); w = round(W_MM * S); h = round(w * a.shape[0] / a.shape[1])
