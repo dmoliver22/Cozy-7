@@ -218,3 +218,8 @@ Two China pages were rebuilt with the story written round a wheel and in a spira
 4. **Custom to the story, not strange for its own sake.** Test: does a stranger get it in three seconds, and then read without effort? If either answer is no, change it.
 
 Every tone in a drawing is a mix of the ink and the cream, or the one red. Browns and tans are not on the press.
+
+## The designer's file limit (31 December 2026)
+
+- **The designer holds at most 512 files.** It stood at 509 after Issue 001 was rebuilt. When an issue is rebuilt, take its old pictures and old issue files out in the same update.
+- Before taking any out: check that no issue file, script or style names them, and that the copy saved in the owner's account has no edits that still use them. Everything taken out stays in the repository.
