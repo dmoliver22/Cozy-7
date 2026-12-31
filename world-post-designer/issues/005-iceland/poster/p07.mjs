@@ -3,14 +3,14 @@ import { fol, flood, set, text, note, pic, rule, INK, CREAM, RED, WHITE } from '
 // Not to say: that she solved it alone; that she never lost a man; what she said on p. 144 (missing in the only scan); that the leader murdered a guard. Our drawing: which two of the eight they were is not recorded.
 const ROW = [132, 206, 280, 354].map((y) => 18 + y), T = { size: 14.4, leading: 1.27, color: WHITE, indent: false, hyphens: true };
 const STEP = [
-  ['1', 'The robbery', 'February 1827, a winter night. Four masked men break into Kambur, a farm on the south coast. They tie up the farmer, two women and a boy of five, and heap bedding and a millstone on top of them. They take his silver. One of them wants to burn the house.'],
+  ['1', 'The robbery', 'February 1827, a winter night. Four masked men break into Kambur, a farm on the south coast. They tie up the farmer, two women and a boy of five, and heap bedding, a chest and the frame of a hand-mill on two of them. They take his silver. One of them wants to burn the house.'],
   ['2', 'The shoe', 'They leave behind a rag of a hat, an iron rod and one shoe. Whose? Ask Captain Þuríður, says the headman. “I know nobody like her.” She is forty-nine, has gone to sea since she was eleven, and wears men’s clothes. For that a woman needs a permit.'],
-  ['3', 'The bargain', 'The sheriff will get her the permit, he says, if she gives him a clue. She looks at the shoe. “She knew her work, the woman who made this.” She gives him two names. Then she asks to be questioned with all the others. If one of the two heard of it, he would kill her.'],
+  ['3', 'The bargain', 'The sheriff will get her the permit, he says, if she gives him a clue. She looks at the shoe. “She knew her work, the woman who made this.” She gives him two names. Then she asks to be questioned with all the others. If one of the two heard of it, he might kill her.'],
   ['4', 'The foot', 'In court the shoe is put on the foot of Jón Geirmundsson, a smith. It fits. He weeps, and denies it. His wife sews his shoes herself.'],
-  ['5', 'The anvil', 'Two smiths have studied the iron rod and found nothing. Þuríður calls at Jón’s forge. In his anvil is a small mark left by a chisel, and it has printed itself on his iron. It is on the robbers’ rod too. “The smiths did not look closely!”'],
-  ['6', 'The mitten', 'A blue-striped mitten has also been found at the farm. She lets it be talked of in the hut where her crew sleeps. Soon one of them needs butter, and buys it at Kambur. When he has gone, so has the mitten. She asks for his arrest.'],
-  ['7', 'The beach', 'His brother rows with her as well. The sheriff is waiting on the shore when she brings the boat in. She steps between them. “As this man’s captain I demand that he be fed before he goes!”'],
-  ['8', 'The end', 'All four are flogged and sent to Denmark, to hard labour. The leader is beheaded there. The farmer gets his silver back, and falls over under the sack. She gets her permit. She never puts on a woman’s garment again.'],
+  ['5', 'The anvil', 'Two smiths have studied the iron rod, and seen only hammer marks like those on Jón’s. Þuríður calls at Jón’s forge. In his anvil is a small mark left by a chisel, and it has printed itself on his iron. It is on the robbers’ rod too. “The smiths did not look closely!”'],
+  ['6', 'The mitten', 'A blue-striped mitten has also been found at the farm. It is talked of in the hut where her crew sleeps. Soon one of them needs butter, and buys it at Kambur. When he has gone, so has the mitten. She asks for his arrest.'],
+  ['7', 'The beach', 'His brother rows with her as well. The sheriff is waiting on the shore when she brings the boat in. She walks up to the sheriff. “As this man’s captain I demand that he be fed before he goes!”'],
+  ['8', 'The end', 'All four are sent to Denmark, flogged, and put to hard labour. Seven years later the leader is beheaded there, for an attack in the prison. The farmer gets his silver back and, it is said, falls over under the sack. She gets her permit. She never puts on a woman’s garment again.'],
 ];
 export default [
   fol('A detective story in eight strokes'),

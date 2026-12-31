@@ -206,3 +206,82 @@ None. **The puzzle is sound.** I let a script try every order of boots, first na
 ### Confirmed
 Most Icelanders have no family name (Government Offices); raf = amber (5588); ljósmóðir (4841; the learned explanation is "woman of the light"); mör = inner fat, gæs = goose (69043); Grýla's candle = icicle, Grýla "devouring naughty children" (Grapevine 2025); hvalreki = a beached whale, "in the olden days … an unexpected surprise", now "rather outdated" (Grapevine 2017): "stroke of luck" may stand. All spellings of names and words right.
 
+---
+
+## Page 16: Italy, and how we know
+
+### WRONG
+
+**16-1. "How we know", 8 and 9: "Frederick Oswald, 1882".** The title page has "BY E. J. OSWALD" (`dl-F/oswald.txt` 219), and the writer is a woman: she rides in a lady's habit and speaks of "two ladies" (lines 2975, 5179, 6296-6330). Library catalogues call her Elizabeth Jane Oswald [from memory]. "Frederick" stands in none of our files.
+→ **"E. J. Oswald, 1882"** (with the first names once the archive.org record is read).
+
+### STRETCHED
+
+**16-2. "Then a family knows him again: wife, children, brother, cousins, and a parish priest."** This says that he *was* theirs. The courts ruled otherwise (`dl-H/udine0502.txt` 4517-4524), and our own notes forbid taking a side. The newspaper has "was identified by" (`trove1927.html`).
+→ **"Then a family says that he is theirs: wife, children, brother, cousins, and a parish priest."**
+
+**16-3. "Soon there is a second wife."** Reads as if he had married again. She came forward: "Madame Bruneri, the wife of a compositor of Turin, claimed him as her husband who had deserted him [her] seven years ago".
+→ **"Soon a second wife comes to claim him."**
+
+**16-4. "How we know", 8 and 9, is not complete.** The sources of stop 8 (nat.is, Vísindavefurinn), of stop 9's court case (none read) and of the opening of the bridge (Vísir, the Reykjavík Grapevine) are missing, and only a few of Henderson's and Oswald's stops are "in their own words"; most are retold. "The farm papers of Kvísker" are an essay, *Konurnar á Kvískerjum*, that quotes them.
+→ **"Ebenezer Henderson, 1819, and E. J. Oswald, 1882, partly in their own words; an essay on the women of Kvísker; heimaslod.is; nat.is; Vísindavefurinn; RÚV; Vísir; the Grapevine; the road office's own paper; for Hans Jónatan, the Danish encyclopedia lex.dk [once read]. Land: Natural Earth."**
+
+**16-5. "The English is ours, except in the words of travellers on the map and of the sagas."** (small) Also not ours: "She had sewn the clothing …" and "the hippie carrier" on page 10 (American magazines), and "are hopelessly confused" on this page (an Australian newspaper).
+→ **"The English is ours, except in the sagas and where the record was in English already."**
+
+**16-6. "The soldiers wanted to see it for themselves … They climbed to her fortress."** (small) They wanted to test her *strength*, not to see her fight („experiundi vires cupiditas incesserat", `petrLat.txt` 28046-28048), and the fortress is the town's: „in arcem Puteolanam ascendimus" = "we climbed to the fortress of Pozzuoli".
+→ **"She fought with bow and spear. The soldiers wanted to test her strength." / "Near Naples, 1343. They climbed to the fortress. The poet Petrarch went with them."**
+
+**16-7. "Milan, half past four in the morning"** (small). Manzoni has „*verso* le quattro e mezzo" (`verri.txt` 3325-3326). → **"Milan, about half past four in the morning"**
+
+**16-8. "How we know", 10, 13, 15** (small). 10: see 10-2; the wreck's future is from RÚV and Vísindavefurinn, not named. 13: the ambassador and the vote of 1980 have no source named; add "the Prime Minister's Office". 15: the naming custom comes from the Government Offices, not named. 6: the plate is a lithograph *after* Auguste Mayer (`images/CREDITS.md`) → "6: after Auguste Mayer."
+
+### Confirmed
+Number 44170 and the year 1926 (admitted 10 March); an asylum "in Turin" (Collegno, beside it); forgot his identity; went home; professor's wife, compositor's wife; the newspaper's words are exact. Maria: "sed arcus et spicula"; Petrarch „ascendimus" = he climbed with them; 1343 is the editor's year. Milan: Caterina Rosa at a window of the covered passage, a man she did not know, the hand along the wall, the word spread to the neighbours, 21 June 1630. **None of the three gives the end away**; only "the trial of 1630" in the list below tells that there was one (harmless; "Manzoni, 1843" would hide it). Peru, India, Kenya, China are the next folders, in that order. "How we know" 11, 12, 14, 16: right. Picture credits 1, 2, 3, 8, 9, 13: right against `images/CREDITS.md`; "the other drawings are ours": right.
+
+---
+
+## Counts
+
+| Page | WRONG | STRETCHED (of them small) | UNCLEAR (small) | SPELLING |
+|---|---|---|---|---|
+| 8 | 0 | 4 (2) | 0 | 0 |
+| 9 | 2 | 4 (3) | 3 (1) | 0 |
+| 10 | 0 | 1 | 1 (1) | 0 |
+| 11 | 1 | 4 (2) | 0 | 0 |
+| 12 | 1 | 2 (1) | 0 | 0 |
+| 13 | 1 | 4 (4) | 0 | 0 |
+| 14 | 1 | 2 (2) | 0 | 0 |
+| 15 | 0 | 2 (1) | 2 (2) | 0 |
+| 16 | 1 | 7 (4) | 0 | 0 |
+| **All** | **7** | **30 (19)** | **6 (4)** | **0** |
+
+(8/9-3 is the same mistake as 16-1 and is counted on page 16, where it is printed.)
+
+---
+
+## Claims confirmed, page by page
+
+**8 and 9.** *The road:* 14 July 1974; the longest bridge 904 metres; the gap about 30 kilometres in a straight line (my sum, about 30); more than 1,000 kilometres from Reykjavík the other way; the ring just over 1,400 kilometres, less 30 = about 1,370; seven years, 1967 to 1974; by Reykjavík, Akureyri, Egilsstaðir; the Sunday of the August holiday 1974, 1,300 hot dogs, almost two a minute, as the then manager told it; the flood of 5 November 1996.
+*The stops:* the Latin over the door and the fox's den; Jón Sigurðsson, 17 June 1811, Hrafnseyri; Saturn and Herschel; Melar, 2 August 1875, words exact; "Oh, twenty minutes!" exact; "but by this time they had dropped the mother" exact; the exchange at Urðir, altar rail to pulpit; Bægisá, words exact; −38 degrees on 21 January 1918 (shared with Grímsstaðir); the church of 1949 and the altarpiece; "a native of the West Indies" exact; the wheel of 1916; coats of balloon cloth, 10 January 1943; Heimaey, 60 to 80 in a hundred, Schleisner, the oil, the birth-house. The numbers on the map stand in the right places. NASA and Natural Earth: right.
+
+**10, 11, 12, 13, 14, 15, 16.** See "Confirmed" under each page.
+
+---
+
+## To look up
+
+Must be read before printing:
+1. Hans Jónatan (8/9-13): https://lex.dk/Hans_Jonathan ; https://videnskab.dk/kultur-samfund/historien-om-hans-jonathan-der-blev-gjort-til-slave
+2. The prince (13): https://www.mbl.is/greinasafn/grein/191971/ ; https://www.mbl.is/greinasafn/grein/191117/ ; https://www.stjornarradid.is/media/forsaetisraduneyti-media/media/stjorn_erindi/ForsetakjorIV.pdf
+3. The points of 1986 to 1989, and Brussels and Dublin (12-1): https://eurovision.tv/event/bergen-1986 ; https://eurovision.tv/event/brussels-1987 ; https://eurovision.tv/event/dublin-1988 ; https://eurovision.tv/event/lausanne-1989 ; https://eurovision.tv/event/zagreb-1990
+4. Oswald's first names (16-1): https://archive.org/details/byfellfjordorsce00oswarich
+5. Þórunn Vilhjálmsdóttir, if her name is kept (8/9-12): the page on Möðrudalur church at https://www.northiceland.is (exact address not known to me)
+
+Good to have:
+6. gluggaveður (15-4): https://islenskordabok.arnastofnun.is (search the word)
+7. tölva (15-1): Baldur Jónsson, "Um orðið tölva", in *Sagnaþing helgað Jónasi Kristjánssyni* I, Reykjavík 1994, pp. 33-44
+8. The dam, how many stood there (11-4): Sigurður Gizurarson, *Laxárdeilan* (1991), pp. 144-145
+9. A date for Njáls saga (14-3): any handbook; I give "about 1280" from memory.
+
+Addresses under 3 and 6 are from memory and may have moved. All statements marked "search" are leads, not proofs.
