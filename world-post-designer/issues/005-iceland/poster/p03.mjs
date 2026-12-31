@@ -6,7 +6,7 @@ import { fol, flood, set, text, note, pic, rule, INK, RED, WHITE, CREAM } from '
 // Aliens: B section 6 (Helgi Hrafn Guðmundsson, Grapevine, 3 April 2014).
 // Bishop: D (Finnur Jónsson, Historia ecclesiastica III, 1775, pp. 624, 633, 643-646; Espólín 1828, pp. 29-30; Guðrún Kvaran, Vísindavefurinn 74530). Neither "she lied" nor "she told the truth".
 // Twelve years: B section 4 (Hallgrímur Sveinsson, Vísindavefurinn 3569). Not that she died of grief.
-const T = { size: 14, leading: 1.33 }, H = { leading: 1.05 };
+const T = { size: 14, leading: 1.33, hyphens: false }, H = { leading: 1.05 };
 const Y = 259.5, L = 152;
 export default [
   fol('Six short ones, all true'),
@@ -32,7 +32,7 @@ export default [
   set(['9.07 pm'], 14, 379, 76, 26, 62, { color: WHITE, leading: 1 }),
   set(['500 people', 'came to meet', 'the aliens.'], 89, 378.5, 71, 30, 25.5, { ...H, color: WHITE }),
   ...[['They were due at Snæfellsjökull, a glacier on top of a volcano, on Friday 5 November 1993, at seven minutes past nine in the evening. The hotel nearby welcomed “earthlings and aliens”.',
-    'It was a cold night. Seven minutes past came.'], ['Then it was eight minutes past. So they had a party, and let off fireworks as a sign of friendship. Some of the faithful thought afterwards that the rockets had scared the visitors away.']].map((t, i) => text(t, 14 + i * 75, 409, 69, 52, 1, { ...T, size: 13.2, leading: 1.3, color: WHITE })),
+    'It was a cold night. Seven minutes past came.'], ['Then it was eight minutes past. So they had a party, and let off fireworks as a sign of friendship. Some of the faithful thought afterwards that the rockets had scared the visitors away.']].map((t, i) => text(t, 14 + i * 75, 409, 69, 52, 1, { ...T, size: 13.2, leading: 1.3, color: WHITE, hyphens: false })),
   // two families
   set(['The bishop made', 'his daughter swear', 'that no man had', 'touched her.'], 170, Y, 74, 44, 26.6, H),
   text(['Skálholt, about 1661. Somebody had warned the bishop, Brynjólfur Sveinsson, about his daughter Ragnheiður, who was nineteen, and the handsome young man who taught her, Daði Halldórsson. The bishop made her swear. About nine months later she had a son.',
