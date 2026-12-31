@@ -30,10 +30,13 @@ for i in range(26):                                                      # down 
     t = .165 + .05 * rnd.random(); j = int(t * N); s = rnd.choice((1, -1)); ux, uy = fr(j); L = rnd.uniform(8, 17); x0, y0 = sh[j]; b = rnd.uniform(-.5, .9)
     P = [(x0 + s * L * v + 2.2 * math.sin(v * 5 + i) * v, y0 - b * L * v + 9 * v * v) for v in [q / 16 for q in range(17)]]; o.append(light([swell(P, [.62 * (1 - q / 17) + .08 for q in range(17)], .04)], INK))
 o.append(light([swell(sh, [3.1 * (1 - i / N) ** .75 + .35 for i in range(N + 1)], .05)], INK)); o.append(light([swell(sh[6:int(N * .86)], [1.15 * (1 - i / N) ** 1.2 for i in range(6, int(N * .86))], .05)], WHITE))
-cx, cy = sh[36]                                                           # the precious stone, tied on with a cord
-for a in (-1, 1): o.append(line([(cx - 5, cy - 9 + a * 1.4), (cx, cy - 7.4 + a * 1.4), (cx + 5, cy - 9 + a * 1.4)], 1.0, RED))
-o.append(line([(cx + 4.5, cy - 8), (cx + 13, cy - 2), (cx + 17, cy + 9)], .9, RED)); bx, by = cx + 18, cy + 21
-o.append(f'<circle cx="{bx:.1f}" cy="{by:.1f}" r="12.5" fill="{RED}"/><ellipse cx="{bx:.1f}" cy="{by-8:.1f}" rx="3.4" ry="1.7" fill="{INK}"/>')
-o.append(light([swell([(bx + 9.6 * math.cos(v), by + 9.6 * math.sin(v)) for v in [2.2 + .06 * q for q in range(26)]], [1.7 * math.sin(math.pi * (q + .5) / 26) for q in range(26)], .05)], WHITE))
-o.append(line([(cx + 17, cy + 9), (bx, by - 8)], .9, RED))
+k0 = 56; cx, cy = sh[k0]; ux, uy = fr(k0); hw = 1.55 * (1 - k0 / N) ** .75 + .35      # the precious stone, tied on with a cord
+q = lambda u, v: (cx + ux * u - uy * v * hw, cy + uy * u + ux * v * hw)                    # u along the quill, v across it
+for a in (-2.7, -.9, .9, 2.7): o.append(line([q(a - .5, -1.12), q(a - .15, -.5), q(a + .15, .5), q(a + .5, 1.12)], 1.25, RED))
+side = 1 if q(0, 1)[0] > q(0, -1)[0] else -1; kx, ky = q(0, side * 1.45); bx = kx + 12.5; by = ky + 31
+o.append(f'<circle cx="{kx:.2f}" cy="{ky:.2f}" r="1.35" fill="{RED}"/>')
+o.append(line(sum([[((1 - t) ** 3 * kx + 3 * t * (1 - t) ** 2 * (kx + 7) + 3 * t * t * (1 - t) * bx + t ** 3 * bx, (1 - t) ** 3 * ky + 3 * t * (1 - t) ** 2 * (ky - 3) + 3 * t * t * (1 - t) * (ky + 4) + t ** 3 * (by - 11.6)) for t in [i / 30 for i in range(31)]]], []), 1.0, RED))
+o.append(line([(kx, ky), (kx + 2.2, ky + 5), (kx + 1.2, ky + 9.5)], .9, RED))
+o.append(f'<circle cx="{bx:.1f}" cy="{by:.1f}" r="12.5" fill="{RED}"/><ellipse cx="{bx:.1f}" cy="{by-10.2:.1f}" rx="2.5" ry="1.2" fill="{INK}"/>')
+o.append(light([swell([(bx + 9.6 * math.cos(v), by + 9.6 * math.sin(v)) for v in [2.2 + .06 * u for u in range(26)]], [1.7 * math.sin(math.pi * (u + .5) / 26) for u in range(26)], .05)], WHITE))
 open(OUT + '/m06-feather.svg', 'w').write(svg(W, H, o))

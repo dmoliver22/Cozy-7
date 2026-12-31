@@ -84,7 +84,7 @@ def loaf(x, y, a, b, an):                                               # a boli
     out = [f(a * math.cos(t) * (1 + .10 * abs(math.cos(t)) ** 9), b * math.sin(t) * (1 - .15 * abs(math.cos(t)) ** 5)) for t in [i * math.pi / 40 for i in range(80)]]
     q = [shape(out, CREAM, INK, 1.3), light([swell([f(a * (-.66 + 1.32 * i / 20), b * (-.34 + .20 * math.sin(math.pi * i / 20))) for i in range(21)], [2.3 * math.sin(math.pi * (i + .6) / 21.2) for i in range(21)], .1)], INK)]
     q.append(light([swell([f(a * (-.8 + 1.6 * i / 20), b * (.42 + k * .17 + .08 * math.cos(math.pi * (i / 20 - .5)) * 2)) for i in range(21)], [(1.0 - .2 * k) * math.sin(math.pi * (i + .6) / 21.2) for i in range(21)], .08) for k in range(3)], INK)); return q
-bx, by = 378.0, 122.0
+bx, by = 384.0, 122.0
 bag = Polygon(bez([(bx - 7, by - 46), (bx - 20, by - 34), (bx - 47, by - 22), (bx - 45, by + 12)], 20) + bez([(bx - 45, by + 12), (bx - 43, by + 44), (bx - 4, by + 50), (bx + 14, by + 46)], 20) + bez([(bx + 14, by + 46), (bx + 48, by + 40), (bx + 52, by - 2), (bx + 38, by - 20)], 20) + bez([(bx + 38, by - 20), (bx + 26, by - 34), (bx + 14, by - 36), (bx + 8, by - 46)], 20))
 ear1 = Polygon(bez([(bx - 5, by - 46), (bx - 14, by - 62), (bx - 30, by - 72), (bx - 34, by - 58)], 16) + bez([(bx - 34, by - 58), (bx - 26, by - 50), (bx - 14, by - 48), (bx - 4, by - 42)], 16)).buffer(0)
 ear2 = Polygon(bez([(bx + 4, by - 46), (bx + 12, by - 66), (bx + 30, by - 74), (bx + 32, by - 60)], 16) + bez([(bx + 32, by - 60), (bx + 26, by - 50), (bx + 14, by - 46), (bx + 4, by - 42)], 16)).buffer(0)

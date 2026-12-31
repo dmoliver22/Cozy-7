@@ -8,6 +8,6 @@ export default [
   head(['Why did the jailer bring him paper?'], 18, 361, 296, 42, { color: CREAM, align: 'center' }),
   set(['Over seventy people', 'on the train. One', 'family by the track,', 'with 25 tacos. [red]4[/]'], 10, 413, 78, 50, 24.5, { leading: 1.06 }),
   set(['They drew lots.', 'The loser went first,', 'down the volcano', 'on a rope. [red]7[/]'], 89, 413, 78, 50, 24.5, { leading: 1.06 }),
-  set(['He asked to see the', 'Aztec book. He left', 'the library with it', 'under his clothes. [red]3[/]'], 168, 413, 78, 50, 24.5, { leading: 1.06 }),
+  set(['He asked to see the', 'ancient book. He left', 'the library with it', 'under his clothes. [red]3[/]'], 168, 413, 78, 50, 24.5, { leading: 1.06 }),
   set(['The bishop is dead.', 'The doctors say', 'poison. The town', 'says chocolate. [red]14[/]'], 246, 413, 76, 50, 24.5, { leading: 1.06 }),
 ];

@@ -23,7 +23,7 @@ def d(g):
         for r in [p.exterior, *p.interiors]: o += 'M' + 'L'.join('%.1f %.1f' % c for c in r.coords) + 'Z'
     return o
 def spiral(x, y, r, a, m): return 'M' + 'L'.join('%.2f %.2f' % (x + r * (1 - i / 34 * .86) * math.cos(a + m * i / 34 * 3.3 * math.pi), y + r * (1 - i / 34 * .86) * math.sin(a + m * i / 34 * 3.3 * math.pi)) for i in range(35))
-o = [f'<path d="M10 18H654V465H10Z" fill="{CREAM}"/>', f'<path d="{d(sea)}" fill="{INK}" fill-rule="evenodd"/>', f'<path d="{d(L)}" fill="{WHITE}" fill-rule="evenodd"/>', f'<path d="{d(L)}" fill="none" stroke="{INK}" stroke-width=".9" stroke-linejoin="round"/>']
+o = [f'<path d="M10 18H654V465H10Z" fill="{WHITE}"/>', f'<path d="{d(sea)}" fill="{INK}" fill-rule="evenodd"/>', f'<path d="{d(L)}" fill="{CREAM}" fill-rule="evenodd"/>', f'<path d="{d(L)}" fill="none" stroke="{INK}" stroke-width=".9" stroke-linejoin="round"/>']
 curls = ''; used = []
 mid = big.buffer(3.7)
 for g in getattr(mid, 'geoms', [mid]):
@@ -34,40 +34,36 @@ for g in getattr(mid, 'geoms', [mid]):
             if not (13 < q.x < 651 and 21 < q.y < 462) or abs(q.x - 332) < 3.4 or not sea.contains(q.buffer(2.5)) or any((q.x - a) ** 2 + (q.y - b) ** 2 < 32 for a, b in used): continue
             t = ring.interpolate(((i + .5) * ring.length / n + .5) % ring.length); used.append((q.x, q.y)); curls += spiral(q.x, q.y, 2.35, math.atan2(t.y - q.y, t.x - q.x), m); m = -m
 o.append(f'<path d="{curls}" fill="none" stroke="{CREAM}" stroke-width=".55" stroke-linecap="round" stroke-linejoin="round"/>')
-def hill(x, y, h):
+def hill(x, y, h, f=WHITE):
     k = h / 100
     b = 'M-33 -12C-20 -20 -33 -28 -33 -40C-33 -47 -40 -50 -38 -58C-37 -66 -31 -66 -31 -72C-29 -92 -14 -101 0 -101S29 -92 31 -72C31 -66 37 -66 38 -58C40 -50 33 -47 33 -40C33 -28 20 -20 33 -12Z'
-    s = (f'<path d="{b}" fill="{WHITE}" stroke="{INK}" stroke-width="6" stroke-linejoin="round"/>'
+    s = (f'<path d="{b}" fill="{f}" stroke="{INK}" stroke-width="6" stroke-linejoin="round"/>'
          f'<path d="M-46 0H46V-12H-46Z" fill="{RED}" stroke="{INK}" stroke-width="5.5" stroke-linejoin="round"/>'
          + ''.join(f'<path d="M{s*31} -12C{s*46} -14 {s*56} -24 {s*48} -32C{s*41} -38 {s*33} -31 {s*40} -25" fill="none" stroke="{INK}" stroke-width="5.5" stroke-linecap="round"/>' for s in (-1, 1)))
     return f'<g transform="translate({x:.2f} {y:.2f}) scale({k:.4f})">{s}</g>'
-T = [('Fresnillo', 23.17, -102.87, 0, 0), ('Tlaltenango', 21.78, -103.31, 0, 0), ('Tamazula', 19.68, -103.25, -3, 4), ('Pátzcuaro', 19.51, -101.61, 12, 11), ('Cuitzeo', 19.97, -101.14, 13, 0), ('Querétaro', 20.59, -100.39, 10, -4),
-     ('Huejutla', 21.14, -98.42, 1, 0), ('Tetela', 18.89, -98.73, 8, 1), ('Tepoztlán', 18.98, -99.10, -7, 2), ('Ajuchitlán', 18.15, -100.49, -4, 5), ('Ayutla', 16.96, -99.10, 0, 1), ('San Pablo Coatlán', 16.22, -96.78, -5, -4),
-     ('Huatulco', 15.83, -96.32, 11, -2), ('Santa María de la Victoria', 18.5, -92.6, 0, 8), ('Tekit', 20.53, -89.33, -4, 3), ('Tulum', 20.21, -87.43, -2, 11), ('Dzonot', 21.14, -88.15, 0, 5), ('Kampocolché', 19.9, -88.3, -7, 18)]
-pos = [(n, *[a + b for a, b in zip(proj(la, lo), (dx, dy))]) for n, la, lo, dx, dy in T]
-# the road through the answers: footprints from town to town, in the order of the numbers
-def road(a, b, bend):
-    (x0, y0), (x1, y1) = a, b; dx, dy = x1 - x0, y1 - y0; q = math.hypot(dx, dy); c = ((x0 + x1) / 2 - dy / q * bend, (y0 + y1) / 2 + dx / q * bend)
-    A = [((1 - t) ** 2 * x0 + 2 * t * (1 - t) * c[0] + t * t * x1, (1 - t) ** 2 * y0 + 2 * t * (1 - t) * c[1] + t * t * y1) for t in [i / 60 for i in range(61)]]
-    l = LineString(A); return l
-HH, r = 15.5, []
-hills = [box(x - 9.4, y - HH - 1.6, x + 9.4, y + 2) for _, x, y in pos]; left = True
-bends = [2, 6, 4, 2, 2, 5, -7, 0, 4, 5, 6, 0, 12, 14, 7, 3, 4]
-for i in range(len(pos) - 1):
-    a, b = pos[i][1:], pos[i + 1][1:]; l = road((a[0], a[1] - 3), (b[0], b[1] - 3), bends[i]); D = 0
-    while D < l.length:
-        p = l.interpolate(D); t = l.interpolate(min(l.length, D + .4)); t0 = l.interpolate(max(0, D - .4)); D += 4.0
-        if any(h.contains(p) for h in hills) or abs(p.x - 332) < 2.2 or sea.buffer(1).contains(p): left = not left; continue
+# twelve towns of the eighteen first chosen; the crowded middle is drawn wider than it is, as the painters did
+T = [('Fresnillo', 302, 243), ('Tamazula', 296, 316), ('Pátzcuaro', 357, 347), ('Cuitzeo', 354, 313), ('Querétaro', 386, 296), ('Tetela', 421, 326),
+     ('Tepoztlán', 391, 331), ('Ajuchitlán', 381, 367), ('San Pablo Coatlán', 437, 385), ('Tekit', 580, 309), ('Dzonot', 610, 299), ('Kampocolché', 600, 343)]
+HH, NM = 17.0, 7.2
+WAY = [[(302, 252), (299, 268), (295, 284), (294, 297)], [(308, 313), (322, 323), (342, 336)], [(355, 328), (354, 322)], [(365.5, 305), (372, 300)], [(398, 290), (410, 293), (418, 300), (421, 306)],
+       [(410, 322), (403, 324)], [(389, 340), (386, 344), (383, 349)], [(393, 362), (404, 366), (414, 371), (425, 377)], [(449, 382), (480, 384), (510, 377), (540, 361), (562, 343), (575, 326), (578, 319)], [(592, 304), (600, 299)], [(612, 307), (611, 316), (606, 323)]]
+hills = [box(x - 10.6, y - HH - 1, x + 10.6, y + NM) for _, x, y in T]
+for w in WAY:
+    l = LineString(w); l = LineString(l.simplify(0).coords)
+    n = max(2, round(l.length / 4.8)); left = True
+    P_ = [l.interpolate(i / 40, normalized=True) for i in range(41)]
+    for _ in range(4): P_ = [P_[0]] + [type(P_[0])((a.x + b.x + c.x) / 3, (a.y + b.y + c.y) / 3) for a, b, c in zip(P_, P_[1:], P_[2:])] + [P_[-1]]
+    l = LineString([(p.x, p.y) for p in P_])
+    for i in range(n):
+        D = l.length * (i + .5) / n; p = l.interpolate(D); t = l.interpolate(min(l.length, D + .5)); t0 = l.interpolate(max(0, D - .5))
+        if abs(p.x - 332) < 2.4: left = not left; continue
         dx, dy = t.x - t0.x, t.y - t0.y; q = math.hypot(dx, dy) or 1; s = -1 if left else 1
-        r.append(foot(p.x - dy / q * 1.15 * s, p.y + dx / q * 1.15 * s, math.degrees(math.atan2(dx, -dy)), 4.3, left)); left = not left
-o += r; o += [hill(x, y, HH) for _, x, y in pos]
-# the key, in the empty north: a hill, a road, the water
-o.append(hill(352, 127, HH)); k = LineString([(343, 144), (361, 140)])
-for i in range(5):
-    p = k.interpolate(i * 4.2 + .6); s = -1 if i % 2 else 1; o.append(foot(p.x + .25 * s, p.y + 1.15 * s, 77, 4.3, i % 2 == 1))
-o.append(f'<path d="M345 155.4H359.5" stroke="{INK}" stroke-width="7.2" stroke-linecap="round"/><path d="{spiral(346.2,155.4,2.35,2.6,1)}{spiral(352.3,155.4,2.35,2.6,-1)}{spiral(358.4,155.4,2.35,2.6,1)}" fill="none" stroke="{CREAM}" stroke-width=".55" stroke-linecap="round"/>')
+        o.append(foot(p.x - dy / q * 1.4 * s, p.y + dx / q * 1.4 * s, math.degrees(math.atan2(dx, -dy)), 5.4, left)); left = not left
+pos = T
+o += [hill(x, y, HH, RED if n == 'Tepoztlán' else WHITE) for n, x, y in T]
+bad = [n for (n, *_), h in zip(T, hills) if sea.buffer(.4).intersects(box(h.bounds[0], h.bounds[1] + 1, h.bounds[2], h.bounds[3] - NM))]; print('hills in the water:', bad)
 body = ''.join(o)
 for n, x in (('L', 10), ('R', 332)): open(f'{OUT}/m08-map-{n}.svg', 'w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{x} 18 322 447">{body}</svg>')
 json.dump({n: [round(x, 2), round(y, 2)] for n, x, y in pos}, open(POST + '/n08-towns.json', 'w'), ensure_ascii=False)
 free = P.difference(big.buffer(8.6)); json.dump([[[round(a, 1), round(b, 1)] for a, b in g.exterior.simplify(1).coords] for g in getattr(free, 'geoms', [free]) if g.area > 2000], open('/tmp/claude-0/s/504754327388/scratchpad/mexico/ex/free.json', 'w'))
-print(len(r), 'footprints'); open('/tmp/claude-0/s/504754327388/scratchpad/mexico/ex/map.svg', 'w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="10 18 644 447">{body}</svg>')
+open('/tmp/claude-0/s/504754327388/scratchpad/mexico/ex/map.svg', 'w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="10 18 644 447">{body}</svg>')

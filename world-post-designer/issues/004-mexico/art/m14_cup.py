@@ -49,14 +49,14 @@ def hazel(x, y, a):
     cap = [(7.2 * math.cos(math.radians(k)), 4.0 + 1.5 * math.sin(math.radians(k * 6)) * .35 + 1.2 * math.sin(math.radians(k))) for k in range(0, 181, 6)]
     g = [shape(P), shape([(7.5 * math.cos(math.radians(k)), 7.9 * math.sin(math.radians(k))) for k in range(32, 149, 6)], CREAM, INK, .5)] + [light([swell([(u * math.cos(math.radians(t)) , -6.6 + 11 * (t + 90) / 124) for t in range(-80, 31, 8)], [.55 * math.sin(math.pi * k / 13) for k in range(14)]) for u in (-5.6, -3.4, -1.2, 1.2, 3.4, 5.6)])]
     return f'<g transform="translate({x} {y}) rotate({a})">{"".join(g)}</g>'
-o += [almond(275, 254, -38), almond(296, 243, 64), almond(252, 280, 12), almond(282, 279, -12), almond(300, 211, 96), almond(299, 289, 4)]
-o += [hazel(288, 227, 20), hazel(264, 267, -40), hazel(302, 263, 150), hazel(232, 288, 80), hazel(268, 290, 10), hazel(287, 264, -90)]
+o += [almond(275, 254, -38), almond(296, 243, 64), almond(250, 278, 12), almond(281, 279, -12), almond(300, 211, 96), almond(298, 286, 4)]
+o += [hazel(288, 227, 20), hazel(264, 267, -40), hazel(302, 263, 150), hazel(230, 285, 80), hazel(267, 286.5, 10), hazel(287, 264, -90)]
 # cinnamon, upper left: two rolled quills
 def quill(x, y, a, l):
     g = [shape([(0, -5), (l, -5), (l, 5), (0, 5)]), light([swell([(1.5 + (l - 3) * k / 24, f + .3 * math.sin(k * .8 + f)) for k in range(25)], [m * math.sin(math.pi * (k + .3) / 24.6) for k in range(25)]) for f, m in ((-3.6, .5), (-2.2, .8), (0, .35), (1.6, .6), (3.4, .45))])]
     g.append(f'<ellipse cx="{l}" cy="0" rx="2.6" ry="5" fill="{CREAM}" stroke="{INK}" stroke-width=".8"/><path d="M{l-1.2} -2.4C{l+1.6} -3.4 {l+1.6} -.2 {l} -.1C{l-1.4} 0 {l-1} -1.8 {l+.2} -1.5M{l-1.2} 2.6C{l+1.6} 3.4 {l+1.6} .4 {l} .3" fill="none" stroke="{INK}" stroke-width=".7"/>')
     return f'<g transform="translate({x} {y}) rotate({a})">{"".join(g)}</g>'
-o += [quill(5, 57, -44, 62), quill(3, 76, -50, 50)]
+o += [quill(6.5, 55, -44, 58), quill(8.5, 73, -50, 44)]
 # vanilla, upper right, following the cup
 for cr, a0, a1, w in ((153, -66, -22, 2.5), (161, -58, -17, 2.2)):
     v = arcp(X, Y, cr, a0, a1, 70, .7); wd = [w * min(1, .35 + i / 9) * min(1, .08 + (70 - i) / 16) for i in range(71)]

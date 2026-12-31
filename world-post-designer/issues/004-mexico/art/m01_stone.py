@@ -73,7 +73,8 @@ for i, t in enumerate(LINES):
             if any((x - a) ** 2 + (y - b) ** 2 < 1.50 ** 2 for a, b in seen): continue
             seen.append((x, y))
             lon, lat = x / (A * math.cos(lat0) ** .6), lat0 + y / B; px, py, X, Y, Z = P(lon, lat)
-            holes.append((px + random.uniform(-.07, .07), py + random.uniform(-.07, .07), .80 * (.60 + .40 * Z), math.degrees(math.atan2(Y, X)), Z))
+            slip = random.random() < .035; j = 1.5 if slip else .36                 # a pin, in a hand that wears irons
+            holes.append((px + random.uniform(-j, j), py + random.uniform(-j, j), random.choice((.62, .74, .80, .86, .98)) * (.60 + .40 * Z), math.degrees(math.atan2(Y, X)), Z))
 print(len(holes), 'pin-holes;', 'x', round(min(h[0] for h in holes)), round(max(h[0] for h in holes)), 'y', round(min(h[1] for h in holes)), round(max(h[1] for h in holes)))
 near = lambda x, y: False
 o = [f'<path d="{path(skin)}" fill="{INK}"/>', f'<path d="{path(flesh)}" fill="{CREAM}"/>', f'<path d="{path(ring)}" fill="none" stroke="{INK}" stroke-width=".5" stroke-dasharray="1.2 2.1"/>']

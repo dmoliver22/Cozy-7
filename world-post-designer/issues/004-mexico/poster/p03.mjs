@@ -1,4 +1,4 @@
-import { fol, set, text, note, pic, rule, RED } from '../../../scripts/poster-kit.mjs';
+import { fol, flood, set, text, note, pic, rule, RED, WHITE } from '../../../scripts/poster-kit.mjs';
 // Sources (research_notes/new-look):
 // Peralta: C section 2 (two register entries of 30 August 1883; Gamboa, Mi diario, III, 15-16 May 1902, in Bivian 2014, pp. 285-297; her letter of 15 August 1873 in the album, the same pp. 180-181; the table, p. 10, a paper of 1874; the dead: Espiral 2006). Manager and publisher: the title page of the Album musical, 1875, reads "Editor propietario, Julian Montiel y Duarte" (seen). The nodding head is hearsay of 1943 and is left out; so are the 2,000 chairs of La Paz (written down in 1939).
 // Butterflies: E story 2 (Urquhart and Urquhart, J. Lepid. Soc. 30(3), 1976, 153-158, read in full; Brower, J. Lepid. Soc. 49(4), 1995, 330-336). They weighed the stones, not the butterflies. 3,800 g / 0.61 g = 6,230.
@@ -8,19 +8,17 @@ import { fol, set, text, note, pic, rule, RED } from '../../../scripts/poster-ki
 const T = { size: 14.2, leading: 1.32 }, X = i => 10 + i * 79.5, W = 73.5;
 const SHORT = [
   [['The army nearly', 'took the city, and', 'went home. Was it', 'because of ants?'], ['The Maya of Yucatán had risen against the whites who whipped and taxed them. “If we are killing you now,” they wrote, “you first showed us the way.” By the spring of 1848 they were close to Mérida, the capital.',
-    'Historians give other reasons. A chief’s son gave this one. Winged ants came out. That meant it was time to plant. No maize, and their children would starve. “I am going,” said one man after another.']],
+    'Historians give other reasons. A chief’s son gave this one. Winged ants came out, and that meant it was time to plant. Without maize their children would starve. “I am going,” said one man after another. The city was never taken.']],
   [['You know his waltz', 'from the circus.', 'You do not know', 'his name.'], ['“Over the Waves” is the tune of tightropes and merry-go-rounds. Juventino Rosas, who wrote it, had fiddled in the street as a boy.',
-    'In 1894 he lay ill in Cuba. He asked his publisher for money to come home, a writer said later, and was told that he still owed six pesos ninety. He died there, at 26. Isidro Albayna, a sponge fisher who had sat with him, kept his violin in the place of honour for thirty-six years, until it went home to Mexico.']],
-  [['Father: Hot Waters.', 'Mother: Cold River.', 'They called the boy', 'Lukewarm.'], ['Both are real places. Felipe Muñoz was 17, and Mexico had yet to win a gold medal at its own Olympics of 1968. Half way through the 200 metres breaststroke he lay fourth.',
-    'The whole pool began to shout his name in two pieces: “Mu-ñoz! Mu-ñoz!” With twenty-five metres left Lukewarm caught the world record holder, and won.']],
-  [['Did he steal the', 'Aztec book, or', 'bring it home?'], ['In 1982 a lawyer, José Luis Castañeda del Valle, 36, asked in the national library in Paris to see a painted Aztec book of days. He put it under his clothes, walked out, and took it to Mexico. Some say that he had meant to sell it.',
+    'In 1894 he lay ill in Cuba. He asked his publisher for money to come home, a writer said later, and was told that he still owed six pesos ninety. He died there at 26. Isidro Albayna, a sponge fisher who had sat with him, kept his violin in the place of honour for thirty-six years, until it went home to Mexico.']],
+  [['Did he steal the', 'ancient book, or', 'bring it home', 'to Mexico?'], ['It is a painted book of days, made in Tlaxcala about five hundred years ago. In 1982 José Luis Castañeda del Valle, a lawyer of 36, asked to see it in the national library in Paris. He put it under his clothes, walked out, and took it to Mexico. Some say that he had meant to sell it.',
     'Mexico held him for a few days, and kept the book. The French were so angry that for a time they let no Mexican into the library.']],
 ];
 export default [
   fol('Six short ones, all true'),
   pic('m03-peralta', 10, 17, 136, 166),
   set(['They were married', 'for forty-five minutes.', 'He mourned her', 'for eighteen years.'], 153, 18, 169, 76, 49.5, { leading: 1.02 }),
-  text(['Hotel Iturbide, Mazatlán, 30 August 1883, half past nine in the morning. Ángela Peralta is 38. As a child she had no piano, and practised on the edge of a table. At sixteen she sang at La Scala in Milan. Now she is being married, too ill, says the register, to sign. Some doubt that she knew.',
+  text(['Hotel Iturbide, Mazatlán, 30 August 1883, half past nine in the morning. Ángela Peralta, 38, is being married, too ill, says the register, to sign. Some doubt that she knew. As a child she had no piano, and practised on the edge of a table. At 16 she sang opera at La Scala in Milan. They called her the Mexican Nightingale.',
     'Eight days ago her company of thirty-eight landed in a town with yellow fever. Thirty-five of them will catch it.',
     'The bridegroom is her manager, Julián Montiel. He had printed a book of her own music. She was fond of the name that the world had given her, she wrote in it, “not out of pride, but for the tears it has cost me”.',
     'At a quarter past ten she was dead.',
@@ -34,5 +32,11 @@ export default [
   pic('p10-sky', 172, 200, 150, 110, { focus: [.5, .42] }),
   note(['Monarchs over Michoacán, 2018. Photograph: Carlos Domínguez-Rodríguez, CC BY 4.0'], 172, 311.5, 150, 6, { size: 9.2 }),
   rule(10, 320, 312, { thickness: .8 }),
-  ...SHORT.flatMap(([h, t], i) => [set(h, X(i), 324, i < 3 ? W + 4 : W, 44, 26, { leading: 1.07 }), text(t, X(i), 368, W, 97, 1, { ...T, size: 14 })]),
+  ...SHORT.flatMap(([h, t], i) => [set(h, X(i), 324, W + 4, 44, 26, { leading: 1.07 }), text(t, X(i), 366, W, 98, 1, { ...T, size: 14 })]),
+  // the shout is the picture
+  flood(248.5, 324, 73.5, 140, RED),
+  set(['Father: Hot Waters.', 'Mother: Cold River.', 'They called the', 'boy Lukewarm.'], 252, 327, 70, 42, 23.6, { leading: 1.09, color: WHITE }),
+  text(['Both are real places. At the Olympics of 1968 Mexico, the host, had no gold yet. Half way through the 200 metres breaststroke Felipe Muñoz lay fourth. The crowd began to shout.'], 252, 366, 69, 44, 1, { ...T, size: 14, color: WHITE, indent: false }),
+  set(['Mu-ñoz!', 'Mu-ñoz!'], 250.5, 409.5, 70, 37, 54, { leading: .93, color: WHITE, align: 'center' }),
+  text(['At 17 he caught the leader near the end, and won.'], 252, 446, 68.5, 17, 1, { ...T, size: 14, color: WHITE, indent: false }),
 ];

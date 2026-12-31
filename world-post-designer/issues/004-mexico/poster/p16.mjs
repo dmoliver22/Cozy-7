@@ -27,7 +27,7 @@ export default [
   set(['“Shouldn’t you be', 'in your church?”'], 18, 36, 290, 46, 61, { color: RED, leading: .98 }),
   set(['“I was there this morning.”'], 18, 81, 300, 26, 61, {}),
   set(['“You will not be there', 'tomorrow.”'], 18, 103.5, 290, 46, 61, { color: RED, leading: .98 }),
-  text(['Iceland, July 1627. Three ships had come to the Westman Islands. Jón Þorsteinsson, a priest, hid his household in a cave at the edge of the sea, and read to them from God’s word. That was where the raiders found him.',
+  text(['Three ships had come to the Westman Islands. In July a priest, Jón Þorsteinsson, hid his household in a cave at the edge of the sea, and read to them from God’s word. That was where the raiders found him.',
     'They took 242 people off that one island to be sold in Algiers. One of the prisoners was sent home, and wrote it all down. This is the talk in the cave as he heard it. The rest is in Issue 5.'], 18, 220, 296, 32, 2, { size: 14.8, leading: 1.33, gap: 0, color: WHITE }),
   head('Iceland', 10, 257, 96, 36, {}),
   set('Issue 5', 10, 291, 60, 11, 25, { color: RED }),

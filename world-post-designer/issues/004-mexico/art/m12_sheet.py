@@ -17,7 +17,7 @@ def loop(P, r=16):                                                       # a pen
     return ''.join(o) + 'Z'
 people = [(706, 712), (1100, 722), (1458, 732), (1462, 900), (1486, 910), (1488, 1080), (1484, 1138), (1200, 1140), (395, 1156), (366, 1060), (372, 942), (560, 936), (700, 905)]
 price = [(672, 52), (1236, 42), (1238, 276), (1010, 280), (786, 272), (784, 350), (672, 350)]
-h = 312 * H / W; st = f'fill="none" stroke="{RED}" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round"'
+h = 312 * H / W; st = f'fill="none" stroke="{RED}" stroke-width=".85" stroke-linejoin="round" stroke-linecap="round"'
 o = [f'<path d="{loop(people)}" {st}/>', f'<path d="{loop(price)}" {st}/>', f'<path d="M{1200*s:.2f} {724*s:.2f}C{1203*s:.2f} {600*s:.2f} {1196*s:.2f} {430*s:.2f} {1201*s:.2f} {282*s:.2f}" {st}/>']
 o.append(f'<path d="M{728*s:.2f} {351*s:.2f}C{726*s:.2f} {372*s:.2f} {738*s:.2f} {384*s:.2f} {772*s:.2f} {386*s:.2f}" {st}/><path d="M{756*s:.2f} {373*s:.2f}L{774*s:.2f} {386*s:.2f}L{757*s:.2f} {400*s:.2f}" {st}/>')
 for x, y in ((366, 1000), (672, 200), (779, 640)): o.append(f'<circle cx="{x*s:.2f}" cy="{y*s:.2f}" r="5.2" fill="{RED}"/>')

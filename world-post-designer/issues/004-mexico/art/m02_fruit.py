@@ -40,10 +40,10 @@ P = pear(); o = [line([(30.5, 8), (31.2, 4.5), (33.6, 1.6)], 1.8), shape(P)]
 cuts = []
 for k in range(1, 27):
     y = 9 + k * 1.45; xs = [x for (x, yy) in P if abs(yy - y) < .8]
-    if len(xs) < 2 or y > 26: continue
+    if len(xs) < 2 or y > 22.5: continue
     a, b = min(xs), max(xs); q = [(a + (b - a) * j / 60, y + 1.4 * math.sin(math.pi * j / 60)) for j in range(61)]
-    cuts.append(swell(q, [1.05 * bump(j / 60, .20, .15) ** .8 * min(1, k / 5) * min(1, (12.6 - k) / 5) for j in range(61)], .07))
-o.append(light(cuts)); o += pricks('Enviame', 32.5, 27.5, .205, .72, .25, CREAM) + pricks('mi angel', 32, 34.5, .205, .72, .25, CREAM) + pricks('nuevas', 32, 41.2, .205, .72, .25, CREAM)
+    cuts.append(swell(q, [1.05 * bump(j / 60, .20, .15) ** .8 * min(1, k / 5) * min(1, max(0, (9.6 - k) / 4)) for j in range(61)], .07))
+o.append(light(cuts)); o += pricks('Enviame', 30.6, 29.5, .165, .66, .23, CREAM) + pricks('mi angel', 30.4, 35.3, .165, .66, .23, CREAM) + pricks('nuevas', 30.2, 41, .165, .66, .23, CREAM)
 save('2', o)
 # 3 the lime leaf, run through with a little stick
 def leaf(u): return 13.2 * math.sin(math.pi * min(1, u) ** .85) ** .8

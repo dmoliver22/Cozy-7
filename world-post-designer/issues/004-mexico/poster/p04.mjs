@@ -21,6 +21,6 @@ export default [
     'How can I scold you, said her mother, Leonila Vázquez. You did not give that bread to those men. You gave it to Christ. I have some beans there. Help me make some tacos, in case the train comes by again.',
     'That was in February 1995. The train came by again.',
     'The men, they found out, came from Honduras, from El Salvador, from Guatemala. They wanted to get to the United States and find work. They had no money for a bus, so they climbed on to goods trains and rode on the roofs. Some of them fell.',
-    'Leonila went to a neighbour. The neighbour’s own daughter had nearly died of thirst and cold in the desert of Arizona, on her own way north, so surely she would understand. She did not. Those men are criminals, she said. One day they could pull you on to the line, and the train will cut off a hand, or a foot.',
+    'Leonila went to ask a neighbour for help. The neighbour’s own daughter had nearly died of thirst and cold in the desert of Arizona, on her own way north, so surely she would understand. She did not. Those men are criminals, she said. One day they could pull you on to the line, and the train will cut off a hand, or a foot.',
     'That day the family had twenty-five tacos. More than seventy people were on the train.'], 10, 273, 312, 191, 3, T),
 ];

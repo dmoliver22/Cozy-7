@@ -23,6 +23,8 @@ for y in (77.5, 80, 82.6):
     for x in (-10.6, 10.6):
         if rnd.random() < .8: o.append(line([(C + x, y - .9), (C + x + rnd.uniform(-.3, .3), y + .9)], 1.15, RED))
 o.append(line([(C + 9, 85.4), (C + 11, 88), (C + 9.4, 91), (C + 12, 94)], 1.0, RED))
+# from the note to the collar
+o.append(line([(C + 72, 75), (C + 60, 74.4), (C + 48, 75.2), (C + 41.5, 77.6)], .7, CREAM)); o.append(line([(C + 41.5, 77.6), (C + 30, 79.6), (C + 13.5, 80)], .7, RED))
 # the front strip with its buttons
 o.append(p(f'M{C-7} 141V{H}H{C+7}V141L{C} 136Z', WHITE)); o.append(line([(C - 7, 134), (C - 7, H)], .8)); o.append(line([(C + 7, 134), (C + 7, H)], .8))
 for x in (-5.2, 5.2): o.append(f'<path d="M{C+x} 140V{H}" stroke="{INK}" stroke-width=".35" stroke-dasharray="1.7 1.3"/>')

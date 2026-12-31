@@ -65,6 +65,17 @@ def man(x, y, s, hat, lean):
     if hat == 'm': m.append(shape(f([(-5.2, -2.6), (-3.2, -3.4), (-2.6, -6.2), (0, -8.2), (2.6, -6.2), (3.2, -3.4), (5.2, -2.6), (2, -1.8), (-2, -1.8)]), INK))
     else: m.append(shape(f([(-4.6, -3.4), (-3.4, -5.6), (0, -6.6), (3.6, -5.2), (4.4, -3.1), (0, -2.6)]), INK))
     return m
-for deg, s, hat, tilt in ((30, 1.55, 'm', -28), (61, 1.7, 'c', 8), (82, 1.55, 'm', 14)):
-    a = math.radians(deg); q = R(a) - 9.5 * s * .9; o += man(CX + q * math.cos(a), CY + q * math.sin(a) * .93, s, hat, math.radians(tilt))
+def limb(p, w0, w1):                                                      # an arm: three points, thick at the shoulder
+    q = [((1 - t) ** 2 * p[0][0] + 2 * t * (1 - t) * p[1][0] + t * t * p[2][0], (1 - t) ** 2 * p[0][1] + 2 * t * (1 - t) * p[1][1] + t * t * p[2][1]) for t in [i / 24 for i in range(25)]]
+    return light([swell(q, [w0 + (w1 - w0) * i / 24 for i in range(25)])], INK) + f'<circle cx="{q[-1][0]:.2f}" cy="{q[-1][1]:.2f}" r="{w1*.72:.2f}" fill="{INK}"/>'
+# the rope runs on over the rim, up into their hands
+up = [(E[0] - 24 + 26 * t, E[1] - 23 + 25 * t + 2.5 * math.sin(math.pi * t)) for t in [i / 30 for i in range(31)]]
+o.append(line(up, 3.0, INK)); o.append(line(up, 1.5, CREAM))
+o += [line([(x - .5, y - .6), (x + .5, y + .6)], .35) for x, y in up[1::2]]
+for deg, s, hat, tilt in ((31, 1.65, 'm', -26), (63.5, 1.75, 'c', 10), (86, 1.5, 'm', 12)):
+    a = math.radians(deg); q = R(a) - 9.5 * s * .9; x, y = CX + q * math.cos(a), CY + q * math.sin(a) * .93; o += man(x, y, s, hat, math.radians(tilt))
+    if deg == 86: continue
+    c, sn = math.cos(math.radians(tilt)), math.sin(math.radians(tilt)); g = lambda u, v: (x + s * (u * c - v * sn), y + s * (u * sn + v * c)); k = -1 if deg < 45 else 1    # k: the side on which the rope lies
+    for (u, v), i in zip(((k * 3.0, 5.2), (-k * 3.2, 4.4)), ((19, 9) if k < 0 else (24, 14))):
+        A, B = g(u, v), up[i]; m = ((A[0] + B[0]) / 2 - 2.2, (A[1] + B[1]) / 2 - 4.5); o.append(limb((A, m, B), 4.6, 2.9))
 open(OUT + '/m07-crater.svg', 'w').write(svg(W, H, o)); print(round(E[0]), round(E[1]))
