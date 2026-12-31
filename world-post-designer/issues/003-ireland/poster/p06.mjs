@@ -4,7 +4,7 @@ import { fol, flood, WHITE, head, set, text, note, pic, INK, RED } from '../../.
 const T = { size: 14.6, leading: 1.31, gap: 5 };
 export default [
   fol('This page is happy from beginning to end.'),
-  head(['She started her aeroplane', 'with a whisky bottle and', 'her aunt’s ear trumpet.'], 10, 19, 312, 92, { leading: 1.04, maxSize: 80 }),
+  head(['She started her aeroplane’s', 'engine with a whisky bottle', 'and her aunt’s ear trumpet.'], 10, 19, 312, 92, { leading: 1.04, maxSize: 80 }),
   text(['The engine had come, but not the petrol tank. It was a wet night in July 1910, at Carnmoney in the north of Ireland, and Lilian Bland could not wait. She filled a whisky bottle with petrol, and looked for a pipe. The only one she could find was her aunt’s ear trumpet.',
     'It worked. It was “like a cat-fight on a very enlarged scale”, she wrote. The neighbours thought that a mill had blown up. Then the mechanic, who could not take his eyes off the engine, poured the petrol over the wing instead of down the trumpet, and the engine stopped “with a sigh”.',
     'She was a sports reporter, thirty-one years old. The summer before, a Frenchman had flown across the Channel, and she had decided to build an aeroplane of her own. She made it of spruce, bamboo and calico, and steered it with the handlebars of a bicycle. She called it the Mayfly.',

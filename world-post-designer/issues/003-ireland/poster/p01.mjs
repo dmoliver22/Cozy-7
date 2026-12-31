@@ -6,8 +6,8 @@ export default [
   head(['Arrah', 'thawmay', 'glimmacht'], 18, 57, 296, 290, { color: CREAM, leading: .92, maxSize: 330 }),
   ...(process.env.MASK ? [] : [
   set(['If this means nothing to you, you know how', 'an innocent man felt for most of his murder trial.'], 18, 357.5, 296, 44, 42.5, { color: WHITE, leading: 1.08 }),
-  set(['A crew of ten pulled', '168 Germans out of', 'the sea. Now where', 'to put them? [red]12[/]'], 10, 413, 80, 50, 27, { leading: 1.06 }),
+  set(['The ship was full,', 'but men in the sea', 'were still calling', '“Comrade!” [red]12[/]'], 10, 413, 80, 50, 27, { leading: 1.06 }),
   set(['Every spring one', 'Irish city shamed', 'its single people', 'in print. [red]13[/]'], 97, 413, 78, 50, 27, { leading: 1.06 }),
-  set(['She fed petrol to', 'her aeroplane by', 'way of her aunt’s', 'ear trumpet. [red]6[/]'], 180, 413, 78, 50, 27, { leading: 1.06 }),
+  set(['She did not know', 'that she had flown,', 'until she looked at', 'the grass. [red]6[/]'], 180, 413, 78, 50, 27, { leading: 1.06 }),
   ]),
 ];

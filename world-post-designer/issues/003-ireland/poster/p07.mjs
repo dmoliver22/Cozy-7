@@ -5,7 +5,7 @@ const T = { size: 17, leading: 1.34, gap: 5 };
 export default [
   fol('That line is the surface of the sea. Look down.'),
   pic('n07-ship', 10, 17, 312, 448),
-  head(['The ship was in the sky.', 'The sailor who swam down', 'was drowning in our air.'], 10, 101, 210, 92, { leading: 1.05 }),
+  head(['He swam down from a ship', 'in the sky, and started', 'to drown in our air.'], 10, 101, 210, 92, { leading: 1.05 }),
   text(['The king of Ireland was at a fair. His name was Congalach, and he died in the year 956. He looked up. A ship was sailing through the air.',
     'One of the crew threw a dart at a salmon. It fell among the people at the fair, and a man came out of the ship and down after it. When he took hold of the dart, somebody on the ground had hold of the other end.',
     '“I am being drowned,” said the man.',

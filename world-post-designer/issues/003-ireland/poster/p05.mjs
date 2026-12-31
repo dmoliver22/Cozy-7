@@ -6,7 +6,7 @@ import { fol, head, set, text, note, pic, INK, RED } from '../../../scripts/post
 const T = { size: 15.3, leading: 1.31, gap: 5 };
 export default [
   fol('“Take him out and shoot him!”'),
-  head(['Then he was marched out', 'naked, to be shot.'], 10, 19, 312, 56, { leading: 1.05, maxSize: 74 }),
+  head(['Then the footballer was marched', 'out naked, to be shot.'], 10, 19, 312, 56, { leading: 1.05, maxSize: 70 }),
   pic('n04-wall-R', 0, 78, 322, 176, { fold: true }),
   note(['The man in red had no clothes on. His name was Thomas Ryan.'], 10, 257, 312, 6, { size: 10 }),
   text(['Ryan was a wanted man. He got over the wall and into a house, and they broke in the door. “There is one of the … Tipperary assassins!” somebody said. “Take him out and shoot him!” They cut his shorts and stockings off him with bayonets.',

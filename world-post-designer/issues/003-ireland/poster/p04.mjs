@@ -6,7 +6,7 @@ import { fol, head, set, text, note, pic, INK, RED } from '../../../scripts/post
 const T = { size: 15.8, leading: 1.32, gap: 5 };
 export default [
   fol('A long story. The end is worth it.'),
-  head(['A footballer asked for proof,', 'and saved a man’s life.'], 10, 19, 312, 56, { leading: 1.05, maxSize: 74 }),
+  head(['They wanted to shoot a spy.', 'A footballer asked for proof.'], 10, 19, 312, 56, { leading: 1.05, maxSize: 70 }),
   pic('n04-wall-L', 10, 78, 322, 176, { fold: true }),
   note(['Tipperary’s football team against the railway wall in Croke Park, Dublin, 21 November 1920. Fifteen had come out to play. The gap at the fold is Mick Hogan’s.'], 10, 257, 312, 6, { size: 10 }),
   text(['The officer had no proof. He was only sure. A man called Chris Conway, once a British soldier, lived in his part of the hills, in south Tipperary, and Conway, he said, was a British spy.',

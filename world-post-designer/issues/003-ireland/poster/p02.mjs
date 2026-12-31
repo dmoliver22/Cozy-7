@@ -5,7 +5,7 @@ import { fol, head, set, text, note, pic, rule, INK, RED } from '../../../script
 const T = { size: 15.8, leading: 1.34, gap: 5 };
 export default [
   fol('It takes about four minutes to read this page. The jury took six.'),
-  head(['In Irish, they asked if he understood English.', 'He said yes. They hanged the wrong man.'], 10, 19, 312, 62, { leading: 1.05 }),
+  head(['He was asked, in Irish, if he understood', 'English. He said yes. They hanged him.'], 10, 19, 312, 62, { leading: 1.05 }),
   pic('n02-asked', 10, 82, 312, 73.4),
   set(['Arrah thawmay', 'glimmacht'], 250, 170, 72, 32, 31, { leading: 1.05 }),
   set(['Ara, tá mé', 'ag imeacht'], 250, 199, 72, 32, 31, { leading: 1.05 }),

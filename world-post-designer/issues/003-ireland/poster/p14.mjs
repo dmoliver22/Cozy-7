@@ -6,7 +6,7 @@ const T = { size: 16.4, leading: 1.33, gap: 0 };
 export default [
   fol('Our cake is printed at its real size.'),
   pic('n14-cake', 10, 72, 312, 322),
-  head(['To win the cake on the ten-foot pole,', 'you had to outdance everybody.'], 10, 19, 312, 52, { leading: 1.04 }),
+  head(['Put a cake on top of a ten-foot pole,', 'and a whole village will dance for it.'], 10, 19, 312, 52, { leading: 1.04 }),
   text(['Easter in County Westmeath, in the middle of Ireland, about 1680. The woman who keeps the alehouse has paid for a cake. It stands on a round board on top of a pole ten feet high, which is three metres. There is a garland of meadow flowers round it. Everybody can see it and nobody can reach it.',
     'The piper starts. The couples go round the pole in one large ring, a man and a woman, a man and a woman. Nobody judges their steps. They dance “as long as they are able to hold out”. The last ones still dancing win the cake.',
     '“And then,” wrote Sir Henry Piers, a landlord in the county, “the Alewife’s trade goes on.” She had paid for one cake. Now she had a whole parish with a thirst.'], 10, 205, 138, 130, 1, { ...T, size: 17 }),

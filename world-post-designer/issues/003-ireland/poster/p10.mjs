@@ -19,7 +19,7 @@ rows.forEach(([t, p, v], i) => {
 });
 export default [
   fol('Six proofs. Which would you have believed?'),
-  head(['A census missed', '=Mary Hickie, so she', 'had to prove that she', '=was over seventy.'], 10, 19, 214, 100, { leading: 1.05, maxSize: 65 }),
+  head(['Mary Hickie’s', 'pension was stopped.', 'The census had', 'never heard of her.'], 10, 19, 214, 100, { leading: 1.05, maxSize: 65 }),
   text(['In November 1908 a widow from Inches, near Millstreet in County Cork, asked for one of the new old-age pensions: five shillings a week for poor people over seventy.', 'She was about seventy-two. But nobody had written down her birth. Ireland began to register every birth only in 1864. So Mary Hickie had to find something else.'], 232, 21, 90, 100, 1, { ...T, indent: true }),
   ...out,
   pic('n10-coins', 10, 440, 136.4, 23.6),

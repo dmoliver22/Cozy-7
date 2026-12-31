@@ -12,7 +12,7 @@ const VERSES = [
 ];
 export default [
   fol('Names, streets and noses, all in rhyme.'),
-  head(['Every spring Cork printed', 'lists of single people, and', 'whom they ought to marry.'], 10, 206, 312, 97, { leading: 1.04 }),
+  head(['Still single by spring? Cork', 'printed your name, and', 'whom you ought to marry.'], 10, 206, 298, 94, { leading: 1.04 }),
   pic('n13-piano', 10, 17, 312, 184),
   set(['“He intends on his back', 'the piano to bring,', 'While with him on the road', 'she’ll merrily sing.”'], 184, 22, 138, 46, 26, { leading: 1.08 }),
   text(['Shrove Tuesday in Cork, in the south of Ireland, nearly two hundred years ago. Tomorrow is Lent, and for forty days no priest will marry anybody. A man comes down the street selling a printed sheet. Your name is on it. So is the name of the person you are going away with. Nobody has asked you.',
