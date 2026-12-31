@@ -62,7 +62,7 @@ def father(x, front):
     eyes = [(s1 - 5.5, -top + 5), (s1 - 6.2, -top + 12), (s1 - 6, -top + 19), (s1 - 3.4, -top + 26), (s1 + 2.5, -top + 31.5), (s1 + 10, -top + 35)]; edge = [(s1 - .2, -top + 3), (s1 - .8, -top + 10), (s1 - .3, -top + 17), (s1 + 2.8, -top + 22.5), (s1 + 9, -top + 27), (s1 + 16.5, -top + 31)]
     q = []
     for i in range(6):
-        q.append(line([eyes[i], edge[i]], 1.5, INK)); q.append(line([eyes[i], edge[i]], .9, CREAM))
+        if i < 5: q.append(line([eyes[i], edge[i]], 1.5, INK)); q.append(line([eyes[i], edge[i]], .9, CREAM))       # the lowest lace ends in its hole
         if i < 5: q.append(line([edge[i], eyes[i + 1]], 1.5, INK)); q.append(line([edge[i], eyes[i + 1]], .9, CREAM))
         q.append(f'<circle cx="{eyes[i][0]:.2f}" cy="{eyes[i][1]:.2f}" r="1.05" fill="{INK}"/><circle cx="{eyes[i][0]:.2f}" cy="{eyes[i][1]:.2f}" r=".45" fill="{CREAM}"/>')
     if front:                                                           # the bow, hanging
@@ -91,7 +91,7 @@ def boy(x, front):
 # ---------- the hall: skirting board, floor, a row of pairs
 o.append(f'<rect x="0" y="{FL - 17}" width="{W}" height="17" fill="{mix(.80)}"/>'); o.append(line([(0, FL - 17), (W, FL - 17)], .6, INK)); o.append(line([(0, FL - 14.4), (W, FL - 14.4)], .3, INK))
 o.append(f'<rect x="0" y="{FL - 2.4}" width="{W}" height="{H - FL + 2.4}" fill="{mix(.70)}"/>'); o.append(line([(0, FL - 2.4), (W, FL - 2.4)], .6, INK))
-for f, x, dx, s0, ft in ((girl, 15, 9, 0, 40), (mother, 84.5, 11, 0, 51), (father, 147, 11, 0, 76), (grandpa, 238, 9, 0, 60)):
+for f, x, dx, s0, ft in ((girl, 14, 9, 0, 40), (mother, 77, 11, 0, 51), (father, 149, 11, 0, 76), (grandpa, 251.5, 9, 0, 60)):
     shadow(x + dx / 2, s0, ft + dx); f(x + dx, False); f(x, True)
-shadow(333, 0, 26); boy(335, True); boy(329, True)
+shadow(340, 0, 26); boy(342, True); boy(336, True)
 open(f'{OUT}/n15-boots.svg', 'w').write(svg(W, H, o)); print(os.path.getsize(f'{OUT}/n15-boots.svg'))

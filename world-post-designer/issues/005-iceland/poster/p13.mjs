@@ -9,14 +9,18 @@ const TALE = [
   ['But now something else comes into the story. Dimmalimm was sitting by the lake, as she often did, thinking about her swan. Then all at once a little king’s son was standing beside her. He was wonderfully handsome, and his name was Pétur.', '“You mustn’t cry, my Dimmalimm,” he said.', '“Oh, but I must,” said Dimmalimm. “My swan is dead.”', '“No, don’t cry any more,” said the king’s son. “I shall tell you a story. My name is Pétur, I am a king’s son, and I live not far from here.', '“One day an ugly old woman came. She was a witch. She laid a spell on me, that I should turn into a swan, and never be set free until I met a girl who was good and did as she was told, and who was fond of me.'],
   ['“Do you see now, my Dimmalimm? You are the good girl who has set me free. And now let us get married.”', 'Then Dimmalimm was overjoyed. She kissed the king’s son. And so they were married. Now they are king and queen in their kingdom. They sit on wonderfully beautiful chairs, which are called thrones. And they are really happy. But it was all because Dimmalimm was such a good girl.', 'No one is as good as Dimma-limma-limm, and no one so bright and rosy as Dimma-limma-limm.'],
 ];
+const P = TALE.flat(), SZ = 14.7, LH = SZ * .3528 * T.leading, TT = { ...T, size: SZ }, Y0 = 156, TOP = [Y0 + 68, Y0 + 68, Y0 + 137.5, Y0 + 137.5, Y0 + 68];
+// the tale runs on through the five columns; the break before "At last she found the swan" falls under the picture of it
+const CUT = [0, 4, 9, 12, 16, P.length], PH = (n) => W4 * { feeding: 810, lake: 822, prince: 820, thrones: 813 }[n] / 760, B2 = 2 * W4 + 4;
 export default [
   fol('A fairy tale, complete'),
-  pic('n13-swan', 10, 18, 150, 150 * 1618 / 1500),
-  set(['The princess in', 'this fairy tale', 'grew up to work', 'in a bookshop.'], 167, 17, 155, 98, 63.5, { leading: 1.03 }),
-  pic('n13-muggur', 167, 118, 44.6, 44.6 * 552 / 400),
-  text(['She was called Helga Egilson. When she was turning three, in 1921, her uncle made her this book on board a cargo ship. He was a painter called Muggur, who sang comic songs on the stage when he was short of money. He died three years later. Helga grew up and went to work in a bookshop in Reykjavík, and in the middle of the war she got it to print the tale. Iceland has read it ever since. This is all of it, with his pictures.'], 218, 113.5, 104, 74, 1, { ...T, size: 14.7, leading: 1.3, indent: false }),
-  note(['Guðmundur Thorsteinsson, called Muggur, 1919'], 167, 181, 46, 9, { size: 8.8 }),
-  ...['feeding', 'lake', 'weeping', 'prince', 'thrones'].map((n, i) => { const h = W4 * [810, 822, 823, 820, 813][i] / 760; return pic('n13-' + n, X(i), 254 - h, W4, h); }),
-  ...TALE.map((t, i) => text(t, X(i), 258, W4, 188, 1, T)),
-  text(['The small king’s son was a real boy of the family. Pétur grew up and became an ambassador, and in 1980 he stood for president of Iceland. There were four candidates. The prince came fourth.'], 10, 448.5, 312, 16.4, 1, { ...T, size: 15.2, leading: 1.3, indent: false }),
+  pic('n13-swan', 10, 18, B2, B2 * 1618 / 1500),
+  set(['For twenty years', 'this fairy tale', 'belonged to one girl.'], 137, 15.5, 185, 72, 64, { leading: 1.02 }),
+  pic('n13-muggur', 137, 92.4, 41.7, 41.7 * 552 / 400),
+  text(['Her name was Helga Egilson. When she was turning three, in 1921, her uncle made her this book on board a cargo ship. He was a painter called Muggur, who sang comic songs when he was short of money. He died three years later. Helga grew up and went to work in a bookshop in Reykjavík, and in the middle of the war she got it to print the tale. Iceland has read it ever since. This is all of it, with his pictures, and with the moral of 1921.'], 184.5, 91.2, 137.5, 60, 1, { ...T, size: 15, leading: 1.3, indent: false }),
+  note(['Muggur, 1919'], 137, 151, 46, 4.6, { size: 8.8 }),
+  pic('n13-feeding', X(0), Y0, W4, PH('feeding')), pic('n13-lake', X(1), Y0, W4, PH('lake')), pic('n13-weeping', X(2), Y0, B2, B2 * 823 / 760), pic('n13-prince', X(4), Y0, W4, PH('prince')),
+  ...[0, 1, 2, 3, 4].map((i) => text(P.slice(CUT[i], CUT[i + 1]), X(i), TOP[i], W4, (i === 4 ? 375 : 444) - TOP[i], 1, TT)),
+  pic('n13-thrones', X(4), 378.5, W4, PH('thrones')),
+  text(['The small king’s son was a real boy of the family. Pétur grew up and became an ambassador, and in 1980 he stood for president of Iceland. There were four candidates. The prince came fourth.'], 10, 448.8, 312, 16.2, 1, { ...T, size: 15.2, leading: 1.3, indent: false }),
 ];

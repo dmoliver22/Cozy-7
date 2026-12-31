@@ -9,22 +9,23 @@ Written 31 December 2026 for the Poster rebuild. The issue is made once and sold
 ## Not done, and only a person can do it
 
 - No Icelander has read the issue. We translate from Icelandic, Danish and French ourselves and say so on page 16.
-- A test print on real newsprint: the black foot of the front, the red page 7, the black pages 8 and 9 with their fine white type, the thin outlines of the matches on page 11, the photograph on page 3 and the two paintings in their own colours (pages 2 and 13).
+- A test print on real newsprint: the black foot of the front, the red page 7, the black pages 8 and 9 with their fine white type, the thin outlines of the matches on page 10, the photographs on pages 3 and 8, the grey sky behind the headline on page 6 and the two paintings in their own colours (pages 2 and 13).
 - Price, barcode, address, publisher and printer: from the owner. Page 16 has room for a selling strip.
 
-## Rests on Wikipedia, or on a search result only
+## Rests on a search result, or on one source
 
-- Page 3: that Frederick Howell drowned in the Héraðsvötn in July 1901 (Wikipedia, which gives the Shepton Mallet Journal of 19 July 1901).
-- Pages 8 and 9: the judgement of 1802 against Hans Jónatan and his later life (Wikipedia, after Gísli Pálsson's book). That Henderson's "Jonathan" was he is our reading, and page 16 says so.
-- Page 12: the places and points of 1986 to 1990. Page 13: the votes of 1980.
+- Page 12: the places and points of 1986 to 1990 were read on Wikipedia; RÚV and Glatkistan give the places. No page of the paper cites Wikipedia.
+- Page 8: that Sigríður of Brattholt threatened to throw herself into the falls is told by everybody and proved by nobody; we print "is said to have".
+- Page 9: Hans Jónatan: read in Vísir (16 January 2018) and the Grapevine (22 June 2020). That Henderson's "Jonathan" was he is our reading, and page 16 says so.
+- Page 11: six metres of snow and 29 days follow Vísir; TIME says 18 feet. Why the aeroplane had to be dug out twice, no source says, and the page says that nobody does.
 - Page 15: "window-weather" and one or two of the other words were also confirmed in dictionaries seen in search.
 
 ## Look at once more before printing
 
 - Page 12 says nothing about whether Iceland has won Eurovision since. If it has, the page is still true; a line could be added.
 - Page 3: that the feast for Willard Fiske is still held on Grímsey every 11 November.
-- Page 10: how far the wreck of Geysir has travelled (about two and a half kilometres in 2026).
-- Page 11: Arngrímur Geirsson is a living person as far as we know. Nothing about him is printed but his own words of 2013.
+- Page 11: how far the wreck of Geysir has travelled (about two and a half kilometres in 2026).
+- Page 10: Arngrímur Geirsson is a living person as far as we know. Nothing about him is printed but his own words of 2013.
 
 ## Kept out on purpose
 

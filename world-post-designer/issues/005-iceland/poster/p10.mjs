@@ -3,7 +3,7 @@ import { fol, flood, set, text, note, pic, rule, INK, CREAM, RED, WHITE } from '
 // Not to say: 43 years; that 113 were convicted; the two other names; that the whole valley agreed; that the big dam was blown up.
 export default [
   fol('Everybody did it'),
-  pic('n11-matches', 10, 18, 134, 447),
+  pic('n10-matches', 10, 18, 134, 447),
   set(['Three men', 'blew up the', 'dam. A hundred', 'and thirteen', 'said they had.'], 146, 20, 176, 150, 75, { leading: 1.03 }),
   text([
     'They had brought shovels. On the evening of 25 August 1970 a crowd of neighbours stood on a small dam in the north of Iceland, where the river Laxá leaves the lake Mývatn, and took it apart by hand. Then they struck concrete. But there was dynamite lying about. It belonged to the power company. Around midnight, by one account, the dam went up. The film about it is called Hvellur: Bang.',

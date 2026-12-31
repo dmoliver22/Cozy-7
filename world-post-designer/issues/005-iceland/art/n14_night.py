@@ -23,4 +23,4 @@ for h in range(0, 10, 3): o.append(line([(0 if h else 0, Y(h * 60)), (W, Y(h * 6
 for day, a, b, c, e in rows:
     x = X0 + (day - 1) * bw; o.append(f'<rect x="{x + .2:.2f}" y="{Y(a):.2f}" width="{bw - .4:.2f}" height="{Y(b - a):.2f}" fill="#cfcac0"/>')
     if c is not None: o.append(f'<rect x="{x + .2:.2f}" y="{Y(c):.2f}" width="{bw - .4:.2f}" height="{max(.25, Y(e - c)):.2f}" fill="{INK}"/>')
-open(f'{OUT}/n14-night.svg', 'w').write(svg(W, H, o).replace('viewBox="0 0 99.3 66.0"', 'viewBox="0 0 99.3 70"'))
+open(f'{OUT}/n14-night.svg', 'w').write(svg(W, H, o).replace('viewBox="0 0 99.3 66.0"', 'viewBox="0 -1 99.3 71"'))

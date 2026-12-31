@@ -1,5 +1,5 @@
-"""Page 11: one hundred and thirteen matches, laid one on another like a wall. Three of them burn. On white paper. 134 x 447 mm.
-python3 -P art/n11_matches.py images"""
+"""Page 10: one hundred and thirteen matches, laid one on another like a wall. Three of them burn. On white paper. 134 x 447 mm.
+python3 -P art/n10_matches.py images"""
 import sys, os, math, random
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from engrave import *
@@ -34,4 +34,4 @@ for j, (x, y) in enumerate(flames):
     s, lean = (1.0, 1.12, .92)[j], (.5, -.2, .9)[j]
     flame(x, y, s, lean, RED); flame(x, y, s, lean, CREAM, 1.2, .66); flame(x, y, s, lean, WHITE, 1.4, .40)
     o.append(f'<ellipse cx="{x - .6:.2f}" cy="{y:.2f}" rx="3.0" ry="1.7" fill="{INK}"/>')
-open(f'{OUT}/n11-matches.svg', 'w').write(svg('%g' % W, '%g' % H, o)); print(len(''.join(o)) // 1024, 'KB', N, 'matches', ST)
+open(f'{OUT}/n10-matches.svg', 'w').write(svg('%g' % W, '%g' % H, o)); print(len(''.join(o)) // 1024, 'KB', N, 'matches', ST)

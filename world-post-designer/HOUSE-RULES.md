@@ -303,3 +303,11 @@ Every tone in a drawing is a mix of the ink and the cream, or the one red. Brown
 14. **Nothing is mentioned and then dropped.** If the dogs in the hold cannot be told to the end, the hold is not opened.
 15. **The figure in the headline is printed on the page.** "Round the whole country" needs its 1,370 km, in the largest type after the headline.
 16. **A test for each picture in a puzzle: does it stand over its own box?**
+17. **The biggest picture shows the headline.** Cover the headline: the picture must still be about the same person or thing. If the right picture is poor, find a better scan or redraw it. Never promote a better picture of something else.
+18. **A human face at least every second spread, and one real thing on every page that can have one:** a photograph, a page of the document, a signature. Drawings explain; real things convince.
+19. **Never two headlines running that open with the same word,** and no more than a third of the issue in the "statement, then twist" shape. Write one as a quotation, one as a question, one as a plain number.
+20. **Hold things back, but do not leave them out.** If the text says that there are two names or a reason, the reader is told by the end, or told that nobody knows. "He" has one possible owner.
+21. **Check the drawing as if it were a fact.** Measure depth, number and distance against the words, and mark on the drawing the one thing it is there to show.
+22. **Before saying that a scan is good enough, enlarge the face.** Nose, mouth and cheek must survive at the printed size.
+23. **Number the stops of a map in the order a traveller meets them.**
+24. **Let one page in each issue shout, gossip or argue.** The cool voice with the quiet last line is ours, but not sixteen times.

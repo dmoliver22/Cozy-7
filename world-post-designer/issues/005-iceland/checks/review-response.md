@@ -66,3 +66,32 @@ Seven of thirteen pass on both scores. The other six were rewritten:
 All eighteen points corrected. In words other than the checker's:
 - Page 3, the photograph: "The horse, for one." It leaves room for the two people with buckets.
 - Page 16: Wikipedia is named as the source for Hans Jónatan, for Howell and for the votes of 1980. We have not read Gísli Pálsson's book, so it is not named.
+
+## Second independent review (independent-review-2.md, 8 as a whole; page 6 scored 6, so the issue did not pass)
+**The ten changes**
+1. Page 6: done. The clean scan was found (4,077 pixels wide). She is the picture now, 312 mm wide with her own glacier behind her; the headline is in the sky above it; the geysers are gone; 280 words.
+2. Pages 8 and 9: done. Nine stops in the order the road passes them, from Núpsstaður; "Look out to sea" and "Turn off here"; Hrafnseyri dropped for Brattholt; "30 km" with a dashed line in the gap, "1,370 km" in large type.
+3. A human face between pages 7 and 12: done on page 8, with Howell's family in the yard at Brattholt, 131 mm wide. Ingibjörg's photograph on page 3: not done. We found no print of it whose rights we could show; her column is full now.
+4. Headlines: done. Page 2 is a quotation from the pass (the one about the horses, which is also the picture people remember), page 6 the question, page 12 the reviewer's sentence.
+5. Page 13: done. New headline; the weeping picture twice as large, and the text runs so that "At last she found the swan" stands under it; five even columns; tops in line.
+6. Pages 4 and 5: done. The three lines in the cave are large and red; the King's audience is out; the ship is on page 5.
+7. The aeroplane: done. The reviewer's headline; the measure of six metres is drawn at the side from the surface to the skis; the digger has moved.
+8. Page 7: done. The book does say whom she feared, so the page does too: Sigurður, who turns out to be the leader. The smith is "the smith"; pale boards behind the captain, her caption beside her.
+9. Page 2: done. The painting at 96 mm on a cream mat (at 104 it would print too coarsely), four cuts in the pass, the seal explained, Socrates and Solon joined. The pointer to the priest's pass was not added: it would give away page 5.
+10. Page 3: done. The box breaks after "Seven minutes past came."; the small headline stands over its column; "The bishop made her swear".
+- Pages 10 and 11 have changed places.
+
+**Page by page**
+- Page 1: headline 4 per cent smaller; seven specks of the old paper removed; the credit in the reviewer's words; Eurovision on the cover.
+- Page 3: the last story opens with the national day; "another hatter".
+- Page 10: the confession comes straight after the bang; the page ends on "Though not enough."
+- Page 11: three figures: six people, 29 days, $75,000. "Nobody says why" for the second digging.
+- Page 12: one newspaper headline breaks the column; the costumes; it now ends "In 1990 it came fourth." What the song sounds like: not added, we could only have described it from other people's words.
+- Page 14: a new drawing: a thick cheese in its mould, a hand with the last slice, a red knife handle. The talk about the bowstring is our own plain English from the Icelandic. "31" stands under its bar and "9 pm" has its line. What such cheese tasted like: not added, no source read.
+- Page 15: the boots are spaced; the lace ends in its hole; six clues. "And my grandmother's would be": not added, most readers would have to ring somebody up, and the strip is clean as it is.
+- Page 16: no Wikipedia credits; Vísindavefurinn is explained at its first use.
+- Quotation marks: one style throughout.
+
+**Not done, and why**
+- "Let one page shout, or gossip, or argue": page 12 is the nearest. A lesson for the plan of the next issue, not a repair to this one.
+- Awe, and the present day: the map and page 6 now carry the land. No free photograph of an eruption is as strong as the stories; the modern voices are on pages 3, 10 and 12.

@@ -3,7 +3,7 @@ import { fol, flood, set, text, note, pic, rule, INK, CREAM, RED, WHITE } from '
 // Not to say: that the dogs were saved; seven metres as a fact; that anybody was unhurt; whose fault it was.
 export default [
   fol('Reykjavík, 7 May 1951: a crowd at the airfield'),
-  pic('n10-plane', 10, 18, 312, 236),
+  pic('n11-plane', 10, 18, 312, 236),
   flood(16.8, 170.4, 13, 9, WHITE), set(['6 m'], 17.5, 171, 24, 10, 22, { color: INK }),
   note(['Our drawing. Men, snow and aeroplane are to one scale.'], 10.5, 251, 200, 5, { size: 9.4 }),
   set(['They bought an aeroplane', 'for $700. Then they had to', 'dig six metres down for it.'], 17, 24, 302, 92, 79, { color: WHITE, leading: 1.03 }),

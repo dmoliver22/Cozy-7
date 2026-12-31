@@ -28,6 +28,8 @@ tone = np.minimum((66 - L) * .9, 9.5 - a)                     # greens and blues
 yy, xx = np.mgrid[0:H * K, 0:W * K] / K; yy = yy + Y0; xx = xx + X0
 edge = (xx < 6.5) | (yy < 12)
 for f in (dark, red, tone): f[edge] = -9
+for u0, v0, u1, v1 in ((0, 26, 8, 41), (139, 11, 145, 20), (299, 0, 318, 11), (337, 0, 347, 8), (243, 136, 250, 142), (310, 165, 317, 171), (274, 186, 279, 200)):    # seven specks of the paper, in millimetres of the print
+    k = (xx - X0 > u0) & (xx - X0 < u1) & (yy - Y0 > v0) & (yy - Y0 < v1); dark[k] = -9; tone[k] = -9
 face = (xx > 200) & (xx < 366) & (yy > 120) & (yy < 316)
 def sweep(f, amin, keep=None, holes=0):
     n, k = nd.label(f > 0); size = nd.sum(np.ones_like(f), n, range(k + 1)) / K / K; small = size[n] < amin

@@ -1,6 +1,6 @@
-"""Page 10: a cut through the ice of Bárðarbunga, spring 1951: men digging, six metres of snow, the ski-Dakota inside it. All to one scale, 15.2 mm to the metre. 312 x 236 mm.
+"""Page 11: a cut through the ice of Bárðarbunga, spring 1951: men digging, six metres of snow, the ski-Dakota inside it. All to one scale, 15.2 mm to the metre. 312 x 236 mm.
 The aeroplane is drawn from the type's published measurements (Douglas C-47: length 19.4 m, height 5.2 m). No markings are drawn.
-python3 -P art/n10_plane.py images"""
+python3 -P art/n11_plane.py images"""
 import sys, os, math, random
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from engrave import *
@@ -116,4 +116,4 @@ def heap(x, w, h): solid(Polygon([(x - w / 2, surf(x - w / 2) + .7)] + [(x - w /
 heap(146, 26, 7); heap(213, 22, 6); heap(28.5, 13, 4)
 o.append(light([sw([(136 + 18 * i / 12, surf(146) - 1.2 - 1.6 * math.sin(math.pi * i / 12)) for i in range(13)], .5), sw([(205 + 16 * i / 12, surf(213) - 1 - 1.4 * math.sin(math.pi * i / 12)) for i in range(13)], .5)], INK))
 o.append(light([sw([(4.2, surf(4) + 1.5 + (BED - surf(4) - 3) * i / 30) for i in range(31)], .9, .02)] + [sw([(.8 + 6.8 * i / 8, yy) for i in range(9)], 1.0) for yy in (surf(4) + 1.6, BED - 1.2)], INK))   # the measure: six metres, surface to skis
-open(f'{OUT}/n10-plane.svg', 'w').write(svg('%g' % W, '%g' % H, o)); print(len(''.join(o)) // 1024, 'KB', 'bed', BED, 'whole', [round(v, 1) for v in whole.bounds])
+open(f'{OUT}/n11-plane.svg', 'w').write(svg('%g' % W, '%g' % H, o)); print(len(''.join(o)) // 1024, 'KB', 'bed', BED, 'whole', [round(v, 1) for v in whole.bounds])
