@@ -1,5 +1,5 @@
 import { fol, flood, set, text, note, pic, rule, INK, CREAM, RED, WHITE } from '../../../scripts/poster-kit.mjs';
-// Geysir, 14 September 1950, and the ski-Dakota. American-Scandinavian Review, March 1951, pp. 14-15 (Haukur Snorrason, with two of the rescuers); Vísir 11 December 2022 (Haukur Alfreðsson: six metres, 29 days, dug out twice, the drums, 7 May); TIME 1970, "The Hippie Carrier" ($700, $75,000); Vísindavefurinn 14955 (the wreck travels). Notes: research_notes/new-look/A, story 1.
+// Geysir, 14 September 1950, and the ski-Dakota. American-Scandinavian Review, March 1951, pp. 14-15 (Haukur Snorrason, with two of the rescuers); Vísir 11 December 2022 (Haukur Alfreðsson: six metres, 29 days, dug out twice, the drums, 7 May; the yoke fetched in October 2022, 300 kilos, levered up with the drums); TIME 1970, "The Hippie Carrier" ($700, $75,000); Vísindavefurinn 14955 (the wreck travels). Notes: research_notes/new-look/A, story 1.
 // Not to say: that the dogs were saved; seven metres as a fact; that anybody was unhurt; whose fault it was.
 export default [
   fol('Reykjavík, 7 May 1951: a crowd at the airfield'),
@@ -12,7 +12,8 @@ export default [
     'The Americans gave their aeroplane up. Loftleiðir had lost one, and was in trouble. It bought this one as scrap. TIME magazine later gave the price: 700 dollars.',
     'In spring the airline’s own men went up to fetch it. It lay in six metres of snow. They dug it out. Then they had to dig it out again. With a yoke nine metres long they hauled it off the ice to a plain of lava, and set out oil drums to show where it must leave the ground. When it passed the drums it was already high. It had all taken 29 days.',
     'A crowd was waiting in Reykjavík. They named the aeroplane Jökull, Glacier, and sold it, TIME says, for 75,000 dollars. The airline lived. Twenty years later it was flying young Americans to Europe so cheaply that the magazine called it “the hippie carrier”.',
+    'The yoke was left behind on the lava. In 2022 the son of one of the men drove up with a companion to bring it home. It weighs 300 kilos. The oil drums were still there as well. They used those to lever it on to the trailer.',
     'Geysir is still in the ice, and moving. She should come out, in pieces, in a few hundred years.',
-  ], 10, 262, 312, 194, 3, { size: 18, leading: 1.32, gutter: 7 }),
+  ], 10, 262, 312, 195, 3, { size: 17.6, leading: 1.32, gutter: 7 }),
   note(['Our drawing: men, snow and aeroplane are to one scale.'], 10, 458.5, 312, 5, { size: 9.4 }),
 ];

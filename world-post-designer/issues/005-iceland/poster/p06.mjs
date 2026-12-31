@@ -5,7 +5,7 @@ const PW = 206, PH = PW * 1219 / 895;
 export default [
   fol('Drawn from life, Reykjavík 1836'),
   pic('n06-malfridur', 10, 18, PW, PH),
-  set(['Paris', 'printed', 'her face', 'and her', 'name. It', 'left out', 'her son.'], 224, 17, 98, 166, 66, { leading: 1.0 }),
+  set(['Paris', 'printed', 'her face', 'and her', 'name. It', 'left out', 'her son.'], 224, 17, 98, 176, 66, { leading: 1.06 }),
   rule(224, 203, 98, { thickness: .8 }),
   note(['Reykjavík, 30 August 1836'], 224, 206, 98, 5, { size: 10.4 }),
   set(['A whole ball,', '240 francs'], 224, 214, 98, 26, 32, { leading: 1.04 }), flood(224, 239.5, 98, 9, INK),

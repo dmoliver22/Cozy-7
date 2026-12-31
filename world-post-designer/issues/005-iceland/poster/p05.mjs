@@ -5,7 +5,7 @@ const GIFTS = [['On the ship', 'Two old shirts, for the baby'], ['Algiers', 'A c
 export default [
   fol('The long story, continued'),
   pic('n05-right', 0, 18, 322, 172, { fold: true }),
-  set(['Then somebody', 'said in Icelandic:', '[red]“Come with me.”[/]'], 14, 23, 240, 86, 72, { color: CREAM, leading: 1.0 }),
+  set(['Then somebody', 'said in Icelandic:', '[red]“Come with me.”[/]'], 14, 21.5, 240, 88, 72, { color: CREAM, leading: 1.045 }),
   text([
     'And so to Marseille, and the doors.',
     '“Come with me,” said the voice. “I will lend you a house tonight. I am an Icelandic woman, carried off.” He went. It was a wine house, full of people. She asked him what sort of man he was. Then an English spectacle-maker, who knew him, told her: a priest, from Iceland. And she ordered him out, and made to push him through the door. He does not say why.',

@@ -10,7 +10,7 @@ Old plan: plan-old.md (the "Society" issue, replaced). Notes: research_notes/new
 |---|---|---|---|---|
 | 1 | Sölvi Helgason's passport | black | his own cut paper opens, the headline stands between the halves | laughter, wonder |
 | 2 | The passport against the records | white, cream document | his lettering across the top; claim and record side by side | laughter, then respect |
-| 3 | Six true things: Fiske and Grímsey; the farmers and the telephone; the visitors due at 21.07; heavier than tears; the priest's hammer; twelve years and nine days | white | portrait and stories | delight |
+| 3 | Six true things: Fiske and Grímsey; the rhyme before the sheriff; the farmers and the telephone; the visitors due at 21.07; heavier than tears; twelve years and nine days | white | portrait and stories | delight |
 | 4–5 | THE LONG STORY: the priest who was sent home, 1627–1637 | black over white | twenty-four doors across the fold, the last one open | grief, kindness |
 | 6 | Málfríður, drawn from life in 1836 | white | her portrait, the height of the page | beauty, pride |
 | 7 | Þuríður the captain and the robbers, 1827 | red | an eight-oared boat from above, a clue at every oar | chase, triumph |
@@ -19,9 +19,9 @@ Old plan: plan-old.md (the "Society" issue, replaced). Notes: research_notes/new
 | 11 | The dam, 1970 | black | a hundred and thirteen matches | defiance |
 | 12 | Eurovision, 1986–88 | red | three sixteens | PLAIN HAPPINESS, music |
 | 13 | Dimmalimm, 1921 and 1942 | white, his colours | the page is the picture book | tenderness |
-| 14 | THE TABLE: the cheese and the mould (Njáls saga); skyr; the month ahead; prices | cream | a cheese put together again | dread |
+| 14 | THE TABLE: the cheese and the mould (Njáls saga); Egil and the curds; the month night goes out (May 2027) | white, black | a cheese put together again | dread |
 | 15 | GAMES: one family, five surnames; what the words say | white | five pairs of boots in a hall | play |
-| 16 | NEXT MONTH: Italy; how we know | cream, white | a stone and an iron beam | promise |
+| 16 | NEXT MONTH: Italy (the man two wives came for; Maria of Pozzuoli; the window in Milan); how we know | black, white | a photograph without a face | promise |
 
 Women who act: 6, 7, 10, 13, 14 (and 5, 8–9). Death at the centre of: 4–5, 14. Music: 12. Plain happiness: 12, 13. Own voice: 2 (the passport), 13 (the fairy tale). Real faces: 3 (Fiske), 6 (Málfríður, large), 13 (Muggur). A love story: 4–5, 3, 13. A wrong: 2, 4–5, 3. A marvel: 1, 8–9.
 

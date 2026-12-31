@@ -100,7 +100,9 @@ for j in range(9):
     y = 78 + j * 7.6; x = -20 + rnd.random() * 18
     while x < W:
         L = rnd.uniform(5, 15)
-        if rnd.random() < .27: c.append(cut(x, y, x + L, y + rnd.uniform(-.2, .2), .26 + .16 * rnd.random(), 8, .3))
+        if rnd.random() < .27:
+            g = cut(x, y, x + L, y + rnd.uniform(-.2, .2), .26 + .16 * rnd.random(), 8, .3)
+            if not (y < 84 and (x < 200 or 332 < x < 520)): c.append(g)      # none under the headlines
         x += L + rnd.uniform(3, 12)
 o.append(f'<g>{light(c)}</g>')
 # ---------- the doors

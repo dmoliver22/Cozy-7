@@ -5,7 +5,7 @@ export const T = { size: 17, leading: 1.32, gutter: 7, hyphens: true };
 export default [
   fol('The long story · ten minutes'),
   pic('n04-left', 10, 18, 322, 172, { fold: true }),
-  set(['He knocked at more', 'than twenty doors.', 'Nobody let him in.'], 18, 23, 300, 86, 72, { color: CREAM, leading: 1.0 }),
+  set(['He knocked at more', 'than twenty doors.', 'Nobody let him in.'], 18, 21.5, 300, 88, 72, { color: CREAM, leading: 1.045 }),
   text([
     'It is evening in Marseille, on 7 November 1627, and an old man is going from door to door. He is sixty-three. He has no money, and he has not taken off his clothes for sixteen weeks. At each house he asks for a bed, and cries. He has tried more than twenty.',
     'His name is Ólafur Egilsson, and in July he was a parish priest on Heimaey, an island off the south coast of Iceland. What follows he wrote down himself.',

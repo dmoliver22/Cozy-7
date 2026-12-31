@@ -14,5 +14,5 @@ export default [
     'But who had set the charge? Nobody told the police that. It came out in January 2013, with a film: three men. Two were dead. The third, Arngrímur Geirsson, was asked whether history had proved them right. “I am not going to judge how large a part this one event had in it,” he said.',
     'The big dam was never built. In the rock there is a hall, blasted for a second turbine, that has stood empty ever since. River and lake have been protected by law since 1974, and the valley is still farmed. The argument is alive too: asked in 2024, most people there wanted a small new power station.',
   ], 138, 182, 176, 276, 2, { size: 17.2, leading: 1.32, gutter: 7, color: WHITE }),
-  note(['113 matches.', 'Three are lit.'], 108, 446, 28, 10, { size: 9.4, color: WHITE }),
+  note(['113 matches.', 'Three are lit.'], 110.5, 446, 26, 10, { size: 9.4, color: WHITE }),
 ];
