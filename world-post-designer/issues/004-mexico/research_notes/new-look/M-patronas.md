@@ -1,0 +1,22 @@
+# The bread and the train: Las Patronas (read by the editor)
+
+Source read on the page: María Guadalupe Vázquez Meza, "Las Patronas, esperanza del migrante centroamericano: vivencias de una ONG de mujeres", study for a degree in communication, UNAM, 2010 (ru.dgb.unam.mx, TES01000666194; dl-M/patronas.pdf). IN COPYRIGHT: facts, paraphrase and short quotations only, her name printed. Interviews she lists: Norma Romero (27 Oct 2009), Leonila Vázquez (10 Nov 2009), the train driver Ramón Domínguez, three Hondurans and a Salvadoran, Bernarda Romero "who began it" (10 Jan 2010), Sandra and Mireya Aguilar, and "Doña Juana", the shopkeeper (13 Feb 2010).
+The scenes with dashes are her retelling of the interviews, not a recording: say "as they told it to a student, fifteen years later".
+
+- **The first day** (she gives no date; "for fifteen years", so about 1995): Bernarda, about 20, eldest daughter, is sent out early for bread, on credit. Seis panes de dulce / a dozen loaves: the text itself wavers: say "bread". On the way home a long slow goods train blocks the crossing. Two men on a rusty wagon beg: "Regáleme su pan, madre" (Give me your bread, mother). She runs beside the train until they catch the bag.
+- She goes back to the shop. "¿Qué se te olvidó, muchacha?" (What did you forget, girl?) "Deme otros doce panes" (Give me another twelve.) "And the ones I gave you? Did you throw them away or eat them?" "They were hungrier than I was." The shopkeeper: we are needy too, we cannot give away what costs us so much. Bernarda: "Yo creo que unos panes no nos hacen más ricos ni más pobres" (A few loaves make us neither richer nor poorer).
+- The mother, Leonila: how can I scold you ... "Ahí tengo unos frijolitos, ayúdame a hacer unos taquitos" (I have some beans there, help me make some tacos, so that if the train comes by again we can give them).
+- People called the men on the trains "moscas", flies: nobody knew where they came from or where they were going.
+- The first neighbour asked, whose own daughter had nearly died crossing the desert, refused: they are criminals, the train will cut off your hand. Neighbours: "even the law may take them away". That day 25 tacos and more than 70 people.
+- Norma asks the market of Córdoba for what it throws away; the supermarket gives its old bread twice a week if the women wash the baking trays (thirty trays that morning) and sweep the stores.
+- **How it is done:** the train has no timetable. They listen: from above (north) it is empty; from below (south) it carries people. Five crates of food, a barrow of water bottles tied by the necks two by two. Five or six metres apart. Bags of rice, nopales, bread. If the driver helps and slows down, three to five minutes; less than three that day. The travellers are told down the line: past the points of San Nicolás some women give food, stretch out your arms. 13 hours from Tierra Blanca to Lechería. "¡Gracias, madre!" The women shout: don't get down, there is more ahead.
+- **The Mass by the track:** the priest Father Nieto of Tenosique (old, thin, long beard, white robe) says Mass at an altar beside the track. A whistle, hardly to be heard; the mother and Norma look at each other; the whistle nearer. The priest stops, asks if there is food for the travellers, gets up off his knees and says: "Vamos, pues, hay que parar todo, porque Jesús viene sobre ese tren y está hambriento" (Come on then, everything must stop, because Jesus is coming on that train and he is hungry). Told by Norma. No date (before 2010).
+- One traveller, Pedro (Honduran in chapter 2, Salvadoran in the list of interviews: do not use him).
+
+To check: press pages (web-fetch), whether they still cook, who has died.
+
+## Added later (search summaries and Wikipedia only; not read at source unless said)
+- en.wikipedia.org (read by the web-fetch helper): the first bread is dated 14 February 1995; about 300 lunches a day, 15-20 kg of rice and beans; National Human Rights Award 2013. Another source gives 1994: print "about 1995" or "in 1995".
+- NBC News video page (date unknown): 800 migrants fed a day. Do not print beside the 300 without a date.
+- Leonila Vazquez Alvizar, the mother, died on 13 April (year apparently 2025), aged 89: search summary of elsiglodetorreon.com.mx, ruptura360.mx, avvenire.it. Read one at source before printing.
+- Still to read: globalvoices.org 2013/11/25 and 2015/08/17 pages; dialnet 5034990 and 7822704.

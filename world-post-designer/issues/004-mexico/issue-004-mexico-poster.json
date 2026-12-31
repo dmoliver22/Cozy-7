@@ -1,0 +1,415 @@
+{
+ "version": 2,
+ "design": "poster",
+ "title": "THE WORLD POST",
+ "tagline": "THE MOST FASCINATING TRUE STORIES FROM A DIFFERENT PART OF THE WORLD",
+ "issueNo": "004",
+ "destination": "MEXICO",
+ "date": "APRIL 2027",
+ "price": "$14.99",
+ "format": "broadsheet",
+ "margin": 10,
+ "columns": 6,
+ "gutter": 5,
+ "accent": "#B5121B",
+ "pages": [
+  {
+   "id": "bvq5fmv87g2",
+   "blocks": [
+    {
+     "id": "vhx3btfa7ed",
+     "type": "masthead",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 45,
+     "locked": false,
+     "title": "The World Post",
+     "tagline": "",
+     "edition": "Edition No. {issue}: {destination}",
+     "left": "True stories you will not have heard, from one country at a time",
+     "right": "Issue {issueN}",
+     "style": "poster",
+     "titleSize": 110,
+     "invert": false,
+     "color": "ink"
+    },
+    {
+     "id": "iwymoogw7ed",
+     "type": "box",
+     "x": 10,
+     "y": 55.5,
+     "w": 312,
+     "h": 384.5,
+     "locked": false,
+     "fill": "#B5121B",
+     "fillAccent": false,
+     "shape": "rect",
+     "border": 0,
+     "borderColor": "ink",
+     "pattern": "none",
+     "frame": "none"
+    },
+    {
+     "id": "dte1hm067ed",
+     "type": "image",
+     "x": 10,
+     "y": 62,
+     "w": 312,
+     "h": 372,
+     "locked": false,
+     "src": "issues/004-mexico/images/m01-stone.svg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 14976,
+     "naturalH": 17829
+    },
+    {
+     "id": "cndnbkng7g2",
+     "type": "headline",
+     "x": 60,
+     "y": 84,
+     "w": 212,
+     "h": 118,
+     "locked": false,
+     "text": "He wrote\nto his sister\non an avocado\nstone.",
+     "size": 78,
+     "align": "center",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 1.02,
+     "color": "ink",
+     "fit": false
+    }
+   ]
+  },
+  {
+   "id": "bdi65g8l7g2",
+   "blocks": [
+    {
+     "id": "kntos96o7g2",
+     "type": "folio",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 7,
+     "locked": false,
+     "left": "The World Post",
+     "center": "",
+     "right": "{Destination} {page}",
+     "size": 8.4,
+     "style": "poster",
+     "rule": "top",
+     "color": "ink"
+    }
+   ]
+  },
+  {
+   "id": "t8jt8a4p7g2",
+   "blocks": [
+    {
+     "id": "alv3jafu7g2",
+     "type": "folio",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 7,
+     "locked": false,
+     "left": "The World Post",
+     "center": "",
+     "right": "{Destination} {page}",
+     "size": 8.4,
+     "style": "poster",
+     "rule": "top",
+     "color": "ink"
+    }
+   ]
+  },
+  {
+   "id": "8u0s1oya7g2",
+   "blocks": [
+    {
+     "id": "dahb0dyy7g2",
+     "type": "folio",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 7,
+     "locked": false,
+     "left": "The World Post",
+     "center": "",
+     "right": "{Destination} {page}",
+     "size": 8.4,
+     "style": "poster",
+     "rule": "top",
+     "color": "ink"
+    }
+   ]
+  },
+  {
+   "id": "pzkw2xni7g2",
+   "blocks": [
+    {
+     "id": "vra94gk17g2",
+     "type": "folio",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 7,
+     "locked": false,
+     "left": "The World Post",
+     "center": "",
+     "right": "{Destination} {page}",
+     "size": 8.4,
+     "style": "poster",
+     "rule": "top",
+     "color": "ink"
+    }
+   ]
+  },
+  {
+   "id": "b7twx01v7g2",
+   "blocks": [
+    {
+     "id": "lqch3ixn7g2",
+     "type": "folio",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 7,
+     "locked": false,
+     "left": "The World Post",
+     "center": "",
+     "right": "{Destination} {page}",
+     "size": 8.4,
+     "style": "poster",
+     "rule": "top",
+     "color": "ink"
+    }
+   ]
+  },
+  {
+   "id": "t7rjk9yl7g2",
+   "blocks": [
+    {
+     "id": "8u4l2woc7g2",
+     "type": "folio",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 7,
+     "locked": false,
+     "left": "The World Post",
+     "center": "",
+     "right": "{Destination} {page}",
+     "size": 8.4,
+     "style": "poster",
+     "rule": "top",
+     "color": "ink"
+    }
+   ]
+  },
+  {
+   "id": "q0wpd7xi7g2",
+   "blocks": [
+    {
+     "id": "mjhw7fu87g2",
+     "type": "folio",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 7,
+     "locked": false,
+     "left": "The World Post",
+     "center": "",
+     "right": "{Destination} {page}",
+     "size": 8.4,
+     "style": "poster",
+     "rule": "top",
+     "color": "ink"
+    }
+   ]
+  },
+  {
+   "id": "x17igq557g2",
+   "blocks": [
+    {
+     "id": "2fdyl2ic7g2",
+     "type": "folio",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 7,
+     "locked": false,
+     "left": "The World Post",
+     "center": "",
+     "right": "{Destination} {page}",
+     "size": 8.4,
+     "style": "poster",
+     "rule": "top",
+     "color": "ink"
+    }
+   ]
+  },
+  {
+   "id": "h5tpfcwb7g2",
+   "blocks": [
+    {
+     "id": "le8m445a7g2",
+     "type": "folio",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 7,
+     "locked": false,
+     "left": "The World Post",
+     "center": "",
+     "right": "{Destination} {page}",
+     "size": 8.4,
+     "style": "poster",
+     "rule": "top",
+     "color": "ink"
+    }
+   ]
+  },
+  {
+   "id": "lcykq74b7g2",
+   "blocks": [
+    {
+     "id": "qsfwc68j7g2",
+     "type": "folio",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 7,
+     "locked": false,
+     "left": "The World Post",
+     "center": "",
+     "right": "{Destination} {page}",
+     "size": 8.4,
+     "style": "poster",
+     "rule": "top",
+     "color": "ink"
+    }
+   ]
+  },
+  {
+   "id": "le5aar4z7g2",
+   "blocks": [
+    {
+     "id": "qaw0wzyq7g2",
+     "type": "folio",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 7,
+     "locked": false,
+     "left": "The World Post",
+     "center": "",
+     "right": "{Destination} {page}",
+     "size": 8.4,
+     "style": "poster",
+     "rule": "top",
+     "color": "ink"
+    }
+   ]
+  },
+  {
+   "id": "ykw53p2u7g2",
+   "blocks": [
+    {
+     "id": "theq4e7x7g2",
+     "type": "folio",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 7,
+     "locked": false,
+     "left": "The World Post",
+     "center": "",
+     "right": "{Destination} {page}",
+     "size": 8.4,
+     "style": "poster",
+     "rule": "top",
+     "color": "ink"
+    }
+   ]
+  },
+  {
+   "id": "w7hmvnb77g2",
+   "blocks": [
+    {
+     "id": "svjb5spg7g2",
+     "type": "folio",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 7,
+     "locked": false,
+     "left": "The World Post",
+     "center": "",
+     "right": "{Destination} {page}",
+     "size": 8.4,
+     "style": "poster",
+     "rule": "top",
+     "color": "ink"
+    }
+   ]
+  },
+  {
+   "id": "xuikrqkw7g2",
+   "blocks": [
+    {
+     "id": "st2ye5ne7g2",
+     "type": "folio",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 7,
+     "locked": false,
+     "left": "The World Post",
+     "center": "",
+     "right": "{Destination} {page}",
+     "size": 8.4,
+     "style": "poster",
+     "rule": "top",
+     "color": "ink"
+    }
+   ]
+  },
+  {
+   "id": "zk4cpmqw7g2",
+   "blocks": [
+    {
+     "id": "pkdc8i287g2",
+     "type": "folio",
+     "x": 10,
+     "y": 10,
+     "w": 312,
+     "h": 7,
+     "locked": false,
+     "left": "The World Post",
+     "center": "",
+     "right": "{Destination} {page}",
+     "size": 8.4,
+     "style": "poster",
+     "rule": "top",
+     "color": "ink"
+    }
+   ]
+  }
+ ],
+ "library": {
+  "key": "004-mexico",
+  "revision": "2026-12-31T10:42:33Z"
+ }
+}
