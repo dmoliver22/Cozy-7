@@ -14,7 +14,7 @@ export default [
     '“Does aught lie on it?” she says. “My life lies on it.” Then, she says, she will call to his mind that slap on the face. “I will ask thee no more for this,” says Gunnar. He wounds eight more men before they kill him.',
     'So it stands in Njáls saga, written some seven hundred years ago about people who lived long before.'], 10, 264, 312, 108, 3, { ...T, gutter: 7 }),
   rule(10, 377, 312, { thickness: .8 }),
-  set(['Do not fill up on the curds'], 10, 380, 206, 12, 27, {}),
+  set(['The host said he had no beer. His daughter knew better.'], 10, 380.5, 206, 12, 25, {}),
   text(['In Egil’s saga the poet Egil comes over a ridge in deep snow, worn out and very thirsty. His host is sorry: there is no beer. He puts down big bowls of skyr, the curds that Iceland still eats, and Egil drinks most of it.', 'The mistress whispers to her daughter, who is ten or eleven. The girl crosses the hall and says a verse. Mother sends word: go easy on your stomach. There is much better coming. Her father hits her for it.', 'Then in comes the meat, and after it the strongest ale.'], 10, 395, 203, 70, 2, { ...T, size: 15.6, leading: 1.34, gutter: 7 }),
   note('MAY 2027, REYKJAVÍK', 229, 381.5, 93, 6, { color: RED, size: 10.6 }),
   set(['The month night goes out'], 229, 386.5, 93, 10, 23.4, {}),

@@ -5,7 +5,7 @@ import AT from './n08-places.mjs';
 export default [
   fol('The road that did not meet'),
   pic('n09-right', 0, 18, 322, 447, { fold: true }), pic('n09-road', 0, 18, 322, 447, { fold: true }),
-  set(['By car it was more', 'than a thousand.'], 14, 26, 300, 60, 78, { color: WHITE, leading: 1.02 }),
+  set(['To visit, you drove', 'round the whole country.'], 14, 26, 308, 60, 78, { color: WHITE, leading: 1.02 }),
   note(['Núpsstaður'], AT.nups[0] - 332 - 28, AT.nups[1] - 8.5, 26, 5, { size: 10.4, align: 'right', color: INK }), note(['Skaftafell'], AT.skaf[0] - 332 - 6, AT.skaf[1] - 10.5, 26, 5, { size: 10.4, color: INK }),
   set(['The gap'], AT.skaf[0] - 332 - 20, 366, 60, 12, 30, { color: WHITE }),
   text(['From Núpsstaður to Skaftafell is sand and glacier rivers, and no road could stand there. In 1967 a bridge farther east first let cars into Skaftafell, from the other side. So for seven years you could drive to the neighbour: by Reykjavík, Akureyri and Egilsstaðir, round the whole country.', 'On 14 July 1974 a bridge 904 metres long closed the ring. Everybody went to look. One Sunday that August the shop at Skaftafell sold 1,300 hot dogs, nearly two a minute. In 1996 a flood from the glacier broke the road open again. It was mended in under three weeks.'], 14, 402, 192, 62, 2, { ...T, gap: 0, indent: true, gutter: 7 }),

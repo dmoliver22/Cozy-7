@@ -90,8 +90,6 @@ def boy(x, front):
 # ---------- the hall: skirting board, floor, a row of pairs
 o.append(f'<rect x="0" y="{FL - 17}" width="{W}" height="17" fill="{mix(.80)}"/>'); o.append(line([(0, FL - 17), (W, FL - 17)], .6, INK)); o.append(line([(0, FL - 14.4), (W, FL - 14.4)], .3, INK))
 o.append(f'<rect x="0" y="{FL - 2.4}" width="{W}" height="{H - FL + 2.4}" fill="{mix(.70)}"/>'); o.append(line([(0, FL - 2.4), (W, FL - 2.4)], .6, INK))
-for y in (FL + 3.4, FL + 9.6): o.append(line([(0, y), (W, y)], .3, INK))
-for i in range(12): o.append(line([(14 + i * 34, (FL - 2.4, FL + 3.4, FL + 9.6)[i % 3]), (14 + i * 34, (FL + 3.4, FL + 9.6, H)[i % 3])], .3, INK))
 for f, x, dx, s0, ft in ((girl, 12, 9, 0, 40), (mother, 78, 11, 0, 51), (father, 156, 11, 0, 76), (grandpa, 262, 9, 0, 60)):
     shadow(x + dx / 2, s0, ft + dx); f(x + dx, False); f(x, True)
 shadow(346, 0, 26); boy(348, True); boy(342, True)

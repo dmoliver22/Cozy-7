@@ -2,7 +2,7 @@ import { fol, flood, set, text, note, pic, rule, INK, CREAM, RED } from '../../.
 // Sölvi Helgason. The pass: Ný félagsrit 1849, p. 153 (transcription at is.wikisource.org), our English. The bills: Lovsamling for Island, pp. 333-334. The life: National Library of Iceland. Notes: research_notes/new-look/C, story 1.
 export default [
   fol('He asked for a sheriff’s signature, and wrote it himself.'),
-  set(['“It is safe for any man to', 'help him and lend to him.”'], 10, 19, 312, 66, 83, { leading: 1.0 }),
+  set(['He outran horses by turning', 'cartwheels. It says so here.'], 10, 19, 312, 66, 78, { leading: 1.03 }),
   flood(10, 90, 200, 365, CREAM),
   pic('n02-name', 18, 98, 184, 184 * 304 / 510),
   note('Sølve Helgason Sókrates Humboldt Islandus: his own name for himself, in his own lettering, from the cover of one of his notebooks. Socrates and Humboldt he borrowed.', 18, 209, 184, 9, { size: 9 }),

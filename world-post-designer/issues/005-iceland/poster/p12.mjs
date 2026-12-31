@@ -5,9 +5,9 @@ const Y = [100, 221, 342];
 export default [
   fol('A song contest, three years running'),
   flood(10, 18, 312, 447, RED),
-  set(['Iceland was sure to win. The only', 'worry was where to hold the party.'], 18, 23, 298, 54, 60, { color: WHITE, leading: 1.04 }),
+  set(['Iceland was sure to win Eurovision.', 'The only worry was where', 'to hold the next one.'], 18, 22, 300, 72, 58, { color: WHITE, leading: 1.03 }),
   pic('n12-sixteen', 18, 100, 125.84, 352.0),
-  ...[['1986', 'Bergen'], ['1987', 'Brussels'], ['1988', 'Dublin']].map(([a, b], i) => set([a, b], 146.3, Y[i] - 1, 42, 22, 25, { color: INK, leading: 1.05 })),
+  ...[['1986', 'Bergen'], ['1987', 'Brussels'], ['1988', 'Dublin']].map(([a, b], i) => set(['th'], 145, Y[i] - 4.5, 42, 26, 62, { color: WHITE })), ...[['1986', 'Bergen'], ['1987', 'Brussels'], ['1988', 'Dublin']].map(([a, b], i) => set([a, b], 146.3, Y[i] + 21, 42, 22, 25, { color: INK, leading: 1.05 })),
   text([
     'Two of the three singers held up two fingers for the photographer: victory. The third, a newspaper said, “makes do with a victory smile on her lips”. Then they flew to Bergen.',
     'It was spring 1986, and Iceland had never been in the Eurovision Song Contest. It had only watched. When television asked for a song, 287 came in. Before one was even chosen, people were discussing which building would do for the final next year. None, it was feared, was big enough. Some neighbouring country, said the papers, would have to lend a hall.',

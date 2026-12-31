@@ -5,7 +5,7 @@ export default [
   fol('Everybody did it'),
   flood(10, 18, 312, 447, INK),
   pic('n11-matches', 10, 18, 122, 447),
-  set(['Who blew up', 'the dam? One', 'hundred and', 'thirteen people', 'said they had.'], 138, 24, 180, 150, 82, { color: WHITE, leading: 1.02 }),
+  set(['Three men', 'blew up the', 'dam. A hundred', 'and thirteen', 'said they had.'], 138, 24, 181, 150, 77, { color: WHITE, leading: 1.02 }),
   text([
     'They had brought shovels. On the evening of 25 August 1970 more than a hundred neighbours stood on a small dam in the north of Iceland, where the river Laxá leaves the lake Mývatn, and took it apart by hand. Then they struck concrete. But there was dynamite lying about. It belonged to the power company.',
     'Nobody was hurt. In a way it was the wrong dam. The one they feared had not been built yet. The town of Akureyri and the state wanted cheap electricity for the north, and planned a wall up to 57 metres high farther down the river. It would have put a valley under water. Men from the company had driven from farm to farm with the dates by which people must be gone.',
