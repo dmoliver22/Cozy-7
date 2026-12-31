@@ -56,7 +56,7 @@ def pear(x, y, q, a):
     for k in range(9): b0 = a + k*.7; P([(x+q*(.30+.6*i/14)*math.cos(b0+.16*i/14), y+q*(.30+.6*i/14)*math.sin(b0+.16*i/14)) for i in range(15)], st='#8f8981', w=.26, cl=False)                   # the marks of the knife
     for k in range(1, 7): P([(x+q*(1-.07*k)*math.cos(z), y+q*(1-.07*k)*math.sin(z)) for z in [.75-(.95-.09*k)+i*(1.9-.18*k)/24 for i in range(25)]], st=K, w=.34-.03*k, cl=False)
     P(blob(x, y, 3.3, 2.7, a, 30, .06, 1), fill='#8f8981', st=K, w=.3); P([(x, y), (x+3.4*math.cos(a), y+3.4*math.sin(a)-2.6)], st=K, w=1.5, cl=False)
-pear(273, 25, 12.6, .4); pear(294.5, 41, 12.6, 2.2)
+pear(273, 25, 12.6, .4); pear(289.5, 44.5, 12.6, 2.2)
 pk = [(281+(17.5+i*.02)*math.cos(1.2+i*.055), 66+(9+i*.03)*math.sin(1.2+i*.055)*1.0+i*.07) for i in range(190)]                                    # the peel, falling in rings
 for i in range(len(pk)-1):
     (xa, ya), (xb, yb) = pk[i], pk[i+1]; w1, w2 = (4.6*min(1, i/14, (len(pk)-1-i)/14+.05) for _ in (0, 1)); front = math.sin(1.2+i*.055) > 0

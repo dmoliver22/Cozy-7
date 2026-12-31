@@ -1,12 +1,12 @@
 import { fol, head, deck, set, text, note, pic, rule, RED } from '../../../scripts/poster-kit.mjs';
 // Sources: B. P. Grenfell and A. S. Hunt, The Oxyrhynchus Papyri, part I (London, 1898), no. 119, pp. 185-186, read on archive.org: the wording is theirs, whole; the three dots and the question mark are theirs too. Second or third century AD.
 // How we know: number in red, then the works; the sums of lines are checked on the proof.
-// Not said: what happened next (nobody knows). The three other teasers must be printed in Issue 002: British Museum EA 5634; the ships of 1967; papyrus Leiden I 371, a letter to the dead “to appease an angry spirit” (Leiden University thesis, scholarlypublications.universiteitleiden.nl/access/item%3A3766124, seen through a web search only): read it in Gardiner and Sethe, 1928, before Issue 002 quotes a word of it.
+// Not said: what happened next (nobody knows). The three other teasers must be printed in Issue 002: British Museum EA 5634; the ships of 1967; the dinner: the same book, no. 110, p. 177, read: “Chaeremon requests your company at dinner at the table of the lord Sarapis in the Serapaeum to-morrow, the 15th, at 9 o’clock”, second century. A widower’s letter to his dead wife (papyrus Leiden I 371) was dropped: no translation of it could be read at source.
 const D = 14, HK = [
-  [['2', 'Nakajima Tsukasa, 1924, in the Kanagawa police history, 1926; the Kanagawa Shimbun, 2022; the Cabinet Office report on the earthquake; a newspaper’s book of pictures, Ōsaka Asahi, 1923.', 4],
+  [['2', 'Nakajima Tsukasa, 1924, in the Kanagawa police history, 1926; the Kanagawa Shimbun, 2022; the Cabinet Office report.', 3],
    ['3', 'Shoku Nihon kōki, 869; Kenkō, translated by W. N. Porter, 1914; Ōta Nanpo; Natsume Sōseki, 1911; Terada Torahiko, 1922.', 3],
-   ['4', 'Musashi abumi, 1661.', 1],
-   ['6', 'The papers of the temple Tōkeiji, printed by Hozumi Shigetō, 1942; the annual of Meiji University’s museum, no. 14.', 3]],
+   ['4', 'Musashi abumi, 1661; the Cabinet Office report on the fire of 1657.', 2],
+   ['6', 'The papers of the temple Tōkeiji, in Hozumi Shigetō, 1942; Takagi Tadashi, 1992, through Waraku; Meiji University’s museum.', 3]],
   [['7', 'Arizono Masayo, 2007; leprosyhistory.org; the National Hansen’s Disease Museum; Waraku; nippon.com.', 3],
    ['8', 'Inoue Enryō, Obake no shōtai, 1914; Hiroshige’s board, 1855.', 2],
    ['10', 'Kōda Shigetomo, 1910; Mori Ōgai, 1914.', 1],
@@ -16,7 +16,7 @@ const D = 14, HK = [
    ['14', 'Masaoka Shiki, 1900 and 1901; the diary of Shishido Tamaki; the National Diet Library’s reference service.', 2],
    ['15', 'Jinkōki, 1600s.', 1],
    ['16', 'Grenfell and Hunt, The Oxyrhynchus Papyri, 1898.', 1],
-   ['', 'Old prints and portraits: National Diet Library, Tokyo. The watchman, and many of the Japanese texts: Aozora Bunko. Maps: Natural Earth. All other drawings are ours.', 4]]];
+   ['', 'Old prints, portraits and the Tokyo photograph: National Diet Library. The watchman, and many of the Japanese texts: Aozora Bunko. Maps: Natural Earth. All other drawings are ours.', 4]]];
 const list = () => { const o = [], L = 4.93; HK.forEach((col, c) => { let y = 402; for (const [n, t, l] of col) { const x = 10 + c * 106; if (n) o.push(text([n], x, y, 9, L + 2.2, 1, { size: 10.8, leading: 1.295, gap: 0, indent: false, weight: 700, color: RED })); o.push(text([t], x + 8, y, 92, l * L + 2.2, 1, { size: 10.8, leading: 1.295, gap: 0, indent: false, hyphens: false })); y += l * L + 1.3; } }); return o; };
 export default [
   fol('Next month: Egypt'),
@@ -30,7 +30,7 @@ export default [
   set('Issue 2', 10, 350 - D, 132, 12, 27, { color: RED }),
   text(['Sixteen big pages of true stories, with a map to pin up. After Egypt come Ireland, Mexico, Iceland, Italy, Peru, India, Kenya and China. Every issue is made to be kept. Ask for the next one where you found this one.'], 10, 364 - D, 132, 32, 1, { size: 14, leading: 1.31 }),
   note('ALSO NEXT MONTH', 154, 288 - D, 100, 6, { color: RED, size: 10 }),
-  set('He wrote to his wife to make peace with her. She was dead.', 154, 295 - D, 168, 32, 27, { leading: 1.08 }),
+  set('You are invited to dinner tomorrow at nine. The table belongs to a god.', 154, 295 - D, 168, 32, 27, { leading: 1.08 }),
   set('The war lasted six days. It left fourteen ships in a lake for eight years.', 154, 328 - D, 168, 32, 27, { leading: 1.08, color: RED }),
   set('“Brewing beer”: a scribe’s list of why the men stayed at home.', 154, 361 - D, 168, 32, 27, { leading: 1.08 }),
   rule(10, 385.5, 312),

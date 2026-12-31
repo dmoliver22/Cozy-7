@@ -4,7 +4,7 @@ import json, math, re, sys, numpy as np
 from PIL import Image, ImageFilter
 from n08_proj import W, H, HERE
 SRC, O = sys.argv[1:3]; K, C, R = '#141211', '#faf4e6', '#B5121B'; D = json.load(open(HERE + '/geo/sea.json'))
-STOP = [(183,370),(192,334),(174,350),(162,343.5),(174,331),(161,330.5),(213,302),(219,276),(294.7,283.5),(308,280.5),(337,262),(352.5,231),(346,219),(370,186),(386,131.5),(389,248),(354,248),(365,253),(359,266),(352,281),(367,283),(388,277),(371,268),(382.5,262.5)]
+STOP = [(183,370),(192,334),(174,350),(162,343.5),(174,331),(161,330.5),(213,302),(219,276),(294.7,283.5),(308,280.5),(337,262),(352.5,231),(346,219),(370,186),(386,131.5),(389,248),(354,248),(365,253),(359,266),(352,281),(367,283),(388,277),(374,257.5),(385.5,263)]; TOKYO = (371.6,269.8)                                                      # 23 and 24 are both in Tokyo, less than a millimetre apart: a dot in the true place, a line to each
 CW, CH = 57, 45; CARD = [(192 + 59*(i % 2) + 141*(i // 4), 353 + 47*(i % 4 // 2), CW, CH) for i in range(8)] + [(136 + 59*(i % 3), 108 + 47*(i // 3), CW, CH) for i in range(6)] + [(452 + 63.4*(i % 3), 259 + 47*(i // 3), 61.2, CH) for i in range(9)] + [(452, 400, 188, CH)]
 START = (182, 396); RD = 4.7
 ln = lambda p, w=.7, c=K, z='', f='none': f'<path d="M' + 'L'.join(f'{x:g} {y:g}' for x, y in p) + f'{z}" fill="{f}" stroke="{c}" stroke-width="{w}" stroke-linejoin="round" stroke-linecap="round"/>'
@@ -48,7 +48,7 @@ def board(s):                                                                   
     return (y > 320 and x > 110) or (y > 255 and x > 137) or (x > 220 and y > 180) or (355 < x < 398 and 0 < y < 110)
 LAND = re.findall(r'M[^M]+', D['land']); BLACK = ''.join(s for s in LAND if board(s)); WHITE = ''.join(s for s in LAND if not board(s))
 o = [f'<rect width="{W}" height="{H}" fill="#fff"/>'] + [f'<path d="{r}" fill="none" stroke="{K}" stroke-width=".2"/>' for r in D['rings']] + [f'<path d="{WHITE}" fill="#fff" stroke="{K}" stroke-width=".55" stroke-linejoin="round"/><path d="{BLACK}" fill="{K}"/>'] + [f'<path d="{q}" fill="#fff"/>' for q in D['lakes']]
-o += [f'<path d="{d}" fill="none" stroke="#fff" stroke-width="2.4"/><path d="{d}" fill="none" stroke="{R}" stroke-width="1.3"/>'] + [ci(*START, 6.4, '#fff', R, 1.1)] + [ci(x, y, RD if i < 23 else 6.2, R, '#fff', .8) for i, (x, y) in enumerate(STOP)]
+o += [f'<path d="{d}" fill="none" stroke="#fff" stroke-width="2.4"/><path d="{d}" fill="none" stroke="{R}" stroke-width="1.3"/>'] + [ln([TOKYO, STOP[i]], .7, '#fff') for i in (22, 23)] + [ci(*TOKYO, 1.7, R, '#fff', .7), ci(*START, 6.4, '#fff', R, 1.1)] + [ci(x, y, RD if i < 23 else 6.2, R, '#fff', .8) for i, (x, y) in enumerate(STOP)]
 for i, (x, y, w, h) in enumerate(CARD): o.append(rc(x, y, w, h, '#fff', K, .55) + ci(x+7.2, y+7.2, RD, R, 'none', 0) + f'<g transform="translate({x+w-14.6} {y+1.7}) scale(.87)">{I(i+1)}</g>')
 o += [rc(0, 0, 236, 102, R), rc(6, 353, 102, 92, '#fff', K, .55), rc(516, 62, 124, 131, '#fff', K, .55), rc(452, 201, 188, 53, '#fff', K, .55)]
 for s, x in (('L', 0), ('R', 322)): open(f'{O}/n08-board-{s}.svg', 'w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{x} 0 322 {H}" width="1932" height="2682">{"".join(o)}<path d="M{x} .3 H{x+322} M{x} {H-.3} H{x+322} M{.3 if s == "L" else W-.3} 0 V{H}" stroke="{K}" stroke-width=".6" fill="none"/></svg>')

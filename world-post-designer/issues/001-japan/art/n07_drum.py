@@ -21,7 +21,9 @@ print('dots', n, [len(l) for l in L]); W, H = 296, 5 * 2 + 2 * LH + 2 * DY
 open(O + '/n07-braille.svg', 'w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H:.1f}" width="{W*8}" height="{H*8:.0f}">{"".join(o)}</svg>')
 # --- the drum: 140 x 200 mm
 rng = random.Random(1953); o = []; CX, CY, RR = 68, 122, 55
+LX, LY = 101, 3                                                                                                             # the pan lid, on a stand that goes down behind the drum
 def line(p, w, c=K, extra=''): o.append(f'<polyline points="{" ".join(f"{x:.2f},{y:.2f}" for x, y in p)}" fill="none" stroke="{c}" stroke-width="{w}" stroke-linecap="round" stroke-linejoin="round" {extra}/>')
+line([(LX, LY + 6), (LX, CY - 40)], 2); [line(p, 2) for p in ([(LX - 9, 48), (LX + 9, 48)],)]
 for s in (-1, 1): line([(CX + s * 30, CY + 44), (CX + s * 47, CY + 68)], 3.4)                                                    # feet
 o.append(f'<circle cx="{CX}" cy="{CY}" r="{RR + 6}" fill="{K}"/><circle cx="{CX}" cy="{CY}" r="{RR + 3.6}" fill="{C}"/><circle cx="{CX}" cy="{CY}" r="{RR + 2.6}" fill="{K}"/><circle cx="{CX}" cy="{CY}" r="{RR}" fill="#fff"/>')
 for i in range(10):                                                                                                         # the hooks on the hoop
@@ -51,10 +53,11 @@ for x, y, r in ((CX + 38, CY - 6, 2.4), (CX - 38, CY - 28, 1.9), (CX - 4, CY + 4
 o.append('</g>')
 def cane(x0, y0, x1, y1):                                                                                                    # a worn-out white cane
     line([(x0, y0), (x1, y1)], 5); line([(x0, y0), (x1, y1)], 3.7, '#fff'); q = .13; xa, ya = x0 + (x1 - x0) * q, y0 + (y1 - y0) * q; line([(x0, y0), (xa, ya)], 5); f = .9; line([(x0 + (x1 - x0) * f, y0 + (y1 - y0) * f), (x1, y1)], 3.7, R)
-cane(139, 60, 84, 118); cane(8, 54, 50, 112)
-line([(108, 74), (108, 40)], 1.6); o.append(f'<ellipse cx="108" cy="34" rx="29" ry="7.4" fill="{K}"/><ellipse cx="108" cy="33" rx="26.4" ry="5.6" fill="{C}"/><ellipse cx="108" cy="32.4" rx="13" ry="2.7" fill="none" stroke="{K}" stroke-width=".5"/><path d="M103 32 q0 -8 5 -8 q5 0 5 8 z" fill="{K}"/>')     # the pan lid
+cane(140, 30, 86, 117); cane(5, 22, 50, 112)
+o.append(f'<g transform="rotate(-7 {LX} {LY})"><ellipse cx="{LX}" cy="{LY}" rx="34" ry="8.6" fill="{K}"/><ellipse cx="{LX}" cy="{LY - 1.2}" rx="31" ry="6.5" fill="{C}"/><ellipse cx="{LX}" cy="{LY - 1.9}" rx="15.5" ry="3.1" fill="none" stroke="{K}" stroke-width=".5"/><path d="M{LX - 6} {LY - 2.4} q0 -9.5 6 -9.5 q6 0 6 9.5 z" fill="{K}"/></g>')     # the pan lid
 o.append(f'<path d="M54 189 L88 189 L85 197 L51 197 Z" fill="{C}" stroke="{K}" stroke-width="1"/><path d="M51 197 L85 197 L85 199.4 L51 199.4 Z" fill="{K}"/>')        # the fish-cake board
 for i in range(4): line([(56 + i * 1.0, 190.6 + i * 1.6), (84 - i * .4, 190.8 + i * 1.6)], .25)
 line([(69, 188), (69, CY + 50)], 1.6); line([(69, CY + 50), (69, CY + 43)], 5.4)
-line([(7, 199), (33, 158)], .5); o.append(f'<circle cx="33" cy="158" r="1" fill="{K}"/>')                                   # leader to the sacks
-open(O + '/n07-drum.svg', 'w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 20 144 181" width="1152" height="1448">{"".join(o)}</svg>')
+for p in ([(7, 203), (33, 158)], [(68, 203), (68, 194.5)], [(36, 3), (71, 6.6)], [(29, 33), (13.5, 37)]):                         # the leaders: sacks, board, lid, canes
+    line(p, .5); o.append(f'<circle cx="{p[1][0]}" cy="{p[1][1]}" r="1.1" fill="{K if p[1][0] != 13.5 else R}"/>')
+open(O + '/n07-drum.svg', 'w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -14 144 218" width="1152" height="1744">{"".join(o)}</svg>')

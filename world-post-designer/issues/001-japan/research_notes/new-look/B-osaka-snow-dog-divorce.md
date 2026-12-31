@@ -644,3 +644,20 @@ Two of the five searches: **no Commons file name found.** Via search: Tokyo Nati
 4. Is the frontispiece of 1920 the Osaka Castle portrait?
 5. The Koga PDFs sasikae.pdf and 231122-4.pdf were not opened.
 6. The date of the crucifixion: 4 or 5 November 1838 (the new moon fell near midnight). Print "November 1838".
+
+---
+
+# Third round (31 December 2026): how Kane's case ended
+
+**The end is known. R1 above is out of date: do not print "nobody knows what became of her".** Hozumi (1942) had only the papers he prints. Takagi Tadashi 高木侃 followed the case further.
+
+| What | Source | Read? |
+|---|---|---|
+| The commissioner of temples and the town magistrate bargained over handing her over; the divorce went through; she got off with a light punishment; after that, "it is said", she spent two years in the temple. The article tells both sides and says nobody can now know who was right. He also said that she had sent a false letter, saying she had become a nun in Echigo | Waraku web, 253505, which lists Takagi, 三くだり半と縁切寺 (1992) among its sources | **read in full** (dl-Q/w1.html) |
+| The magistrate argued that the temple's law does not take in offenders, and the commissioner gave way. Tōyama let the old affair rest, because it had been settled between the parties. She was punished ("probably manacles"), then handed over to Tōkeiji and kept there for 24 months. It counts as a divorce under temple law | encyclopedia article on the temple, citing Takagi 2011, pp. 25–26 | seen through two searches, sentences quoted; page itself not reachable |
+| The temple refused at first to hand her over; then she was handed over, lightly punished, and divorced; the temple asked for her back with the husband's signed letter; free after two years | Asian Social Science 12/8 (2016), "Research on Temple' Role in the Divorce of Edo Japan" | seen through two searches; page not reachable |
+| **What the temple could do in general:** the wife stays 24 months (counted as three years), and in return the temple makes the husband hand over the letter | Kotobank, 縁切寺; the temple's own site on the 寺法書 and the 寺法離縁状 | seen through a search, sentence quoted |
+
+**May say:** the magistrate wanted her and got her; he let the old affair rest, because it had been settled; a light punishment; two years in the temple; divorced. **May not say:** manacles (a guess of Takagi's), why she was punished, who had told the truth, what she did afterwards.
+
+**The two statements in the first person.** Both are in the first person in the original (わたくし, 私). Page 6 prints them shortened, in our own translation, from Hozumi pp. 97–101 and 105–107, read again from the scans for this.

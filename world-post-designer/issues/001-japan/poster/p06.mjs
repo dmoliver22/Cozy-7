@@ -1,30 +1,35 @@
-import { fol, head, deck, set, text, note, pic, rule } from '../../../scripts/poster-kit.mjs';
-// Sources: research_notes/new-look/B, story 4, R1 and R3. The papers of the temple Tōkeiji, printed in Hozumi Shigetō, 離縁状と縁切寺 (1942, NDL 1267423), pp. 96–108, read. How the temple worked: Kukita Kazuko, 武士の離縁と駈込 (Meiji University, 1992), p. 29, read; Hozumi pp. 102–104, and pp. 122–125 for Rei of Kanda (1843), read. The outcome is not recorded.
-// Never print his charge without her denial, nor her charge as proven. His "fourth month" has no year. Hozumi's own prose: paraphrase only. The temple's words and the letter of about 1805 are free.
+import { fol, head, deck, set, text, note, pic, RED } from '../../../scripts/poster-kit.mjs';
+// Sources: research_notes/new-look/B, story 4, R1 and the third round. Both statements: Hozumi Shigetō, 離縁状と縁切寺 (1942, NDL 1267423), pp. 97-101 (hers) and 105-107 (his), read; both are in the first person there; shortened, our translation. The seven things: p. 101.
+// The end: Takagi Tadashi (1992, 2011), through Waraku web 253505 (read), an encyclopedia and a paper of 2016 (searches). The temple's law, 24 months: Kotobank and the temple's own site (search).
+// Never print his charge without her denial, nor her charge as proven. Not "manacles", not why she was punished, not who was right. His "fourth month" has no year.
+const T = { size: 15.8, leading: 1.35 };
 export default [
   fol('Make up your own mind.'),
   head(['She says she sent him her hair.', '=He says she took his robe.'], 10, 17.5, 312, 78, { leading: .98 }),
-  deck('In 1850 only a husband could write the letter that ended a marriage. But a wife who wanted hers could run to a temple in Kamakura.', 10, 73, 312, 18, 21, { leading: 1.14 }),
+  deck('She wanted a divorce. In 1850 only a husband could write one. But a wife could run to a temple.', 10, 74, 312, 12, 22, { leading: 1.14 }),
   pic('n06-hair', 118, 90, 100, 374),
   set('She says', 10, 96, 110, 18, 46, {}),
-  note('Kane, about 21, to the temple in Kamakura. 24 November 1850.', 10, 114.5, 106, 11, { size: 11.4 }),
-  text(['She was given to Kanjirō in 1847. He did not stay at home. He went to prostitutes, pawned her clothes, spent the money, and sent her to her father for more.',
-    'When she said that she could not ask again, “he grew angry and beat me about the head with whatever came to hand, his clog or anything else.” He told her to go and sell herself. She would not.',
-    'In the summer of 1849 she left “in nothing but my unlined robe” and ran to her uncle. To make Kanjirō give her up, she cut off her hair, gathered up her combs and her hairpins, and sent it all to him. It did not work.',
-    'She has written down the seven things that he pawned. Two striped silk robes, a black sash, a brocade sash, two hairpins and a mirror. She took nothing of his.',
-    '“As for me, I have never offended against a woman’s way.”',
-    'She signed with the mark of her fingernail.'], 10, 129, 116, 186, 1, { size: 15.8, leading: 1.36 }),
+  note('Kane, about 21, to the temple in Kamakura. 24 November 1850.', 10, 114.5, 106, 11, { size: 11.4 }),
+  text(['I became Kanjirō’s wife three years ago. He was for ever going to prostitutes, and he did not stay at home. I went to my father in my trouble, and he sent us money and rice. Then my husband pawned my clothes, spent the money, and told me to go and ask for more.',
+    'When I would not, he grew angry and beat me about the head with whatever came to hand, his clog or anything else. I knew that he had a short temper, and I bore with it. But he told me again and again to go out and work as a prostitute.',
+    'Last summer I left in nothing but my unlined robe, and went to my uncle. I wanted Kanjirō to give me up. So I cut off my hair, put my combs and my hairpins with it, and had it sent to him.',
+    'It did not work. Others have tried to settle it, and still I am not divorced. I took no money from his house, and nothing else.',
+    'As for me, I have never offended against a woman’s way. I beg you, in your mercy, to let me be divorced.'], 10, 129, 116, 186, 1, T),
   set('He says', 212, 96, 110, 18, 46, {}),
-  note('Kanjirō, her husband, to the magistrate in Edo, today’s Tokyo. 2 January 1851.', 212, 114.5, 106, 11, { size: 11.4 }),
-  text(['He saw that his wife was on intimate terms with the matchmaker’s nephew. Then the two of them ran away.',
-    'Six men sat down and settled it. She came back, with a letter of apology that the nephew and five others had sealed. Two of her things were at the pawnbroker’s, and he paid for them himself that same night.',
-    'The next morning he went out on business. When he came home she was gone. The key to the cupboard was gone too, and his money, and his own lined robe of Yūki silk. So was the letter of apology.',
-    'He is suing the nephew. He wants his wife back.',
-    'He does not mention the hair.'], 212, 129, 110, 160, 1, { size: 15.8, leading: 1.36 }),
-  set('The temple says', 212, 251, 110, 18, 46, {}),
-  text(['It has sent for both families. Both answer that they will come when the magistrate has decided.', 'When a wife called Rei ran here in 1843, the temple tried to talk her into going home. She would not listen, so her father had to go and bargain with her husband.'], 212, 273.5, 110, 54, 1, { size: 15.8, leading: 1.36 }),
-  set('The judge says', 212, 332, 110, 18, 46, {}),
-  note('Her father answered, and told it as she does. There the papers end. There is no judgment in them and no letter of divorce, and they do not say what became of her.', 212, 440, 106, 18, { size: 11.4 }),
+  note('Kanjirō, her husband, to the magistrate in Edo, today’s Tokyo. 2 January 1851.', 212, 114.5, 106, 11, { size: 11.4 }),
+  text(['I have gone to law to get my wife back.',
+    'I saw that Kane was on intimate terms with Kinjirō, the matchmaker’s nephew. Then the two of them ran away. Six men stepped in. I was given back the things that she had taken, and a letter of apology with their seals on it.',
+    'Two things of her own were missing. They were at the pawnbroker’s. That same night I paid, and got them back for her.',
+    'The next morning I went out on business. When I came home, Kane was not there. I grew uneasy and searched the house. The key that I had given her was nowhere to be seen. She was gone, and so were my coins, the letter of apology, and my own lined robe of Yūki silk.'], 212, 129, 110, 142, 1, T),
+  set('He does not mention the hair.', 212, 260, 110, 9, 21, { color: RED }),
+  set('The temple says', 212, 277, 110, 18, 46, {}),
+  text(['It has a law of its own. If she stays for two years, he must write the letter.'], 212, 299, 110, 28, 1, T),
+  set('The judge says', 212, 322, 110, 18, 46, {}),
+  text(['Hand her over. The temple refused, and in the end gave way. But the magistrate let the old affair rest, because it had been settled once already. He gave her a light punishment, and then he gave her back.'], 212, 344, 110, 44, 1, T),
+  set(['She stayed', 'her two years,', 'and she got', 'her divorce.'], 212, 386, 110, 54, 35, { leading: 1.04 }),
+  text(['Which of them had told the truth, nobody can say.'], 212, 440, 110, 17, 1, T),
+  note('Both statements are shortened. The translation is ours.', 212, 459, 106, 5, { size: 9.6 }),
+  note('With her statement came a list of seven things that he had pawned: two striped silk robes, a black sash, a brocade sash, two hairpins and a mirror. She signed with the mark of her fingernail.', 10, 309, 106, 24, { size: 11.4 }),
   pic('n06-letter', 10, 372, 88, 92),
-  note('What she needed: three and a half lines. A husband sent these words to another wife in about 1805. “For reasons of my own I now part from you. Whomever you marry from now on, I have no objection whatever.” (Lettering ours.)', 10, 324, 100, 44, { size: 11.4 }),
+  note('What she needed: three and a half lines. The half is in red. Another husband gave his wife these words in about 1805. “For reasons of my own I now part from you. Whomever you marry from now on, I have no objection whatever.” (Lettering ours.)', 10, 337, 106, 32, { size: 11.4 }),
 ];
