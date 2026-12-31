@@ -6,24 +6,24 @@ import { set, text, RED, INK } from '../../../scripts/poster-kit.mjs';
 // Not to say: every town got a map; the first chocolate; "Tarascan" as their name; Farfan a democrat.
 const T = JSON.parse(readFileSync(new URL('./n08-towns.json', import.meta.url)));
 export const V = [
-  ['Fresnillo', 'Two peoples here used to fight over their borders and their food. Then we came, wrote the Spanish miners. “Since we entered they are friends, and have joined together to do us harm.”'],
+  ['Fresnillo', 'Two peoples here used to fight over their borders and their food. Then we came, wrote the Spanish miners. “Since the Spaniards entered they are friends, and have joined together to do us harm.”'],
   ['Tlaltenango', 'In the old days we lived longer, and healthier, because we were not worked as we are worked now. In that time people went about their own pleasures.'],
   ['Tamazula', 'On the hills the priests gave boys’ hearts to a voice. It told them to be strong. People were coming with heads of iron, and horses. Then it would go, and it would be another world.'],
   ['Pátzcuaro', 'When Cortés came, our king went to see him dressed in rags, with a hundred men behind him carrying gold and silver. The Mexicans, his old enemies, looked at his feet and named him Old Sandal.'],
-  ['Cuitzeo', 'We were Purépecha. But in a battle one of us lost his father-in-law, and ran about calling him: “Tarascue! Tarascue!” The Spaniards took it for our name. They have called us Tarascans ever since.'],
+  ['Cuitzeo', 'We were Purépecha. But in a battle one of us lost his father-in-law, and shouted that word: “Tarasco! Tarasco!” The Spaniards took it for our name. They have called us Tarascans ever since.'],
   ['Querétaro', 'When the women cut a maguey they sprinkle its first juice on the fire and on the hinges of the door, a scribe wrote, and say: “Let my husband not weary me, let my husband not weary me.”'],
-  ['Huejutla', 'People came to our lord from twenty and thirty leagues away to ask on what day it would rain. He named the day, and told them to sow. They say he was never wrong.'],
-  ['Tetela', 'Why do so many die? “It is a secret of God,” wrote the Spaniard who had to ask. Others blamed the work: the sick were too tired to resist. Beside each of the last thirteen questions he wrote the same word: blank.'],
+  ['Huejutla', 'People came to our chief from twenty and thirty leagues away to ask on what day it would rain. He named the day, and told them to sow. He was never wrong.'],
+  ['Tetela', 'Why do so many die? “It is a secret of God,” wrote the Spaniard who had to ask. Others blamed the work: the sick were too tired to resist. Beside thirteen questions, one after another, he wrote the same word: blank.'],
   ['Tepoztlán', 'If three or four of us died, we used to call it a great plague. We went naked, slept on the ground and bathed twice a day. Now we wear shirts and sleep in beds, and the wind touches us, and we die.'],
   ['Ajuchitlán', 'God made a man and a woman of clay. They went to bathe, and came apart in the water. So he made them again, of ash and metals, and sent them back to the river, and they held. From those two the world began.'],
-  ['Ayutla', 'A man who disobeyed his captain was put in the front line. If he fought badly he was killed. If he fought well they said: “He is right not to obey, for he is a very brave man.”'],
-  ['San Pablo Coatlán', 'The first sickness was fear, because the people from the sky had come. Before that this town had as many people as three deer have hairs.'],
-  ['Huatulco', 'We all began to die because they parted us from our gods, who used to tell us what to do to get well. No map was sent. In the whole country there was nobody who could make one.'],
-  ['Santa María', 'Why are we so few? Before, a man had ten or twelve wives. Now he has one. We drink a very healthy thing, hot, made of maize and cacao. We call it chocolate.'],
+  ['Ayutla', 'A man who disobeyed his captain was sent to the war. If he fought badly he was killed. If he fought well they said: “He is right not to obey, for he is a very brave man.”'],
+  ['San Pablo Coatlán', 'The first sickness came of fear, because the people from the sky had come. Before that this town had as many people as three deer have hairs.'],
+  ['Huatulco', 'We all began to die because they parted us from our gods, who used to tell us what to do to get well. No map was sent. Nobody in all that land could make one, wrote the Spaniard.'],
+  ['Santa María', 'Sickness took most of us. Why do we not grow again? Before, a man had ten or twelve wives. Now he has one. We drink a very healthy thing, hot, made of maize and cacao. The Spaniards drink it too, and call it chocolate.'],
   ['Tekit', 'We had a god for everything. When a hunter killed a deer he smeared the god’s face with the blood. When he killed nothing he went home, broke the god and kicked it, “saying that it was not a good god”.'],
-  ['Tulum', 'The village is called Tomorrow, or Morning. There is a building like a fortress, of well-cut stone, and nobody living can say who made it, or for what. We fish. There is never enough bread.'],
-  ['Dzonot', 'Before the Spaniards came we lived as we pleased, always in feasts, dances and weddings. Then our houses were burned and our fruit trees cut down. “I believe it,” wrote the Spaniard, “for I saw it.”'],
-  ['Kampocolché', 'They have been made so sad by all that was taken from them that they let themselves die of the thought. That is the reason they give, wrote Juan Farfán, who had helped to conquer them. And it may be so, “for freedom is a great thing”.'],
+  ['Tulum', 'The village is called Tomorrow, or Morning. There is a building like a fortress, of well-cut stone, and nobody living can say who made it, or for what. They fish, wrote the Spaniard who answered, and there is never enough bread.'],
+  ['Dzonot', 'Before the Spaniards came we lived as we pleased, always in feasts, dances and weddings. Then they burned our houses and cut down our fruit trees, to make us move, and we died of sorrow. “I believe it,” wrote the Spaniard, “for I saw it.”'],
+  ['Kampocolché', 'They have been made so sad by the loss of their feasts, their many wives and their gods that they let themselves die of the thought. That is the reason they give, wrote Juan Farfán, who had helped to conquer them. And it may be so, “for freedom is a great thing”.'],
 ];
 const S = 14, LD = 1.29, HH = 18.5;
 // columns: x, y, width, voices, gap, size

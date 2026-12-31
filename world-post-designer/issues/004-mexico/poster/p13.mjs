@@ -9,7 +9,7 @@ const ITEMS = [
   ['8 March', '“Beno wants you to send him some postage stamps, because all the children here have their collections, and they have asked him for one of Mexico.”'],
   ['16 March', '“Since my children died I dream of them every night, some nights of one and some nights of the other, so that not even asleep do I rest . . . Sometimes, when I am alone, I call them. I say their names.”'],
   ['He writes the same day', '“Only one grave illness is attacking me, and there is no cure for it: the sixty that I shall turn in eight days.”', 1],
-  ['28 March, after a party at the White House', '“You will see in the Herald that I was elegantly dressed, with many diamonds. It is not true. All my elegance was a dress that you bought me in Monterrey . . . Try to send a person who can think.” (He had sent two men to raise money.) “Carbajal’s boys, I think, are not even related to the people who invented gunpowder . . . I have taken up enough of your time with my foolishness, which will go in at one ear and out at the other.”'],
+  ['28 March, after a party at the White House', '“You will see in the Herald that I was elegantly dressed, with many diamonds. It is not true. All my elegance was a dress that you bought me in Monterrey . . . Try to send a person who can think.” (She meant two envoys of his. One had brought his sons.) “The boys too, I think, are not even related to the people who invented gunpowder . . . I have taken up enough of your time with my foolishness, which will go in at one ear and out at the other.”'],
   ['13 April', '“Do not trouble about the illness that threatens you. I too have turned forty, and well and truly turned, for it shows on me everywhere.”'],
   ['11 July', '“You know that I am not afraid of the road or of anything, and what I want is to be with you.”'],
   ['11 January 1867', '“Every day that passes seems to me a century.”'],
@@ -22,9 +22,9 @@ console.log('p13 last column', c, 'ends', y.toFixed(1));
 export default [
   fol('The president’s wife, in her own words'),
   pic('m13-shirt', 10, 18, 312, 447),
-  head(['“What size are your shirts?”', '=she wrote to the president.'], 18, 21, 296, 58, { color: WHITE, leading: .99, align: 'center' }),
-  note(['Here the number', 'was unpicked.'], 240, 88, 62, 12, { size: 10.4, color: CREAM }),
-  text(['A French army had taken Mexico’s capital, and President Benito Juárez was governing from the far north. Margarita Maza, his wife, was in New York with the children. Two of the boys had died within nine months.'], 37, 190, 116, 34, 1, { size: 13.4, leading: 1.3, indent: false, gap: 0 }),
-  text(['In July 1867 the French were gone, and an American steamer brought her into the harbour of Veracruz by moonlight. They had three and a half years. When she died, on 2 January 1871, the president himself laid her in the coffin.'], 179, y + 7, 116, 60, 1, { size: 17.4, leading: 1.33, indent: false, gap: 0 }),
+  set(['What size are your shirts?', 'The president could not say.'], 14, 22, 304, 57, 72, { color: WHITE, leading: 1.0, align: 'center' }),
+  note(['Here the number', 'was taken off.'], 240, 88, 62, 12, { size: 10.4, color: CREAM }),
+  text(['A French army had taken Mexico’s capital, and President Benito Juárez was governing from the far north. Margarita Maza, his wife, was in New York with the children. Two of the boys had died, eight months apart.'], 37, 190, 116, 34, 1, { size: 13.4, leading: 1.3, indent: false, gap: 0 }),
+  text(['In July 1867 the French were gone, and an American steamer brought her into the harbour of Veracruz by moonlight. They had three and a half years. When she died, on 2 January 1871, the president himself, the papers said, laid her in the coffin.'], 179, y + 7, 116, 60, 1, { size: 17.4, leading: 1.33, indent: false, gap: 0 }),
   ...out,
 ];
