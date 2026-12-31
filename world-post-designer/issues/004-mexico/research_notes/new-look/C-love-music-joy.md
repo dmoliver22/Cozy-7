@@ -2,7 +2,9 @@
 
 ## Method and limits
 
-METHOD_PLACEHOLDER
+Requests through get.sh: 47 of 50 (one of them my own mistake: a guessed Olympedia number that led to another athlete). WebSearches: 19 (the brief allowed "about 16"; I went three over), four of them "extended". WebFetch: every page I tried failed, because that tool does not know the hosts; nothing in these notes comes from it.
+Read in full or in the relevant parts: four UNAM theses on Bustos and Peralta, two smaller ones on Rosas's music, three INAH articles, one Mazatlán article, the Royal Society's Krakatoa report (part IV), the Juárez-Maza letters, the funeral booklet of 1871, two Time articles, two Olympedia pages, one Chicago score of 1892. I looked at the inscription on Bustos's self-portrait, at the music and at the portraits myself.
+Not done: no Commons page was opened (not allowed), so **no licence page and no pixel size of a Commons file has been read by me**. No freshness search was made for Margarita Maza beyond one query.
 
 Tags: [primary] [institutional] [scholarly] [press] [Wikipedia-only] [enthusiast] [from memory]; "via search" = I saw only a search summary, so it is a lead and not a source. All translations from Spanish are mine unless I say otherwise.
 
@@ -174,7 +176,7 @@ Nobody close. Be fair to Montiel: his friends loved him; some of today's Mazatl�
 - **HE KEPT HER DRESSES FOR NINETEEN YEARS, ONE OPERA A MONTH** (the love-story angle; my choice)
 
 ### 9. A face, a document, a place
-Cartes de visite of the 1860s-70s by Cruces y Campa (Antíoco Cruces and Luis Campa) and by Manuel Rizo of Puebla, who once printed 400 copies in 24 hours [press of 1866 in BIVIÁN 2014 note 103]. Free by age; which file is good has still to be found (Commons, INAH Fototeca; not searched on Commons). José Guadalupe Posada drew the company in Aguascalientes or León [BIVIÁN 2014, near p. 262: to be looked at]. The theatre at Mazatlán stands. The paper could draw: the table edge with a keyboard chalked on it; a rail of costumes with twelve months under them.
+Cartes de visite of the 1860s-70s by Cruces y Campa (Antíoco Cruces and Luis Campa) and by Manuel Rizo of Puebla, who once printed 400 copies in 24 hours [press of 1866 in BIVIÁN 2014 note 103]. Free by age. **The one to look for:** a seated half-length in a dark dress with a long string of beads and hands folded, looking past the camera with a tired, amused mouth: "Fot. Andrés Martínez y Ca., c. 1870-80", which BIVIÁN 2014 p. 205 credits to Wikimedia Commons (file name and size not seen; the thesis copy is only 266 x 379 px). It is a real face, unflattered, and could carry a page. The same thesis shows the company at Puebla in 1866 with her in the middle (Manuel Rizo, p. 45), a studio portrait (p. 107) and the oval portrait and nineteen picture covers of the *Álbum musical* of 1875 (pp. 153, 181-185): lithographs, free, handsome. José Guadalupe Posada drew the company in Aguascalientes or León [BIVIÁN 2014, near p. 262: to be looked at]. The theatre at Mazatlán stands. The paper could draw: the table edge with a keyboard chalked on it; a rail of costumes with twelve months under them.
 
 ---
 
@@ -231,10 +233,10 @@ None. The towns of Santa Cruz (now called Juventino Rosas), Cuautepec and Contre
 - The docker's words (CAMPOS, d. 1945; Anales, 1930s: copyright uncertain in Mexico; quote briefly): *"Mira, hijo, los restos de un hombre del pueblo, de humilde condición como nosotros, que supo distinguirse para honrar a su Patria..."*
 - "todavía estaba debiendo seis pesos noventa centavos".
 - **The receipt's exact words: NOT obtained.** The search summaries disagree in small things.
-- **The tune, first strain, G major, 3/4** (d = the D above middle C's octave; small letters = the upper octave). Read from the melody line of Daniel García Blanco's guitar arrangement in thesis 0607510, printed p. of bar 23 ff.; the harmony agrees with the "Valse 1" of the Chicago edition of 1892 (six bars of G, then D7):
-  `B - - | A# B d | g - - | g f# g | a g f# | g B d | f# - - | f# . . | c - - | B c d | f# - - | f# e# f# | g f# e# | f# c e | B - - | B . . |`
+- **The tune, first strain, G major, 3/4** (capitals = A sharp and B just above middle C; small letters = the C above that and upwards). Read from the melody line of Daniel García Blanco's guitar arrangement in thesis 0607510, from bar 23 (PDF pp. 78-79); the harmony agrees with the "Valse 1" of the Chicago edition of 1892 (six bars of G, then D7):
+  `B - - | A# B d | g - - | g f# g | a g f# | g B d | f# - - | f# . . | c - - | B c d | f# - - | f# e# f# | g f# e# | f# c f# | B - - | B . . |`
   (each letter a crotchet; `X - -` = dotted minim; `. .` = rests; the g, f# and B at bars 3-4, 7-8, 11-12, 15-16 are tied over.)
-  **Before printing it big, check it against the first edition (Wagner y Levien, 1888, plate W. y L. 76, on IMSLP) or the Toronto edition below.** Melody free worldwide (died 1894, published 1888).
+  I enlarged bar 14 to be sure: the arrangement prints f# c f#; other versions may have another third note. **Before printing it big, check it against the first edition (Wagner y Levien, 1888, plate W. y L. 76, on IMSLP) or the Toronto edition below.** Melody free worldwide (died 1894, published 1888).
 
 ### 8. Headlines
 - **YOU KNOW THIS TUNE. YOU DO NOT KNOW HIS NAME.**
@@ -247,3 +249,140 @@ None. The towns of Santa Cruz (now called Juventino Rosas), Cuautepec and Contre
 - CAMPOS prints photographs of the last violin and of old Fidencio Carvajal playing the other one (INAH, 1930s: not free). The paper may draw the violin at its real size (a full-size violin is about 590 mm long, so it runs corner to corner on the page).
 
 ---
+# 4. MARGARITA MAZA: the president's wife who wrote what she thought
+
+**Feeling: 9/10.** Tenderness with teeth: you laugh at line three and cannot swallow at line six.
+**The line for the dinner table:** "Her husband was the president of a government that fitted in a few carriages. She was in New York with the children, and wrote to him: stop sending me these useless men, they are no relations of whoever invented gunpowder. And what size are your shirts?"
+**What fills the page:** **the page told by her**, in her own words, dates down the margin, with her photograph. Second idea: one line of hers, huge: *"dime qué número es el de tus camisas"*, "tell me what size your shirts are", and small beneath it his answer.
+
+**The source, and it is a good one:** Patricia Galeana, *La correspondencia entre Benito Juárez y Margarita Maza*, Para Leer en Libertad / Rosa-Luxemburg-Stiftung, October 2014, a book made to be given away; full text on archive.org: https://archive.org/stream/correspiondencia-juarez/Correspiondencia%20Juarez_djvu.txt [scholarly edition of primary letters, read; page numbers below are its pages]. The editor says that the letters were left as she wrote them. She died in 1871 and he in 1872: **both their letters are free everywhere.** The second source is a booklet of the newspaper articles on her death, *Margarita Maza de Juárez. Colección de artículos...*, Mexico, January 1871 [primary, free]: https://archive.org/stream/la-senora-dona-margarita-maza-de-juarez/La%20Se%C3%B1ora%20Do%C3%B1a%20Margarita%20Maza%20de%20Ju%C3%A1rez_djvu.txt
+
+### 1. Fresh?
+**FRESH abroad, KNOWN in Mexico.** English Wikipedia has a short life of her; my one search showed no English page built on the letters. In Mexico there are books, and readings on her bicentenary in 2026 (UNAM's Gaceta, via search).
+
+### 2. The opening moment
+New York, 29 November 1865. She has buried two sons in eight months. Her husband is some 3,000 km away on the Rio Grande [distance from memory], with a French army looking for him. She writes that nothing can help her, and then, without a new paragraph: **"I should like you to send and tell me what size your shirts are, it is on the collar, tell me, so that when somebody goes from here I can send you some, even if it is only six, because I think you can have no clothes left."** And signs: "receive the heart of the **young lady who is about to turn forty**" (p. 41-42). His answer, 5 January 1866, from El Paso: **"My shirts have no numbers, because they were taken off when I sent the collars to be mended. Do not worry. I still have clothes."** (p. 47)
+
+### 3. What happened, in order
+1. Christened in Oaxaca on 29 March 1826 as Margarita Eustaquia, a foundling left "to don Antonio Maza"; the marriage entry calls her his legitimate daughter (pp. 21-22). *("Exp.ta." = expuesta, foundling: my reading of the abbreviation.)*
+2. On 31 July 1843, aged 17, she married the lawyer Benito Juárez, aged 37 by the entry (p. 22).
+3. Twelve children; five died (p. 7).
+4. When Juárez was driven out to New Orleans in the 1850s, she kept the family by selling bread at Etla and knitting children's clothes, and sent him money (p. 8).
+5. In the war of 1858-60 she crossed the mountains to join him with eight children, a month's walk on the road of Cuajimulco, carrying the food (pp. 8, 73).
+6. 13 June 1864, Monterrey, with the French advancing: her last child, Antonio, Toño (p. 9). On 12 August the family left for the United States.
+7. 8 December 1864, about midnight, New York: her son José, "Pepe", seven, died (her letter of 8 December 1865, p. 43).
+8. August 1865: Toño died, a little over a year old (her letters of 29 November and 8 and 13 December 1865, pp. 41-44: "the 10th").
+9. Juárez wrote a heartbroken letter about Pepe to his son-in-law; the family hid it from her (p. 10).
+10. She wrote that it was her fault, that she wept day and night and had thought of death (10 November 1865, pp. 38-39). He answered: "Stop this nonsense and do not heat your head with false suppositions" (p. 47).
+11. She did not believe what men told her. On the news that he would stay president: "I had swallowed that already, ever since I saw that you never answered when I asked" (13 December 1865, p. 44).
+12. Washington, 26 March 1866: she was taken to President Johnson's reception. The New York Herald had her elegant and covered in diamonds. She wrote at once: **not true**: a dress you bought me in Monterrey, and the earrings you gave me on my saint's day; "I tell you this so that nobody says that while you are in El Paso with such miseries, I am here spending on luxury" (28 March 1866, pp. 58-59).
+13. The same letter, the day before her fortieth birthday (by her own count), asks him to remove his envoys (heading 7). Galeana notes that events proved her right about two of the three (p. 14).
+14. 6 April 1866: General Grant's ball. "It was very good ... everything and everywhere reminds me of my children" (7 April, p. 61).
+15. 13 April 1866: living with pious hosts who fasted and counted indulgences, she wrote that she tried to believe and could not. "I envy them ... if I believed that my children were in heaven, I should not suffer as I do" (p. 63).
+16. 8 March 1866: her boy Beno wanted Mexican stamps, "because all the children here have their collections" (p. 55). 3 June: "a gentleman has invited me to go and see a bridge near here" (p. 67). 21 December: slippers for him by a traveller (p. 77).
+17. Summer 1866: she wanted to cross the desert to him: "I am not afraid of the road or of anything" (11 July, p. 71).
+18. 21 December 1866: she would rather go home by Veracruz than through the north, for one reason: **"I myself would be bringing our little boys"**, in their coffins (p. 76).
+19. 14-15 July 1867: the American government steamer *Wilderness* brought her into Veracruz by moonlight; twenty-one guns from the bastion; the crowd in boats; through her veil a reporter guessed "the mark of suffering" (La Concordia, 16 July 1867, pp. 81-83).
+20. **How it ended.** They had three and a half years. She died on 2 January 1871, aged 44 (Galeana and others say 45). No invitations were sent; 2,000 people came. **The President himself laid her in the coffin**, and General Negrete, who had once been a craftsman, is said to have soldered the zinc lid with his own hands (the sentence says "the first" of two generals named, so Negrete by grammar) [press of 1871, in the booklet; also in Galeana]. She was buried in the family tomb at San Fernando, "surrounded by a little garden **that the lady tended personally**" (press of January 1871).
+
+### 4. The three hardest facts
+1. Her letters of 1865-67, dated and printed [primary in a scholarly edition].
+2. Two sons dead within about eight months, 1864-65: her letters and his of 15 and 21 September 1865.
+3. The landing of July 1867 and the funeral of January 1871: newspapers of the day.
+
+### 5. What we may NOT say
+- **"Es muy feo, pero es muy bueno" ("he is very ugly, but he is very good"): NO SOURCE.** I read the whole Galeana collection for her years in the United States and searched the rest of it and the booklet of 1871: it is in neither. Galeana says in passing, without a note, that Margarita "would confess that although don Benito was not good-looking, he was all his life a good companion" (p. 7). **Do not print the line as hers.** The shirts are better, and true.
+- Not "she never saw him for three years" without checking; the paper of 1867 says three years away from Mexico.
+- Not "the boys lie under the garden she tended" as a fact: she *planned* to bring them, a family tomb existed, I did not find the entry for the coffins. This is the one thing to check, for it would be the ending.
+- Not "Auburn, Alabama", as the book has it: Seward's home was Auburn, New York [from memory].
+- **Not "foundling" in a headline**: it rests on one abbreviation.
+- Her thoughts of death: one short line at most, never the whole passage.
+
+### 6. Living people
+Descendants of Juárez exist; nothing here shames anybody. González Ortega, whom she calls a mule, has admirers in Zacatecas: her opinion, in quotation marks.
+
+### 7. Quotations that may be printed (all free; translations mine)
+| Date, page | Her words | Mine |
+|---|---|---|
+| 10 Nov 1865, p. 38 | *"la falta de mis hijos me mata, desde que me levanto los tengo presentes"* | "the want of my children is killing me; from the moment I get up I have them before me" |
+| 15 Nov 1865, p. 40 | *"estos pobres que no hacen más que sufrir conmigo, porque cuando me ven llorar no pueden menos que hacerlo ellos también"* | "these poor children, who do nothing but suffer with me, because when they see me cry they cannot help doing it too" |
+| 29 Nov 1865, pp. 41-42 | *"Yo quisiera que me mandaras decir qué número es el de tus camisas, lo tienen en el cuello, dímelo ... porque creo que ya no debes tener ropa."* | "I should like you to tell me what size your shirts are, it is on the collar, tell me ... because I think you can have no clothes left." |
+| same | *"recibe el corazón de la jovencita que va a cumplir 40 años"* | "receive the heart of the young lady who is about to turn forty" |
+| 13 Dec 1865, p. 44 | *"El que continúes con la presidencia, no me coge de nuevo, porque yo ya me lo tragué desde que vi que no me contestabas nada siempre que te lo preguntaba"* | "That you are staying on as president is no news to me; I swallowed it as soon as I saw that you answered nothing every time I asked" |
+| 16 March 1866, p. 57 | *"todas las noches los sueño, unas noches es a uno y otras a otro"* | "every night I dream of them, some nights of one and some nights of the other" |
+| 28 March 1866, p. 58 | *"toda mi elegancia consistió en un vestido que me compraste en Monterrey"* | "all my elegance consisted of a dress you bought me in Monterrey" |
+| same, pp. 59-60 | *"procura mandar una persona que discurra"* / *"hay aquí una percha de mexicanos que da vergüenza"* | "try to send a person who can think" / "there is a perch of Mexicans here that puts one to shame" |
+| same, p. 60 | *"los muchachos creo no son ni parientes de los que inventaron la pólvora"* | "as for his boys, I think they are not even related to the people who invented gunpowder" |
+| same, p. 60 | *"ya te he quitado bastante tiempo con mis sandeces que te entrarán por un oído y te saldrán por el otro"* | "I have taken up enough of your time with my foolishness, which will go in at one ear and out at the other" |
+| 13 April 1866, p. 62 | *"Yo también he cumplido 40, pero bien cumplidos, porque se me conocen en todo"* | "I too have turned forty, and well and truly turned, for it shows on me everywhere" |
+| 11 July 1866, p. 71 | *"tú sabes que yo no le tengo miedo al camino ni a nada y mis deseos son estar contigo"* | "you know that I am not afraid of the road or of anything, and what I want is to be with you" |
+| 11 Jan 1867, p. 78 | *"Cada día que pasa me parece un siglo"* | "Every day that passes seems to me a century" |
+| **Juárez**, 5 Jan 1866, p. 47 | *"Mis camisas no tienen números porque los quitaron cuando mandé componerles el cuello. No tengas cuidado. Todavía tengo ropa."* | see heading 2 |
+| **Juárez**, 16 March 1866, p. 56 | *"sólo una enfermedad grave me está atacando y es un mal que no tiene remedio: son los sesenta que cumpliré dentro de ocho días"* | "only one grave illness is attacking me, and there is no cure for it: the sixty I shall turn in eight days" |
+
+(The printed text dates some letters oddly: no. 31 is headed El Paso but is hers from New York. She gives her fortieth birthday as in March, and once as in May. Check the wording of the shirts letter against the UNAM edition, Boletín del IIB, if that host opens.)
+
+### 8. Headlines
+- **"WHAT SIZE ARE YOUR SHIRTS?" SHE WROTE TO THE PRESIDENT**
+- **SEND ME SOMEBODY WHO CAN THINK, SHE TOLD THE PRESIDENT**
+- **THE PRESIDENT'S WIFE, IN HER OWN WORDS. NOBODY WAS MEANT TO READ THEM.**
+
+### 9. A face, a document, a place
+- Portraits: she had herself photographed in New York in 1865 (he had received it by November: p. 40), and promised Seward one. The Brady-Handy glass negatives in Washington include a "Mrs. Juarez" [from memory: check], which would be sharp enough for a whole page and free. The Commons file name was not seen by me.
+- Document: her handwriting is in the Archivo Juárez, Biblioteca Nacional de México; no free scan found.
+- Place: the family tomb at the Panteón de San Fernando, Mexico City, stands.
+- Drawing: one shirt, life-size, number missing from the collar. Black, white, and the red of the mending thread. **A shirt collar is about 400 mm round: it fits across our 332 mm page folded, at real size.**
+
+---
+
+# 5. HUMBERTO MARILES and ARETE, the one-eyed horse
+
+**Feeling: 7/10**, triumph first, then a very bad taste. **My advice: not in this issue, or only as a short.**
+
+1. **Fresh?** KNOWN (Wikipedia, Olympics.com, Mexican sports pages, an Italian horse magazine, all via search).
+2. **Opening:** Wembley, 14 August 1948, [date via search]; that it was the last event of the Games and Mariles the last rider is from memory: check.
+3. **Facts.** Born 13 June 1913 in Parral. Two gold medals and a bronze in London, 1948, the individual and team jumping on Arete [institutional: https://www.olympedia.org/athletes/12371]. In November his team won eight of ten military events at Madison Square Garden; he told a reporter: "The motor of the horse is in back, not in front. A horse is not an automobile; you don't drive him by his nose" [press: Time, 15 Nov. 1948, https://time.com/archive/6790917/sport-mexicos-five-horsemen/]. In 1958 his daughter Vicki, 16, beat the Olympic champion Winkler at Harrisburg [press: Time, 3 Nov. 1958, https://time.com/archive/6612915/sport-the-mariles-kids/]. On 14 August 1964, **sixteen years to the day after the gold** (if 14 August 1948 is right; via search), he shot another driver at a traffic light in Mexico City; prison, then a presidential pardon. In 1972 he was arrested in Paris over drugs and died in prison on 6 December before any trial [institutional: Olympedia].
+4. **The president's ban** (Alemán forbade the trip because of the blind eye; Mariles went anyway): only in Mexican sports pages of our day (Sopitas, UnoTV: via search). **Time's long report of November 1948 does not mention it.** Unproved.
+5. **Not to say:** that the president forbade it, as a fact; that he was a smuggler (never tried); how he died (versions differ; the date is 6 or 7 December).
+6. **It could hurt:** the family of the man who was shot, and Mariles's own children, who may be living. The end is drugs and prison: the issue has enough prisons.
+7. **Quotation:** the motor of the horse, Time 1948 (copyright, short).
+8. **Headline:** THE HORSE HAD ONE EYE. THE RIDER HAD ORDERS NOT TO GO. (only if the ban is proved)
+9. **Pictures:** none free found; agency photographs of 1948. And the paper does not draw animals.
+
+---
+
+# 6. Shorts
+
+**a) "Lukewarm" Muñoz: READY.** Felipe Muñoz was called *El Tibio*, "Lukewarm", because his father came from Aguascalientes, "Hot Waters", and his mother from Río Frío, "Cold River". On 22 October 1968 [date from memory], Mexico had held its own Olympics for ten days without a gold medal. In the 200 metres breaststroke the seventeen-year-old was fourth at half way. The stand began to shout his name in two beats, "Mu-ñoz, Mu-ñoz"; he caught the Soviet record holder Kosinsky at 175 metres, and won. [institutional: https://www.olympedia.org/athletes/49220, read]. Born 3 February 1951; Olympedia gives no date of death: treat him as living. KNOWN in Mexico, FRESH as a joke abroad. No free photograph: set it as type, HOT WATERS + COLD RIVER = LUKEWARM. Feeling 8/10, joy. Weak point: one source for the nickname, but it is everywhere the same.
+
+**b) The Cuzarare sisters, 1927: A LEAD, NOT READY, AND THE BEST ONE HERE.** All via search only; none of the pages would open. Rarámuri runners from Chihuahua were brought to the Texas Relays and then to the Kansas Relays. The Lawrence Journal-World (14 April 2015) says that the sisters Lolita (Lola) and Juanita Cuzarare ran from the capitol in Topeka to the stadium in Lawrence; **only Lolita finished: 30.6 miles in 5 hours 37 minutes 45 seconds**, by the 1928 programme. In 1928 the Olympic Games let women run no farther than 800 metres [from memory]. **Ages conflict:** the New Zealand Herald of April 1927 has 16 and 14, the University Daily Kansan 20 and 18. Addresses: https://www2.ljworld.com/news/2015/apr/14/when-tarahumara-indians-ran-ultra-marathon-fueled/ ; https://digital.lib.ku.edu/islandora/object/ku-udk%3A171204/datastream/OCR/download (and 171217, 171269, 171305) ; https://content.time.com/time/magazine/article/0,9171,723006,00.html . American newspapers of 1927 are free. Say Rarámuri; "Tarahumara" is the word of the time. Who brought them, what they were paid and whether they wished to go must be asked before anybody calls this a triumph. If the editor can have these pages opened, this could be a full page: the finishing time in figures 200 mm high.
+
+**c) Joaquín de la Cantolla, balloonist: DROP.** A telegraph clerk in a frock coat with balloons called Moctezuma I, Moctezuma II and Vulcano, who in 1914 flew with Alberto Braniff and came home very pale (México Desconocido, via search). No good source opened, and I found nothing that proves the falls. The Metropolitan Museum seems to hold a print about him (object 736826, via search).
+
+---
+
+## Blocked (exact address · what it would give · importance 1 = most)
+
+| Address | Why | Would give | |
+|---|---|---|---|
+| https://publicaciones.iib.unam.mx/publicaciones/index.php/boletin/article/download/282/274/1097 | certificate cannot be verified (get.sh); no such host by WebFetch | the scholarly text of Margarita's letters, to check ours | 1 |
+| https://historicas.unam.mx/publicaciones/publicadigital/libros/470/470_04_02_JuarezParca.pdf | same | the deaths of the two boys, perhaps the coffins | 1 |
+| https://www2.ljworld.com/news/2015/apr/14/when-tarahumara-indians-ran-ultra-marathon-fueled/ and digital.lib.ku.edu | network does not know the host (ljworld); ku.edu not tried, same class | the Cuzarare sisters | 1 |
+| https://content.time.com/time/magazine/article/0,9171,723006,00.html | proxy refuses the host | the same, from 1927 | 1 |
+| https://inba.gob.mx (bulletin 1029) | 403, host left alone | the exact words of Rosas's receipt | 1 |
+| https://imslp.org/wiki/Sobre_las_olas_(Rosas,_Juventino) | never-request list | the first edition, to check the tune | 1 |
+| https://artsandculture.google.com (Bustos self-portrait) | network | the museum's own words on the false inscription; picture size | 1 |
+| https://vault.si.com/vault/1957/10/28/rebel-on-horseback and .../1957/11/25/a-triumph-and-a-mystery | 404 by get.sh; no host by WebFetch | Mariles in his own time | 3 |
+| https://inehrm.gob.mx/work/models/inehrm/Resource/341/1/images/maza_cartas.pdf | 404 | more letters | 2 |
+| https://historiamexicana.colmex.mx | 403 bot page, host left alone | reviews | 3 |
+| www.purisimadelrincon.mx, www.razon.com.mx, tunearch.org | network | local lore; press; the tune in letters | 3 |
+
+The UNAM certificate failure hit every researcher's log for historicas.unam.mx, nahuatl.historicas.unam.mx and publicaciones.iib.unam.mx. I did not switch off the check.
+
+## Open questions
+1. **Bustos:** pixel size and licence page of the Google Art Project file; does the Museo Nacional de Arte ask a fee or permission? Was the red-dawn inscription ever tested, and is its last year 1866 or 1886? Ask the museum.
+2. **Bustos and Krakatoa:** one e-mail to a historian of science would tell us whether a dated Mexican sighting of September 1883 is new. It may be a small discovery of the paper's own.
+3. **Peralta:** the Commons file of the seated portrait by "Andrés Martínez y Ca." (story 2, heading 9): its size.
+4. **Rosas:** the receipt; the tune against the first edition, above all bar 14; a portrait file.
+5. **Margarita:** did the two small coffins sail with her on the *Wilderness*, and are the boys in the tomb at San Fernando? Is there a Brady negative?
+6. **The Cuzarare sisters:** everything.
