@@ -1,1 +1,26 @@
-export default null;
+import { fol, flood, set, head, text, note, pic, rule, RED, INK, CREAM, WHITE } from '../../../scripts/poster-kit.mjs';
+// Sources, read on the page (research_notes/new-look/F, "The shorts for page 3"): camels: Central Narcotics Intelligence Bureau, Annual Report for 1939, pp. 44-47 and plate. Pigeons: Quatremere, Histoire des sultans mamlouks, II, 2, pp. 115-120. Balloon: al-Jabarti, French translation VI, pp. 68-69. Captive: al-Jabarti VIII, p. 118.
+// Absence list: British Museum EA 5634 after Erman, Life in Ancient Egypt, p. 124, the Hamburg note and Janssen (1980), in our own words. Ships: Hansard, Commons, 17 June 1968, cols. 872-882.
+// Never "rattled"; no home town of the smugglers; what the captive's paper said is not told; the owner could not read that paper (not "could not read"). The tin (art/n03_tin.py) must stay 53.75 mm wide: that is its real size.
+const T = { size: 13.4, leading: 1.3, gap: .45, indent: false };
+export default [
+  fol('The tin is printed at its real size. So was the surprise.'),
+  head(['The police cut open', 'one camel, and hoped', 'they were right.'], 10, 19, 250, 90, { leading: 1.04, maxSize: 80 }),
+  pic('n03-tin', 267, 17, 53.75, 158.7),
+  pic('n03-police', 10, 114, 108.5, 67.7),
+  text(['In 1939 the police heard that drugs were crossing Sinai inside camels. More than thirty thousand camels came that way each year. Which ones?', 'One owner refused ten pounds for a miserable camel not worth three. That was a clue. But camels cost money, so the police slaughtered just one. If they were wrong, they would sell the meat.', 'On 3 October they opened it. It held 27 soldered tins like this one, full of hashish or opium. So did 17 more camels.', 'Eleven men went to prison, with fines of up to a thousand pounds. “Of course they cannot pay,” says the police report.'], 125, 112.5, 136, 73, 2, { ...T, gutter: 6 }),
+  flood(10, 189, 150, 146, RED),
+  head(['Ten pigeons carried', 'the news that the pigeons', 'had arrived.'], 15, 192, 140, 48, { color: WHITE, leading: 1.02, maxSize: 41.5 }),
+  text(['The sultan in Cairo had a pigeon post. Only he might lift the letter from the bird. If one came while he slept, they woke him.', 'In the autumn of 1289 some forty pigeons came to Cairo from a castle in Syria. Nothing happened that was worth a letter. But the birds had to fly home. So ten set off to report that they had come.', 'Two came down too soon. Their letters were opened, and everybody laughed.'], 15, 245, 78, 88, 1, { ...T, color: WHITE }),
+  pic('n03-slips', 97, 244, 60, 88),
+  set('Why the men did not come to work', 168, 189, 154, 13, 29, {}),
+  set(['Brewing beer.', 'Stung by a scorpion.', 'Embalming his brother.', 'Sacrificing to the god.', 'His daughter was bleeding.', 'Ill. Ill. Ill. Ill.'], 168, 202, 154, 95, 39, { color: RED, leading: 1.09 }),
+  text(['A foreman kept this list on a slab of limestone in about 1250 BC, for the men who were probably cutting the king’s tomb. There are forty-odd names, with the days each man was missing. He wrote the reasons in red ink, so we have kept them red. Bleeding means what it says: when a wife or a daughter had her period, a man could stay at home.'], 168, 298, 154, 38, 2, { ...T, gutter: 6 }),
+  rule(10, 343, 100, { weight: 1.2 }), rule(116, 343, 100, { weight: 1.2 }), rule(222, 343, 100, { weight: 1.2 }),
+  set(['The French promised', 'Cairo a flying ship.', 'Cairo saw a kite.'], 10, 346, 102, 36, 31, { leading: 1.04 }),
+  text(['The posters went up in 1798, when Napoleon’s army held the city. Tomorrow a ship will sail through the air. Al-Jabarti, who wrote the history of those years, went to look. He saw a cloth like a tent, in three colours, filling with smoke. It rose. Then the cup of fire dropped off, a shower of proclamations fell out, and the balloon came down after them.', 'The French went red with shame, he wrote. It was no ship. It was a kite, like the ones our servants fly at weddings.'], 10, 385, 100, 80, 1, T),
+  set(['His owner could not', 'read the paper. The', 'captive counted on it.'], 116, 346, 102, 36, 31, { leading: 1.04 }),
+  text(['Britain lost a battle in Egypt in 1807, and captured soldiers were sold in Cairo. One showed his owner a paper. The French consul, he said, would pay a fortune for it.', 'The owner hurried him there. He meant to keep the money. The consul said that he could pay only before the Pasha himself. So they went to the Pasha. There the soldier confessed. He had made it up, to be brought to this room.', 'The Pasha gave him some money and sent him to join his comrades.'], 116, 385, 100, 80, 1, T),
+  set(['The war took six days.', 'The ships were stuck', 'for eight years.'], 222, 346, 100, 36, 31, { leading: 1.04 }),
+  text(['In June 1967 fourteen ships were passing through the Suez Canal when war broke out on its banks. The canal was closed, and they dropped anchor in a lake halfway. It opened again in 1975.', 'After a year a British minister listed the people who were paying for it. He spoke of the shipowners, and then of “private citizens unfortunate enough to have luggage in the holds”.', 'Somewhere, then, people were waiting for a suitcase. We wish we knew who they were.'], 222, 385, 100, 80, 1, T),
+];
