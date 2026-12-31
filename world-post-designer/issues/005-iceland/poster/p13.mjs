@@ -15,9 +15,9 @@ const CUT = [0, 4, 9, 12, 16, P.length], PH = (n) => W4 * { feeding: 810, lake: 
 export default [
   fol('A fairy tale, complete'),
   pic('n13-swan', 10, 18, B2, B2 * 1618 / 1500),
-  set(['For twenty years', 'this fairy tale', 'belonged to one girl.'], 137, 15.5, 185, 72, 64, { leading: 1.02 }),
+  set(['This fairy tale was', 'painted on a cargo ship', 'for one small girl.'], 137, 17, 185, 72, 54.5, { leading: 1.12 }),
   pic('n13-muggur', 137, 92.4, 41.7, 41.7 * 552 / 400),
-  text(['Her name was Helga Egilson. When she was turning three, in 1921, her uncle made her this book on board a cargo ship. He was a painter called Muggur, who sang comic songs when he was short of money. He died three years later. Helga grew up and went to work in a bookshop in Reykjavík, and in the middle of the war she got it to print the tale. Iceland has read it ever since. This is all of it, with his pictures, and with the moral of 1921.'], 184.5, 91.2, 137.5, 60, 1, { ...T, size: 15, leading: 1.3, indent: false }),
+  text(['Her name was Helga Egilson, and in 1921 she was turning three. The painter was her uncle, called Muggur, who sang comic songs when he was short of money. He died three years later. Helga kept the book. She grew up and went to work in a bookshop in Reykjavík, and in the middle of the war she got it to print the tale. Iceland has read it ever since. This is all of it, with his pictures, and with the moral of 1921.'], 184.5, 91.2, 137.5, 60, 1, { ...T, size: 15, leading: 1.3, indent: false }),
   note(['Muggur, 1919'], 137, 151, 46, 4.6, { size: 8.8 }),
   pic('n13-feeding', X(0), Y0, W4, PH('feeding')), pic('n13-lake', X(1), Y0, W4, PH('lake')), pic('n13-weeping', X(2), Y0, B2, B2 * 823 / 760), pic('n13-prince', X(4), Y0, W4, PH('prince')),
   ...[0, 1, 2, 3, 4].map((i) => text(P.slice(CUT[i], CUT[i + 1]), X(i), TOP[i], W4, (i === 4 ? 375 : 444) - TOP[i], 1, TT)),

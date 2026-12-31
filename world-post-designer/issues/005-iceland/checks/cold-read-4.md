@@ -110,4 +110,4 @@ Six pass, six do not (2, 3, 6, 8, 10, 11).
 
 **The one with no twin:** number 2.
 
-**A warning about my own alternatives.** For 2, 3, 6, 8 and 11 one of my two is again a two-beat line. If you take all of those, the big group grows from six to eleven. For each of these five I have therefore also given a single sentence. I would take the single sentence for 3, 6, 8 and 11, both of mine for 10 are single, and I would allow the two-beat line only for 2, where the turn ("He wrote it himself") is the story.
+**A warning about my own alternatives.** For 2, 3, 6, 8 and 11 one of my two is again a two-beat line. If you take all of those, the big group grows from six to eleven (ten if number 10 is changed as well). For each of these five I have therefore also given a single sentence. I would take the single sentence for 3, 6, 8 and 11, both of mine for 10 are single, and I would allow the two-beat line only for 2, where the turn ("He wrote it himself") is the story.

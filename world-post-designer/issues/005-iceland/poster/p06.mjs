@@ -6,7 +6,7 @@ const PH = 312 * 2790 / 2684;
 export default [
   fol('Drawn from life, Iceland 1836'),
   pic('n06-malfridur', 10, 18, 312, PH),
-  set(['Why did', 'a maid in', 'Reykjavík', 'call her baby', 'Xavier?'], 16, 25, 140, 138, 75, { leading: 1.03 }),
+  set(['The maid’s baby', 'was called Xavier,', 'and so was a', 'Frenchman who', 'had sailed home.'], 16, 25, 150, 138, 58, { leading: 1.09 }),
   text([
     'On 21 April 1837 a maid in Reykjavík had a son, and she called him Sveinn Xavier. Sveinn was for her own father. Xavier was for his. He was Xavier Marmier, she said, the writer of the French expedition, which had sailed home in September.',
     'There was a joke about it. That August Jónas Hallgrímsson, whom Iceland now reads as its great poet, wrote to a friend in Copenhagen, where Marmier was expected. Go and see him, he said. “Little Xavier Svend, etc., sends him his fond greetings.” The baby was fifteen weeks old.',
@@ -16,5 +16,5 @@ export default [
     'In 1837 Marmier brought out his letters from Iceland. He praised its women, and named neither her nor a child. No answer from him has been found.',
     'We found not one word of her own. But we have her face. She is not looking at the painter.',
   ], 10, 18 + PH + 6.8, 312, 463.8 - 18 - PH - 6.8, 3, { size: 16.6, leading: 1.31, gutter: 7, hyphens: false }),
-  note(['Málfríður Sveinsdóttir. Lithograph by Bayot after Auguste Mayer, from the expedition’s atlas, Paris, between 1838 and 1852.'], 10, 18 + PH + 1.1, 312, 5, { size: 9.2 }),
+  note(['The maid herself, in Icelandic dress: Málfríður Sveinsdóttir. Lithograph by Bayot after Auguste Mayer, from the expedition’s atlas, Paris, between 1838 and 1852.'], 10, 18 + PH + 1.1, 312, 5, { size: 9.2 }),
 ];

@@ -95,3 +95,12 @@ All eighteen points corrected. In words other than the checker's:
 **Not done, and why**
 - "Let one page shout, or gossip, or argue": page 12 is the nearest. A lesson for the plan of the next issue, not a repair to this one.
 - Awe, and the present day: the map and page 6 now carry the land. No free photograph of an eruption is as strong as the stories; the modern voices are on pages 3, 10 and 12.
+
+## Cold headline read 4 (cold-read-4.md, the headlines changed after the second review)
+Six of twelve pass. The other six were rewritten, five of them as single sentences, because this reader began to hear the two-beat shape:
+- Page 2: "This passport says its owner has beaten horses at cartwheels." The quotation stands in the pass itself.
+- Page 3, hatter: "Summoned for a rude rhyme, he changed four words and went home."
+- Page 3, Ingibjörg: "She waited twelve years for the man whose birthday is now a holiday."
+- Page 6: "The maid's baby was called Xavier, and so was a Frenchman who had sailed home." The caption now says that this is the maid, in Icelandic dress.
+- Page 12: "Before its first Eurovision, Iceland was already worrying where to hold the next one." It no longer repeats the line on the cover.
+- Page 13: "This fairy tale was painted on a cargo ship for one small girl." ("The only copy" was not used: we do not know that there was no other.)

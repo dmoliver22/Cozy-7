@@ -19,7 +19,7 @@ const Y = [100, 221, 342];
 export default [
   fol('A song contest, three years running'),
   flood(10, 18, 312, 447, RED),
-  set(['Iceland was so sure of winning', 'Eurovision that it was already', 'worrying about the hall.'], 18, 22, 300, 76, 63, { color: WHITE, leading: 1.03 }),
+  set(['Before its first Eurovision,', 'Iceland was already worrying', 'where to hold the next one.'], 18, 22, 300, 76, 66, { color: WHITE, leading: 1.03 }),
   pic('n12-sixteen', 18, 100, 125.84, 352.0),
   ...[['1986', 'Bergen'], ['1987', 'Brussels'], ['1988', 'Dublin']].map(([a, b], i) => set(['th'], 145, Y[i] - 4.5, 42, 26, 62, { color: WHITE })), ...[['1986', 'Bergen'], ['1987', 'Brussels'], ['1988', 'Dublin']].map(([a, b], i) => set([a, b], 146.3, Y[i] + 21, 42, 22, 25, { color: WHITE, leading: 1.05 })),
   text(A, 204, 97.5, 110, HA + 2, 1, T),
