@@ -9,7 +9,7 @@ const rows = [
   ['The census of 1841', 'Then somebody looked her up. The census had a form for her parents’ family. Her name was not on it. The pension was stopped.', 'Not found.'],
   ['Her brother', 'The next child above her was seventy-four. That made her about seventy-two. But three children had died, said the state. They might have come in between.', 'Not enough.'],
   ['Two men over eighty', 'They signed to say that she was old enough. The minister for Ireland, Augustine Birrell, told the House of Commons that such papers were “worthless as evidence”.', 'Worthless.'],
-  ['The census of 1851', 'She claimed again. Somebody looked ten years further on, and there she was. The pension officer still objected. On 13 July 1910 the Board decided that she must be paid.', 'Found.'],
+  ['The census of 1851', 'She claimed again. Somebody looked ten years further on, and there she was. The pension officer still objected. On 13 July 1910 the Local Government Board decided that she had to be paid.', 'Found.'],
 ];
 const out = [];
 rows.forEach(([t, p, v], i) => {
@@ -19,7 +19,7 @@ rows.forEach(([t, p, v], i) => {
 });
 export default [
   fol('Six proofs. Which would you have believed?'),
-  head(['A census missed', '=Mary Hickie, so she', 'had to prove that she', '=had been born.'], 10, 19, 214, 100, { leading: 1.05, maxSize: 65 }),
+  head(['A census missed', '=Mary Hickie, so she', 'had to prove that she', '=was over seventy.'], 10, 19, 214, 100, { leading: 1.05, maxSize: 65 }),
   text(['In November 1908 a widow from Inches, near Millstreet in County Cork, asked for one of the new old-age pensions: five shillings a week for poor people over seventy.', 'She was about seventy-two. But nobody had written down her birth. Ireland began to register every birth only in 1864. So Mary Hickie had to find something else.'], 232, 21, 90, 100, 1, { ...T, indent: true }),
   ...out,
   pic('n10-coins', 10, 440, 136.4, 23.6),

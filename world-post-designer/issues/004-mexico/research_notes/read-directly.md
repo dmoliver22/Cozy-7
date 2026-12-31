@@ -61,3 +61,14 @@ Read from images.peabody.yale.edu. In copyright: paraphrase it, or quote only a 
 - **The tags.** In January 1975 they recaptured one monarch tagged at **Nevada, Missouri, on 9 September 1974** and one tagged at **Fredericksburg, Texas, on 8 October 1974**. In January 1976 they recaptured one tagged at **Chaska, Minnesota, on 6 September 1975**. They tagged 25,000 at the site.
 - This settles the date: the Chaska butterfly was tagged on 6 September 1975 and found in January 1976.
 - The paper does not give the tag number "PS 397". That comes from the press (Star Tribune and Journey North). Print the number only if it is attributed, or leave it out.
+
+## 5. The twenty of Huejotzingo: The Harkness Collection in the Library of Congress: Manuscripts Concerning Mexico, A Guide (1974), read 31 December 2026
+
+A work of the US government (translations by J. Benedict Warren), read as text at archive.org (harknesscollecti00libr). Promised on page 16 of Issue 003: the rebuilt Issue 004 must carry it, with Montaño (Prescott) and the weighing of the butterflies (section 4).
+- One witness: Nuño de Guzmán "asked the said lord and leading men to give him an image of Saint Mary, made of gold, to take with him to the war"; "they sold twenty slaves to Indian merchants for whom they gave them three gold ingots and nine great green plumages" (180 long quetzal feathers).
+- Another: the overseer, Gibaja, told them to give "whatever they wished"; "they sold twenty slaves — eight men and twelve women".
+- Twenty-one small gold plaques bought a horse for the lord Don Tomé, "because he could not go on foot". Six hundred men went to the war.
+- Key to Painting V: 8 men, 6 women, 6 women "dressed differently".
+- The case: Hernán Cortés against Guzmán, Matienzo and Delgadillo, 1531-32. Only the witnesses for Cortés are on record; judgment went against the three, they appealed to the Council of the Indies, and "the final determination of the case is unknown" (the Guide, introduction to Document 2).
+- The two accounts differ: one witness says Guzmán asked for the image; the other says the overseer told them to give "whatever they wished", and the town chose "a cloth with a sheet of gold" as an image of Saint Mary, three ingots.
+The line drawing of the twenty is made by issues/003-ireland/art/n16_twenty.py.

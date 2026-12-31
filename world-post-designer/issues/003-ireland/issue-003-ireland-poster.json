@@ -14,10 +14,10 @@
  "accent": "#B5121B",
  "pages": [
   {
-   "id": "m8a39b1mus1",
+   "id": "dd3hj4a3b7m",
    "blocks": [
     {
-     "id": "bpb15gi8uni",
+     "id": "m95vq7qtb3e",
      "type": "masthead",
      "x": 10,
      "y": 10,
@@ -35,7 +35,7 @@
      "color": "ink"
     },
     {
-     "id": "62rp574auni",
+     "id": "rjpa1noyb3e",
      "type": "box",
      "x": 10,
      "y": 55.5,
@@ -51,7 +51,7 @@
      "frame": "none"
     },
     {
-     "id": "1mdte53xuni",
+     "id": "e42zihf7b3e",
      "type": "image",
      "x": 10,
      "y": 55.5,
@@ -72,7 +72,7 @@
      "naturalH": 4146
     },
     {
-     "id": "2cun9e1fus1",
+     "id": "uzpk99v7b7m",
      "type": "headline",
      "x": 18,
      "y": 57,
@@ -92,15 +92,15 @@
      "maxSize": 330
     },
     {
-     "id": "mdxd2j3ous1",
+     "id": "rj9b7fygb7m",
      "type": "headline",
      "x": 18,
-     "y": 356,
+     "y": 357.5,
      "w": 296,
      "h": 44,
      "locked": false,
-     "text": "If this means nothing to you, you know how\nan innocent man felt at his trial for murder.",
-     "size": 47,
+     "text": "If this means nothing to you, you know how\nan innocent man felt for most of his murder trial.",
+     "size": 42.5,
      "align": "left",
      "font": "headline",
      "weight": 700,
@@ -111,7 +111,7 @@
      "fit": false
     },
     {
-     "id": "ef04d20xus1",
+     "id": "vml7kt8xb7m",
      "type": "headline",
      "x": 10,
      "y": 413,
@@ -130,14 +130,14 @@
      "fit": false
     },
     {
-     "id": "uz5tn2msus1",
+     "id": "u14vajhtb7m",
      "type": "headline",
      "x": 97,
      "y": 413,
      "w": 78,
      "h": 50,
      "locked": false,
-     "text": "Every spring Cork\nprinted the names\nof everybody who\nwas single. [red]13[/]",
+     "text": "Every spring one\nIrish city shamed\nits single people\nin print. [red]13[/]",
      "size": 27,
      "align": "left",
      "font": "headline",
@@ -149,14 +149,14 @@
      "fit": false
     },
     {
-     "id": "3u395sabus1",
+     "id": "d7mhaf2cb7m",
      "type": "headline",
      "x": 180,
      "y": 413,
      "w": 78,
      "h": 50,
      "locked": false,
-     "text": "She was offered\n£500 for one\naddress. She\nwashed clothes. [red]3[/]",
+     "text": "She fed petrol to\nher aeroplane by\nway of her aunt’s\near trumpet. [red]6[/]",
      "size": 27,
      "align": "left",
      "font": "headline",
@@ -170,10 +170,10 @@
    ]
   },
   {
-   "id": "07g8kjehutj",
+   "id": "zg1wfdbzb94",
    "blocks": [
     {
-     "id": "yl1vstm6us1",
+     "id": "sdbps1gib7m",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -189,14 +189,14 @@
      "color": "ink"
     },
     {
-     "id": "0hqhu6edus1",
+     "id": "x7axsin8b7m",
      "type": "headline",
      "x": 10,
      "y": 19,
      "w": 312,
      "h": 62,
      "locked": false,
-     "text": "The court that hanged the wrong man\ntested his English by asking him in Irish.",
+     "text": "In Irish, they asked if he understood English.\nHe said yes. They hanged the wrong man.",
      "size": 40,
      "align": "left",
      "font": "headline",
@@ -208,7 +208,7 @@
      "fit": true
     },
     {
-     "id": "nwqdv5ueus1",
+     "id": "ixlxu5w6b7m",
      "type": "image",
      "x": 10,
      "y": 82,
@@ -229,7 +229,7 @@
      "naturalH": 1310
     },
     {
-     "id": "7k3d0408ut4",
+     "id": "rk5fzag4b8o",
      "type": "headline",
      "x": 250,
      "y": 170,
@@ -248,7 +248,7 @@
      "fit": false
     },
     {
-     "id": "0sm099ghut4",
+     "id": "5p8loxdwb8o",
      "type": "headline",
      "x": 250,
      "y": 199,
@@ -267,7 +267,7 @@
      "fit": false
     },
     {
-     "id": "g0tk3st2ut4",
+     "id": "iorpy29nb8o",
      "type": "headline",
      "x": 250,
      "y": 229,
@@ -286,14 +286,14 @@
      "fit": false
     },
     {
-     "id": "dd7p51aput4",
+     "id": "y2067dl9b8o",
      "type": "body",
      "x": 250,
      "y": 245,
      "w": 72,
      "h": 22,
      "locked": false,
-     "text": "Top: what the reporter of the Galway Express heard, printed on 16 December 1882. Below it: the same words in Irish spelling. “Arrah” is a sigh, as in “Ah, now”.",
+     "text": "Top: what the reporter of the Galway Express heard, printed on 16 December 1882. Below it: the same words in Irish spelling. “Arrah” is something like “Ah, now”.",
      "size": 9.4,
      "leading": 1.36,
      "columns": 1,
@@ -309,7 +309,7 @@
      "hyphens": false
     },
     {
-     "id": "oocuwz0cut4",
+     "id": "uaj4hp3ib8o",
      "type": "rule",
      "x": 250,
      "y": 281,
@@ -323,7 +323,7 @@
      "weight": 1
     },
     {
-     "id": "icd2wzfeut4",
+     "id": "d54s8mzpb8o",
      "type": "headline",
      "x": 250,
      "y": 288,
@@ -342,7 +342,7 @@
      "fit": false
     },
     {
-     "id": "wn1xr0pbut4",
+     "id": "m923qbjrb8o",
      "type": "body",
      "x": 250,
      "y": 382,
@@ -365,14 +365,14 @@
      "hyphens": false
     },
     {
-     "id": "d2gkepfout4",
+     "id": "zt0a3r0db8o",
      "type": "body",
      "x": 10,
      "y": 170,
      "w": 232,
      "h": 255,
      "locked": false,
-     "text": "At the foot of the scaffold in Galway jail, on the morning of 15 December 1882, Myles Joyce was still talking. He spoke Irish. A reporter wrote it down by ear, as it might sound in English: “Arrah thawmay glimmacht.” Say it aloud and it turns back into Irish: Ara, tá mé ag imeacht. It means “I am going.”\nFour months before, on an August night, men had broken into a house at Maamtrasna, in the mountains of the west. They killed John Joyce, his wife Bridget, his mother Margaret, his daughter Peggy and his son Michael. A younger boy, Patsy, lived. The men had soot on their faces, he told a magistrate. “I would tell if I knew.”\nThree neighbours swore that they had followed ten men through the dark that night, and knew every one of them. Myles Joyce was on their list. The lawyers for the Crown had the boy’s words in print. They did not tell the defence.\nHe was tried in Dublin, in English. There was an interpreter, a policeman, who put the neighbours’ Irish into English for the court. While the lawyers, the police and the judge spoke, the interpreter was silent. On the second morning somebody at last asked whether the prisoner could follow them. A reporter wrote down what happened. It is printed above.\nYes, said Joyce. He had been asked in Irish, and he had understood the question. The next witness was called. He spoke English.\nWhen the verdict was put into Irish for him, he gripped the bar of the dock, looked up, and spoke for a long time. “He slept in his bed with his wife that night,” said the interpreter, “and he had no knowledge about it whatever.”\nFour other innocent men pleaded guilty, on the advice of their priest, to save their lives. Two guilty ones were to hang with him. In the last two days each of them told a magistrate that he himself was guilty, and Myles Joyce was not. The Lord Lieutenant read their statements. The “Law must take its course”, he answered. His wife, Bridget, who was expecting a child, begged in a newspaper for “an innocent man, which leaves a widow and five orphans”.\nOn the scaffold he kept turning his head to speak, and the knot slipped. The hangman set it three times. The other two men died at once. The rope caught Joyce’s arm, and he was strangled. The hangman had not understood a word of what he was saying, he told a reporter.\nIn April 2018 the president of Ireland signed a pardon. It had taken 135 years.",
+     "text": "At the foot of the scaffold in Galway jail, on the morning of 15 December 1882, Myles Joyce was still talking. He spoke Irish. A reporter wrote it down by ear, as it might sound in English: “Arrah thawmay glimmacht.” Say it aloud and it turns back into Irish: Ara, tá mé ag imeacht. It means “I am going.”\nFour months before, on an August night, men had broken into a house at Maamtrasna, in the mountains of the west. They killed John Joyce, his wife Bridget, his mother Margaret, his daughter Peggy and his son Michael. A younger boy, Patsy, lived. The men had soot on their faces, he told a magistrate. “I would tell if I knew.”\nThree neighbours, relations of his own, swore that they had followed ten men through the dark that night, and knew every one of them. Myles Joyce was on their list. The lawyers for the Crown had the boy’s words in print. They did not tell the defence.\nHe was tried in Dublin, in English. There was an interpreter, a policeman, who put the neighbours’ Irish into English for the court. While the lawyers, the police and the judge spoke, the interpreter was silent. On the second morning somebody at last asked whether the prisoner could follow them. A reporter wrote down what happened. It is printed above.\nYes, said Joyce. He had been asked in Irish, and he had understood the question. The next witness was one of the ten, who had saved his own neck by accusing the rest. He spoke English.\nWhen the verdict was put into Irish for him, he gripped the bar of the dock, looked up, and spoke for a long time. “He slept in his bed with his wife that night,” said the interpreter, “and he had no knowledge about it whatever.”\nFour other innocent men pleaded guilty, on the advice of their priest, to save their lives. Two guilty ones were to hang with him. In the last two days each of them told a magistrate that he himself was guilty, and Myles Joyce was not. The Lord Lieutenant read their statements. The “Law must take its course”, he answered. Joyce’s wife, Bridget, who was expecting a child, begged in a newspaper for “an innocent man, which leaves a widow and five orphans”.\nOn the scaffold he kept turning his head to speak, and the knot slipped. The hangman set it three times. The other two men died at once. The rope caught Joyce’s arm, and he was strangled. The hangman had not understood a word of what he was saying, he told a reporter.\nIn April 2018 the president of Ireland signed a pardon. It had taken 135 years.",
      "size": 15.8,
      "leading": 1.34,
      "columns": 3,
@@ -387,7 +387,7 @@
      "color": "ink"
     },
     {
-     "id": "02ds53diut4",
+     "id": "cq9gjfrzb8o",
      "type": "image",
      "x": 10,
      "y": 433.6,
@@ -410,10 +410,10 @@
    ]
   },
   {
-   "id": "f3l69qwouu9",
+   "id": "erllpbg8b9x",
    "blocks": [
     {
-     "id": "q1j1qi2vutj",
+     "id": "ax1stkp7b94",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -429,7 +429,7 @@
      "color": "ink"
     },
     {
-     "id": "3sjesz3nutj",
+     "id": "znyjdlrvb94",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -450,7 +450,7 @@
      "naturalH": 1876
     },
     {
-     "id": "zq0nblogutt",
+     "id": "4sptwsztb9g",
      "type": "body",
      "x": 10,
      "y": 241,
@@ -473,7 +473,7 @@
      "hyphens": false
     },
     {
-     "id": "zcin497rutt",
+     "id": "94k2uocdb9g",
      "type": "headline",
      "x": 126,
      "y": 19,
@@ -492,7 +492,7 @@
      "fit": true
     },
     {
-     "id": "jqmjj38dutt",
+     "id": "e56g564zb9g",
      "type": "body",
      "x": 126,
      "y": 132,
@@ -514,7 +514,7 @@
      "color": "ink"
     },
     {
-     "id": "dgsqmt4iutt",
+     "id": "wqezajdfb9g",
      "type": "box",
      "x": 126,
      "y": 193,
@@ -530,14 +530,14 @@
      "frame": "none"
     },
     {
-     "id": "vx1hs297utt",
+     "id": "br9epjz2b9g",
      "type": "headline",
      "x": 131,
      "y": 197,
      "w": 186,
      "h": 26,
      "locked": false,
-     "text": "“I have no knowledge whatever where\nthese jewels are. I only wish I knew.”",
+     "text": "Where are the Irish crown jewels?\n“I only wish I knew,” said the minister.",
      "size": 30,
      "align": "left",
      "font": "headline",
@@ -549,7 +549,7 @@
      "fit": false
     },
     {
-     "id": "jyl3joahutt",
+     "id": "rmcb7v4rb9g",
      "type": "body",
      "x": 131,
      "y": 225,
@@ -571,7 +571,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "panehr3putt",
+     "id": "9g9eabc8b9g",
      "type": "image",
      "x": 10,
      "y": 262,
@@ -592,35 +592,35 @@
      "naturalH": 2310
     },
     {
-     "id": "zq4td7s2uu9",
+     "id": "al742jxqb9x",
      "type": "headline",
      "x": 84,
      "y": 262,
      "w": 67,
      "h": 56,
      "locked": false,
-     "text": "Nobody could\nafford to see the\nelephant. When it\nburned, everybody\nwanted a piece.",
+     "text": "Few could pay to see\nthe elephant. When it\nburned, everybody\nwanted a piece.",
      "size": 40,
      "align": "left",
      "font": "headline",
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 1.03,
+     "leading": 1.1,
      "color": "ink",
      "fit": true
     },
     {
-     "id": "fvc9lnv0uu9",
+     "id": "jg1u54mdb9x",
      "type": "body",
      "x": 84,
-     "y": 319,
+     "y": 304,
      "w": 67,
-     "h": 58,
+     "h": 73,
      "locked": false,
      "text": "At three one morning in 1681 the elephant’s booth in Dublin caught fire, and it died. Tickets had been dear. Now the crowd tried to take bits home. Butchers finished it that night. “Thus the Elephant,” wrote the doctor in charge, “was disjointed by Candle-light.”",
-     "size": 13.4,
-     "leading": 1.31,
+     "size": 14.3,
+     "leading": 1.33,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -633,14 +633,14 @@
      "color": "ink"
     },
     {
-     "id": "n01ky9asuu9",
+     "id": "291jw7ggb9x",
      "type": "headline",
      "x": 158,
      "y": 262,
      "w": 164,
      "h": 54,
      "locked": false,
-     "text": "They offered her £500\nto say where the rebel was.\nShe took in washing instead.",
+     "text": "They offered her £500\nto say where the rebel was.\nShe went to prison instead.",
      "size": 40,
      "align": "left",
      "font": "headline",
@@ -652,14 +652,14 @@
      "fit": true
     },
     {
-     "id": "f1c5nh7auu9",
+     "id": "cv8173nfb9x",
      "type": "body",
      "x": 158,
      "y": 318,
      "w": 164,
      "h": 58,
      "locked": false,
-     "text": "Anne Devlin kept house for Robert Emmet, whose rising of 1803 failed in one night. They asked where he was hiding. They tried bayonets, then a rope, then money. “I have nothing to tell,” she said.\nThey locked her up. In the prison yard she met Emmet, and raised a finger to her lips. He passed as if he had never seen her. He was hanged. She washed clothes, and died in a garret in 1851, “mostly of want”.",
+     "text": "Anne Devlin kept house for Robert Emmet, whose rising of 1803 failed in one night. Soldiers asked where he was, with bayonets. “I have nothing to tell,” she said. They tried a rope. The chief of police tried money.\nThey locked her up for over two years. In the prison yard she met Emmet, and raised a finger to her lips. He passed as if he had never seen her. He was hanged. Forty years later, a washerwoman, she told it herself. She died in a garret, “mostly of want”.",
      "size": 14,
      "leading": 1.31,
      "columns": 2,
@@ -674,7 +674,7 @@
      "color": "ink"
     },
     {
-     "id": "op3gun3tuu9",
+     "id": "66yuytmob9x",
      "type": "rule",
      "x": 10,
      "y": 380,
@@ -687,7 +687,7 @@
      "color": "#141211"
     },
     {
-     "id": "2p4yccdeuu9",
+     "id": "cyoyijmcb9x",
      "type": "rule",
      "x": 172,
      "y": 380,
@@ -700,14 +700,14 @@
      "color": "#141211"
     },
     {
-     "id": "bdo4ubytuu9",
+     "id": "y15r4uskb9x",
      "type": "headline",
      "x": 10,
      "y": 383,
-     "w": 154,
+     "w": 150,
      "h": 35,
      "locked": false,
-     "text": "“I am a match for anything else\nI may meet with here, but\nthis I cannot stand.”",
+     "text": "The captain could stand\ngunmen. He could not stand\nthe turnip fields.",
      "size": 30,
      "align": "left",
      "font": "headline",
@@ -719,14 +719,14 @@
      "fit": false
     },
     {
-     "id": "35oc8cawuu9",
+     "id": "0gkbgtmlb9x",
      "type": "body",
      "x": 10,
      "y": 419,
      "w": 150,
      "h": 46,
      "locked": false,
-     "text": "Captain Edmond Wynne ran the famine works in County Clare, the only pay many people had. A gunman shot his steward, and the works were shut. On Christmas Eve 1846 he wrote to his chief about the women and children, “scattered over the turnip fields, like a flock of famishing crows, devouring the raw turnips, and mostly half naked, shivering in the snow and sleet”. When, he asked, could he open the works again?",
+     "text": "Edmond Wynne was an inspector of the famine works in Clare, the only pay many people had. A gunman wounded a steward, and the works in that parish were shut. On Christmas Eve 1846 Wynne saw the women and children there, “like a flock of famishing crows, devouring the raw turnips”, half naked in the snow. “I am a match for anything else I may meet with here,” he wrote, “but this I cannot stand.” When could the works open again?",
      "size": 13.4,
      "leading": 1.31,
      "columns": 2,
@@ -741,7 +741,7 @@
      "color": "ink"
     },
     {
-     "id": "mpdlsiqmuu9",
+     "id": "mbgzz0ptb9x",
      "type": "headline",
      "x": 172,
      "y": 383,
@@ -760,7 +760,7 @@
      "fit": false
     },
     {
-     "id": "y4o7cdzfuu9",
+     "id": "ukznt7zcb9x",
      "type": "body",
      "x": 172,
      "y": 419,
@@ -784,10 +784,10 @@
    ]
   },
   {
-   "id": "6cubwhw5uwx",
+   "id": "lievzx5fbcl",
    "blocks": [
     {
-     "id": "n7kj9kcvuu9",
+     "id": "vfmfoqo0b9x",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -803,14 +803,14 @@
      "color": "ink"
     },
     {
-     "id": "jvfetinvuu9",
+     "id": "7yq35a3qb9x",
      "type": "headline",
      "x": 10,
      "y": 19,
      "w": 312,
      "h": 56,
      "locked": false,
-     "text": "A footballer would not shoot\na man without proof.",
+     "text": "A footballer asked for proof,\nand saved a man’s life.",
      "size": 40,
      "align": "left",
      "font": "headline",
@@ -823,7 +823,7 @@
      "maxSize": 74
     },
     {
-     "id": "c2oi8apfuu9",
+     "id": "5jl7u3orb9x",
      "type": "image",
      "x": 10,
      "y": 78,
@@ -845,14 +845,14 @@
      "fold": true
     },
     {
-     "id": "hm6v53yjuwx",
+     "id": "igji4pzsbcl",
      "type": "body",
      "x": 10,
      "y": 257,
      "w": 312,
      "h": 6,
      "locked": false,
-     "text": "Tipperary’s football team against the railway wall in Croke Park, Dublin, 21 November 1920. Fifteen had come out to play. The gap is Mick Hogan’s.",
+     "text": "Tipperary’s football team against the railway wall in Croke Park, Dublin, 21 November 1920. Fifteen had come out to play. The gap at the fold is Mick Hogan’s.",
      "size": 10,
      "leading": 1.35,
      "columns": 1,
@@ -868,14 +868,14 @@
      "hyphens": false
     },
     {
-     "id": "wtmp4yt8uwx",
+     "id": "v90f283vbcl",
      "type": "body",
      "x": 10,
      "y": 269,
      "w": 312,
      "h": 196,
      "locked": false,
-     "text": "The officer had no proof. He was only sure. A stranger called Chris Conway had turned up in his part of the hills, in south Tipperary, and Conway, he said, was a British spy.\nIt was 1919 or 1920, and the IRA was fighting a hidden war against British rule. It shot spies. It also shot people whom it took for spies.\nHis commander was a farmer of twenty-two called Thomas Ryan. Ryan called a meeting and asked for the evidence. There was none. So he put one question to the officer who was so sure. Would he take the responsibility for Conway’s death himself?\nHe would not. But he still thought that Conway was a spy.\nRyan did not like it, and went to see the man. Conway told him that he had been so poor that he joined the British army, and that he had run away from several of its regiments, because he did not want to fight for England. He would like to fight for Ireland. He had grown up in a poorhouse. Ryan let him live, and had him watched.\nOn Saturday 20 November 1920 Ryan took the train to Dublin. He was a footballer too, and Tipperary had a match there. On the way some soldiers insulted a priest who was sitting with one of the players, and by Ryan’s account two of the soldiers left the train by the window.\nHe had not only come to play. That evening he carried revolvers through the streets for the IRA. He heard that there was a “big job coming off in the morning”, and he offered to help. Later they told him that it had been called off.\nIt had not. On Sunday morning IRA men went to houses all over Dublin and shot officers whom they took for spies, some of them in their pyjamas. Fourteen people died. Not all of them had been spies.\nA friend sent Ryan a message: stay away from the match. Ryan put on his football boots.\nThe match was about ten minutes old when an aeroplane came over and dropped a signal light. Then the shooting began. Lorries of armed police had come to look for the killers of that morning. They were shot at first, said the government. A commission of the British Labour Party looked for a witness to that, and found none.\nRyan and five other players lay down flat on the grass. Then, one by one, they ran for the fence. Mick Hogan was hit in the back. “I am done!” he said, when Ryan tried to lift him. A spectator from Wexford knelt down to pray in his ear, and was shot as well. His name was Thomas Ryan too.\nFourteen people died of that minute and a half of firing. The youngest was ten.",
+     "text": "The officer had no proof. He was only sure. A man called Chris Conway, once a British soldier, lived in his part of the hills, in south Tipperary, and Conway, he said, was a British spy.\nIt was 1919 or 1920, and the IRA was fighting a hidden war against British rule. It shot spies. It also shot people whom it took for spies.\nHis commander was a farmer in his early twenties called Thomas Ryan. Ryan called a meeting and asked for the evidence. There was none. So he put one question to the officer who was so sure. Would he take the responsibility for Conway’s death himself?\nHe would not. But he still thought that Conway was a spy.\nSo the matter was left there. Ryan was not happy with that, and went to see the man. Conway told him that he had been so poor that he joined the British army, and that he had run away from several of its regiments, because he did not want to fight for England. He would like to fight for Ireland. He had grown up in a poorhouse. Ryan let him live, and had him watched.\nOn Saturday 20 November 1920 Ryan took the train to Dublin. He was a footballer too, and Tipperary had a match there. On the way some soldiers insulted a priest who was sitting with one of the players, and by Ryan’s own account he and another player threw two of them out of the window.\nHe had not only come to play. That evening he carried revolvers through the streets for the IRA. He heard of a plan to kill British intelligence officers, a “big job coming off in the morning”, and he offered to take part. Later they told him that it had been called off.\nIt had not. On Sunday morning IRA men went to eight addresses in Dublin and shot men whom they took for British spies, some of them in their pyjamas. Fourteen people died. Not all of them had been spies.\nA friend sent Ryan a message: stay away from the match. Ryan put on his football boots.\nThe match was about ten minutes old when an aeroplane came over and dropped a signal light. Then the shooting began. Lorries of armed police had come to look for the killers of that morning. They were shot at first, said the government. A commission of the British Labour Party looked for a witness to that, and found none.\nRyan and five other players lay down flat on the grass. Then, one by one, they ran for the fence. Mick Hogan was hit in the back. “I am done!” he said, when Ryan tried to lift him. A Wexford man in the crowd, also in the IRA, knelt down to pray in his ear, and was shot as well. His name, too, was Thomas Ryan.\nFourteen people died of that minute and a half of firing. The youngest was ten.",
      "size": 15.8,
      "leading": 1.32,
      "columns": 3,
@@ -892,10 +892,10 @@
    ]
   },
   {
-   "id": "s1qnjjm2v2u",
+   "id": "ykc1rj07bik",
    "blocks": [
     {
-     "id": "xgttbbn7uwx",
+     "id": "q6nc9x3dbcl",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -911,14 +911,14 @@
      "color": "ink"
     },
     {
-     "id": "rmour7q9uwx",
+     "id": "0qtzvul3bcl",
      "type": "headline",
      "x": 10,
      "y": 19,
      "w": 312,
      "h": 56,
      "locked": false,
-     "text": "Then he was marched out\nto be shot himself.",
+     "text": "Then he was marched out\nnaked, to be shot.",
      "size": 40,
      "align": "left",
      "font": "headline",
@@ -931,7 +931,7 @@
      "maxSize": 74
     },
     {
-     "id": "xd7nufpjuwx",
+     "id": "audhdvembcl",
      "type": "image",
      "x": 0,
      "y": 78,
@@ -953,7 +953,7 @@
      "fold": true
     },
     {
-     "id": "cjesw1v0uzl",
+     "id": "2o1phtp5bfc",
      "type": "body",
      "x": 10,
      "y": 257,
@@ -976,14 +976,14 @@
      "hyphens": false
     },
     {
-     "id": "fgxir2l4uzl",
+     "id": "gyc0bkvnbfc",
      "type": "body",
      "x": 10,
      "y": 269,
      "w": 180,
      "h": 196,
      "locked": false,
-     "text": "Ryan was a wanted man. He got over the wall and into a house, and they broke in the door. “There is one of the … Tipperary assassins!” somebody said. “Take him out and shoot him!” They cut his shorts and stockings off him with bayonets.\nAn officer stopped them. Shoot him in the football ground, he ordered, with the rest of the team. It was not mercy, Ryan thought. The man “wanted to be tidy”.\nSo they marched him back along the road, through the running people, naked. A man with his hands up threw him a coat. He was hit with a rifle butt for it, and Ryan was not allowed to keep the coat. In the ground they stood him against the wall with his team, and a firing party took its place in front of them.\nThere they stood until thousands of people had been searched. The searchers found no weapon on the players. They took their money, and let them go.\nThat winter Ryan’s men attacked a police barracks. He put Conway in the most dangerous place, with men behind him who would shoot him if he played false. Conway showed them, Ryan said, “how a man should behave under fire”. After that he was the one who taught the others to shoot.\nIn December 1936 Conway went to Spain, to fight against Franco. He was killed that February, on a hill near Madrid, at the head of three companies.\nRyan told all this in 1953, to an officer who was collecting memories for the State. He believed that Conway had died in Spain under a borrowed name: Tommy Ryan. The men who fought beside him there knew him as Kit Conway. But once, in the 1920s, when he had to hide in Dublin, he had called himself something else. It was Kit Ryan.",
+     "text": "Ryan was a wanted man. He got over the wall and into a house, and they broke in the door. “There is one of the … Tipperary assassins!” somebody said. “Take him out and shoot him!” They cut his shorts and stockings off him with bayonets.\nAn officer stopped them. Shoot him in the football ground, he ordered, with the rest of the team. It was not mercy, Ryan thought. The man “wanted to be tidy”.\nSo they marched him back along the road, through the running people, naked. A man with his hands up threw him a coat. He was hit with a rifle butt for it, and Ryan was not allowed to keep the coat. In the ground they stood him against the wall with his team, and a firing party took its place in front of them.\nThere they stood until thousands of people had been searched. The searchers found no weapon in the players’ clothes. They took their money, and let them go.\nThat winter Ryan’s men attacked a police barracks. He put Conway in the most dangerous place, with men behind him who would shoot him if he played false. Conway showed them, Ryan said, “how a man should behave under fire”. After that he was the one who taught the others to shoot.\nIn December 1936 Conway went to Spain, to fight against Franco. He was killed the next February, on a hill near Madrid, at the head of three companies.\nRyan told most of this in 1953, to an officer who was collecting memories for the State. He believed that Conway had died in Spain under a borrowed name: Tommy Ryan. The men who fought beside him there knew him as Kit Conway. But once, in the 1920s, when he had to hide in Dublin, he had called himself something else. It was Kit Ryan.",
      "size": 15.3,
      "leading": 1.31,
      "columns": 2,
@@ -998,7 +998,7 @@
      "color": "ink"
     },
     {
-     "id": "byyiwe61uzl",
+     "id": "wb8ojzprbfc",
      "type": "image",
      "x": 199,
      "y": 269,
@@ -1019,7 +1019,7 @@
      "naturalH": 4450
     },
     {
-     "id": "hxxxkdduv2u",
+     "id": "9ijwl8gebik",
      "type": "body",
      "x": 199,
      "y": 376.5,
@@ -1042,7 +1042,7 @@
      "hyphens": false
     },
     {
-     "id": "e5bhv9eev2u",
+     "id": "b28drdttbik",
      "type": "headline",
      "x": 199,
      "y": 392,
@@ -1063,10 +1063,10 @@
    ]
   },
   {
-   "id": "4qdy1sc5v56",
+   "id": "wbbosd1abl7",
    "blocks": [
     {
-     "id": "hd6dl8iqv2u",
+     "id": "ez1o7t7fbik",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1082,7 +1082,7 @@
      "color": "ink"
     },
     {
-     "id": "u7pt2277v2u",
+     "id": "rmr463etbik",
      "type": "headline",
      "x": 10,
      "y": 19,
@@ -1102,14 +1102,14 @@
      "maxSize": 80
     },
     {
-     "id": "402fd6gqv2u",
+     "id": "xlal9f6nbik",
      "type": "body",
      "x": 10,
      "y": 114,
      "w": 312,
      "h": 112,
      "locked": false,
-     "text": "The engine had come, but not the petrol tank. It was a wet night in July 1910, at Carnmoney in the north of Ireland, and Lilian Bland could not wait. She filled a whisky bottle with petrol, and looked for a pipe. The only one she could find was her aunt’s ear trumpet.\nIt worked. It was “like a cat-fight on a very enlarged scale”, she wrote. The neighbours thought that a mill had blown up. Then the mechanic, who could not take his eyes off the engine, poured the petrol over the wing instead of down the trumpet, and the engine stopped “with a sigh”.\nShe was a sports reporter, thirty-one years old. The summer before, a Frenchman had flown across the Channel, and she had decided to build an aeroplane of her own. She made it of spruce, bamboo and calico, and steered it with the handlebars of a bicycle. She called it the Mayfly.\nBefore it had an engine she tried it on ropes, in the wind, with three men to hold it. It pulled the ropes through the hands of two of them and went up twenty feet, with Lilian Bland and the third man hanging on.\nThen somebody lent her a field of 800 acres. It had a loose bull in it. If he charged, she wrote, “I shall have every inducement to fly!”\nFor five weeks it rained and blew. At the end of August the air was still at last. She drove across the soaking grass with her eyes on the engine and her hands on the levers, and nothing much seemed to happen. She stopped, and walked back to look at the marks of the wheels.\nThey went on for thirty feet. Then they stopped. She had been in the air.\n“I have flown!” she told the magazine Flight. The cattle were a bother, she added. They did not run away from an aeroplane. They charged it.\nThe editor had only one question. Why still call it the Mayfly? “Why not now ‘Has flown’?”",
+     "text": "The engine had come, but not the petrol tank. It was a wet night in July 1910, at Carnmoney in the north of Ireland, and Lilian Bland could not wait. She filled a whisky bottle with petrol, and looked for a pipe. The only one she could find was her aunt’s ear trumpet.\nIt worked. It was “like a cat-fight on a very enlarged scale”, she wrote. The neighbours thought that a mill had blown up. Then the mechanic, who could not take his eyes off the engine, poured the petrol over the wing instead of down the trumpet, and the engine stopped “with a sigh”.\nShe was a sports reporter, thirty-one years old. The summer before, a Frenchman had flown across the Channel, and she had decided to build an aeroplane of her own. She made it of spruce, bamboo and calico, and steered it with the handlebars of a bicycle. She called it the Mayfly.\nBefore it had an engine she tried it on ropes, in the wind, with three men to hold it. It pulled the ropes through the hands of two of them and shot up twenty feet. Luckily Lilian Bland and the third man had hold of a long one.\nThen somebody lent her a field of 800 acres. It had a loose bull in it. If he charged, she wrote, “I shall have every inducement to fly!”\nFor five weeks it rained and blew. At the end of August the air was still at last. She drove across the soaking grass with her eyes on the engine and her hands on the levers, and nothing much seemed to happen. She stopped, and walked back to look at the marks of the wheels.\nThey went on for thirty feet. Then they stopped. She had been in the air.\n“I have flown!” she told the magazine Flight. The cattle were a bother, she added. They did not run away from an aeroplane. They charged it.\nThe editor had only one question. Why still call it the Mayfly? “Why not now ‘Has flown’?”",
      "size": 14.6,
      "leading": 1.31,
      "columns": 3,
@@ -1124,7 +1124,7 @@
      "color": "ink"
     },
     {
-     "id": "y4lip26tv2u",
+     "id": "qxedo0rsbik",
      "type": "headline",
      "x": 10,
      "y": 228,
@@ -1143,7 +1143,7 @@
      "fit": true
     },
     {
-     "id": "q53tt741v2u",
+     "id": "t3wlntz4bik",
      "type": "image",
      "x": 10,
      "y": 260,
@@ -1162,14 +1162,74 @@
      "showCaption": false,
      "naturalW": 4422,
      "naturalH": 2948
+    },
+    {
+     "id": "lma5ubrsbkv",
+     "type": "box",
+     "x": 247,
+     "y": 256,
+     "w": 75.4,
+     "h": 114,
+     "locked": false,
+     "fill": "#ffffff",
+     "fillAccent": false,
+     "shape": "rect",
+     "border": 0,
+     "borderColor": "ink",
+     "pattern": "none",
+     "frame": "none"
+    },
+    {
+     "id": "9l5k0uyvbkv",
+     "type": "image",
+     "x": 252,
+     "y": 260,
+     "w": 70,
+     "h": 85.9,
+     "locked": false,
+     "src": "issues/003-ireland/images/n06-bland.jpg",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 1340,
+     "naturalH": 1644
+    },
+    {
+     "id": "o4col658bl7",
+     "type": "body",
+     "x": 252,
+     "y": 348,
+     "w": 70,
+     "h": 25,
+     "locked": false,
+     "text": "Lilian Bland and her engine, July 1910. “I find mechanic’s overalls are the best things to wear; skirts are out of the question with all the wires, &c., not to speak of oil.”",
+     "size": 9.6,
+     "leading": 1.32,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "ink",
+     "hyphens": false
     }
    ]
   },
   {
-   "id": "1pxfpqoiv5n",
+   "id": "h2g4mx5mbln",
    "blocks": [
     {
-     "id": "91mql2niv56",
+     "id": "11dhnyzabl7",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1185,7 +1245,7 @@
      "color": "ink"
     },
     {
-     "id": "o6ym85rpv56",
+     "id": "kpdj4hc5bl7",
      "type": "image",
      "x": 10,
      "y": 17,
@@ -1206,14 +1266,14 @@
      "naturalH": 21505
     },
     {
-     "id": "f2rz5cdgv5n",
+     "id": "7tmbbvs9bln",
      "type": "headline",
      "x": 10,
      "y": 101,
      "w": 210,
      "h": 92,
      "locked": false,
-     "text": "“I am being drowned,”\nsaid the man who had\nswum down out of the sky.",
+     "text": "The ship was in the sky.\nThe sailor who swam down\nwas drowning in our air.",
      "size": 40,
      "align": "left",
      "font": "headline",
@@ -1225,14 +1285,14 @@
      "fit": true
     },
     {
-     "id": "z2ornxlmv5n",
+     "id": "ku2s1xxabln",
      "type": "body",
      "x": 10,
      "y": 186,
      "w": 205,
      "h": 226,
      "locked": false,
-     "text": "The king of Ireland was at a fair. His name was Congalach, and he died in the year 956. He looked up. A ship was sailing through the air.\nOne of the crew threw a dart at a salmon. It fell among the people at the fair, and a man came out of the ship and down after it. When he took hold of the dart, somebody on the ground had hold of the other end.\n“I am being drowned,” said the man.\n“Let him go,” said the king. And he went away from them, swimming.\nThat is how a medieval Irish book of wonders tells it. The oldest books have a single line: in the 740s, monks wrote, ships were seen in the air, with their crews. What it was that people saw, nobody knows. But the story sailed on.\nAbout 1211 an English writer, Gervase of Tilbury, heard it told of a church in Britain. On a dark and misty feast day the people came out from mass and found an anchor, stuck fast in a heap of stones. The rope went up into the cloud. They heard sailors shouting. Then a man came down it, hand over hand. The people seized him, and he died in their hands, drowned in our thick air. The crew waited for an hour. Then they cut the rope.\nSome forty years later a Norwegian book told it of Clonmacnoise, in the middle of Ireland. It was a Sunday. The anchor had caught in the arch above the church door. Here too the people ran up to seize the sailor. But the bishop was there, and he forbade it. To hold the man might kill him, he said, “as when one is held under water”. So they let him go. He hurried back up, the crew cut the rope, and the ship sailed out of sight.\nIn one telling he dies. In both of the Irish ones, somebody looks at a stranger who is fighting for breath, and understands that our air is his water.",
+     "text": "The king of Ireland was at a fair. His name was Congalach, and he died in the year 956. He looked up. A ship was sailing through the air.\nOne of the crew threw a dart at a salmon. It fell among the people at the fair, and a man came out of the ship and down after it. When he took hold of the dart, somebody on the ground had hold of the other end.\n“I am being drowned,” said the man.\n“Let him go,” said the king. And he went away from them, swimming.\nThat is how a medieval Irish book of wonders tells it. The oldest books have a single line: in the 740s, monks wrote, ships were seen in the air, with their crews. What it was that people saw, nobody knows. But the story sailed on.\nAbout 1211 an English writer, Gervase of Tilbury, heard it told of a church in Britain. On a dark and misty feast day the people came out from mass and found an anchor, stuck fast in a heap of stones. The rope went up into the cloud. They heard sailors shouting. Then a man came down it, hand over hand. The people seized him, and he died in their hands, drowned in our thick air. The crew waited for an hour. Then they cut the rope.\nSome forty years later a Norwegian book told it of Clonmacnoise, in the middle of Ireland. It was a Sunday. The anchor had caught in the arch above the church door. Here too the people ran up to seize the sailor. But the bishop was there, and he forbade it. To hold the man might kill him, he said, “as when one is held under water”. So they let him go. He hurried back up, the crew cut the rope, and the ship sailed out of sight.\nIn one telling he dies. In both of the ones set in Ireland, somebody looks at a stranger who is fighting for breath, and understands that our air is his water.",
      "size": 17,
      "leading": 1.34,
      "columns": 2,
@@ -1247,14 +1307,14 @@
      "color": "ink"
     },
     {
-     "id": "u8eihuxwv5n",
+     "id": "t3bqntchbln",
      "type": "headline",
      "x": 10,
      "y": 417,
      "w": 205,
      "h": 13,
      "locked": false,
-     "text": "And the knife?",
+     "text": "And then there is the knife.",
      "size": 26,
      "align": "left",
      "font": "headline",
@@ -1266,7 +1326,7 @@
      "fit": false
     },
     {
-     "id": "njww0sldv5n",
+     "id": "0ptvn1m8bln",
      "type": "body",
      "x": 10,
      "y": 430,
@@ -1290,10 +1350,10 @@
    ]
   },
   {
-   "id": "mjq45y99v5w",
+   "id": "5yq0qx2hblw",
    "blocks": [
     {
-     "id": "h24vnn8zv5n",
+     "id": "ut4in5fybln",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1309,7 +1369,7 @@
      "color": "ink"
     },
     {
-     "id": "g9yt3fskv5n",
+     "id": "18n5k3rfbln",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -1326,7 +1386,7 @@
      "fold": true
     },
     {
-     "id": "91wrx1d9v5n",
+     "id": "84gxlv4pbln",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -1348,14 +1408,14 @@
      "fold": true
     },
     {
-     "id": "fzfe7wssv5w",
+     "id": "qowz7hihblw",
      "type": "headline",
      "x": 14,
      "y": 30,
      "w": 250,
      "h": 74,
      "locked": false,
-     "text": "The wind that blew the water\nout of a canal, moved a bog\nand proved you were seventy.",
+     "text": "The wind blew the water out\n=of a canal. Seventy years\n=later it got you a pension.",
      "size": 40,
      "align": "left",
      "font": "headline",
@@ -1367,14 +1427,14 @@
      "fit": true
     },
     {
-     "id": "kiz4hl4bv5w",
+     "id": "zqsp46f2blw",
      "type": "body",
      "x": 14,
      "y": 116,
      "w": 170,
      "h": 29.6,
      "locked": false,
-     "text": "In Dublin, Sunday 6 January 1839 was strangely warm. After dark it grew warmer still. Then, about ten at night, the wind came in from the west. About ninety deaths are documented. Newspapers said up to 400. Nobody counted the poor. Those who lived through it called it the Night of the Big Wind.",
+     "text": "In Dublin, Sunday 6 January 1839 began cold and still. In the afternoon it grew strangely warm. By nine at night a gale was blowing from the west, and still it rose. About ninety deaths are documented. One newspaper said more than 300. Those who lived through it called it the Night of the Big Wind.",
      "size": 12.8,
      "leading": 1.29,
      "columns": 2,
@@ -1390,7 +1450,7 @@
      "hyphens": false
     },
     {
-     "id": "myfmncl0v5w",
+     "id": "am5vz6y1blw",
      "type": "headline",
      "x": 14,
      "y": 408,
@@ -1409,7 +1469,7 @@
      "fit": false
     },
     {
-     "id": "jezjl8qxv5w",
+     "id": "1541v82eblw",
      "type": "body",
      "x": 14,
      "y": 435,
@@ -1432,7 +1492,7 @@
      "hyphens": false
     },
     {
-     "id": "s9j64icsv5w",
+     "id": "y6ivsj3vblw",
      "type": "headline",
      "x": 14,
      "y": 156,
@@ -1451,14 +1511,14 @@
      "fit": false
     },
     {
-     "id": "jmqwr73iv5w",
+     "id": "24bxd4zqblw",
      "type": "body",
      "x": 14,
      "y": 165.6,
      "w": 80,
      "h": 19.4,
      "locked": false,
-     "text": "The sea rose up over the shore. The people “thought it was the end of the world”.",
+     "text": "The sea rose up over the shore. People thought that the world was ending.",
      "size": 12.8,
      "leading": 1.29,
      "columns": 1,
@@ -1474,7 +1534,7 @@
      "hyphens": false
     },
     {
-     "id": "zbpivtqrv5w",
+     "id": "lx1xbhh4blw",
      "type": "body",
      "x": 308.2,
      "y": 149.95,
@@ -1498,7 +1558,7 @@
      "align": "center"
     },
     {
-     "id": "4qvs25gnv5w",
+     "id": "vt2om3u3blw",
      "type": "body",
      "x": 285,
      "y": 149.95,
@@ -1522,7 +1582,7 @@
      "align": "right"
     },
     {
-     "id": "77iike5vv5w",
+     "id": "u2u8k96vblw",
      "type": "headline",
      "x": 102,
      "y": 166,
@@ -1541,7 +1601,7 @@
      "fit": false
     },
     {
-     "id": "g7hyd7vev5w",
+     "id": "2ji8cmf2blw",
      "type": "body",
      "x": 102,
      "y": 175.6,
@@ -1564,7 +1624,7 @@
      "hyphens": false
     },
     {
-     "id": "vz83pdg9v5w",
+     "id": "gippkdi4blw",
      "type": "body",
      "x": 300.2,
      "y": 177.65,
@@ -1588,7 +1648,7 @@
      "align": "center"
     },
     {
-     "id": "6ytwzzutv5w",
+     "id": "cevipewbblw",
      "type": "body",
      "x": 272.2,
      "y": 177.65,
@@ -1612,7 +1672,7 @@
      "align": "right"
     },
     {
-     "id": "o6f990xlv5w",
+     "id": "o3l3ydz2blw",
      "type": "headline",
      "x": 14,
      "y": 206,
@@ -1631,14 +1691,14 @@
      "fit": false
     },
     {
-     "id": "8s9kla0bv5w",
+     "id": "tg5aii3cblw",
      "type": "body",
      "x": 14,
      "y": 215.6,
      "w": 80,
      "h": 19.4,
      "locked": false,
-     "text": "Twelve men of the coastguard were drowned. At least thirty-seven people died at sea that night.",
+     "text": "Twelve men of the coastguard were drowned. At least thirty-seven people drowned off the coasts of Ireland.",
      "size": 12.8,
      "leading": 1.29,
      "columns": 1,
@@ -1654,7 +1714,7 @@
      "hyphens": false
     },
     {
-     "id": "g2y21vmav5w",
+     "id": "3zek7h0lblw",
      "type": "body",
      "x": 211.1,
      "y": 259.85,
@@ -1678,7 +1738,7 @@
      "align": "center"
     },
     {
-     "id": "pb8otwyyv5w",
+     "id": "pehv9fxvblw",
      "type": "body",
      "x": 221.1,
      "y": 259.85,
@@ -1702,7 +1762,7 @@
      "align": "left"
     },
     {
-     "id": "plhz0nonv5w",
+     "id": "k3pfey6mblw",
      "type": "headline",
      "x": 102,
      "y": 222,
@@ -1721,14 +1781,14 @@
      "fit": false
     },
     {
-     "id": "8736k5qgv5w",
+     "id": "i2gzwcgablw",
      "type": "body",
      "x": 102,
      "y": 231.6,
      "w": 76,
      "h": 25.199999999999996,
      "locked": false,
-     "text": "A house fell in and burned. A mother and four of her children died. The next day, they say, a man called Michael Burke made a song about it.",
+     "text": "A house fell in and burned. A mother and four of her children died. The next day, they say, Michael Burke made a song about the storm.",
      "size": 12.8,
      "leading": 1.29,
      "columns": 1,
@@ -1744,7 +1804,7 @@
      "hyphens": false
     },
     {
-     "id": "ovrsqt29v5w",
+     "id": "6e4h5kc6blw",
      "type": "body",
      "x": 282.5,
      "y": 271.35,
@@ -1768,7 +1828,7 @@
      "align": "center"
     },
     {
-     "id": "mrm1mfyuv5w",
+     "id": "08dj3aqjblw",
      "type": "body",
      "x": 266.5,
      "y": 271.35,
@@ -1792,7 +1852,7 @@
      "align": "right"
     },
     {
-     "id": "cfnpen3gv5w",
+     "id": "ybl8itcablw",
      "type": "headline",
      "x": 14,
      "y": 256,
@@ -1811,7 +1871,7 @@
      "fit": false
     },
     {
-     "id": "l9ai6mexv5w",
+     "id": "o90577emblw",
      "type": "body",
      "x": 14,
      "y": 265.6,
@@ -1834,7 +1894,7 @@
      "hyphens": false
     },
     {
-     "id": "zjn3fitpv5w",
+     "id": "l0a4wyenblw",
      "type": "body",
      "x": 288.2,
      "y": 279.05,
@@ -1858,7 +1918,7 @@
      "align": "center"
     },
     {
-     "id": "q8ehit4dv5w",
+     "id": "fxl9qrhnblw",
      "type": "body",
      "x": 298.2,
      "y": 279.05,
@@ -1882,7 +1942,7 @@
      "align": "left"
     },
     {
-     "id": "i9cg1sp5v5w",
+     "id": "jl1i7hzmblw",
      "type": "headline",
      "x": 102,
      "y": 280,
@@ -1901,14 +1961,14 @@
      "fit": false
     },
     {
-     "id": "gqyazmt1v5w",
+     "id": "nc1tmi4mblw",
      "type": "body",
      "x": 102,
      "y": 289.6,
      "w": 76,
      "h": 25.199999999999996,
      "locked": false,
-     "text": "The wind blew William Monday along the ground twice. The water in the houses turned salt. The air was full of “a green saline vapor”.",
+     "text": "Twice the wind carried William Monday down the road. The water in the houses turned salt. The air was full of “a green saline vapor”.",
      "size": 12.8,
      "leading": 1.29,
      "columns": 1,
@@ -1924,7 +1984,7 @@
      "hyphens": false
     },
     {
-     "id": "vy9q9epbv5w",
+     "id": "8qd6znk0blw",
      "type": "body",
      "x": 235.7,
      "y": 332.55,
@@ -1948,7 +2008,7 @@
      "align": "center"
     },
     {
-     "id": "7ds29fhev5w",
+     "id": "2zcnon3yblw",
      "type": "body",
      "x": 245.7,
      "y": 332.55,
@@ -1972,7 +2032,7 @@
      "align": "left"
     },
     {
-     "id": "hnzkncxwv5w",
+     "id": "ifx43mv0blw",
      "type": "headline",
      "x": 14,
      "y": 312,
@@ -1991,14 +2051,14 @@
      "fit": false
     },
     {
-     "id": "fz1itrmkv5w",
+     "id": "mrzv36f2blw",
      "type": "body",
      "x": 14,
      "y": 321.6,
      "w": 80,
      "h": 25.199999999999996,
      "locked": false,
-     "text": "The wind raged like “two invisible armies”, said a newspaper. Not one public building in the city was left unhurt.",
+     "text": "Not one public building was left unhurt. At Bruff, a small town south of the city, it was as if “two invisible armies” were fighting.",
      "size": 12.8,
      "leading": 1.29,
      "columns": 1,
@@ -2014,7 +2074,7 @@
      "hyphens": false
     },
     {
-     "id": "x0u8yjksv5w",
+     "id": "pue0pr89blw",
      "type": "body",
      "x": 284.8,
      "y": 330.65000000000003,
@@ -2038,7 +2098,7 @@
      "align": "center"
     },
     {
-     "id": "289q3d3zv5w",
+     "id": "qz5cqlhwblw",
      "type": "body",
      "x": 294.8,
      "y": 330.65000000000003,
@@ -2062,7 +2122,7 @@
      "align": "left"
     },
     {
-     "id": "5kcnx6dcv5w",
+     "id": "ukjhmp8fblw",
      "type": "headline",
      "x": 102,
      "y": 340,
@@ -2081,7 +2141,7 @@
      "fit": false
     },
     {
-     "id": "sgrmkv84v5w",
+     "id": "00mkzlnsblw",
      "type": "body",
      "x": 102,
      "y": 349.6,
@@ -2104,7 +2164,7 @@
      "hyphens": false
     },
     {
-     "id": "sy5ze3uav5w",
+     "id": "gthaybxxblw",
      "type": "body",
      "x": 263.7,
      "y": 372.75,
@@ -2128,7 +2188,7 @@
      "align": "center"
     },
     {
-     "id": "9u4lxnd0v5w",
+     "id": "62fqpv78blw",
      "type": "body",
      "x": 273.7,
      "y": 372.75,
@@ -2154,10 +2214,10 @@
    ]
   },
   {
-   "id": "8hb7tv0wv65",
+   "id": "ir2qxxlfbm5",
    "blocks": [
     {
-     "id": "txki1d2xv5w",
+     "id": "4l4qijvcblw",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2173,7 +2233,7 @@
      "color": "ink"
     },
     {
-     "id": "f0p96a7yv5w",
+     "id": "jzer5a5cblw",
      "type": "box",
      "x": 0,
      "y": 18,
@@ -2190,7 +2250,7 @@
      "fold": true
     },
     {
-     "id": "8vn0iyqhv5w",
+     "id": "qjs1awn0blw",
      "type": "image",
      "x": 0,
      "y": 18,
@@ -2212,7 +2272,7 @@
      "fold": true
     },
     {
-     "id": "r2pvn9dzv65",
+     "id": "06ozotj8bm5",
      "type": "headline",
      "x": 162,
      "y": 30,
@@ -2231,7 +2291,7 @@
      "fit": false
     },
     {
-     "id": "zql0zcbiv65",
+     "id": "7nbe45icbm5",
      "type": "body",
      "x": 162,
      "y": 39.6,
@@ -2254,7 +2314,7 @@
      "hyphens": false
     },
     {
-     "id": "wugu7dfhv65",
+     "id": "qseoi0gfbm5",
      "type": "body",
      "x": 29.30000000000001,
      "y": 104.05,
@@ -2278,7 +2338,7 @@
      "align": "center"
     },
     {
-     "id": "na8sl2uvv65",
+     "id": "mws0e9x2bm5",
      "type": "body",
      "x": 39.30000000000001,
      "y": 104.05,
@@ -2302,7 +2362,7 @@
      "align": "left"
     },
     {
-     "id": "yomwz3amv65",
+     "id": "w77v7rvxbm5",
      "type": "headline",
      "x": 248,
      "y": 40,
@@ -2321,7 +2381,7 @@
      "fit": false
     },
     {
-     "id": "thpvscgsv65",
+     "id": "aqsn7kc6bm5",
      "type": "body",
      "x": 248,
      "y": 49.6,
@@ -2344,7 +2404,7 @@
      "hyphens": false
     },
     {
-     "id": "xsuybfodv65",
+     "id": "5zzylau9bm5",
      "type": "body",
      "x": 106.89999999999998,
      "y": 145.15,
@@ -2368,7 +2428,7 @@
      "align": "center"
     },
     {
-     "id": "wrywlxl1v65",
+     "id": "ued4bybpbm5",
      "type": "body",
      "x": 116.89999999999998,
      "y": 145.15,
@@ -2392,7 +2452,7 @@
      "align": "left"
     },
     {
-     "id": "ytceq53av65",
+     "id": "03pvagr1bm5",
      "type": "headline",
      "x": 162,
      "y": 78,
@@ -2411,7 +2471,7 @@
      "fit": false
     },
     {
-     "id": "64urt5fov65",
+     "id": "tb4xp8zjbm5",
      "type": "body",
      "x": 162,
      "y": 87.6,
@@ -2434,7 +2494,7 @@
      "hyphens": false
     },
     {
-     "id": "3niwi0itv65",
+     "id": "exnvno2dbm5",
      "type": "body",
      "x": 81.80000000000001,
      "y": 179.54999999999998,
@@ -2458,7 +2518,7 @@
      "align": "center"
     },
     {
-     "id": "bsty0niov65",
+     "id": "n577imxzbm5",
      "type": "body",
      "x": 91.80000000000001,
      "y": 179.54999999999998,
@@ -2482,7 +2542,7 @@
      "align": "left"
     },
     {
-     "id": "gnj5g7jcv65",
+     "id": "i67h9imkbm5",
      "type": "headline",
      "x": 248,
      "y": 92,
@@ -2501,7 +2561,7 @@
      "fit": false
     },
     {
-     "id": "03hiixllv65",
+     "id": "uaa3y2k2bm5",
      "type": "body",
      "x": 248,
      "y": 101.6,
@@ -2524,7 +2584,7 @@
      "hyphens": false
     },
     {
-     "id": "21mbsf7lv65",
+     "id": "sd93kkmbbm5",
      "type": "body",
      "x": 91.5,
      "y": 192.95,
@@ -2548,7 +2608,7 @@
      "align": "center"
     },
     {
-     "id": "rszlsc6mv65",
+     "id": "6nbp9ckybm5",
      "type": "body",
      "x": 101.5,
      "y": 192.95,
@@ -2572,7 +2632,7 @@
      "align": "left"
     },
     {
-     "id": "qms9ozaxv65",
+     "id": "9cowg979bm5",
      "type": "headline",
      "x": 162,
      "y": 132,
@@ -2591,7 +2651,7 @@
      "fit": false
     },
     {
-     "id": "wtnj40nav65",
+     "id": "haa245vbbm5",
      "type": "body",
      "x": 162,
      "y": 141.6,
@@ -2614,7 +2674,7 @@
      "hyphens": false
     },
     {
-     "id": "6wy1j3axv65",
+     "id": "posmw38ybm5",
      "type": "body",
      "x": 53.19999999999999,
      "y": 213.95,
@@ -2638,7 +2698,7 @@
      "align": "center"
     },
     {
-     "id": "i7g51nvuv65",
+     "id": "sg8xgoe0bm5",
      "type": "body",
      "x": 63.19999999999999,
      "y": 213.95,
@@ -2662,7 +2722,7 @@
      "align": "left"
     },
     {
-     "id": "3rr87a0tv65",
+     "id": "noq9t9xlbm5",
      "type": "headline",
      "x": 248,
      "y": 150,
@@ -2681,14 +2741,14 @@
      "fit": false
     },
     {
-     "id": "j54tgwidv65",
+     "id": "85m1gd34bm5",
      "type": "body",
      "x": 248,
      "y": 159.6,
      "w": 72,
      "h": 25.199999999999996,
      "locked": false,
-     "text": "Somebody chewed on a twig, and tasted salt. It was sea spray. The sea it came from is on the other side of Ireland.",
+     "text": "Somebody chewed on a twig, and tasted salt. It was spray from the Atlantic, said the paper. It had crossed all Ireland.",
      "size": 12.8,
      "leading": 1.29,
      "columns": 1,
@@ -2704,7 +2764,7 @@
      "hyphens": false
     },
     {
-     "id": "hh7lor2av65",
+     "id": "cgm4q4zgbm5",
      "type": "body",
      "x": 72.10000000000002,
      "y": 230.25,
@@ -2728,7 +2788,7 @@
      "align": "center"
     },
     {
-     "id": "9q32vid6v65",
+     "id": "00xxno4mbm5",
      "type": "body",
      "x": 82.10000000000002,
      "y": 230.25,
@@ -2752,7 +2812,7 @@
      "align": "left"
     },
     {
-     "id": "jh51x45nv65",
+     "id": "sf0p9voqbm5",
      "type": "headline",
      "x": 162,
      "y": 202,
@@ -2771,7 +2831,7 @@
      "fit": false
     },
     {
-     "id": "lukcz1j4v65",
+     "id": "xq1nkt18bm5",
      "type": "body",
      "x": 162,
      "y": 211.6,
@@ -2794,7 +2854,7 @@
      "hyphens": false
     },
     {
-     "id": "r9zdz51uv65",
+     "id": "nrv4d5wcbm5",
      "type": "body",
      "x": 17.30000000000001,
      "y": 262.75,
@@ -2818,7 +2878,7 @@
      "align": "center"
     },
     {
-     "id": "jh7vfdt8v65",
+     "id": "l5r4rgxwbm5",
      "type": "body",
      "x": 27.30000000000001,
      "y": 262.75,
@@ -2842,7 +2902,7 @@
      "align": "left"
     },
     {
-     "id": "yc0w1wtdv65",
+     "id": "jgicru2tbm5",
      "type": "headline",
      "x": 248,
      "y": 208,
@@ -2861,14 +2921,14 @@
      "fit": false
     },
     {
-     "id": "if5cjmk9v65",
+     "id": "dv7gjwcqbm5",
      "type": "body",
      "x": 248,
      "y": 217.6,
      "w": 72,
      "h": 42.8,
      "locked": false,
-     "text": "A sentry left his box just before it was “scattered into atoms”. A chimney killed a woman who had been in bed for ten minutes. Afterwards there was so much to mend that a builder’s man said: “These were fine times.”",
+     "text": "A sentry left his box just before it was “scattered into atoms”. A chimney killed a woman who had not been in bed ten minutes. Afterwards there was so much to mend that a builder’s man said: “These were fine times.”",
      "size": 12.8,
      "leading": 1.29,
      "columns": 1,
@@ -2884,7 +2944,7 @@
      "hyphens": false
     },
     {
-     "id": "yngu6mwqv65",
+     "id": "oy0w8p8gbm5",
      "type": "body",
      "x": 87.5,
      "y": 265.65000000000003,
@@ -2908,7 +2968,7 @@
      "align": "center"
     },
     {
-     "id": "gbfmpiv2v65",
+     "id": "fqhdold9bm5",
      "type": "body",
      "x": 97.5,
      "y": 265.65000000000003,
@@ -2932,7 +2992,7 @@
      "align": "left"
     },
     {
-     "id": "v42rvn18v65",
+     "id": "r3ue8x6sbm5",
      "type": "headline",
      "x": 162,
      "y": 258,
@@ -2951,7 +3011,7 @@
      "fit": false
     },
     {
-     "id": "68cfi08vv65",
+     "id": "ig9pzurzbm5",
      "type": "body",
      "x": 162,
      "y": 267.6,
@@ -2974,7 +3034,7 @@
      "hyphens": false
     },
     {
-     "id": "eml8pr3tv65",
+     "id": "ebssx0flbm5",
      "type": "body",
      "x": 51.5,
      "y": 284.75,
@@ -2998,7 +3058,7 @@
      "align": "center"
     },
     {
-     "id": "kuk0diufv65",
+     "id": "p1balfu0bm5",
      "type": "body",
      "x": 61.5,
      "y": 284.75,
@@ -3022,7 +3082,7 @@
      "align": "left"
     },
     {
-     "id": "clhtf0p6v65",
+     "id": "0fjq6dbpbm5",
      "type": "headline",
      "x": 248,
      "y": 286,
@@ -3041,7 +3101,7 @@
      "fit": false
     },
     {
-     "id": "vceop24hv65",
+     "id": "q63fwg05bm5",
      "type": "body",
      "x": 248,
      "y": 295.6,
@@ -3064,7 +3124,7 @@
      "hyphens": false
     },
     {
-     "id": "vbblrhhuv65",
+     "id": "yq13u7m0bm5",
      "type": "body",
      "x": 84.10000000000002,
      "y": 297.15000000000003,
@@ -3088,7 +3148,7 @@
      "align": "center"
     },
     {
-     "id": "ex0ga36iv65",
+     "id": "31lulluebm5",
      "type": "body",
      "x": 94.10000000000002,
      "y": 297.15000000000003,
@@ -3112,7 +3172,7 @@
      "align": "left"
     },
     {
-     "id": "o7h59zp7v65",
+     "id": "7b8pgg3jbm5",
      "type": "headline",
      "x": 162,
      "y": 316,
@@ -3131,14 +3191,14 @@
      "fit": false
     },
     {
-     "id": "yzbtuw1hv65",
+     "id": "sevii6awbm5",
      "type": "body",
      "x": 162,
      "y": 325.6,
      "w": 78,
      "h": 19.4,
      "locked": false,
-     "text": "Nothing much happened here. The town lies low, behind hills. Every storm has a Wexford.",
+     "text": "The wind was less terrible here. The town lies low, behind hills. Every storm has a Wexford.",
      "size": 12.8,
      "leading": 1.29,
      "columns": 1,
@@ -3154,7 +3214,7 @@
      "hyphens": false
     },
     {
-     "id": "wqrdyn6nv65",
+     "id": "ogjrwyuxbm5",
      "type": "body",
      "x": 76.60000000000002,
      "y": 361.25,
@@ -3178,7 +3238,7 @@
      "align": "center"
     },
     {
-     "id": "dnbci5cyv65",
+     "id": "l42x2dzzbm5",
      "type": "body",
      "x": 86.60000000000002,
      "y": 361.25,
@@ -3202,7 +3262,7 @@
      "align": "left"
     },
     {
-     "id": "sqtuev98v65",
+     "id": "zpynshrqbm5",
      "type": "headline",
      "x": 108,
      "y": 384,
@@ -3221,7 +3281,7 @@
      "fit": false
     },
     {
-     "id": "5mart384v65",
+     "id": "79uny32tbm5",
      "type": "body",
      "x": 108,
      "y": 396,
@@ -3246,10 +3306,10 @@
    ]
   },
   {
-   "id": "8mvpgtxbv6d",
+   "id": "u9ftljt1bme",
    "blocks": [
     {
-     "id": "kluwmhymv65",
+     "id": "d2b06l5cbm5",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3265,14 +3325,14 @@
      "color": "ink"
     },
     {
-     "id": "4t8bp3wkv65",
+     "id": "9704qhf9bm5",
      "type": "headline",
      "x": 10,
      "y": 19,
      "w": 214,
      "h": 100,
      "locked": false,
-     "text": "A census missed\n=Mary Hickie, so she\nhad to prove that she\n=had been born.",
+     "text": "A census missed\n=Mary Hickie, so she\nhad to prove that she\n=was over seventy.",
      "size": 40,
      "align": "left",
      "font": "headline",
@@ -3285,7 +3345,7 @@
      "maxSize": 65
     },
     {
-     "id": "ncrrkhhav65",
+     "id": "9dwgqgcpbm5",
      "type": "body",
      "x": 232,
      "y": 21,
@@ -3307,7 +3367,7 @@
      "color": "ink"
     },
     {
-     "id": "s959l2dov65",
+     "id": "hvn6symjbm5",
      "type": "rule",
      "x": 10,
      "y": 123.8,
@@ -3320,7 +3380,7 @@
      "color": "#141211"
     },
     {
-     "id": "327hvz80v65",
+     "id": "5galex2rbm5",
      "type": "headline",
      "x": 10,
      "y": 127.5,
@@ -3339,7 +3399,7 @@
      "fit": false
     },
     {
-     "id": "5a958yycv65",
+     "id": "hbzzowvjbm5",
      "type": "body",
      "x": 10,
      "y": 141.5,
@@ -3361,7 +3421,7 @@
      "color": "ink"
     },
     {
-     "id": "ucndm7b3v65",
+     "id": "xrca6khcbm5",
      "type": "headline",
      "x": 200,
      "y": 131,
@@ -3381,7 +3441,7 @@
      "maxSize": 86
     },
     {
-     "id": "xyxu25i9v65",
+     "id": "l423or5pbm5",
      "type": "rule",
      "x": 10,
      "y": 174,
@@ -3394,7 +3454,7 @@
      "color": "#141211"
     },
     {
-     "id": "ok8yq74iv65",
+     "id": "2383w9ldbm5",
      "type": "headline",
      "x": 10,
      "y": 177.7,
@@ -3413,7 +3473,7 @@
      "fit": false
     },
     {
-     "id": "z5yc1slxv65",
+     "id": "wip4ep5qbm5",
      "type": "body",
      "x": 10,
      "y": 191.7,
@@ -3435,7 +3495,7 @@
      "color": "ink"
     },
     {
-     "id": "9udz1rjcv65",
+     "id": "16velp8zbm5",
      "type": "headline",
      "x": 200,
      "y": 181.2,
@@ -3455,7 +3515,7 @@
      "maxSize": 86
     },
     {
-     "id": "vy87d35tv65",
+     "id": "zofk87yabm6",
      "type": "rule",
      "x": 10,
      "y": 224.20000000000002,
@@ -3468,7 +3528,7 @@
      "color": "#141211"
     },
     {
-     "id": "qugixyyxv65",
+     "id": "8oyizahmbm6",
      "type": "headline",
      "x": 10,
      "y": 227.9,
@@ -3487,7 +3547,7 @@
      "fit": false
     },
     {
-     "id": "4zjrx4nkv65",
+     "id": "kc8al501bm6",
      "type": "body",
      "x": 10,
      "y": 241.9,
@@ -3509,7 +3569,7 @@
      "color": "ink"
     },
     {
-     "id": "64y5t9m9v65",
+     "id": "x8be3xjxbm6",
      "type": "headline",
      "x": 200,
      "y": 231.4,
@@ -3529,7 +3589,7 @@
      "maxSize": 86
     },
     {
-     "id": "vcvgcnjjv65",
+     "id": "zvi7y86sbm6",
      "type": "rule",
      "x": 10,
      "y": 274.40000000000003,
@@ -3542,7 +3602,7 @@
      "color": "#141211"
     },
     {
-     "id": "ypxyvv2fv65",
+     "id": "x5pf7oilbm6",
      "type": "headline",
      "x": 10,
      "y": 278.1,
@@ -3561,7 +3621,7 @@
      "fit": false
     },
     {
-     "id": "t2benyi0v65",
+     "id": "jorap23qbm6",
      "type": "body",
      "x": 10,
      "y": 292.1,
@@ -3583,7 +3643,7 @@
      "color": "ink"
     },
     {
-     "id": "xkralbk7v65",
+     "id": "wctjt4u7bm6",
      "type": "headline",
      "x": 200,
      "y": 281.6,
@@ -3603,7 +3663,7 @@
      "maxSize": 86
     },
     {
-     "id": "ttcfetndv65",
+     "id": "vv83nj52bm6",
      "type": "rule",
      "x": 10,
      "y": 324.6,
@@ -3616,7 +3676,7 @@
      "color": "#141211"
     },
     {
-     "id": "epp6hhrzv65",
+     "id": "run7uh4dbm6",
      "type": "headline",
      "x": 10,
      "y": 328.3,
@@ -3635,7 +3695,7 @@
      "fit": false
     },
     {
-     "id": "7infw7vnv65",
+     "id": "ca53dhlabm6",
      "type": "body",
      "x": 10,
      "y": 342.3,
@@ -3657,7 +3717,7 @@
      "color": "ink"
     },
     {
-     "id": "r0nl3jsmv65",
+     "id": "aishlptfbm6",
      "type": "headline",
      "x": 200,
      "y": 331.8,
@@ -3677,7 +3737,7 @@
      "maxSize": 86
     },
     {
-     "id": "m0crog0yv65",
+     "id": "fmbzx6sebm6",
      "type": "box",
      "x": 10,
      "y": 374.8,
@@ -3693,7 +3753,7 @@
      "frame": "none"
     },
     {
-     "id": "nmbpgeo1v65",
+     "id": "giz6vg64bm6",
      "type": "headline",
      "x": 17,
      "y": 378.5,
@@ -3712,14 +3772,14 @@
      "fit": false
     },
     {
-     "id": "dggx1979v65",
+     "id": "6grcssddbm6",
      "type": "body",
      "x": 17,
      "y": 392.5,
      "w": 171,
      "h": 33.2,
      "locked": false,
-     "text": "She claimed again. Somebody looked ten years further on, and there she was. The pension officer still objected. On 13 July 1910 the Board decided that she must be paid.",
+     "text": "She claimed again. Somebody looked ten years further on, and there she was. The pension officer still objected. On 13 July 1910 the Local Government Board decided that she had to be paid.",
      "size": 16.2,
      "leading": 1.31,
      "columns": 1,
@@ -3734,7 +3794,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "5sy95n31v65",
+     "id": "v0rmls84bm6",
      "type": "headline",
      "x": 200,
      "y": 382,
@@ -3754,7 +3814,7 @@
      "maxSize": 86
     },
     {
-     "id": "38dgf0y2v65",
+     "id": "ea8vh6s0bm6",
      "type": "image",
      "x": 10,
      "y": 440,
@@ -3775,7 +3835,7 @@
      "naturalH": 1129
     },
     {
-     "id": "0tyx45s9v6d",
+     "id": "b5nolmj7bme",
      "type": "body",
      "x": 156,
      "y": 440.5,
@@ -3800,10 +3860,10 @@
    ]
   },
   {
-   "id": "pcc0tzhnv73",
+   "id": "6gge17ejbn3",
    "blocks": [
     {
-     "id": "5v26it8nv6d",
+     "id": "uehixko8bme",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3819,7 +3879,7 @@
      "color": "ink"
     },
     {
-     "id": "mx48tyucv6d",
+     "id": "immdf45tbme",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -3835,14 +3895,14 @@
      "frame": "none"
     },
     {
-     "id": "gha1ci6cv6d",
+     "id": "mwnhflbkbme",
      "type": "headline",
      "x": 18,
      "y": 22,
      "w": 296,
      "h": 30,
      "locked": false,
-     "text": "His horse came home without him.",
+     "text": "Her husband’s horse came home alone.",
      "size": 40,
      "align": "left",
      "font": "headline",
@@ -3854,7 +3914,7 @@
      "fit": true
     },
     {
-     "id": "ayaflrajv6d",
+     "id": "coywmp7rbme",
      "type": "headline",
      "x": 18,
      "y": 51,
@@ -3873,14 +3933,14 @@
      "fit": false
     },
     {
-     "id": "n1by3m7pv6d",
+     "id": "0dm7sfhzbme",
      "type": "body",
      "x": 206,
      "y": 52,
      "w": 108,
      "h": 62,
      "locked": false,
-     "text": "This is the song his wife made over him. She was Eibhlín Dubh Ní Chonaill, and he was Art Ó Laoghaire. He was shot in County Cork on 4 May 1773. In the song she runs. She takes three leaps.",
+     "text": "This is the song that his wife, it is said, made over him. She was Eibhlín Dubh Ní Chonaill, and he was Art Ó Laoghaire. He was shot in County Cork on 4 May 1773. In the song she takes three leaps, and rides to find him.",
      "size": 17,
      "leading": 1.33,
      "columns": 1,
@@ -3895,7 +3955,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "2ef6m2m0v6d",
+     "id": "d0q6c4tbbme",
      "type": "image",
      "x": 18,
      "y": 116,
@@ -3916,7 +3976,7 @@
      "naturalH": 279
     },
     {
-     "id": "n0qd82atv6h",
+     "id": "xlpyvz9ebmi",
      "type": "headline",
      "x": 176,
      "y": 119,
@@ -3935,7 +3995,7 @@
      "fit": false
     },
     {
-     "id": "ds0vgcw7v6h",
+     "id": "iffbz8tvbmi",
      "type": "image",
      "x": 18,
      "y": 138,
@@ -3956,7 +4016,7 @@
      "naturalH": 348
     },
     {
-     "id": "0kzycybmv6r",
+     "id": "l5z234vsbms",
      "type": "headline",
      "x": 18,
      "y": 160.5,
@@ -3975,7 +4035,7 @@
      "fit": false
     },
     {
-     "id": "nntdol8vv6r",
+     "id": "6tt5lpymbms",
      "type": "image",
      "x": 18,
      "y": 184,
@@ -3996,7 +4056,7 @@
      "naturalH": 329
     },
     {
-     "id": "tdm6s1c4v73",
+     "id": "19jsr035bn3",
      "type": "headline",
      "x": 18,
      "y": 201,
@@ -4015,7 +4075,7 @@
      "fit": true
     },
     {
-     "id": "higi10vmv73",
+     "id": "cuvrevrpbn3",
      "type": "headline",
      "x": 18,
      "y": 322,
@@ -4034,7 +4094,7 @@
      "fit": false
     },
     {
-     "id": "ikgle3duv73",
+     "id": "66u0tm8ebn3",
      "type": "headline",
      "x": 174,
      "y": 322,
@@ -4053,14 +4113,14 @@
      "fit": false
     },
     {
-     "id": "maphnnr6v73",
+     "id": "umwrznn4bn3",
      "type": "body",
      "x": 18,
      "y": 372,
      "w": 296,
      "h": 91,
      "locked": false,
-     "text": "She was one of twenty-two children, from a proud house in Kerry. Art had been a captain in the Hungarian hussars. She married him against the will of her family. “Love will not know nor hear reason,” one of her brothers wrote.\nThen Art fell out with a magistrate, Abraham Morris. The story goes that Morris offered him five pounds for his mare. Art was a Catholic, and the law let any Protestant buy a Catholic’s horse for about that price, whether he wished to sell or not. A soldier of Morris’s escort shot him.\nHer brother Daniel, an officer in France, was shocked, but not surprised. He had always seen, he wrote, that Art’s “violence and ungovernable temper” would lead him into misfortune.\nA coroner’s court found Morris guilty. In September a trial let him go. Even in death Art was in trouble: he was refused a place in the churchyard, and lay for years in a field outside.\nShe never wrote the song down, as far as anybody knows. Women learned it by heart. About 1800 one of them, Nora Ní Shíndile, who sang over the dead for a living, said it aloud to somebody with a pen. In 1890, a hundred and seventeen years after the shot, a tenant’s daughter still knew three more verses. In one of them the grief is like a lock on a trunk whose key has gone astray, “until the rust comes on the screw”.",
+     "text": "She was one of twenty-two children, from a proud house in Kerry. Art had been a captain in the Hungarian hussars. She married him against the will of her family. “Love will not know nor hear reason,” wrote her brother Daniel.\nThen Art fell out with a magistrate, Abraham Morris. The story goes that Morris offered him five pounds for his mare. Art was a Catholic, and the law let any Protestant buy a Catholic’s horse for about that price, whether he wished to sell or not. A soldier of Morris’s escort shot him.\nDaniel, an officer in France, was shocked by the news, but not surprised. He had always seen, he wrote, that Art’s “violence and ungovernable temper” would lead him into misfortune.\nA coroner’s court found Morris guilty. In September a trial let him go. Even in death Art was in trouble: he was refused a place in the churchyard, and lay for years in a field outside.\nShe never wrote the song down, as far as anybody knows. Women learned it by heart. About 1800 one of them, Nora Ní Shíndile, who sang over the dead for a living, said it aloud to somebody with a pen. In 1890, a hundred and seventeen years after the shot, a tenant’s daughter still knew three more verses. In one of them the grief is like a lock on a trunk whose key has gone astray, “until the rust comes on the screw”.",
      "size": 15,
      "leading": 1.33,
      "columns": 3,
@@ -4077,10 +4137,10 @@
    ]
   },
   {
-   "id": "iyt5u4r5v9i",
+   "id": "xg8pltn1bpd",
    "blocks": [
     {
-     "id": "q6juz2w6v73",
+     "id": "oulln6z9bn3",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -4096,7 +4156,7 @@
      "color": "ink"
     },
     {
-     "id": "9kkfu4fgv73",
+     "id": "nhx36qu3bn3",
      "type": "headline",
      "x": 10,
      "y": 19,
@@ -4115,7 +4175,7 @@
      "fit": true
     },
     {
-     "id": "j6jea0i2v73",
+     "id": "mf0bgq89bn3",
      "type": "image",
      "x": 10,
      "y": 122,
@@ -4136,14 +4196,14 @@
      "naturalH": 16462
     },
     {
-     "id": "guflvmr0v9i",
+     "id": "aw5mwwgnbpd",
      "type": "body",
      "x": 18,
      "y": 244,
      "w": 296,
      "h": 158,
      "locked": false,
-     "text": "The aeroplane was German, and it was circling. The men on the Kerlogue waited for the bombs. Two months before, British pilots had taken the little Irish ship for a French one, and shot at her for twenty-five minutes. The captain’s legs were broken. She had a new captain now, Tom Donohue.\nNo bombs fell. The aeroplane dropped flares. It was asking for help.\nIt was 29 December 1943, in the Bay of Biscay. Ireland was neutral. The Kerlogue was going home from Lisbon with oranges. She turned aside. On the tops of the waves her crew saw rafts, with men on them, and men holding on to the sides. “At first we did not know if they were Allied or Axis,” the chief officer said. Then somebody saw the long ribbons on a sailor’s cap. They were Germans.\nBritish cruisers had sunk three German warships the day before. More than 700 men had gone into the water.\nFor ten hours the Irish pulled them out, with their hands and with hooks, and let each wave lift the next man to the rail. The dead were put back, to make room for the living. Fifty-seven men stood in the engine room. The engineer could not get to his engine any more. He made signs, and the Germans turned the valves for him.\nAt last the ship could hold no more, and there were still men in the water. “Comrade! Comrade!” they called. Gary Roche of the engine room heard them in his sleep for the rest of his life.\nThe senior German officer asked for a port in France. Donohue refused. The British ordered him to a port in Wales. He did not go there either. He took them to Ireland. Four men had died on the way. The rest were kept in a camp until the war was over.\nIn 2023 a granddaughter of one of them, Richard Langer, stood at the memorial in Wexford. He had two children, three grandchildren and six great-grandchildren. “All of us,” she said, “owe our existence to Captain Donohue and his crew.”",
+     "text": "The aeroplane was German, and it was circling. The men on the Kerlogue waited for the bombs. Two months before, British pilots had taken the little Irish ship for a French one, and shot at her for twenty-five minutes. The captain’s legs were broken. She had a new captain now, Tom Donohue.\nNo bombs fell. The aeroplane dropped flares. It was asking for help.\nIt was 29 December 1943, in the Bay of Biscay. Ireland was neutral. The Kerlogue was going home from Lisbon with oranges. She turned aside. On the tops of the waves her crew saw rafts, with men on them, and men holding on to the sides. “At first we did not know if they were Allied or Axis,” the chief officer said. Then somebody saw the long ribbons on a sailor’s cap. They were Germans.\nBritish cruisers had sunk three German warships the day before. More than 700 men had gone into the water.\nFor ten hours the Irish pulled them out, with their hands and with hooks, and let each wave lift the next man to the rail. The dead were put back, to make room for the living. Fifty-seven men stood in the engine room. The engineer could not get to his engine any more. He made signs, and the Germans worked the engine for him.\nAt last the ship could hold no more, and there were still men in the water. “Comrade! Comrade!” they called. Gary Roche of the engine room heard them in his sleep for the rest of his life.\nThe senior German officer asked for a port in France. Donohue refused. The British told him to make for a port in Wales. He did not go there either. He took them to Ireland. Four men had died on the way. The rest were kept in a camp until the war was over.\nIn 2023 a granddaughter of one of them, Richard Langer, stood at the memorial in Wexford. He had two children, three grandchildren and six great-grandchildren. “All of us,” she said, “owe our existence to Captain Donohue and his crew.”",
      "size": 15.8,
      "leading": 1.33,
      "columns": 3,
@@ -4158,7 +4218,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "dwcpn4cpv9i",
+     "id": "hp179ew6bpd",
      "type": "headline",
      "x": 18,
      "y": 404,
@@ -4177,7 +4237,7 @@
      "fit": true
     },
     {
-     "id": "qazfyaazv9i",
+     "id": "vk2xittgbpd",
      "type": "body",
      "x": 18,
      "y": 454.5,
@@ -4202,10 +4262,10 @@
    ]
   },
   {
-   "id": "ga722lkxv9v",
+   "id": "kp4ji9z7bq1",
    "blocks": [
     {
-     "id": "4vx0kv4tv9i",
+     "id": "infhwn1lbpd",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -4221,14 +4281,14 @@
      "color": "ink"
     },
     {
-     "id": "au5l4iziv9i",
+     "id": "vgcs2f6abpd",
      "type": "headline",
      "x": 10,
      "y": 206,
      "w": 312,
      "h": 97,
      "locked": false,
-     "text": "Every spring Cork printed a\nlist of its unmarried people,\nand whom they ought to marry.",
+     "text": "Every spring Cork printed\nlists of single people, and\nwhom they ought to marry.",
      "size": 40,
      "align": "left",
      "font": "headline",
@@ -4240,7 +4300,7 @@
      "fit": true
     },
     {
-     "id": "ulckqbvsv9i",
+     "id": "tfvruhy7bpd",
      "type": "image",
      "x": 10,
      "y": 17,
@@ -4261,7 +4321,7 @@
      "naturalH": 8828
     },
     {
-     "id": "6ap8hs4iv9v",
+     "id": "l24f4vzobpr",
      "type": "headline",
      "x": 184,
      "y": 22,
@@ -4280,14 +4340,14 @@
      "fit": false
     },
     {
-     "id": "jasfcdjdv9v",
+     "id": "xy7ftt6jbpr",
      "type": "body",
      "x": 10,
      "y": 307,
      "w": 173,
      "h": 157,
      "locked": false,
-     "text": "Shrove Tuesday in Cork, in the south of Ireland, nearly two hundred years ago. Tomorrow is Lent, and for forty days no priest will marry anybody. A man comes down the street selling a printed sheet. Your name is on it. So is the name of the person you are going away with. Nobody has asked you.\nThere was one place left to go, people said. The Skelligs are two rocks in the Atlantic, off the west coast. The joke was that the calendar out there ran late. Lent had not begun yet, so a slow couple could still sail out and be married.\nSo the poets of Cork made up the passenger list. They took people who should have been married by now, and sent them off in pairs, with their streets, their trades and their noses.\nIt was not all fun. Single people could be driven through the streets and into ponds. Tar was put on their houses. Some of them hit back, and attacked the men who sold the sheets. By the 1880s the authorities were trying to stop it.\nWe know of no couple who really sailed. And nobody seems to have written down whether tall Mr Hart ever lifted the piano.",
+     "text": "Shrove Tuesday in Cork, in the south of Ireland, nearly two hundred years ago. Tomorrow is Lent, and for forty days no priest will marry anybody. A man comes down the street selling a printed sheet. Your name is on it. So is the name of the person you are going away with. Nobody has asked you.\nThere was one place left to go, people said. The Skelligs are two rocks in the Atlantic, off the west coast. The joke was that the calendar out there ran late. Lent had not begun yet, so a slow couple could still sail out and be married.\nSo the poets of Cork made up the passenger list. They took people who should have been married by now, and sent them off in pairs, with their streets, their trades and their noses.\nIt was not all fun. Single people could be driven through the streets and into ponds. Tar was put on their houses. Some of them hit back, and attacked the people who sold the sheets. By the 1880s the authorities were trying to stop it.\nWe know of no couple who really sailed. And nobody seems to have written down whether tall Mr Hart, the man in our drawing, ever lifted the piano.",
      "size": 15.8,
      "leading": 1.38,
      "columns": 2,
@@ -4302,7 +4362,7 @@
      "color": "ink"
     },
     {
-     "id": "yeh7j3ytv9v",
+     "id": "5gvi5llabpr",
      "type": "box",
      "x": 190,
      "y": 306,
@@ -4318,26 +4378,28 @@
      "frame": "none"
     },
     {
-     "id": "674hpbegv9v",
-     "type": "headline",
+     "id": "6d7ylfqzbpr",
+     "type": "image",
      "x": 197,
-     "y": 311,
+     "y": 313,
      "w": 118,
-     "h": 15,
+     "h": 10.2,
      "locked": false,
-     "text": "The Bon Ton Skellig List",
-     "size": 40,
-     "align": "left",
-     "font": "headline",
-     "weight": 700,
-     "italic": false,
-     "upper": false,
-     "leading": 0.92,
-     "color": "#B5121B",
-     "fit": true
+     "src": "issues/003-ireland/images/n13-title.png",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 4765,
+     "naturalH": 412
     },
     {
-     "id": "ek3vn1zxv9v",
+     "id": "dkvqwvumbq1",
      "type": "body",
      "x": 197,
      "y": 330,
@@ -4360,7 +4422,7 @@
      "hyphens": false
     },
     {
-     "id": "0wn0wodfv9v",
+     "id": "08i2zfehbq1",
      "type": "body",
      "x": 197,
      "y": 353,
@@ -4383,7 +4445,7 @@
      "hyphens": false
     },
     {
-     "id": "x8lx5ua5v9v",
+     "id": "4jyp50w6bq1",
      "type": "body",
      "x": 197,
      "y": 382,
@@ -4406,7 +4468,7 @@
      "hyphens": false
     },
     {
-     "id": "vt2mbz6cv9v",
+     "id": "u35jiumobq1",
      "type": "body",
      "x": 197,
      "y": 411,
@@ -4429,7 +4491,7 @@
      "hyphens": false
     },
     {
-     "id": "oybuyt0nv9v",
+     "id": "6d81eua8bq1",
      "type": "body",
      "x": 197,
      "y": 428,
@@ -4454,10 +4516,10 @@
    ]
   },
   {
-   "id": "sw0uqnr3vc3",
+   "id": "b7719t9qbs8",
    "blocks": [
     {
-     "id": "hrwzrmomv9v",
+     "id": "o7zp67b4bq1",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -4465,7 +4527,7 @@
      "h": 7,
      "locked": false,
      "left": "The World Post",
-     "center": "The cake is printed at its real size.",
+     "center": "Our cake is printed at its real size.",
      "right": "{Destination} {page}",
      "size": 8.4,
      "style": "poster",
@@ -4473,7 +4535,7 @@
      "color": "ink"
     },
     {
-     "id": "zpppbb6vv9v",
+     "id": "aj87alf8bq1",
      "type": "image",
      "x": 10,
      "y": 72,
@@ -4494,7 +4556,7 @@
      "naturalH": 15459
     },
     {
-     "id": "jsumjqj5vc3",
+     "id": "ehghiarrbs8",
      "type": "headline",
      "x": 10,
      "y": 19,
@@ -4513,14 +4575,14 @@
      "fit": true
     },
     {
-     "id": "axrncft1vc3",
+     "id": "hwuz9ftvbs8",
      "type": "body",
      "x": 10,
      "y": 205,
      "w": 138,
      "h": 130,
      "locked": false,
-     "text": "Easter Sunday in County Westmeath, in the middle of Ireland, about 1680. The woman who keeps the alehouse has paid for a cake. It stands on a round board on top of a pole ten feet high, which is three metres. There is a garland of meadow flowers round it. Everybody can see it and nobody can reach it.\nThe piper starts. The couples go round the pole in one large ring, a man and a woman, a man and a woman. Nobody marks their steps. They dance “as long as they are able to hold out”. The last ones still dancing win the cake.\n“And then,” wrote Sir Henry Piers, a landlord in the county, “the Alewife’s trade goes on.” She had paid for one cake. Now she had a whole parish with a thirst.",
+     "text": "Easter in County Westmeath, in the middle of Ireland, about 1680. The woman who keeps the alehouse has paid for a cake. It stands on a round board on top of a pole ten feet high, which is three metres. There is a garland of meadow flowers round it. Everybody can see it and nobody can reach it.\nThe piper starts. The couples go round the pole in one large ring, a man and a woman, a man and a woman. Nobody judges their steps. They dance “as long as they are able to hold out”. The last ones still dancing win the cake.\n“And then,” wrote Sir Henry Piers, a landlord in the county, “the Alewife’s trade goes on.” She had paid for one cake. Now she had a whole parish with a thirst.",
      "size": 17,
      "leading": 1.33,
      "columns": 1,
@@ -4535,14 +4597,14 @@
      "color": "ink"
     },
     {
-     "id": "00ulx90dvc3",
+     "id": "pck50p82bs8",
      "type": "body",
      "x": 184,
      "y": 205,
      "w": 138,
      "h": 130,
      "locked": false,
-     "text": "Nobody wrote down what kind of cake it was. This is the one we would dance for: speckled cake, which in Ireland belongs to Hallowe’en.\nWarm 150 g of currants in two spoons of whiskey. Rub 50 g of butter into 500 g of strong white flour. Stir in 7 g of dried yeast, 8 g of salt, 75 g of brown sugar and a teaspoon of caraway seeds. Add an egg and about 250 ml of warm milk. Knead for ten minutes, then work in the currants.\nLet it rise until it has doubled, about two hours. Put it into a buttered round tin 20 cm across and at least 7 cm deep, and let it rise to the rim. Bake it for 45 to 50 minutes at 180°C, or 160°C with a fan. It is done when it sounds hollow underneath. Eat it with butter.",
+     "text": "Nobody wrote down what kind of cake it was. This is the one we would dance for: speckled cake, which in Ireland belongs to Hallowe’en.\nWarm 150 g of currants in two tablespoons of whiskey. Rub 50 g of butter into 500 g of strong white flour. Stir in 7 g of dried yeast, 8 g of salt, 75 g of brown sugar and a teaspoon of caraway seeds. Add an egg and about 250 ml of warm milk. Knead for ten minutes, then work in the currants.\nLet it rise until it has doubled, about two hours. Put it into a buttered round tin 20 cm across and at least 7 cm deep, and let it rise to the rim. Bake it for 45 to 50 minutes at 180°C, or 160°C with a fan. It is done when it sounds hollow underneath. Eat it with butter.",
      "size": 16.4,
      "leading": 1.33,
      "columns": 1,
@@ -4557,7 +4619,7 @@
      "color": "ink"
     },
     {
-     "id": "vmmix9u3vc3",
+     "id": "gmk4gaezbs8",
      "type": "rule",
      "x": 10,
      "y": 398,
@@ -4570,7 +4632,7 @@
      "color": "#141211"
     },
     {
-     "id": "7wkyvgbavc3",
+     "id": "5rje6scqbs8",
      "type": "body",
      "x": 10,
      "y": 401,
@@ -4593,7 +4655,7 @@
      "hyphens": false
     },
     {
-     "id": "izu0zjw8vc3",
+     "id": "u7fxbk3ubs8",
      "type": "headline",
      "x": 10,
      "y": 407,
@@ -4612,7 +4674,7 @@
      "fit": false
     },
     {
-     "id": "sojf5s34vc3",
+     "id": "1mmwb8twbs8",
      "type": "body",
      "x": 10,
      "y": 435,
@@ -4634,7 +4696,7 @@
      "color": "ink"
     },
     {
-     "id": "bo5hzgo4vc3",
+     "id": "c43b8s9jbs8",
      "type": "body",
      "x": 124,
      "y": 402,
@@ -4658,10 +4720,10 @@
    ]
   },
   {
-   "id": "vspzne4kvcp",
+   "id": "vwdajgisbss",
    "blocks": [
     {
-     "id": "cfov0lc5vc3",
+     "id": "zz574gvibs8",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -4677,7 +4739,7 @@
      "color": "ink"
     },
     {
-     "id": "2zc7n33pvc3",
+     "id": "505rtjbdbs8",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -4693,14 +4755,14 @@
      "frame": "none"
     },
     {
-     "id": "suvonk84vc3",
+     "id": "0fa414pwbs8",
      "type": "headline",
      "x": 18,
      "y": 23,
      "w": 296,
      "h": 76,
      "locked": false,
-     "text": "“You judged falsely,” said the king,\nfifty-one times. The judge was right\nevery time. Can you see why?",
+     "text": "Fifty-one times the king called\nthis judge wrong. Fifty-one times\n=the judge was right.",
      "size": 40,
      "align": "left",
      "font": "headline",
@@ -4712,14 +4774,14 @@
      "fit": true
     },
     {
-     "id": "1nwbyiy8vc3",
+     "id": "hxgd53hubs8",
      "type": "body",
      "x": 18,
-     "y": 100,
+     "y": 104,
      "w": 296,
-     "h": 32,
+     "h": 30,
      "locked": false,
-     "text": "Caratnia was the judge of King Conn, says an Irish law book of more than eleven hundred years ago. His own people had cut him and left him, and the king took him in.\nHis judgments always sounded wrong. “You judged falsely,” said the king. “It was right for me,” said Caratnia, “for …”, and he gave one fact that changed everything. The book has fifty-one of them. Here are six. What was the fact?",
+     "text": "Caratnia was the judge of King Conn, says an Irish law book of more than eleven hundred years ago. His own people had cut him and left him, and the king took him in.\nHis judgments always sounded wrong. “You judged falsely,” said the king. “It was right for me,” said Caratnia, “for …”, and he gave one fact that changed everything. The book has fifty-one of them. Here are six. Find a fact that makes each one right.",
      "size": 14.6,
      "leading": 1.33,
      "columns": 2,
@@ -4734,7 +4796,7 @@
      "color": "#ffffff"
     },
     {
-     "id": "u6ba5xy6vc3",
+     "id": "0k28daywbs8",
      "type": "box",
      "x": 18,
      "y": 136,
@@ -4750,7 +4812,7 @@
      "frame": "none"
     },
     {
-     "id": "uetwp1hsvc3",
+     "id": "7f3w3mrobs8",
      "type": "headline",
      "x": 23,
      "y": 139,
@@ -4769,7 +4831,7 @@
      "fit": false
     },
     {
-     "id": "ce91zs37vc3",
+     "id": "ug4yve45bs8",
      "type": "headline",
      "x": 37,
      "y": 140,
@@ -4788,7 +4850,7 @@
      "fit": false
     },
     {
-     "id": "r0gew4tavc3",
+     "id": "3o5wnd6abs8",
      "type": "body",
      "x": 37,
      "y": 168.5,
@@ -4811,7 +4873,7 @@
      "hyphens": false
     },
     {
-     "id": "xg21bmygvc3",
+     "id": "d2nd48nzbs8",
      "type": "rule",
      "x": 80,
      "y": 174.5,
@@ -4824,7 +4886,7 @@
      "color": "#141211"
     },
     {
-     "id": "ba2q2q6pvc3",
+     "id": "gf4nelbcbs8",
      "type": "box",
      "x": 169,
      "y": 136,
@@ -4840,7 +4902,7 @@
      "frame": "none"
     },
     {
-     "id": "ab4hv7n4vc3",
+     "id": "bh2r5b1sbs8",
      "type": "headline",
      "x": 174,
      "y": 139,
@@ -4859,7 +4921,7 @@
      "fit": false
     },
     {
-     "id": "w7v1qbe8vc3",
+     "id": "2izdsm8abs8",
      "type": "headline",
      "x": 188,
      "y": 140,
@@ -4878,7 +4940,7 @@
      "fit": false
     },
     {
-     "id": "p2mg6wc9vc3",
+     "id": "jy4jj62zbs8",
      "type": "body",
      "x": 188,
      "y": 168.5,
@@ -4901,7 +4963,7 @@
      "hyphens": false
     },
     {
-     "id": "fo6k83rivc3",
+     "id": "hdfprk4ybs8",
      "type": "rule",
      "x": 231,
      "y": 174.5,
@@ -4914,7 +4976,7 @@
      "color": "#141211"
     },
     {
-     "id": "qoo4lpslvc3",
+     "id": "2emzax2gbs8",
      "type": "box",
      "x": 18,
      "y": 185,
@@ -4930,7 +4992,7 @@
      "frame": "none"
     },
     {
-     "id": "33zyonecvc3",
+     "id": "usbj5coobs8",
      "type": "headline",
      "x": 23,
      "y": 188,
@@ -4949,7 +5011,7 @@
      "fit": false
     },
     {
-     "id": "5zg2rs0lvc3",
+     "id": "q0lmeen5bs8",
      "type": "headline",
      "x": 37,
      "y": 189,
@@ -4968,7 +5030,7 @@
      "fit": false
     },
     {
-     "id": "sbuapqahvc3",
+     "id": "dz047phcbs8",
      "type": "body",
      "x": 37,
      "y": 217.5,
@@ -4991,7 +5053,7 @@
      "hyphens": false
     },
     {
-     "id": "g7xvm51hvc3",
+     "id": "dxxq9j6tbs8",
      "type": "rule",
      "x": 80,
      "y": 223.5,
@@ -5004,7 +5066,7 @@
      "color": "#141211"
     },
     {
-     "id": "tvw8xgthvc3",
+     "id": "sqxpo56abs8",
      "type": "box",
      "x": 169,
      "y": 185,
@@ -5020,7 +5082,7 @@
      "frame": "none"
     },
     {
-     "id": "4hjf7fglvc3",
+     "id": "73u5be5cbs8",
      "type": "headline",
      "x": 174,
      "y": 188,
@@ -5039,7 +5101,7 @@
      "fit": false
     },
     {
-     "id": "hfwhqjrsvc3",
+     "id": "rsboxcpsbs8",
      "type": "headline",
      "x": 188,
      "y": 189,
@@ -5058,7 +5120,7 @@
      "fit": false
     },
     {
-     "id": "0wa4aix8vc3",
+     "id": "by8plpolbs8",
      "type": "body",
      "x": 188,
      "y": 217.5,
@@ -5081,7 +5143,7 @@
      "hyphens": false
     },
     {
-     "id": "zk1nn2nhvc3",
+     "id": "45ob1klfbs8",
      "type": "rule",
      "x": 231,
      "y": 223.5,
@@ -5094,7 +5156,7 @@
      "color": "#141211"
     },
     {
-     "id": "hrw902kzvc3",
+     "id": "bbcib479bs8",
      "type": "box",
      "x": 18,
      "y": 234,
@@ -5110,7 +5172,7 @@
      "frame": "none"
     },
     {
-     "id": "p1cddy5hvc3",
+     "id": "s0dudw20bs8",
      "type": "headline",
      "x": 23,
      "y": 237,
@@ -5129,7 +5191,7 @@
      "fit": false
     },
     {
-     "id": "g14a55puvc3",
+     "id": "0gwbv3spbs8",
      "type": "headline",
      "x": 37,
      "y": 238,
@@ -5148,7 +5210,7 @@
      "fit": false
     },
     {
-     "id": "byypwit4vc3",
+     "id": "6ijilcoabs8",
      "type": "body",
      "x": 37,
      "y": 266.5,
@@ -5171,7 +5233,7 @@
      "hyphens": false
     },
     {
-     "id": "m9r19ro4vc3",
+     "id": "31asw6xbbs8",
      "type": "rule",
      "x": 80,
      "y": 272.5,
@@ -5184,7 +5246,7 @@
      "color": "#141211"
     },
     {
-     "id": "j90i3wntvc3",
+     "id": "6n5evtf7bs8",
      "type": "box",
      "x": 169,
      "y": 234,
@@ -5200,7 +5262,7 @@
      "frame": "none"
     },
     {
-     "id": "7kti4yf9vc3",
+     "id": "7pptzkmzbs8",
      "type": "headline",
      "x": 174,
      "y": 237,
@@ -5219,7 +5281,7 @@
      "fit": false
     },
     {
-     "id": "86uc4xmdvc3",
+     "id": "z427tmj0bs8",
      "type": "headline",
      "x": 188,
      "y": 238,
@@ -5238,7 +5300,7 @@
      "fit": false
     },
     {
-     "id": "rooudnaxvc3",
+     "id": "gm5zhhlhbs8",
      "type": "body",
      "x": 188,
      "y": 266.5,
@@ -5261,7 +5323,7 @@
      "hyphens": false
     },
     {
-     "id": "cchh3xq5vc3",
+     "id": "xhk8mphlbs8",
      "type": "rule",
      "x": 231,
      "y": 272.5,
@@ -5274,7 +5336,7 @@
      "color": "#141211"
     },
     {
-     "id": "vqfpftyxvc3",
+     "id": "t39cnlwabs8",
      "type": "headline",
      "x": 10,
      "y": 289,
@@ -5293,7 +5355,7 @@
      "fit": true
     },
     {
-     "id": "b744nu5jvc3",
+     "id": "z7nhvrnkbs8",
      "type": "image",
      "x": 10,
      "y": 311,
@@ -5314,14 +5376,14 @@
      "naturalH": 2208
     },
     {
-     "id": "0ckeo75rvca",
+     "id": "yvwx4pzkbse",
      "type": "body",
      "x": 61,
      "y": 312,
      "w": 47,
      "h": 48,
      "locked": false,
-     "text": "A bee has blinded a man. Nobody knows which hive it came from. Who pays?",
+     "text": "A bee has blinded a man in one eye. Nobody knows which hive it came from. Who pays?",
      "size": 14.2,
      "leading": 1.32,
      "columns": 1,
@@ -5337,7 +5399,7 @@
      "hyphens": false
     },
     {
-     "id": "m7kvi3btvca",
+     "id": "l2nql1gibse",
      "type": "image",
      "x": 117,
      "y": 311,
@@ -5358,7 +5420,7 @@
      "naturalH": 2208
     },
     {
-     "id": "3wx1ls5gvcd",
+     "id": "zmipiktrbsh",
      "type": "body",
      "x": 168,
      "y": 312,
@@ -5381,7 +5443,7 @@
      "hyphens": false
     },
     {
-     "id": "wykzw3quvcd",
+     "id": "bbeulun8bsh",
      "type": "image",
      "x": 224,
      "y": 311,
@@ -5402,7 +5464,7 @@
      "naturalH": 2208
     },
     {
-     "id": "1xhgszokvcg",
+     "id": "gk4y74j3bsj",
      "type": "body",
      "x": 275,
      "y": 312,
@@ -5425,7 +5487,7 @@
      "hyphens": false
     },
     {
-     "id": "0taepx3ivcg",
+     "id": "jzu96n2xbsj",
      "type": "image",
      "x": 10,
      "y": 363,
@@ -5446,7 +5508,7 @@
      "naturalH": 2208
     },
     {
-     "id": "tzjc0tjxvcj",
+     "id": "os1og6spbsm",
      "type": "body",
      "x": 61,
      "y": 364,
@@ -5469,7 +5531,7 @@
      "hyphens": false
     },
     {
-     "id": "ev32fxk1vcj",
+     "id": "9oglbgj5bsm",
      "type": "image",
      "x": 117,
      "y": 363,
@@ -5490,7 +5552,7 @@
      "naturalH": 2208
     },
     {
-     "id": "49zymw4hvcm",
+     "id": "zpldiu3zbsp",
      "type": "body",
      "x": 168,
      "y": 364,
@@ -5513,7 +5575,7 @@
      "hyphens": false
     },
     {
-     "id": "1fh6jxtlvcm",
+     "id": "wm8eoa5rbsp",
      "type": "image",
      "x": 224,
      "y": 363,
@@ -5534,7 +5596,7 @@
      "naturalH": 2208
     },
     {
-     "id": "ksh0r2nyvcp",
+     "id": "d7obgku4bss",
      "type": "body",
      "x": 275,
      "y": 364,
@@ -5557,7 +5619,7 @@
      "hyphens": false
     },
     {
-     "id": "3etwubx3vcp",
+     "id": "nmecxlm6bss",
      "type": "rule",
      "x": 10,
      "y": 416,
@@ -5570,14 +5632,14 @@
      "color": "#141211"
     },
     {
-     "id": "y9ec70hsvcp",
+     "id": "iy46i3a6bss",
      "type": "body",
      "x": 200,
      "y": 420,
      "w": 122,
      "h": 44,
      "locked": false,
-     "text": "THE KING’S JUDGE. 1 The father had sent his son into slavery. 2 The man behind was blind. He could not have seen it. 3 They had swapped, openly, and nobody was cheated. 4 He was an honest witness, and he had caught the two of them doing wrong. 5 The other man could not be found. Caratnia spoke for him himself. 6 It was silver, and it hid its flaws.",
+     "text": "THE KING’S JUDGE. 1 The father had put his son into bondage. He was not free to help. 2 Those who see a find together share it. The man behind was blind. 3 They had swapped, openly, and nobody was cheated. 4 He was an honest witness, and he had caught the two of them doing wrong. 5 The other man could not be found. Caratnia spoke for him himself. 6 It was silver, and it hid its flaws.",
      "size": 11.2,
      "leading": 1.36,
      "columns": 1,
@@ -5594,14 +5656,14 @@
      "rotate": 180
     },
     {
-     "id": "ccjklxn7vcp",
+     "id": "iyo0x8i7bss",
      "type": "body",
      "x": 10,
      "y": 420,
      "w": 182,
      "h": 44,
      "locked": false,
-     "text": "YOU JUDGE. The hive: draw lots among all the hives. The one the lot falls on pays. The chip: no, if you are awake, grown up and can see. Yes, if he aimed it. The daughter of a famous builder could hit whom she liked. The fingernail: a fine, and “a wing-nail”. The brooch: not if you wore it in the right place and it did not stick out. The juggler: yes, and more if it was a blade. The dog: dig it out, stamp in clean clay, and pay “its size of butter and its size of dough and its size of curds”.",
+     "text": "YOU JUDGE. The hive: draw lots among all the hives. The one the lot falls on pays. The chip: no, if you are awake, grown up and can see. Yes, if he aimed it. A famous builder’s daughter could hit anyone she chose. The fingernail: a fine, and “a wing-nail” in its place. The brooch: not if you wore it in the right place and it did not stick out. The juggler: yes, and more if you stood outside his ring. The dog: dig it out, stamp in clean clay, and pay “its size of butter and its size of dough and its size of curds”.",
      "size": 11.2,
      "leading": 1.36,
      "columns": 1,
@@ -5620,10 +5682,10 @@
    ]
   },
   {
-   "id": "nzcfftx3ve9",
+   "id": "vzovrp2wbub",
    "blocks": [
     {
-     "id": "hdrxnp41vcp",
+     "id": "pi37x4rvbss",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -5639,7 +5701,7 @@
      "color": "ink"
     },
     {
-     "id": "qrtr6icdvcp",
+     "id": "gs84m27ubss",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -5655,14 +5717,14 @@
      "frame": "none"
     },
     {
-     "id": "1ip7z5zuvcp",
+     "id": "brgoqom7bss",
      "type": "headline",
      "x": 16,
      "y": 23,
      "w": 300,
      "h": 78,
      "locked": false,
-     "text": "The commander wanted the Virgin\nMary made of gold. The town sold\nthese twenty people to pay for her.",
+     "text": "The commander got a Virgin Mary\nmade of gold. The town sold these\ntwenty people to pay for her.",
      "size": 40,
      "align": "left",
      "font": "headline",
@@ -5674,7 +5736,7 @@
      "fit": true
     },
     {
-     "id": "osga2abpvcp",
+     "id": "v09ubv8sbss",
      "type": "image",
      "x": 16,
      "y": 100,
@@ -5695,7 +5757,7 @@
      "naturalH": 1244
     },
     {
-     "id": "ocbo1mwjvdh",
+     "id": "ziqisqe7btj",
      "type": "image",
      "x": 16,
      "y": 176,
@@ -5716,14 +5778,14 @@
      "naturalH": 1075
     },
     {
-     "id": "ow7jfjstve8",
+     "id": "w8jpozbabub",
      "type": "body",
      "x": 16,
      "y": 246,
      "w": 300,
      "h": 40,
      "locked": false,
-     "text": "Mexico, 1529. The Spanish governor, Nuño de Guzmán, was leaving for a war. A witness said that he asked the town of Huejotzingo for an image of Saint Mary, made of gold, to carry with him.\nThe town did not have the gold. “They sold twenty slaves,” said another, “eight men and twelve women.” Two years later there was a court case. The town’s painters drew for the judges all that Guzmán had been given, and they left nobody out. The rest is in Issue 4.",
+     "text": "Mexico, 1529. Nuño de Guzmán, the head of the Spanish government, was leaving for a war. A witness said that he asked the town of Huejotzingo for an image of Saint Mary, made of gold, to carry with him.\nThe town did not have the gold. “They sold twenty slaves,” said another, “eight men and twelve women.” Two years later Hernán Cortés took Guzmán to court. The town’s painters drew what he had been given, and left nobody out. Only Cortés’s witnesses are on record. The rest is in Issue 4.",
      "size": 14.6,
      "leading": 1.34,
      "columns": 2,
@@ -5738,7 +5800,7 @@
      "color": "ink"
     },
     {
-     "id": "j9rru5vcve9",
+     "id": "xx8hsefybub",
      "type": "headline",
      "x": 10,
      "y": 293,
@@ -5757,7 +5819,7 @@
      "fit": true
     },
     {
-     "id": "ran37dwmve9",
+     "id": "qj9iw4sgbub",
      "type": "headline",
      "x": 10,
      "y": 328,
@@ -5776,7 +5838,7 @@
      "fit": false
     },
     {
-     "id": "mzo6d17tve9",
+     "id": "fhnrvku0bub",
      "type": "headline",
      "x": 110,
      "y": 296,
@@ -5795,7 +5857,7 @@
      "fit": false
     },
     {
-     "id": "4rl4c1d4ve9",
+     "id": "gr4z1gk1bub",
      "type": "body",
      "x": 110,
      "y": 325,
@@ -5818,14 +5880,14 @@
      "hyphens": false
     },
     {
-     "id": "bon86p0uve9",
+     "id": "c2c3m3xpbub",
      "type": "headline",
      "x": 221,
      "y": 296,
      "w": 101,
      "h": 30,
      "locked": false,
-     "text": "They picked every butterfly off the branch and hung stones there instead.",
+     "text": "They picked every butterfly off one branch and hung stones there instead.",
      "size": 24,
      "align": "left",
      "font": "headline",
@@ -5837,7 +5899,7 @@
      "fit": false
     },
     {
-     "id": "k8leqwokve9",
+     "id": "z3rjqhsfbub",
      "type": "body",
      "x": 221,
      "y": 325,
@@ -5860,7 +5922,7 @@
      "hyphens": false
     },
     {
-     "id": "s0ot1u0jve9",
+     "id": "xfdnzjltbub",
      "type": "body",
      "x": 110,
      "y": 332.5,
@@ -5882,7 +5944,7 @@
      "color": "ink"
     },
     {
-     "id": "5y5gwkmuve9",
+     "id": "nz543z83bub",
      "type": "rule",
      "x": 10,
      "y": 342,
@@ -5896,7 +5958,7 @@
      "weight": 0.6
     },
     {
-     "id": "yxv6zp2wve9",
+     "id": "uo5lvxpfbub",
      "type": "headline",
      "x": 10,
      "y": 345,
@@ -5915,7 +5977,7 @@
      "fit": false
     },
     {
-     "id": "fvmcmexrve9",
+     "id": "a2klsro1bub",
      "type": "body",
      "x": 89.33,
      "y": 347.5,
@@ -5938,15 +6000,15 @@
      "hyphens": false
     },
     {
-     "id": "xlkzvketve9",
+     "id": "t9b4qmv7bub",
      "type": "body",
      "x": 10,
      "y": 361,
      "w": 13,
-     "h": 6.851,
+     "h": 6.5864,
      "locked": false,
      "text": "1, 2",
-     "size": 11,
+     "size": 10.4,
      "leading": 1.25,
      "columns": 1,
      "gutter": 7,
@@ -5961,15 +6023,15 @@
      "weight": 700
     },
     {
-     "id": "u69p9xf8ve9",
+     "id": "knxpykl5bub",
      "type": "body",
      "x": 23,
      "y": 361,
      "w": 61,
-     "h": 35.957,
+     "h": 34.104800000000004,
      "locked": false,
-     "text": "The trial as the Freeman’s Journal printed it, November 1882, in Harrington’s book of 1884. The words on our front page were in the Galway Express; we have them from Margaret Kelleher’s work, not from the newspaper itself.",
-     "size": 11,
+     "text": "The trial: the Freeman’s Journal, November 1882, in Harrington’s book, 1884; the Irish Times, December 1882. We have the words on our front page from Margaret Kelleher’s work, not from the Galway Express itself.",
+     "size": 10.4,
      "leading": 1.25,
      "columns": 1,
      "gutter": 7,
@@ -5984,15 +6046,15 @@
      "hyphens": false
     },
     {
-     "id": "y2ojnnn5ve9",
+     "id": "2l5f7hxzbub",
      "type": "body",
      "x": 10,
-     "y": 396.957,
+     "y": 395.1048,
      "w": 13,
-     "h": 6.851,
+     "h": 6.5864,
      "locked": false,
      "text": "3",
-     "size": 11,
+     "size": 10.4,
      "leading": 1.25,
      "columns": 1,
      "gutter": 7,
@@ -6007,15 +6069,15 @@
      "weight": 700
     },
     {
-     "id": "wi2rk7afve9",
+     "id": "09qf92j3bub",
      "type": "body",
      "x": 23,
-     "y": 396.957,
+     "y": 395.1048,
      "w": 61,
-     "h": 31.106,
+     "h": 29.5184,
      "locked": false,
-     "text": "Skinnider’s own book, 1917, and the guide to the army’s pension files; Mullen, 1682; Hansard, 1912; Madden, 1847; Wynne’s letter, in O’Rourke, 1875; RTÉ, 2024, for the pirate.",
-     "size": 11,
+     "text": "Skinnider’s book, 1917; her pension file, in the Irish Times, 2014; Mullen, 1682; Hansard, 1912; Madden, 1847 and 1851; Wynne’s letter, in O’Rourke, 1875; RTÉ, 2024, for the pirate.",
+     "size": 10.4,
      "leading": 1.25,
      "columns": 1,
      "gutter": 7,
@@ -6030,15 +6092,15 @@
      "hyphens": false
     },
     {
-     "id": "zifq07l3ve9",
+     "id": "61kx9xlvbub",
      "type": "body",
      "x": 10,
-     "y": 428.063,
+     "y": 424.6232,
      "w": 13,
-     "h": 6.851,
+     "h": 6.5864,
      "locked": false,
      "text": "4, 5",
-     "size": 11,
+     "size": 10.4,
      "leading": 1.25,
      "columns": 1,
      "gutter": 7,
@@ -6053,15 +6115,15 @@
      "weight": 700
     },
     {
-     "id": "x32eueidve9",
+     "id": "0exlswz5bub",
      "type": "body",
      "x": 23,
-     "y": 428.063,
+     "y": 424.6232,
      "w": 61,
-     "h": 35.957,
+     "h": 34.104800000000004,
      "locked": false,
-     "text": "Thomas Ryan’s statement 783, Bureau of Military History, 1953. We have not found the newspaper report that he speaks of. Conway: Seán Ua Cearnaigh, 1987. The dead: the GAA. The plan: the Labour Commission, 1921.",
-     "size": 11,
+     "text": "Thomas Ryan’s statement 783, Bureau of Military History, 1953. We have not found the newspaper report that he speaks of. Conway: Seán Ua Cearnaigh, 1987. The dead: the GAA and Century Ireland. The plan: the Labour Commission, 1921.",
+     "size": 10.4,
      "leading": 1.25,
      "columns": 1,
      "gutter": 7,
@@ -6076,15 +6138,15 @@
      "hyphens": false
     },
     {
-     "id": "ev0na1eqve9",
+     "id": "mhygphtxbub",
      "type": "body",
      "x": 89.33,
      "y": 361,
      "w": 13,
-     "h": 6.851,
+     "h": 6.5864,
      "locked": false,
      "text": "6",
-     "size": 11,
+     "size": 10.4,
      "leading": 1.25,
      "columns": 1,
      "gutter": 7,
@@ -6099,15 +6161,15 @@
      "weight": 700
     },
     {
-     "id": "lpheqhiyve9",
+     "id": "ho2vvifybub",
      "type": "body",
      "x": 102.33,
      "y": 361,
      "w": 61,
-     "h": 11.702,
+     "h": 11.1728,
      "locked": false,
      "text": "Lilian Bland’s own letters to the magazine Flight, 1910.",
-     "size": 11,
+     "size": 10.4,
      "leading": 1.25,
      "columns": 1,
      "gutter": 7,
@@ -6122,15 +6184,15 @@
      "hyphens": false
     },
     {
-     "id": "ar1crdnxve9",
+     "id": "yv823s3kbub",
      "type": "body",
      "x": 89.33,
-     "y": 372.702,
+     "y": 372.1728,
      "w": 13,
-     "h": 6.851,
+     "h": 6.5864,
      "locked": false,
      "text": "7",
-     "size": 11,
+     "size": 10.4,
      "leading": 1.25,
      "columns": 1,
      "gutter": 7,
@@ -6145,15 +6207,15 @@
      "weight": 700
     },
     {
-     "id": "vmf6q06eve9",
+     "id": "ze153q12bub",
      "type": "body",
      "x": 102.33,
-     "y": 372.702,
+     "y": 372.1728,
      "w": 61,
-     "h": 26.255,
+     "h": 24.932000000000002,
      "locked": false,
      "text": "The Irish annals; the Irish book of wonders, printed by Kuno Meyer, 1910; Gervase of Tilbury; “The King’s Mirror”, in Larson’s English, 1917.",
-     "size": 11,
+     "size": 10.4,
      "leading": 1.25,
      "columns": 1,
      "gutter": 7,
@@ -6168,15 +6230,15 @@
      "hyphens": false
     },
     {
-     "id": "qvfjie1bve9",
+     "id": "i44gmjrebub",
      "type": "body",
      "x": 89.33,
-     "y": 398.957,
+     "y": 397.1048,
      "w": 13,
-     "h": 6.851,
+     "h": 6.5864,
      "locked": false,
      "text": "8, 9",
-     "size": 11,
+     "size": 10.4,
      "leading": 1.25,
      "columns": 1,
      "gutter": 7,
@@ -6191,15 +6253,15 @@
      "weight": 700
     },
     {
-     "id": "nz5vo1wlve9",
+     "id": "fye68m8ibub",
      "type": "body",
      "x": 102.33,
-     "y": 398.957,
+     "y": 397.1048,
      "w": 61,
-     "h": 21.404,
+     "h": 34.104800000000004,
      "locked": false,
-     "text": "Lisa Shields and Denis Fitzgerald, “The Night of the Big Wind”, 1989, and the newspapers of January 1839.",
-     "size": 11,
+     "text": "Shields and Fitzgerald, “The Night of the Big Wind”, 1989, and through them the newspapers of 1839; the Spectator and Thompson, 1839; Espy, 1841; Oulahan, 1888; Lady Gregory, 1909; the folklore archive in Dublin.",
+     "size": 10.4,
      "leading": 1.25,
      "columns": 1,
      "gutter": 7,
@@ -6214,15 +6276,15 @@
      "hyphens": false
     },
     {
-     "id": "zm06uxlive9",
+     "id": "yngb4hxwbub",
      "type": "body",
      "x": 89.33,
-     "y": 420.361,
+     "y": 431.2096,
      "w": 13,
-     "h": 6.851,
+     "h": 6.5864,
      "locked": false,
      "text": "10",
-     "size": 11,
+     "size": 10.4,
      "leading": 1.25,
      "columns": 1,
      "gutter": 7,
@@ -6237,15 +6299,15 @@
      "weight": 700
     },
     {
-     "id": "jsfr1zalve9",
+     "id": "65il593pbub",
      "type": "body",
      "x": 102.33,
-     "y": 420.361,
+     "y": 431.2096,
      "w": 61,
-     "h": 11.702,
+     "h": 11.1728,
      "locked": false,
      "text": "Hansard, 1909 and 1910; the National Archives of Ireland.",
-     "size": 11,
+     "size": 10.4,
      "leading": 1.25,
      "columns": 1,
      "gutter": 7,
@@ -6260,15 +6322,15 @@
      "hyphens": false
     },
     {
-     "id": "y9a5ynwjve9",
+     "id": "n9hcvkjsbub",
      "type": "body",
      "x": 89.33,
-     "y": 432.063,
+     "y": 442.3824,
      "w": 13,
-     "h": 6.851,
+     "h": 6.5864,
      "locked": false,
      "text": "11",
-     "size": 11,
+     "size": 10.4,
      "leading": 1.25,
      "columns": 1,
      "gutter": 7,
@@ -6283,15 +6345,15 @@
      "weight": 700
     },
     {
-     "id": "qffhkn29ve9",
+     "id": "891wmzq2bub",
      "type": "body",
      "x": 102.33,
-     "y": 432.063,
+     "y": 442.3824,
      "w": 61,
-     "h": 21.404,
+     "h": 20.3456,
      "locked": false,
      "text": "The lament in Irish, as printed by Mrs O’Connell, 1892. The English is ours. The Dictionary of Irish Biography.",
-     "size": 11,
+     "size": 10.4,
      "leading": 1.25,
      "columns": 1,
      "gutter": 7,
@@ -6306,15 +6368,15 @@
      "hyphens": false
     },
     {
-     "id": "21gd6c9yve9",
+     "id": "zh8iwl1fbub",
      "type": "body",
      "x": 168.66,
      "y": 361,
      "w": 13,
-     "h": 6.851,
+     "h": 6.5864,
      "locked": false,
      "text": "12",
-     "size": 11,
+     "size": 10.4,
      "leading": 1.25,
      "columns": 1,
      "gutter": 7,
@@ -6329,15 +6391,15 @@
      "weight": 700
     },
     {
-     "id": "lkizpt9pve9",
+     "id": "ne7i1mf1bub",
      "type": "body",
      "x": 181.66,
      "y": 361,
      "w": 61,
-     "h": 21.404,
+     "h": 24.932000000000002,
      "locked": false,
-     "text": "The Irish Examiner, 2013 and 2023; Dermot Bolger, Irish Times, 2016. Where most of the men stood is our guess.",
-     "size": 11,
+     "text": "The Irish Examiner, 2013 and 2023; Dermot Bolger, Irish Times, 2016; the National Maritime Museum. Where most of the men stood is our guess.",
+     "size": 10.4,
      "leading": 1.25,
      "columns": 1,
      "gutter": 7,
@@ -6352,15 +6414,15 @@
      "hyphens": false
     },
     {
-     "id": "kir6g9kjve9",
+     "id": "991im25cbub",
      "type": "body",
      "x": 168.66,
-     "y": 382.404,
+     "y": 385.932,
      "w": 13,
-     "h": 6.851,
+     "h": 6.5864,
      "locked": false,
      "text": "13",
-     "size": 11,
+     "size": 10.4,
      "leading": 1.25,
      "columns": 1,
      "gutter": 7,
@@ -6375,15 +6437,15 @@
      "weight": 700
     },
     {
-     "id": "9jatdy77ve9",
+     "id": "atbznjpnbub",
      "type": "body",
      "x": 181.66,
-     "y": 382.404,
+     "y": 385.932,
      "w": 61,
-     "h": 11.702,
+     "h": 11.1728,
      "locked": false,
      "text": "The sheet itself, at Harvard. Clodagh Tait, RTÉ, 2026.",
-     "size": 11,
+     "size": 10.4,
      "leading": 1.25,
      "columns": 1,
      "gutter": 7,
@@ -6398,15 +6460,15 @@
      "hyphens": false
     },
     {
-     "id": "q8oftid1ve9",
+     "id": "2vzipr9nbub",
      "type": "body",
      "x": 168.66,
-     "y": 394.106,
+     "y": 397.1048,
      "w": 13,
-     "h": 6.851,
+     "h": 6.5864,
      "locked": false,
      "text": "14",
-     "size": 11,
+     "size": 10.4,
      "leading": 1.25,
      "columns": 1,
      "gutter": 7,
@@ -6421,15 +6483,15 @@
      "weight": 700
     },
     {
-     "id": "dfb6gif8ve9",
+     "id": "1yeva8mtbub",
      "type": "body",
      "x": 181.66,
-     "y": 394.106,
+     "y": 397.1048,
      "w": 61,
-     "h": 21.404,
+     "h": 20.3456,
      "locked": false,
      "text": "Sir Henry Piers, 1682. Speckled cake: P. W. Joyce, 1910. The recipe is after May Byron, 1915; the amounts are ours.",
-     "size": 11,
+     "size": 10.4,
      "leading": 1.25,
      "columns": 1,
      "gutter": 7,
@@ -6444,15 +6506,15 @@
      "hyphens": false
     },
     {
-     "id": "m0cw3qqtve9",
+     "id": "m79i7xsobub",
      "type": "body",
      "x": 168.66,
-     "y": 415.51,
+     "y": 417.4504,
      "w": 13,
-     "h": 6.851,
+     "h": 6.5864,
      "locked": false,
      "text": "15",
-     "size": 11,
+     "size": 10.4,
      "leading": 1.25,
      "columns": 1,
      "gutter": 7,
@@ -6467,15 +6529,15 @@
      "weight": 700
     },
     {
-     "id": "b8qtjjicve9",
+     "id": "r1fjofbjbub",
      "type": "body",
      "x": 181.66,
-     "y": 415.51,
+     "y": 417.4504,
      "w": 61,
-     "h": 26.255,
+     "h": 20.3456,
      "locked": false,
      "text": "Rudolf Thurneysen’s edition of Caratnia, 1925, in our English; the “Ancient Laws of Ireland”, volumes 3 and 4, with their old commentaries.",
-     "size": 11,
+     "size": 10.4,
      "leading": 1.25,
      "columns": 1,
      "gutter": 7,
@@ -6490,15 +6552,15 @@
      "hyphens": false
     },
     {
-     "id": "49awu4ccve9",
+     "id": "ke2o8zwfbub",
      "type": "body",
      "x": 168.66,
-     "y": 441.765,
+     "y": 437.796,
      "w": 13,
-     "h": 6.851,
+     "h": 6.5864,
      "locked": false,
      "text": "16",
-     "size": 11,
+     "size": 10.4,
      "leading": 1.25,
      "columns": 1,
      "gutter": 7,
@@ -6513,15 +6575,15 @@
      "weight": 700
     },
     {
-     "id": "ibzs4txeve9",
+     "id": "qwarihdvbub",
      "type": "body",
      "x": 181.66,
-     "y": 441.765,
+     "y": 437.796,
      "w": 61,
-     "h": 21.404,
+     "h": 20.3456,
      "locked": false,
      "text": "The witnesses of 1531, in the Library of Congress guide of 1974; Prescott, 1843; Fred and Norah Urquhart, 1976.",
-     "size": 11,
+     "size": 10.4,
      "leading": 1.25,
      "columns": 1,
      "gutter": 7,
@@ -6536,7 +6598,7 @@
      "hyphens": false
     },
     {
-     "id": "n8254ha7ve9",
+     "id": "0jiszhwkbub",
      "type": "body",
      "x": 248,
      "y": 361,
@@ -6559,15 +6621,15 @@
      "weight": 700
     },
     {
-     "id": "5b8fj6jrve9",
+     "id": "ngqaa5cdbub",
      "type": "body",
      "x": 248,
      "y": 366,
      "w": 74,
      "h": 78,
      "locked": false,
-     "text": "Page 3: Margaret Skinnider, from her book, 1917, and the first page of Mullen’s, 1682. Pages 8 and 9: the coast is from Natural Earth. The other drawings are ours.\nThis page: the Huexotzinco Codex, 1531, in the Library of Congress in Washington. We show the painters’ black lines and leave out their colours. The town’s name is now spelt Huejotzingo.",
-     "size": 11,
+     "text": "Pages 1 and 2: print from Harrington’s book, 1884. Page 3: Margaret Skinnider, from her book, 1917, and the title page of Mullen’s, 1682. Page 5: plan by the Labour Commission, 1921. Page 6: from Flight, 16 July 1910. Pages 8 and 9: the shape of the land is from Natural Earth. Page 11: Irish type from Mrs O’Connell’s book, 1892. Page 13: the title of the sheet, Houghton Library, Harvard. The other drawings are ours.\nThis page: the Huexotzinco Codex, 1531, in the Library of Congress in Washington. We show the painters’ black lines and leave out their colours. The town’s name is now spelt Huejotzingo.",
+     "size": 10.4,
      "leading": 1.25,
      "columns": 1,
      "gutter": 7,
@@ -6586,6 +6648,6 @@
  ],
  "library": {
   "key": "003-ireland",
-  "revision": "2026-12-31T09:00:25Z"
+  "revision": "2026-12-31T09:14:46Z"
  }
 }
