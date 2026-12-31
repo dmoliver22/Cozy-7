@@ -11,7 +11,7 @@ v = np.where(v > .86, 1, v / .86 * .97) ** .74                                  
 v = np.where(water, v * .25, v)
 y, x = np.mgrid[0:H, 0:W].astype('float32'); xm, ym = x / K + 10, y / K + 18                                             # spread millimetres
 def ramp(a, b, t): return ((t - a) / (b - a)).clip(0, 1)
-z = np.maximum.reduce([ramp(196, 172, xm), ramp(196, 170, ym) * (xm < 345), ramp(520, 502, xm) * ramp(236, 224, ym) * ramp(322, 340, xm)]); del x, y, xm, ym
+z = np.maximum.reduce([ramp(196, 172, xm), ramp(246, 236, xm) * ramp(306, 296, ym), ramp(196, 170, ym) * (xm < 345), ramp(520, 502, xm) * ramp(236, 224, ym) * ramp(322, 340, xm)]); del x, y, xm, ym
 soft = 1 - nd.gaussian_filter(near.astype('float32'), 4); v = v + (1 - v) * z * soft
 ink = np.array((20, 18, 17), 'float32'); rgb = (ink + (255 - ink) * v[..., None]).clip(0, 255).astype('uint8'); m = Image.fromarray(rgb); print(W, H, round(H / K, 1), 'mm high')
 cut = round(322 * K); m.crop((0, 0, cut, H)).save(out + '/n04-lake-L.jpg', quality=91); m.crop((cut, 0, W, H)).save(out + '/n04-lake-R.jpg', quality=91); print(cut, W - cut)

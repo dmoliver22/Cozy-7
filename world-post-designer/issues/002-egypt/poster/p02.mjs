@@ -8,7 +8,7 @@ export default [
   head(['The president’s son', 'opened his schoolbook.', 'His father was not in it.'], 10, 19, 312, 104, { leading: 1.06, maxSize: 91 }),
   pic('n02-man', 10, 220.4, 312, 215.6),
   pic('n02-two', 234, 127, 88, 95.3),
-  note(['Two presidents, 1954. Naguib, left, offers a cigarette to Gamal Abdel Nasser.'], 234, 224.5, 88, 14, { size: 10.6, leading: 1.32 }),
+  note(['The president and the next one, 1954. Naguib, in uniform, offers a cigarette to Gamal Abdel Nasser.'], 234, 224, 88, 15.5, { size: 10.2, leading: 1.3 }),
   text(['The boy was close to tears. “Father,” said Faruq, “is it true that you were president?”',
     'Muhammad Naguib made light of it. Yes, my son. Why did he ask? The boy held out his schoolbook. Gamal Abdel Nasser, it said, was the first president of the Republic of Egypt.',
     '“They passed a death sentence on my name,” Naguib wrote, “while I was still alive.” He never knew which of the two his son believed, his father or the book.',
