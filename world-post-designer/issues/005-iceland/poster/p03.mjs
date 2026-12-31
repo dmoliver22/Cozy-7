@@ -22,7 +22,7 @@ export default [
   note(['The rhyme'], 18, 176, 140, 6, { size: 11 }), note(['The one he recited at the hearing'], 171, 176, 140, 6, { size: 11 }),
   set(['The hatter has peat enough and more.', '[red]Rich[/], he gives [red]nothing[/] to the poor.', '[red]Bad[/] is what all the people say,', 'and [red]no[/] fair girl will name the day.'], 18, 181, 150, 42, 24.5, { leading: 1.15 }),
   set(['The hatter has peat enough and more.', '[red]Poor[/], he gives [red]always[/] to the poor.', '[red]Good[/] is what all the people say,', 'and [red]some[/] fair girl will name the day.'], 171, 181, 150, 42, 24.5, { leading: 1.15 }),
-  text(['Pétur Ólafsson of Reykjavík made hats and verses, and in the middle of the 1800s one of the verses was about another hatter. He was summoned. At the hearing he looked puzzled, and said that the verse went like this.',
+  text(['Pétur Ólafsson of Reykjavík made hats and verses, and in the middle of the 1800s one of the verses was about a rich hatter. We do not know which. Pétur was summoned. At the hearing he looked puzzled, and said that the verse went like this.',
     'It had the same hatter in it, and the same peat. Four words had changed their minds. The case was dropped. In his old age Pétur built wooden chests, and painted them in all the colours of the rainbow.'], 18, 223, 296, 30, 2, { ...T, size: 13.6, gutter: 10 }),
   // the street and, under it, the glacier
   pic('n03-street', 10, Y, L, L * 1000 / 1490),

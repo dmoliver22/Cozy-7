@@ -11,7 +11,7 @@ export default [
     'On 21 April 1837 a maid in Reykjavík had a son, and she called him Sveinn Xavier. Sveinn was for her own father. Xavier was for his. He was Xavier Marmier, she said, the writer of the French expedition, which had sailed home in September.',
     'There was a joke about it. That August Jónas Hallgrímsson, whom Iceland now reads as its great poet, wrote to a friend in Copenhagen, where Marmier was expected. Go and see him, he said. “Little Xavier Svend, etc., sends him his fond greetings.” The baby was fifteen weeks old.',
     'The King of France had sent the expedition: scholars, and a painter. Málfríður Sveinsdóttir worked at the Club, the town’s inn and ballroom. She came from a poor farm at the edge of Reykjavík, and the town had once thought her its fairest woman.',
-    'She was good with her hands, and with a price. She made a doll of a woman in full Icelandic dress and sold it to the expedition’s doctor for sixty francs. The farewell ball for the whole expedition cost 240.',
+    'She was good with her hands, and with a price. She made a doll of a woman in full Icelandic dress and sold it to the expedition’s geologist for sixty francs. The farewell ball that the French gave the town cost 240.',
     'The painter, Auguste Mayer, drew her in the dress that the doll wore. In Paris the drawing was printed, with her name under it.',
     'In 1837 Marmier brought out his letters from Iceland. He praised its women, and named neither her nor a child. No answer from him has been found.',
     'We found not one word of her own. But we have her face. She is not looking at the painter.',

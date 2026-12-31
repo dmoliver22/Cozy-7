@@ -11,7 +11,7 @@ const A = [
 ];
 const B = [
   'That was one. “Europe was not ready for Iceland,” said another. A juror compared the costumes to an over-decorated cream cake. The head of the delegation compared the evening to surgery. The operation had gone well, but the patient had not survived. (The song has long been forgiven.)',
-  'In 1987 Iceland tried again. In 1988 it promised that this time would be better. By then it had won sixteenth place outright, some said, to keep.',
+  'In 1987 Iceland tried again. In 1988 it promised that this time would be better. After that, some said, it had won sixteenth place outright, to keep.',
   'In 1989 it came last, with no points at all. In 1990 it came fourth.',
 ];
 const HA = A.reduce((n, t, i) => n + lines((i ? '   ' : '') + t, 110, T.size) * LH, 0);

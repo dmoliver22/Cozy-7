@@ -28,9 +28,8 @@ o.append(f'<rect width="{W}" height="{H}" fill="{WHITE}"/>')
 xs = [W * i / 160 for i in range(161)]
 pit = Polygon([(37, 100), (40, TOP + 9), (47, TOP + 9.6), (50, TOP + 18.4), (87, TOP + 18.9), (90, TOP + 8.6), (100, TOP + 8.2), (104, 100)])
 sky = Polygon([(0, 0), (W, 0)] + [(x, surf(x)) for x in xs[::-1]]); air = sky.union(pit).buffer(.6).buffer(-.6); solid(air, INK)
-# ---------- a night of stars, kept away from the words
+# ---------- the night stays empty: a star the size of a dust speck looks like one
 c = []
-for x, y, r in ((306, 34, .4), (304, 66, .35)): o.append(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{CREAM}"/>')
 # ---------- the snow: a winter's falls, one on another
 snow = box(0, 0, W, H).difference(air)
 A = math.atan2(2.5, 12.4); GX, GY = 4.3, -2.75                          # the attitude on the ground; the main skis

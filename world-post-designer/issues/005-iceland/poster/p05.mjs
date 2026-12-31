@@ -1,7 +1,7 @@
 import { fol, flood, set, text, note, pic, rule, INK, CREAM, RED } from '../../../scripts/poster-kit.mjs';
 import { T } from './p04.mjs';
 // Sources: see page 4. The gifts: 1852, pp. 25, 29, 31-32, 39-40, 44-45, 48-49, 51.
-const GIFTS = [['On the ship', 'Old shirts, for the baby, from two of the raiders'], ['Algiers', 'A cradle. New shoes, and a pot of brandy, from a Frenchman'], ['At sea', 'Crumbs of bread, from four Jewish travellers. Water, apples and cheese, from two Italians'], ['Italy', 'A bed, from an old widow. Five dollars in small coins, from merchants'], ['Marseille', 'A bed, and all his meals, from a German'], ['On a Dutch ship', 'A coat, hose, shoes, an old hat. Half a jersey: the sailor sold him the other half'], ['Helsingør', 'A dollar and a good hat, from a priest with many children'], ['Copenhagen', 'Clothes for Easter, and eighteen dollars']];
+const GIFTS = [['On the ship', 'Old shirts, for the baby, from two of the raiders'], ['Algiers', 'A cradle. New shoes, and a pot of brandy, from a Frenchman'], ['At sea', 'Crumbs of bread, from four Jewish travellers. Water, apples and cheese, from two Italians'], ['Livorno, then north', 'Five dollars in small coins, from merchants. A bed, from an old widow'], ['Marseille', 'A bed, and all his meals, from a German'], ['On a Dutch ship', 'A coat, hose, shoes, an old hat. Half a jersey: the sailor sold him the other half'], ['Helsingør', 'A dollar and a good hat, from a priest with many children'], ['Copenhagen', 'Clothes for Easter, and eighteen dollars']];
 export default [
   fol('The long story, continued'),
   pic('n05-right', 0, 18, 322, 172, { fold: true }),

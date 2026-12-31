@@ -104,3 +104,11 @@ Read 4: six of twelve pass. The other six were rewritten and read by a second st
 - Page 6: "The maid called her baby Xavier, after a Frenchman who had already sailed home." 9, 8. The caption now says that this is the maid, in Icelandic dress.
 - Page 12: "Iceland was so certain of winning its first Eurovision, it worried about hosting the next." 9, 8, read as "so sure"; "certain", because the cover says "sure".
 - Page 13: "Her uncle painted her a fairy tale in which the swan dies." 9, 8. ("The only copy" was not used: we do not know that there was no other.)
+
+## Fact check 4 (fact-check-4.md): 4 wrong, 8 stretched, 4 unclear
+All sixteen points corrected, in the checker's words or shorter ones. In other words than the checker's:
+- Page 7, the anvil: "Two other smiths find his hammer marks on the robbers' iron rod. Þuríður calls at his forge and finds more."
+- Page 3, the hatter: "about a rich hatter. We do not know which."
+- Page 2, the names: "To his own name he added other men's."
+- Page 13: "Helga kept the book" is out: no source says so outright.
+What could not be checked on disk was looked up afterwards: 17 June is a public holiday (officeholidays.com, timeanddate.com, Reykjavík's own page); Jón Sigurðsson came home in 1845 for the first time since 1833, engaged before he sailed (Wikipedia, seen in search); internal passes from 1781 on (the National Archives' report of 2019, seen in search).

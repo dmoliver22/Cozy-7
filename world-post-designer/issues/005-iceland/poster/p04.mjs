@@ -1,7 +1,7 @@
 import { fol, flood, set, text, note, pic, rule, INK, CREAM, RED } from '../../../scripts/poster-kit.mjs';
 // Ólafur Egilsson. Everything told from his own book: Lítil saga umm herhlaup Tyrkjans á Íslandi 1627, Reykjavík 1852, pp. 10-53 (read in the scan and its text), against the Danish print of 1741 (the date in Marseille, "over twenty" doors, the boy's age). The ransom: Þorsteinn Helgason, Vísindavefurinn 5743; Ásta: Sigfús M. Johnsen, Saga Vestmannaeyja I; the letter of 1633: Már Jónsson, Vísindavefurinn 86353. Notes: research_notes/new-look/E, story 1. English ours.
 // Not to say: that he asked the king and was refused; that the boy became a Muslim by choice; that the small ones forgot; "Turks". The cave talk is hearsay. The captain's offer (Heimaey) and the sending home (Algiers) are two moments.
-export const T = { size: 17.15, leading: 1.32, gutter: 7, hyphens: true };
+export const T = { size: 17.15, leading: 1.32, gutter: 7, hyphens: false };
 export default [
   fol('The long story · five minutes'),
   pic('n04-left', 10, 18, 322, 172, { fold: true }),
