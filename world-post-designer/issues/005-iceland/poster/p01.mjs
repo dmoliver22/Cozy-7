@@ -6,7 +6,7 @@ export default [
   flood(10, 55.5, 312, 351, INK),
   pic('n01-top', x, 64, W, a),
   set(['He wrote his own', 'passport. It said he', 'had outrun horses,', 'turning cartwheels.'], 14, 156, 304, 140, 97, { color: CREAM, align: 'center', leading: .98 }),
-  set(['[red]It also said it was safe to lend him money.[/] Page 2'], 18, 292.5, 296, 10, 20, { color: CREAM, align: 'center' }),
+  set(['[red]It also said it was safe to lend him money.[/] Page 2'], 18, 294.8, 296, 10, 20, { color: CREAM, align: 'center' }),
   pic('n01-bottom', x, 398 - b, W, b),
   set(['They turned him', 'away at twenty doors.', 'Then a voice spoke', 'his language. [red]4[/]'], 10, 413, 78, 50, 24.5, { leading: 1.06 }),
   set(['Two of the robbers', 'were rowing in the', 'captain’s own boat.', 'She found out. [red]7[/]'], 89, 413, 78, 50, 24.5, { leading: 1.06 }),
