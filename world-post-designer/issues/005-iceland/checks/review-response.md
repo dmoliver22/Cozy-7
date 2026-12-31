@@ -71,7 +71,7 @@ All eighteen points corrected. In words other than the checker's:
 **The ten changes**
 1. Page 6: done. The clean scan was found (4,077 pixels wide). She is the picture now, 312 mm wide with her own glacier behind her; the headline is in the sky above it; the geysers are gone; 280 words.
 2. Pages 8 and 9: done. Nine stops in the order the road passes them, from Núpsstaður; "Look out to sea" and "Turn off here"; Hrafnseyri dropped for Brattholt; "30 km" with a dashed line in the gap, "1,370 km" in large type.
-3. A human face between pages 7 and 12: done on page 8, with Howell's family in the yard at Brattholt, 131 mm wide. Ingibjörg's photograph on page 3: not done. We found no print of it whose rights we could show; her column is full now.
+3. A human face between pages 7 and 12: done on page 8, with Howell's family in the yard at Brattholt, 131 mm wide. Ingibjörg's photograph on page 3: not done, and not searched for: her column is full, and the face on page 8 closes the gap the reviewer names.
 4. Headlines: done. Page 2 is a quotation from the pass (the one about the horses, which is also the picture people remember), page 6 the question, page 12 the reviewer's sentence.
 5. Page 13: done. New headline; the weeping picture twice as large, and the text runs so that "At last she found the swan" stands under it; five even columns; tops in line.
 6. Pages 4 and 5: done. The three lines in the cave are large and red; the King's audience is out; the ship is on page 5.
