@@ -1,3 +1,33 @@
+# Issue 003 · Ireland, made again (Poster design): pictures
+
+Everything below is out of copyright by age, has "no known copyright restrictions" from its library, or is drawn by The World Post. Each file is made by the script of the same number in ../art/; only n10-fire was cleaned by hand.
+
+| Page | File | What it is | From |
+|---|---|---|---|
+| 1 | n01-wall | the report of the trial of Myles Joyce, 18 and 20 November 1882, behind the three words; one sentence brightened and underlined in red by us | T. Harrington, The Maamtrasna Massacre, Dublin 1884, appendix; archive.org |
+| 2 | n02-asked, n02-guilty | two passages of the same report, enlarged; the red line is ours | the same, p. 34 |
+| 3 | n03-skinnider | Margaret Skinnider in boy's clothes | her book, Doing My Bit for Ireland, New York 1917 |
+| 3 | n03-elephant | the title page of An Anatomical Account of the Elephant, 1682 | archive.org |
+| 4, 5 | n04-wall-L, -R | fourteen men at the wall, and a gap | drawn by us |
+| 5 | n05-plan | the plan of Croke Park; the red line and the three numbers are ours | Report of the Labour Commission to Ireland, London 1921, p. 41 |
+| 6 | n-grass | the marks of the wheels | drawn by us |
+| 6 | n06-bland | Lilian Bland and her engine, photographer not named | Flight, 16 July 1910, p. 561 |
+| 7 | n07-ship | the ship, the rope, the swimmer, the anchor, the door | drawn by us |
+| 8, 9 | n08-wind-L, -R | Ireland in wind; the shape of the land from Natural Earth (public domain) | drawn by us |
+| 10 | n10-fire | "Conflagration": the Four Courts, Dublin, 30 June 1922; dust, hairs and one white spot taken out | National Library of Ireland on The Commons, HOG57, no known copyright restrictions; flickr.com/photos/47290943@N03/6298688212 |
+| 11 | n11-leap1, 2, 3 | three lines of the lament in Irish type | Mrs M. J. O'Connell, The Last Colonel of the Irish Brigade, London 1892, vol. II, pp. 329-330 |
+| 12 | n12-ship | the Kerlogue cut open, 168 men and ten | drawn by us |
+| 13 | n13-piano | Mr Hart, the piano and Miss Power | drawn by us |
+| 13 | n13-hut | a monk's cell on Skellig Michael with a priest at the door, about 1900; the sky taken out and the left edge cut | National Library of Ireland on The Commons, no known copyright restrictions (see p11-skellig.jpg below) |
+| 13 | n13-title | the title of The Bon Ton Skillig List | Houghton Library, Harvard |
+| 14 | n14-cake | the cake at its real size, the pole and the dancers | drawn by us |
+| 15 | n15-pile | what the dog left | drawn by us |
+| 16 | n16-men, n16-women | twenty people of Huejotzingo; the black lines only | sheet 1 of the Huexotzinco Codex, 1531, Library of Congress |
+
+---
+
+The list below belongs to the first version of this issue (Society design). Its pictures stay in this folder and are no longer sent to the designer.
+
 # Issue 003 · Ireland — picture credits
 
 Every picture in this folder is in the public domain, under a Creative Commons licence that allows commercial printing (CC0, CC BY or CC BY-SA; never NC or ND), or drawn for the issue from public-domain data. The files here are resized copies of the originals (about 300 DPI at the frame size they fill); the links go to the source pages where the originals and the licence text live. Keep the credit line in print for every CC BY and CC BY-SA picture: attribution is the condition of the licence. Pictures marked PENDING below are chosen and captioned but not yet in this folder: their files are to be downloaded from the source page by the publisher, and the licence re-read on the file page before each goes in.
