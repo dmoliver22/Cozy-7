@@ -12,7 +12,7 @@ const SHORT = [
     'Historians give other reasons. A chief’s son gave this one. Winged ants came out: time to plant, or their children would starve. “I am going,” said one man after another. The city was never taken.']],
   [79, 63, 26, 375, 13.6, ['You know his', 'waltz from', 'the circus. You', 'do not know', 'his name.'], ['“Over the Waves” is the tune of tightropes and merry-go-rounds. Juventino Rosas, who wrote it, had fiddled in the street as a boy.',
     'In 1894 he lay ill in Cuba. He asked his publisher for money to come home, a writer said later, and heard that he still owed six pesos ninety. He died there at 26. A sponge fisher kept his violin for thirty-six years.']],
-  [148, 94.5, 35.6, 379.5, 13.9, ['Did he steal the', 'ancient book, or', 'bring it home', 'to Mexico?'], ['It is a book of days, painted in Tlaxcala about five hundred years ago. In the 1740s the Spanish governors took it from the man who had collected it. In 1841 a Frenchman bought it. In time it came to the national library in Paris.',
+  [148, 94.5, 35.6, 379.5, 13.9, ['Did he steal the', 'ancient book, or', 'bring it home', 'to Mexico?'], ['It is a book of days, painted in Tlaxcala about five hundred years ago. In the 1740s the Spanish authorities took it from its collector, and expelled him. In 1841 a Frenchman bought it. In time it came to the national library in Paris.',
     'In 1982 José Luis Castañeda del Valle, 36, asked to see it there. He put it under his clothes, walked out, and took it to Mexico. Some say that he had meant to sell it.',
     'Mexico held him for a few days, and kept the book. For a time the French let no Mexican into the library.']],
 ];
@@ -27,7 +27,7 @@ export default [
     'He covered three walls of a room with her diplomas and wreaths. He had the company’s costumes aired against the moths, one opera a month. “Today Lucia, tomorrow Rigoletto . . .” He died in 1902.'], 153, 92.5, 169, 101, 2, { size: 14.1, leading: 1.32 }),
   note(['Ángela Peralta in the book that he printed, Mexico City, 1875. She signs with her first husband’s name, Castera. Lithograph by S. Hernández'], 10, 184, 136, 9, { size: 9.4, leading: 1.3 }),
   rule(10, 196, 312, { thickness: .8 }),
-  set(['One small branch held', '6,230 butterflies. They', 'worked it out with stones.'], 10, 200, 157, 44, 38, { leading: 1.03 }),
+  set(['How do you count', '6,230 butterflies on', 'one branch? With stones.'], 10, 200, 159, 44, 39.5, { leading: 1.0 }),
   text(['For more than twenty-five years Fred and Norah Urquhart of Toronto tried to find out where Canada’s monarch butterflies go in winter. In 1975 Ken Brugger and Catalina Aguado, searching for them in Mexico, climbed into a forest three thousand metres up. The trees were covered.',
     'A year later the Urquharts came to Mexico. They measured how low one small branch hung. They picked the butterflies off it, and it sprang up. Then they tied on a bag, and put in stones until it hung as low again.',
     'The stones weighed 3.8 kilos, and a monarch weighs 0.61 of a gram. By that sum the branch had held 6,230. There were more than a thousand trees.'], 10, 243.5, 155, 75, 2, T),

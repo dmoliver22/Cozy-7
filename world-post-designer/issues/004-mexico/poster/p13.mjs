@@ -24,7 +24,7 @@ console.log('p13 last column', c, 'ends', y.toFixed(1));
 export default [
   fol('The president’s wife, in her own words'),
   pic('m13-juarez', 10, 18, 312, 240),
-  set(['An army drove', 'the president', 'into the desert.', 'His wife asked', 'his shirt size.'], 20, 26, 160, 150, 73, { color: WHITE, leading: 1.02 }),
+  set(['An army chased', 'the president.', 'His wife wrote:', 'what size are', 'your shirts?'], 20, 26, 162, 150, 69.5, { color: WHITE, leading: 1.05 }),
   set(['“My shirts have', 'no numbers.”'], 20, 219, 110, 24, 27, { color: WHITE, leading: 1.08 }),
   note(['Benito Juárez by Ramón Casas, in charcoal, for a book of 1905. The red is ours.'], 20, 247, 84, 9, { size: 9.4, color: CREAM }),
   text([INTRO], X[0], TOP, CW, lines(INTRO, CW, S) * L + 2, 1, { size: S, leading: LD, indent: false, gap: 0 }),

@@ -7,7 +7,7 @@ export default [
   pic('m04-reach-R', 0, 58, 322, 206, { fold: true }),
   set(['“They were hungrier', 'than I was.”'], 150, 152, 172, 40, 47, { color: '#ffffff', leading: 1.0 }),
   text(['So another daughter, Norma, went to the market in Córdoba with some photographs from an old camera, and asked for what it was going to throw away. Not one stall said no. The supermarket gave its old bread twice a week, if the women washed the baking trays and swept the storerooms.',
-    'The train has no timetable. The women listen for it. Leonila’s granddaughter Sandra, who was about twelve, ran to the line to feel it tremble under her feet. Then she ran back shouting. A train from the north carries nobody. This one was coming from the south.',
+    'The train has no timetable. The women listen for it. One day, years later, Leonila’s granddaughter Sandra, about twelve, ran to the line to feel it tremble under her feet. Then she ran back shouting. A train from the north carries nobody. This one was coming from the south.',
     'They stood along the track, five or six metres apart, with crates of bread, rice and cactus, and with water bottles tied by the necks in pairs. The first wagons went by, and nobody took anything. The men did not understand.'], 10, 273, 99.3, 191, 1, T),
   text(['Then the arms came down, all along the train. “Thank you, mother!” The women shouted back: “Don’t get down! There is more ahead!”',
     'On the last wagon was the last man. Leonila had the last crate. He stretched, and she stretched. Their fingers just touched. He had it. It had all taken less than three minutes.',

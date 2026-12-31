@@ -116,3 +116,17 @@ Kept: the coffins (18), which work on the coffins and not in a list; the ants, t
 - **6** 22 words cut from the speech, marked with dots; the opening is as large as the close. **7** "the man they had left".
 - **8** "This shape is a hill" beside the first hill. **14** "by the local clock". **15** the answers end on a full line.
 - **Not done:** 9, a native painter's map (none on disk that we may print); 16, one ship at three sizes (it is far, nearer, near); happiness and the years after 1626, which can only be cured when the stories are chosen, and are now a rule.
+
+## Fact check 4 (every line changed after review 2): 1 wrong, 3 stretched, 6 unclear
+
+**All ten points are carried out**, in the checker's words or nearly. Among them: the taxes of Huejotzingo are now Cortés's claim, not a fact; Sandra's run to the line is "years later"; the ten pesos are the rent of 1910. The checker found the judges' own order in the 1870 print: pen and paper "in some banana or bananas", for Leonor.
+
+## Cold read 5 (all headlines) and 6 (three rewritten ones), two more strangers
+
+| Page | Was (clear / pull) | Printed now (clear / pull) |
+|---|---|---|
+| 2 | The judges' order: hide a pen in a banana… (6 / 8) | The judges told the jailer: hide a pen in her banana. (8 / 9). "There was a pen in her banana. The judges had put it there." had 9 / 9 and was thrown out by the fact checker: only the order is on record, not that the pen arrived |
+| 13 | An army drove the president into the desert. His wife asked his shirt size. (6 / 7) | An army chased the president. His wife wrote: what size are your shirts? (the stranger's own mix of two versions marked 9 / 8 and 7 / 7) |
+| 3 | One small branch held 6,230 butterflies. They worked it out with stones. (5 / 6) | How do you count 6,230 butterflies on one branch? With stones. (8 / 9) |
+
+Kept: the volcano, the painting and the riddle (each 7 on one mark there, 8 or 9 with the reviewer).

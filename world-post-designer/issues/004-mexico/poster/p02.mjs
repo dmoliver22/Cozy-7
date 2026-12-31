@@ -1,13 +1,13 @@
 import { fol, head, set, text, note, pic, rule, INK, RED } from '../../../scripts/poster-kit.mjs';
 // Sources: the jailer's statement of 17 May 1595 and the judges' order, word for word in V. Riva Palacio, El libro rojo (1870; ed. 1905), pp. 296-300; A. Toro, La familia Carvajal II (1944), pp. 199-216, 281-309, from the trial file; E. Grosz, thesis, UNAM 1973 (dated list of the letters); A. Garcia-Molina, La familia Carvajal (UNAM 2021). Notes: research_notes/new-look/A, story 1.
-// Not to say: burned alive; that the letters alone killed them; that the sisters never had a word, or knew or did not know of the trap; next cell; 33 avocado stones; that Nachbin stole the papers (he was acquitted). "The Inquisition's judges", never "the Church". No insults to either faith.
-const T = { size: 14.5, leading: 1.34, gutter: 6 };
+// Not to say: burned alive; that the letters alone killed them; that the sisters never had a word, or knew or did not know of the trap; next cell; 33 avocado stones; that Nachbin stole the papers (he was acquitted). "The Inquisition's judges", never "the Church". No insults to either faith. Only the ORDER to hide a pen in a banana is on record, not that it reached Leonor: the headline says no more than that.
+const T = { size: 14.5, leading: 1.36, gutter: 6 };
 const C = [['1', 'Saturday 13 May 1595', 'The first letter, on a stone about this big. It went inside a melon.'], ['3', 'That week, to his mother', 'A lime leaf with a stick through it. It said, without a word: my heart is run through with you.'], ['2', 'Friday 19 May', '“Send me news, my angel,” says the pear.'], ['4', 'Thursday 25 May', 'Her answer came with sponge cakes and a rose.'], ['5', 'The same day', 'A smaller letter came pinned to a piece of cheese.']];
 export default [
   fol('A story that travels by fruit'),
-  set(['The judges’ order: hide a pen', 'in a banana, and send it', 'to the prisoner’s sister.'], 10, 18, 312, 80, 68, { leading: .98 }),
-  pic('m02-banana', 10, 88, 312, 128),
-  ...C.flatMap(([n, d, t], i) => [pic('m02-' + n, 10 + i * 63, 214, 60, 52), note([d], 10 + i * 63, 270, 58, 6, { size: 9.4, color: RED }), note([t], 10 + i * 63, 275, 57, 20, { size: 10.6, leading: 1.32 })]),
+  head(['The judges told the jailer:', 'hide a pen in her banana.'], 10, 18.5, 312, 64, { leading: .98 }),
+  pic('m02-banana', 10, 78.5, 312, 128),
+  ...C.flatMap(([n, d, t], i) => [pic('m02-' + n, 10 + i * 63, 205, 60, 52), note([d], 10 + i * 63, 261, 58, 6, { size: 9.4, color: RED }), note([t], 10 + i * 63, 266, 57, 20, { size: 10.6, leading: 1.32 })]),
   text(['The jailer had brought the prisoner a melon. Now the prisoner gave it back, already cut into. Would he take it to doña Leonor, his sister, in another cell? Gaspar de los Reyes looked inside first. Among the seeds, wrapped in a scrap of purple taffeta, lay an avocado stone. Words had been pricked into it with a pin. “Patience like Job’s,” they began. “. . . Souls of my heart, may Adonai our Lord visit you . . . I have it, glory to God. I am in irons for my God.”',
     'It was a Saturday night in May 1595, in the secret prison of the Inquisition in Mexico City. Luis de Carvajal was about twenty-eight. His mother and his sisters were prisoners there too, scattered through the cells. The family had been baptised, and at home they kept the Jewish faith. The Inquisition had caught them once, punished them, and in 1594 set them free. To be caught twice was death.',
     'The next day he sent a banana, with a second stone hidden in the middle. On Tuesday came a third, with some two hundred and twenty words on it.',
@@ -16,5 +16,5 @@ export default [
     'She was twenty-one or twenty-two. On Thursday 25 May she answered: a letter among sponge cakes, with a rose, and a smaller one pinned to a piece of cheese.',
     'He taught her to make ink from candle soot. He listened for his sisters’ clogs in the passage. “I saw you go by. Why did you not turn your face this way?” To Ana, the youngest, who was about thirteen and had a bad throat, he promised strings of pearls for it in Paradise. “Who would not dance in a prison?” In twenty-two days he sent thirty-three messages. For the trial the judges kept nearly all of them, or copies.',
     'There were other witnesses, and he told the judges himself what he believed. On 8 December 1596 Luis was put to death in the city with his mother, Francisca, and his sisters Isabel, Catalina and Leonor. Mariana followed in 1601. Ana, who had been promised the pearls, was put to death in 1649. She was about sixty-seven.',
-    'The letters were sewn into the file. In 1932 they vanished from the National Archive. Somebody had posted them to New York, where nobody called for them. They were found in Mexico City, at the post office, among the letters that could not be delivered.'], 10, 299, 312, 165, 4, T),
+    'The letters were sewn into the file. In 1932 they vanished from the National Archive. Somebody had posted them to New York, where nobody called for them. They were found in Mexico City, at the post office, among the letters that could not be delivered.'], 10, 294.5, 312, 170, 4, T),
 ];
