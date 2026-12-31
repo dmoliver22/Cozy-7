@@ -50,3 +50,14 @@ All 22 WRONG points corrected in the words the checkers propose or closer to the
 - "She was such a good girl": left as it is. It is the whole tale, and he wrote it.
 
 **Shape of the headlines**: four of the pairs ("He did X. Then Y.") on pages 3 and 6 are now single sentences or a question.
+
+## Cold headline read 3 (cold-read-3.md, the headlines changed after the first review)
+Seven of thirteen pass on both scores. The other six were rewritten:
+- Front, page 4: "The slavers kept the priest’s family, and sent him home for the money." It says who he is and breaks the row of pairs.
+- Page 3, hatter: "How do you get away with a rude rhyme? Change four words."
+- Page 3, Ingibjörg: "She waited twelve years for a student who never took his degree." The boy's question now opens the story.
+- Page 13: "The princess in this fairy tale grew up to work in a bookshop."
+- Page 14, chart: "The last dark night ends on 19 May".
+- Page 16: "Soldiers climbed a hill to test the strength of one woman."
+- "21.07" read as a date: it is now "9.07 pm".
+- Page 6, the geysers unexplained: they have their caption, "What the French took home".

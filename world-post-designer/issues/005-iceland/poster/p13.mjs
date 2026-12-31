@@ -12,7 +12,7 @@ const TALE = [
 export default [
   fol('A fairy tale, complete'),
   pic('n13-swan', 10, 18, 150, 150 * 1618 / 1500),
-  set(['The woman in', 'the bookshop', 'was the princess', 'in the book.'], 167, 17, 155, 98, 63.5, { leading: 1.03 }),
+  set(['The princess in', 'this fairy tale', 'grew up to work', 'in a bookshop.'], 167, 17, 155, 98, 63.5, { leading: 1.03 }),
   pic('n13-muggur', 167, 118, 44.6, 44.6 * 552 / 400),
   text(['She was called Helga Egilson. When she was turning three, in 1921, her uncle made her this book on board a cargo ship. He was a painter called Muggur, who sang comic songs on the stage when he was short of money. He died three years later. Helga grew up and went to work in a bookshop in Reykjavík, and in the middle of the war she got it to print the tale. Iceland has read it ever since. This is all of it, with his pictures.'], 218, 113.5, 104, 74, 1, { ...T, size: 14.7, leading: 1.3, indent: false }),
   note(['Guðmundur Thorsteinsson, called Muggur, 1919'], 167, 181, 46, 9, { size: 8.8 }),

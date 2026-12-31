@@ -1,4 +1,4 @@
-"""Front page: Sölvi Helgason's cut paper, opened along its own middle line. python3 n01_front.py  -> images/n01-top.svg, n01-bottom.svg"""
+"""Front page: Sölvi Helgason's cut paper, opened along its own middle line. python3 n01_front.py  -> images/n01-top.svg (the lower half is no longer used)"""
 import json, os
 H = os.path.dirname(os.path.abspath(__file__)); D = json.load(open(H + '/n01_cut.json'))
 S = ''.join('M' + 'L'.join('%g %g' % tuple(q) for q in p) + 'Z' for p in D['paths'])
