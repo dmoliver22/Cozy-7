@@ -63,6 +63,13 @@ def path(g, o=0):
     for q in polys:
         for r in [q.exterior, *q.interiors]: d += 'M' + 'L'.join(f'{x - o:.2f} {y:.2f}' for x, y in r.coords[:-1]) + 'Z'
     return d
+PLACES = {'Alexandria': (31.20, 29.92), 'Cairo': (30.01, 31.23), 'Memphis': (29.87, 31.21), 'Karanis': (29.52, 30.90), 'Philadelphia': (29.45, 31.08), 'Fayum': (29.31, 30.84), 'El-Lahun': (29.24, 30.97), 'El-Hiba': (28.80, 30.92), 'Oxyrhynchus': (28.54, 30.66), 'Thebes': (25.73, 32.60), 'Kharga': (24.58, 30.72), 'Aswan': (24.09, 32.90)}
+def dots(o):
+    r = ''
+    for n, (a, b) in PLACES.items():
+        x, y = P(a, b)
+        if -3 < x - o < 335: r += f'<circle cx="{x - o:.2f}" cy="{y:.2f}" r="1.75" fill="{INK}" stroke="{CREAM}" stroke-width=".7"/>'
+    return r
 if __name__ == '__main__':
     print('view', round(lat0, 2), round(lat1, 2), round(lon0, 2), round(lon1, 2)); print([(n, g.geom_type, round(g.length, 2), [round(v, 2) for v in g.bounds]) for n, g in nile])
     m = river(); print([(round(l.length), [round(v) for v in l.bounds]) for l in m])
@@ -72,4 +79,5 @@ if __name__ == '__main__':
     I = unary_union([sea.buffer(0), *ink]).intersection(frame)
     for side, o in (('L', 0), ('R', 332)):
         s = I.intersection(box(o, 0, o + 332, H))
-        open(f'{OUT}/n08-ink-{side}.svg', 'w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 332 {H}" width="332mm" height="{H}mm"><rect width="332" height="{H}" fill="{CREAM}"/><path d="{path(s, o)}" fill="{INK}" fill-rule="evenodd"/></svg>')
+        x0 = 10 if side == 'L' else 0             # framed: 10 mm of white paper at the outer edges
+        open(f'{OUT}/n08-ink-{side}.svg', 'w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{x0} 0 322 {H}" width="322mm" height="{H}mm"><rect x="{x0}" width="322" height="{H}" fill="{CREAM}"/><path d="{path(s, o)}" fill="{RED}" fill-rule="evenodd"/>{dots(o)}</svg>')
