@@ -36,7 +36,7 @@ export default [
   // the shout is the picture
   flood(248.5, 324, 73.5, 140, RED),
   set(['Father: Hot Waters.', 'Mother: Cold River.', 'They called the', 'boy Lukewarm.'], 252, 327, 70, 42, 23.6, { leading: 1.09, color: WHITE }),
-  text(['Both are real places. At the Olympics of 1968 Mexico, the host, had no gold yet. Half way through the 200 metres breaststroke Felipe Muñoz lay fourth. The crowd began to shout.'], 252, 366, 69, 44, 1, { ...T, size: 14, color: WHITE, indent: false }),
+  text(['His father was from Aguascalientes, his mother from Río Frío. At its own Olympics of 1968 Mexico had no gold. In the 200 metres breaststroke Felipe Muñoz lay fourth. The crowd began:'], 252, 365.5, 68.5, 47, 1, { ...T, size: 12.9, color: WHITE, indent: false }),
   set(['Mu-ñoz!', 'Mu-ñoz!'], 250.5, 409.5, 70, 37, 54, { leading: .93, color: WHITE, align: 'center' }),
-  text(['At 17 he caught the leader near the end, and won.'], 252, 446, 68.5, 17, 1, { ...T, size: 14, color: WHITE, indent: false }),
+  text(['At 17 he caught the leader near the end, and won.'], 252, 446, 67, 17, 1, { ...T, size: 13.6, color: WHITE, indent: false }),
 ];

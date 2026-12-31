@@ -2,6 +2,8 @@ import { lines } from './read-widths.mjs';
 import { fol, head, set, text, note, pic, RED, INK, CREAM, WHITE } from '../../../scripts/poster-kit.mjs';
 // Source: Patricia Galeana, La correspondencia entre Benito Juarez y Margarita Maza, 2014, pp. 38-78 (letters of 1865-67, free; read in the archive.org text; every line below found there by the editor); the landing, La Concordia, 16 July 1867 (pp. 81-83); the funeral, the booklet of newspaper articles, January 1871. Our English. Notes: research_notes/new-look/C, section 4.
 // Not to say: "very ugly but very good" (no source); "foundling"; that the boys lie in her garden. "Carbajal's" boys: the envoy's sons.
+const INTRO = 'Mexico, 1865. A French army has put an emperor in the capital, and President Benito Juárez is governing from the far north. His wife, Margarita Maza, is in New York with the children. Two of the boys have died, eight months apart.';
+const LAST = 'In July 1867 the French were gone, and an American steamer brought her into the harbour of Veracruz by moonlight. They had three and a half years together. When she died, on 2 January 1871, the president himself, the papers said, laid her in the coffin.';
 const ITEMS = [
   ['10 November 1865', '“The want of my children is killing me. From the moment I get up I have them before me.”'],
   ['29 November', '“I should like you to tell me what size your shirts are. It is on the collar. Tell me, so that when somebody goes from here I can send you some, even if it is only six, because I think you can have no clothes left . . . Receive the heart of the young lady who is about to turn forty.”'],
@@ -14,17 +16,18 @@ const ITEMS = [
   ['11 July', '“You know that I am not afraid of the road or of anything, and what I want is to be with you.”'],
   ['11 January 1867', '“Every day that passes seems to me a century.”'],
 ];
-const S = 15.6, LD = 1.31, L = S * .3528 * LD, CW = 116, X = [37, 179], TOP = [235, 191], END = 463, GAP = 2.6, DH = 5.5;
-const out = []; let c = 0, y = TOP[0];
-for (const [d, q, his] of ITEMS) { const h = lines(q, CW, S) * L; if (y + DH + h > END) { console.log('p13 column', c, 'ends', y.toFixed(1)); c++; y = TOP[c] ?? 400; }
-  out.push(note([d], X[c], y, CW, 6, { size: 10.4, color: his ? RED : INK, weight: 700 }), text([q], X[c], y + DH, CW, h + 2, 1, { size: S, leading: LD, indent: false, gap: 0, color: his ? RED : INK })); y += DH + h + GAP; }
+const S = 15.1, LD = 1.31, L = S * .3528 * LD, CW = 98.6, X = [10, 116.7, 223.4], TOP = 264, BREAK = ['16 March', '13 April'], GAP = 2.3, DH = 5.4;
+const out = []; let c = 0, y = TOP + lines(INTRO, CW, S) * L + GAP;
+for (const [d, q, his] of ITEMS) { const h = lines(q, CW, S) * L; if (BREAK.includes(d)) { console.log('p13 column', c, 'ends', y.toFixed(1)); c++; y = TOP; }
+  out.push(note([d], X[c], y, CW, 6, { size: 10.2, color: his ? RED : INK, weight: 700 }), text([q], X[c], y + DH, CW, h + 2, 1, { size: S, leading: LD, indent: false, gap: 0, color: his ? RED : INK })); y += DH + h + GAP; }
 console.log('p13 last column', c, 'ends', y.toFixed(1));
 export default [
   fol('The president’s wife, in her own words'),
-  pic('m13-shirt', 10, 18, 312, 447),
-  set(['He was at war with an emperor.', 'His wife asked for his shirt size.'], 14, 23, 304, 57, 64, { color: WHITE, leading: 1.0, align: 'center' }),
-  note(['Here the number', 'was taken off.'], 240, 88, 62, 12, { size: 10.4, color: CREAM }),
-  text(['Mexico, 1865. A French army has put an emperor in the capital, and President Benito Juárez is governing from the far north. His wife, Margarita Maza, is in New York with the children. Two of the boys have died, eight months apart.'], 37, 189, 116, 44, 1, { size: 15.6, leading: 1.31, indent: false, gap: 0 }),
-  text(['In July 1867 the French were gone, and an American steamer brought her into the harbour of Veracruz by moonlight. They had three and a half years together. When she died, on 2 January 1871, the president himself, the papers said, laid her in the coffin.'], 179, y + 9, 116, 66, 1, { size: 18.6, leading: 1.36, indent: false, gap: 0 }),
+  pic('m13-juarez', 10, 18, 312, 240),
+  set(['He was at', 'war with an', 'emperor.', 'His wife', 'asked for his', 'shirt size.'], 20, 25, 160, 160, 74, { color: WHITE, leading: 1.0 }),
+  set(['“My shirts have', 'no numbers.”'], 20, 219, 110, 24, 27, { color: WHITE, leading: 1.08 }),
+  note(['Benito Juárez by Ramón Casas, in charcoal, for a book of 1905. The red is ours.'], 20, 247, 84, 9, { size: 9.4, color: CREAM }),
+  text([INTRO], X[0], TOP, CW, lines(INTRO, CW, S) * L + 2, 1, { size: S, leading: LD, indent: false, gap: 0 }),
+  text([LAST], X[2], y + 6, CW, 463 - y - 6, 1, { size: 20, leading: 1.36, indent: false, gap: 0 }),
   ...out,
 ];

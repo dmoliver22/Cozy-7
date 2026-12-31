@@ -42,3 +42,29 @@ Averages CLEAR 7.4, PULL 7.3. The reader's own complaints were better than the s
 | 13 | "He was at war with an emperor. His wife asked for his shirt size." |
 
 Kept: 4/5, 7, 11, 12, 14, 15 (all 7 or more on both, or the picture carries them) and "You know his waltz from the circus" (9 and 7).
+
+## Independent review 1 (7.5 of 10): what was done
+
+**The ten changes**
+
+| | Asked | Answer |
+|---|---|---|
+| 1 | the map: names on hills, one road, twelve voices, one size, number 9 much larger | **done.** Twelve voices, every town named beside its hill, one unbroken road that never crosses itself, the shirts set large in red |
+| 2 | page 2: where the sisters were, the order of the fruit, the first stone in English | **done**, from Grosz's dated list of the letters and García-Molina ("hermanas presas"). We say that his mother and sisters were prisoners there too, scattered through the cells. We do not say that the banana he held was the judges' own: no source joins the two |
+| 3 | page 11: end on the night with Joaquina; what became of the coffins; one painting | **done, but for the painting.** The doubted quotation is gone, the page ends on the two deaths and says that we could not find out whether they lie in the two coffins. The portraits can only be fetched by the owner; asked for, page whole without them |
+| 4 | page 10: draw the mattresses, start on the night, English largest | **done.** New headline, new picture, new opening |
+| 5 | page 14: cook the recipe or do not print it as one | **changed differently.** Nobody here can cook. Our own amounts are gone; what stands there is the recipe of 1648, quoted as a document. The lady's remark and the plantain are told to the end |
+| 6 | page 3: Lukewarm large, ants clear, the front's own words for the book, Peralta's name | **done.** Red panel with the shout; the two places in Spanish; "The city was never taken"; "the Mexican Nightingale". The book has a new headline that asks the question readers will argue about |
+| 7 | five drawings that break their own logic | **done:** men haul the rope, cord wound and bead hanging, bag clear of the fold, cinnamon and nuts whole; page 13 was made again (below) |
+| 8 | page 12: open on the twenty, label the painting | **done**, eight labels from the Library of Congress guide |
+| 9 | page 13: context as large as the letters, the date | **done**, and more: the drawn shirt gave way to a portrait of Juárez in charcoal by Ramón Casas (1905), his white collar in the middle of the page. "Ocho días" is "in a week" |
+| 10 | let the prose breathe on 3, 5, 7, 10, 11 | **partly.** Pages 7, 10 and 11 were written again; on 3 and 5 single pairs were joined |
+
+**Errors 1 to 24:** 1–21 all put right. 22: "in a week". 23: "ancient book", painted in Tlaxcala. 24: the paper prints in full colour; the colour rule is for what we draw, and photographs and documents keep their own.
+
+**Not done, and why**
+- *The view from inside a cave on page 16:* it would repeat page 7's look out of the crater.
+- *What "madre" means to a British reader (page 4):* no source read gives it, and the next line makes it plain that they are asking her for bread.
+- *More of modern Mexico:* a matter for the choice of stories, now a rule. Here Lukewarm and the bakers' train have more room.
+- *Break the headline pattern:* done on 7, 10, 13 (as laid out) and for the book on 3; 11, 15 and 16 were already different.
+- *"Aztec" on page 6:* kept, because Sahagún's source is.

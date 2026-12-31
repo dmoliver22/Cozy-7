@@ -11,7 +11,7 @@ const HK = [
   ['8, 9', 'The answers themselves, printed in Madrid in 1898, 1900 and 1905, and in Mexico in 1897, 1958 and 1988. Our English. Land: Natural Earth.'],
   ['10', 'Andrew Grant Wood’s work on the tenants, which quotes the newspaper El Dictamen, 1922 to 1926. The dead: Octavio García Mundo, 1976.'],
   ['11', 'Irma Yolanda Pérez Cárdenas, 2011, and Ana Ortiz Angulo, 1970 and 1980, all UNAM; the stories go back to Dr Pascual Aceves Barajas, 1956.'],
-  ['12', 'The Harkness Collection, Library of Congress, 1974. Only the witnesses of one side were heard.'],
+  ['12', 'The Harkness Collection, Library of Congress, 1974. Only one side’s witnesses are on record.'],
   ['13', 'Patricia Galeana’s edition of the letters, 2014. Our English.'],
   ['14', 'Thomas Gage, 1648; Gil González Dávila, 1649. The shadows: our own sum, good to a day.'],
   ['15', 'Sahagún again, book 6, chapter 42.'],
@@ -41,5 +41,5 @@ export default [
   text(['Every story comes from a record that you can look up. Where a record gives only one side, or was written down long afterwards, we say so.'], 117, 320.5, 205, 24, 1, { size: 14, leading: 1.3, gap: 0, indent: false }),
   ...LIST,
   text(['Pictures'], 224, YP, 98, 7, 1, { size: S, leading: LD, gap: 0, indent: false, weight: 700, color: RED }),
-  text(['Page 3: Peralta, Gaylord Music Library, Washington University in St. Louis; butterflies, Carlos Domínguez-Rodríguez, 2018, CC BY 4.0. Page 12: Library of Congress; the red lines are ours. All the drawings are ours.'], 224, YP + 6, 98, 465 - YP - 6, 1, { size: S, leading: LD, gap: .3, indent: false, hyphens: false }),
+  text(['3: Gaylord Music Library, Washington University in St. Louis; Carlos Domínguez-Rodríguez, 2018, CC BY 4.0. 12: Library of Congress; the red lines are ours. 13: Ramón Casas, in Justo Sierra’s Juárez, 1905. The drawings are ours.'], 224, YP + 6, 98, 465 - YP - 6, 1, { size: S, leading: LD, gap: .3, indent: false, hyphens: false }),
 ];

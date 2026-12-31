@@ -13,10 +13,10 @@ Everything below is out of copyright by age, under a Creative Commons licence th
 | 6 | m06-feather | a rich feather, a cord, a precious stone | drawn by us |
 | 7 | m07-crater | the crater of Popocatépetl from inside | drawn by us |
 | 8, 9 | m08-map-L, -R | the land, the water, the hills and the road, in the signs of the maps of 1580; the shape of the land from Natural Earth (public domain) | drawn by us |
-| 10 | m10-door, m10-whistle | the door, the card, the whistle | drawn by us |
+| 10 | m10-heap, m10-match | mattresses and a chair in the street; one match, not struck | drawn by us |
 | 11 | m11-coffins | two coffins and the window between | drawn by us |
 | 12 | m12-sheet, m12-lines | sheet 5 of the Huexotzinco Codex, 1531; the red lines are ours | Library of Congress, Harkness Collection, public domain |
-| 13 | m13-shirt | a shirt with its number unpicked | drawn by us |
+| 13 | m13-juarez | Benito Juárez, charcoal by Ramón Casas (1866-1932); cut out of its shaded ground, the charcoal printed in ink over red, nothing in the face altered | plate facing p. 26 of Justo Sierra, Juárez: su obra y su tiempo, J. Ballescá, Mexico and Barcelona, 1905-06; archive.org/details/jurezsuobraysu00sier (University of Toronto), leaf 39; public domain (published 1905, artist died 1932) |
 | 14 | m14-cup | the cup from above, and what goes into it | drawn by us |
 | 15 | m15-sky, m15-things | popcorn stars; twelve answers | drawn by us |
 | 16 | m16-shore | three ships and the lava shore | drawn by us |

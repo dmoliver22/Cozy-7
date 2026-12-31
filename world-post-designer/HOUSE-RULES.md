@@ -269,3 +269,13 @@ Every tone in a drawing is a mix of the ink and the cream, or the one red. Brown
 19. **Choose the issue's one great face before any drawing is begun,** and check how large its scan can be printed. Figures without faces carry at most three pages.
 20. **Count the subjects as well as the stories:** no theme (pensions, trials, shipwrecks) on more than two pages, and somebody dies on at most half of them.
 21. **Do not let the reader think that a drawing is a measurement.** The wind on a map, the rooms in a ship: say that they are drawn.
+
+## Lessons of Issue 004, rebuilt (31 December 2026)
+
+1. **Write down the one question a stranger will ask after the headline, and answer it on the page.** Whose coffins? Which name? Where was the sister? If the record is silent, say so in one line.
+2. **The picture shows the headline's noun.** Mattresses, not a whistle. At least three pages an issue have a human face, and one of them is large enough to be the thing people remember.
+3. **Look for the face in the books of 1870 to 1910 before giving up.** Illustrated lives and albums hold portraits by good artists that nobody prints any more. The issue's best picture (Juárez by Ramón Casas) was found after the first review and should have been looked for before the plan.
+4. **Chart the centuries and the moods before choosing stories.** No more than a third of the pages from any one hundred years; one page of pure pleasure from living memory; no motif (shirts, letters in fruit, notices on doors) in two headlines.
+5. **A map must work with its key covered.** Names on the places, one road without gaps, voices beside their towns, numbers in order, at most twelve.
+6. **Nothing untested goes in a reader's hands.** A recipe nobody has cooked is printed as a document, or not at all.
+7. **Do not join two facts into one scene.** Two bananas are two bananas until a source says otherwise.

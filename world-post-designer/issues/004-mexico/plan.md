@@ -18,7 +18,7 @@ Old plan: plan-old.md (the "Society" issue, replaced). Notes: research_notes/new
 | 10 | The mattresses of Veracruz | red | the page is a door with the strikers' card on it | cheering |
 | 11 | Bustos, the ice seller who painted his town | white | his face at its true size, neighbours at theirs | warmth |
 | 12 | Huejotzingo: twenty people for a golden Virgin; what the court did | white | the real painted sheet, twenty heads down the page | anger, held still |
-| 13 | Margarita Maza, in her own words | black | one white shirt with no number, her letters on it | love, sorrow |
+| 13 | Margarita Maza, in her own words | red | Juárez in charcoal by Ramón Casas, his white collar in the middle of the page; the letters under him in two colours | love, sorrow |
 | 14 | THE TABLE: the bishop's chocolate, recipe, the month ahead, prices | white | a cup seen from above | laugh, chill |
 | 15 | GAMES: Aztec riddles | cream | riddles as big objects, answers upside down | play |
 | 16 | NEXT MONTH: Iceland; how we know | black | the priest on the shore | promise |
@@ -36,10 +36,12 @@ Women who act: 2, 4–5, 10, 13 (and 3, 11). Death at the centre of: 2, 9, 12 (t
 11: "the town remembered"; the famous sentence fails two tests; nobody is accused; "twenty days after Krakatoa" and no more.
 12: twenty enslaved people sold by the town, never townspeople; two witnesses differ on who asked for a Virgin; money to Cortés; nobody has shown that it was paid; one side's witnesses only.
 13: no "very ugly but very good"; not "foundling"; not that the boys lie in the garden.
-14: "people said"; about 1626; one hostile witness; recipe contains nuts, and has not been cooked yet.
+14: "people said"; about 1626; one hostile witness; the recipe is quoted from the book of 1648, not given as ours.
 
 
 ## Changes while making it (31 December 2026)
+
+- After the first independent review: page 13's drawn shirt gave way to the portrait of Juárez by Ramón Casas (1905), the issue's great face; page 10 shows the mattresses; page 7's men hold the rope; the map was drawn again with twelve voices beside their named towns; page 3's swimmer is a red panel with the shout; page 14 quotes the recipe of 1648 instead of giving ours.
 
 - Page 3 is led by Ángela Peralta, with the lithograph from her own album of 1875; the butterflies are second. Six stories as planned.
 - Page 5 carries twelve drawn water bottles instead of a photograph; the photograph can still take their place.
