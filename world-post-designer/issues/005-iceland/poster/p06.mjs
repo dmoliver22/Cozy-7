@@ -9,12 +9,12 @@ export default [
   set(['The maid', 'called her baby', 'Xavier, after a', 'Frenchman', 'who had already', 'sailed home.'], 16, 23.5, 150, 140, 59, { leading: 1.06 }),
   text([
     'On 21 April 1837 a maid in Reykjavík had a son, and she called him Sveinn Xavier. Sveinn was for her own father. Xavier was for his. He was Xavier Marmier, she said, the writer of the French expedition, which had sailed home in September.',
-    'There was a joke about it. That August Jónas Hallgrímsson, whom Iceland now reads as its great poet, wrote to a friend in Copenhagen, where Marmier was expected. Go and see him, he said. “Little Xavier Svend, etc., sends him his fond greetings.” The baby was fifteen weeks old.',
+    'There was a joke about it. That August Jónas Hallgrímsson, whom Iceland now reads as its great poet, wrote to a friend in Copenhagen, where Marmier was expected. Go and see him, he said. “Little Xavier Svend … sends him his fond greetings.” The baby was fifteen weeks old.',
     'The King of France had sent the expedition: scholars, and a painter. Málfríður Sveinsdóttir worked at the Club, the town’s inn and ballroom. She came from a poor farm at the edge of Reykjavík, and the town had once thought her its fairest woman.',
-    'She was good with her hands, and with a price. She made a doll of a woman in full Icelandic dress and sold it to the expedition’s geologist for sixty francs. The farewell ball that the French gave the town cost 240.',
+    'She was good with her hands, and with a price. She made a doll of a woman in full Icelandic dress and sold it to the expedition’s geologist for sixty francs. That was a quarter of what the French paid for their farewell ball.',
     'The painter, Auguste Mayer, drew her in the dress that the doll wore. In Paris the drawing was printed, with her name under it.',
-    'In 1837 Marmier brought out his letters from Iceland. He praised its women, and named neither her nor a child. No answer from him has been found.',
+    'Marmier’s letters from Iceland came out in 1837. They praise the country’s women, and name neither her nor a child. Whether he had heard by then, we do not know. What became of little Xavier we could not find out.',
     'We found not one word of her own. But we have her face. She is not looking at the painter.',
-  ], 10, 18 + PH + 6.8, 312, 463.8 - 18 - PH - 6.8, 3, { size: 16.6, leading: 1.31, gutter: 7, hyphens: false }),
+  ], 10, 18 + PH + 8.6, 312, 464.8 - 18 - PH - 8.6, 3, { size: 16.4, leading: 1.31, gutter: 7, hyphens: false }),
   note(['The maid herself, in Icelandic dress: Málfríður Sveinsdóttir. Lithograph by Bayot after Auguste Mayer, from the expedition’s atlas, Paris, between 1838 and 1852.'], 10, 18 + PH + 1.1, 312, 5, { size: 9.2 }),
 ];

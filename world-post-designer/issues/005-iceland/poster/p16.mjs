@@ -26,7 +26,7 @@ export default [
   note(['No. 44170'], 104, 178.6, 124, 12, { size: 21, align: 'center' }),
   set(['He is my', 'husband,', 'said the', 'professor’s', 'wife.'], 18, 37, 86, 118, 49.5, { color: WHITE, leading: 1.04 }),
   set(['He is my', 'husband,', 'said the', 'printer’s', 'wife.'], 235, 37, 86, 118, 49.5, { color: WHITE, leading: 1.04 }),
-  text(['Turin, 1926. A man is taken to an asylum. He has forgotten who he is, and is entered as a number. Then a family says that he is theirs: wife, children, brother, cousins, and a parish priest. He goes home with them. Soon a second wife comes to claim him. “The police,” writes a newspaper, “are hopelessly confused.”'], 18, 199, 296, 42, 2, { size: 17.6, leading: 1.32, gap: 0, color: WHITE, indent: false, gutter: 8 }),
+  ...[['Turin, 1926. A man is taken to an asylum. He has forgotten who he is, and is entered as a number. Then a family says that he is theirs: wife, children, brother, cousins, and a parish priest.', 18], ['He goes home with them. Soon a second wife comes to claim him. “The police,” writes a newspaper, “are hopelessly confused.”', 170]].map(([t, x]) => text([t], x, 199, 144, 42, 1, { size: 17.6, leading: 1.32, gap: 0, color: WHITE, indent: false })),
   head('Italy', 10, 246.5, 72, 40, {}),
   set('Issue 6', 10, 286, 60, 11, 25, { color: RED }),
   set(['Soldiers climbed a hill', 'to test the strength', 'of one woman.'], 117, 249, 98, 32, 23.6, { leading: 1.07 }),
@@ -39,5 +39,5 @@ export default [
   text(['Every story comes from a record that you can look up. Where a record gives only one side, or was written down long afterwards, we say so. The English is ours, except in Egil’s saga and where the record was in English already.'], 117, 309.5, 205, 21, 1, { size: 14, leading: 1.3, gap: 0, indent: false }),
   ...LIST,
   text(['Pictures'], 224, YP, 98, 7, 1, { size: S, leading: LD, gap: 0, indent: false, weight: 700, color: RED }),
-  text(['1, 2: Sölvi Helgason; National Library of Iceland. Page 1 and the lettering on page 2 are traced in our own colours. 3: Fiske’s Chess in Iceland, 1905. 3, 8: F. W. W. Howell, courtesy of Cornell University Library. 5: Ólafur’s book, 1852. 6: the atlas of Paul Gaimard’s Voyage en Islande et au Groënland. 8, 9: NASA EOSDIS GIBS; Natural Earth. 13: Muggur’s book, 1942; runeberg.org; his photographer is not named there. The other drawings are ours.'], 224, YP + 5.6, 98, 465 - YP - 5.6, 1, { size: S, leading: LD, gap: .3, indent: false, hyphens: false }),
+  text(['1, 2: Sölvi Helgason; National Library of Iceland. Page 1 and the lettering on page 2 are traced in our own colours. 3: Fiske’s Chess in Iceland, 1905. 3, 8, 9: F. W. W. Howell, courtesy of Cornell University Library. 5: Ólafur’s book, 1852. 6: the atlas of Paul Gaimard’s Voyage en Islande et au Groënland. 8, 9: NASA EOSDIS GIBS; Natural Earth. 13: Muggur’s book, 1942; runeberg.org; his photographer is not named there. The other drawings are ours.'], 224, YP + 5.6, 98, 465 - YP - 5.6, 1, { size: S, leading: LD, gap: .3, indent: false, hyphens: false }),
 ];

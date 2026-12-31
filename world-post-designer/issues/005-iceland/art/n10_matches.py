@@ -21,8 +21,12 @@ for i in range(N):
     o.append(shape([f(x0, -h + .1), f(x0 + 1.1, -h), f(x1, -h * .96), f(x1, h * .96), f(x0 + .8, h), f(x0, h - .25)], CREAM))
     for e in (-.30, .52): o.append(line([f(x0 + 2 + rnd.random() * 9 + (x1 - x0) * .9 * t / 9, e + .09 * math.sin(t * 1.7 + i)) for t in range(10) if x0 + 2 + (x1 - x0) * .9 * t / 9 + 9 < x1 - 2], .13, INK))
     if i in LIT:
-        o.append(shape([f(x1 - 21, -h * .3)] + [f(x1 - 20 + 20 * t / 9, -h - .3 + .25 * math.sin(t * 2.1)) for t in range(10)] + [f(x1 - 24 + 24 * t / 9, h + .3 + .25 * math.sin(t * 1.7)) for t in range(9, -1, -1)], INK)); flames.append((x1 + 2.0, f(x1, 0)[1]))
-        o.append(light([swell([f(x1 - 17 + q * 5.2 + 2.2 * t / 6, -.5 + .9 * (q % 2)) for t in range(7)], [.3 * math.sin(math.pi * (t + .5) / 7) for t in range(7)], .05) for q in range(3)], CREAM))
+        o.append(shape([f(x1 - 12, -h - .3)] + [f(x1 - 12 + 12 * t / 9, -h - .3 + .25 * math.sin(t * 2.1)) for t in range(10)] + [f(x1 - 12 + 12 * t / 9, h + .3 + .25 * math.sin(t * 1.7)) for t in range(9, -1, -1)], INK))
+        for q in range(9):                                               # the burn runs back into the wood along the grain, in tongues of its own length
+            e = -h + 2 * h * q / 8; L = [15, 8, 21, 12, 27, 10, 18, 7, 13][(q + 4 * len(flames)) % 9]
+            o.append(shape([f(x1 - 11, e - .2), f(x1 - 11 - L * .45, e - .15), f(x1 - 11 - L, e), f(x1 - 11 - L * .45, e + .15), f(x1 - 11, e + .2)], INK))
+        flames.append((x1 + 2.0, f(x1, 0)[1]))
+        o.append(light([swell([f(x1 - 17 + q * 5.2 + 2.2 * t / 6, -.5 + .9 * (q % 2)) for t in range(7)], [.3 * math.sin(math.pi * (t + .5) / 7) for t in range(7)], .05) for q in range(1, 3)], CREAM))
     else:
         o.append(f'<ellipse cx="{x1 + .9:.2f}" cy="{f(x1, 0)[1]:.2f}" rx="{3.1 + rnd.uniform(-.25, .3):.2f}" ry="1.62" fill="{RED}"/>'); o.append(f'<path d="{swell([f(x1 - .9 + 3.0 * t / 8, -.78 + .10 * abs(t - 4)) for t in range(9)], [.36 * math.sin(math.pi * (t + .5) / 9) for t in range(9)], .05)}" fill="{WHITE}"/>')
 def flame(x, y, s, lean, fill, up=0.0, k=1.0):                           # it is fed from the match end at x, y: narrow at the foot, wide low down, one long tongue

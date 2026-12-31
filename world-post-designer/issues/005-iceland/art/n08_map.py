@@ -43,7 +43,7 @@ R = smooth([XY(*q) for q in ROAD], 3); S = {'nups': XY(*ROAD[0]), 'skaf': XY(*RO
 STOPS = [('Drífandi', 63.562, -19.70), ('Heimaey', 63.435, -20.28), ('Brattholt', 64.31, -20.17), ('Saurbær', 64.40, -21.60), ('Borgarfjörður', 64.545, -22.00), ('Bægisá', 65.655, -18.40), ('Urðir', 65.867, -18.70), ('Möðrudalur', 65.367, -15.883), ('Djúpivogur', 64.656, -14.285)]
 TOWNS = {'Reykjavík': (64.147, -21.94), 'Akureyri': (65.684, -18.09), 'Egilsstaðir': (65.265, -14.40), 'Grímsey': (66.545, -18.00)}
 P = [XY(la, lo_) for _, la, lo_ in STOPS]
-MOVE = {1: (1.5, -10), 2: (-9, 5), 3: (0, -8), 4: (-14.5, 2.5), 5: (-3, -7), 6: (-6, 9), 7: (6, -6.5), 8: (6.5, -4), 9: (7, 5)}
+MOVE = {1: (1.5, -10), 2: (-11, -3), 3: (0, -8), 4: (-14.5, 2.5), 5: (-3, -7), 6: (-3, 13), 7: (6, -6.5), 8: (6.5, -8), 9: (7, 5)}
 RAD = 4.3
 def layer(off):
     pts = 'M' + 'L'.join('%.2f %.2f' % (x - off, y - 18) for x, y in R); s = f'<path d="{pts}" fill="none" stroke="#ffffff" stroke-width="3.6" stroke-linejoin="round"/><path d="{pts}" fill="none" stroke="#B5121B" stroke-width="2.2" stroke-linejoin="round"/>'

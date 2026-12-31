@@ -100,7 +100,7 @@ for j in range(9):
     y = 78 + j * 7.6; x = -20 + rnd.random() * 18
     while x < W:
         L = rnd.uniform(5, 15)
-        if rnd.random() < .27:
+        if rnd.random() < .27 and not (332 < x < 578 and y < 90):      # nothing behind the words of page 5
             g = cut(x, y, x + L, y + rnd.uniform(-.2, .2), .26 + .16 * rnd.random(), 8, .3)
             if not (y < 84 and (x < 200 or 332 < x < 520)): c.append(g)      # none under the headlines
         x += L + rnd.uniform(3, 12)

@@ -11,8 +11,7 @@ const A = [
 ];
 const B = [
   'That was one. “Europe was not ready for Iceland,” said another. A juror compared the costumes to an over-decorated cream cake. The head of the delegation compared the evening to surgery. The operation had gone well, but the patient had not survived. (The song has long been forgiven.)',
-  'In 1987 Iceland tried again. In 1988 it promised that this time would be better. After that, some said, it had won sixteenth place outright, to keep.',
-  'In 1989 it came last, with no points at all. In 1990 it came fourth.',
+  'In 1987 Iceland tried again. In 1988 it promised that this time would be better. After that, some said, it had won sixteenth place outright, to keep. They were wrong about that as well.',
 ];
 const HA = A.reduce((n, t, i) => n + lines((i ? '   ' : '') + t, 110, T.size) * LH, 0);
 const Y = [100, 221, 342];
@@ -22,6 +21,7 @@ export default [
   set(['Iceland was so certain of winning', 'its first Eurovision, it worried', 'about hosting the next.'], 18, 22, 300, 76, 61, { color: WHITE, leading: 1.03 }),
   pic('n12-sixteen', 18, 100, 125.84, 352.0),
   ...[['1986', 'Bergen'], ['1987', 'Brussels'], ['1988', 'Dublin']].map(([a, b], i) => set(['th'], 145, Y[i] - 4.5, 42, 26, 62, { color: WHITE })), ...[['1986', 'Bergen'], ['1987', 'Brussels'], ['1988', 'Dublin']].map(([a, b], i) => set([a, b], 146.3, Y[i] + 21, 42, 22, 25, { color: WHITE, leading: 1.05 })),
+  set(['1989', 'Lausanne:', 'last, with', 'no points'], 148.6, 391, 46, 40, 20, { color: WHITE, leading: 1.08 }), set(['1990', 'Zagreb:', 'fourth'], 148.6, 427, 46, 30, 20, { color: WHITE, leading: 1.08 }),
   text(A, 204, 97.5, 110, HA + 2, 1, T),
   set(['“Could have been', 'worse, we could', 'have won.”'], 204, 97.5 + HA + 1.5, 112, 42, 36, { color: WHITE, leading: 1.06 }),
   text(B, 204, 97.5 + HA + 45, 110, 463.5 - 97.5 - HA - 45, 1, T),

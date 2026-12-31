@@ -16,6 +16,7 @@ Everything below is out of copyright by age (Iceland: the maker's life and seven
 | 8 | n08-brattholt | "Family at Brattholt, near Gullfoss", about 1900, by Frederick W. W. Howell (1857-1901); cropped, printed in grey. Nobody in it is named by the library, and we name nobody | Cornell University Library, Fiske Icelandic Collection, on Flickr Commons (item 4558947206) by way of archive.org: "no known U.S. copyright restrictions"; accession 1923.2.44; the library asks to be named |
 | 8, 9 | n08-left, n09-right | Iceland under snow, 28 January 2004, Aqua/MODIS | NASA EOSDIS GIBS, public domain; the coast from Natural Earth, public domain |
 | 8, 9 | n08-road, n09-road | the ring road as it was from 1967 to 1974 | drawn by us in outline, not to be driven by |
+| 9 | n09-svinafell | "Svinafell. Flosi's home", about 1900, by Frederick W. W. Howell (1857-1901): the people of the farm before their turf house, the glacier behind them; cropped, printed in grey, nothing removed, 100 mm wide at 270 DPI. The library names nobody in it, and we name nobody | Cornell University Library, Fiske Icelandic Collection, on Flickr Commons (item 4558948674) by way of archive.org: "no known U.S. copyright restrictions"; accession 1923.3.68; the library asks to be named |
 | 10 | n10-matches | a hundred and thirteen matches | drawn by us |
 | 11 | n11-plane | the aeroplane under the snow, to scale: six metres from the surface to the skis | drawn by us |
 | 12 | n12-sixteen | three sixteens, from the paper's own letters | drawn by us |

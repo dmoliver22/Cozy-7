@@ -10,7 +10,7 @@ Written 31 December 2026 for the Poster rebuild. The issue is made once and sold
 
 - No Icelander has read the issue. We translate from Icelandic, Danish and French ourselves and say so on page 16.
 - One word for an Icelander: "handahlaup" in the pass of 1843 (page 2, headline). We print "cartwheels", the meaning today; an older sense, running on the hands, is possible.
-- A test print on real newsprint: the black foot of the front, the red page 7, the black pages 8 and 9 with their fine white type, the thin outlines of the matches on page 10, the photographs on pages 3 and 8, the grey sky behind the headline on page 6 and the two paintings in their own colours (pages 2 and 13).
+- A test print on real newsprint: the black foot of the front, the red page 7, the black pages 8 and 9 with their fine white type, the thin outlines of the matches on page 10, the photographs on pages 3, 8 and 9, the grey sky behind the headline on page 6 and the two paintings in their own colours (pages 2 and 13).
 - Price, barcode, address, publisher and printer: from the owner. Page 16 has room for a selling strip.
 
 ## Rests on a search result, or on one source
@@ -18,6 +18,7 @@ Written 31 December 2026 for the Poster rebuild. The issue is made once and sold
 - Page 12: the places and points of 1986 to 1990 were read on Wikipedia; RÚV and Glatkistan give the places. No page of the paper cites Wikipedia.
 - Page 8: that Sigríður of Brattholt threatened to throw herself into the falls is told by everybody and proved by nobody; we print "is said to have".
 - Page 9: Hans Jónatan: read in Vísir (16 January 2018) and the Grapevine (22 June 2020). That Henderson's "Jonathan" was he is our reading, and page 16 says so.
+- Page 9: that Svínafell is the next farm after Skaftafell, going away from the sands: a parish description of 1839 (dl-F, heimildaskraning.txt, line 4339), and the library's own title for the photograph.
 - Page 11: six metres of snow and 29 days follow Vísir; TIME says 18 feet. Why the aeroplane had to be dug out twice, no source says, and the page says that nobody does.
 - Page 15: "window-weather" and one or two of the other words were also confirmed in dictionaries seen in search.
 

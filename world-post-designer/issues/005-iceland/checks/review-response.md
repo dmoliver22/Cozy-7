@@ -112,3 +112,39 @@ All sixteen points corrected, in the checker's words or shorter ones. In other w
 - Page 2, the names: "To his own name he added other men's."
 - Page 13: "Helga kept the book" is out: no source says so outright.
 What could not be checked on disk was looked up afterwards: 17 June is a public holiday (officeholidays.com, timeanddate.com, Reykjavík's own page); Jón Sigurðsson came home in 1845 for the first time since 1833, engaged before he sailed (Wikipedia, seen in search); internal passes from 1781 on (the National Archives' report of 2019, seen in search).
+
+## Independent review 3 (independent-review-3.md): 8 out of 10, no page under 7. It passes
+**The ten changes**
+1. Pages 8 and 9: done, in other words than the reviewer's. A standfirst says who the two farms are, what lies between them, which way to drive and how many stops there are. The cold reader of the map lines (read 7) had asked for exactly that. The spread ends "This is Skaftafell, and you are here."
+2. Page 13: changed differently. The stranger of read 7 gave the prince headline 6 and 8 and the old one 8 and 8, and had to stop and work out that a real boy was meant. The old headline stays, and the fact stands in large type at the foot: "The prince was a real boy." The boy and the ambassador are the same Pétur Jens Thorsteinsson (fact check 2). The woman who won is in.
+3. Page 5: done. "Of the two small ones nothing certain is known, not even of the one with the old shirts." 6 July 1628.
+4. Page 6: done. We say that we could not find out what became of him, and that Marmier's letters came out in 1837, perhaps before he had heard. That is why the headline with the injustice in it was not taken: we cannot prove it.
+5. Page 11: done. It opens on the stewardess, in the reviewer's order. "7 hours" for "$75,000".
+6. Page 2: half. The band under the headline is closed and the painting has its own colours and a better caption. At 140 mm it would print at 104 dots to the inch: the only scan is 572 pixels wide, and the library offers no larger one.
+7. Page 9: done. Howell's photograph of Svínafell, the next farm along, with its people, its turf house and the glacier.
+8. Page 10: done. It ends on "Though not enough."
+9. Page 3: the bishop is rewritten. The chess headline stays: read 7 gave it 9 and 8, the birthday feast 7 and 8.
+10. Page 7: done, all three. The line in the best position is the headman's, not the captain's.
+
+**Page by page**
+- Page 1: the small line is larger and says it as a mystery. The face is not redrawn; the reviewer scored the page 9 with it.
+- Page 2: how the pass came into print: not added; page 16 names the yearbook of 1849.
+- Page 3: the photograph's caption, the hatter's label and one size for the two headlines: done. One headline over the red panel: not done, the clock time standing alone is the joke.
+- Page 4: "silver dollars" on both pages; the boy is nine, as in the older text, and page 16 gives the other print's eleven; the goodbye is in Ólafur's own words, translated from page 30 of his book.
+- Page 5: all three lines in cream, "Come with me." the largest; no stone lines behind it; the list opened up.
+- Page 10: the burn runs back along the grain. A farmer's name in paragraph one: not added; nobody looked for one in this round.
+- Page 12: 1989 and 1990 stand under the last sixteen.
+- Page 14: skyr; "the clever man"; Ármóður; nails drawn as one line. Where a reader buys skyr: not said, it dates.
+- Page 15: the hunt for hats: not taken. A hunt needs one certain answer and a stranger to test it, and that was not done; the strip on the page is full as it is.
+- Page 16: the second box starts at "He goes home with them."
+- The five lessons are in HOUSE-RULES.md. "Slow down once" and "a picture only for wonder" are for the plan of Issue 006: they cannot be repaired in afterwards.
+
+## Fact check 5 (fact-check-5.md): 1 wrong, 6 stretched, 53 right
+All seven corrected.
+- Page 3: there was no court: "The one he gave instead". It was the bishop who made her swear. He had warned judges "how rash it is to swear by the months"; the year of the warning, 1651, is now in.
+- Page 4: "their two children", "Ólafur's son": he had a grown daughter as well.
+- Page 6: the letters "came out in 1837"; not "in Paris", which rested on our own note only.
+- Page 9: "He had served Denmark".
+- Page 13: "the first whom voters anywhere made president": a parliament can choose a president too.
+- Two of the three remarks as well: page 10 says that Akureyri was the power company's own town; page 14 says that it is the English of 1893 that leaves the sick out.
+Changed after the check and read against the source by the maker only: these seven, the caption on page 9, "expecting a child" on page 4.

@@ -12,5 +12,5 @@ export default [
   set(['She was asked to', 'help find four', 'robbers. She did not', 'have to look far. [red]7[/]'], 89, 406, 77, 50, 24.8, { leading: 1.12 }),
   set(['Somebody blew up', 'the dam. Then', 'everybody wanted', 'the blame. [red]10[/]'], 166, 406, 77, 50, 24.8, { leading: 1.12 }),
   set(['Iceland was sure of', 'winning Eurovision.', 'It came sixteenth.', 'Three times. [red]12[/]'], 243.5, 406, 78.5, 50, 24.8, { leading: 1.12 }),
-  note(['Sölvi Helgason, who wrote the passport, also drew this man. The library that keeps the picture does not say who he is.'], 10, 457.5, 312, 6, { size: 9.6 }),
+  note(['The man who forged the passport also drew this man. The library that keeps the picture does not say who he is.'], 10, 456.6, 312, 7, { size: 12.6 }),
 ];

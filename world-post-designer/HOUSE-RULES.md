@@ -311,3 +311,11 @@ Every tone in a drawing is a mix of the ink and the cream, or the one red. Brown
 22. **Before saying that a scan is good enough, enlarge the face.** Nose, mouth and cheek must survive at the printed size.
 23. **Number the stops of a map in the order a traveller meets them.**
 24. **Let one page in each issue shout, gossip or argue.** The cool voice with the quiet last line is ours, but not sixteen times.
+25. **The body answers the headline in its first three sentences.** A great headline opens an account; a reader who has to wait for the last column has stopped believing in it.
+26. **Count the people out as you counted them in.** Everybody named or numbered in a story gets an ending, or a line that says the ending is not known.
+27. **No more than a third of the main headlines in one issue may share a shape.** "He did X. Y." is good once; nine times it is a tic.
+28. **Once in every issue somebody else talks for 150 words without interruption.** One scene, at the speed it happened, in the witness's own words.
+29. **One picture in every issue is only for wonder:** a real place, large, no joke in it, few words. Choose it before the stories are placed, and check the size of the scan the same day: 140 mm needs 1,100 pixels.
+30. **Say on the map itself where the reader starts, which way to go, and how one knows that one has arrived.**
+31. **A drawing of a hand needs only the lines a woodcutter would keep.** White nails look like stickers; burnt wood fades along its grain.
+32. **A detail from our own notes is not a source.** "In Paris" stood in the notes; the title page said Brussels.

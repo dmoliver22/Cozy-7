@@ -144,7 +144,8 @@ c.append(sw(bez([(268, 60), (274, 62), (279, 66), (283, 72)], 18), .8))
 for x, y, a in ((262, 47.4, 84), (264.6, 47.8, 80), (277, 53.6, 48), (279, 55.6, 46)):
     ux, uy = math.cos(math.radians(a)), math.sin(math.radians(a)); c.append(sw([(x + ux * t, y + uy * t) for t in [(-3.2 + 6.4 * i / 10) for i in range(11)]], .45))
 o.append(light(c, INK))
-def nail(x, y, a, w, h): solid(rotate(scale(Point(x, y).buffer(1, 24), w, h), a, origin=(x, y)), WHITE, INK, .45)
+def nail(x, y, a, w, h):      # only the root of the nail, cut as one line: a drawn-in white oval looks like a sticker
+    ca, sa = math.cos(math.radians(a)), math.sin(math.radians(a)); o.append(light([sw([(x + w * math.cos(t) * ca - h * math.sin(t) * sa, y + w * math.cos(t) * sa + h * math.sin(t) * ca) for t in [math.radians(-98 + 196 * i / 20) for i in range(21)]], .6)], INK))
 nail(238.4, 48.8, -20, 3.3, 2.3)
 for (p, r) in FG: x, y = bez(p, 100)[94]; nail(x - 1.4, y - .5, -23, 3.0, r[1] * .46)
 # ---------- the sleeve: red, its cuff rolled back
