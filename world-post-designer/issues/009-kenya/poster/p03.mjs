@@ -12,7 +12,7 @@ export default [
   text([
     'It happened one night on the new railway. A lion that had taken to eating the staff climbed on to the roof of Kimaa station and tried to tear off the corrugated iron. The clerk sat down at his instrument and sent those seven words to the Traffic Manager. The lion cut its feet badly and gave up.'], 10, 92.5, 312, 16, 3, { ...T, gutter: 6 }),
   ...band(111, 63, 'The race started without him. He won it anyway.', [
-    'Nyandika Maiyoro, a runner from Kisii, had an interpreter to tell him when his race was called. In Madagascar in 1953 the gun went while the interpreter was in the lavatory. He came back to find the 3,000 metres under way and Maiyoro still standing by the seats. Why aren’t you running? he shouted. This is your race!',
+    'Nyandika Maiyoro, a runner from Kisii, had an interpreter to tell him when his race was called. In Madagascar in 1953 the gun went while the interpreter was in the lavatory. He came back to find the 3,000 metres under way and Maiyoro still by the seats. Why aren’t you running? he shouted. This is your race!',
     'Maiyoro walked to the line. The others had run more than 100 metres. He caught them all. (Accounts differ on the year and the distance. They agree that he started late, and won.)'], 1),
   rule(10, 173, 312), pic('n03-turere', 10, 175, 108, 91.87),
   set(['The lions thought he was', 'on guard. He was in bed.'], 124, 174, 198, 44, 56, { leading: L }),
