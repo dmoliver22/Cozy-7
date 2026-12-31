@@ -6,7 +6,7 @@ export default [
   pic('m10-door', 10, 18, 312, 447),
   head(['Estoy en huelga', 'y no pago renta'], 46, 45, 240, 92, { color: INK, leading: .98 }),
   set(['“I am on strike and I pay no rent.”'], 46, 149, 240, 14, 35, { color: RED, align: 'center' }),
-  set(['They carried mattresses', 'into the street. Half the', 'city stopped paying rent.'], 22, 190, 240, 80, 62, { color: WHITE, leading: 1.08 }),
+  set(['The women put mattresses', 'in the street. Half the city', 'stopped paying rent.'], 22, 190, 240, 80, 60, { color: WHITE, leading: 1.1 }),
   pic('m10-whistle', 249, 175, 70, 90),
   text(['A room in the port of Veracruz had cost ten pesos a month. By 1922 it cost thirty or more, and often there was no water. On 27 February some eighty women were walking home from a speech by Herón Proal, who led the tenants’ union, when they met the man who collected the rent. They threw stones at him.',
     'A week later, at night, women who worked in the brothels carried their hired furniture, mattresses, chairs and all, into the street. They meant to make a great bonfire. In the end the police restored order. But next morning it was in the paper, and yard after yard came out on strike. One yard was called Forget Me Not. Cards like this one went up on the doors.',

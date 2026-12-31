@@ -22,9 +22,9 @@ console.log('p13 last column', c, 'ends', y.toFixed(1));
 export default [
   fol('The president’s wife, in her own words'),
   pic('m13-shirt', 10, 18, 312, 447),
-  set(['What size are your shirts?', 'The president could not say.'], 14, 22, 304, 57, 72, { color: WHITE, leading: 1.0, align: 'center' }),
+  set(['He was at war with an emperor.', 'His wife asked for his shirt size.'], 14, 23, 304, 57, 64, { color: WHITE, leading: 1.0, align: 'center' }),
   note(['Here the number', 'was taken off.'], 240, 88, 62, 12, { size: 10.4, color: CREAM }),
-  text(['A French army had taken Mexico’s capital, and President Benito Juárez was governing from the far north. Margarita Maza, his wife, was in New York with the children. Two of the boys had died, eight months apart.'], 37, 190, 116, 34, 1, { size: 13.4, leading: 1.3, indent: false, gap: 0 }),
+  text(['A French army had put an emperor in Mexico’s capital, and President Benito Juárez was governing from the far north. Margarita Maza, his wife, was in New York with the children. Two of the boys had died, eight months apart.'], 37, 190, 116, 34, 1, { size: 13.4, leading: 1.3, indent: false, gap: 0 }),
   text(['In July 1867 the French were gone, and an American steamer brought her into the harbour of Veracruz by moonlight. They had three and a half years. When she died, on 2 January 1871, the president himself, the papers said, laid her in the coffin.'], 179, y + 7, 116, 60, 1, { size: 17.4, leading: 1.33, indent: false, gap: 0 }),
   ...out,
 ];

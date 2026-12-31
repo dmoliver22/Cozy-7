@@ -26,3 +26,19 @@ Averages CLEAR 7.7, PULL 7.5 (first read 6.5 and 6.8). Everything under 8 (main)
 
 - page 10: the Spanish card is the picture; its English stands right under it.
 - page 11: the words live on the two coffins, as planned.
+
+## Cold read 3 (18 headlines as rewritten, a third stranger)
+
+Averages CLEAR 7.4, PULL 7.3. The reader's own complaints were better than the scores: fourteen of eighteen were two flat sentences, nobody said who or where, "shirts" came three times. Written again after it, each checked against the page's text:
+
+| Page | Now |
+|---|---|
+| 1 | "He wrote to his sister on an avocado stone. Why did the jailer bring him paper?" · "Over seventy people on the train. One family by the track, with 25 tacos." |
+| 2 | "The judges ordered a pen in a banana, for the prisoner's sister to find." (the order is on record, that it was carried out is not) |
+| 3 | "They weighed butterflies with stones. 6,230, on one small branch." · "The army nearly took the city, and went home. Was it because of ants?" · "Did he steal the Aztec book, or bring it home?" |
+| 6 | "The midwife gave a war cry. Then she told the baby about the world." |
+| 8, 9 | "Why were Mexico's people dying? One town told the king it was the shirts." |
+| 10 | "The women put mattresses in the street. Half the city stopped paying rent." |
+| 13 | "He was at war with an emperor. His wife asked for his shirt size." |
+
+Kept: 4/5, 7, 11, 12, 14, 15 (all 7 or more on both, or the picture carries them) and "You know his waltz from the circus" (9 and 7).

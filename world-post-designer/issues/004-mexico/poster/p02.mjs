@@ -5,7 +5,7 @@ const T = { size: 15.1, leading: 1.34, gutter: 6 };
 const C = [['1', 'Saturday 13 May 1595', 'The first letter, on a stone about this big. It went inside a melon.'], ['3', 'That week, to his mother', 'A lime leaf, run through. In the family it meant that he had her run through his heart.'], ['2', 'Friday 19 May', '“Send me news, my angel,” says the pear.'], ['4', 'Thursday 25 May', 'Her answer came with sponge cakes and a rose.'], ['5', 'The same day', 'A smaller letter came pinned to a piece of cheese.']];
 export default [
   fol('A story that travels by fruit'),
-  head(['The judges hid a pen in a banana.', 'They wanted his sister to write.'], 10, 19, 312, 90, { leading: 1.0 }),
+  head(['The judges ordered a pen in a banana,', 'for the prisoner’s sister to find.'], 10, 19, 312, 90, { leading: 1.0 }),
   pic('m02-banana', 10, 88, 312, 128),
   ...C.flatMap(([n, d, t], i) => [pic('m02-' + n, 10 + i * 63, 214, 60, 52), note([d], 10 + i * 63, 270, 58, 6, { size: 9.4, color: RED }), note([t], 10 + i * 63, 275, 57, 20, { size: 10.6, leading: 1.32 })]),
   text(['The jailer had brought the prisoner a melon. Now the prisoner gave it back, already cut into. Would he take it to doña Leonor, his sister? Gaspar de los Reyes looked inside first. Among the seeds, wrapped in a scrap of purple taffeta, lay an avocado stone. Words had been pricked into it with a pin. “Patience like Job’s.”',
