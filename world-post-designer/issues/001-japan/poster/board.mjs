@@ -16,7 +16,7 @@ const G = [
   ['Echi, Shiga', 'A headmaster meets a giant face on the road at night. There is no way round it, so he charges. It is the end of a pine log, on a cart.', 'Be brave. Forward two.'],
   ['Azai, Aichi', 'Again and again, in the morning, the track of one wheel runs all over the village. It is a cat, dragging an iron bar, tied on to keep it at home.', 'One square, forward or back.'],
   ['Suwa', '“Oi! Oi!” the holy tree shouts at night. One morning smoke comes out of it. A servant empties a bucket into the hole, and out jumps a man.', 'You run. Back two.'],
-  ['Echigo', 'When the snow begins to melt, somebody beats wooden clappers behind the house all night. It is the roof, dripping into a piece of bamboo.', 'Silence for a round, or back one.'],
+  ['Echigo', 'When the snow begins to melt, somebody beats wooden clappers behind the house every night. It is the roof, dripping into a piece of bamboo.', 'One word this round? Back one.'],
   ['Izumozaki', 'Crowds come to see the souls of the drowned burning on the coast. It is the first lighthouse there. After that they call it the Ghost Lighthouse.', 'It lights your way. Forward two.', 15],
   ['Shōnai', 'From three to five, on clear autumn mornings, a tanuki, a raccoon dog, drums on its belly. It is the blacksmith, up early, blowing on his fire.', 'Up early. Forward one.'],
   ['Told in Aomori', 'A crash in a temple at midnight. The abbot goes looking with a spear, the monks with a rolling pin and fire tongs. A guest had fallen off the veranda.', 'Say nothing. Forward one.', 13.6],
@@ -26,7 +26,7 @@ const G = [
   ['Hachiōji', 'A man takes a pheasant out of a hunter’s net and leaves his fish instead. The hunter finds a fish in the woods. A miracle! Build it a shrine, says the medium.', 'Swap places with anybody.'],
   ['Hakone', 'A goblin on the mountain top waves a red cloth, and a whole hunting party runs home. He is a robber. He thought that the guns had come for him.', 'Everybody else goes back one.'],
   ['Yokohama', 'A night watchman walks through the dark shop and meets a ghost. He faints. It is himself, in the glass.', 'Lie down. Miss a turn.'],
-  ['Kujūkuri', 'A giant stands on the sea. When you walk, he walks. When you lift your arm, he lifts his. He is you, thrown on the fog by your own lantern.', 'All copy you, or go back one.'],
+  ['Kujūkuri', 'A giant stands on the sea. When you walk, he walks. When you lift your arm, he lifts his. He is you, thrown on the fog by your own lantern.', 'All copy you till your next turn.'],
   ['Yotsuya', 'A ball of fire hangs in the top of the temple tree. At three in the morning two detectives catch a man who has a lit watermelon on a pole.', 'Told off. Back one.'],
   ['Ginza, Tokyo', 'Gold chinks in the dark, all night, every night. Did somebody die for money here? No. It is a miser, counting his. He does it until dawn.', 'You have won.'],
 ];

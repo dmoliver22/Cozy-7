@@ -79,3 +79,44 @@ All 5 wrong and all 11 stretched lines are changed. Of the 31 unclear ones 30 ar
 - No photograph of the living country.
 
 All three are in the plan for the next one, before a page is drawn.
+
+---
+
+# Answers to review 3 (8.3, passed) and to the second fact check · 31 December 2026
+
+Every page named here was rebuilt and looked at on the proof by the editor. The lines that changed went to a third fact checker (`fact-check-3.md`). **No fourth review was asked for:** the issue had passed, and nobody but the editor has judged these last repairs as a whole.
+
+## The ten changes
+
+| | Asked | Answer |
+|---|---|---|
+| 1 | Page 6: let her say it | **Done, and more.** Both speak in the first person, in our own shortened translation of the papers. While looking for Rei we found the end of Kane's own case, which the page had said nobody knew: two offices bargained over her, she got off with a light punishment, and she got her divorce; then, it is said, two years in the temple. Read in one magazine article that cites Takagi Tadashi (1992). More detail was seen only through searches, and is not printed. |
+| 2 | Page 2: redraw the 290 | **Done.** Five rows of 58, nobody overlaps, 220 filled and 70 in outline, counted by the script. |
+| 3 | Page 14: cook the soup, rebuild the foot | **Rebuilt; not cooked.** Two real headlines, the soup on two thirds of the foot, the kind of potato named, the water drained. Nobody here can cook, so the page still says “our version” and claims nothing. |
+| 4 | Page 13: mend the hair | **Done.** White locks with black between them, the cheek line softened. |
+| 5 | Pages 10–11: the surprise; the crystal | **Done.** Running head as asked. The great crystal is now the forty-first, whose lines are few and whole, traced by hand from the page (`art/n11_trace.py`). |
+| 6 | Page 16: how to buy, who made it | **Not done.** Price, address, website, publisher and printer have to come from the publisher. |
+| 7 | Page 7: the cover's line; the drum | **Done.** Same order as the cover, the drum half as large again, a line to every label. |
+| 8 | Page 3: the tram chart | **Done.** The label stands by its own tram; the eighteen are accounted for. |
+| 9 | Pages 8–9: buttons, prices at 12 and 22 | **Done.** |
+| 10 | Page 4: the great picture | **Done.** There is no more of the scan above the sign: the book's own frame cuts it there. The frame is now printed, so it reads as the carver's edge and not as ours. Every flame is red, no roof fish is. |
+
+## Plainly wrong, 1 to 14
+
+1–13 **done**. 10 was done by changing the text (“And so he came home, they say”), because the record itself says “they say”. 14 **open**, with 6 above.
+
+## The second fact check
+
+All seven stretched lines are changed as proposed. The unsupported one, the widower's letter on page 16, was looked for three more times and could not be read at source, so it is **gone**. In its place is an invitation to dinner from the same book of 1898 as Theon's letter (no. 110), which we have read.
+
+## Not done, and why
+
+- **No line of the story pulled out large on page 2:** the headline is already his words.
+- **The dog's collar on page 12 is not larger:** it would press on the text beside it.
+- **One woman's page, no long story, no photograph of the living country:** see the answers to review 2. They are settled at the planning table of the next issue.
+
+## The third fact check (`fact-check-3.md`), of the changed lines only
+
+2 wrong, 16 stretched; 94 changed lines read. **All eighteen are answered on the pages:** seventeen as proposed or closely after, one (13, the order of divorce and temple) in the order of the article we have read. Of its two “worth a word” points on the pages, both are done (scrub the potato; “every night”). The third, that the dinner is not yet in Issue 002, is a promise for that issue.
+
+These last corrections were made by the editor, looked at on the proof, and **not read by anybody else.**

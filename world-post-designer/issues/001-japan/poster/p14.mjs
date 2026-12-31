@@ -24,9 +24,9 @@ export default [
   rule(10, 379, 312),
   set('Our version of his soup, for two', 10, 383, 186, 17, 35.5, {}),
   text(['200 g of sweet potato, the kind with a red skin and pale flesh', '450 ml of dashi, or a light stock', '2 tablespoons of miso'], 10, 403, 62, 56, 1, { ...S, size: 14, indent: false, gap: .35, weight: 600, hyphens: false }),
-  text(['Leave the skin on. Slice the sweet potato 1 cm thick and leave it in cold water for five minutes. Drain it, then simmer it in the stock for about ten minutes, until a skewer slides in.', 'Take the pan off the heat. Loosen the miso with a little of the stock and stir it in. Do not let it boil again.', 'Contains soya, and dashi has fish in it. Some miso has barley or wheat.'], 78, 403, 116, 58, 1, { ...S, size: 14, indent: false, gap: .35 }),
+  text(['Scrub the sweet potato and leave the skin on. Slice it 1 cm thick and leave it in cold water for five minutes. Drain it, then simmer it in the stock for about ten minutes, until a skewer slides in.', 'Take the pan off the heat. Loosen the miso with a little of the stock and stir it in. Do not let it boil again.', 'Contains soya, and dashi has fish in it. Some miso has barley or wheat.'], 78, 403, 116, 58, 1, { ...S, size: 14, indent: false, gap: .35 }),
   set(['In 1872, December', 'had two days.'], 210, 383, 112, 19, 23.5, { leading: 1.08 }),
   text(['On 1 January 1873 Japan moved to the calendar of the West. By the old one, the day before was 2 December. “With this day it ends,” an official wrote.'], 210, 403, 112, 25, 1, { ...S, indent: false }),
   set('Burn the New Year.', 210, 428, 112, 11, 23.5, { color: RED }),
-  text(['On 15 January a tower of bamboo goes up in flames, with everybody’s decorations and the first writing of the year. Toast a rice cake in it.'], 210, 438, 112, 25, 1, { ...S, indent: false }),
+  text(['Around 15 January, in many places, a tower of bamboo goes up in flames, with everybody’s decorations and the first writing of the year. Toast a rice cake in it.'], 210, 438, 112, 25, 1, { ...S, indent: false }),
 ];

@@ -198,6 +198,16 @@ Where this section and the older "Design" section disagree, this one wins; the o
 4. **Settle at the planning table what nobody can mend at proof:** a third of the main stories about women, one real photograph of a place, one long story, one page in another voice.
 5. **Try everything the reader will do.** Play the game, work the puzzles, cook the recipe, and buy the next issue using only what is printed in this one.
 
+## Rules from the third review of Issue 001, made again
+
+1. **If the page says “she says”, she must speak.** Where the translation is ours, print the document in its own person, on at least one page of every issue.
+2. **A drawing that makes a claim must pass the finger test.** “Every figure is one of them”, “ten times the size”, “twenty trams”: a reader will put a finger on the page and count. The script counts first.
+3. **Read the sixteen last lines in a row before press.** No more than a third may end on a quiet blow.
+4. **When two pages share a person, the running head says so.**
+5. **Proof on the real paper before the drawings are final:** hairlines, grey lines on black, small cream type on black.
+6. **Before printing “nobody knows”, look for the end in later scholarship,** not only in the papers themselves. Kane's case had an end, and we nearly printed that it had none.
+7. **Never promise in “next month” what we have not read ourselves.**
+
 ## Remarkable design and layout, and easy to read (the editor's decision, 30 December 2026)
 
 Two China pages were rebuilt with the story written round a wheel and in a spiral. The editor turned them down: too weird, hard to read. The design as it stood was going well: keep going that way. And: "the design is what makes it remarkable, and the layout." So:

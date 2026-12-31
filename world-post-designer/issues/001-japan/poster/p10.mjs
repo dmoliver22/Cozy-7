@@ -17,7 +17,7 @@ export default [
     'Their maid goes home and talks. Every day they carry off rice for the gods, she says, and not one grain comes back. Her town belongs to the governor of Osaka castle.',
     'On 1 May the governor’s men stand round the house. “A man called Heihachirō,” one shouts, “and a coward!” “I am coming out now,” says Ōshio. Powder smoke blows through the cracks. They break in. The room is burning, and he is dead by his own blade.',
     'The two pupils were paid fifty pieces of silver each.'], 18, 104, 84, 358, 1, { size: 13.9, leading: 1.32, color: CREAM, weight: 500 }),
-  ...plate('Tenma, where he lived', 204, 175, 52), ...plate('The rich merchants', 123, 298.5, 46), ...plate('The rice shops', 196, 308, 36),
+  ...plate('Tenma, where he lived', 204, 175, 52), ...plate('The rich merchants', 123, 298.5, 46), ...plate('Rice shops he burned', 189, 308, 50),
   note('The river', 289, 186.5, 26, 7, { ...L, size: 11.5 }), note('The castle', 299, 339, 22.8, 7, { ...L, size: 11.5 }),
   set('10,000', 112, 392, 104, 38, 104, { color: CREAM }), note('households he had helped.', 113, 430, 100, 8, { ...L, size: 14 }),
   set('12,578', 216, 392, 104, 38, 104, { color: RED }), note('households he burned out.', 217, 430, 100, 8, { ...L, size: 14 }),

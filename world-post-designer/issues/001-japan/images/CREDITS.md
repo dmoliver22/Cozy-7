@@ -17,7 +17,7 @@ NDL is the National Diet Library, Tokyo. Everything below is out of copyright by
 | 8, 9 | n08-board-L, -R | the board; coasts from Natural Earth (public domain) | drawn by us |
 | 9 | n08-watchman | the falling watchman, Inoue Enryō, 1914 | Aozora Bunko, picture to card 49355 |
 | 10 | n10-burnt | map of the fire, Kōda Shigetomo, 1910 | NDL 991732, 158 |
-| 11 | n11-snow | the ninety frames of Sekka zusetsu, 1832 | NDL 2536975 |
+| 11 | n11-snow | the ninety frames of Sekka zusetsu, 1832; the great one is the forty-first, traced by us | NDL 2536975 |
 | 12 | n12-collar | the collar and what hung on it (Yuji Boku, SIL OFL) | drawn by us |
 | 12 | n12-legs | walkers on the road to Ise, Ise sangū meisho zue, vol. 4, 1797 | NDL 2555628, 6 |
 | 13 | n13-tanaka | Tanaka Shōzō, photograph before 1914 | NDL Portraits, 0290_1 |

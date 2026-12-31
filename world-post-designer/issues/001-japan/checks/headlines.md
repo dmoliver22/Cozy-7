@@ -67,3 +67,14 @@ Kept against the reader: POISON in capitals (it is the label on the bottle), “
 | Fourteen ships were in a canal when war broke out. It stayed shut for eight years. (p16) | The war lasted six days. It left fourteen ships in a lake for eight years. | the pull was in the six days |
 
 They were read cold by the third reviewer, who scored every headline before reading a story: see `review-3.md`.
+
+## After review 3 and the second fact check
+
+| Was | Is | Why |
+|---|---|---|
+| A blind man read with his tongue. The page turned red, they say. (p7) | A blind man read with his tongue. They say the page turned red. | the cover's order: it ends on *red*, not on a shrug |
+| Two dates in January (p14) | In 1872, December had two days. / Burn the New Year. | the reviewer: “the flattest headline in the paper, and it hides a wonderful fact” |
+| He wrote to his wife to make peace with her. She was dead. (p16) | You are invited to dinner tomorrow. The table belongs to a god. | the letter could not be read at source; the invitation was (Grenfell and Hunt, no. 110). Its “nine o’clock” means early in the afternoon, so the hour is left out |
+| (p6, large line at the end) | She got her divorce. And then, they say, two years in the temple. | the end of the case was found |
+
+The first two are the third reviewer's own. The other two have been read by the third fact checker, not by a cold reader.

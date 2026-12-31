@@ -8,7 +8,7 @@ export default [
   note('“Tokyo, turned to scorched earth.” From a newspaper’s book of pictures, 1923. Look closely: there are people in it.', 10, 136, 312, 6, { size: 10.5 }),
   head(['[red]“Finish me first,”[/]', 'the police chief told the mob.'], 10, 139, 312, 94, { leading: 1.02 }),
   pic('n02-inside', 10, 222, 312, 50),
-  note('The people he took in. Every figure is one of them: 220 Koreans, and in outline 70 Chinese.', 10, 274, 312, 6, { size: 10.5, color: RED }),
+  note('The people he had taken in by the evening of 3 September. Every figure is one of them: 220 Koreans, and in outline 70 Chinese.', 10, 274, 312, 6, { size: 10.5, color: RED }),
   text(['Four exhausted men were drinking from a well, and one of them had two bottles. A crowd caught them and marched them to the police. They have poisoned the well, it said. Here is the poison.',
     'It was noon on 2 September 1923, in Tsurumi, outside Yokohama. The day before, an earthquake had struck. It and its fires left about 105,000 people dead or missing. Then a story ran through the ruins. Koreans, it said, were burning houses and poisoning the wells. It was not true. Crowds went out to find them, with swords and bamboo poles.',
     'Ōkawa Tsunekichi, the chief, looked at the men and at the bottles. These were not Koreans, he said. They were Chinese, and this was not poison. Nobody believed him.',

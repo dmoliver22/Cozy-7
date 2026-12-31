@@ -30,7 +30,7 @@ export default [
   set('Issue 2', 10, 350 - D, 132, 12, 27, { color: RED }),
   text(['Sixteen big pages of true stories, with a map to pin up. After Egypt come Ireland, Mexico, Iceland, Italy, Peru, India, Kenya and China. Every issue is made to be kept. Ask for the next one where you found this one.'], 10, 364 - D, 132, 32, 1, { size: 14, leading: 1.31 }),
   note('ALSO NEXT MONTH', 154, 288 - D, 100, 6, { color: RED, size: 10 }),
-  set('You are invited to dinner tomorrow at nine. The table belongs to a god.', 154, 295 - D, 168, 32, 27, { leading: 1.08 }),
+  set('You are invited to dinner tomorrow. The table belongs to a god.', 154, 295 - D, 168, 32, 27, { leading: 1.08 }),
   set('The war lasted six days. It left fourteen ships in a lake for eight years.', 154, 328 - D, 168, 32, 27, { leading: 1.08, color: RED }),
   set('“Brewing beer”: a scribe’s list of why the men stayed at home.', 154, 361 - D, 168, 32, 27, { leading: 1.08 }),
   rule(10, 385.5, 312),

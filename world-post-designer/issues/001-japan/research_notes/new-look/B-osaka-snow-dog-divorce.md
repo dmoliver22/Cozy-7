@@ -658,6 +658,8 @@ Two of the five searches: **no Commons file name found.** Via search: Tokyo Nati
 | The temple refused at first to hand her over; then she was handed over, lightly punished, and divorced; the temple asked for her back with the husband's signed letter; free after two years | Asian Social Science 12/8 (2016), "Research on Temple' Role in the Divorce of Edo Japan" | seen through two searches; page not reachable |
 | **What the temple could do in general:** the wife stays 24 months (counted as three years), and in return the temple makes the husband hand over the letter | Kotobank, 縁切寺; the temple's own site on the 寺法書 and the 寺法離縁状 | seen through a search, sentence quoted |
 
-**May say:** the magistrate wanted her and got her; he let the old affair rest, because it had been settled; a light punishment; two years in the temple; divorced. **May not say:** manacles (a guess of Takagi's), why she was punished, who had told the truth, what she did afterwards.
+**Printed in the end: only the first row,** the article that was read. The other rows stay leads until somebody has read them.
+
+**Could be said if read at source:** the magistrate wanted her and got her; he let the old affair rest, because it had been settled; a light punishment; two years in the temple; divorced. **May not say:** manacles (a guess of Takagi's), why she was punished, who had told the truth, what she did afterwards.
 
 **The two statements in the first person.** Both are in the first person in the original (わたくし, 私). Page 6 prints them shortened, in our own translation, from Hozumi pp. 97–101 and 105–107, read again from the scans for this.
