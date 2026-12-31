@@ -14,11 +14,14 @@ for x in planks[1:-1]:                                                   # gaps 
     P = wob(x, -2, x, H + 2, .7, 120); o.append(light([swell(P, [1.9 + .7 * math.sin(i * .21 + x) for i in range(121)], .05)], INK))
 for a, b in zip(planks, planks[1:]):                                     # grain
     for k in range(11):                                                  # only above the headline: nothing runs behind the text
-        x = a + (b - a) * (k + 1) / 12 + rnd.uniform(-1.5, 1.5); y0 = -4; y1 = rnd.uniform(14, 19) if 22 < x < 290 else rnd.uniform(60, 150); P = wob(x, y0, x + rnd.uniform(-1, 1), y1, .8, 50)
+        x = a + (b - a) * (k + 1) / 12 + rnd.uniform(-1.5, 1.5); inner = 22 < x < 290; y0 = -4 if inner else -30; y1 = 60 if inner else rnd.uniform(60, 150); P = wob(x, y0, x + rnd.uniform(-1, 1), y1, .25 if inner else .8, 50)
         o.append(light([swell(P, [.75 * math.sin(math.pi * i / 50) for i in range(51)], .06)], INK))
     if False:
         cx, cy = (a + b) / 2 + rnd.uniform(-8, 8), rnd.uniform(195, 430)
         for r in (2.2, 4.4, 7): o.append(f'<ellipse cx="{cx:.1f}" cy="{cy:.1f}" rx="{r*.55:.1f}" ry="{r*1.5:.1f}" fill="{INK if r<3 else "none"}" stroke="{INK}" stroke-width=".5"/>')
+for y, s in ((171, 1), (247.5, -1)):                                      # the cross rail, which carries the headline
+    if s == 1: o.append(f'<path d="M9 171H303V247.5H9Z" fill="{RED}"/>')
+    P = wob(9, y, 303, y, .5, 120); o.append(light([swell(P, [1.5 + .5 * math.sin(i * .19 + y) for i in range(121)], .05)], INK))
 card = (22, 19, 268, 146); x, y, w, h = card                              # the card, on a nail, with its shadow
 o.append(f'<path d="M{x+3} {y+4}h{w}v{h}h-{w}z" fill="{INK}"/><path d="M{x} {y}h{w}v{h}h-{w}z" fill="{CREAM}"/><path d="M{x+5} {y+5}h{w-10}v{h-10}h-{w-10}z" fill="none" stroke="{INK}" stroke-width="1.6"/><path d="M{x+7.6} {y+7.6}h{w-15.2}v{h-15.2}h-{w-15.2}z" fill="none" stroke="{INK}" stroke-width=".45"/>')
 o.append(f'<circle cx="156" cy="{y+3.2}" r="3.4" fill="{INK}"/><circle cx="155" cy="{y+2.2}" r="1" fill="{WHITE}"/>')

@@ -26,7 +26,7 @@ def inset(p, d):
     return out
 skin = fruit(); flesh = inset(skin, 6.5); ring = inset(skin, 10.5)
 # --- the stone
-sx, sy, A, B = 156.0, 217.0, 98.0, 93.0
+sx, sy, A, B = 156.0, 212.5, 98.0, 93.0
 def P(lon, lat):                                                            # a point of the stone, seen from the front, tilted a little
     X, Y, Z = math.cos(lat) * math.sin(lon), math.sin(lat), math.cos(lat) * math.cos(lon); ti = math.radians(-8)
     Y, Z = Y * math.cos(ti) - Z * math.sin(ti), Y * math.sin(ti) + Z * math.cos(ti)
@@ -77,7 +77,7 @@ for i, t in enumerate(LINES):
 print(len(holes), 'pin-holes;', 'x', round(min(h[0] for h in holes)), round(max(h[0] for h in holes)), 'y', round(min(h[1] for h in holes)), round(max(h[1] for h in holes)))
 near = lambda x, y: False
 o = [f'<path d="{path(skin)}" fill="{INK}"/>', f'<path d="{path(flesh)}" fill="{CREAM}"/>', f'<path d="{path(ring)}" fill="none" stroke="{INK}" stroke-width=".5" stroke-dasharray="1.2 2.1"/>']
-o.append(f'<ellipse cx="{sx+2.5}" cy="{sy+4}" rx="{A+5.5}" ry="{B+5.5}" fill="none" stroke="{INK}" stroke-width=".55"/>')
+o.append(f'<ellipse cx="{sx+2.5}" cy="{sy+2.4}" rx="{A+5.2}" ry="{B+5.2}" fill="none" stroke="{INK}" stroke-width=".55"/>')
 o.append(f'<ellipse cx="{sx}" cy="{sy}" rx="{A}" ry="{B}" fill="{INK}"/>')
 o.append(f'<path d="{"".join(hatch)}" fill="{CREAM}"/>')
 o += [f'<circle cx="{x:.2f}" cy="{y:.2f}" r="{r+.75:.2f}" fill="{INK}"/>' for x, y, r, a, z in holes]
