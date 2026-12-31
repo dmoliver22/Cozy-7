@@ -1,7 +1,7 @@
 import { fol, flood, head, set, text, note, pic, INK, RED, CREAM, WHITE } from '../../../scripts/poster-kit.mjs';
-// Sources: research_notes/new-look/D, section 3: the will, T-S Ar.4.5 (geniza.princeton.edu/documents/1259), the testimony, T-S 10J7.10 (…/1562), the summons over five qirats, Add.3420.2 (…/36492). Our own translations; no image of the documents (Cambridge University Library, all rights reserved).
+// Sources: research_notes/new-look/D, section 3: the will, T-S Ar.4.5 (geniza.princeton.edu/documents/1259), the testimony, T-S 10J7.10 (…/1562), the summons over five qirats, Add.3420.2 (…/36492). Our own translations; no image of the documents (Cambridge University Library, all rights reserved). Her nickname: Goitein, "one without whom one feels lonely"; Friedman, "untamed".
 // "The synagogues in Old Cairo", not "that very synagogue". The notes for 80 dinars go back to him only if the boy dies, with ten dinars. Nothing about his religion or about another wife. "Born outside marriage" if at all. No grand total (the sums we read make 669, Princeton counts 689).
-const T = { size: 16.6, leading: 1.29, gap: 5, color: WHITE, weight: 500 };
+const T = { size: 16.2, leading: 1.29, gap: 5, color: WHITE, weight: 500 };
 const X = 184, row = (y, name, more, sum, o = {}) => [note([name], X, y, 92, 7, { size: 15, leading: 1.2, weight: 700, ...o.n }), ...(more ? [note([more], X, y + 7, 92, o.h || 7, { size: 12, leading: 1.34 })] : []), set(sum, X + 82, y - 2.6, 38, 14, 33, { align: 'right', ...o.s })];
 export default [
   fol('Read the bill to the last line.'),
@@ -9,11 +9,11 @@ export default [
   pic('n13-receipt', 175, 18, 140, 447),
   head(['She invited', 'the neighbours', 'upstairs to', 'catch her with', 'her lover.'], 18, 26, 146, 178, { color: WHITE, leading: 1.02 }),
   text(['She went down the stairs and asked the cantor who lived below, and a man from Jerusalem, to come up “for something”. They followed her to the top floor. There sat Hassun of Ascalon, with wine and perfume before him.',
-    'That was what she wanted them to see. She was pregnant by him. “I am afraid that he will deny me the child,” she had told another cantor, a man nicknamed the Diadem. His advice was: “Go, gather people to surprise you with him, so that your word is proved.”',
-    'All Old Cairo called her al-Wuhsha. Her name was Karima, and she was a broker. She lent money on pledges and went to law with a merchant of the India trade. When a judge once summoned her for a fraction of a dinar, she said, more or less: such a fuss, for that?',
-    'She paid for the evening upstairs. One Day of Atonement the head of the community saw her in the synagogue and put her out.',
-    'She had a boy. When she made her will, about the year 1100, more than half of the gold was for him, and a teacher to live in the house. She also held notes for eighty dinars that the boy’s father owed. He was to have them back only if the boy died.',
-    'Years after her death, two men went to court and told what had happened on the top floor. Now it was written down who the father was. Her plan was still working.'], 18, 208, 146, 252, 2, T),
+    'That was what she wanted them to see. She was Jewish, she was pregnant by him, and their contract, she said, had been made before Muslims. “I am afraid that he will deny me the child,” she had told another cantor. His advice was: “Go, gather people to surprise you with him, so that your word is proved.”',
+    'Old Cairo called her al-Wuhsha: the one you long for, says one scholar, or the untamed one, says another. Her name was Karima, and she was a broker. She lent money on pledges and went to law with a merchant of the India trade. When a judge once summoned her for a fraction of a dinar, she said, more or less: such a fuss, for that?',
+    'She paid for the evening upstairs. One Day of Atonement the head of the Jewish community saw her in the synagogue and put her out.',
+    'She had a boy. When she made her will, about the year 1100, more than half of the gold was for him, and a teacher to live in the house. She also held notes for eighty dinars that the boy’s father owed. He was to have them back, with ten dinars, only if the boy died. The will survived among the waste paper of a synagogue.',
+    'Years after her death, two men went to court and told what had happened on the top floor: the boy was Hassun’s. Her plan was still working.'], 18, 208, 146, 252, 2, T),
   set(['The will', 'of a broker'], X, 28, 122, 32, 38, { leading: 1.02 }),
   note(['Old Cairo, about 1100. In gold dinars.'], X, 61, 122, 8, { size: 12.4 }),
   ...row(80, 'Her brother', 'and two rings, and a robe', '100'),
@@ -30,5 +30,5 @@ export default [
   ...row(321, 'Her son', '300 in hand, 67 left with a lady', '367'),
   note(['The boy’s father'], X, 350, 92, 8, { size: 15, leading: 1.2, weight: 700 }),
   set(['“not one', 'grain”'], X, 360, 122, 66, 82, { color: RED, leading: 1.0 }),
-  note(['* silver dirhams, not dinars'], X, 440, 122, 7, { size: 11 }),
+  note(['* silver dirhams, not dinars. Three gifts of five dinars are left out.'], X, 436, 122, 12, { size: 11 }),
 ];

@@ -10,5 +10,5 @@ export default [
   set(['Hold this page', 'up to the light.'], 100, 312, 92, 28, 32, { color: INK, leading: 1.12 }),
   set(['They were hired to', 'mourn a bull, while', 'their own father lay', 'unburied. [red]7[/]'], 10, 413, 80, 50, 27, { leading: 1.06 }),
   set(['The monks made a', 'wanted man preach', 'to the prosecutor. [red]10[/]'], 96, 413, 80, 50, 27, { leading: 1.06 }),
-  set(['“Why don’t you', 'write to me?” [red]8[/]'], 184, 413, 76, 50, 27, { leading: 1.06 }),
+  set(['Why don’t you', 'write to me? [red]8[/]'], 184, 413, 76, 50, 27, { leading: 1.06 }),
 ];
