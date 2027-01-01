@@ -11,7 +11,7 @@ export default [
   pic('k16-torn', 25, 85, 282, 151.84),
   flood(207, 217.2, 66.4, .7, RED), flood(68.6, 226.8, 82, .7, RED),
   note(['Iteghé:', 'the queen'], 277, 209, 26, 13, { size: 12, weight: 700, color: RED }),
-  set('This is how an empress of Ethiopia told the story to James Bruce, a Scottish traveller, and it was about herself. Her husband had heard a prophecy. When he was gone, somebody called Walatta Giyorgis (Welleta Georgis, in this old book) would rule his country. So he had people hunted for that name. One day, pretending to be ill, he wondered aloud why the right one had never been found. She asked him to tell her all of it again.', 18, 244, 186, 70, 21.5, { color: CREAM, weight: 400, leading: 1.14 }),
+  text('This is how an empress of Ethiopia told the story to James Bruce, a Scottish traveller, and it was about herself. Her husband had heard a prophecy. When he was gone, somebody called Walatta Giyorgis (Welleta Georgis, in this old book) would rule his country. So he had people hunted for that name. One day, pretending to be ill, he wondered aloud why the right one had never been found. She asked him to tell her all of it again.', 18, 243, 190, 66, 1, { size: 17, color: CREAM, leading: 1.36, gap: 0, indent: false, hyphens: false }),
   set(['We tore the', 'page here.', 'The rest comes', 'next month.'], 216, 243, 98, 72, 38, { color: CREAM, leading: 1.08 }),
   set('The emperor sent him to London with a letter, and kept his wife and children.', 10, 315, 98, 32, p.size, { leading: p.leading }),
   set('British soldiers took him away as a small child. He came home a surgeon.', 117, 315, 98, 32, p.size, { color: RED, leading: p.leading }),

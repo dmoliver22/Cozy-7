@@ -20,5 +20,5 @@ export default [
   note(['Kaawirn Kuunawarn, chief of the Kirrae Wuurong. His name means Hissing Swan. From James Dawson’s book, Australian Aborigines, 1881. We have kept Dawson’s spelling.'], 18, 311, 155, 20, { size: 11.6, color: CREAM }),
   text(T, 181, 110, 133, 226, 1, { size: 15.1, leading: 1.35, color: CREAM }),
   pic('k12-notches', 18, 341, 296, 98),
-  note(['Our drawing: one mark for each person. The four in white were alive when the book was made.', 'In 1971 land at Framlingham, on the same river, went back to its Aboriginal community, which is still there.'], 18, 445, 296, 16, { size: 11.6, color: CREAM }),
+  note(['Our drawing: one mark for each person, by Dawson’s reckoning. The four in white were alive when the book was made.', 'In 1971 land at Framlingham, on the same river, went back to its Aboriginal community, which is still there.'], 18, 445, 296, 16, { size: 11.6, color: CREAM }),
 ];

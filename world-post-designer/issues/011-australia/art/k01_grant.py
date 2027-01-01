@@ -31,7 +31,7 @@ n=[]; c=math.sqrt(.5)*P
 for i in range(int(H/c)+2):
     y=i*c; x=(i%2)*c
     while x<=W:
-        d=1-k[min(int(y*8),k.shape[0]-1),min(int(x*8),k.shape[1]-1)]; d=max(0,min(1,(d-.04)/.92))
+        d=1-k[min(int(y*8),k.shape[0]-1),min(int(x*8),k.shape[1]-1)]; d=max(0,min(1,(d-.04)/.92))*min(1,(y+.8)/9)      # the cap fades into the paper under the headline
         if d>=.03: n.append((x,y,P*math.sqrt(d/math.pi) if d<=math.pi/4 else P*(.5+(d-math.pi/4)/(1-math.pi/4)*.2071)))
         x+=2*c
 s=[f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W:g} {H:g}"><defs><clipPath id="c"><rect width="{W:g}" height="{H:g}"/></clipPath></defs><g clip-path="url(#c)" fill="#141211">']

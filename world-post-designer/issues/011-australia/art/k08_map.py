@@ -49,6 +49,7 @@ print({k: (round(x), round(y)) for k, (x, y) in P.items()})
 C = {k: pt(*v) for k, v in dict(Perth=(115.86, -31.95), Darwin=(130.84, -12.46), Brisbane=(153.03, -27.47), Sydney=(151.21, -33.87), Melbourne=(144.96, -37.81), Adelaide=(138.60, -34.93)).items()}
 print({k: (round(x, 1), round(y, 1)) for k, (x, y) in C.items()})
 o += [circ(x, y, 1.15, CREAM) for x, y in C.values()]
+a, b = (302, 356.5), P['ngurunderi']; o.append(f'<path d="M{a[0]} {a[1]} L{b[0]:.1f} {b[1]:.1f}" stroke="{INK}" stroke-width=".45"/>')     # story 9 stands on the other page: a line leads to its number
 o += [circ(x, y, 5.1, mix(1), INK, .5) for x, y in P.values()]
 body = ''.join(o)
 for nm, x in (('k08-map', 0), ('k09-map', 322)):

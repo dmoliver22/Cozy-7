@@ -6,8 +6,8 @@ const A = ['In the autumn of 1786 John Simpson, a jailer at Norwich in the east 
 const B = ['At Plymouth the captain of the prison ship kept them waiting for three hours in an open boat. Then he saw the baby. He had no orders to take children, he said. Simpson begged him to keep the boy just until somebody could ask the minister. The captain would not.',
   'The mother was led to her cell. She vowed to end her life as soon as she had the means.',
   'Simpson had done what he was paid to do. He took the first coach to London, with the baby on his knee, and fed him at the inns on the way “as well as he could”. In London he found a careful woman to mind him.'];
-const C = ['Simpson went straight to the office of the minister, Lord Sydney. He was told that he could not come in. He pushed his way in. A secretary listened, but he was afraid that Lord Sydney could not be seen for several days.',
-  'He asked the man to write out the order all the same. Then he went to wait in the hall.',
+const C = ['Simpson went straight to the office of the minister, Lord Sydney. He was told that he could not come in. He pushed his way in. A secretary listened, but feared that Lord Sydney could not be seen for several days.',
+  'Simpson asked the man to write out the order all the same. Then he went to wait in the hall.',
   'Lord Sydney came down the stairs. Simpson ran to him.',
   'The great man did not want to listen. Then he did listen, and was greatly moved. The child would go back to his mother, he promised at once.',
   'So Simpson asked for the father as well.',
