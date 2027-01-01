@@ -33,7 +33,7 @@ export default [
   note('A professor did the sum for the viceroy: a man would need wings of twenty varas, almost seventeen metres. This is the man, and these are the wings, to one scale.', 118, 228, 97, 24, { size: 11.4, color: CREAM }),
   set(['Who was', 'in the nun’s', 'coffin?'], 18, 189.5, 92, 44, 36, { color: WHITE, leading: 1.08 }),
   text(['Arequipa, 1831. In the bed of Dominga Gutiérrez, a young Carmelite, they have found a body, half burned. They bury it with the full honours of a nun.'], 18, 234, 90, 31, 1, { ...T, size: 14.2 }),
-  set(['They came to kill the', 'general’s wife. Opposite', 'sat somebody in a priest’s', 'hat, and watched.'], 224, 191, 94, 46, 25.5, { color: WHITE, leading: 1.08 }),
+  set(['While the mob hunted the', 'general’s wife, somebody', 'in a priest’s hat sat', 'and watched.'], 224, 191, 92, 46, 24.6, { color: WHITE, leading: 1.08 }),
   text(['Arequipa, 1834. The mob goes through the house for Francisca Zubiaga. Under the priest’s hat somebody looks on, with the greatest coolness.'], 224, 235, 88, 28, 1, { ...T, size: 14.2 }),
   text(['Peru is Issue 7. Then come India, Kenya and China. Ask for the next one where you found this one.'], 18, 267, 296, 8, 1, { ...T, size: 15, align: 'center' }),
   set(['How we know'], 10, 284, 98, 14, 32, { leading: 1.0 }),

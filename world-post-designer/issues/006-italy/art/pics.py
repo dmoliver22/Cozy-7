@@ -27,8 +27,14 @@ if want('n06'):
 # page 10: La Domenica del Corriere, 29 June 1902, front page, drawn by Achille Beltrame (Google scan); the picture only, colours as printed
 if want('n10') or want('c10'):
     a = Image.open(f'{SRC}/dl-X/dc0398.jpg').convert('RGB').crop((172, 3590, 5625, 7935)); 
-    from scipy.ndimage import gaussian_filter as gf, median_filter   # the coloured screen of 1902 would shimmer through the screen of our own press: the colour is smoothed, the drawn line is kept
-    Y, B, R = [np.asarray(c, float) for c in a.convert('YCbCr').split()]; B, R = (gf(median_filter(c, 9), 7) for c in (B, R)); s = gf(Y, 2.6); e = np.clip((gf(np.abs(Y - gf(Y, 9)), 5) - 16) / 22, 0, 1); dark = np.clip((105 - gf(Y, 1.3)) / 55, 0, 1); k = np.clip(.15 + .5 * e + .6 * dark, 0, 1); Y = k * gf(Y, 1.1) + (1 - k) * s
+    from scipy.ndimage import gaussian_filter as gf, median_filter, uniform_filter as uf   # the coloured screen of 1902 and the scanner made bands of colour, 40 to 80 px wide: the colour is smoothed inside each shape and not across its edge; the drawn line is kept
+    Y, B, R = [np.asarray(c, float) for c in a.convert('YCbCr').split()]
+    def inside(B, R, r, eps):                                   # guided filter: both colours together decide where an edge is
+        m = lambda q: uf(q, 2 * r + 1); mb, mr = m(B), m(R); v = m(B * B) - mb * mb + m(R * R) - mr * mr; k = v ** 2 / (v ** 2 + eps ** 2); k, b, c = m(k), m((1 - k) * mb), m((1 - k) * mr); return k * B + b, k * R + c
+    B, R = (gf(median_filter(c, 9), 5) for c in (B, R))
+    for r, eps in ((38, 420), (38, 260), (26, 160)): B, R = inside(B, R, r, eps)
+    B, R = (128 + (c - 128) * 1.14 for c in (B, R))             # what the smoothing took from the strength of the colours
+    s = gf(Y, 2.6); e = np.clip((gf(np.abs(Y - gf(Y, 9)), 5) - 16) / 22, 0, 1); dark = np.clip((105 - gf(Y, 1.3)) / 55, 0, 1); k = np.clip(.15 + .5 * e + .6 * dark, 0, 1); Y = k * gf(Y, 1.1) + (1 - k) * s
     a = Image.merge('YCbCr', [Image.fromarray(np.clip(c, 0, 255).round().astype('uint8')) for c in (Y, B, R)]).convert('RGB'); a = a.resize((3000, round(a.height * 3000 / a.width)), Image.LANCZOS).filter(ImageFilter.UnsharpMask(1.6, 70, 2)); save(a, 'n10-strike', 90)
 # page 10: the strike of the errand girls, L'Illustrazione Italiana, 6 July 1902, pp. 8-10 (Internet Archive); photographs "fot. Treves", drawings R. Salvadori; enlarged, the screen of the old print left as it is
 if want('n10'):

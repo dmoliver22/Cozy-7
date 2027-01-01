@@ -9,7 +9,7 @@ export default [
   set(['Page 2'], 61, 214, 210, 9, 21, { align: 'center' }),
   rule(10, 401, 312, { thickness: 1.2 }),
   set(['He could not say', 'who he was. Two', 'wives could. [red]4[/]'], 10, 406, 77, 50, 24.8, { leading: 1.12 }),
-  set(['She was stronger', 'than the soldiers.', 'The poet Petrarch', 'saw it himself. [red]7[/]'], 88.5, 406, 77, 50, 24.8, { leading: 1.12 }),
+  set(['No soldier could', 'beat her. The poet', 'Petrarch watched,', 'and was ashamed. [red]7[/]'], 88.5, 406, 77, 50, 24.8, { leading: 1.12 }),
   set(['Girls as young as', 'eight went on strike,', 'led by a girl of', 'fourteen. [red]10[/]'], 166.5, 406, 77, 50, 24.8, { leading: 1.12 }),
   set(['She had run out of', 'paper. So she wrote', 'her whole life on', 'a bed sheet. [red]11[/]'], 244, 406, 78, 50, 24.8, { leading: 1.12 }),
   note(['The chain is ours, drawn from what the newspaper l’Unità reported in June 1989.'], 10, 457.2, 312, 7, { size: 12.4 }),
