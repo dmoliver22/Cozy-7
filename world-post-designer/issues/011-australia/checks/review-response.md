@@ -39,3 +39,24 @@ Both wrong points (page 5) led to the new page. The five stretched ones (the sku
 Six headlines were changed because a stranger stumbled over them: page 2 ("Fellow prisoners …" in one sentence), page 5 ("The skipper listed them between dead and living"), the line under the headline on page 8 ("Most of the red was land, thousands of years ago", because the map looked like a forecast of floods), page 10 ("This star vanished …"), page 12 ("only 4 remain"), page 14 ("Mrs Meredith had no kangaroo").
 
 Fact check 3 found one wrong statement (the boat of 1987 was not built in Makassar) and nine that said too much; all ten are corrected, mostly in the checker's own words. Of its eight open points: Yorktown is explained; the sentence on 1810 is cut; the words about Sodom are given to the journal, and both journals to their translator; the picture credit on page 10 says that the small stars of the Boorong lie outside the picture; page 11 says "the words that we think we can read"; the onion is a seal. Left as they are: the skipper's sum (153 at the start is his own figure) and "grandson" for Mansyur, which follows Peter Spillett, who was on the boat with him.
+
+# Answer to review 2
+
+It passes: 8 overall, no page under 7. Page 13 stood exactly on 7. Everything that the reviewer calls plainly wrong is corrected, and nine of the ten changes are made in full or in part.
+
+| Change | Answer |
+|---|---|
+| 1. Page 13 | Done. The pencil boat is gone. In its place stands the plate that the reviewer remembered: Louis Le Breton's print of the crews at Raffles Bay, drawn in 1839, printed in 1846, from the National Library of Australia, with the headline in its sky. The text went from about 500 words to about 440. It now says why the boats were stopped, as Regina Ganter tells it. The sailors, and not "they", are welcomed. **Done differently:** the words saved went to the meeting on the beach in 1988 (the rice, the dances, the ceremony), because Peter Spillett described that one. Of the meeting in 1986 our books say only that it took place. **Not done:** how Laklak Burarrwanga was related to her. The sources say "family" and say themselves that it is hard to put into English. The family tree would have to guess at the same point. |
+| 2. Page 11 | Done as proposed: two lines more, Ah Sam in the note, "about a quarter". |
+| 3. Pages 6 and 7 | The text opens with Varischetti's name. The headline was read cold against the old one: see below. |
+| 4. Page 15 | Done: the hook, "I know what I look like", and five mistakes allowed. **Not done:** how the Gaelic sounds. That needs a Gaelic speaker, and it stays an open point. |
+| 5. Page 14 | Beef or lamb is back. **Not done:** the cooking. Whoever makes this paper has no kitchen. The page says so, and the publisher is told at delivery that one evening with a skewer would mend it. |
+| 6. Page 5 | Done: "the boat that took them", "ship's boys", July 1727, one Adriaan fewer. |
+| 7. Page 10 | Done beside the quotation. Instead of a chart, page 14 now says where she stands: a little more than a fist above the Southern Cross, calculated for that morning. |
+| 8. Page 8 | Done: the fact comes once, and the sea reached today's shore about 7,000 years ago. |
+| 9. Page 2 | About 40 words shorter, and the book is explained under the calliper. **Not done:** a picture of the bronze head or the bridge. We found none that is free to print. The red quotation stays: it is the joke of the drawing, and his own words are kept for the end, where they hurt. |
+| 10. Page 4 | Done. He has a face, as plain as the baby's: the boy sleeps, and he has not slept for three nights. |
+
+**The smaller points.** The cap on the front fades out under the headline, and the teasers are larger. Little York is explained. "Simpson asked the man". Page 7 has a small section of the mine, and its dash stands at the end of a line. Story 9 on the map has a line to its number, and the stories are almost a point larger. "A crow called War", and the star was orange or red in the 1840s. "By Dawson's reckoning". The Geminids say what can be seen. The explanation on page 16 is set in the reading letter. The black peg on page 15 is a hook now, and number 7 is cream.
+
+**The cover line.** Review 1 had asked for "the same books" and was not answered, which was a mistake.

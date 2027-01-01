@@ -392,3 +392,8 @@ Every tone in a drawing is a mix of the ink and the cream, or the one red. Brown
 7. **Two headlines side by side on a spread are read across the fold.** Each page needs a whole sentence, or a different voice.
 8. **A life in dated boxes is a museum panel.** If the headline is a novel in two lines, the page is prose.
 9. **Every issue has one game that a child can play without reading much.**
+10. **The moment that the headline promises gets the most words on the page.** Not the background, not the dates. If the record is silent about that moment, the page says so there.
+11. **Count settings before drawing pages.** No more than two long stories share a setting. Issue 011 had four about water, and sea cucumbers twice.
+12. **A colour budget.** Old paintings, prints and documents may keep their colours: at least four pages of every issue use them. The pencil boat on page 13 was true and dull; a print of 1846 showed the same people at work, and it took ten minutes to find.
+13. **Whatever the reader is asked to do, somebody must do first:** cook it, play the game without the answers, read it aloud, look for the star. What cannot be done here (the cooking) is said on the page and told to the publisher at delivery.
+14. **After a correction, read the whole page again: words, picture and small type together.** Nearly every new fault in the second proof of Issue 011 came in with a repair.

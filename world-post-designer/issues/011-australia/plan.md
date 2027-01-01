@@ -15,7 +15,7 @@ The four promises on China's page 16: the nine knocks (pp 6-7), Moondyne Joe, Fe
 | 10 | AWE: the crow's wife, a star that flared, told at a lake | 1840s-1858 | mostly | the picture of the star's cloud fills the page | awe |
 | 11 | Mary Watson, Ah Sam and the iron tank | 1881 | yes | white; her last page, large; the tank drawn to scale along the foot | dread, shame |
 | 12 | The old chief who allowed no puns: Kaawirn Kuunawarn | about 1835-1881 | yes | black; his photograph; a thousand notches, four of them red | a laugh, then grief |
-| 13 | PLAIN HAPPINESS AND MUSIC: the captain's two families | 1906-1997 | yes | white; two coasts of text with the sea between, which meet at the foot | longing, joy |
+| 13 | PLAIN HAPPINESS AND MUSIC: the captain's two families | 1906-1997 | yes | white; a wide print of 1846 with the headline in its sky, three columns, a red band | longing, joy |
 | 14 | THE TABLE: the sticker-up; the month ahead | 1852 | yes | red; one stick, the height of the page; the evening sky of 30 November | a laugh |
 | 15 | GAMES: the dictation test; the thief's dictionary; a ten-minute puzzle | 1812-1934 | yes | white; a ruled sheet on which the reader writes | play, anger |
 | 16 | NEXT MONTH: Ethiopia; how we know; answers | | | black, white | promise |

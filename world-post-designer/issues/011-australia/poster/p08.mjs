@@ -9,7 +9,7 @@ export default [
     'Ask the peoples who live round the coast, and some of them will tell you whose fault it was.',
   ], 10, 22, 158, 100, 1, { size: 17, leading: 1.38 }),
   set(['Who let', 'the sea in?'], 148, 149, 174, 92, 117, { color: CREAM, leading: .98 }),
-  set(['Nine stories from the peoples of the coast.', 'In five of them the sea comes in.', 'In one a woman sends it back.'], 150, 233.5, 170, 30, 22, { color: CREAM, leading: 1.14 }),
+  set(['Nine stories from the first peoples of the coast.', 'In some the sea comes in.', 'In one a woman sends it back.'], 150, 233.5, 170, 30, 22, { color: CREAM, leading: 1.14 }),
   ...place(8),
   set(['Can a story last', '7,000 years?'], 10, 357.5, 170, 44, 55, { color: RED, leading: 1.04 }),
   text('The geographer Patrick Nunn and the linguist Nicholas Reid think so. They have collected stories like these from 21 places, and believe that people saw the sea come and never stopped telling it. Other scholars say that nobody can prove it.', 10, 403, 172, 42, 1, { size: 15, leading: 1.36, gap: 0, indent: false }),

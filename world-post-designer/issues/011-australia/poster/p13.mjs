@@ -17,7 +17,7 @@ export default [
   fol('Makassar and Arnhem Land, 1906 to 1988. Read it to somebody'),
   pic('k13-boat', 10, 18, 312, 184),
   set(['Her father had two families.', 'At 81 she went looking', 'for the other one.'], 17, 20, 298, 84, 70, { leading: 1.05 }),
-  note('The crews at work in Raffles Bay, on the north coast of Australia. They boiled the sea cucumbers in the big pots and dried them in the houses. Drawn by Louis Le Breton, who was there with French ships in 1839. National Library of Australia.', 10, 204, 312, 12, { size: 11.4 }),
+  note('Crews like her father’s, at work in Raffles Bay, on the north coast of Australia, in 1839. They boiled the sea cucumbers in the big pots and dried them in the houses. Drawn by Louis Le Breton, who was there with French ships. National Library of Australia.', 10, 204, 312, 12, { size: 11.4 }),
   text(T, 10, 219, 312, 186, 3, { size: 16.5, leading: 1.42, gutter: 7 }),
   flood(10, 408, 312, 57, RED),
   set(['The sailors were welcomed “as if they were', 'coming home after a long absence”.'], 18, 410, 298, 40, 47, { color: CREAM, leading: 1.06 }),

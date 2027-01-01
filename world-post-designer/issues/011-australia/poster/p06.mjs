@@ -17,6 +17,6 @@ export default [
   pic('k06-under', 10, 18, 312, 184),
   note('Under the ground by candlelight, 900 feet down, 1907. Two of the men at the back are in diving suits. Photograph by F. Martyn, State Library of Western Australia.', 10, 204, 312, 7, { size: 11, color: INK }),
   set('Knock knock knock knock knock knock knock knock knock', 10, 212, 312, 17, 33.4),
-  set(['A diver walked through', 'a drowned gold mine.'], 10, 227, 312, 66, 86, { leading: 1.02 }),
+  set(['One miner did not come up.', 'So they knocked.'], 10, 228, 312, 65, 78.5, { leading: 1.09 }),
   text(T, 10, 295, 312, 170, 4, { size: 15.25, leading: 1.355, gutter: 6 }),
 ];
