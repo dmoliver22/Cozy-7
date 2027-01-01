@@ -8,7 +8,7 @@ const num = (n, x, y, dark = false) => [flood(x - 4.2, y - 4.2, 8.4, 8.4, dark ?
 export default [
   fol('Games. You need a pen, and somebody to read aloud'),
   set(['To get into Australia,', 'write this down in Gaelic.'], 10, 17, 312, 58, 70, { color: RED, leading: 1.04 }),
-  set(['In 1934 a man was tested in Gaelic. The judges ruled', 'that it was not a European language.'], 10, 74, 312, 24, 30, { leading: 1.1 }),
+  set(['In 1934 a man was tested in Gaelic. The judges ruled', 'that in law it was not a European language.'], 10, 74, 312, 24, 30, { leading: 1.1 }),
   text(['For half a century Australia used this test to keep people out. An officer read at least fifty words aloud, and you wrote them down. He chose the language. It had to be a European one, unless Parliament had approved another. Between 1902 and 1909 the test was given to 1,359 people, and 52 passed.',
     'In 1934 the writer Egon Kisch came to speak against fascism. He knew many languages, so the officer chose Scottish Gaelic. He refused to write, and failed. But the High Court took his side.', 'Our passages are shorter. We are kinder.'], 10, 100, 98, 94, 1, { ...o, size: 13.8, gap: .3 }),
   note('First, in English: the law itself. 43 words', 118, 100, 98, 11, { size: 11.4, weight: 700 }),

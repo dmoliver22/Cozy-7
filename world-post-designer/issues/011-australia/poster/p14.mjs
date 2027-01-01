@@ -13,7 +13,7 @@ export default [
   note('In her own words', 20, 116, 212, 7, { size: 12, weight: 700, color: CREAM }),
   text(['“The orthodox material here is of course kangaroo … The next requisite is a straight clean stick, about four feet long, sharpened at both ends. On the narrow part of this … the cutlets are spitted at intervals, and on the end is placed a piece of delicately rosy fat bacon … Then the bacon on the summit of the spit, speedily softening in the genial blaze, drops a lubricating shower of rich and savoury tears on the leaner kangaroo cutlets below …”'], 20, 124, 212, 72, 1, { size: 20, leading: 1.38, color: CREAM, gap: 0, indent: false, hyphens: false }),
   set(['Mrs Meredith had no', 'kangaroo. Her sticker-up', '“consisted only of ham”.'], 20, 205, 212, 72, 50, { color: CREAM, leading: 1.08 }),
-  note('We print the recipe as she wrote it and have not cooked it. Cook the meat and the bacon right through. Use a metal skewer, because some wood is poisonous. Light no fire when fires are banned.', 20, 284, 212, 16, { size: 12.4, color: CREAM }),
+  note('Her words, shortened. We have not cooked it. The other end of the stick goes into the ground by the fire. Cook the meat right through. Use a metal skewer: some wood is poisonous. Light no fire when fires are banned.', 20, 281, 212, 22, { size: 12.4, color: CREAM }),
   flood(20, 308, 206, 124, CREAM),
   set('Look up', 28, 311, 190, 16, 38, { leading: 1 }),
   note('1 November to 14 December 2027, by the clock in Sydney', 28, 328, 190, 7, { size: 11, weight: 700 }),

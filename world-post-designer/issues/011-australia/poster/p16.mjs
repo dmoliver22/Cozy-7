@@ -21,7 +21,7 @@ export default [
   set('Issue 12. December 2027.', 10, 388, 86, 10, 22, { color: RED }),
   text(['Sixteen big pages of true stories, with a map to pin up. Japan, Egypt, Ireland, Mexico, Iceland, Italy, Peru, India, Kenya and China are out.', 'Every issue is made to be kept. Ask for the next one where you found this one.'], 10, 400, 86, 64, 1, { size: 14, leading: 1.31 }),
   set('The answers to page 15', 105, 356, 94, 12, 25),
-  text(['The thief’s letter: Oliver 1, the Moon. Snow 2, clean linen. Jacob 3. Dancers 4. Shiner 5. Steamer 6. Sawney 7. Ruffles 9. Slop 12, tea. Barnacles 13. Thimble 14. Onion 15. The hat, the candle and the loaf are not in it. Tom should stay at home because the Moon is out, and everybody can see him.',
+  text(['The thief’s letter: Oliver 1, the Moon. Snow 2, clean linen. Jacob 3. Dancers 4. Shiner 5. Steamer 6. Sawney 7. Ruffles 9. Slop 12, tea. Barnacles 13. Thimble 14. Onion 15, a seal. The hat, the candle and the loaf are not in it. Tom should stay at home because the Moon is out, and everybody can see him.',
     'The Gaelic: “He remembers that his father had a book which was called the Red Book …” It held the history of the clans, and poems. By Kisch’s account his test came from this passage. The man who spoke these words, in 1800, signed them with a mark.'], 105, 369, 94, 96, 1, { size: 12.6, leading: 1.31 }),
   set('How we know', 208, 356, 114, 12, 25),
   text(['Our stories come from the record. We print legend as legend. Translations are ours, or from these books.',

@@ -18,5 +18,5 @@ export default [
   pic('k11-tank', 10, 318.6, 312, 146.4),
   pic('k11-watson', 21, 333, 81, 116.7),
   set(['“Still all alive. Ferrier much better', 'this morning, self feeling very weak.', 'I think it will rain today …', 'Ah … to die, have not … since 9 …', 'No water. Nearly dead with thirst.”'], 112, 329, 204, 92, 37, { color: CREAM, leading: 1.17 }),
-  note(['The line that begins “Ah” is about Ah Sam. It is almost rubbed out. We print only the words that we can read.', 'The black shape is the tank, drawn at a quarter of its real size. Three people sat in it. Mary Watson’s last page and her portrait by Louis Buderus: State Library of Queensland.'], 112, 420, 200, 28, { size: 11, color: CREAM }),
+  note(['The line that begins “Ah” is about Ah Sam. It is almost rubbed out. We print only the words that we think we can read.', 'The black shape is the tank, drawn at a quarter of its real size. Three people sat in it. Mary Watson’s last page and her portrait by Louis Buderus: State Library of Queensland.'], 112, 420, 200, 28, { size: 11, color: CREAM }),
 ];

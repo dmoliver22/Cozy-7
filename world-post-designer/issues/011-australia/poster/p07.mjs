@@ -10,7 +10,7 @@ const T = [
   '“Yes.”',
   'Hughes tied a rope round both their waists and told him to lean on his shoulder. After twenty yards the cold water reached Varischetti’s waist, and his strength went. Hughes lifted him up and walked on. At the end of the tunnel Hearne pulled and Hughes pushed.',
   'He came up at about six in the evening, after nine days and two hours, in dark glasses and a soft hat. The crowd had been told not to cheer. It cheered. “However, he’s up,” said Hughes, “and now I am satisfied.”',
-  'On the day after the rescue Hughes had to make a speech in the town hall. “I would rather go down that mine half-a-dozen times than face this audience,” he said. The Italians of the goldfields gave him a gold medal. In a theatre in Perth, the Italian consul wrote, Varischetti was hugged and kissed by everybody, men and women, small and great.',
+  'On the day after the rescue Hughes had to make a speech in the town hall. “I would rather go down that mine half-a-dozen times than face this audience,” he said. The Italians of the goldfields gave him a gold medal. When Varischetti came out of a theatre in Perth, the Italian consul wrote, he was hugged and kissed by everybody, men and women, small and great.',
   'He had his own plans. “I intend to go to work in the mine again.”',
 ];
 export default [

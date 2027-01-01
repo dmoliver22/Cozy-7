@@ -5,9 +5,9 @@ import { fol, flood, set, text, note, pic, rule, INK, RED, CREAM } from '../../.
 const T = [
   'On 2 December 1727, at about four in the afternoon, a boat left a young sailor on an island off Western Australia and rowed away. Then it left another on another island.',
   'They were Pieter Engelse of Ghent and Adriaan Spoor of Sint Maartensdijk. Their ship, the Zeewijk, had broken on a reef in June. The crew lived on a low island nearby and were building a new ship out of the wreck.',
-  'On 30 November the two were found together. Their accusers called it “the gruesome sin of Sodom and Gomorrah”. They would not confess. The officers had burning cord put between their fingers. They still would not confess.',
-  'So the officers chose two of the farthest islands, one for each, and asked the crew. All the men answered together that it was good. Twenty people signed the sentence. Two of them were the accusers.',
-  'We know this from two journals. Adriaen van der Graeff, who wrote one of them, was in the boat. Jan Steijns, the skipper, wrote the other. Neither says that the boys were given food or water.',
+  'On 30 November three men said that they had found the two together. One of the ship’s journals calls it “the gruesome sin of Sodom and Gomorrah”. The boys would not confess. The officers had burning cord put between their fingers. They still would not confess.',
+  'So the officers chose two of the farthest islands, one for each, and asked the crew. All the men answered together that it was good. Twenty people signed the sentence. Two of them were accusers.',
+  'We know this from two men. Adriaen van der Graeff, who wrote that journal, was in the boat. Jan Steijns, the skipper, wrote another. Neither says that the boys were given food or water.',
   'Pieter had been left behind once already. In June he would not get into the boat, and for a week no boat could reach him on the reef. Then one did, and found him alive. This time nobody wrote of going back.',
   'Sixteen weeks later the new ship was ready. The officers read out the roll, to see if everybody was there, and found nobody absent. Two days later they sailed.',
   'Nobody has found out what became of the boys. But the skipper made a list of his crew, and they are in it. He put them after the dead and before the living, in a line of their own.',
@@ -30,5 +30,5 @@ export default [
   ...R.flatMap(([l, n], i) => row(231 + i * 20 + 4, l, n)),
   rule(176, 394, 134, { color: CREAM, thickness: .5 }),
   ...row(398, 'Together', 153),
-  note('From the journal that Jan Steijns handed in when he was tried for the loss of his ship, 1728. The twelve in the boat had gone for help. They were never heard of again. National Archives of the Netherlands; translated by Adriaan de Jong, Western Australian Museum. Other translations are ours.', 176, 416, 134, 44, { size: 11.6, leading: 1.36, color: CREAM }),
+  note('From the journal that Jan Steijns handed in when he was tried for the loss of his ship, 1728 and 1729. The twelve in the boat had gone for help. They were never heard of again. National Archives of the Netherlands; both journals translated by Adriaan de Jong, Western Australian Museum.', 176, 416, 134, 44, { size: 11.6, leading: 1.36, color: CREAM }),
 ];

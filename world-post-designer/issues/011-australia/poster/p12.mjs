@@ -8,7 +8,7 @@ const T = [
   'They also liked a joke. Somebody would hear a word and could not resist a pun on it. Then “the sedate old chief, Kaawirn Kuunawarn, at once reproved the wag”, and the work went on.',
   'Dawson does not say why he was so strict. But in another place in the book he describes a piece of wood.',
   'Long ago, when he was a very young chief, Kaawirn Kuunawarn wanted three other peoples to meet his own at a swamp by the Hopkins River. So he sent them an invitation, cut into a spear-thrower. A circle was the camp. A small hand meant a meeting, because in his language one word, munya, was both. And each notch was a person. Dawson saw the copy that the chief had made for him, and reckoned that there must have been a thousand.',
-  'Then white settlers came. In that country people died of smallpox, of hunger when sheep took the land, and at the settlers’ hands. Now the chief was over sixty. Of all who had come to his meeting, Dawson wrote, “there are only four individuals now alive”. He was one of them.',
+  'Now the chief was over sixty. Epidemics had passed through that country, settlers had taken it, and there had been “a considerable slaughter of the natives” by white men. Of all who had come to his meeting, Dawson wrote, “there are only four individuals now alive”. He was one of them.',
   'The book came out with his photograph in the front. It does not say what the puns were.',
 ];
 export default [
