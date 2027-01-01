@@ -21,7 +21,7 @@ export default [
   text(['In the three rounds together Renzo showed twelve fingers, and Lucia nine.', 'What did each hand show?'], 218, 200, 99, 30, 1, { ...T, size: 15.2, color: WHITE }),
   text(['They are named after the lovers in Manzoni’s novel “The Betrothed”. In it two men play morra at an inn.'], 218, 234, 98, 19, 1, { ...T, size: 12.6, color: WHITE, indent: false }),
   set(['There is a name in every picture. Read it out loud.'], 10, 241, 200, 13, 27, {}),
-  note('Seven towns and a painter. Number 1 is VER on A: VERONA. The figure is how many letters to find. Two of the eight are in this paper.', 10, 256, 312, 8, { size: 12 }),
+  note('Seven towns and a painter. Number 1 is VER on A: VERONA. The figure is how many letters to find. Five of the eight are in this paper.', 10, 256, 312, 8, { size: 12 }),
   pic('n15-board', 10, BY - 7, 312, 164), pic('n15-letters', 10, BY - 7, 312, 164),
   ...N.flatMap((n, i) => { const x = 10 + (i % 4) * 78, y = BY - 7 + Math.floor(i / 4) * 82; return [note(String(i + 1), x + 2.6, y + 2.2, 8, 7, { size: 13, color: (i % 4 + Math.floor(i / 4)) % 2 ? RED : WHITE })]; }),
   ...N.flatMap((n, i) => { const x = 10 + (i % 4) * 78, y = 429.6 + Math.floor(i / 4) * 8; return [note(String(i + 1), x, y + 1.6, 6, 6, { size: 11, color: RED }), ...(i ? [rule(x + 6, y + 6.4, 56, { thickness: .35 })] : [set(['VERONA'], x + 6, y + .7, 50, 8, 17, {})]), note(`(${n})`, x + 63.5, y + 1.6, 12, 6, { size: 11 })]; }),

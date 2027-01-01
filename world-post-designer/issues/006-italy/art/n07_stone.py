@@ -43,6 +43,8 @@ glow = np.clip(N @ (np.array([.35, .9, .05]) / .967), 0, 1) ** 1.6 * .30        
 body = INK + (CREAM - INK) * val[..., None]; body = body * (1 - glow[..., None]) + RED * .62 * glow[..., None]
 img = np.ones((PH, PW, 3)) * RED; yy, xx = np.mgrid[0:PH, 0:PW]
 img[y0:y1, x0:x1] = img[y0:y1, x0:x1] * (1 - mask[..., None]) + body * mask[..., None]
+# ---- the iron beam that she threw among them
+sys.path.insert(0, __file__.rsplit('/', 1)[0]); from n07_beam import beam; img = beam(img, K, a=(21.0, 165.0), b=(80.0, 86.0))
 # ---- crumbs of earth that fall off it
 im = Image.fromarray(np.clip(img, 0, 255).round().astype('uint8')); SS = 2; lay = Image.new('L', (PW * SS, PH * SS), 0); dr = ImageDraw.Draw(lay); q = K * SS
 for _ in range(64):

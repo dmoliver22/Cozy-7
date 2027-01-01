@@ -5,19 +5,19 @@ const R = (w, h, W) => W * h / w, f = (img, x, y, w, h) => [flood(x - 1.3, y - 1
 const cap = (t, x, y, w, h, c = 1, s = 12.6) => text(Array.isArray(t) ? t : [t], x, y, w, h, c, { size: s, leading: 1.27, color: CREAM, hyphens: false, indent: true, gutter: 6 });
 const LH = R(2000, 1443, 196);
 export default [
-  fol('Rome, mostly. Thank-you letters, in oil.'),
+  fol('Italy, 1843 to 1895. Thank-you letters, painted.'),
   flood(10, 18, 312, 447, RED),
   set(['Would you pay a painter to paint', 'the worst moment of your life?'], 18, 24, 296, 46, 57, { color: CREAM, leading: 1.06 }),
   ...f('n12-latini', 19.3, 75, 196, LH),
-  cap(['Rome, 28 August 1895. Clemente Latini, aged 35, is at work on a bridge over the Tiber. In the middle of the picture he is still in the air. Nobody on the bridge seems to have noticed. Somebody has glued a letter to the painting. It says that he crashed on to the barges, broke a leg and a good deal else, and was carried off on a bier.', '“And now,” it says, “he finds himself perfectly in health.”', 'If you thought that heaven had saved you, this was how you said thank you. The picture hung in church, for everybody to see. P.G.R. stands for per grazia ricevuta: for grace received.'], 18, 220, 198.6, 47, 2),
+  cap(['Rome, 28 August 1895. Clemente Latini, aged 35, is at work on a bridge over the Tiber. Under the bridge, on the right, he is still in the air. Nobody on the bridge seems to have noticed. Somebody has glued a letter to the painting. It says that he crashed on to the barges, broke a leg and a good deal else, and was carried off on a bier.', '“And now,” it says, thanks to the Madonna, “he finds himself perfectly in health.”', 'If you thought that heaven had saved you, this was how you said thank you. The picture hung in church, for everybody to see. P.G.R. stands for per grazia ricevuta: for grace received.'], 18, 220, 198.6, 47, 2),
   ...f('n12-oxcart', 224.7, 75, 88, R(1000, 996, 88)),
   cap('8 January 1848. A boy lies between a gig and a hay cart in Via Tordinona. His hat has rolled under the gig.', 223.4, 166, 90.6, 17),
   ...f('n12-cart', 224.7, 189, 88, R(1000, 614, 88)),
-  cap('No name, no date. One friend throws up his hands. The other keeps hold of the reins.', 223.4, 246.5, 90.6, 17),
+  cap('No name, no date. One man throws up his hands. The other keeps hold of the reins.', 223.4, 246.5, 90.6, 17),
   ...f('n12-birth', 19.3, 275, 100.5, 74.3), ...f('n12-ernesto', 129.5, 275, 69.7, 74.3), ...f('n12-lucia', 208.9, 275, 96.8 + 7, 74.3),
   cap('24 November 1871. Her child has come too early, and she is dying. Seven people are with her in the room.', 18, 352.5, 103, 17),
   cap('27 October 1866. Ernesto Jacovacci is 23 months old.', 128.2, 352.5, 72, 17),
   cap('Lucia Manconi had a bad foot. It is all that we know about her. She too was grateful.', 207.6, 352.5, 106, 17),
   ...f('n12-king', 19.3, 377, 126, R(1300, 837, 126)),
-  cap(['27 May 1843. Agata Paladino goes up to a carriage to beg a favour of the King. The folding step strikes her. She falls under the carriage, and her daughter falls with her. In Italian a favour and a grace are one word: grazia. She had asked the King for one. She got it from somebody else.', 'In 1865 an English churchman saw a church in Rome with almost a whole side covered in such pictures, “from near the pavement to near the roof”. These seven are in the Wellcome Collection in London. How they left Italy, we could not find out.'], 153.5, 375.5, 160.5, 84, 2, 13.9),
+  cap(['27 May 1843. Agata Paladino goes up to a carriage to beg a favour of the King. The folding step strikes her. She falls under the carriage, and her daughter falls with her. In Italian a favour and a grace are one word: grazia. She had asked the King for one. She got it from somebody else.', 'In 1864 an English churchman saw a church in Rome with almost a whole side covered in such pictures, “from near the pavement to near the roof”. These seven are in the Wellcome Collection in London. How they all left Italy, we do not know for certain.'], 153.5, 375.5, 160.5, 84, 2, 13.9),
 ];
