@@ -48,7 +48,7 @@ It passes: 8 overall, no page under 7. Page 13 stood exactly on 7. Everything th
 |---|---|
 | 1. Page 13 | Done. The pencil boat is gone. In its place stands the plate that the reviewer remembered: Louis Le Breton's print of the crews at Raffles Bay, drawn in 1839, printed in 1846, from the National Library of Australia, with the headline in its sky. The text went from about 500 words to about 440. It now says why the boats were stopped, as Regina Ganter tells it. The sailors, and not "they", are welcomed. **Done differently:** the words saved went to the meeting on the beach in 1988 (the rice, the dances, the ceremony), because Peter Spillett described that one. Of the meeting in 1986 our books say only that it took place. **Not done:** how Laklak Burarrwanga was related to her. The sources say "family" and say themselves that it is hard to put into English. The family tree would have to guess at the same point. |
 | 2. Page 11 | Done as proposed: two lines more, Ah Sam in the note, "about a quarter". |
-| 3. Pages 6 and 7 | The text opens with Varischetti's name. The headline was read cold against the old one: see below. |
+| 3. Pages 6 and 7 | The text opens with Varischetti's name. The headline is new: see below. |
 | 4. Page 15 | Done: the hook, "I know what I look like", and five mistakes allowed. **Not done:** how the Gaelic sounds. That needs a Gaelic speaker, and it stays an open point. |
 | 5. Page 14 | Beef or lamb is back. **Not done:** the cooking. Whoever makes this paper has no kitchen. The page says so, and the publisher is told at delivery that one evening with a skewer would mend it. |
 | 6. Page 5 | Done: "the boat that took them", "ship's boys", July 1727, one Adriaan fewer. |
@@ -59,4 +59,6 @@ It passes: 8 overall, no page under 7. Page 13 stood exactly on 7. Everything th
 
 **The smaller points.** The cap on the front fades out under the headline, and the teasers are larger. Little York is explained. "Simpson asked the man". Page 7 has a small section of the mine, and its dash stands at the end of a line. Story 9 on the map has a line to its number, and the stories are almost a point larger. "A crow called War", and the star was orange or red in the 1840s. "By Dawson's reckoning". The Geminids say what can be seen. The explanation on page 16 is set in the reading letter. The black peg on page 15 is a hook now, and number 7 is cream.
 
-**The cover line.** Review 1 had asked for "the same books" and was not answered, which was a mistake.
+**The cover line.** Review 1 had asked for "the same books" and was not answered, which was a mistake. Three cold readers preferred "their books", but it says more than we know: he had read Spencer and Gillen, who did not measure him. The cover now says: "He had read the same books they had." The three readings are in cold-read-7.md.
+
+**Page 6.** The headline is now "One miner did not come up. So they knocked." The reviewer's own line ("Nine knocks asked …") pulled readers in but made them stop at "knocks asked".
