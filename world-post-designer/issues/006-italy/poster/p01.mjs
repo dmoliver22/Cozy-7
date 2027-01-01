@@ -10,7 +10,7 @@ export default [
   rule(10, 401, 312, { thickness: 1.2 }),
   set(['He did not know his', 'own name. Two', 'wives came to fetch', 'him home. [red]4[/]'], 10, 406, 77, 50, 24.8, { leading: 1.12 }),
   set(['The soldiers threw', 'the stone as far as', 'they could. Then', 'she took it. [red]7[/]'], 88.5, 406, 77, 50, 24.8, { leading: 1.12 }),
-  set(['The leader of the', 'strike was fourteen.', 'She wore a big', 'red bow. [red]10[/]'], 166.5, 406, 77, 50, 24.8, { leading: 1.12 }),
+  set(['The leader of the', 'strike was fourteen.', 'She wore a red', 'ribbon. [red]10[/]'], 166.5, 406, 77, 50, 24.8, { leading: 1.12 }),
   set(['She had run out of', 'paper. So she wrote', 'her whole life on', 'a bed sheet. [red]11[/]'], 244, 406, 78, 50, 24.8, { leading: 1.12 }),
   note(['The chain is ours, drawn from what the newspapers reported in June 1989.'], 10, 457.2, 312, 7, { size: 12.4 }),
 ];

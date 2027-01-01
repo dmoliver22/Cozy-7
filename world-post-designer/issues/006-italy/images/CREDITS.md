@@ -1,3 +1,34 @@
+# Issue 006 · Italy, made again (Poster design): pictures
+
+Everything below is out of copyright by age (Italy: the maker's life and seventy years, plain photographs seventy years from the year they were made; the USA: published before 1931, or free at home before 1996), openly licensed, or drawn by The World Post. The drawings are made by the script of the same number in ../art/.
+
+| Page | File | What it is | From |
+|---|---|---|---|
+| 1 | n01-chain | a chain and a padlock | drawn by us |
+| 2 | n02-days, n02-card | 743 links; the words of her card in our lettering | drawn by us |
+| 3 | n03-breeches | seven pairs of waxed breeches on a line | drawn by us |
+| 4 | n04-prison, n04-passport | the two portraits that stood side by side in Mundo Argentino, Buenos Aires, 21 November 1934, p. 70; enlarged, the screen of the old print left as it is, printed in ink and cream | archive.org/details/RevistaMundoArgentino_1244. Italian identity photographs of the 1920s, long free in Italy and in Argentina |
+| 5 | n05-grasso | Manetto Ammannatini, the Fat Woodcarver, as imagined by an engraver in 1820; the lines only, without the stains of the paper | frontispiece of the Novella del Grasso legnajuolo, Florence 1820; Getty Research Institute, archive.org/details/novelladelgrasso00more; public domain |
+| 6 | n06-smear | four fingers of ink | drawn by us |
+| 6 | n06-column | the right edge of the sheet about the punishment of the two men; cropped, printed in ink | Wellcome Collection 1999i, CC BY 4.0: cropped and printed in one colour |
+| 7 | n07-stone | a stone; the heads of the soldiers | drawn by us |
+| 8, 9 | n08-italy, n09-italy | the coast and the land border of Italy | Natural Earth, public domain; redrawn by us |
+| 9 | n09-crown | a crown on a cushion | drawn by us |
+| 10 | n10-strike | the strike of the piscinine, drawn from life by Achille Beltrame (1871-1945); the picture only, colours as printed | La Domenica del Corriere, 29 June 1902, front page; public domain |
+| 10 | n10-general | "The General", one of the strikers; photograph "fot. Treves" | L'Illustrazione Italiana, 6 July 1902, p. 9; archive.org; public domain |
+| 11 | n11-sheet | a sheet with red bows. It is not Clelia Marchi's, which belongs to the Archivio Diaristico Nazionale | drawn by us |
+| 12 | n12-latini, -oxcart, -cart, -birth, -ernesto, -lucia, -king | seven votive paintings, 1843 to 1895; colours kept, the two darkest made a little lighter; the edges of three and the top and foot of a fourth cropped | Wellcome Collection, London, works ubxcptqh, pxyfqj2j, rcu67arc, wwtbhsje, vkuyhr72, r7apu9yc, szgu8wq5; Public Domain Mark |
+| 13 | n13-brooms | brooms over a low wall | drawn by us |
+| 14 | n14-supper | the supper of 22 October 1554, about life size | drawn by us |
+| 15 | n15-board, n15-letters | eight riddles in pictures; the letters are the paper's own | drawn by us |
+| 16 | n16-wings | a man under wings of twenty varas, to scale | drawn by us |
+
+No flag, emblem, coin or banknote is shown, no photograph made in Italy after 1956, and no object photographed in an Italian state or town museum.
+
+---
+
+The list below belongs to the first version of this issue (Society design). Its pictures stay in this folder and are no longer sent to the designer.
+
 # Issue 006 · Italy — picture credits
 
 Every picture in this folder meets the paper's rule. Each is one of these:

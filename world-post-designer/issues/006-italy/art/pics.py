@@ -23,12 +23,19 @@ if want('n05'):
     save(duo(a, 84, 184, WHITE), 'n05-grasso', 86)
 # page 6: the right edge of the old print of the execution (Wellcome Collection 1999i, CC BY 4.0)
 if want('n06'):
-    a = Image.open(f'{SRC}/dl-D/w_1999i.jpg').convert('L'); c = a.crop((5170, 110, 6790, 5010)); c = c.resize((int(c.width * .78), int(c.height * .78)), Image.LANCZOS); save(duo(c, 48, 206, WHITE), 'n06-column')
+    a = Image.open(f'{SRC}/dl-D/w_1999i.jpg').convert('L'); c = a.crop((5170, 110, 6790, 110 + round(4900 * .9655))); c = c.resize((int(c.width * .78), int(c.height * .78)), Image.LANCZOS); save(duo(c, 48, 206, WHITE), 'n06-column')
+# page 10: La Domenica del Corriere, 29 June 1902, front page, drawn by Achille Beltrame (Google scan); the picture only, colours as printed
+if want('n10') or want('c10'):
+    a = Image.open(f'{SRC}/dl-X/dc0398.jpg').convert('RGB').crop((172, 3590, 5625, 7935)); a = a.resize((3000, round(a.height * 3000 / a.width)), Image.LANCZOS); save(a, 'n10-strike', 88)
 # page 10: the strike of the errand girls, L'Illustrazione Italiana, 6 July 1902, pp. 8-10 (Internet Archive); photographs "fot. Treves", drawings R. Salvadori; enlarged, the screen of the old print left as it is
 if want('n10'):
     def page(n):
         g = Image.open(f'{SRC}/dl-E/ill27/RAV0070589_1902_00027_0{n}.jpg').convert('RGB').split()[1]; f = np.asarray(g, float); bg = np.asarray(g.resize((g.width // 12, g.height // 12), Image.BOX).filter(ImageFilter.MaxFilter(41)).filter(ImageFilter.GaussianBlur(14)).resize(g.size, Image.BICUBIC), float)
         return Image.fromarray(np.clip(f / bg * 240, 0, 255).astype(np.uint8))
     P = {n: page(n) for n in ('08', '09', '10')}
-    for name, n, box, k, lo, hi, ga in (('n10-breakfast', '08', (231, 1368, 1091, 1988), 2.6, 26, 226, .92), ('n10-general', '09', (151, 1191, 505, 1932), 2.4, 20, 215, .92), ('n10-corporal', '08', (1149, 1375, 1545, 2005), 2.4, 24, 220, .92), ('n10-ring', '09', (136, 182, 974, 792), 2.2, 22, 226, .92), ('n10-fight', '10', (112, 1088, 812, 1998), 2.0, 30, 236, 1.0), ('n10-box', '08', (265, 228, 850, 1130), 2.0, 30, 236, 1.0), ('n10-rest', '08', (945, 205, 1548, 1128), 2.0, 30, 236, 1.0)):
+    for name, n, box, k, lo, hi, ga in (('n10-general', '09', (151, 1191, 505, 1899), 2.4, 16, 190, .72),):
         c = P[n].crop(box); c = c.resize((int(c.width * k), int(c.height * k)), Image.LANCZOS).filter(ImageFilter.UnsharpMask(2.2, 60, 2)); save(duo(c, lo, hi, WHITE, gamma=ga), name, 87)
+# page 12: seven painted thanks, Wellcome Collection, London, all Public Domain Mark (ubxcptqh, pxyfqj2j, rcu67arc, wwtbhsje, vkuyhr72, r7apu9yc, szgu8wq5); colours kept, the two dark ones made a little lighter
+if want('n12'):
+    for name, f, box, w, ga in (('n12-latini', 'dl-X/latini_full.jpg', None, 2000, .9), ('n12-oxcart', 'dl-F/oxcart1848.jpg', None, 1000, .92), ('n12-king', 'dl-F/paladino.jpg', None, 1300, .68), ('n12-birth', 'dl-F/childbirth1871.jpg', (48, 50, 2340, 1745), 1050, 1), ('n12-ernesto', 'dl-F/jagovaggi1866.jpg', (0, 20, 2232, 2400), 800, 1), ('n12-cart', 'dl-F/textilecart.jpg', (84, 88, 2322, 1462), 1000, .72), ('n12-lucia', 'dl-F/manconi.jpg', 'lucia', 1000, 1)):
+        a = Image.open(f'{SRC}/{f}').convert('RGB'); box = (0, round(a.height * .034), a.width, round(a.height * .034 + a.width / 1.39704)) if box == 'lucia' else box; a = a.crop(box) if box else a; a = a.resize((w, round(a.height * w / a.width)), Image.LANCZOS); save(Image.fromarray((255 * (np.asarray(a, float) / 255) ** ga).round().astype(np.uint8)), name, 88)
