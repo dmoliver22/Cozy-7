@@ -18,5 +18,5 @@ export default [
   set(['“All the small stars around', 'her are her children.”'], 18, 288, 200, 38, 45, { color: CREAM, leading: 1.08 }),
   note('What the Boorong told William Stanbridge', 18, 326, 200, 8, { size: 12, weight: 700, color: CREAM }),
   text(T, 18, 346, 296, 112, 3, { size: 16, leading: 1.36, color: CREAM, gutter: 7 }),
-  note('NASA, ESA, N. Smith (University of California, Berkeley), and The Hubble Heritage Team (STScI/AURA). Darkened at the edges. The colours stand for different gases. The small stars that the Boorong meant lie outside this picture.', 18, 454.5, 296, 10, { size: 9.6, color: CREAM }),
+  note('NASA, ESA, N. Smith (University of California, Berkeley), and The Hubble Heritage Team (STScI/AURA). Darkened at the edges. The colours stand for different gases. The small stars that the Boorong meant lie outside this picture.', 18, 452.5, 296, 10, { size: 9.6, color: CREAM }),
 ];

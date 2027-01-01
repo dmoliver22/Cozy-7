@@ -16,7 +16,7 @@ const T = [
 export default [
   fol('Bonnievale, Western Australia, March 1907'),
   pic('k07-five', 10, 18, 230, 184),
-  set(['“Give me', 'a big hammer,', 'and tobacco', '—in a bottle,', 'because', 'otherwise it', 'would be', 'all wet.”'], 246, 17, 76, 112, 36.5, { leading: 1.07 }),
+  set(['“Give me', 'a big hammer,', 'and tobacco—', 'in a bottle,', 'because', 'otherwise it', 'would be', 'all wet.”'], 246, 17, 76, 112, 36.5, { leading: 1.07 }),
   note(['Modesto Varischetti, in a letter from the flooded mine'], 246, 130, 76, 13, { size: 11.6, weight: 700, color: INK }),
   note(['From the left: the diver John Curtis; the diver Tom Hearne; the inspector of mines; the diver Frank Hughes; his helper. Photograph, 1907: State Library of Western Australia.'], 246, 176, 76, 27, { size: 11, color: INK }),
   set('Knock knock knock knock knock knock knock knock knock knock', 10, 212, 312, 17, 33.4, { color: RED }),
