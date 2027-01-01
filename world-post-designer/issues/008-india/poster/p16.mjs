@@ -38,7 +38,7 @@ export default [
   text(['Every story comes from a record you can look up. Some were written long afterwards; some give one side. If you read only one, make it number 12.'], 74, 287.5, 142, 16.5, 1, { size: 12.2, leading: 1.3, gap: 0, indent: false }),
   ...LIST,
   text(['Pictures'], 117, YP, 98, 7, 1, { size: S, leading: LD, gap: 0, indent: false, weight: 700, color: RED }),
-  text(['3: Binodini, from her book of 1914. 4: Pillai, from his diary, 1904. 5: NASA. 8, 9: borders from Natural Earth, drawn as India claims them; the word in Rozha One. 10: NASA, Expedition 74. 11: J. A. Atkinson, in Broughton, 1813, Wellcome Collection. 12: from his book. 15, 16: the Archaeological Survey of India, 1906. The other drawings are ours.'], 117, YP + 5.2, 98, 465 - YP - 5.2, 1, { size: S, leading: LD, gap: .3, indent: false, hyphens: false }),
+  text(['1, 4: Pillai, from his diary, 1904. 3: Binodini, from her book of 1914. 5: NASA. 8, 9: borders from Natural Earth, drawn as India claims them; the word in Rozha One. 10: NASA, Expedition 74. 11: J. A. Atkinson, in Broughton, 1813, Wellcome Collection. 12: from his book. 15, 16: the Archaeological Survey of India, 1906. The other drawings are ours.'], 117, YP + 5.2, 98, 465 - YP - 5.2, 1, { size: S, leading: LD, gap: .3, indent: false, hyphens: false }),
   set(['Answers to page 15'], 224, 286.6, 98, 12, 26, { leading: 1.0 }),
   note('The rock', 224, 302, 98, 7, { size: 13, color: RED, weight: 700 }),
   text(['His name begins the last long line, at the left: de-va-di-ne na-ma, “Devadinna by name”.'], 224, 308.5, 98, 14, 1, AT),
@@ -49,5 +49,5 @@ export default [
   note('The diamond', 224, 422, 98, 7, { size: 13, color: RED, weight: 700 }),
   text(['2,000, 500, 200, 50 and 10: 2,760 rupees.'], 224, 428.5, 98, 14, 1, AT),
   note('The lie', 224, 443, 98, 7, { size: 13, color: RED, weight: 700 }),
-  text(['Number 5: 57 notes were missing.'], 224, 449.5, 98, 14, 1, AT),
+  text(['Number 5: 57 notes were missing that night.'], 224, 449.5, 98, 14, 1, AT),
 ];

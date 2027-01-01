@@ -8,7 +8,7 @@ export default [
   set(['Nine messages,', 'by rocket, leaf', 'and pigeon.'], 186, 107, 56, 34, 25, { leading: 1.1 }),
   note('Without the dot, adhiyau. With it, amdhiyau.', 10, 153, 184, 7, { size: 12.6, color: RED, weight: 700 }),
   ...story(0, 10, 161.5, 184, 66, 15, { columns: 2, gutter: 8 }),
-  set(['[red]2[/]  Naigaon, 1868'], 10, 248, 184, 9, 21),
+  set(['[red]2[/]  Naigaon, 1868: a letter about two lovers'], 10, 248, 184, 9, 21),
   set(['“Now I am sending both of them to you.', 'What else to write?”'], 10, 256.5, 190, 28, 33, { color: RED, leading: 1.08 }),
   text(V[1][2], 10, 283, 184, 86, 2, { size: 15, leading: 1.32, gap: 0, gutter: 8 }),
   set('“That which I ask of you in exchange is gold, silver, corals and scarlet cloth.”', 27, 377, 194, 9, 17, { align: 'center' }),

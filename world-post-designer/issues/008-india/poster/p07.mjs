@@ -8,7 +8,7 @@ const A = [
 ];
 const B = [
   'A gosavi is a wandering holy man. So whose father was coming? They were still puzzling over it the next morning, when her husband stood at the door.',
-  'He had been praying, he said, and was told to go. So he had wired: “Go, says Father. Coming.” Say it fast, and you hear the name. But who in a telegraph office, she wrote, thinks of God, or of his messages? Twelve hours later, and she would have been gone.',
+  'He had been praying, he said, and was told to go. So he had wired: “Go, says Father. Coming.” Say it fast, and you almost hear the name. But who in a telegraph office, she wrote, thinks of God, or of his messages? Twelve hours later, and she would have been gone.',
   'Some days later he gave her until half past five to make up her mind. She went with him, and took her own kitchen and her own gods. He lived in rooms of his own and came to her table to eat. A year or so later, in her own time, she became a Christian too. They filled the house with other people’s children.',
   'One night near the end he woke her at three. “I have given you a great deal of trouble until today,” he said. “Forgive me.” He died in May 1919. When I meet him in heaven, she used to say, the first thing I shall do is quarrel with him, and properly.',
   'She wrote it all down. She could hardly manage a pen, a playwright told a packed theatre in 1935: much of the book was written with the end of a matchstick.',

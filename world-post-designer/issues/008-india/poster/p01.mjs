@@ -11,5 +11,5 @@ export default [
   set(['There is a moon in here', 'almost as wide as this', 'page. [red]Page 5[/]'], 10, 410, 104, 54, 27, { leading: 1.12 }),
   set(['Why did one soldier', 'always eat alone?', '[red]Page 11[/]'], 124, 410, 88, 54, 27, { leading: 1.12 }),
   pic('n01-face', 220, 410, 38.5, 55),
-  set(['The governor', 'announced', 'a victory. This', 'man knew', 'better. [red]Page 4[/]'], 262, 410, 60, 55, 24, { leading: 1.1 }),
+  set(['The governor', 'announced', 'a victory. This', 'man had his', 'doubts. [red]Page 4[/]'], 262, 410, 60, 55, 24, { leading: 1.1 }),
 ];
