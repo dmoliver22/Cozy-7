@@ -18,7 +18,7 @@ Everything below is free in India and in the United States, or drawn by The Worl
 | 10 | n10-set | a television set, no maker’s mark | drawn by us |
 | 11 | n11-camp | “A Bazar in Seendhiya’s Camp”, coloured plate, J. A. Atkinson; turned upright, the upper edge cropped, the yellow cast of the scan lifted evenly, seven brown spots of damp in the sky taken out, its own colours | T. D. Broughton, Letters Written in a Mahratta Camp, London 1813; Wellcome Collection b22011389, Public Domain Mark |
 | 12 | n12-rassul | Ghulam Rassul Galwan, photograph, maker not named; the free scan is pure black and white, without greys: enlarged twice, its jagged edges rounded and cut back to pure black and white, nothing redrawn; specks of dust and the printed caption taken out | Servant of Sahibs, Heffer, Cambridge 1923, frontispiece; archive.org/details/dli.ernet.523542; published before 1931 |
-| 12 | n12-hand | two lines of his handwriting; specks taken out | the same book, printing of 1924, p. xviii; archive.org/details/in.ernet.dli.2015.173801 |
+| 12 | n12-hand | two lines of his handwriting; enlarged, specks taken out and the jagged edges of the scan rounded like the portrait’s, nothing redrawn | the same book, printing of 1924, p. xviii; archive.org/details/in.ernet.dli.2015.173801 |
 | 13 | n13-bicycle | a heavy Indian roadster with a basket, pots, a folded towel, flags and a bell; in proportion | drawn by us |
 | 14 | n14-sweets | twenty rosogollas and four Lady Cannings in a dish | drawn by us |
 | 14 | n14-name | the dish’s name in Bengali, যেমন তেমন, set as outlines | Tiro Bangla, Tiro Typeworks, SIL Open Font License 1.1 |
