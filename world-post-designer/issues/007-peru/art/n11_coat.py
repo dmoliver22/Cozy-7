@@ -17,10 +17,10 @@ def off(p, k):      # the line k mm inside the coat's edge
     return q
 inner = []
 for k, w, c in ((3.2, 1.9, RED), (5.6, .7, INK), (7.6, .9, RED)):
-    q = off(R_, k); inner += [line(q, w, c), line(mir(q, cx), w, c), line([(x, y - k) for x, y in hem], w, c)]
-o.append(clip('c', R_ + hem + L_[::-1] + neck, inner))
+    q = off(R_, k); q = [(q[0][0] - (q[3][0] - q[0][0]) * 2.2, q[0][1] - (q[3][1] - q[0][1]) * 2.2)] + q; inner += [line(q, w, c), line(mir(q, cx), w, c), line([(x, y - k) for x, y in hem], w, c)]
 # the collar
-for k, w, c in ((3.6, 2.2, RED), (6.8, .8, INK)): o.append(line([(x, y + k) for x, y in neck], w, c))
+for k, w, c in ((3.6, 2.2, RED), (6.8, .8, INK)): p = [(x, y + k) for x, y in neck]; a, b = p[0], p[3]; z = (a[0] - (b[0] - a[0]) * 1.4, a[1] - (b[1] - a[1]) * 1.4); inner.append(line([z] + p + [(2 * cx - z[0], z[1])], w, c))
+o.append(clip('c', R_ + hem + L_[::-1] + neck, inner)); o.append(shape(R_ + hem + L_[::-1] + neck, 'none', INK, 1.6))      # the edge lies over the ends of the braids
 # the opening and the silk cord, laced from side to side
 y0, y1 = 31, 346; o.append(line([(cx, y0), (cx, y1)], .7, INK)); n = 21; st = (y1 - y0 - 8) / (n - 1)
 for i in range(n):

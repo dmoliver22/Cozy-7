@@ -17,7 +17,7 @@ export default [
   set(['His brother’s war lasted five months.', 'It cost him forty years.'], 10, 18, 312, 48, 57, { leading: 1.06 }),
   text(P, 10, 67, 312, 207, 3, { size: 15.7, leading: 1.355, indent: true, gutter: 7.5 }),
   pic('n06-strokes', 10, 288.5, 312, 170),
-  note('1781', 10, 284.2, 24, 7, { size: 13, weight: 700, align: 'center' }), note('1813', 10 + 4.5 * 312 / 14 - 12, 455, 24, 7, { size: 13, weight: 700, align: 'center' }), note('1822', 322 - 312 / 28 - 11, 455, 22, 7, { size: 13, weight: 700, align: 'center' }),
+  note('1781', 10, 283, 24, 7, { size: 13, weight: 700, align: 'center' }), note('1813', 10 + 4.5 * 312 / 14 - 12, 455, 24, 7, { size: 13, weight: 700, align: 'center' }), note('1822', 322 - 312 / 28 - 11, 455, 22, 7, { size: 13, weight: 700, align: 'center' }),
 note('One stroke for every year from 1781 to 1822. In 1813 a friend arrives.', 10, 273, 312, 10, { size: 15, weight: 700 }),
   pic('n-bead', 197.4, 364.5, 4, 4),      // one of the ten lost beads (page 15)
 ];

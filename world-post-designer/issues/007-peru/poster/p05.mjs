@@ -21,6 +21,6 @@ export default [
   text(P.slice(0, CUT), 18, 76, 92, 32 * LN + 2, 1, T), text(P.slice(CUT), 18, 76 + 33 * LN, 92, 462 - 76 - 33 * LN, 1, T),      // one empty line before the professor: the first part is 32 lines long
   pic('n05-wings', 114, 76, 202, 307),
   set(['“By my wit I could have flown over the heights,', 'if envious poverty did not hold me down.”'], 118, 394, 196, 32, 27, { color: CREAM, leading: 1.14 }),
-  note('He copied that, in Latin, from a famous book of emblems, and set it under this picture of himself. One hand lifts a pair of wings. The other holds a stone.', 118, 424, 192, 30, { size: 15, color: CREAM, leading: 1.34 }),
+  note('He copied that, in Latin, from a book of emblems, and set it under this picture of himself. One hand lifts a pair of wings, the other holds a stone.', 118, 424, 192, 30, { size: 15, color: CREAM, leading: 1.34 }),
   pic('n-bead', 186.0, 305.0, 4, 4),      // one of the ten lost beads (page 15)
 ];

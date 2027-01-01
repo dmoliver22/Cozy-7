@@ -361,3 +361,6 @@ Every tone in a drawing is a mix of the ink and the cream, or the one red. Brown
 17. **Plan the leaves as well as the spreads.** Know what is printed on the back of every page, above all of one that asks to be held up to the light.
 18. **One great picture in every issue, chosen first,** a whole page that makes people stop talking. And one puzzle that takes ten minutes.
 19. **A warning from the builder is true until the last word of the box has been read in the proof.** Two puzzle answers had dropped off the foot of page 16, and the column looked full.
+20. **Lay every retouch over the scan before it goes in.** A white box meant for a pencil line had cut a curl from Clorinda Matto's hair, and two reviewers, a fact checker and I all looked past it.
+21. **The last reader gets only the eye.** No stories, no facts: sixteen pages, whole and in enlarged quarters, with a list of places to look at and leave to hunt. It found what four careful readings had not.
+22. **A headline that wins the cold read still has to win in the archive.** "He carried his brother's bed to war" scored 8 and 9; at his trial he had denied it.

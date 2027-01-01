@@ -49,7 +49,7 @@ export default [
   ...LIST,
   text(['Pictures'], 117, YP, 98, 7, 1, { size: S, leading: LD, gap: 0, indent: false, weight: 700, color: RED }),
   text(['2: M. R. Wright, The Old and the New Peru, 1908; E. G. Squier, Peru, 1877. 3: a booklet of 1925, University of North Carolina. 4: M. A. Fuentes, Lima, 1866. 5: Cárdenas, traced. 7: E. E. Vidal, 1820, Getty. 8, 9: borders from Natural Earth, places from GeoNames (CC BY 4.0). 14: El Perú Ilustrado, 1887; Gorriti, Veladas literarias, 1892 (T. del Castillo, P. Ross). 15: Paz Soldán. 16: the Survey. The other drawings are ours.'], 117, YP + 5.2, 98, 465 - YP - 5.2, 1, { size: S, leading: LD, gap: .3, indent: false, hyphens: false }),
-  set(['Answers to page 15'], 224, 260.5, 98, 12, 26, { leading: 1.0 }),
+  set(['Answers to page 15'], 224, 259.6, 98, 12, 26, { leading: 1.0 }),
   text(ANS, 224, 271, 98, YA - 271 + .8, 1, AT),
   set(['“Dearest of my life”, the letter began.', 'It was one spy warning another.'], 224, YA - 2.2, 98, 14, 16.6, { leading: 1.1 }),
   text(BOQUI, 224, YA + 11.8, 98, 465 - YA - 11.8, 1, AT),

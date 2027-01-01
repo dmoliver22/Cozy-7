@@ -9,7 +9,7 @@ export default [
   set(['Hold this sheet', 'up to the light.'], 18, 275, 296, 98, 122, { align: 'center', color: CREAM, leading: 1.0 }),
   set(['You will see what was in it. Page 2 tells you why.'], 18, 381, 296, 14, 30, { align: 'center', color: CREAM }),
   rule(10, 404, 312, { thickness: 1.2 }),
-  set(['A friar begged a ship’s', 'captain to save his dying', 'friend, and got', 'one egg. [red]Page 7[/]'], 10, 409, 101, 56, 27.5, { leading: 1.08 }),
+  set(['A friar begged a ship’s', 'captain to save his dying', 'friend, and got one egg.', '[red]Page 7[/]'], 10, 409, 101, 56, 27.5, { leading: 1.08 }),
   set(['Twenty-two men in a', 'sunken submarine took', 'a vote: wait for help,', 'or swim? [red]Page 10[/]'], 115, 409, 103, 56, 27.5, { leading: 1.08 }),
   set(['Her husband was only', 'the president. She gave', 'the orders. [red]Page 12[/]'], 221, 409, 101, 56, 27.5, { leading: 1.08 }),
 ];

@@ -13,7 +13,7 @@ const P = [
 ];
 export default [
   fol('Arequipa, 1834. A Sunday in May'),
-  flood(10, 18, 312, 447, RED),
+  flood(10, 18, 312, 446.7, RED),
   set(['The mob was hunting for a woman.', 'Nobody looked twice at the priest.'], 18, 24, 296, 46, 52, { color: CREAM, leading: 1.1, align: 'center' }),
   pic('n12-hat', 10, 74, 312, 391),
   text(P, 46, 213, 240, 248, 3, { size: 16.4, leading: 1.36, indent: true, color: CREAM, gutter: 7 }),

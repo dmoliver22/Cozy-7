@@ -8,7 +8,7 @@ R_ = smooth([(cx + x, y) for x, y in cl], 10, False); o.append(shape(R_ + [(cx -
 o.append(blob([(cx - 30, 62), (cx + 30, 62), (cx + 29, 84), (cx + 20, 104), (cx, 112), (cx - 20, 104), (cx - 29, 84)], INK))
 for s in (-1, 1): o += [blob([(cx + s * 13 - 8, 79), (cx + s * 13, 75.2), (cx + s * 13 + 8, 79), (cx + s * 13, 82)], CREAM, k=8), circ(cx + s * 13 + 4.1, 78.6, 2.9, INK)]
 # the collar of the cloak, turned up
-for s in (-1, 1): o.append(shape([(cx + s * x, y) for x, y in smooth([(2, 122), (14, 108), (34, 84), (43, 80), (50, 97), (44, 112), (26, 128), (8, 138)], 8)], INK, GREY, .9))
+for s in (-1, 1): o.append(shape([(cx + s * x, y) for x, y in smooth([(2, 122), (14, 108), (34, 84), (43, 80), (50, 97), (44, 112), (26, 126), (8, 135.6)], 8)], INK, GREY, .9))
 # the hat: a low round crown and a very wide brim
 o.append(shape(smooth([(cx - 37, 52), (cx - 38, 30), (cx - 30, 13), (cx, 7), (cx + 30, 13), (cx + 38, 30), (cx + 37, 52)], 12), INK)); o.append(blob([(cx - 112, 47), (cx - 80, 41), (cx - 36, 45), (cx, 47), (cx + 36, 45), (cx + 80, 41), (cx + 112, 47), (cx + 92, 59), (cx + 46, 68), (cx, 71), (cx - 46, 68), (cx - 92, 59)], INK, GREY, .9))
 o.append(curve([(cx - 38, 43), (cx, 47), (cx + 38, 43)], 3.2, GREY))

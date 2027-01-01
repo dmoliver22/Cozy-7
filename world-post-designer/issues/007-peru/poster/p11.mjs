@@ -1,7 +1,7 @@
 import { fol, set, text, note, pic, RED, INK } from '../../../scripts/poster-kit.mjs';
 // VOICE. The Inca Garcilaso de la Vega (Cusco 1539 to Cordoba 1616). Comentarios reales, Lisbon 1609, V 29 (the finger; text of 1609), IX 17 (the oxen), IX 30 (the asparagus); Historia general del Peru, Cordoba 1617, VII 2 (the wedding), VII 5 (the coat), VIII 17 (the mother; Paita). Read on the page scans of the Lima edition of 1918-1919: vol. 3 pp. 51, 52, 82, 83; vol. 6 pp. 9-12, 21, 171, 172. English ours, shortened; every cut inside a passage is marked with three dots. Notes: research_notes/new-look/E, story 2.
 // Not to say: that a portrait of him exists; that he was there when the mother shouted (he had it from Juan Arias Maldonado and others).
-const HEAD = [['The coat', 42, 133], ['The asparagus', 42, 272], ['The emperor’s finger', 176, 133], ['The man who died of gladness', 176, 243]];
+const HEAD = [['The coat', 42, 138], ['The asparagus', 42, 272], ['The emperor’s finger', 176, 138], ['The man who died of gladness', 176, 243]];
 const P = [
   ['Don Pedro de Cabrera was the fattest man I have seen, there or here [Peru or Spain], above all in the belly. … A Black man, my father’s slave, a fine tailor, was making him a leather coat, trimmed with many gold braids. … Three boys came into the master’s room, and I with them, all of us ten or eleven years old, and we found the coat on a table, closed in front with a silk cord. Seeing it so wide, and being naughty boys, all four of us got into it and stood against its walls, and in the middle there was still room for another boy of our size.'],
   ['In the year 1555 or 1556 … they sent my father three stalks of asparagus. … They were beautiful; two were as thick as the fingers of a hand, and longer than a third of a yard. … My father had them cooked in his own room … before the seven or eight gentlemen who were dining at his table. … He shared out the two longest, a mouthful for each man, and took the third for himself, and asked them to forgive him. … They ate the asparagus with more joy and ceremony than if it had been the phoenix; and although I waited at table, and had everything brought, not a bite of it came to me.'],
@@ -9,7 +9,7 @@ const P = [
   ['They arrested all those of mixed blood in Cusco who were twenty or older [for plotting]. … An Indian woman went to see her son in prison … and said to him in a loud voice: “I know that they are going to torture you. Bear it like an honest man, and accuse nobody.” … She cried … that if they meant to kill the sons, they should kill the mothers too, for having borne them. … The viceroy, seeing that she was right, gave up his plan. … But he gave them another death, longer and more painful: he banished them.',
     'One of them was Juan Arias Maldonado. … He was in exile in Spain for more than ten years. … At last they gave him leave to go to Peru, for three years. … When he came to Paita, which is where Peru begins, from pure gladness at seeing himself in his own country he died within three days.'],
 ];
-const T = { size: 16, leading: 1.34, indent: true, gutter: 6.5 }, BOX = [[143.5, 125], [282.5, 138], [143.5, 92], [253.5, 165]];
+const T = { size: 16, leading: 1.34, indent: true, gutter: 6.5 }, BOX = [[148.5, 122], [282.5, 138], [148.5, 92], [253.5, 165]];
 export default [
   fol('Cusco, about 1550. A boy is watching'),
   set(['The fattest man I ever saw had', 'a new coat. Four of us fitted inside.'], 10, 19, 312, 46, 56, { leading: 1.06 }),

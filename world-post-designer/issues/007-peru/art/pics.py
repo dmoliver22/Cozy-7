@@ -32,7 +32,7 @@ if want('n14g'):
 if want('n14'):
     a = Image.open(f'{SRC}/dl-P/crops/16_matto_de_turner.jpg').convert('L'); a = a.resize((a.width * 2, a.height * 2), Image.LANCZOS); f = np.asarray(a, float); yy, xx = np.mgrid[0:f.shape[0], 0:f.shape[1]]
     for x, y, r, dx, dy in HOLES: m = np.clip((r * 1.35 - np.hypot(xx - x, yy - y)) / (r * .35), 0, 1)[..., None][..., 0]; f = f * (1 - m) + np.roll(np.roll(f, dy, 0), dx, 1) * m
-    f[:170, :640] = 255; f[:60, 900:] = 255; f[700:, :40] = 255; f[150:330, 1260:] = 255; save(duo(Image.fromarray(f[30:].astype(np.uint8)), 30, 138, WHITE), 'n14-matto', 90)
+    f[:170, :555] = 255; f[:128, 555:640] = 255; f[:42, 640:900] = 255; f[:60, 900:] = 255; f[700:, :40] = 255; f[150:330, 1260:] = 255; save(duo(Image.fromarray(f[30:].astype(np.uint8)), 30, 138, WHITE), 'n14-matto', 90)
 # not used: "Arequipa and the Volcano of Misti", wood engraving, E. G. Squier, Peru, New York 1877 (archive.org, peruincidentsoft00squi); the sky and the foreground cropped
 if want('n04'):
     a = Image.open(f'{SRC}/dl-Z/squier_arequipa.jpg').convert('L').rotate(-90, expand=True); W, H = a.size      # the page lay on its side

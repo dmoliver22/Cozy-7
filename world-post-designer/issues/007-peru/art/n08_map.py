@@ -13,7 +13,7 @@ lake = ''.join(ring(p.exterior) for f in feats('ne_10m_lakes') if f['properties'
 from shapely.ops import transform, unary_union
 from shapely.geometry import box
 mm = lambda g: transform(lambda lo, la, *z: XY(la, lo), g)
-LABELS = unary_union([box(*b) for b in ((280, 179, 318, 189), (354, 141, 386, 151), (270, 206, 298, 216), (345, 312, 378, 322), (367, 389, 400, 399), (392, 299, 431, 309), (418, 411, 444, 421), (446, 404, 464, 421))])      # the rivers stop where the names stand
+LABELS = unary_union([box(*b) for b in ((280, 179, 318, 189), (354, 141, 386, 151), (270, 206, 298, 216), (345, 312, 378, 322), (367, 389, 400, 399), (392, 299, 431, 309), (418, 411, 444, 421), (446, 404, 464, 421), (272, 213, 308.5, 249))])      # the rivers stop where the names stand
 riv = []
 inner = mm(peru).buffer(-2.2)      # a river that is itself the border is left to the border
 for f in feats('ne_10m_rivers_lake_centerlines'):
@@ -63,7 +63,7 @@ def altar():     # the cloth, the candles, and under the cloth a small stone
     return o + [line([(0, -9), (0, -20)], 1.9, INK), line([(-3.6, -16.4), (3.6, -16.4)], 1.9, INK), blob([(-3.6, 13), (-4, 8), (-2.8, 5), (0, 3.8), (2.8, 5), (4, 8), (3.6, 13)], RED, CREAM, 1, 8), circ(-1.3, 7.6, .6, CREAM), circ(1.3, 7.6, .6, CREAM)]
 def hat():       # a soldier's hat and sword; under the brim, a pair of scissors' work: a lock of hair
     br = [(-22, 3), (-14, -1.6), (0, -2.6), (14, -3), (23, -6), (17, 3.6), (4, 7), (-10, 7.4)]; cr = smooth([(-10, 1), (-10.6, -8), (-7, -14), (0, -15), (7, -14), (10, -8), (10.4, .4)], 8, False)
-    o = [line([(-20, 16), (22, 9)], 2.6, INK), line([(-20, 16), (22, 9)], 1.3, CREAM), line([(13.6, 4.6), (16.2, 16)], 2.2, INK), circ(25.2, 8.5, 2.2, CREAM, INK, .9), line([(18, 9.8), (24, 8.7)], 2.4, INK)]
+    o = [line([(-20, 16), (22, 9)], 2.6, INK), line([(-20, 16), (22, 9)], 1.3, CREAM), line([(13.6, 4.6), (16.2, 16)], 2.2, INK), circ(25.2, 8.5, 2.5, INK), line([(18, 9.8), (24, 8.7)], 2.4, INK)]
     o += [blob(br, INK, CREAM, .9, 8), shape(cr + [(10.4, 1.6), (-10, 2.2)], INK, CREAM, .9), line([(-10.4, -.6), (0, .6), (10.4, -1)], 2.2, CREAM)]
     return o + [blob([(9, -2), (13, -12), (8, -22), (-3, -25), (4, -20), (5.6, -13)], CREAM, INK, .9, 8), line(smooth([(9, -3), (9.6, -12), (4.4, -20), (-1, -24)], 6, False), .7, INK)]
 def frame():     # the painting over the painting, lifted at the corner
