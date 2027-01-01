@@ -34,3 +34,47 @@
 
 ## Fact check 4 (4a pages 1 to 9, 4b pages 10 to 16), after the first review
 277 points, 3 WRONG, 18 STRETCHED, 15 UNCLEAR. All 36 are changed in the checkers' words or closer to the source. Three were old mistakes that the rewriting had brought back (who carried Savitribai Phule's letter; who wished to write Galwan's life; how long the child was ill): they now stand in the "not to say" lines of their pages.
+
+# Answers to the second independent review (8/10, passed narrowly)
+
+**The three repairs**
+1. *Lakshadweep.* Done. Eleven islands from the same map data, drawn as small rings because at this scale the land itself would not show, with the name beside them.
+2. *The portrait.* Done as advised: enlarged, softened slightly, cut back to pure black and white. Looked at on the whole page.
+3. *The farmer's question.* Done. The quotation ends at “Throw sand not water on the fire,”; the rest is in our words.
+
+**The ten changes**
+1. *A leader for page 9.* Done. The snake has a red headline over the story; the rocket is half as large again and flies clear of the map. Sera Badoli is cut to about 35 words. The snake's name, Miss Creepy, was in the cutting and is now printed.
+2. *The portrait and the handwriting.* Done. “His own hand” stands beside the two lines. The sentence about the traveller and his wife is shorter but stays: a reader is told that the English was cut and corrected, because the headline praises it.
+3. *The two words.* Done. The dish's name stands in Bengali letters and in ours, jemon temon, and her word for a menu, kramani. Both are read from the machine-read text of the book only; the page pictures of that volume are on a server we may not use. The owner is told.
+4. *The recipe.* Grams are in the recipe line, from her own table of weights. Nobody here can put the dish together or taste it, so the page does not say how it tastes, and page 16 says “translated, not made”.
+5. *Guwahati.* Done, close to the wording proposed.
+6. *Nagarwala.* Done: “The man who took the box comes home”. Bangladesh has its clause (from the debate in parliament two days later).
+7. *Page 13.* The story now opens with “Of course it’s not economic,” which answers the question; the reporter's own question is not printed in his book, so we do not invent one. The ride of 1,500 women stands large in cream. The text is shorter.
+8. *Her own words as headline.* Put to a fresh reader beside the old one; see cold-read-5.md.
+9. *The marriage in one size.* Done: one size on both pages, page 6 uses its right side, the telegram is twice as large. “The marriage went by post” is in. A red line at the head of page 7 tells the story so far.
+10. *Page 4.* Done: ladders, rags and the dead officer are out.
+
+**Plainly wrong or broken**
+- Pages 15 and 16: “The rock spells him Devadine.” The picture of his name was cut anew: the last sign is whole, the stray stroke gone. Page 6: the ring is whole and the ink leaves from inside the lip. Page 15: one currency; “Read straight across, it is nonsense” is out. Pages 2 and 3: no broken words in these columns. Binodini's caption is 11 points.
+- The code word: page 16 now says that we could not confirm it.
+
+**Page by page**
+- 1: three teasers in one size on four lines each. 2: both columns in one size, smaller tyre. 5: half a point larger. 8: more air under the word; sub-heads begin with capitals. 9: the feather is split at the edge and stands beside the pigeon's story; the telegraph key is wired to Imphal. 10: Pauta is out, the rest larger. 14: the top two sweets sit in the hollows.
+- 11, *the print 15 mm deeper*: not done. People stand close to both sides of the print, and a deeper box would have cut into them. The headline is larger instead.
+- 12, *cut the first long paragraph*: done; the first extract now begins at “Myself was servant to sahib.” under a red line that says what came before.
+- 13, *solid cream on red*: shorter, and broken by the large line.
+- *One size of body type*: nearer. The marriage is in one size; main stories are between 14 and 16.4 points; the small stories and the map are smaller.
+- *Address, price, barcode*: the owner has still to give them.
+- *One first-rate photograph of a person*: taken into the house rules for the next issue. Indian photographs that are free in both countries are older than 1941, and the ones we could open were printed without greys.
+
+## Fact check 5 and cold read 5, after the second review
+99 points, 0 WRONG, 5 STRETCHED, 5 UNCLEAR. All ten are changed. Page 7 "mostly by post" (he came to see her four times); Sera Badoli's quotation has its speaker and its beginning; the snake flew "elsewhere in India", and the cockerel made room for that; page 14 says that she gave the menu a Bengali name, not that there was none; page 13's headline ends with our own full stop, because her sentence goes on, and the whole of it stands in the text; page 4 says who ran and that some were wounded; page 12 says whose mother. The cold read and what was done with it: cold-read-5.md.
+
+## The eye-only check (visual-check.md)
+Three points that a reader would notice, all mended: page 9's top was crowded and its sea empty, so Sera Badoli's story now stands on the land below its post box, the snake has three lines of 44 points and the labels have air; the bicycle's pots and the child's seat have labels that point at them. Of the 31 smaller points these are done: the telephone's collar, the signs under the rock (each now under its own sign), the caption of the print on page 11 (under the picture), the straps of the basket, the air under “an inkpot.”, the handwriting (edges rounded like the portrait's), the calendar's rows, the pointer to the Line of Actual Control, the poppy seeds, the holes in the palm leaf (dark, or they look like islands), the seam in the tint, “12.30 in the afternoon”, the starts and gaps on page 2, the black panel, the red panel on page 3, the specks under the portrait on page 4, the two drops in the fold, the ground under the wheels, the almonds, the gaps on page 16, broken words on page 10, and seven lonely last words.
+Not done, with reasons:
+- Page 3, the chair leg that stops in mid-air: it stops there in the photograph of 1914.
+- Page 9, dot 4 has its number without its name: the heading “4 Sera Badoli” stands right below it on the same land.
+- Page 14, three sizes of type: 14.2 to 14.9 for the two stories, smaller for the calendar; it is a page of three things.
+- Page 1, the name ends 2 mm short of the panel: the title's size is the same in all ten issues.
+- The dark strip at the foot of four proofs: it is only in the proof pictures. Pages 4, 8, 12 and 16 of the print file are white to the last line.

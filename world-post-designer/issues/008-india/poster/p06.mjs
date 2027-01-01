@@ -18,7 +18,7 @@ export default [
   fol('Nagpur, in the early 1890s. A marriage in two telegrams'),
   pic('n06-inkpot', 10, 18, 322, 447, { fold: true }),
   set(['She gave', 'him their', 'last rupee', 'for rice.', 'He came', 'home with', 'an inkpot.'], 10, 19, 176, 200, 75, { leading: 1.05 }),
-  text(P.slice(0, 8), 10, 218, 170, 216, 2, { size: 16.4, leading: 1.36, indent: true, gutter: 7 }),
+  text(P.slice(0, 8), 10, 223, 170, 212, 2, { size: 16.4, leading: 1.36, indent: true, gutter: 7 }),
   set(['“Shall I', 'put the', 'inkpot on', 'to cook?”'], 222, 202, 100, 76, 44, { color: RED, leading: 1.07 }),
   text(P.slice(8), 222, 279, 92, 157, 1, { size: 16.4, leading: 1.36, indent: true }),
 ];

@@ -16,5 +16,5 @@ export default [
     'Then one day in Khedli a fire broke out, and the villagers ran for water. “Throw sand not water on the fire,” shouted an old farmer. Did they not remember? It had been on television. He could not read or write. They threw sand.',
     'A widow in Khedli was selling her wheat to the trader at 80 rupees for 100 kilos. She heard on the set that the government was paying 105. She decided to send it to market, and showed others the way.',
     'Then the year was up. A man in Ismailpur, in Bihar, compared it to a death in the family. Children said that their food had lost its taste. Their mothers were not all so sad. In the evenings they no longer had to go out looking for them.',
-  ], 37, 277, 218, 161, 3, { size: 15.3, leading: 1.34, gutter: 6, gap: 0 }),
+  ], 37, 277, 218, 161, 3, { size: 15.3, leading: 1.34, gutter: 6, gap: 0, hyphens: false }),
 ];

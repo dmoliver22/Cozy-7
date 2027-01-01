@@ -23,8 +23,8 @@ export default [
   fol('Leh, Ladakh. In his own voice'),
   pic('n12-rassul', 179, 81, 143, 383.5),
   set(['He knew a dozen', 'words of English.', 'So he wrote', 'a book in it.'], 10, 20, 206, 112, 73, { color: RED, leading: 1.04 }),
-  note('Ghulam Rassul Galwan led caravans for foreign travellers. One of them helped him to write his life. He had a dozen words of English, and learned more from talk, letters and a Bible. It took fourteen years. The traveller and his wife cut it, and corrected as little as they could. His mother told him that his great-grandfather had been a famous robber. Servant of Sahibs came out in Cambridge in 1923.', 224, 21, 98, 56, { size: 12, color: INK, leading: 1.36 }),
-  pic('n12-hand', 10, 133, 165, 28.4),
+  note('Ghulam Rassul Galwan led caravans for foreign travellers. One of them helped him to write his life. He had a dozen words of English, and learned more from talk, letters and a Bible. It took fourteen years. The traveller and his wife cut it, and corrected as little as they could. Galwan’s mother told him that his great-grandfather had been a famous robber. Servant of Sahibs came out in Cambridge in 1923.', 224, 21, 98, 56, { size: 12, color: INK, leading: 1.36 }),
+  pic('n12-hand', 10, 132.5, 165, 29.46),
   note('His own hand', 118, 153.5, 57, 7, { size: 12, color: INK, weight: 700, align: 'right' }),
   ...column(),
 ];

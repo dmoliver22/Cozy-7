@@ -4,8 +4,8 @@ import { fol, set, text, note, pic, rule, RED, INK } from '../../../scripts/post
 const P = [
   'It was evening in Pondicherry, a French town on the coast of south India, and some thirty officers, clerks and councillors were standing round Governor Dupleix. France was at war with England. And the next town along the coast, English Cuddalore, was his, he told them.',
   '“Have you heard the news, Ranga Pillai?” the governor’s wife called out joyfully to his chief agent. She had not spoken to him for a year.',
-  'Ananda Ranga Pillai had heard two kinds of news. In the morning the governor had told him that the town was taken. Madame had arranged it with her own spies. Then, three times that day, people who came in by road had told him another story. The English had been waiting. The army had thrown away its arms and run. Many had been robbed, and left with hardly a rag.',
-  'Now the governor had a new report. Yes, his men had been beaten last night. But this morning, in revenge, they had gone back and taken the town after all! A clerk had climbed onto the hospital roof and seen clouds of smoke through a telescope.',
+  'Ananda Ranga Pillai had heard two kinds of news. In the morning the governor had told him that the town was taken. Madame had arranged it with her own spies. Then, three times that day, people who came in by road had told him another story. The English had been waiting. The French had thrown away their arms and run. Some had been wounded, many robbed and left with hardly a rag.',
+  'Now the governor had a new report. Yes, his men had been beaten last night. But this morning, in revenge, they had gone back and taken the town after all! A clerk on the hospital roof had seen clouds of smoke through a telescope.',
   'He was still talking joyfully about his wife’s cleverness when two men came in from the army: Antony, who kept the horses, and a kettledrummer. Were our people in Cuddalore? the governor asked them. No, they said. They did not know where our people were.',
 ];
 const Q = [
@@ -18,7 +18,7 @@ export default [
   text(P, 10, 65, 106, 286, 1, { size: 16.2, leading: 1.38, indent: true }),
   set(['“Liar! how dare you', 'say such things?”'], 10, 350, 106, 26, 32, { color: RED, leading: 1.07 }),
   text(Q, 10, 378, 106, 87, 1, { size: 16.2, leading: 1.38, indent: true }),
-  pic('n04-pillai', 124, 66, 198, 248.8),
+  pic('n04-pillai', 124, 66, 198, 247.1),
   set(['“In half an hour there', 'would be a hundred', 'different reports.”'], 124, 321, 198, 62, 50, { color: RED, leading: 1.07 }),
   note('Ananda Ranga Pillai, on how far to trust the news', 124, 382, 198, 8, { size: 13, color: INK, weight: 700 }),
   rule(124, 395, 198, { thickness: .5 }),

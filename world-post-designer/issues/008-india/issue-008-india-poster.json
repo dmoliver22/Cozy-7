@@ -14,10 +14,10 @@
  "accent": "#B5121B",
  "pages": [
   {
-   "id": "gpgb3xauleq",
+   "id": "fguciizpdne",
    "blocks": [
     {
-     "id": "f57uwn0wld2",
+     "id": "i8uyeu1udln",
      "type": "masthead",
      "x": 10,
      "y": 10,
@@ -35,7 +35,7 @@
      "color": "ink"
     },
     {
-     "id": "43yfofiyld2",
+     "id": "5yc8sovndln",
      "type": "image",
      "x": 10,
      "y": 55.5,
@@ -56,7 +56,7 @@
      "naturalH": 16518
     },
     {
-     "id": "eku14q24ldn",
+     "id": "yluww2ckdm9",
      "type": "headline",
      "x": 135,
      "y": 63,
@@ -75,7 +75,7 @@
      "fit": false
     },
     {
-     "id": "bm7u6tugldn",
+     "id": "9oqk7i5wdm9",
      "type": "headline",
      "x": 135,
      "y": 254,
@@ -94,7 +94,7 @@
      "fit": false
     },
     {
-     "id": "mionrgqcldn",
+     "id": "98rmb713dm9",
      "type": "headline",
      "x": 135,
      "y": 302,
@@ -113,7 +113,7 @@
      "fit": false
     },
     {
-     "id": "ygbmcqr0ldn",
+     "id": "8a6o4bn7dm9",
      "type": "rule",
      "x": 10,
      "y": 404,
@@ -126,7 +126,7 @@
      "color": "#141211"
     },
     {
-     "id": "n27yp09rldn",
+     "id": "gepz9pnbdm9",
      "type": "headline",
      "x": 10,
      "y": 409,
@@ -145,7 +145,7 @@
      "fit": false
     },
     {
-     "id": "8luy4p9jldn",
+     "id": "zc2rj5r2dm9",
      "type": "headline",
      "x": 100,
      "y": 409,
@@ -164,7 +164,7 @@
      "fit": false
     },
     {
-     "id": "xs1tp0xrldn",
+     "id": "m3y7px5jdm9",
      "type": "image",
      "x": 192,
      "y": 410,
@@ -185,7 +185,7 @@
      "naturalH": 714
     },
     {
-     "id": "p6c6m93zleq",
+     "id": "54zkjj1gdne",
      "type": "headline",
      "x": 236,
      "y": 409,
@@ -206,10 +206,10 @@
    ]
   },
   {
-   "id": "n2dd32rzley",
+   "id": "lhl0979gdnk",
    "blocks": [
     {
-     "id": "vq25wlewleq",
+     "id": "1z3ifa72dne",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -225,15 +225,15 @@
      "color": "ink"
     },
     {
-     "id": "o82jxeafleq",
+     "id": "xxqfqtdadne",
      "type": "headline",
      "x": 10,
      "y": 19,
      "w": 312,
      "h": 56,
      "locked": false,
-     "text": "The man who confessed to the call\ncould not have done the voice.",
-     "size": 62,
+     "text": "The man who confessed\ncould not have done the voice.",
+     "size": 70,
      "align": "left",
      "font": "headline",
      "weight": 700,
@@ -244,7 +244,7 @@
      "fit": false
     },
     {
-     "id": "f8bw15lhleq",
+     "id": "dtoenkpmdne",
      "type": "rule",
      "x": 10,
      "y": 81,
@@ -257,7 +257,7 @@
      "color": "#141211"
     },
     {
-     "id": "ly6ff4p7leq",
+     "id": "ycyf35dgdne",
      "type": "headline",
      "x": 10,
      "y": 84,
@@ -276,7 +276,7 @@
      "fit": false
     },
     {
-     "id": "slp11g65leq",
+     "id": "oh6do0yldne",
      "type": "body",
      "x": 10.6,
      "y": 103,
@@ -300,12 +300,12 @@
      "weight": 700
     },
     {
-     "id": "s1nfraumleq",
+     "id": "oz6zfauydne",
      "type": "body",
      "x": 62,
      "y": 84.5,
      "w": 140,
-     "h": 76,
+     "h": 79,
      "locked": false,
      "text": "Ved Prakash Malhotra, chief cashier of the State Bank of India in Parliament Street, picks up his telephone. A man says he is the Prime Minister’s secretary. She needs six million rupees, about 800,000 dollars, for Bangladesh, which is fighting for its freedom next door, and nobody may know. Malhotra hesitates. Then speak to her yourself, says the man, and a woman comes on. Malhotra believes it is Indira Gandhi. A courier will give him a code word, she says.",
      "size": 16,
@@ -323,10 +323,10 @@
      "hyphens": false
     },
     {
-     "id": "iphchg8mleq",
+     "id": "eetilsd5dne",
      "type": "rule",
      "x": 10,
-     "y": 161,
+     "y": 164,
      "w": 192,
      "h": 1,
      "locked": false,
@@ -336,10 +336,10 @@
      "color": "#141211"
     },
     {
-     "id": "86z6z872leq",
+     "id": "y0dfm1xbdne",
      "type": "headline",
      "x": 10,
-     "y": 164,
+     "y": 167,
      "w": 52,
      "h": 24,
      "locked": false,
@@ -355,89 +355,10 @@
      "fit": false
     },
     {
-     "id": "e7wcxfmzleq",
+     "id": "rsi5m4a3dne",
      "type": "body",
      "x": 10.6,
-     "y": 183,
-     "w": 50,
-     "h": 7,
-     "locked": false,
-     "text": "after noon",
-     "size": 12,
-     "leading": 1.35,
-     "columns": 1,
-     "gutter": 7,
-     "justify": false,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "label",
-     "indent": false,
-     "gap": 0,
-     "color": "#B5121B",
-     "hyphens": false,
-     "weight": 700
-    },
-    {
-     "id": "dmjlrc3tleq",
-     "type": "body",
-     "x": 62,
-     "y": 164.5,
-     "w": 140,
-     "h": 56,
-     "locked": false,
-     "text": "Porters carry a box out of the strong room. In it are 60,000 hundred-rupee notes, some 62 kilos of them. His colleagues ask for a receipt. He will give them one soon. He takes no guard, drives the bank’s car himself, and stops for a man in the street who says the code word. The box goes off in a taxi.",
-     "size": 16,
-     "leading": 1.36,
-     "columns": 1,
-     "gutter": 7,
-     "justify": false,
-     "dropcap": false,
-     "columnRules": false,
-     "fill": "balance",
-     "font": "body",
-     "indent": true,
-     "gap": 0,
-     "color": "ink",
-     "hyphens": false
-    },
-    {
-     "id": "dv5ec7wjleq",
-     "type": "rule",
-     "x": 10,
-     "y": 221,
-     "w": 192,
-     "h": 1,
-     "locked": false,
-     "orientation": "h",
-     "thickness": 0.35,
-     "style": "solid",
-     "color": "#141211"
-    },
-    {
-     "id": "fknewf1eleq",
-     "type": "headline",
-     "x": 10,
-     "y": 224,
-     "w": 52,
-     "h": 24,
-     "locked": false,
-     "text": "2.30",
-     "size": 48,
-     "align": "left",
-     "font": "headline",
-     "weight": 700,
-     "italic": false,
-     "upper": false,
-     "leading": 0.92,
-     "color": "#B5121B",
-     "fit": false
-    },
-    {
-     "id": "mwstt6lwleq",
-     "type": "body",
-     "x": 10.6,
-     "y": 243,
+     "y": 186,
      "w": 50,
      "h": 7,
      "locked": false,
@@ -458,12 +379,91 @@
      "weight": 700
     },
     {
-     "id": "1wc4pmopleq",
+     "id": "rns8hq9hdne",
      "type": "body",
      "x": 62,
-     "y": 224.5,
+     "y": 167.5,
      "w": 140,
-     "h": 44,
+     "h": 56,
+     "locked": false,
+     "text": "Porters carry a box out of the strong room. In it are 60,000 hundred-rupee notes, some 62 kilos of them. His colleagues ask for a receipt. He will give them one soon. He takes no guard, drives the bank’s car himself, and stops for a man in the street who says the code word. The box goes off in a taxi.",
+     "size": 16,
+     "leading": 1.36,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "body",
+     "indent": true,
+     "gap": 0,
+     "color": "ink",
+     "hyphens": false
+    },
+    {
+     "id": "r2u9z13kdne",
+     "type": "rule",
+     "x": 10,
+     "y": 224,
+     "w": 192,
+     "h": 1,
+     "locked": false,
+     "orientation": "h",
+     "thickness": 0.35,
+     "style": "solid",
+     "color": "#141211"
+    },
+    {
+     "id": "d0alrryxdne",
+     "type": "headline",
+     "x": 10,
+     "y": 227,
+     "w": 52,
+     "h": 24,
+     "locked": false,
+     "text": "2.30",
+     "size": 48,
+     "align": "left",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 0.92,
+     "color": "#B5121B",
+     "fit": false
+    },
+    {
+     "id": "rpahbhf7dne",
+     "type": "body",
+     "x": 10.6,
+     "y": 246,
+     "w": 50,
+     "h": 7,
+     "locked": false,
+     "text": "in the afternoon",
+     "size": 12,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "#B5121B",
+     "hyphens": false,
+     "weight": 700
+    },
+    {
+     "id": "ofvofsm6dne",
+     "type": "body",
+     "x": 62,
+     "y": 227.5,
+     "w": 140,
+     "h": 41,
      "locked": false,
      "text": "Malhotra has been to the Prime Minister’s house for his receipt, and then to parliament, where he found the real secretary. Nobody had telephoned. “I’m dead! I’m robbed!” cries Malhotra. Now he is telling the police.",
      "size": 16,
@@ -481,7 +481,7 @@
      "hyphens": false
     },
     {
-     "id": "jllwqa1vleq",
+     "id": "5psth18bdne",
      "type": "rule",
      "x": 10,
      "y": 269,
@@ -494,7 +494,7 @@
      "color": "#141211"
     },
     {
-     "id": "es44jsv4leq",
+     "id": "1eoa2nssdne",
      "type": "headline",
      "x": 10,
      "y": 272,
@@ -513,7 +513,7 @@
      "fit": false
     },
     {
-     "id": "fzmq0q06leq",
+     "id": "pqvl660edne",
      "type": "body",
      "x": 10.6,
      "y": 291,
@@ -537,7 +537,7 @@
      "weight": 700
     },
     {
-     "id": "bc4fi9zpleq",
+     "id": "okexqidtdne",
      "type": "body",
      "x": 62,
      "y": 272.5,
@@ -560,7 +560,7 @@
      "hyphens": false
     },
     {
-     "id": "zdey7ocfleq",
+     "id": "o6ot9u3adne",
      "type": "rule",
      "x": 10,
      "y": 337,
@@ -573,7 +573,7 @@
      "color": "#141211"
     },
     {
-     "id": "w4o35725leq",
+     "id": "syycbn48dne",
      "type": "headline",
      "x": 10,
      "y": 340,
@@ -592,7 +592,7 @@
      "fit": false
     },
     {
-     "id": "1x3far02leq",
+     "id": "y4f6ye86dne",
      "type": "body",
      "x": 10.6,
      "y": 359,
@@ -616,7 +616,7 @@
      "weight": 700
     },
     {
-     "id": "7hv9av77leq",
+     "id": "6l7bd4o5dne",
      "type": "body",
      "x": 62,
      "y": 340.5,
@@ -639,12 +639,12 @@
      "hyphens": false
     },
     {
-     "id": "ny2j82u9leq",
+     "id": "wvsbgg7odne",
      "type": "body",
      "x": 214,
-     "y": 81,
+     "y": 84.5,
      "w": 108,
-     "h": 236,
+     "h": 226,
      "locked": false,
      "text": "Two days later, in parliament, the Finance Minister was asked how the cashier could have known the voice. “The Prime Minister’s voice is known to every living person in this country,” he said, “because she talks in public meetings, on the radio and so on.”\n“And to so many dead people also,” said Piloo Mody, from the benches opposite.\nThe next day Nagarwala confessed. He had played a joke, he said, and done both voices. He was tried and sentenced the same day, and the sentence was thrown out. A second trial had begun when his heart failed, on his fiftieth birthday. The cashier had been arrested too, and the court let him go.\nIn 1977 Indira Gandhi lost power, and the new government, her opponents, put a judge on the case. Some said that the money had been hers, and the call too. He looked in her own account and found 150 rupees. And he was sure of three things. She had not telephoned. Nagarwala had not confessed freely. And he could not have been the woman: he was no good at women’s voices.\nSo there was somebody else. Who, the judge could not find out.",
      "size": 16,
@@ -662,12 +662,12 @@
      "hyphens": false
     },
     {
-     "id": "927hpkitleq",
+     "id": "xieb1eyudne",
      "type": "image",
      "x": 214,
-     "y": 308,
-     "w": 64,
-     "h": 64,
+     "y": 312.5,
+     "w": 60,
+     "h": 60,
      "locked": false,
      "src": "issues/008-india/images/n02-tyre.svg",
      "fit": "cover",
@@ -679,15 +679,15 @@
      "treatment": "none",
      "captionSize": 8,
      "showCaption": false,
-     "naturalW": 3072,
-     "naturalH": 3072
+     "naturalW": 2880,
+     "naturalH": 2880
     },
     {
-     "id": "j6cid77fley",
+     "id": "c7577wsgdnk",
      "type": "body",
-     "x": 284,
-     "y": 330,
-     "w": 38,
+     "x": 281,
+     "y": 333,
+     "w": 41,
      "h": 20,
      "locked": false,
      "text": "30,000 rupees\ncame home\nin this.",
@@ -707,7 +707,7 @@
      "weight": 700
     },
     {
-     "id": "xcreqzk8ley",
+     "id": "klh3szxkdnk",
      "type": "box",
      "x": 10,
      "y": 378,
@@ -723,10 +723,10 @@
      "frame": "none"
     },
     {
-     "id": "o3we6ouwley",
+     "id": "x258msr2dnk",
      "type": "headline",
      "x": 18,
-     "y": 385,
+     "y": 391,
      "w": 146,
      "h": 72,
      "locked": false,
@@ -742,12 +742,12 @@
      "fit": false
     },
     {
-     "id": "1yhpbznoley",
+     "id": "73nek5u1dnk",
      "type": "body",
      "x": 166,
-     "y": 384,
+     "y": 389.5,
      "w": 150,
-     "h": 79,
+     "h": 74,
      "locked": false,
      "text": "At seven that evening, before Nagarwala came home, the telephone rang at the rest house. A policeman picked it up. A woman asked for Nagarwala, and she would not say who she was.\nNeither would he.",
      "size": 23.5,
@@ -766,10 +766,10 @@
    ]
   },
   {
-   "id": "yjkx5o79lg6",
+   "id": "1ijifnxpdof",
    "blocks": [
     {
-     "id": "4bgnilualey",
+     "id": "8p6n8eu3dnk",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -785,7 +785,7 @@
      "color": "ink"
     },
     {
-     "id": "0pmm9h90ley",
+     "id": "33dvphewdnk",
      "type": "image",
      "x": 165,
      "y": 19,
@@ -806,7 +806,7 @@
      "naturalH": 2510
     },
     {
-     "id": "kqi01elplg6",
+     "id": "mojd4p9ydof",
      "type": "headline",
      "x": 10,
      "y": 19,
@@ -825,7 +825,7 @@
      "fit": false
     },
     {
-     "id": "ke9ff7chlg6",
+     "id": "2vwsvy6qdof",
      "type": "body",
      "x": 10,
      "y": 113,
@@ -848,7 +848,7 @@
      "hyphens": false
     },
     {
-     "id": "tkprgur9lg6",
+     "id": "u1nv78z4dof",
      "type": "body",
      "x": 214,
      "y": 263.5,
@@ -872,7 +872,7 @@
      "align": "right"
     },
     {
-     "id": "umj97hm5lg6",
+     "id": "qky2719wdof",
      "type": "box",
      "x": 10,
      "y": 272,
@@ -888,7 +888,7 @@
      "frame": "none"
     },
     {
-     "id": "l76q0cj8lg6",
+     "id": "czn5dam3dof",
      "type": "headline",
      "x": 16,
      "y": 276,
@@ -907,15 +907,15 @@
      "fit": false
     },
     {
-     "id": "qv9o0xrvlg6",
+     "id": "macb09n6dof",
      "type": "body",
      "x": 16,
-     "y": 350,
-     "w": 87,
+     "y": 351,
+     "w": 88,
      "h": 112,
      "locked": false,
      "text": "In the Indian election of 1957 every candidate had a picture, for the many who could not read. At a polling station in Rajasthan a blind woman asked for the buffalo. Her husband had voted for the camel, she explained, and those were the only two animals they had at home.\nBut no candidate had the buffalo. She would take no other, and went away disappointed.",
-     "size": 16,
+     "size": 17,
      "leading": 1.38,
      "columns": 1,
      "gutter": 7,
@@ -926,10 +926,11 @@
      "font": "body",
      "indent": true,
      "gap": 0,
-     "color": "#faf4e6"
+     "color": "#faf4e6",
+     "hyphens": false
     },
     {
-     "id": "h4x2wz6dlg6",
+     "id": "9g618zysdof",
      "type": "headline",
      "x": 117,
      "y": 273,
@@ -948,7 +949,7 @@
      "fit": false
     },
     {
-     "id": "wuklg4ldlg6",
+     "id": "mxaotiybdof",
      "type": "body",
      "x": 117,
      "y": 305.075,
@@ -970,7 +971,7 @@
      "color": "ink"
     },
     {
-     "id": "rq9nl3fylg6",
+     "id": "2getiu97dof",
      "type": "headline",
      "x": 117,
      "y": 372,
@@ -989,7 +990,7 @@
      "fit": false
     },
     {
-     "id": "3tknx3wvlg6",
+     "id": "1ayrrr0ldof",
      "type": "body",
      "x": 117,
      "y": 404.075,
@@ -1011,7 +1012,7 @@
      "color": "ink"
     },
     {
-     "id": "cxhjzxp1lg6",
+     "id": "j7m8krssdof",
      "type": "headline",
      "x": 224,
      "y": 273,
@@ -1030,7 +1031,7 @@
      "fit": false
     },
     {
-     "id": "dsogs8j1lg6",
+     "id": "yxa5h6t7dof",
      "type": "body",
      "x": 224,
      "y": 305.075,
@@ -1052,7 +1053,7 @@
      "color": "ink"
     },
     {
-     "id": "vbm6yp95lg6",
+     "id": "iu3r26hbdof",
      "type": "headline",
      "x": 224,
      "y": 372,
@@ -1071,7 +1072,7 @@
      "fit": false
     },
     {
-     "id": "cmvpdj54lg6",
+     "id": "a7ofrl2adof",
      "type": "body",
      "x": 224,
      "y": 394.55,
@@ -1095,10 +1096,10 @@
    ]
   },
   {
-   "id": "6mw8rgvmlgy",
+   "id": "lfx37bghdpb",
    "blocks": [
     {
-     "id": "b40y5xd3lg6",
+     "id": "4cmxs7q0dof",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1114,7 +1115,7 @@
      "color": "ink"
     },
     {
-     "id": "fnw6voomlg6",
+     "id": "a47oj68wdof",
      "type": "headline",
      "x": 10,
      "y": 19,
@@ -1133,14 +1134,14 @@
      "fit": false
     },
     {
-     "id": "atmjuk9flg6",
+     "id": "jnxvnftadof",
      "type": "body",
      "x": 10,
      "y": 65,
      "w": 106,
      "h": 286,
      "locked": false,
-     "text": "It was evening in Pondicherry, a French town on the coast of south India, and some thirty officers, clerks and councillors were standing round Governor Dupleix. France was at war with England. And the next town along the coast, English Cuddalore, was his, he told them.\n“Have you heard the news, Ranga Pillai?” the governor’s wife called out joyfully to his chief agent. She had not spoken to him for a year.\nAnanda Ranga Pillai had heard two kinds of news. In the morning the governor had told him that the town was taken. Madame had arranged it with her own spies. Then, three times that day, people who came in by road had told him another story. The English had been waiting. The army had thrown away its arms and run. Many had been robbed, and left with hardly a rag.\nNow the governor had a new report. Yes, his men had been beaten last night. But this morning, in revenge, they had gone back and taken the town after all! A clerk had climbed onto the hospital roof and seen clouds of smoke through a telescope.\nHe was still talking joyfully about his wife’s cleverness when two men came in from the army: Antony, who kept the horses, and a kettledrummer. Were our people in Cuddalore? the governor asked them. No, they said. They did not know where our people were.",
+     "text": "It was evening in Pondicherry, a French town on the coast of south India, and some thirty officers, clerks and councillors were standing round Governor Dupleix. France was at war with England. And the next town along the coast, English Cuddalore, was his, he told them.\n“Have you heard the news, Ranga Pillai?” the governor’s wife called out joyfully to his chief agent. She had not spoken to him for a year.\nAnanda Ranga Pillai had heard two kinds of news. In the morning the governor had told him that the town was taken. Madame had arranged it with her own spies. Then, three times that day, people who came in by road had told him another story. The English had been waiting. The French had thrown away their arms and run. Some had been wounded, many robbed and left with hardly a rag.\nNow the governor had a new report. Yes, his men had been beaten last night. But this morning, in revenge, they had gone back and taken the town after all! A clerk on the hospital roof had seen clouds of smoke through a telescope.\nHe was still talking joyfully about his wife’s cleverness when two men came in from the army: Antony, who kept the horses, and a kettledrummer. Were our people in Cuddalore? the governor asked them. No, they said. They did not know where our people were.",
      "size": 16.2,
      "leading": 1.38,
      "columns": 1,
@@ -1155,7 +1156,7 @@
      "color": "ink"
     },
     {
-     "id": "8e3be8m7lg6",
+     "id": "je2eejrddof",
      "type": "headline",
      "x": 10,
      "y": 350,
@@ -1174,7 +1175,7 @@
      "fit": false
     },
     {
-     "id": "sn247cvklg6",
+     "id": "y5qp8dnndof",
      "type": "body",
      "x": 10,
      "y": 378,
@@ -1196,12 +1197,12 @@
      "color": "ink"
     },
     {
-     "id": "pryyrcdzlg6",
+     "id": "g5z3oz1mdof",
      "type": "image",
      "x": 124,
      "y": 66,
      "w": 198,
-     "h": 248.8,
+     "h": 247.1,
      "locked": false,
      "src": "issues/008-india/images/n04-pillai.jpg",
      "fit": "cover",
@@ -1214,10 +1215,10 @@
      "captionSize": 8,
      "showCaption": false,
      "naturalW": 1628,
-     "naturalH": 2046
+     "naturalH": 2032
     },
     {
-     "id": "jb557ruplgy",
+     "id": "tt8qg115dpb",
      "type": "headline",
      "x": 124,
      "y": 321,
@@ -1236,7 +1237,7 @@
      "fit": false
     },
     {
-     "id": "ahmizg50lgy",
+     "id": "f4xwe0g9dpb",
      "type": "body",
      "x": 124,
      "y": 382,
@@ -1260,7 +1261,7 @@
      "weight": 700
     },
     {
-     "id": "a95i2agxlgy",
+     "id": "b7grq2k9dpb",
      "type": "rule",
      "x": 124,
      "y": 395,
@@ -1273,7 +1274,7 @@
      "color": "#141211"
     },
     {
-     "id": "01l3z2yalgy",
+     "id": "z5dfahpqdpb",
      "type": "headline",
      "x": 124,
      "y": 400.5,
@@ -1292,7 +1293,7 @@
      "fit": false
     },
     {
-     "id": "ekbaakwvlgy",
+     "id": "vm8ommildpb",
      "type": "body",
      "x": 124,
      "y": 416,
@@ -1316,10 +1317,10 @@
    ]
   },
   {
-   "id": "iwhlfaqcli3",
+   "id": "j3455yecdqh",
    "blocks": [
     {
-     "id": "7cuw0asolgy",
+     "id": "vv44h0nadpb",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1335,7 +1336,7 @@
      "color": "ink"
     },
     {
-     "id": "2zuo01v2lgy",
+     "id": "ordhvnwgdpb",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -1351,7 +1352,7 @@
      "frame": "none"
     },
     {
-     "id": "8uxon5v0lgy",
+     "id": "ex890dwodpc",
      "type": "headline",
      "x": 18,
      "y": 325,
@@ -1370,7 +1371,7 @@
      "fit": false
     },
     {
-     "id": "x6rvptp8lgz",
+     "id": "1vxqmyq7dpc",
      "type": "image",
      "x": 20.4,
      "y": 21.4,
@@ -1391,7 +1392,7 @@
      "naturalH": 2260
     },
     {
-     "id": "set2wa8klhy",
+     "id": "0xkj3bfpdqc",
      "type": "image",
      "x": 18,
      "y": 281,
@@ -1412,7 +1413,7 @@
      "naturalH": 173
     },
     {
-     "id": "0saxtmdrli2",
+     "id": "duvh64rcdqg",
      "type": "body",
      "x": 18,
      "y": 289,
@@ -1435,7 +1436,7 @@
      "hyphens": false
     },
     {
-     "id": "5erzna48li2",
+     "id": "la4iekngdqh",
      "type": "body",
      "x": 254,
      "y": 289,
@@ -1459,7 +1460,7 @@
      "align": "right"
     },
     {
-     "id": "dkgr65o2li3",
+     "id": "fkrwg08ndqh",
      "type": "body",
      "x": 18,
      "y": 371,
@@ -1483,10 +1484,10 @@
    ]
   },
   {
-   "id": "j9j3oxrnli6",
+   "id": "u1rsz4agdql",
    "blocks": [
     {
-     "id": "909rwmwcli3",
+     "id": "kd3xa3xndqh",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1502,7 +1503,7 @@
      "color": "ink"
     },
     {
-     "id": "1rlhzdvpli3",
+     "id": "7bfupb4sdqh",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -1524,7 +1525,7 @@
      "fold": true
     },
     {
-     "id": "a085vxjcli6",
+     "id": "0dgfs7x1dql",
      "type": "headline",
      "x": 10,
      "y": 19,
@@ -1543,12 +1544,12 @@
      "fit": false
     },
     {
-     "id": "tgtb5rx6li6",
+     "id": "oijdk9ttdql",
      "type": "body",
      "x": 10,
-     "y": 218,
+     "y": 223,
      "w": 170,
-     "h": 216,
+     "h": 212,
      "locked": false,
      "text": "There was one rupee left in the house and nothing to eat. It was in Nagpur, in the middle of India, in the early 1890s. Lakshmibai Tilak sent her husband to the bazaar for rice. He was back at once, smiling, and he had no rice. From his pocket he took a pretty glass inkpot, and set it down in front of her.\n“Look! What a beautiful inkpot!”\n“And now? Shall I put the inkpot on to cook?”\nHe picked it up, marched upstairs, threw it out of the window into the street and shouted down to her: “You do not understand psychology!”\nShe did not, she wrote when she was old, and she still did not. She supposed that the wife of Socrates had not understood it either.\nNarayan Tilak was a poet. He sat down and in two hours wrote a poem that brought in twenty-five rupees. They had been married since she was eleven. He gave away whatever came into his hands, and when he had nothing he borrowed. He made the debts, she said, and she paid them.\nOnce he vanished for a month, and left her without a coin to look after a servant, a monkey, herself and a small boy. She told the milkwoman that she could not pay. The milkwoman put two rupees down in front of her, and went on bringing milk. One of the two rupees bought a telegram: his wife was ill. He was there the next day. Ill with what?\n“I twisted my foot.”",
      "size": 16.4,
@@ -1565,7 +1566,7 @@
      "color": "ink"
     },
     {
-     "id": "m2xomhu7li6",
+     "id": "8nlybbi5dql",
      "type": "headline",
      "x": 222,
      "y": 202,
@@ -1584,7 +1585,7 @@
      "fit": false
     },
     {
-     "id": "dk6zor83li6",
+     "id": "yczr5uyydql",
      "type": "body",
      "x": 222,
      "y": 279,
@@ -1608,10 +1609,10 @@
    ]
   },
   {
-   "id": "bwq2rpxclia",
+   "id": "dit8gfkddqn",
    "blocks": [
     {
-     "id": "opkxhdnkli6",
+     "id": "qr56duggdql",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1627,7 +1628,7 @@
      "color": "ink"
     },
     {
-     "id": "gfudwk75li6",
+     "id": "b84qj173dql",
      "type": "image",
      "x": 0,
      "y": 18,
@@ -1649,14 +1650,14 @@
      "fold": true
     },
     {
-     "id": "m39iurz4lia",
+     "id": "63dgkswpdqn",
      "type": "body",
      "x": 10,
      "y": 21,
      "w": 206,
      "h": 8,
      "locked": false,
-     "text": "The story so far: he has become a Christian. She has not.",
+     "text": "The story so far: Lakshmibai’s husband has become a Christian. She has not.",
      "size": 13,
      "leading": 1.35,
      "columns": 1,
@@ -1673,14 +1674,14 @@
      "weight": 700
     },
     {
-     "id": "c4k50bjflia",
+     "id": "rp01esz4dqn",
      "type": "body",
      "x": 10,
      "y": 30,
      "w": 206,
      "h": 130,
      "locked": false,
-     "text": "For nearly five years they lived apart, and the marriage went by post. He wrote almost every day. When he was too angry for words he sent her an empty sheet of paper, and she sat and cried over it. The neighbours thought there must be a secret message in it.\nHe was waiting too. One night a carriage passed, and he opened the window to see whether she and the boy had come. Somebody showed him a beautiful girl to marry instead. He answered with a poem. He did not want a string of stars, only that one flower.\nBy then she was living with his brother in Pandharpur, and the relatives gave her no peace. In the temple she told her story to an old woman whose only son had died. The old woman and her husband were moving on to another holy town, for good. Take me with you, she asked, like a daughter. They would leave the next evening. Then a telegram came, in English, with no name on it.",
+     "text": "For nearly five years they lived apart, and the marriage went mostly by post. He wrote almost every day. When he was too angry for words he sent her an empty sheet of paper, and she sat and cried over it. The neighbours thought there must be a secret message in it.\nHe was waiting too. One night a carriage passed, and he opened the window to see whether she and the boy had come. Somebody showed him a beautiful girl to marry instead. He answered with a poem. He did not want a string of stars, only that one flower.\nBy then she was living with his brother in Pandharpur, and the relatives gave her no peace. In the temple she told her story to an old woman whose only son had died. The old woman and her husband were moving on to another holy town, for good. Take me with you, she asked, like a daughter. They would leave the next evening. Then a telegram came, in English, with no name on it.",
      "size": 16.4,
      "leading": 1.36,
      "columns": 2,
@@ -1695,7 +1696,7 @@
      "color": "ink"
     },
     {
-     "id": "xz48wxjulia",
+     "id": "62w2qfhpdqn",
      "type": "body",
      "x": 226,
      "y": 157,
@@ -1719,7 +1720,7 @@
      "align": "center"
     },
     {
-     "id": "ztqwc60wlia",
+     "id": "yrpfb7lzdqn",
      "type": "headline",
      "x": 14,
      "y": 193,
@@ -1738,7 +1739,7 @@
      "fit": false
     },
     {
-     "id": "slyn7qi6lia",
+     "id": "x6wdn5jydqn",
      "type": "headline",
      "x": 16,
      "y": 294.5,
@@ -1757,7 +1758,7 @@
      "fit": false
     },
     {
-     "id": "ovmvnj8zlia",
+     "id": "66ufimwhdqn",
      "type": "body",
      "x": 22,
      "y": 314,
@@ -1781,10 +1782,10 @@
    ]
   },
   {
-   "id": "uzuzq7kzlik",
+   "id": "qpf0s8yddqx",
    "blocks": [
     {
-     "id": "12ng5eqalia",
+     "id": "b7fvq1nsdqn",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1800,7 +1801,7 @@
      "color": "ink"
     },
     {
-     "id": "ayg334b4lia",
+     "id": "j7pecz1tdqn",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -1822,7 +1823,7 @@
      "fold": true
     },
     {
-     "id": "jli53ey5lik",
+     "id": "9uj7x6u1dqx",
      "type": "headline",
      "x": 10,
      "y": 20,
@@ -1841,7 +1842,7 @@
      "fit": false
     },
     {
-     "id": "oebv0bzjlik",
+     "id": "v6b9xag1dqx",
      "type": "headline",
      "x": 186,
      "y": 107,
@@ -1860,7 +1861,7 @@
      "fit": false
     },
     {
-     "id": "cjyo5a4zlik",
+     "id": "dkgwzcpadqx",
      "type": "body",
      "x": 10,
      "y": 155.6,
@@ -1884,7 +1885,7 @@
      "weight": 700
     },
     {
-     "id": "ua11e8h5lik",
+     "id": "ju6dv5i6dqx",
      "type": "headline",
      "x": 10,
      "y": 164,
@@ -1903,7 +1904,7 @@
      "fit": false
     },
     {
-     "id": "zm0xz4a4lik",
+     "id": "xv3tgw2qdqx",
      "type": "body",
      "x": 10,
      "y": 182.4,
@@ -1925,7 +1926,7 @@
      "color": "ink"
     },
     {
-     "id": "qomx87ublik",
+     "id": "q9bmlps5dqx",
      "type": "headline",
      "x": 10,
      "y": 249,
@@ -1944,7 +1945,7 @@
      "fit": false
     },
     {
-     "id": "rlflxadblik",
+     "id": "01yov34bdqx",
      "type": "headline",
      "x": 10,
      "y": 257.5,
@@ -1963,7 +1964,7 @@
      "fit": false
     },
     {
-     "id": "7ikv1tf6lik",
+     "id": "a8hxmez7dqx",
      "type": "body",
      "x": 10,
      "y": 284,
@@ -1985,7 +1986,7 @@
      "color": "ink"
     },
     {
-     "id": "egwa3pbxlik",
+     "id": "8xtui0kcdqx",
      "type": "headline",
      "x": 27,
      "y": 377,
@@ -2004,7 +2005,7 @@
      "fit": false
     },
     {
-     "id": "msy127qilik",
+     "id": "kp6mf3bodqx",
      "type": "headline",
      "x": 10,
      "y": 391,
@@ -2023,7 +2024,7 @@
      "fit": false
     },
     {
-     "id": "iey1y66qlik",
+     "id": "pk0oypccdqx",
      "type": "body",
      "x": 10,
      "y": 409.4,
@@ -2045,7 +2046,7 @@
      "color": "ink"
     },
     {
-     "id": "kd6orjb0lik",
+     "id": "tn8t31f4dqx",
      "type": "body",
      "x": 224,
      "y": 24,
@@ -2069,7 +2070,7 @@
      "align": "right"
     },
     {
-     "id": "nuiyet1clik",
+     "id": "s4598bnrdqx",
      "type": "body",
      "x": 288,
      "y": 56,
@@ -2092,7 +2093,7 @@
      "hyphens": false
     },
     {
-     "id": "cuwtuclxlik",
+     "id": "58inxzc6dqx",
      "type": "body",
      "x": 206,
      "y": 318,
@@ -2116,7 +2117,7 @@
      "align": "center"
     },
     {
-     "id": "u659nag0lik",
+     "id": "4fwklmvmdqx",
      "type": "body",
      "x": 206,
      "y": 328,
@@ -2140,7 +2141,7 @@
      "align": "center"
     },
     {
-     "id": "7lsqgml5lik",
+     "id": "tu5xryjidqx",
      "type": "body",
      "x": 257,
      "y": 390,
@@ -2163,7 +2164,7 @@
      "hyphens": false
     },
     {
-     "id": "dl6r4mi4lik",
+     "id": "e12shqp6dqx",
      "type": "body",
      "x": 272,
      "y": 201.5,
@@ -2188,7 +2189,7 @@
      "weight": 700
     },
     {
-     "id": "y0n023z6lik",
+     "id": "i6zwrrv8dqx",
      "type": "body",
      "x": 276,
      "y": 274.5,
@@ -2213,7 +2214,7 @@
      "weight": 700
     },
     {
-     "id": "808fh13slik",
+     "id": "33ygr64ndqx",
      "type": "body",
      "x": 294,
      "y": 367.8,
@@ -2240,10 +2241,10 @@
    ]
   },
   {
-   "id": "npwv5pholit",
+   "id": "xbxyry3zdr6",
    "blocks": [
     {
-     "id": "wkhcyov4lik",
+     "id": "6mji7e2ldqx",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2259,7 +2260,7 @@
      "color": "ink"
     },
     {
-     "id": "rrqc9cq3lik",
+     "id": "pli5awp3dqx",
      "type": "image",
      "x": 0,
      "y": 18,
@@ -2281,11 +2282,11 @@
      "fold": true
     },
     {
-     "id": "8vgz1k8vlit",
+     "id": "tnhs94a5dr6",
      "type": "headline",
-     "x": 125,
+     "x": 66,
      "y": 21,
-     "w": 90,
+     "w": 140,
      "h": 9,
      "locked": false,
      "text": "[red]5[/]  Gangtok: letters by rocket",
@@ -2300,15 +2301,15 @@
      "fit": false
     },
     {
-     "id": "uhxqgpqxlit",
+     "id": "p6d0x3r3dr6",
      "type": "headline",
-     "x": 125,
-     "y": 28.5,
-     "w": 94,
+     "x": 66,
+     "y": 29.5,
+     "w": 142,
      "h": 56,
      "locked": false,
-     "text": "He sent up\na snake, with\nan apple in case\nit got hungry.",
-     "size": 35,
+     "text": "He sent up a snake,\nwith an apple\nin case it got hungry.",
+     "size": 44,
      "align": "left",
      "font": "headline",
      "weight": 700,
@@ -2319,17 +2320,17 @@
      "fit": false
     },
     {
-     "id": "ajzh5kk7lit",
+     "id": "16pvxbtedr6",
      "type": "body",
-     "x": 125,
-     "y": 84,
-     "w": 88,
-     "h": 46,
+     "x": 66,
+     "y": 82.5,
+     "w": 140,
+     "h": 32,
      "locked": false,
-     "text": "In 1935 Stephen Smith, a dentist, shot the post across the rivers of Sikkim, then a kingdom. Food flew too, and a cockerel. The snake, Miss Creepy, went later. Snake, apple and mail “were untouched”.",
+     "text": "In 1935 Stephen Smith, a dentist, shot the post across the rivers of Sikkim, then a kingdom. The snake, Miss Creepy, flew later, elsewhere in India. Snake, apple and mail “were untouched”.",
      "size": 15,
      "leading": 1.32,
-     "columns": 1,
+     "columns": 2,
      "gutter": 7,
      "justify": false,
      "dropcap": false,
@@ -2338,14 +2339,15 @@
      "font": "body",
      "indent": true,
      "gap": 0,
-     "color": "ink"
+     "color": "ink",
+     "hyphens": false
     },
     {
-     "id": "9drjin6qlit",
+     "id": "xtmhaumgdr6",
      "type": "headline",
-     "x": 60,
-     "y": 21,
-     "w": 62.5,
+     "x": 12,
+     "y": 158,
+     "w": 82,
      "h": 19,
      "locked": false,
      "text": "[red]4[/]  Sera Badoli\nSweets for a post box",
@@ -2360,14 +2362,14 @@
      "fit": false
     },
     {
-     "id": "1u3mp38slit",
+     "id": "dn0mcc65dr6",
      "type": "body",
-     "x": 60,
-     "y": 39.4,
-     "w": 62.5,
-     "h": 84,
+     "x": 12,
+     "y": 176.4,
+     "w": 82,
+     "h": 68,
      "locked": false,
-     "text": "Letters took up to a month to reach these six villages. In 2016 they had a post office of their own at last, and handed round sweets. “We celebrated the arrival of a post box!”",
+     "text": "Letters took up to a month to reach these six villages. In 2016 they had a post office of their own at last, and handed round sweets. “In our case,” said Mohan Chandra Joshi, “we celebrated the arrival of a post box!”",
      "size": 15,
      "leading": 1.32,
      "columns": 1,
@@ -2382,7 +2384,7 @@
      "color": "ink"
     },
     {
-     "id": "ogyjtbiilit",
+     "id": "utbz37gpdr6",
      "type": "headline",
      "x": 249,
      "y": 21,
@@ -2401,7 +2403,7 @@
      "fit": false
     },
     {
-     "id": "r1uihqz7lit",
+     "id": "gj1kd0kadr6",
      "type": "body",
      "x": 249,
      "y": 39.4,
@@ -2423,10 +2425,10 @@
      "color": "ink"
     },
     {
-     "id": "m9vrc0w9lit",
+     "id": "xe0nxekrdr6",
      "type": "headline",
      "x": 240,
-     "y": 187,
+     "y": 191,
      "w": 82,
      "h": 19,
      "locked": false,
@@ -2442,10 +2444,10 @@
      "fit": false
     },
     {
-     "id": "tulhsu1slit",
+     "id": "q6225ogndr6",
      "type": "body",
      "x": 240,
-     "y": 205.4,
+     "y": 209.4,
      "w": 82,
      "h": 106,
      "locked": false,
@@ -2464,7 +2466,7 @@
      "color": "ink"
     },
     {
-     "id": "7mtk2fhylit",
+     "id": "bamg1i3pdr6",
      "type": "headline",
      "x": 112,
      "y": 256,
@@ -2483,7 +2485,7 @@
      "fit": false
     },
     {
-     "id": "skg2li3ilit",
+     "id": "yirqkd7mdr6",
      "type": "body",
      "x": 112,
      "y": 274.4,
@@ -2505,7 +2507,7 @@
      "color": "ink"
     },
     {
-     "id": "cmeaztehlit",
+     "id": "f89cfwxbdr6",
      "type": "headline",
      "x": 234,
      "y": 330,
@@ -2524,7 +2526,7 @@
      "fit": false
     },
     {
-     "id": "zvd1hwk0lit",
+     "id": "th39p6ckdr6",
      "type": "body",
      "x": 234,
      "y": 348.4,
@@ -2546,7 +2548,7 @@
      "color": "ink"
     },
     {
-     "id": "lc243vcmlit",
+     "id": "9ikr1f0cdr6",
      "type": "body",
      "x": 24,
      "y": 42,
@@ -2569,7 +2571,7 @@
      "hyphens": false
     },
     {
-     "id": "160msq71lit",
+     "id": "lytu52mzdr6",
      "type": "body",
      "x": 23,
      "y": 62,
@@ -2592,7 +2594,7 @@
      "hyphens": false
     },
     {
-     "id": "fkntmq31lit",
+     "id": "rbd1z7d3dr6",
      "type": "body",
      "x": 82,
      "y": 350,
@@ -2616,7 +2618,7 @@
      "align": "center"
     },
     {
-     "id": "ar1c9x8vlit",
+     "id": "ue35n1j5dr6",
      "type": "body",
      "x": 10.100000000000023,
      "y": 123.6,
@@ -2641,7 +2643,7 @@
      "weight": 700
     },
     {
-     "id": "ha11r5yblit",
+     "id": "xep4oz51dr6",
      "type": "body",
      "x": 79,
      "y": 145.5,
@@ -2666,7 +2668,7 @@
      "weight": 700
     },
     {
-     "id": "uivo5hzhlit",
+     "id": "21xn4gbfdr6",
      "type": "body",
      "x": 158.5,
      "y": 168.5,
@@ -2691,7 +2693,7 @@
      "weight": 700
     },
     {
-     "id": "yuv088o5lit",
+     "id": "ib62lcnvdr6",
      "type": "body",
      "x": 197.5,
      "y": 179.5,
@@ -2716,7 +2718,7 @@
      "weight": 700
     },
     {
-     "id": "jt05onqdlit",
+     "id": "7jmh4n08dr6",
      "type": "body",
      "x": 31,
      "y": 229.8,
@@ -2741,7 +2743,7 @@
      "weight": 700
     },
     {
-     "id": "w5ybb2d7lit",
+     "id": "3mwyp5undr6",
      "type": "body",
      "x": 55,
      "y": 246,
@@ -2766,7 +2768,7 @@
      "weight": 700
     },
     {
-     "id": "69y3oarklit",
+     "id": "kwxgrfbddr6",
      "type": "body",
      "x": 201,
      "y": 407.5,
@@ -2793,10 +2795,10 @@
    ]
   },
   {
-   "id": "ogtvaepplnf",
+   "id": "j0dx7emmdv6",
    "blocks": [
     {
-     "id": "hnuqeu7slit",
+     "id": "9jbvs8eidr6",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2812,7 +2814,7 @@
      "color": "ink"
     },
     {
-     "id": "yrldrkmilit",
+     "id": "ibt9dw95dr6",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -2833,7 +2835,7 @@
      "naturalH": 4224
     },
     {
-     "id": "k4hpm362lna",
+     "id": "na1jnokkdv2",
      "type": "headline",
      "x": 18,
      "y": 23,
@@ -2852,7 +2854,7 @@
      "fit": false
     },
     {
-     "id": "z0l4pg58lna",
+     "id": "8bhg0uq1dv2",
      "type": "body",
      "x": 18,
      "y": 178,
@@ -2875,7 +2877,7 @@
      "hyphens": false
     },
     {
-     "id": "ecb0cud5lna",
+     "id": "66ijrnnrdv2",
      "type": "image",
      "x": 21,
      "y": 262,
@@ -2896,7 +2898,7 @@
      "naturalH": 9578
     },
     {
-     "id": "se7lcgtolnf",
+     "id": "8or18mohdv6",
      "type": "body",
      "x": 37,
      "y": 277,
@@ -2915,15 +2917,16 @@
      "font": "body",
      "indent": true,
      "gap": 0,
-     "color": "ink"
+     "color": "ink",
+     "hyphens": false
     }
    ]
   },
   {
-   "id": "r381tydflol",
+   "id": "xatswa1odw5",
    "blocks": [
     {
-     "id": "ncmwnkhclnf",
+     "id": "t4eht7madv6",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2939,7 +2942,7 @@
      "color": "ink"
     },
     {
-     "id": "owsh0srjlnf",
+     "id": "fmf52fxddv6",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -2960,10 +2963,10 @@
      "naturalH": 1590
     },
     {
-     "id": "67znpg4ulol",
+     "id": "u593e1kpdw5",
      "type": "headline",
      "x": 10,
-     "y": 255,
+     "y": 262,
      "w": 150,
      "h": 170,
      "locked": false,
@@ -2979,14 +2982,14 @@
      "fit": false
     },
     {
-     "id": "3qgf1h9nlol",
+     "id": "nxzsasaxdw5",
      "type": "body",
      "x": 10,
-     "y": 444,
-     "w": 144,
-     "h": 20,
+     "y": 248,
+     "w": 312,
+     "h": 8,
      "locked": false,
-     "text": "“A Bazar in Seendhiya’s Camp”, from Captain\nBroughton’s book, 1813. We know of no\npicture of her.",
+     "text": "“A Bazar in Seendhiya’s Camp”, from Captain Broughton’s book, 1813. We know of no picture of her.",
      "size": 12,
      "leading": 1.36,
      "columns": 1,
@@ -3002,12 +3005,12 @@
      "hyphens": false
     },
     {
-     "id": "eklm0qqplol",
+     "id": "434952n2dw5",
      "type": "body",
      "x": 168,
-     "y": 257,
+     "y": 264,
      "w": 154,
-     "h": 207,
+     "h": 200,
      "locked": false,
      "text": "In 1808 a young soldier followed another one to the bathing place. He was curious. For two or three years Jooruor Singh had served beside him in the army of Daulat Rao Scindia, one of the great rulers of India. Singh was quiet, did his duty, and was liked by officers and men. But Singh always cooked alone, ate alone and washed alone. Now the young man saw why. Jooruor Singh was a woman.\nThe whole camp talked of it, and she went on serving. “From the moment when her sex was discovered,” wrote Captain Thomas Broughton, an Englishman who lived in the camp, “she met only with increased respect and attention from her comrades, not an individual presuming to utter a word that might insult her”.\nScindia’s wife offered her a place in her own household. She declined. Scindia offered her promotion. She declined. Broughton asked to see her, and one of his soldiers, who knew her, brought her to his tent. She was about twenty-two, and spoke freely of her work, neither bashful nor bold.\nIn the end the reason came out. She had one brother, and he was in prison in Bhopal, for debt. She had taken a man’s name and a soldier’s pay to buy him free.\nWhen Scindia heard this he let her go, with a handsome present of money and a letter to the ruler of Bhopal, asking him to look after them both. That is the last we hear of her. The captain did not write down her real name.",
      "size": 16,
@@ -3026,10 +3029,10 @@
    ]
   },
   {
-   "id": "zjm7d7bdlrc",
+   "id": "d5idq98kdyu",
    "blocks": [
     {
-     "id": "cyvma952lol",
+     "id": "821of5ttdw5",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3045,7 +3048,7 @@
      "color": "ink"
     },
     {
-     "id": "ac2m3oo6lol",
+     "id": "4a4jxidtdw5",
      "type": "image",
      "x": 179,
      "y": 81,
@@ -3066,7 +3069,7 @@
      "naturalH": 7102
     },
     {
-     "id": "bcv82we9lr5",
+     "id": "9zezprtodyd",
      "type": "headline",
      "x": 10,
      "y": 20,
@@ -3085,14 +3088,14 @@
      "fit": false
     },
     {
-     "id": "dlateosglr5",
+     "id": "ekoj30abdyd",
      "type": "body",
      "x": 224,
      "y": 21,
      "w": 98,
      "h": 56,
      "locked": false,
-     "text": "Ghulam Rassul Galwan led caravans for foreign travellers. One of them helped him to write his life. He had a dozen words of English, and learned more from talk, letters and a Bible. It took fourteen years. The traveller and his wife cut it, and corrected as little as they could. His mother told him that his great-grandfather had been a famous robber. Servant of Sahibs came out in Cambridge in 1923.",
+     "text": "Ghulam Rassul Galwan led caravans for foreign travellers. One of them helped him to write his life. He had a dozen words of English, and learned more from talk, letters and a Bible. It took fourteen years. The traveller and his wife cut it, and corrected as little as they could. Galwan’s mother told him that his great-grandfather had been a famous robber. Servant of Sahibs came out in Cambridge in 1923.",
      "size": 12,
      "leading": 1.36,
      "columns": 1,
@@ -3108,12 +3111,12 @@
      "hyphens": false
     },
     {
-     "id": "5xc6gofdlr5",
+     "id": "w6kte3w4dyd",
      "type": "image",
      "x": 10,
-     "y": 133,
+     "y": 132.5,
      "w": 165,
-     "h": 28.4,
+     "h": 29.46,
      "locked": false,
      "src": "issues/008-india/images/n12-hand.png",
      "fit": "cover",
@@ -3125,11 +3128,11 @@
      "treatment": "none",
      "captionSize": 8,
      "showCaption": false,
-     "naturalW": 2062,
-     "naturalH": 355
+     "naturalW": 4156,
+     "naturalH": 742
     },
     {
-     "id": "ydzicv92lrc",
+     "id": "8tb9no9cdyu",
      "type": "body",
      "x": 118,
      "y": 153.5,
@@ -3154,7 +3157,7 @@
      "align": "right"
     },
     {
-     "id": "n29ha88elrc",
+     "id": "0rylb9ykdyu",
      "type": "body",
      "x": 10,
      "y": 164.5,
@@ -3178,7 +3181,7 @@
      "weight": 700
     },
     {
-     "id": "gk2vlsz1lrc",
+     "id": "gyuk3tnddyu",
      "type": "body",
      "x": 10,
      "y": 170.6,
@@ -3201,7 +3204,7 @@
      "hyphens": false
     },
     {
-     "id": "dzr8zte9lrc",
+     "id": "5tniesr1dyu",
      "type": "body",
      "x": 10,
      "y": 187.19423999999998,
@@ -3225,7 +3228,7 @@
      "weight": 700
     },
     {
-     "id": "fnssus1slrc",
+     "id": "qqdi05f2dyu",
      "type": "body",
      "x": 10,
      "y": 193.29423999999997,
@@ -3248,7 +3251,7 @@
      "hyphens": false
     },
     {
-     "id": "q4q6xuxtlrc",
+     "id": "af2ndlepdyu",
      "type": "body",
      "x": 10,
      "y": 325.04239999999993,
@@ -3272,7 +3275,7 @@
      "weight": 700
     },
     {
-     "id": "xbqezauplrc",
+     "id": "5y9d8w3ddyu",
      "type": "body",
      "x": 10,
      "y": 331.14239999999995,
@@ -3295,7 +3298,7 @@
      "hyphens": false
     },
     {
-     "id": "ym5fmp2wlrc",
+     "id": "zh4baw7udyu",
      "type": "body",
      "x": 10,
      "y": 340.5395199999999,
@@ -3319,7 +3322,7 @@
      "weight": 700
     },
     {
-     "id": "mb0bbsuxlrc",
+     "id": "jdqzq5vidyu",
      "type": "body",
      "x": 10,
      "y": 346.63951999999995,
@@ -3342,7 +3345,7 @@
      "hyphens": false
     },
     {
-     "id": "xd8q2fd5lrc",
+     "id": "1z0i5ejkdyu",
      "type": "body",
      "x": 10,
      "y": 377.62799999999993,
@@ -3366,7 +3369,7 @@
      "weight": 700
     },
     {
-     "id": "qbyweyu9lrc",
+     "id": "jqubqrcndyu",
      "type": "body",
      "x": 10,
      "y": 383.72799999999995,
@@ -3389,7 +3392,7 @@
      "hyphens": false
     },
     {
-     "id": "wr68f4uplrc",
+     "id": "879bet30dyu",
      "type": "body",
      "x": 10,
      "y": 421.9136,
@@ -3413,7 +3416,7 @@
      "weight": 700
     },
     {
-     "id": "wmokd1hklrc",
+     "id": "q80niyg7dyu",
      "type": "body",
      "x": 10,
      "y": 428.0136,
@@ -3438,10 +3441,10 @@
    ]
   },
   {
-   "id": "qcarlt7dlrj",
+   "id": "ifx6bo72dyz",
    "blocks": [
     {
-     "id": "kexq1bf7lrc",
+     "id": "qthoa3mldyu",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -3457,7 +3460,7 @@
      "frame": "none"
     },
     {
-     "id": "4fmouijilrc",
+     "id": "yo0nyya0dyu",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3473,15 +3476,15 @@
      "color": "ink"
     },
     {
-     "id": "9hho8nodlrc",
+     "id": "6x339rdydyu",
      "type": "headline",
      "x": 18,
      "y": 27,
      "w": 296,
      "h": 84,
      "locked": false,
-     "text": "She could not afford a bicycle,\nso every evening she hired\nhalf an hour of freedom.",
-     "size": 65,
+     "text": "“I can’t afford a bicycle.\nBut I hire one every evening\njust to feel that goodness”.",
+     "size": 68,
      "align": "left",
      "font": "headline",
      "weight": 700,
@@ -3492,7 +3495,31 @@
      "fit": false
     },
     {
-     "id": "ku4b4e0hlrc",
+     "id": "26dfq9mydyu",
+     "type": "body",
+     "x": 18,
+     "y": 109.5,
+     "w": 90,
+     "h": 8,
+     "locked": false,
+     "text": "Fatima, schoolteacher",
+     "size": 15,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "#faf4e6",
+     "hyphens": false,
+     "weight": 700
+    },
+    {
+     "id": "qu92fnbqdyu",
      "type": "image",
      "x": 18,
      "y": 114,
@@ -3513,7 +3540,7 @@
      "naturalH": 10006
     },
     {
-     "id": "3rr7uj7qlrj",
+     "id": "c8inay5ndyz",
      "type": "body",
      "x": 106,
      "y": 124,
@@ -3537,14 +3564,14 @@
      "weight": 700
     },
     {
-     "id": "a25vppb5lrj",
+     "id": "nhgts4jkdyz",
      "type": "body",
-     "x": 143,
-     "y": 155,
-     "w": 20,
+     "x": 174,
+     "y": 194,
+     "w": 28,
      "h": 12,
      "locked": false,
-     "text": "A child sits here.",
+     "text": "A child\nsits here.",
      "size": 12,
      "leading": 1.28,
      "columns": 1,
@@ -3561,7 +3588,7 @@
      "weight": 700
     },
     {
-     "id": "i5s57dpdlrj",
+     "id": "zwkuigyvdyz",
      "type": "body",
      "x": 250,
      "y": 124,
@@ -3585,7 +3612,7 @@
      "weight": 700
     },
     {
-     "id": "kus9n5y2lrj",
+     "id": "nnzskk79dyz",
      "type": "body",
      "x": 138.5,
      "y": 207,
@@ -3609,28 +3636,15 @@
      "weight": 700
     },
     {
-     "id": "9x7pkzxhlrj",
-     "type": "rule",
-     "x": 112,
-     "y": 222,
-     "w": 24,
-     "h": 1,
-     "locked": false,
-     "orientation": "h",
-     "thickness": 0.5,
-     "style": "solid",
-     "color": "#faf4e6"
-    },
-    {
-     "id": "p185ahwilrj",
+     "id": "3etbvg01dyz",
      "type": "headline",
      "x": 18,
-     "y": 327,
+     "y": 325.5,
      "w": 300,
      "h": 26,
      "locked": false,
-     "text": "On 8 March 1992 more than 1,500 women rode through the town,\nflags on the handlebars, bells ringing. The town was stunned.",
-     "size": 32,
+     "text": "On 8 March 1992 more than 1,500 women rode through Pudukkottai,\nflags on the handlebars, bells ringing.",
+     "size": 31,
      "align": "left",
      "font": "headline",
      "weight": 700,
@@ -3641,7 +3655,7 @@
      "fit": false
     },
     {
-     "id": "pg5ql5lelrj",
+     "id": "do91h5iodyz",
      "type": "body",
      "x": 18,
      "y": 355,
@@ -3665,10 +3679,10 @@
    ]
   },
   {
-   "id": "h63cso6xlru",
+   "id": "0k3q8fesdz8",
    "blocks": [
     {
-     "id": "yhcjsgrqlrj",
+     "id": "cdbp32vedyz",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -3684,7 +3698,7 @@
      "frame": "none"
     },
     {
-     "id": "z39hsvuplrj",
+     "id": "2pmu48gjdyz",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3700,7 +3714,7 @@
      "color": "ink"
     },
     {
-     "id": "e1nqppvxlrj",
+     "id": "dihdz10ddyz",
      "type": "headline",
      "x": 18,
      "y": 24,
@@ -3719,7 +3733,7 @@
      "fit": false
     },
     {
-     "id": "6dqy1zjmlrj",
+     "id": "ab56d4ondyz",
      "type": "image",
      "x": 18,
      "y": 79,
@@ -3740,7 +3754,7 @@
      "naturalH": 10006
     },
     {
-     "id": "f7tkqbb4lrq",
+     "id": "hxd9erqkdz5",
      "type": "body",
      "x": 10,
      "y": 299,
@@ -3764,7 +3778,7 @@
      "weight": 700
     },
     {
-     "id": "4cqpaaunlrq",
+     "id": "xvghdytndz5",
      "type": "image",
      "x": 10,
      "y": 307.5,
@@ -3785,14 +3799,14 @@
      "naturalH": 498
     },
     {
-     "id": "ec967d7ilru",
+     "id": "5yqxqs1idz8",
      "type": "body",
      "x": 10,
      "y": 321,
      "w": 98,
      "h": 108,
      "locked": false,
-     "text": "Rabri, one ser (930 grams). Curd, half a ser (465). Twenty rosogollas. Four Lady Cannings. Raisins, one chhatak (60 grams). Almonds and pistachios, half a chhatak each (30). Rosewater, one chhatak (60).\nPick over the raisins and wash them. Soak the almonds and pistachios, take off the skins and cut them into long slivers. In a deep dish mix the curd with the rabri. Half break the rosogollas and the Lady Cannings and mix them in. Mix in the slivers and the raisins too. Sprinkle the rosewater over the top.\nThis will be about enough for twelve people.",
+     "text": "Rabri, one ser (930 grams). Curd, half a ser (465). Twenty rosogollas. Four Lady Cannings. Raisins, one chhatak (60 grams). Almonds and pistachios, half a chhatak each (30). Rosewater, one chhatak (60).\nPick over the raisins and wash them. Soak the almonds and pistachios, take off the skins and cut them into long slivers. In a deep dish mix the curd with the rabri. Half break the rosogollas and the Lady Cannings and mix them in. Mix in the slivers and the raisins too. Sprinkle over the rosewater.\nThis will be about enough for twelve.",
      "size": 14.2,
      "leading": 1.36,
      "columns": 1,
@@ -3807,14 +3821,14 @@
      "color": "ink"
     },
     {
-     "id": "gngtr38llru",
+     "id": "tle9qr8gdz8",
      "type": "body",
      "x": 10,
      "y": 433,
      "w": 98,
      "h": 31,
      "locked": false,
-     "text": "Rabri is milk boiled down until it is thick. Rosogollas are soft white balls of fresh cheese in syrup. Lady Cannings, the four dark ones, are fried. The grams are ours, from her own table of weights.",
+     "text": "Rabri is milk boiled down until it is thick. Rosogollas are soft white balls of fresh cheese in syrup. Lady Cannings, the four dark ones, are fried. The grams are worked out from her own table.",
      "size": 12,
      "leading": 1.36,
      "columns": 1,
@@ -3830,14 +3844,14 @@
      "hyphens": false
     },
     {
-     "id": "5u74zal7lru",
+     "id": "ug5sx32hdz8",
      "type": "body",
      "x": 117,
      "y": 299,
      "w": 98,
      "h": 54,
      "locked": false,
-     "text": "Pragyasundari Devi, a niece of the poet Tagore, cooked every dish before she wrote it down. Her cookbook came out from 1900 to 1907, in three volumes. She wanted printed menus at the feasts of Bengal. Bengali had no word for a menu, so she made one: kramani.",
+     "text": "Pragyasundari Devi, a niece of the poet Tagore, cooked every dish before she wrote it down. Her cookbook came out from 1900 to 1907, in three volumes. She wanted printed menus at the feasts of Bengal, and gave them a Bengali name: kramani.",
      "size": 14.9,
      "leading": 1.36,
      "columns": 1,
@@ -3852,7 +3866,7 @@
      "color": "ink"
     },
     {
-     "id": "63rtzivflru",
+     "id": "40alc6xydz8",
      "type": "headline",
      "x": 117,
      "y": 357,
@@ -3871,14 +3885,14 @@
      "fit": false
     },
     {
-     "id": "w9okkfbklru",
+     "id": "eveptf7mdz8",
      "type": "body",
      "x": 117,
      "y": 394,
      "w": 98,
      "h": 71,
      "locked": false,
-     "text": "Surabhi was Pragyasundari’s first child. She was not afraid of the dark. At three or four she could say “tunikol, tunikol, litol star” right through to the end. At five she died, of diphtheria, in a single day. It was the year of the first volume.\nOnly a preface, by another hand, says that one recipe bears the daughter’s name, and that she had asked for it. It does not say which.",
+     "text": "Surabhi was Pragyasundari’s first child. She was not afraid of the dark. At three or four she could say “tunikol, tunikol, litol star” right through to the end. At five she died, of diphtheria, in a single day. It was the year of the first volume.\nOnly a preface, by another hand, says that one recipe bears her name, and that she had asked for it. It does not say which.",
      "size": 14.3,
      "leading": 1.34,
      "columns": 1,
@@ -3893,7 +3907,7 @@
      "color": "ink"
     },
     {
-     "id": "ak1z41knlru",
+     "id": "ef1kkyyedz8",
      "type": "body",
      "x": 224,
      "y": 299,
@@ -3917,7 +3931,7 @@
      "weight": 700
     },
     {
-     "id": "vphyxignlru",
+     "id": "0zsjv94rdz8",
      "type": "body",
      "x": 224,
      "y": 309,
@@ -3939,10 +3953,10 @@
      "color": "ink"
     },
     {
-     "id": "yqj5p4dalru",
+     "id": "7uyjsfgvdz8",
      "type": "rule",
      "x": 224,
-     "y": 347.6,
+     "y": 348,
      "w": 98,
      "h": 1,
      "locked": false,
@@ -3952,12 +3966,12 @@
      "color": "#141211"
     },
     {
-     "id": "aty8v7nulru",
+     "id": "y7926t6bdz8",
      "type": "body",
      "x": 224,
-     "y": 349.1,
+     "y": 349.6,
      "w": 36,
-     "h": 10,
+     "h": 7.6,
      "locked": false,
      "text": "Sun 15 August",
      "size": 11.5,
@@ -3976,12 +3990,12 @@
      "weight": 700
     },
     {
-     "id": "1ealsxirlru",
+     "id": "ry0gtbkjdz8",
      "type": "body",
      "x": 261,
-     "y": 349.1,
+     "y": 349.6,
      "w": 61,
-     "h": 15,
+     "h": 17.21,
      "locked": false,
      "text": "Independence Day. Parsi New Year. Milad, the Prophet’s birthday, if the moon allows",
      "size": 11.5,
@@ -4000,10 +4014,10 @@
      "weight": 400
     },
     {
-     "id": "k44jy5xnlru",
+     "id": "zs9l602ldz8",
      "type": "rule",
      "x": 224,
-     "y": 364,
+     "y": 366.11,
      "w": 98,
      "h": 1,
      "locked": false,
@@ -4013,12 +4027,12 @@
      "color": "#141211"
     },
     {
-     "id": "y3dviyfjlru",
+     "id": "pahasp8adz8",
      "type": "body",
      "x": 224,
-     "y": 365.5,
+     "y": 367.71000000000004,
      "w": 36,
-     "h": 10,
+     "h": 7.6,
      "locked": false,
      "text": "Tue 17 August",
      "size": 11.5,
@@ -4037,12 +4051,12 @@
      "weight": 700
     },
     {
-     "id": "02p7bddslru",
+     "id": "bwr55hb2dz8",
      "type": "body",
      "x": 261,
-     "y": 365.5,
+     "y": 367.71000000000004,
      "w": 61,
-     "h": 10,
+     "h": 12.34,
      "locked": false,
      "text": "Raksha Bandhan: sisters tie brothers a thread. Full moon",
      "size": 11.5,
@@ -4061,10 +4075,10 @@
      "weight": 400
     },
     {
-     "id": "y7sxrei3lru",
+     "id": "8kq3s99ldz8",
      "type": "rule",
      "x": 224,
-     "y": 375.40000000000003,
+     "y": 379.35,
      "w": 98,
      "h": 1,
      "locked": false,
@@ -4074,12 +4088,12 @@
      "color": "#141211"
     },
     {
-     "id": "q6pbz9l2lru",
+     "id": "90rfkpdsdz8",
      "type": "body",
      "x": 224,
-     "y": 376.90000000000003,
+     "y": 380.95000000000005,
      "w": 36,
-     "h": 10,
+     "h": 7.6,
      "locked": false,
      "text": "Wed 18 August",
      "size": 11.5,
@@ -4098,12 +4112,12 @@
      "weight": 700
     },
     {
-     "id": "v4bkcr9clru",
+     "id": "g7v23u67dz8",
      "type": "body",
      "x": 261,
-     "y": 376.90000000000003,
+     "y": 380.95000000000005,
      "w": 61,
-     "h": 10,
+     "h": 7.470000000000001,
      "locked": false,
      "text": "Chennai, no shadow at 12.12",
      "size": 11.5,
@@ -4122,10 +4136,10 @@
      "weight": 700
     },
     {
-     "id": "5lfok08olru",
+     "id": "zivl5uzjdz8",
      "type": "rule",
      "x": 224,
-     "y": 386.8,
+     "y": 387.72,
      "w": 98,
      "h": 1,
      "locked": false,
@@ -4135,12 +4149,12 @@
      "color": "#141211"
     },
     {
-     "id": "1azf9qfklru",
+     "id": "9g8mcdyodz8",
      "type": "body",
      "x": 224,
-     "y": 388.3,
+     "y": 389.32000000000005,
      "w": 36,
-     "h": 10,
+     "h": 7.6,
      "locked": false,
      "text": "Thu 19 August",
      "size": 11.5,
@@ -4159,12 +4173,12 @@
      "weight": 700
     },
     {
-     "id": "bcnvleg6lru",
+     "id": "umcnt873dz8",
      "type": "body",
      "x": 261,
-     "y": 388.3,
+     "y": 389.32000000000005,
      "w": 61,
-     "h": 10,
+     "h": 7.470000000000001,
      "locked": false,
      "text": "Bengaluru, no shadow at 12.23",
      "size": 11.5,
@@ -4183,10 +4197,10 @@
      "weight": 700
     },
     {
-     "id": "ayi645dqlru",
+     "id": "m6x4t3gfdz8",
      "type": "rule",
      "x": 224,
-     "y": 398.20000000000005,
+     "y": 396.09,
      "w": 98,
      "h": 1,
      "locked": false,
@@ -4196,12 +4210,12 @@
      "color": "#141211"
     },
     {
-     "id": "9vnf1zm4lru",
+     "id": "4upcddu4dz8",
      "type": "body",
      "x": 224,
-     "y": 399.70000000000005,
+     "y": 397.69,
      "w": 36,
-     "h": 10,
+     "h": 7.6,
      "locked": false,
      "text": "Tue 24 August",
      "size": 11.5,
@@ -4220,12 +4234,12 @@
      "weight": 700
     },
     {
-     "id": "4cva17b6lru",
+     "id": "i5g4hfhjdz8",
      "type": "body",
      "x": 261,
-     "y": 399.70000000000005,
+     "y": 397.69,
      "w": 61,
-     "h": 10,
+     "h": 7.470000000000001,
      "locked": false,
      "text": "Kozhikode, no shadow at 12.29",
      "size": 11.5,
@@ -4244,10 +4258,10 @@
      "weight": 700
     },
     {
-     "id": "w4ws13iflru",
+     "id": "cwit0jd5dz8",
      "type": "rule",
      "x": 224,
-     "y": 409.6,
+     "y": 404.46,
      "w": 98,
      "h": 1,
      "locked": false,
@@ -4257,12 +4271,12 @@
      "color": "#141211"
     },
     {
-     "id": "xspvu7jxlru",
+     "id": "gy55uxqldz8",
      "type": "body",
      "x": 224,
-     "y": 411.1,
+     "y": 406.06,
      "w": 36,
-     "h": 10,
+     "h": 7.6,
      "locked": false,
      "text": "Wed 25 August",
      "size": 11.5,
@@ -4281,12 +4295,12 @@
      "weight": 700
     },
     {
-     "id": "81naoufblru",
+     "id": "xungu3jgdz8",
      "type": "body",
      "x": 261,
-     "y": 411.1,
+     "y": 406.06,
      "w": 61,
-     "h": 10,
+     "h": 12.34,
      "locked": false,
      "text": "Janmashtami, Krishna’s birthday",
      "size": 11.5,
@@ -4305,10 +4319,10 @@
      "weight": 400
     },
     {
-     "id": "wspw7zinlru",
+     "id": "iard8t7cdz8",
      "type": "rule",
      "x": 224,
-     "y": 421,
+     "y": 417.7,
      "w": 98,
      "h": 1,
      "locked": false,
@@ -4318,12 +4332,12 @@
      "color": "#141211"
     },
     {
-     "id": "8q0m1zf5lru",
+     "id": "2wta8w3sdz8",
      "type": "body",
      "x": 224,
-     "y": 422.5,
+     "y": 419.3,
      "w": 36,
-     "h": 10,
+     "h": 7.6,
      "locked": false,
      "text": "Thu 2 Sept",
      "size": 11.5,
@@ -4342,12 +4356,12 @@
      "weight": 700
     },
     {
-     "id": "qm7qxspilru",
+     "id": "w8t1unkudz8",
      "type": "body",
      "x": 261,
-     "y": 422.5,
+     "y": 419.3,
      "w": 61,
-     "h": 10,
+     "h": 12.34,
      "locked": false,
      "text": "Kanyakumari, at the southern tip, no shadow at 12.19",
      "size": 11.5,
@@ -4366,10 +4380,10 @@
      "weight": 700
     },
     {
-     "id": "r2ezitjhlru",
+     "id": "4pbqdib5dz8",
      "type": "rule",
      "x": 224,
-     "y": 432.40000000000003,
+     "y": 430.94,
      "w": 98,
      "h": 1,
      "locked": false,
@@ -4379,12 +4393,12 @@
      "color": "#141211"
     },
     {
-     "id": "kkzk4un8lru",
+     "id": "4u5mikbodz8",
      "type": "body",
      "x": 224,
-     "y": 433.90000000000003,
+     "y": 432.54,
      "w": 36,
-     "h": 10,
+     "h": 7.6,
      "locked": false,
      "text": "Sat 4 Sept",
      "size": 11.5,
@@ -4403,12 +4417,12 @@
      "weight": 700
     },
     {
-     "id": "v9rgrud4lru",
+     "id": "wg8tlagodz8",
      "type": "body",
      "x": 261,
-     "y": 433.90000000000003,
+     "y": 432.54,
      "w": 61,
-     "h": 10,
+     "h": 12.34,
      "locked": false,
      "text": "Ganesh Chaturthi, the birthday of Ganesha",
      "size": 11.5,
@@ -4427,10 +4441,10 @@
      "weight": 400
     },
     {
-     "id": "cjucjxm1lru",
+     "id": "j40n5dttdz8",
      "type": "rule",
      "x": 224,
-     "y": 443.8,
+     "y": 444.17999999999995,
      "w": 98,
      "h": 1,
      "locked": false,
@@ -4440,12 +4454,12 @@
      "color": "#141211"
     },
     {
-     "id": "jnintbk5lru",
+     "id": "yhwn2d7tdz8",
      "type": "body",
      "x": 224,
-     "y": 445.3,
+     "y": 445.78,
      "w": 36,
-     "h": 10,
+     "h": 7.6,
      "locked": false,
      "text": "Sun 12 Sept",
      "size": 11.5,
@@ -4464,12 +4478,12 @@
      "weight": 700
     },
     {
-     "id": "wun2b5wglru",
+     "id": "99l1j3vfdz8",
      "type": "body",
      "x": 261,
-     "y": 445.3,
+     "y": 445.78,
      "w": 61,
-     "h": 10,
+     "h": 7.470000000000001,
      "locked": false,
      "text": "Onam, Kerala’s harvest feast",
      "size": 11.5,
@@ -4488,7 +4502,7 @@
      "weight": 400
     },
     {
-     "id": "fktusg9xlru",
+     "id": "mfh566sadz8",
      "type": "body",
      "x": 224,
      "y": 455.5,
@@ -4513,10 +4527,10 @@
    ]
   },
   {
-   "id": "o6xxihsvltd",
+   "id": "5h0d76coe0n",
    "blocks": [
     {
-     "id": "20s3hrf6lru",
+     "id": "35zash8jdz8",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -4532,7 +4546,7 @@
      "color": "ink"
     },
     {
-     "id": "55aupwumlru",
+     "id": "tdsfsldudz8",
      "type": "headline",
      "x": 10,
      "y": 19,
@@ -4551,14 +4565,14 @@
      "fit": false
     },
     {
-     "id": "ifrj57awlru",
+     "id": "xqvbndqcdz8",
      "type": "body",
      "x": 10,
      "y": 88,
      "w": 152,
      "h": 74,
      "locked": false,
-     "text": "Two names are cut in the rock of a cave, in the forest hills of Sarguja: Sutanuka, who danced in the service of a god, and Devadinna, a maker of images. Between them stands the word kamayitha. It may mean “he loved”: he loved her. Or it may mean that she made something, a resting place for girls, and he was only the painter. Theodor Bloch, who climbed up to copy the rock, thought love the natural reading, and left it open.\nNow read it yourself. Her name begins the first long line:",
+     "text": "Two names are cut in the rock of a cave, in the forest hills of Sarguja: Sutanuka, who danced in the service of a god, and Devadinna, a maker of images. Between them stands the word kamayitha. It may mean “he loved”: he loved her. Or it may mean that she made something, a resting place for girls, and he was only the painter. Theodor Bloch, who climbed up to copy it, thought love the natural reading, and left it open.\nNow read it yourself. Her name begins the first long line:",
      "size": 16,
      "leading": 1.37,
      "columns": 1,
@@ -4573,7 +4587,7 @@
      "color": "ink"
     },
     {
-     "id": "1h3ih9zzlru",
+     "id": "1709e00ldz8",
      "type": "image",
      "x": 10,
      "y": 163,
@@ -4594,9 +4608,9 @@
      "naturalH": 336
     },
     {
-     "id": "16kt9gt0ls1",
+     "id": "0fygm0vedzf",
      "type": "body",
-     "x": 17,
+     "x": 14,
      "y": 207.6,
      "w": 24,
      "h": 9,
@@ -4615,12 +4629,13 @@
      "gap": 0,
      "color": "#B5121B",
      "hyphens": false,
-     "weight": 700
+     "weight": 700,
+     "align": "center"
     },
     {
-     "id": "sel3s72kls1",
+     "id": "cw9vjbsqdzf",
      "type": "body",
-     "x": 39,
+     "x": 38,
      "y": 207.6,
      "w": 24,
      "h": 9,
@@ -4639,12 +4654,13 @@
      "gap": 0,
      "color": "#B5121B",
      "hyphens": false,
-     "weight": 700
+     "weight": 700,
+     "align": "center"
     },
     {
-     "id": "vo5nfpcjls1",
+     "id": "wymra5kpdzf",
      "type": "body",
-     "x": 64,
+     "x": 61,
      "y": 207.6,
      "w": 24,
      "h": 9,
@@ -4663,12 +4679,13 @@
      "gap": 0,
      "color": "#B5121B",
      "hyphens": false,
-     "weight": 700
+     "weight": 700,
+     "align": "center"
     },
     {
-     "id": "5xysmb3rls1",
+     "id": "0y6c783pdzf",
      "type": "body",
-     "x": 88,
+     "x": 84,
      "y": 207.6,
      "w": 24,
      "h": 9,
@@ -4687,12 +4704,13 @@
      "gap": 0,
      "color": "#B5121B",
      "hyphens": false,
-     "weight": 700
+     "weight": 700,
+     "align": "center"
     },
     {
-     "id": "b69nes4xls1",
+     "id": "cm5vnfsbdzf",
      "type": "body",
-     "x": 112,
+     "x": 110,
      "y": 207.6,
      "w": 24,
      "h": 9,
@@ -4711,12 +4729,13 @@
      "gap": 0,
      "color": "#B5121B",
      "hyphens": false,
-     "weight": 700
+     "weight": 700,
+     "align": "center"
     },
     {
-     "id": "i0ly54gils1",
+     "id": "6gv8sjrodzf",
      "type": "body",
-     "x": 137,
+     "x": 136,
      "y": 207.6,
      "w": 24,
      "h": 9,
@@ -4735,10 +4754,11 @@
      "gap": 0,
      "color": "#B5121B",
      "hyphens": false,
-     "weight": 700
+     "weight": 700,
+     "align": "center"
     },
     {
-     "id": "64v2ef4uls1",
+     "id": "rknhwlpedzf",
      "type": "body",
      "x": 10,
      "y": 217.5,
@@ -4762,7 +4782,7 @@
      "weight": 700
     },
     {
-     "id": "toewdvqqls1",
+     "id": "h2ux9vdvdzf",
      "type": "image",
      "x": 10,
      "y": 239.5,
@@ -4783,7 +4803,7 @@
      "naturalH": 1562
     },
     {
-     "id": "z5b2wz3tlt9",
+     "id": "40wnvz4ke0j",
      "type": "body",
      "x": 10,
      "y": 331.6,
@@ -4806,7 +4826,7 @@
      "hyphens": false
     },
     {
-     "id": "ygb37wz3lt9",
+     "id": "9qenfw8le0j",
      "type": "headline",
      "x": 172,
      "y": 20,
@@ -4825,7 +4845,7 @@
      "fit": false
     },
     {
-     "id": "ter136kklt9",
+     "id": "9aqxy39fe0j",
      "type": "body",
      "x": 172,
      "y": 33.5,
@@ -4847,7 +4867,7 @@
      "color": "ink"
     },
     {
-     "id": "8q6upu8zlt9",
+     "id": "tpiovhgre0j",
      "type": "image",
      "x": 172,
      "y": 62,
@@ -4868,7 +4888,7 @@
      "naturalH": 3600
     },
     {
-     "id": "12rx34htltd",
+     "id": "qagl4exre0n",
      "type": "body",
      "x": 172,
      "y": 68.3,
@@ -4893,7 +4913,7 @@
      "align": "center"
     },
     {
-     "id": "g5779jtdltd",
+     "id": "8eqs00due0n",
      "type": "body",
      "x": 190.75,
      "y": 68.3,
@@ -4918,7 +4938,7 @@
      "align": "center"
     },
     {
-     "id": "iphhh06eltd",
+     "id": "pbs9zna7e0n",
      "type": "body",
      "x": 209.5,
      "y": 68.3,
@@ -4943,7 +4963,7 @@
      "align": "center"
     },
     {
-     "id": "hv9pc10tltd",
+     "id": "1wy91eehe0n",
      "type": "body",
      "x": 228.25,
      "y": 68.3,
@@ -4968,7 +4988,7 @@
      "align": "center"
     },
     {
-     "id": "vg0rl2urltd",
+     "id": "yfya1spce0n",
      "type": "body",
      "x": 247,
      "y": 68.3,
@@ -4993,7 +5013,7 @@
      "align": "center"
     },
     {
-     "id": "4uffm23oltd",
+     "id": "n5hnwmnme0n",
      "type": "body",
      "x": 265.75,
      "y": 68.3,
@@ -5018,7 +5038,7 @@
      "align": "center"
     },
     {
-     "id": "m0hh5lsvltd",
+     "id": "jx8qtkw8e0n",
      "type": "body",
      "x": 284.5,
      "y": 68.3,
@@ -5043,7 +5063,7 @@
      "align": "center"
     },
     {
-     "id": "s4g5u5w5ltd",
+     "id": "2ieyb9sme0n",
      "type": "body",
      "x": 303.25,
      "y": 68.3,
@@ -5068,7 +5088,7 @@
      "align": "center"
     },
     {
-     "id": "tkcrjwp0ltd",
+     "id": "k1r0cap4e0n",
      "type": "body",
      "x": 172,
      "y": 87.05,
@@ -5093,7 +5113,7 @@
      "align": "center"
     },
     {
-     "id": "coyw2iivltd",
+     "id": "pmawb7dge0n",
      "type": "body",
      "x": 190.75,
      "y": 87.05,
@@ -5118,7 +5138,7 @@
      "align": "center"
     },
     {
-     "id": "t53iansaltd",
+     "id": "xvmg6lz3e0n",
      "type": "body",
      "x": 209.5,
      "y": 87.05,
@@ -5143,7 +5163,7 @@
      "align": "center"
     },
     {
-     "id": "xbynfvyfltd",
+     "id": "dsrhhnc1e0n",
      "type": "body",
      "x": 228.25,
      "y": 87.05,
@@ -5168,7 +5188,7 @@
      "align": "center"
     },
     {
-     "id": "4l0terq2ltd",
+     "id": "kbg85dbse0n",
      "type": "body",
      "x": 247,
      "y": 87.05,
@@ -5193,7 +5213,7 @@
      "align": "center"
     },
     {
-     "id": "u6jqob3lltd",
+     "id": "e8f4zufue0n",
      "type": "body",
      "x": 265.75,
      "y": 87.05,
@@ -5218,7 +5238,7 @@
      "align": "center"
     },
     {
-     "id": "o4sxqjcpltd",
+     "id": "87aqim7ee0n",
      "type": "body",
      "x": 284.5,
      "y": 87.05,
@@ -5243,7 +5263,7 @@
      "align": "center"
     },
     {
-     "id": "0tqeua3ultd",
+     "id": "gcimf7ohe0n",
      "type": "body",
      "x": 303.25,
      "y": 87.05,
@@ -5268,7 +5288,7 @@
      "align": "center"
     },
     {
-     "id": "ipzczztnltd",
+     "id": "u94pwv7oe0n",
      "type": "body",
      "x": 172,
      "y": 105.8,
@@ -5293,7 +5313,7 @@
      "align": "center"
     },
     {
-     "id": "k8n5ogo9ltd",
+     "id": "pzpb6h3ue0n",
      "type": "body",
      "x": 190.75,
      "y": 105.8,
@@ -5318,7 +5338,7 @@
      "align": "center"
     },
     {
-     "id": "6rda2em1ltd",
+     "id": "djnuhen2e0n",
      "type": "body",
      "x": 209.5,
      "y": 105.8,
@@ -5343,7 +5363,7 @@
      "align": "center"
     },
     {
-     "id": "huh2z2sfltd",
+     "id": "zoj5mpcue0n",
      "type": "body",
      "x": 228.25,
      "y": 105.8,
@@ -5368,7 +5388,7 @@
      "align": "center"
     },
     {
-     "id": "g27np402ltd",
+     "id": "vjtnxp1ge0n",
      "type": "body",
      "x": 247,
      "y": 105.8,
@@ -5393,7 +5413,7 @@
      "align": "center"
     },
     {
-     "id": "pkfjn8x5ltd",
+     "id": "wzi0di3ee0n",
      "type": "body",
      "x": 265.75,
      "y": 105.8,
@@ -5418,7 +5438,7 @@
      "align": "center"
     },
     {
-     "id": "sxvaqibgltd",
+     "id": "pfu2ngx9e0n",
      "type": "body",
      "x": 284.5,
      "y": 105.8,
@@ -5443,7 +5463,7 @@
      "align": "center"
     },
     {
-     "id": "gz4gnf1altd",
+     "id": "wddm5yyme0n",
      "type": "body",
      "x": 303.25,
      "y": 105.8,
@@ -5468,7 +5488,7 @@
      "align": "center"
     },
     {
-     "id": "p5xgnukwltd",
+     "id": "xu0vpdise0n",
      "type": "body",
      "x": 172,
      "y": 124.55,
@@ -5493,7 +5513,7 @@
      "align": "center"
     },
     {
-     "id": "k0kavxq4ltd",
+     "id": "juetxdkke0n",
      "type": "body",
      "x": 190.75,
      "y": 124.55,
@@ -5518,7 +5538,7 @@
      "align": "center"
     },
     {
-     "id": "n8hgujbcltd",
+     "id": "alddz96ue0n",
      "type": "body",
      "x": 209.5,
      "y": 124.55,
@@ -5543,7 +5563,7 @@
      "align": "center"
     },
     {
-     "id": "6eblrmq7ltd",
+     "id": "zwj9v1boe0n",
      "type": "body",
      "x": 228.25,
      "y": 124.55,
@@ -5568,7 +5588,7 @@
      "align": "center"
     },
     {
-     "id": "z44fvtr7ltd",
+     "id": "5wkxfssxe0n",
      "type": "body",
      "x": 247,
      "y": 124.55,
@@ -5593,7 +5613,7 @@
      "align": "center"
     },
     {
-     "id": "ad2gn9qmltd",
+     "id": "sstwd8rye0n",
      "type": "body",
      "x": 265.75,
      "y": 124.55,
@@ -5618,7 +5638,7 @@
      "align": "center"
     },
     {
-     "id": "wd9gqoxrltd",
+     "id": "5deqfl1qe0n",
      "type": "body",
      "x": 284.5,
      "y": 124.55,
@@ -5643,7 +5663,7 @@
      "align": "center"
     },
     {
-     "id": "6sil931qltd",
+     "id": "d6cplvwxe0n",
      "type": "body",
      "x": 303.25,
      "y": 124.55,
@@ -5668,7 +5688,7 @@
      "align": "center"
     },
     {
-     "id": "g0l2i8lzltd",
+     "id": "p3fjuk5we0n",
      "type": "body",
      "x": 173.2,
      "y": 62.8,
@@ -5692,7 +5712,7 @@
      "weight": 700
     },
     {
-     "id": "fomafa0bltd",
+     "id": "orb4zxgde0n",
      "type": "body",
      "x": 210.7,
      "y": 81.55,
@@ -5716,7 +5736,7 @@
      "weight": 700
     },
     {
-     "id": "ilp7yz8hltd",
+     "id": "lwob16yfe0n",
      "type": "body",
      "x": 248.2,
      "y": 62.8,
@@ -5740,7 +5760,7 @@
      "weight": 700
     },
     {
-     "id": "hs3c8h3tltd",
+     "id": "6wcptkn0e0n",
      "type": "body",
      "x": 172,
      "y": 140.5,
@@ -5762,7 +5782,7 @@
      "color": "ink"
     },
     {
-     "id": "o4fvr1tbltd",
+     "id": "lw7mw8eve0n",
      "type": "rule",
      "x": 172,
      "y": 174,
@@ -5775,7 +5795,7 @@
      "color": "#141211"
     },
     {
-     "id": "7ljafm7yltd",
+     "id": "edmv1fk2e0n",
      "type": "body",
      "x": 172,
      "y": 175.5,
@@ -5799,7 +5819,7 @@
      "align": "center"
     },
     {
-     "id": "6azyz9ncltd",
+     "id": "9fg64uire0n",
      "type": "body",
      "x": 190.75,
      "y": 175.5,
@@ -5823,7 +5843,7 @@
      "align": "center"
     },
     {
-     "id": "xvibvhkrltd",
+     "id": "vz4ysiuce0n",
      "type": "body",
      "x": 209.5,
      "y": 175.5,
@@ -5847,7 +5867,7 @@
      "align": "center"
     },
     {
-     "id": "xkcuswklltd",
+     "id": "dxoo9v82e0n",
      "type": "body",
      "x": 228.25,
      "y": 175.5,
@@ -5871,7 +5891,7 @@
      "align": "center"
     },
     {
-     "id": "gsjdg1x3ltd",
+     "id": "atemctpre0n",
      "type": "body",
      "x": 247,
      "y": 175.5,
@@ -5895,7 +5915,7 @@
      "align": "center"
     },
     {
-     "id": "ui1wdb79ltd",
+     "id": "npgaykjre0n",
      "type": "body",
      "x": 265.75,
      "y": 175.5,
@@ -5919,7 +5939,7 @@
      "align": "center"
     },
     {
-     "id": "r4o9zb4rltd",
+     "id": "3xnp95mue0n",
      "type": "body",
      "x": 284.5,
      "y": 175.5,
@@ -5943,7 +5963,7 @@
      "align": "center"
     },
     {
-     "id": "boc5ca7wltd",
+     "id": "qacsczb1e0n",
      "type": "body",
      "x": 303.25,
      "y": 175.5,
@@ -5967,7 +5987,7 @@
      "align": "center"
     },
     {
-     "id": "bvn2dwp8ltd",
+     "id": "oqqoqo31e0n",
      "type": "rule",
      "x": 172,
      "y": 183.6,
@@ -5980,7 +6000,7 @@
      "color": "#141211"
     },
     {
-     "id": "m5xvy63dltd",
+     "id": "lmxqb51je0n",
      "type": "body",
      "x": 172,
      "y": 185.1,
@@ -6004,7 +6024,7 @@
      "align": "center"
     },
     {
-     "id": "1i86n03bltd",
+     "id": "m7igtl0ke0n",
      "type": "body",
      "x": 190.75,
      "y": 185.1,
@@ -6028,7 +6048,7 @@
      "align": "center"
     },
     {
-     "id": "tamwkw4tltd",
+     "id": "pyt5y7pue0n",
      "type": "body",
      "x": 209.5,
      "y": 185.1,
@@ -6052,7 +6072,7 @@
      "align": "center"
     },
     {
-     "id": "nksv2z4sltd",
+     "id": "cxigk4xee0n",
      "type": "body",
      "x": 228.25,
      "y": 185.1,
@@ -6076,7 +6096,7 @@
      "align": "center"
     },
     {
-     "id": "5fzlm7iqltd",
+     "id": "7b6j7rcze0n",
      "type": "body",
      "x": 247,
      "y": 185.1,
@@ -6100,7 +6120,7 @@
      "align": "center"
     },
     {
-     "id": "qsk5r8ssltd",
+     "id": "frjxwxfoe0n",
      "type": "body",
      "x": 265.75,
      "y": 185.1,
@@ -6124,7 +6144,7 @@
      "align": "center"
     },
     {
-     "id": "ijc2vx4lltd",
+     "id": "el36qlrhe0n",
      "type": "body",
      "x": 284.5,
      "y": 185.1,
@@ -6148,7 +6168,7 @@
      "align": "center"
     },
     {
-     "id": "m8kf4al1ltd",
+     "id": "4tdhp6eoe0n",
      "type": "body",
      "x": 303.25,
      "y": 185.1,
@@ -6172,7 +6192,7 @@
      "align": "center"
     },
     {
-     "id": "sahskt4cltd",
+     "id": "pcbqkpshe0n",
      "type": "rule",
      "x": 172,
      "y": 193.2,
@@ -6185,7 +6205,7 @@
      "color": "#141211"
     },
     {
-     "id": "310rj2m3ltd",
+     "id": "swv0m3kle0n",
      "type": "body",
      "x": 172,
      "y": 194.7,
@@ -6209,7 +6229,7 @@
      "align": "center"
     },
     {
-     "id": "6va0yv9sltd",
+     "id": "36nzhpnje0n",
      "type": "body",
      "x": 190.75,
      "y": 194.7,
@@ -6233,7 +6253,7 @@
      "align": "center"
     },
     {
-     "id": "0qbwbf3zltd",
+     "id": "je8b4cite0n",
      "type": "body",
      "x": 209.5,
      "y": 194.7,
@@ -6257,7 +6277,7 @@
      "align": "center"
     },
     {
-     "id": "9qfyu3i6ltd",
+     "id": "x4ee71vye0n",
      "type": "body",
      "x": 228.25,
      "y": 194.7,
@@ -6281,7 +6301,7 @@
      "align": "center"
     },
     {
-     "id": "nac4lvj9ltd",
+     "id": "v5byr76je0n",
      "type": "body",
      "x": 247,
      "y": 194.7,
@@ -6305,7 +6325,7 @@
      "align": "center"
     },
     {
-     "id": "afcvdy7fltd",
+     "id": "1et8adnae0n",
      "type": "body",
      "x": 265.75,
      "y": 194.7,
@@ -6329,7 +6349,7 @@
      "align": "center"
     },
     {
-     "id": "s9a19tekltd",
+     "id": "r0t5tt0oe0n",
      "type": "body",
      "x": 284.5,
      "y": 194.7,
@@ -6353,7 +6373,7 @@
      "align": "center"
     },
     {
-     "id": "x3rblvfdltd",
+     "id": "mwd49um2e0n",
      "type": "body",
      "x": 303.25,
      "y": 194.7,
@@ -6377,7 +6397,7 @@
      "align": "center"
     },
     {
-     "id": "tkbuwvegltd",
+     "id": "3rsefpfde0n",
      "type": "rule",
      "x": 172,
      "y": 202.8,
@@ -6390,7 +6410,7 @@
      "color": "#141211"
     },
     {
-     "id": "at6mlpa9ltd",
+     "id": "u41hmvkve0n",
      "type": "body",
      "x": 172,
      "y": 204.3,
@@ -6414,7 +6434,7 @@
      "align": "center"
     },
     {
-     "id": "83e0alk2ltd",
+     "id": "28a9831fe0n",
      "type": "body",
      "x": 190.75,
      "y": 204.3,
@@ -6438,7 +6458,7 @@
      "align": "center"
     },
     {
-     "id": "0gqlp94wltd",
+     "id": "x8p1ggbge0n",
      "type": "body",
      "x": 209.5,
      "y": 204.3,
@@ -6462,7 +6482,7 @@
      "align": "center"
     },
     {
-     "id": "z5s6o01fltd",
+     "id": "4xiyhg49e0n",
      "type": "body",
      "x": 228.25,
      "y": 204.3,
@@ -6486,7 +6506,7 @@
      "align": "center"
     },
     {
-     "id": "w01nxyoxltd",
+     "id": "a36gulkse0n",
      "type": "body",
      "x": 247,
      "y": 204.3,
@@ -6510,7 +6530,7 @@
      "align": "center"
     },
     {
-     "id": "0hrpaji7ltd",
+     "id": "bn4ufd5ue0n",
      "type": "body",
      "x": 265.75,
      "y": 204.3,
@@ -6534,7 +6554,7 @@
      "align": "center"
     },
     {
-     "id": "auact2hwltd",
+     "id": "3zpzq89ze0n",
      "type": "body",
      "x": 284.5,
      "y": 204.3,
@@ -6558,7 +6578,7 @@
      "align": "center"
     },
     {
-     "id": "6zjg0897ltd",
+     "id": "pk4kpzsne0n",
      "type": "body",
      "x": 303.25,
      "y": 204.3,
@@ -6582,7 +6602,7 @@
      "align": "center"
     },
     {
-     "id": "gh6atc8fltd",
+     "id": "upprpwgke0n",
      "type": "rule",
      "x": 172,
      "y": 212.4,
@@ -6595,7 +6615,7 @@
      "color": "#141211"
     },
     {
-     "id": "vkadn2a7ltd",
+     "id": "d6pc3lnre0n",
      "type": "headline",
      "x": 172,
      "y": 225,
@@ -6614,14 +6634,14 @@
      "fit": false
     },
     {
-     "id": "dl83vkvmltd",
+     "id": "yd05hd9ne0n",
      "type": "body",
      "x": 172,
      "y": 238.5,
      "w": 150,
      "h": 98,
      "locked": false,
-     "text": "In the 1600s, at the mine of Raolconda, a seller and a buyer sat face to face like two tailors, hands hidden under a cloth. “All passes in complete silence,” wrote the jeweller Tavernier. The seller took your whole hand, and each press was 1,000. Five fingers, 500. One finger, 100. Half a finger, 50. The fingertip, 10.\nYou feel this: whole hand, pressed twice. Five fingers. One finger, one finger. Half a finger. A fingertip. What does the diamond cost, in rupees? (Page 16)\nNow play it. Our rule: whoever speaks first loses the stone.",
+     "text": "In the 1600s, at the mine of Raolconda, a seller and a buyer sat face to face like two tailors, hands hidden under a cloth. “All passes in complete silence,” wrote the jeweller Tavernier. The seller took your whole hand, and each press was 1,000. Five fingers, 500. One finger, 100. Half a finger, 50. The fingertip, 10.\nYou feel this: whole hand, pressed twice. Five fingers. One finger, one finger. Half a finger. A fingertip. What does the diamond cost, in rupees? (Page 16)\nNow play it. Our rule: whoever speaks first loses.",
      "size": 16.4,
      "leading": 1.38,
      "columns": 1,
@@ -6636,7 +6656,7 @@
      "color": "ink"
     },
     {
-     "id": "1iwf6eopltd",
+     "id": "5hmcgkhxe0n",
      "type": "box",
      "x": 10,
      "y": 343,
@@ -6652,7 +6672,7 @@
      "frame": "none"
     },
     {
-     "id": "u77qhdggltd",
+     "id": "x3clhq7he0n",
      "type": "headline",
      "x": 18,
      "y": 348,
@@ -6671,7 +6691,7 @@
      "fit": false
     },
     {
-     "id": "gx0rbvnwltd",
+     "id": "tp6437mve0n",
      "type": "headline",
      "x": 18,
      "y": 368.6,
@@ -6690,7 +6710,7 @@
      "fit": false
     },
     {
-     "id": "7zgw81k3ltd",
+     "id": "yuhd7krve0n",
      "type": "body",
      "x": 33,
      "y": 371,
@@ -6713,7 +6733,7 @@
      "hyphens": false
     },
     {
-     "id": "9zhqfk5hltd",
+     "id": "xv6km2hie0n",
      "type": "headline",
      "x": 18,
      "y": 391.8,
@@ -6732,7 +6752,7 @@
      "fit": false
     },
     {
-     "id": "g5iovkx3ltd",
+     "id": "gmkq5fy9e0n",
      "type": "body",
      "x": 33,
      "y": 394.2,
@@ -6755,7 +6775,7 @@
      "hyphens": false
     },
     {
-     "id": "wwj2b286ltd",
+     "id": "0c1z7ln5e0n",
      "type": "headline",
      "x": 18,
      "y": 415,
@@ -6774,7 +6794,7 @@
      "fit": false
     },
     {
-     "id": "q4i1idx8ltd",
+     "id": "n8eis3x6e0n",
      "type": "body",
      "x": 33,
      "y": 417.4,
@@ -6797,7 +6817,7 @@
      "hyphens": false
     },
     {
-     "id": "1oe8485sltd",
+     "id": "fhl605zce0n",
      "type": "headline",
      "x": 18,
      "y": 438.20000000000005,
@@ -6816,7 +6836,7 @@
      "fit": false
     },
     {
-     "id": "2w1o67t4ltd",
+     "id": "yry4cwqwe0n",
      "type": "body",
      "x": 33,
      "y": 440.6,
@@ -6839,7 +6859,7 @@
      "hyphens": false
     },
     {
-     "id": "7t1vozvhltd",
+     "id": "q11yiwr5e0n",
      "type": "headline",
      "x": 170,
      "y": 368.6,
@@ -6858,7 +6878,7 @@
      "fit": false
     },
     {
-     "id": "l3x02nkkltd",
+     "id": "hz2ybu9fe0n",
      "type": "body",
      "x": 185,
      "y": 371,
@@ -6881,7 +6901,7 @@
      "hyphens": false
     },
     {
-     "id": "q4j0h9o7ltd",
+     "id": "qsq5nb4ue0n",
      "type": "headline",
      "x": 170,
      "y": 391.8,
@@ -6900,7 +6920,7 @@
      "fit": false
     },
     {
-     "id": "siyqqj2cltd",
+     "id": "e3g2pu05e0n",
      "type": "body",
      "x": 185,
      "y": 394.2,
@@ -6923,7 +6943,7 @@
      "hyphens": false
     },
     {
-     "id": "mji5w4wkltd",
+     "id": "ak8c0lb0e0n",
      "type": "headline",
      "x": 170,
      "y": 415,
@@ -6942,7 +6962,7 @@
      "fit": false
     },
     {
-     "id": "vaegpwrmltd",
+     "id": "oclpyyh7e0n",
      "type": "body",
      "x": 185,
      "y": 417.4,
@@ -6965,7 +6985,7 @@
      "hyphens": false
     },
     {
-     "id": "ri9yaraqltd",
+     "id": "n80lc7koe0n",
      "type": "headline",
      "x": 170,
      "y": 438.20000000000005,
@@ -6984,7 +7004,7 @@
      "fit": false
     },
     {
-     "id": "9vq56bcjltd",
+     "id": "9fj44cnpe0n",
      "type": "body",
      "x": 185,
      "y": 440.6,
@@ -7009,10 +7029,10 @@
    ]
   },
   {
-   "id": "ktasx8zwltp",
+   "id": "fsxrl18ze13",
    "blocks": [
     {
-     "id": "e8i3b0ghltd",
+     "id": "83ztun3ce0n",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -7028,7 +7048,7 @@
      "color": "ink"
     },
     {
-     "id": "2pq50kthltd",
+     "id": "fz9urfaxe0n",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -7044,7 +7064,7 @@
      "frame": "none"
     },
     {
-     "id": "uatfj0obltd",
+     "id": "bp7pqkn2e0o",
      "type": "image",
      "x": 10,
      "y": 20,
@@ -7065,7 +7085,7 @@
      "naturalH": 7089
     },
     {
-     "id": "v9vd1wnylth",
+     "id": "5r83uo6he0s",
      "type": "headline",
      "x": 40,
      "y": 23.2,
@@ -7084,7 +7104,7 @@
      "fit": false
     },
     {
-     "id": "9zghieuylth",
+     "id": "0rkdvyuce0s",
      "type": "headline",
      "x": 40,
      "y": 59.2,
@@ -7103,7 +7123,7 @@
      "fit": false
     },
     {
-     "id": "31s8d74alth",
+     "id": "2zexr4v4e0s",
      "type": "headline",
      "x": 40,
      "y": 95.2,
@@ -7122,7 +7142,7 @@
      "fit": false
     },
     {
-     "id": "l4a4dge1lth",
+     "id": "14oafr15e0s",
      "type": "headline",
      "x": 48,
      "y": 131.2,
@@ -7141,7 +7161,7 @@
      "fit": false
     },
     {
-     "id": "z62sna75lth",
+     "id": "6aaqweyhe0s",
      "type": "body",
      "x": 180,
      "y": 134,
@@ -7164,7 +7184,7 @@
      "hyphens": false
     },
     {
-     "id": "4x0639bzlth",
+     "id": "2jb7pe3de0s",
      "type": "box",
      "x": 18,
      "y": 176,
@@ -7180,7 +7200,7 @@
      "frame": "none"
     },
     {
-     "id": "09dyrtd4lth",
+     "id": "fqzb7rfce0s",
      "type": "headline",
      "x": 18,
      "y": 181,
@@ -7199,7 +7219,7 @@
      "fit": false
     },
     {
-     "id": "3hiz42qulth",
+     "id": "2trt0nqme0s",
      "type": "body",
      "x": 18,
      "y": 224,
@@ -7222,7 +7242,7 @@
      "hyphens": false
     },
     {
-     "id": "u8p2pbi7lth",
+     "id": "f625zjbne0s",
      "type": "headline",
      "x": 176,
      "y": 181,
@@ -7241,7 +7261,7 @@
      "fit": false
     },
     {
-     "id": "vru9epnwlth",
+     "id": "lkqyp7pze0s",
      "type": "body",
      "x": 176,
      "y": 224,
@@ -7264,7 +7284,7 @@
      "hyphens": false
     },
     {
-     "id": "o2wlrlhplth",
+     "id": "5nkcght9e0s",
      "type": "box",
      "x": 10,
      "y": 257,
@@ -7280,7 +7300,7 @@
      "frame": "none"
     },
     {
-     "id": "x4fokaywlth",
+     "id": "3jmhjxrwe0s",
      "type": "headline",
      "x": 18,
      "y": 261,
@@ -7299,7 +7319,7 @@
      "fit": false
     },
     {
-     "id": "2ka58klclth",
+     "id": "fo0umu0de0s",
      "type": "headline",
      "x": 10,
      "y": 287.5,
@@ -7318,7 +7338,7 @@
      "fit": false
     },
     {
-     "id": "f1msi55wlth",
+     "id": "ccdktk9le0s",
      "type": "body",
      "x": 74,
      "y": 287.5,
@@ -7340,7 +7360,7 @@
      "color": "ink"
     },
     {
-     "id": "lzmcl5aolth",
+     "id": "qeilqu8ge0s",
      "type": "body",
      "x": 10,
      "y": 306,
@@ -7363,14 +7383,14 @@
      "weight": 700
     },
     {
-     "id": "zoscrndelth",
+     "id": "krluoha3e0s",
      "type": "body",
      "x": 22,
      "y": 306,
      "w": 86,
-     "h": 27.707388,
+     "h": 33.128865600000005,
      "locked": false,
-     "text": "The High Court of Delhi, 1971; Lok Sabha Debates, 1971 and 1972; the Reddy Commission, in Committees and Commissions in India, 1977; Rasheed Kidwai and Prakash Patra, 2024.",
+     "text": "The High Court of Delhi, 1971; Lok Sabha Debates, 1971 and 1972; the Reddy Commission, in Committees and Commissions in India, 1977; Rasheed Kidwai and Prakash Patra, 2024. We could not confirm the code word.",
      "size": 12.1,
      "leading": 1.27,
      "columns": 1,
@@ -7386,10 +7406,10 @@
      "hyphens": false
     },
     {
-     "id": "474v5d96lth",
+     "id": "id31hhdse0s",
      "type": "body",
      "x": 10,
-     "y": 334.607388,
+     "y": 340.0288656,
      "w": 12,
      "h": 7.4214776,
      "locked": false,
@@ -7409,10 +7429,10 @@
      "weight": 700
     },
     {
-     "id": "2kymphl6lth",
+     "id": "j182gddbe0s",
      "type": "body",
      "x": 22,
-     "y": 334.607388,
+     "y": 340.0288656,
      "w": 86,
      "h": 27.707388,
      "locked": false,
@@ -7432,10 +7452,10 @@
      "hyphens": false
     },
     {
-     "id": "odnksvj9lth",
+     "id": "3fac4vp0e0s",
      "type": "body",
      "x": 10,
-     "y": 363.21477600000003,
+     "y": 368.63625360000003,
      "w": 12,
      "h": 7.4214776,
      "locked": false,
@@ -7455,10 +7475,10 @@
      "weight": 700
     },
     {
-     "id": "pdo421oblth",
+     "id": "sgu4y5wke0s",
      "type": "body",
      "x": 22,
-     "y": 363.21477600000003,
+     "y": 368.63625360000003,
      "w": 86,
      "h": 11.4429552,
      "locked": false,
@@ -7478,10 +7498,10 @@
      "hyphens": false
     },
     {
-     "id": "n58e7ddrlth",
+     "id": "td5sjr8ue0t",
      "type": "body",
      "x": 10,
-     "y": 375.55773120000003,
+     "y": 380.97920880000004,
      "w": 12,
      "h": 7.4214776,
      "locked": false,
@@ -7501,10 +7521,10 @@
      "weight": 700
     },
     {
-     "id": "4ch12j8olth",
+     "id": "2ju05hz8e0t",
      "type": "body",
      "x": 22,
-     "y": 375.55773120000003,
+     "y": 380.97920880000004,
      "w": 86,
      "h": 11.4429552,
      "locked": false,
@@ -7524,10 +7544,10 @@
      "hyphens": false
     },
     {
-     "id": "7asdx2x5lth",
+     "id": "jsfxk4rie0t",
      "type": "body",
      "x": 10,
-     "y": 387.90068640000004,
+     "y": 393.32216400000004,
      "w": 12,
      "h": 7.4214776,
      "locked": false,
@@ -7547,10 +7567,10 @@
      "weight": 700
     },
     {
-     "id": "u433co73lth",
+     "id": "2c72cnjge0t",
      "type": "body",
      "x": 22,
-     "y": 387.90068640000004,
+     "y": 393.32216400000004,
      "w": 86,
      "h": 16.864432800000003,
      "locked": false,
@@ -7570,10 +7590,10 @@
      "hyphens": false
     },
     {
-     "id": "q9sv3hb9lth",
+     "id": "bntl3stce0t",
      "type": "body",
      "x": 10,
-     "y": 405.66511920000005,
+     "y": 411.08659680000005,
      "w": 12,
      "h": 7.4214776,
      "locked": false,
@@ -7593,10 +7613,10 @@
      "weight": 700
     },
     {
-     "id": "byzpedjllth",
+     "id": "o27p0oaye0t",
      "type": "body",
      "x": 22,
-     "y": 405.66511920000005,
+     "y": 411.08659680000005,
      "w": 86,
      "h": 33.128865600000005,
      "locked": false,
@@ -7616,10 +7636,10 @@
      "hyphens": false
     },
     {
-     "id": "k5j3h5zclth",
+     "id": "lsg00pbje0t",
      "type": "body",
      "x": 10,
-     "y": 439.69398480000007,
+     "y": 445.11546240000007,
      "w": 12,
      "h": 7.4214776,
      "locked": false,
@@ -7639,10 +7659,10 @@
      "weight": 700
     },
     {
-     "id": "bluc92wilth",
+     "id": "okms4t5oe0t",
      "type": "body",
      "x": 22,
-     "y": 439.69398480000007,
+     "y": 445.11546240000007,
      "w": 86,
      "h": 11.4429552,
      "locked": false,
@@ -7662,10 +7682,10 @@
      "hyphens": false
     },
     {
-     "id": "jbh0hx2blth",
+     "id": "g3z9tzxwe0t",
      "type": "body",
-     "x": 10,
-     "y": 452.0369400000001,
+     "x": 117,
+     "y": 306,
      "w": 12,
      "h": 7.4214776,
      "locked": false,
@@ -7685,10 +7705,10 @@
      "weight": 700
     },
     {
-     "id": "tx2ufiw5lth",
+     "id": "11ut8hyee0t",
      "type": "body",
-     "x": 22,
-     "y": 452.0369400000001,
+     "x": 129,
+     "y": 306,
      "w": 86,
      "h": 11.4429552,
      "locked": false,
@@ -7708,10 +7728,10 @@
      "hyphens": false
     },
     {
-     "id": "tmcya2n4lth",
+     "id": "a2va938qe0t",
      "type": "body",
      "x": 117,
-     "y": 306,
+     "y": 318.3429552,
      "w": 12,
      "h": 7.4214776,
      "locked": false,
@@ -7731,10 +7751,10 @@
      "weight": 700
     },
     {
-     "id": "5uejhxu4lth",
+     "id": "qx3tfyiue0t",
      "type": "body",
      "x": 129,
-     "y": 306,
+     "y": 318.3429552,
      "w": 86,
      "h": 6.0214776,
      "locked": false,
@@ -7754,10 +7774,10 @@
      "hyphens": false
     },
     {
-     "id": "3h25scjplth",
+     "id": "aesit1ume0t",
      "type": "body",
      "x": 117,
-     "y": 312.9214776,
+     "y": 325.2644328,
      "w": 12,
      "h": 7.4214776,
      "locked": false,
@@ -7777,10 +7797,10 @@
      "weight": 700
     },
     {
-     "id": "inh1zh5jlth",
+     "id": "epcswb41e0t",
      "type": "body",
      "x": 129,
-     "y": 312.9214776,
+     "y": 325.2644328,
      "w": 86,
      "h": 11.4429552,
      "locked": false,
@@ -7800,10 +7820,10 @@
      "hyphens": false
     },
     {
-     "id": "gt3awxz3lth",
+     "id": "6j96ygege0t",
      "type": "body",
      "x": 117,
-     "y": 325.2644328,
+     "y": 337.607388,
      "w": 12,
      "h": 7.4214776,
      "locked": false,
@@ -7823,10 +7843,10 @@
      "weight": 700
     },
     {
-     "id": "kzvj4wbdlth",
+     "id": "674gs2jte0t",
      "type": "body",
      "x": 129,
-     "y": 325.2644328,
+     "y": 337.607388,
      "w": 86,
      "h": 27.707388,
      "locked": false,
@@ -7846,10 +7866,10 @@
      "hyphens": false
     },
     {
-     "id": "afqjp8bqlth",
+     "id": "9a3oikbde0t",
      "type": "body",
      "x": 117,
-     "y": 353.8718208,
+     "y": 366.21477600000003,
      "w": 12,
      "h": 7.4214776,
      "locked": false,
@@ -7869,10 +7889,10 @@
      "weight": 700
     },
     {
-     "id": "yay22f8ilth",
+     "id": "wl0agh9ee0t",
      "type": "body",
      "x": 129,
-     "y": 353.8718208,
+     "y": 366.21477600000003,
      "w": 86,
      "h": 11.4429552,
      "locked": false,
@@ -7892,10 +7912,10 @@
      "hyphens": false
     },
     {
-     "id": "1h0naqwtlth",
+     "id": "wkfci6xge0t",
      "type": "body",
      "x": 117,
-     "y": 366.21477600000003,
+     "y": 378.55773120000003,
      "w": 12,
      "h": 7.4214776,
      "locked": false,
@@ -7915,10 +7935,10 @@
      "weight": 700
     },
     {
-     "id": "nktgkck4lth",
+     "id": "od7nxlv7e0t",
      "type": "body",
      "x": 129,
-     "y": 366.21477600000003,
+     "y": 378.55773120000003,
      "w": 86,
      "h": 11.4429552,
      "locked": false,
@@ -7938,10 +7958,10 @@
      "hyphens": false
     },
     {
-     "id": "ndtvn17klth",
+     "id": "gddosep0e0t",
      "type": "body",
      "x": 117,
-     "y": 378.85773120000005,
+     "y": 391.20068640000005,
      "w": 98,
      "h": 7,
      "locked": false,
@@ -7961,12 +7981,12 @@
      "weight": 700
     },
     {
-     "id": "40pub562lth",
+     "id": "7nhy56l1e0t",
      "type": "body",
      "x": 117,
-     "y": 384.05773120000003,
+     "y": 396.40068640000004,
      "w": 98,
-     "h": 80.94226879999995,
+     "h": 68.59931359999995,
      "locked": false,
      "text": "1, 4: Pillai, from his diary, 1904. 3: Binodini, from her book of 1914. 5: NASA. 8, 9: borders from Natural Earth, drawn as India claims them; the word in Rozha One. 10: NASA, Expedition 74. 11: J. A. Atkinson, in Broughton, 1813, Wellcome Collection. 12: from his book. 15, 16: the Archaeological Survey of India, 1906. The other drawings are ours.",
      "size": 12.1,
@@ -7984,10 +8004,10 @@
      "hyphens": false
     },
     {
-     "id": "5jpxah6llth",
+     "id": "v9vwv8c1e0t",
      "type": "headline",
      "x": 224,
-     "y": 286.6,
+     "y": 288.5,
      "w": 98,
      "h": 12,
      "locked": false,
@@ -8003,7 +8023,7 @@
      "fit": false
     },
     {
-     "id": "xjgxrguglth",
+     "id": "p4iikhhoe0t",
      "type": "body",
      "x": 224,
      "y": 302,
@@ -8027,7 +8047,7 @@
      "weight": 700
     },
     {
-     "id": "1qos67oylth",
+     "id": "7rojpkkte0t",
      "type": "body",
      "x": 224,
      "y": 308.5,
@@ -8050,7 +8070,7 @@
      "hyphens": false
     },
     {
-     "id": "c4brdhttlth",
+     "id": "fmt2pqhme0t",
      "type": "image",
      "x": 224,
      "y": 328.5,
@@ -8071,7 +8091,7 @@
      "naturalH": 520
     },
     {
-     "id": "zh5ncegultp",
+     "id": "mmttcrjfe12",
      "type": "body",
      "x": 229,
      "y": 374.6,
@@ -8095,7 +8115,7 @@
      "weight": 700
     },
     {
-     "id": "r6nnnxpmltp",
+     "id": "eqcmnlj9e13",
      "type": "body",
      "x": 245,
      "y": 374.6,
@@ -8119,7 +8139,7 @@
      "weight": 700
     },
     {
-     "id": "b612tgh2ltp",
+     "id": "9kgmfyj1e13",
      "type": "body",
      "x": 261,
      "y": 374.6,
@@ -8143,7 +8163,7 @@
      "weight": 700
     },
     {
-     "id": "dxjjuvy8ltp",
+     "id": "z1cre23oe13",
      "type": "body",
      "x": 276,
      "y": 374.6,
@@ -8167,7 +8187,7 @@
      "weight": 700
     },
     {
-     "id": "vecthbf2ltp",
+     "id": "yum5id7xe13",
      "type": "body",
      "x": 293,
      "y": 374.6,
@@ -8191,7 +8211,7 @@
      "weight": 700
     },
     {
-     "id": "aswhl17tltp",
+     "id": "rnxbyrcje13",
      "type": "body",
      "x": 310,
      "y": 374.6,
@@ -8215,10 +8235,10 @@
      "weight": 700
     },
     {
-     "id": "ttn87l4cltp",
+     "id": "ten1dnfbe13",
      "type": "body",
      "x": 224,
-     "y": 385,
+     "y": 386,
      "w": 98,
      "h": 7,
      "locked": false,
@@ -8239,10 +8259,10 @@
      "weight": 700
     },
     {
-     "id": "cwsor01mltp",
+     "id": "z8u00lqse13",
      "type": "headline",
      "x": 224,
-     "y": 391.5,
+     "y": 392.5,
      "w": 98,
      "h": 36,
      "locked": false,
@@ -8258,10 +8278,10 @@
      "fit": false
     },
     {
-     "id": "pgpkq56pltp",
+     "id": "apt5l3h7e13",
      "type": "body",
      "x": 224,
-     "y": 430,
+     "y": 428,
      "w": 98,
      "h": 7,
      "locked": false,
@@ -8282,10 +8302,10 @@
      "weight": 700
     },
     {
-     "id": "8t21t79bltp",
+     "id": "yq5qf4vme13",
      "type": "body",
      "x": 224,
-     "y": 436,
+     "y": 434,
      "w": 98,
      "h": 8,
      "locked": false,
@@ -8305,10 +8325,10 @@
      "hyphens": false
     },
     {
-     "id": "blpeyryjltp",
+     "id": "hort3we6e13",
      "type": "body",
      "x": 224,
-     "y": 447,
+     "y": 446.5,
      "w": 98,
      "h": 7,
      "locked": false,
@@ -8329,10 +8349,10 @@
      "weight": 700
     },
     {
-     "id": "v7mvf3jhltp",
+     "id": "a7rjp1vke13",
      "type": "body",
      "x": 224,
-     "y": 453,
+     "y": 452.5,
      "w": 98,
      "h": 8,
      "locked": false,
@@ -8356,6 +8376,6 @@
  ],
  "library": {
   "key": "008-india",
-  "revision": "2027-01-01T12:41:10Z"
+  "revision": "2027-01-01T12:53:26Z"
  }
 }

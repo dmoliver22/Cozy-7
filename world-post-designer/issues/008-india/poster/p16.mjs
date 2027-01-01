@@ -2,7 +2,7 @@ import { fol, flood, set, text, note, pic, rule, RED, INK, CREAM } from '../../.
 import { lines } from './read-widths.mjs';
 // Next month: Kenya, Issue 009. The telegram: its page 3; the doctor: page 11; the T-shirt: page 13. Lines checked against those pages. Not to say here: what became of the lion; the man's name; when the real flag went up.
 const HK = [
-  ['1, 2', 'The High Court of Delhi, 1971; Lok Sabha Debates, 1971 and 1972; the Reddy Commission, in Committees and Commissions in India, 1977; Rasheed Kidwai and Prakash Patra, 2024.'],
+  ['1, 2', 'The High Court of Delhi, 1971; Lok Sabha Debates, 1971 and 1972; the Reddy Commission, in Committees and Commissions in India, 1977; Rasheed Kidwai and Prakash Patra, 2024. We could not confirm the code word.'],
   ['3', 'Binodini Dasi, Amar katha; Banarasidas, Ardhakathanak; Jauhar, Gulbadan Begum and Abul Fazl; Dharampal, 1971, and Bishop Heber; the Election Commission on 1957; Lata Mangeshkar to Nasreen Munni Kabir.'],
   ['4', 'The Private Diary of Ananda Ranga Pillai, volumes 1 and 5.'],
   ['5', 'J. C. Ray, in Siddhanta-Darpana, 1899; Nature, 9 March 1899.'],
@@ -39,15 +39,15 @@ export default [
   ...LIST,
   text(['Pictures'], 117, YP, 98, 7, 1, { size: S, leading: LD, gap: 0, indent: false, weight: 700, color: RED }),
   text(['1, 4: Pillai, from his diary, 1904. 3: Binodini, from her book of 1914. 5: NASA. 8, 9: borders from Natural Earth, drawn as India claims them; the word in Rozha One. 10: NASA, Expedition 74. 11: J. A. Atkinson, in Broughton, 1813, Wellcome Collection. 12: from his book. 15, 16: the Archaeological Survey of India, 1906. The other drawings are ours.'], 117, YP + 5.2, 98, 465 - YP - 5.2, 1, { size: S, leading: LD, gap: .3, indent: false, hyphens: false }),
-  set(['Answers to page 15'], 224, 286.6, 98, 12, 26, { leading: 1.0 }),
+  set(['Answers to page 15'], 224, 288.5, 98, 12, 26, { leading: 1.0 }),
   note('The rock', 224, 302, 98, 7, { size: 13, color: RED, weight: 700 }),
   text(['His name begins the last long line, at the left. The rock spells him Devadine. Read: de-va-di-ne na-ma, “Devadine by name”.'], 224, 308.5, 98, 19, 1, AT),
   pic('n16-his-name', 224, 328.5, 98, 45.3),
   ...SIGN.map(([s, x]) => note(s, 224 + x, 374.6, 12, 7, { size: 13, color: RED, weight: 700 })),
-  note('The poem', 224, 385, 98, 7, { size: 13, color: RED, weight: 700 }),
-  set(['I had no horse so I rode words', 'from white to black from square to square', 'and each one took me to the next', 'till I looked up and you were there'], 224, 391.5, 98, 36, 16.4, { leading: 1.22 }),
-  note('The diamond', 224, 430, 98, 7, { size: 13, color: RED, weight: 700 }),
-  text(['2,000, 500, 200, 50 and 10: 2,760 rupees.'], 224, 436, 98, 8, 1, AT),
-  note('The lie', 224, 447, 98, 7, { size: 13, color: RED, weight: 700 }),
-  text(['Number 5: 57 notes were missing that night.'], 224, 453, 98, 8, 1, AT),
+  note('The poem', 224, 386, 98, 7, { size: 13, color: RED, weight: 700 }),
+  set(['I had no horse so I rode words', 'from white to black from square to square', 'and each one took me to the next', 'till I looked up and you were there'], 224, 392.5, 98, 36, 16.4, { leading: 1.22 }),
+  note('The diamond', 224, 428, 98, 7, { size: 13, color: RED, weight: 700 }),
+  text(['2,000, 500, 200, 50 and 10: 2,760 rupees.'], 224, 434, 98, 8, 1, AT),
+  note('The lie', 224, 446.5, 98, 7, { size: 13, color: RED, weight: 700 }),
+  text(['Number 5: 57 notes were missing that night.'], 224, 452.5, 98, 8, 1, AT),
 ];

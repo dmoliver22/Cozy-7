@@ -364,3 +364,19 @@ Every tone in a drawing is a mix of the ink and the cream, or the one red. Brown
 20. **Lay every retouch over the scan before it goes in.** A white box meant for a pencil line had cut a curl from Clorinda Matto's hair, and two reviewers, a fact checker and I all looked past it.
 21. **The last reader gets only the eye.** No stories, no facts: sixteen pages, whole and in enlarged quarters, with a list of places to look at and leave to hunt. It found what four careful readings had not.
 22. **A headline that wins the cold read still has to win in the archive.** "He carried his brother's bed to war" scored 8 and 9; at his trial he had denied it.
+
+## Lessons of Issue 008, rebuilt (1 January 2027)
+
+1. **Look at every repair on the whole page, at arm's length, before signing it off.** A blurred portrait and a black block across a red ring were both made by corrections, and both were ticked off.
+2. **Never tease a word and then not print it.** The code word, the word for a menu, the name of the pudding: print it, or say in half a line why not.
+3. **Check a map against the list of states and territories before drawing a single icon.** Islands go first. Lakshadweep was missing until the second review, on a page that said it drew the country as India claims it.
+4. **One size of body type, two at most.** Cut or add words; do not stretch the type to fill its box. Evenness is most of what makes a paper feel expensive.
+5. **Each page of a spread needs its own leader.** Six small stories of equal weight are a list. And nine strong messages on a map beat twelve equal ones.
+6. **Read the run of headlines aloud in page order.** Four in a row began with She or He; each was good alone.
+7. **One line of events to a story.** When the battle went back and forth between two towns nobody could follow it; told from one room in one evening, everybody could.
+8. **The most moving fact gets a headline.** A child who died at five stood in the middle of a grey paragraph about a cookery book.
+9. **Never make the reader read our working.** "Put his own words back where that showed", a table of weights, a doubt about a doubt: into the notes, not onto the page.
+10. **The solution of a puzzle must also be the better reading.** A poem that reads well only when it is solved is its own prize.
+11. **After each rewrite run headline-words.py and read the "not to say" list of the page again.** Three mistakes that the first fact checks had corrected came back with the rewriting.
+12. **One first-rate photograph of a person in every issue,** large, in full tone, chosen before the stories are fixed; and one story of 1,200 words or more with that face on it.
+13. **In an overlap of picture and number, move the number.** A label inside a country's narrow tip runs over the coast; outside, with a short line, it is read at once.

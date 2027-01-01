@@ -15,4 +15,4 @@ hole, n = nd.label(~hard); size = nd.sum(~hard, hole, range(1, n + 1)); hard |= 
 im = Image.fromarray((255 - hard * (255 - 18)).round().astype('uint8')).resize((m.shape[1] * K, m.shape[0] * K), Image.LANCZOS); print(im.size); im.save(sys.argv[1] + '/n12-rassul.png', optimize=True)
 b = clean(sys.argv[3], 0); H, W = b.shape; b = b[int(H * .078):int(H * .158), int(W * .14):int(W * .86)]
 lab, n = nd.label(nd.binary_dilation(b, iterations=3)); size = nd.sum(b, lab, range(1, n + 1)); b &= np.isin(lab, 1 + np.where(size > 60)[0])
-ys, xs = np.where(b); b = b[max(0, ys.min() - 4):ys.max() + 4, max(0, xs.min() - 4):xs.max() + 4]; im = Image.fromarray(np.where(b, 18, 255).astype('uint8')); print('hand', im.size); im.save(sys.argv[1] + '/n12-hand.png', optimize=True)
+ys, xs = np.where(b); b = b[max(0, ys.min() - 4):ys.max() + 4, max(0, xs.min() - 4):xs.max() + 4]; hb = nd.gaussian_filter(nd.zoom(np.pad(b.astype(float), 8), 4, order=1), 3.2) > .47; im = Image.fromarray((255 - hb * (255 - 18)).round().astype('uint8')).resize(((b.shape[1] + 16) * 2, (b.shape[0] + 16) * 2), Image.LANCZOS); print('hand', im.size); im.save(sys.argv[1] + '/n12-hand.png', optimize=True)

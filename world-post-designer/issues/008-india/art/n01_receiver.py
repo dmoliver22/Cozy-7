@@ -39,8 +39,9 @@ it.append(light([swell([(x - 2.2, y) for x, y in rim], [1.5 * math.sin(math.pi *
 for cy, kind in ((47, 'ear'), (276, 'mouth')):
     ry, rx, x0, x1 = 42.5, 15.5, 88, 108
     it.append(ell(x1 + 1.8, cy + 2.4, rx, ry, '#5d070c'))
-    it.append(f'<path d="M{x0} {cy-ry+1} L{x1} {cy-ry} L{x1} {cy+ry} L{x0} {cy+ry-1} Z" fill="{INK}"/>')
-    for k in range(3): it.append(f'<path d="M{x0+4+k*4.4} {cy-ry+1.2} A{rx} {ry-1} 0 0 0 {x0+4+k*4.4} {cy+ry-1.2}" fill="none" stroke="{mix(.17)}" stroke-width=".8"/>')
+    # the drum swells out of the handle in one curve, no step
+    it.append(f'<path d="M72 {cy-39.6} C82 {cy-40} 84 {cy-ry} 96 {cy-ry} L{x1} {cy-ry} L{x1} {cy+ry} L96 {cy+ry} C84 {cy+ry} 82 {cy+40} 72 {cy+39.6} Z" fill="{INK}"/>')
+    for k in range(3): it.append(f'<path d="M{x0+8+k*4.2} {cy-ry+.8} A{rx} {ry-.8} 0 0 0 {x0+8+k*4.2} {cy+ry-.8}" fill="none" stroke="{mix(.17)}" stroke-width=".8"/>')
     it.append(ell(x1, cy, rx, ry, mix(.10), mix(.55), .9)); it.append(ell(x1 + .5, cy, rx - 2.6, ry - 6.8, INK, mix(.22), .5))
     rings = ((0, 1), (.36, 6), (.70, 12)) if kind == 'ear' else ((0, 1), (.30, 6), (.56, 10), (.82, 16))
     for q, m in rings:

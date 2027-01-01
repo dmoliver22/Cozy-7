@@ -17,10 +17,11 @@ def ball(x, y, b, n):
     return f'<g>{"".join(k)}</g>'
 for n, (x, y, j, i) in enumerate(balls): o.append(ball(x, y, (j, i) in brown, n))
 def clear(x, y, m): return all(math.hypot(x - a, y - b) > R + m for a, b, _, _ in balls) and y < 168
-n = 0
-while n < 64:                                                  # coming down
+n, near = 0, []
+while n < 60:                                                  # coming down
     x, y = rnd.uniform(5, W - 5), rnd.uniform(4, 160)
-    if not clear(x, y, 5): continue
+    if not clear(x, y, 5) or any(math.hypot(x - a, y - b) < 9.4 for a, b in near): continue
+    near.append((x, y))
     kind, a = rnd.choice('aappr'), rnd.uniform(0, 180); n += 1
     if kind == 'r': o.append(f'<ellipse cx="{x:.1f}" cy="{y:.1f}" rx="3.1" ry="2.1" fill="{RED_}" transform="rotate({a:.0f} {x:.1f} {y:.1f})"/>')
     else: o.append(f'<path d="M{x-4.2:.1f} {y:.1f} Q{x:.1f} {y-1.9:.1f} {x+4.2:.1f} {y:.1f} Q{x:.1f} {y+1.1:.1f} {x-4.2:.1f} {y:.1f}Z" fill="{mix(.96) if kind == "a" else mix(.52)}" transform="rotate({a:.0f} {x:.1f} {y:.1f})"/>')

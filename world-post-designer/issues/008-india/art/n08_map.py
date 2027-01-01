@@ -27,11 +27,11 @@ LAND = mix(.985); P = {k: pt(*v) for k, v in dict(ujjain=(75.776, 23.182), naiga
 ind = load('india_claimed')[0][0]
 o = [area(ind, LAND, INK, .9), area(ind, LAND)]
 for nm in ('administered_by_pakistan_claimed_by_india', 'administered_by_china_claimed_by_india'):
-    for g, _ in load(nm): o.append(area(g, mix(.86), least=0))
+    for g, _ in load(nm): o.append(area(g, mix(.86), mix(.86), .25, least=0))
 o.append(area(ind, 'none', INK, .45))
 for g, _ in load('line_of_control'): o.append(dash(g, .5, INK, '1.6 .9'))
 for g, p in load('line_of_actual_control'): o.append(dash(g, .5, INK, '1.6 .9'))
-o.append(line([(341, 65), (353, 65)], .35, INK))
+o.append(line([(337.6, 65), (353, 65)], .35, INK))
 # Lakshadweep: eleven coral islands, most of them smaller than a full stop at this scale, so each is a small ring of its own
 lak = [q.centroid for q in polys(ind) if q.area < .25 and q.centroid.x < 285 and q.centroid.y > 350]; print('Lakshadweep', len(lak), [(round(p.x), round(p.y)) for p in lak]); o += [circ(p.x, p.y, .85, LAND, INK, .5) for p in lak]
 print({k: (round(x), round(y)) for k, (x, y) in P.items()}, [round(v) for v in ind.bounds])
@@ -46,15 +46,15 @@ x, y = P['ujjain']; S.append(at(x, y, -76, shape([(3.4, 0), (11, -1.5), (44, -2.
 # 2 her letter
 x, y = P['naigaon']; S.append(line([(x - 2, y), (x - 28, y + 1)], .7, RED) + at(x - 46, y + 1, -8, envelope(42, 27, mix(1)), circ(0, 4.4, 3, RED)))
 # 3 the palm leaf and the iron pen
-S.append(at(124, 380, 0, blob([(-111, 0), (-107, -5.4), (-94, -7.2), (-50, -7.9), (40, -7.7), (92, -6.6), (106, -4.6), (111, 0), (106, 4.6), (92, 6.6), (40, 7.7), (-50, 7.9), (-94, 7.2), (-107, 5.4)], mix(.84), INK, .45, 4), circ(-99, 0, 1.4, mix(1), INK, .4), circ(99, 0, 1.4, mix(1), INK, .4)) + at(222, 361.5, 0, shape([(-19, 9), (-15.4, 5.6), (17, -9.4), (18.6, -6.2), (-13.6, 8.8)], INK)))
+S.append(at(124, 380, 0, blob([(-111, 0), (-107, -5.4), (-94, -7.2), (-50, -7.9), (40, -7.7), (92, -6.6), (106, -4.6), (111, 0), (106, 4.6), (92, 6.6), (40, 7.7), (-50, 7.9), (-94, 7.2), (-107, 5.4)], mix(.84), INK, .45, 4), circ(-99, 0, 1.3, INK), circ(99, 0, 1.3, INK)) + at(222, 361.5, 0, shape([(-19, 9), (-15.4, 5.6), (17, -9.4), (18.6, -6.2), (-13.6, 8.8)], INK)))
 # 4 the letter box
-x, y = P['sera']; S.append(line([(x + 2, y), (x + 9, y)], .7, RED) + f'<g transform="translate({x + 23:.1f} {y - 19:.1f}) scale(1.1)">' + at(0, 0, 0, rect(-10.5, -14, 21, 43, RED), shape(smooth([(-12, -14), (-10, -20), (0, -23), (10, -20), (12, -14)], 8, False), RED), rect(-13, -15.4, 26, 3.6, mix(.0), .6), rect(-7.4, -8, 14.8, 3, INK, .4), rect(-6.4, 0, 12.8, 9.4, mix(1), .5), *[rect(-4.6, 2 + i * 2.3, 9.2, .8, INK) for i in range(3)], rect(-12.6, 27, 25.2, 5.4, INK, .5), line([(6.4, 13), (6.4, 23)], .5, INK)) + '</g>')
+x, y = P['sera']; S.append(line([(x + 2, y), (x + 16, y)], .7, RED) + f'<g transform="translate({x + 29:.1f} {y - 19:.1f}) scale(1.1)">' + at(0, 0, 0, rect(-10.5, -14, 21, 43, RED), shape(smooth([(-12, -14), (-10, -20), (0, -23), (10, -20), (12, -14)], 8, False), RED), rect(-13, -15.4, 26, 3.6, mix(.0), .6), rect(-7.4, -8, 14.8, 3, INK, .4), rect(-6.4, 0, 12.8, 9.4, mix(1), .5), *[rect(-4.6, 2 + i * 2.3, 9.2, .8, INK) for i in range(3)], rect(-12.6, 27, 25.2, 5.4, INK, .5), line([(6.4, 13), (6.4, 23)], .5, INK)) + '</g>')
 # 5 the rocket
 x, y = P['sikkim']
 S.append(f'<path d="M{x:.1f} {y:.1f}C{x + 8:.1f} {y - 20:.1f} {x + 84:.1f} {y - 2:.1f} {x + 101:.1f} {y - 44:.1f}" fill="none" stroke="{RED}" stroke-width="1.7" stroke-dasharray=".1 3.6" stroke-linecap="round"/>' + at(x + 111, y - 84, 13, sc(1.5, shape([(0, -25), (4.6, -14), (4.6, 14), (-4.6, 14), (-4.6, -14)], mix(.96), INK, .45), shape([(0, -25), (4.6, -14), (-4.6, -14)], RED), rect(-4.6, -5, 9.2, 2.2, INK), shape([(4.6, 5), (9.4, 16), (4.6, 14)], INK), shape([(-4.6, 5), (-9.4, 16), (-4.6, 14)], INK), shape([(-2.6, 15), (0, 24), (2.6, 15)], RED))))
 # 6 the poppy seeds, the sand, the arrow
 rng = random.Random(4); gx, gy = P['guwahati']
-S.append(at(FOLD + 271, 157, 0, sc(1.12, blob([(-5, -13), (5, -13), (7, -8), (15, 5), (12, 15), (0, 17), (-12, 15), (-15, 5), (-7, -8)], mix(.62), INK, .5), rect(-6.6, -11.6, 13.2, 2.6, RED, 1), *[circ(rng.uniform(-9, 9), 18.6 + rng.uniform(-1, 2.6), .8, INK) for _ in range(26)])) + at(FOLD + 303, 160, 8, sc(1.12, rect(-5, -17, 10, 31, mix(.80), 1, f'stroke="{INK}" stroke-width=".5"'), rect(-5, -7, 10, 1.1, mix(.45)), rect(-5, 4, 10, 1.1, mix(.45)), f'<ellipse cx="0" cy="-17" rx="5" ry="1.9" fill="{INK}"/>')))
+S.append(at(FOLD + 271, 157, 0, sc(1.12, blob([(-5, -13), (5, -13), (7, -8), (15, 5), (12, 15), (0, 17), (-12, 15), (-15, 5), (-7, -8)], mix(.62), INK, .5), rect(-6.6, -11.6, 13.2, 2.6, RED, 1), *[circ(rng.gauss(0, 4.2), 18.4 + rng.uniform(-.6, 2.4), .46, INK) for _ in range(70)])) + at(FOLD + 303, 160, 8, sc(1.12, rect(-5, -17, 10, 31, mix(.80), 1, f'stroke="{INK}" stroke-width=".5"'), rect(-5, -7, 10, 1.1, mix(.45)), rect(-5, 4, 10, 1.1, mix(.45)), f'<ellipse cx="0" cy="-17" rx="5" ry="1.9" fill="{INK}"/>')))
 S.append(at(gx + 22, gy - 9.6, 156.5, sc(.8, line([(-24, 0), (21, 0)], 1.1, INK), shape([(21, -2.6), (28, 0), (21, 2.6)], INK), shape([(-24, 0), (-29, -3.2), (-21, -3.2), (-17, 0), (-21, 3.2), (-29, 3.2)], RED), rect(-7, -3.2, 11, 6.4, mix(1), 1, f'stroke="{INK}" stroke-width=".5"'), rect(-2.4, -3.2, 1.6, 6.4, RED))))
 # 7 the telegraph key, on its wire
 x, y = P['imphal']; S.append(f'<path d="M{x:.1f} {y:.1f}C{x + 3:.1f} {y + 20:.1f} {x + 2:.1f} {y + 38:.1f} {FOLD + 192:.1f} 224" fill="none" stroke="{RED}" stroke-width=".7"/>')
