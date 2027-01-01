@@ -1,0 +1,34 @@
+# Issue 007 · Peru · July 2027 · the plan in the new look
+
+Thread (never announced): **look again, nothing is what it looks like.** The coffin, the nun, the priest, the love letter, the earth in the flowerpot.
+Kept promise: Italy's back page announced Dominga (p4), Santiago de Cárdenas (p5) and the Mariscala (p12). All three run.
+Research: `research_notes/new-look/` A to N and P. Each page file begins with its sources and its "Not to say".
+
+| Page | Story | Year | Fresh abroad? | Layout (used by no other page here, nor in the last four issues) | Feeling |
+|---|---|---|---|---|---|
+| 1 | Front: the funeral with a cannon in the coffin | 1881 | yes | black; one coffin seen from above, as wide as the page. Hold the page up to the light and the gun of page 2 appears inside it | mischief |
+| 2 | How the cannon got out of Lima, and whose son was dead | 1881–1916 | yes | white; the gun in pieces, laid out like a body, exactly behind the coffin | a laugh, then a blow |
+| 3 | Six short true things | 1549–2000 | yes, five of six | white; six different shapes, one picture large | laughs |
+| 4 | The nun who needed a body: Dominga Gutiérrez and María Hurtado | 1831–1878 | yes | white; the city engraved across the page; at the foot one name, as large as the page allows | a chill, then shame |
+| 5 | "Fly, or we kill you with stones": Santiago de Cárdenas | 1761 | yes | red; his own drawing of himself, traced, the height of the page | a laugh, then respect |
+| 6–7 | THE LONG STORY: Juan Bautista Túpac Amaru and Fray Marcos Durán Martel | 1781–1827 | yes | white; landing in the river, 312 mm wide; one egg at its real size; forty strokes along the foot | tears |
+| 8–9 | THE MAP: twelve things hidden in Peru | 1549–1995 | most | red country, twelve hiding places; the twelfth has no dot | wonder |
+| 10 | The submarine Pacocha and the lieutenant's socks | 1988 | partly | black; a pair of socks as tall as the page, stuffed with letters | held breath |
+| 11 | VOICE: the boy Garcilaso | 1544–1609 | the boy, yes | white; the story is printed inside the fat man's coat, laced down the middle, with eight feet below | charm, then an ache |
+| 12 | The general's wife and the priest's hat; the traveller who slept in her cabin | 1831–1835 | yes | red; one flat black hat and cloak | chase, comedy, pity |
+| 13 | PLAIN HAPPINESS: the flowerpot of León | 1970 | the pot, yes | white; five goals grow out of a red pot on a scale of minutes | joy |
+| 14 | THE TABLE: theologians' soup; the month ahead | 1890 | yes | cream; the recipe as a document | wicked laugh |
+| 15 | GAMES: a letter in numbers (1821); play the song (MUSIC) | 1821 | yes | numbers as large as the page | play |
+| 16 | NEXT MONTH: India | | | black; a name cut in rock at its real size | promise |
+
+**Floods:** 1 black, 5 red, 10 black, 12 red, 16 black. Never two in a row.
+**Women at the centre:** 1–2 (Antonia Moreno, Gregoria Laínez), 3 (Ángela Carranza, the Inca bride, the listeners), 4, 12, 14, 16.
+**Living memory:** 10, 13, and on 3.
+**One happy page, nobody dies in it on the pitch, the earthquake is said first and plainly:** 13.
+
+## Headlines after the cold read (list and scores: the workshop file cold-list-1; CLEAR / PULL)
+1 They carried the coffin past the enemy. Inside it was a cannon. (9/8) · 2 The funeral was fake. The man who led it was mourning his own son. · 4 To get out of the convent, she had to be dead. So she sent for a body. (9/9 before "sent for") · 5 All Lima climbed onto the roofs to see him fly. He had never said he would. (8/7) · 6–7 The friar was free to go home. He would not go without his friend. · 8–9 Peru hid twelve things. Twelve things hidden in Peru. The twelfth we are hiding from you. (8/8) · 10 a line with "letters", "socks", "swam" · 11 Four of us climbed inside one man's coat. There was room for a fifth. (9/7) · 12 The mob was hunting for a woman. Nobody looked twice at the priest. (8/8) · 13 "Kiss the earth of Peru" … a flowerpot in Mexico (7/8) · 14 It took five animals to make this soup. It was meant to explain God. (8/8) · 15 numbers and key (9/8) · 16 Two names in a cave (8/7).
+Every line that changes after this is read fresh again.
+
+## Law (research_notes/peru-law-pictures.md)
+No modern Peruvian photograph; credit makers; never recolour; borders from Natural Earth, unaltered, no maritime lines; nothing marked at Punto Concordia; no coins, banknotes, national arms or Marca Perú; flag only plain and correct.
