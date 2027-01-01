@@ -66,14 +66,17 @@ def man(x, top, s, kind, lean=0.0, spear=None):
     if kind == 'kettle': crown = curve([(-10.4, 13), (-9.6, 5.5), (-5.2, .6), (0, -.6), (5.2, .6), (9.6, 5.5), (10.4, 13), (0, 15)], 12); brim = curve([(-18.5, 17.8), (-10, 11.6), (0, 10.4), (10, 11.6), (18.5, 17.8), (9, 19.4), (0, 19.9), (-9, 19.4)], 12); dr.polygon(g(crown), fill=255); dr.polygon(g(brim), fill=255); lines.append((g(crown)[10:40], s)); lines.append((g(brim)[3:38], s))
     elif kind == 'basc': c = curve([(-11.2, 19), (-10.4, 8.5), (-5.5, 1), (.8, -5.6), (6, 1), (10.5, 8.5), (11.2, 19), (12.8, 31), (0, 35), (-12.8, 31)], 12); dr.polygon(g(c), fill=255); lines.append((g(c)[2:40], s))
     else: c = curve([(-10.6, 20), (-10.2, 9), (-5.6, 1.4), (0, -.4), (5.6, 1.4), (10.2, 9), (10.6, 20), (6, 27), (0, 28.5), (-6, 27)], 12); dr.polygon(g(c), fill=255); lines.append((g(c)[2:40], s)); lines.append(([((x + a * s) * q, (top + b * s) * q) for a, b in ((-10.6, 15), (-5, 16.6), (0, 17), (5, 16.6), (10.6, 15))], s))
-back = [(33, 401, .80, 'basc', 0, None), (84, 406, .78, 'round', 0, (11, 379, 1.5)), (136, 403, .80, 'kettle', 0, None), (186, 405, .79, 'basc', 0, None), (236, 402, .80, 'round', 0, (-13, 374, -2)), (287, 405, .79, 'kettle', 0, None)]
+back = [(33, 401, .80, 'basc', 0, None), (84, 406, .78, 'round', 0, (11, 379, 1.5)), (238, 404, .78, 'round', 0, (-12, 378, -2)), (287, 405, .79, 'kettle', 0, None)]
 for m in back: man(*m)
 bl = lay.copy(); lb = lines; lines = []; lay.paste(0, (0, int(386 * q), PW * SS, PH * SS)) if False else None
 front = Image.new('L', lay.size, 0); dr = ImageDraw.Draw(front)
-for m in [(8, 412, 1.10, 'kettle', 0, (25, 366, 3)), (60, 417, 1.08, 'basc', 0, None), (112, 414, 1.12, 'round', 0, None), (163, 417, 1.07, 'kettle', 0, (-26, 377, -2.5)), (214, 413, 1.11, 'basc', 0, None), (264, 416, 1.09, 'kettle', 0, (23, 371, 2)), (309, 413, 1.08, 'round', 0, None)]: man(*m)
+for m in [(8, 412, 1.10, 'kettle', 0, (25, 372, 3)), (60, 417, 1.08, 'basc', 0, None), (111, 419, 1.06, 'round', 0, None), (211, 420, 1.06, 'kettle', 0, None), (262, 416, 1.09, 'basc', 0, (23, 376, 2)), (309, 413, 1.08, 'round', 0, None)]: man(*m)
 def stroke(ls, w, clip): l = Image.new('L', lay.size, 0); d = ImageDraw.Draw(l); [d.line(p_, fill=255, width=int(w * q * s), joint='curve') for p_, s in ls]; return np.minimum(np.asarray(l, float), np.asarray(clip, float))
 down = lambda a: np.asarray(Image.fromarray(np.asarray(a).astype('uint8')).resize((PW, PH), Image.LANCZOS), float)[..., None] / 255
 img = np.asarray(im, float); fade = np.clip((yy / K - 395) / 52, 0, 1)[..., None]; bk = INK * .78 + RED * .22
 m = down(bl); img = img * (1 - m) + bk * m; m = down(stroke(lb, .9, bl)) * .55; img = img * (1 - m) + (RED * .7 + CREAM * .3) * m
+# ---- Maria, alone, where they make room for her
+from n07_maria import maria
+p_, m_ = maria(K, 66.0); ax, ay = int((161 - 37 * .66) * K), int((441.5 - 112 * .66) * K); hh, ww = min(m_.shape[0], PH - ay), m_.shape[1]; t_ = m_[:hh, :, None]; img[ay:ay + hh, ax:ax + ww] = img[ay:ay + hh, ax:ax + ww] * (1 - t_) + p_[:hh] * t_
 m = down(front); img = img * (1 - m) + INK * m; m = down(stroke(lines, 1.0, front)) * .9; img = img * (1 - m) + (RED * .25 + CREAM * .75) * m
 Image.fromarray(np.clip(img, 0, 255).round().astype('uint8')).save(f'{OUT}/n07-stone.jpg', quality=90, subsampling=0); print('n07-stone', PW, PH)

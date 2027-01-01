@@ -1,14 +1,14 @@
 [
-{"n": 1, "name": "Gressoney", "lat": 45.7727, "lon": 7.828, "dx": 0, "dy": 0, "line": [], "nx": 9, "ny": 1, "sea": 0},
-{"n": 2, "name": "Bardonecchia", "lat": 45.0746, "lon": 6.6989, "dx": 0, "dy": 0, "line": [], "nx": 9.5, "ny": 1, "sea": 0},
-{"n": 3, "name": "Ortisei", "lat": 46.576, "lon": 11.6718, "dx": 0, "dy": 0, "line": [], "nx": 9, "ny": 1, "sea": 0},
-{"n": 4, "name": "Cividale", "lat": 46.0902, "lon": 13.4286, "dx": -9, "dy": 3, "line": [], "nx": -18, "ny": 4, "sea": 0},
-{"n": 5, "name": "San Pietro al Natisone", "lat": 46.1144, "lon": 13.483, "dx": 2, "dy": -0.5, "line": [], "nx": -5.5, "ny": -9.5, "sea": 0},
-{"n": 6, "name": "Acquaviva", "lat": 41.8662, "lon": 14.7473, "dx": 9, "dy": -13, "line": [], "nx": 19, "ny": -12.5, "sea": 1},
-{"n": 7, "name": "Celle", "lat": 41.3259, "lon": 15.181, "dx": 0, "dy": 0, "line": [], "nx": 9.5, "ny": 1, "sea": 0},
-{"n": 8, "name": "Calimera", "lat": 40.2495, "lon": 18.2798, "dx": 0, "dy": 0, "line": [], "nx": -9, "ny": 0, "sea": 0},
-{"n": 9, "name": "Piana", "lat": 37.9937, "lon": 13.2846, "dx": 0, "dy": 3, "line": [], "nx": -9.5, "ny": 4, "sea": 0},
-{"n": 10, "name": "Cagliari", "lat": 39.2238, "lon": 9.1217, "dx": 0, "dy": 0, "line": [], "nx": 0, "ny": -9, "sea": 0},
-{"n": 11, "name": "Alghero", "lat": 40.5597, "lon": 8.3195, "dx": 0, "dy": 0, "line": [], "nx": 10, "ny": 0, "sea": 0},
-{"n": 12, "name": "Carloforte", "lat": 39.1408, "lon": 8.3039, "dx": -8, "dy": 0, "line": [], "asleep": true, "nx": -17, "ny": 0, "sea": 1}
+{"n": 1, "name": "Gressoney", "lat": 45.7727, "lon": 7.828, "dx": 0, "dy": 0, "line": [], "nx": 8, "ny": 1, "sea": 0, "al": "l"},
+{"n": 2, "name": "Melezet", "lat": 45.0746, "lon": 6.6989, "dx": 0, "dy": 0, "line": [], "nx": 8.5, "ny": 1, "sea": 0, "al": "l"},
+{"n": 3, "name": "Ortisei", "lat": 46.576, "lon": 11.6718, "dx": 0, "dy": 0, "line": [], "nx": -0.0, "ny": 8.2, "sea": 0, "al": "c"},
+{"n": 4, "name": "Cividale", "lat": 46.0902, "lon": 13.4286, "dx": -9, "dy": 3, "line": [], "nx": -17, "ny": 4, "sea": 0, "al": "r"},
+{"n": 5, "name": "San Pietro", "lat": 46.1144, "lon": 13.483, "dx": 2, "dy": -0.5, "line": [], "nx": -6, "ny": -6.5, "sea": 0, "al": "r"},
+{"n": 6, "name": "Acquaviva", "lat": 41.8662, "lon": 14.7473, "dx": 9, "dy": -13, "line": [], "nx": 17, "ny": -12.5, "sea": 1, "al": "l"},
+{"n": 7, "name": "Celle", "lat": 41.3259, "lon": 15.181, "dx": 0, "dy": 0, "line": [], "nx": 8, "ny": 1, "sea": 0, "al": "l"},
+{"n": 8, "name": "Calimera", "lat": 40.2495, "lon": 18.2798, "dx": 0, "dy": 0, "line": [], "nx": 8, "ny": 2, "sea": 1, "al": "l"},
+{"n": 9, "name": "Piana", "lat": 37.9937, "lon": 13.2846, "dx": 0, "dy": 3, "line": [], "nx": 0, "ny": 11.8, "sea": 0, "al": "c"},
+{"n": 10, "name": "Cagliari", "lat": 39.2238, "lon": 9.1217, "dx": 0, "dy": 0, "line": [], "nx": 1, "ny": -8.5, "sea": 0, "al": "c"},
+{"n": 11, "name": "Alghero", "lat": 40.5597, "lon": 8.3195, "dx": 0, "dy": 0, "line": [], "nx": 8, "ny": 0, "sea": 0, "al": "l"},
+{"n": 12, "name": "Carloforte", "lat": 39.1408, "lon": 8.3039, "dx": -8, "dy": 0, "line": [], "asleep": true, "nx": -8, "ny": 10.5, "sea": 1, "al": "c"}
 ]

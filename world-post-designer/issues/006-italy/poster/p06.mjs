@@ -19,6 +19,6 @@ export default [
   pic('n06-smear', 10, 19, 312, 70),
   set(['He wiped his hand on a', 'wall. A woman saw him.', 'Two men were executed.'], 10, 101.5, 187, 64, 52, { leading: 1.07 }),
   text(P, 10, 172, 181, 286, 2, { size: 14.8, leading: 1.335, indent: true, gutter: 7 }),
-  pic('n06-column', 200, 96, 122, 122 * 3822 / 1263 * .9655),
-  note('The column and the sentence, on a sheet that was printed to make people hate the two men. Detail. Wellcome Collection, CC BY 4.0.', 200, 455, 122, 10, { size: 9.4 }),
+  pic('n06-column', 200, 85, 122, 122 * 3822 / 1263 * .9655),
+  note('The column where the house had stood. Look up: they lean over the roof tiles to see. The last lines on the stone: “Away from here, then, away, good citizens, so that this unhappy, infamous ground does not defile you.” Detail; Wellcome Collection, CC BY 4.0.', 200, 443, 122, 22, { size: 10.4 }),
 ];

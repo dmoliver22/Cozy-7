@@ -77,5 +77,5 @@ word('I', TW * 3 + 64, 64, 45, INKH)                                            
 word('R', 20, TH + 75, 21, INKH); word('TA', 51, TH + 75, 21, INKH)                                       # 5
 t = turned(TW + 41, TH + 25, -.13); q = t(3.2, 7.4); word('SALE', q[0], q[1], 14.8, REDH, -.13); word('R', TW + 19, TH + 75, 21, CREAMH); word('NO', TW + 51, TH + 75, 21, CREAMH)   # 6
 word('LO', TW * 2 + 59, TH + 31, 20, INKH); word('E', TW * 2 + 59, TH + 75, 27, INKH)                       # 7
-word('P', TW * 3 + 21, TH + 41.6, 30, CREAMH); word('T', TW * 3 + 21, TH + 75, 33, CREAMH); word('OR', TW * 3 + 56.5, TH + 35, 18, CREAMH); word('MO', TW * 3 + 56.5, TH + 75, 18, CREAMH)   # 8
+word('P', TW * 3 + 17, TH + 41.6, 30, CREAMH); word('T', TW * 3 + 17, TH + 75, 33, CREAMH); word('ORMO', TW * 3 + 53, TH + 50, 12, CREAMH)   # 8
 open(f'{OUT}/n15-letters.svg', 'w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}">{"".join(items)}</svg>')

@@ -63,7 +63,7 @@ dif = np.clip(N @ L1, 0, 1); rim = np.clip(N @ L2, 0, 1); hv = L1 + np.array([0,
 depth = np.where(on, Z, -14.0); occ = np.zeros_like(depth)                   # darker where something stands in front, close by
 for sg, wt in ((1.1, .30), (3.0, .42), (7.0, .28)): occ += wt * np.clip((gaussian_filter(depth, sg * K) - depth) / (2.2 * sg + 3), 0, 1)
 sh = np.zeros_like(depth)                                                    # the shadow one link throws on another
-for d in np.linspace(1.2, 15, 12):
+for d in np.linspace(1.2, 15, 70):                                           # many small steps, or the edge of the shadow turns into a saw
     dx, dy = int(round(-L1[0] * d / L1[2] * K)), int(round(-L1[1] * d / L1[2] * K)); m = np.full_like(depth, -99); m[max(dy, 0):, max(dx, 0):] = depth[:PH - max(dy, 0), :PW - max(dx, 0)]; sh = np.maximum(sh, np.clip((m - depth - d) / 1.2, 0, 1))
 sh = gaussian_filter(sh, .35 * K / 2)
 v = .035 + .60 * dif * (1 - .80 * sh) + .17 * rim ** 2; v = v * (1 - .75 * occ) + .85 * spec * (1 - sh)

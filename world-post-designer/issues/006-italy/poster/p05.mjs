@@ -8,7 +8,7 @@ const P = [
   'They gave him something in his drink. He woke in his own bed, with his feet on the pillow. “This is surely my room, from when I was Matteo,” he thought. “But when did I come in here?” In the workshop every saw lay with its teeth the wrong way.',
   'It was a joke. He had missed a supper, and his friend Filippo Brunelleschi, whose dome now stands over Florence, had planned it all, and had done the voice. When the woodcarver saw through it, he hired a horse. He heard the city laughing as he rode away, as far as Hungary. There he became a master builder, and rich.',
   'Years later he told Filippo everything that had gone on inside his head. That is how we know it. But once he also said to his face: “You know it better than I do, you who mocked me so in the cathedral.”',
-  'The woodcarver was real, and so was Hungary. The rest we have from men who had heard Brunelleschi tell it, again and again. In 1426 an envoy from Florence met him there, and wrote down his name. “Manetto of Ozora,” he put, “although he is a Florentine.”',
+  'The rest we have from men who had heard Brunelleschi tell it, again and again. But the woodcarver was real. His name was Manetto Ammannatini. In 1426 an envoy from Florence met him in Hungary, and wrote down who he was. “Manetto of Ozora,” he put, “although he is a Florentine.”',
 ];
 export default [
   fol('Florence, 1409. A man with somebody else’s name.'),

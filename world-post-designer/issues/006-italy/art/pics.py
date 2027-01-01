@@ -7,6 +7,8 @@ SRC, OUT = sys.argv[1], sys.argv[2]; only = sys.argv[3:]
 INK, CREAM, WHITE = (np.array([int(h[i:i + 2], 16) for i in (1, 3, 5)], float) for h in ('#141211', '#faf4e6', '#ffffff'))
 def duo(g, lo, hi, light=CREAM, dark=INK, gamma=1.0): v = np.clip((np.asarray(g, float) - lo) / (hi - lo), 0, 1) ** gamma; return Image.fromarray((dark + (light - dark) * v[..., None]).astype(np.uint8))
 def save(im, name, q=88): im.save(f'{OUT}/{name}.jpg', quality=q, dpi=(200, 200)); print(name, im.size)
+def lift(a):      # a hazy picture: its darkest and lightest tones go back to dark and light, the middle a little up, the colours as strong as before
+    f = np.asarray(a, float); y = f @ np.array([.299, .587, .114]); lo, hi = np.percentile(y, (.6, 99.4)); t = np.clip((y - lo) / (hi - lo), 0, 1); m = .5 * t ** .78 + .5 * (3 * t ** 1.56 - 2 * t ** 2.34); n = 14 + 236 * m; return Image.fromarray(np.clip(n[..., None] + (f - y[..., None]) * np.clip(n / np.maximum(y, 24), .8, 1.7)[..., None], 0, 255).round().astype(np.uint8))
 def want(n): return not only or n in only
 # page 4: the two portraits printed side by side in Mundo Argentino, 21 November 1934, p. 70; enlarged twice, the screen of the old print left as it is
 if want('n04'):
@@ -42,9 +44,9 @@ if want('n10'):
         g = Image.open(f'{SRC}/dl-E/ill27/RAV0070589_1902_00027_0{n}.jpg').convert('RGB').split()[1]; f = np.asarray(g, float); bg = np.asarray(g.resize((g.width // 12, g.height // 12), Image.BOX).filter(ImageFilter.MaxFilter(41)).filter(ImageFilter.GaussianBlur(14)).resize(g.size, Image.BICUBIC), float)
         return Image.fromarray(np.clip(f / bg * 240, 0, 255).astype(np.uint8))
     P = {n: page(n) for n in ('08', '09', '10')}
-    for name, n, box, k, lo, hi, ga in (('n10-general', '09', (151, 1191, 505, 1899), 2.4, 16, 190, .72),):
+    for name, n, box, k, lo, hi, ga in (('n10-general', '09', (176, 1274, 505, 1899), 2.4, 16, 190, .72),):
         c = P[n].crop(box); c = c.resize((int(c.width * k), int(c.height * k)), Image.LANCZOS).filter(ImageFilter.UnsharpMask(2.2, 60, 2)); save(duo(c, lo, hi, WHITE, gamma=ga), name, 87)
 # page 12: seven painted thanks, Wellcome Collection, London, all Public Domain Mark (ubxcptqh, pxyfqj2j, rcu67arc, wwtbhsje, vkuyhr72, r7apu9yc, szgu8wq5); colours kept, the two dark ones made a little lighter
 if want('n12'):
-    for name, f, box, w, ga in (('n12-latini', 'dl-X/latini_full.jpg', None, 2000, .9), ('n12-oxcart', 'dl-F/oxcart1848.jpg', None, 1000, .92), ('n12-king', 'dl-F/paladino.jpg', None, 1300, .68), ('n12-birth', 'dl-F/childbirth1871.jpg', (48, 50, 2340, 1745), 1050, 1), ('n12-ernesto', 'dl-F/jagovaggi1866.jpg', (0, 20, 2232, 2400), 800, 1), ('n12-cart', 'dl-F/textilecart.jpg', (84, 88, 2322, 1462), 1000, .72), ('n12-lucia', 'dl-F/manconi.jpg', 'lucia', 1000, 1)):
-        a = Image.open(f'{SRC}/{f}').convert('RGB'); box = (0, round(a.height * .034), a.width, round(a.height * .034 + a.width / 1.39704)) if box == 'lucia' else box; a = a.crop(box) if box else a; a = a.resize((w, round(a.height * w / a.width)), Image.LANCZOS); save(Image.fromarray((255 * (np.asarray(a, float) / 255) ** ga).round().astype(np.uint8)), name, 88)
+    for name, f, box, w, ga in (('n12-latini', 'dl-X/latini_full.jpg', None, 2000, .9), ('n12-oxcart', 'dl-F/oxcart1848.jpg', None, 1000, .92), ('n12-king', 'dl-F/paladino.jpg', None, 1300, 'lift'), ('n12-birth', 'dl-F/childbirth1871.jpg', (48, 50, 2340, 1745), 1050, 1), ('n12-ernesto', 'dl-F/jagovaggi1866.jpg', (0, 20, 2232, 2400), 800, 1), ('n12-cart', 'dl-F/textilecart.jpg', (84, 88, 2322, 1462), 1000, 'lift'), ('n12-lucia', 'dl-F/manconi.jpg', 'lucia', 1000, 1)):
+        a = Image.open(f'{SRC}/{f}').convert('RGB'); box = (0, round(a.height * .034), a.width, round(a.height * .034 + a.width / 1.39704)) if box == 'lucia' else box; a = a.crop(box) if box else a; a = a.resize((w, round(a.height * w / a.width)), Image.LANCZOS); save(lift(a) if ga == 'lift' else Image.fromarray((255 * (np.asarray(a, float) / 255) ** ga).round().astype(np.uint8)), name, 88)

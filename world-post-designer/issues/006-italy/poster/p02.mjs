@@ -15,15 +15,15 @@ const P = [
   'The telephone rang at last. “My Cesare, is it really you?” “It’s me, Mamma. I’m coming home.”',
   'Had he learned to hate her? His guards had torn pages out of the newspapers before they let him read. They never thought of the magazines. So one day, in a hole in the mountain, with a chain round his neck, he had turned a page and seen his mother, in chains.',
 ];
-const ev = (t, x, y, w, o = {}) => note(t, x, y, w, o.h || 7, { size: 9.6, color: RED, weight: 700, ...o });
+const ev = (t, x, y, w, o = {}) => note(t, x, y, w, o.h || 7, { size: 12.4, color: RED, weight: 700, ...o });
 export default [
   fol('Italy, 1988 to 1990. One link for every day that he was gone.'),
   pic('n02-days', 10, 18, 312, 444),
-  ev('18 January 1988: seized at the gate', 29.5, 24.6, 90), ev('30 January 1990: free', 18.5, 29.6, 60),
-  ev(['Day 209:', 'the ransom', 'is paid'], 293, 134, 22.6, { align: 'right', h: 14 }),
-  ev('Easter 1989: the photograph', 150, 451.6, 82, { align: 'center' }),
-  ev('14 June 1989: her chain', 22, 451.6, 70),
-  ev(['Christmas', '1989:', 'the trap'], 17.5, 86.5, 24, { h: 15 }),
+  ev('18 January 1988: seized at the gate', 29.5, 24.4, 110), ev('30 January 1990: free', 18.5, 30.2, 80),
+  ev(['14 August', '1988:', 'the ransom', 'is paid'], 287, 130, 28.6, { align: 'right', h: 24 }),
+  ev('Easter 1989: the photograph', 141, 450.8, 100, { align: 'center' }),
+  ev('14 June 1989: her chain', 22, 450.8, 80),
+  ev(['Christmas', '1989:', 'the trap'], 17.5, 84, 30, { h: 19 }),
   set(['Kidnappers chained up her son. She went', 'to find him, and chained herself up too.'], 18, 40, 296, 50, 46, { align: 'center', leading: 1.12 }),
   pic('n02-card', 73, 92, 186, 186 * 84 / 196, { }),
   note('“My son has been chained like this for 510 days.” Her card, in our lettering. The true count was 513.', 66, 173.5, 200, 12, { size: 11, align: 'center' }),

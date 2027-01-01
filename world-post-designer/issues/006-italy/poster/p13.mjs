@@ -2,10 +2,9 @@ import { fol, set, text, note, pic, INK, RED } from '../../../scripts/poster-kit
 // Primorski dnevnik, Trieste (the Slovene daily), seventy years on, quoting its own report of 14 August 1950 (telegrams, half past eight, the sea of heads, butter and eggs, police cars, "quiet and desolate"); euro-go.eu in Italian, Slovene and English (the border of 1947, 6 August, shutters, sorghum brooms, brooms on shoulders, 1955). Notes: research_notes/new-look/C, story 1.
 // Not to say: a number of people; anything about what the guards felt; that the brooms were the only thing; the cemetery with heads and feet.
 const P = [
-  'In 1947 a new border was drawn along the edge of Gorizia. The town stayed in Italy. The country round it, and half of many a family, was now in Yugoslavia. For three years almost nobody was allowed across.',
-  'On 6 August 1950 people were allowed to meet at the barrier by the Red House. Not many came. But all the next week letters and telegrams poured into the post office, mostly with the same words: “Come on Sunday, 13 August, to the block at the Red House.”',
-  'They came from as far away as Rome, and on the other side from as far as Vojvodina, and everybody had brought presents. At half past eight the guards began to read names from a list. Then the barrier opened, and the crowd did not wait for its names.',
+  'It was half past eight on a Sunday morning, at a barrier on the edge of Gorizia. On each side stood a crowd, loaded with presents. The guards began to read names from a list. Then the barrier opened, and the crowd did not wait for its names.',
   '“In a moment nobody saw the border or the border guards any more,” wrote a Slovene newspaper in Trieste. “The whole crowd flowed into one single sea of heads and bodies.” They cried and shouted and kissed.',
+  'Three years before, a new border had been drawn here. The town stayed in Italy. The country round it, and half of many a family, was now in Yugoslavia, and almost nobody was allowed across. Then, for one Sunday in August, people were let up to the barrier to meet. Not many came. But all the next week letters and telegrams poured into the post office, mostly with the same words: “Come on Sunday, 13 August, to the block at the Red House.” They came from as far away as Rome, and on the other side from as far as Vojvodina.',
   'And since they were there, they went shopping. It was a Sunday, but all over town the shutters flew up. One of the things that people wanted most was a plain broom. At home they were hard to get.',
   'They did not have enough lire. They paid with what they had carried over: butter, chickens, brandy, eggs. Some dealers asked a whole kilo of butter for one broom, which was worth half of that. For a ball they asked twenty eggs, five times its worth.',
   'Then most of them hurried to the houses of friends and relatives, or sat down at an inn with a cold beer. Before long police cars drove round and took the guests back to the barrier. Seventy years on, some old people still remembered how the guests marched back, with the brooms on their shoulders.',
@@ -15,5 +14,5 @@ export default [
   fol('Gorizia, 13 August 1950. A Sunday.'),
   set(['One Sunday a crowd from Yugoslavia', 'burst into Italy, hugged their', 'families and bought brooms.'], 10, 22, 312, 76, 58.5, { leading: 1.07 }),
   pic('n13-brooms', 10, 96, 312, 262),
-  text(P, 10, 364, 312, 96, 4, { size: 12.9, leading: 1.3, indent: true, gutter: 6 }),
+  text(P, 10, 363, 312, 102, 4, { size: 13.3, leading: 1.3, indent: true, gutter: 6 }),
 ];

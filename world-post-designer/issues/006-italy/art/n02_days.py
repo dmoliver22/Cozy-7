@@ -32,7 +32,7 @@ open(f'{OUT}/n02-days.svg', 'w').write(f'<svg xmlns="http://www.w3.org/2000/svg"
 G = {'A': [[(0, 10), (3, 0), (6, 10)], [(1.2, 6.4), (4.9, 6.4)]], 'C': [[(6, 1.6), (4, 0), (1.4, .8), (0, 5), (1.3, 9.2), (4, 10), (6.1, 8.5)]], 'D': [[(0, 0), (0, 10), (3.4, 9.5), (5.8, 6.6), (5.7, 3.1), (3.3, .4), (0, 0)]], 'E': [[(5, 0), (0, 0), (0, 10), (5.2, 10)], [(0, 5), (4.2, 5)]], 'F': [[(5.2, 0), (0, 0), (0, 10)], [(0, 5), (4.2, 5)]], 'G': [[(6, 1.5), (3.8, 0), (1.2, .9), (0, 5), (1.3, 9.2), (4, 10), (6.1, 8.3), (6.1, 5.6), (3.7, 5.6)]], 'I': [[(0, 0), (0, 10)]], 'L': [[(0, 0), (0, 10), (4.9, 10)]], 'M': [[(0, 10), (.4, 0), (3.8, 7), (7.1, 0), (7.6, 10)]], 'N': [[(0, 10), (0, 0), (6, 10), (6, 0)]], 'O': [[(3.3, 0), (.8, 1.5), (0, 5), (1, 8.7), (3.3, 10), (5.7, 8.6), (6.5, 5), (5.6, 1.4), (3.3, 0)]], 'R': [[(0, 10), (0, 0), (3.5, .2), (5.2, 2.4), (3.6, 4.9), (0, 5.2)], [(2.6, 5.1), (5.8, 10)]], 'S': [[(5.5, 1.4), (3.2, 0), (.7, 1.2), (.7, 3.6), (4.8, 5.9), (5.6, 8), (3.3, 10), (.1, 8.7)]], 'T': [[(0, 0), (6.2, 0)], [(3.1, 0), (3.1, 10)]], '5': [[(5.2, 0), (.9, 0), (.5, 4.3), (3.3, 3.7), (5.5, 6.2), (4.6, 9.2), (2, 10), (0, 8.8)]], '1': [[(0, 2.2), (2.2, 0), (2.2, 10)]], '0': [[(3, 0), (.7, 1.7), (0, 5), (.8, 8.5), (3, 10), (5.3, 8.5), (6, 5), (5.2, 1.5), (3, 0)]]}
 G['È'] = G['E'] + [[(1.2, -2.9), (3.0, -1.5)]]; G['Ì'] = G['I'] + [[(-1.1, -2.9), (.6, -1.5)]]
 WD = {k: max(p[0] for s in v for p in s) for k, v in G.items()}; WD['Ì'] = .6
-rnd = random.Random(14); CW, CH = 196.0, 84.0; c = [f'<rect x="0" y="0" width="{CW}" height="{CH}" fill="#ffffff"/>']
+rnd = random.Random(14); CW, CH = 196.0, 84.0; c = []
 def smooth(p, n=6):
     if len(p) < 3: return p
     q = []; P = [p[0]] + list(p) + [p[-1]]
@@ -41,13 +41,26 @@ def smooth(p, n=6):
     return q + [p[-1]]
 CURV = set('CDGORS50')
 def word(s, k): return sum(WD[ch] + 2.6 if ch != ' ' else 5.2 for ch in s) * k - 2.6 * k
-def put(s, y, k, col, sw):
-    x = (CW - word(s, k)) / 2
+# a piece of a cardboard box, torn off by hand: the upper layer white, the torn inside grey along the edge
+def torn(m, seed, amp):
+    q = random.Random(seed); P = []
+    for (x0, y0), (x1, y1) in (((m, m), (CW - m, m)), ((CW - m, m), (CW - m, CH - m)), ((CW - m, CH - m), (m, CH - m)), ((m, CH - m), (m, m))):
+        L = math.hypot(x1 - x0, y1 - y0); n = int(L / 2.1); nx, ny = -(y1 - y0) / L, (x1 - x0) / L; lo = q.uniform(0, 6)
+        for i in range(n): t = i / n; w = amp * (.55 * math.sin(t * 7 + lo) + q.uniform(-.5, .5)); P.append((x0 + (x1 - x0) * t + nx * w, y0 + (y1 - y0) * t + ny * w))
+    return P
+c += [f'<path d="{d(torn(1.9, 3, 1.5))}" fill="#9d9992"/>', f'<path d="{d(torn(3.3, 8, 1.7))}" fill="#ffffff"/>']
+for yy in range(7, int(CH) - 5, 4): c.append(f'<path d="M6 {yy} H{CW - 6:.0f}" stroke="#141211" stroke-width=".25" opacity=".07"/>')
+def put(s, y, k, col, sw, seed, slope):
+    """Each stroke gone over three times with the same pen, in a hurry; no two letters the same height."""
+    q = random.Random(seed); x = (CW - word(s, k)) / 2
     for ch in s:
         if ch == ' ': x += 5.2 * k; continue
-        dy = rnd.uniform(-.5, .5) * k; r = rnd.uniform(-.03, .03)
+        hy = q.uniform(.90, 1.13); dy = q.uniform(-.75, .75) * k + slope * (x - CW / 2); r = q.uniform(-.085, .075)
         for st in G[ch]:
-            p = [(px + rnd.uniform(-.16, .16), py + rnd.uniform(-.16, .16)) for px, py in st]; p = smooth(p) if ch in CURV else p; p = [(x + (a - b * r) * k, y + (b + a * r) * k + dy) for a, b in p]; c.append(f'<path d="{d(p, False)}" fill="none" stroke="{col}" stroke-width="{sw}" stroke-linecap="round" stroke-linejoin="round"/>')
+            over = [(st[0][0] + (st[0][0] - st[1][0]) * .05, st[0][1] + (st[0][1] - st[1][1]) * .05)] + list(st[1:-1]) + [(st[-1][0] + (st[-1][0] - st[-2][0]) * q.uniform(.03, .16), st[-1][1] + (st[-1][1] - st[-2][1]) * q.uniform(.03, .16))]
+            for pas in range(3):
+                j = .18 if pas == 0 else .42; p = [(px + q.uniform(-j, j), py * hy + 10 * (1 - hy) + q.uniform(-j, j)) for px, py in over]; p = smooth(p) if ch in CURV else p; p = [(x + (a - b * r) * k, y + (b + a * r) * k + dy) for a, b in p]
+                c.append(f'<path d="{d(p, False)}" fill="none" stroke="{col}" stroke-width="{sw * (1, .72, .55)[pas]:.2f}" stroke-linecap="round" stroke-linejoin="round"/>')
         x += (WD[ch] + 2.6) * k
-put('MIO FIGLIO', 9.5, 1.55, INK, 3.0); put('È INCATENATO COSÌ', 34.5, 1.34, INK, 2.8); put('DA 510 GIORNI', 58, 1.72, RED, 3.3)
+put('MIO FIGLIO', 11.0, 1.60, INK, 3.3, 5, -.012); put('È INCATENATO COSÌ', 35.5, 1.33, INK, 3.0, 9, .010); put('DA 510 GIORNI', 58.0, 1.72, RED, 3.6, 4, -.016)
 open(f'{OUT}/n02-card.svg', 'w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {CW} {CH}">{"".join(c)}</svg>')
