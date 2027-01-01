@@ -52,6 +52,8 @@ Source for 2-17 unless another is named: Van der Graeff's journal, Report 315, h
 20. 30 April 1728: Batavia, with the Company's money chests. 88 had sailed, 82 arrived. All three accusers were among them, and 19 of the 20 who signed. [primary, f. 154r-155v; my count]
 
 **How it ended.** For the boys: no record found of what became of them, and no search that says remains were found. For the skipper: tried in Batavia 1728-29 for losing the ship and **falsifying its records**. [institutional, https://museum.wa.gov.au/online-collections/node/76194/ ]
+**CORRECTION, 1 January 2027 (after fact check 2): the paragraph below is wrong as a claim about the skipper.** Report 319 is one copy with a gap. The skipper's fuller journal (Report 317, translated by Adriaan de Jong) has the entries for 1 to 3 December 1727, and ends with his list of the crew: 153 = 16 + 11 + 3 + 19 + 2 + "Banished in the islands 2" + 12 + 88. The oath covers only the voyage out. Page 5 rests on Report 317 and on the officer's journal. Never print that the skipper left the boys out.
+
 **The silence.** Steijns's journal, used at that trial, stops at the night of the wreck and starts again on 26 March 1728 under the heading *"Journaal gehouden in de Sloep van het op gemaakte Vrack Schip Zeewijk met 88 Zielen"*. In between he certifies that he had or kept no other journal ("zonder dat hij op dese sijne uijt reijse eenig ander Journaal heeft gehad off gehouden"). Nine and a half months, and the boys, are not there. [primary, my own reading of the scan, Report 319 spreads 13-14, https://museum.wa.gov.au/maritime-archaeology-db/sites/default/files/no._319_steijns_journal_original.pdf ; **a Dutch palaeographer must confirm it**]
 
 ### 4. The three hardest facts

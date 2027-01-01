@@ -10,15 +10,17 @@ const T = [
   '“Yes.”',
   'Hughes tied a rope round both their waists and told him to lean on his shoulder. After twenty yards the cold water reached Varischetti’s waist, and his strength went. Hughes lifted him up and walked on. At the end of the tunnel Hearne pulled and Hughes pushed.',
   'He came up at about six in the evening, after nine days and two hours, in dark glasses and a soft hat. The crowd had been told not to cheer. It cheered. “However, he’s up,” said Hughes, “and now I am satisfied.”',
-  'The Italians of the goldfields gave Hughes a gold medal. But on the day after the rescue he had to make a speech in the town hall. “I would rather go down that mine half-a-dozen times than face this audience,” he said. And Varischetti? “I intend to go to work in the mine again.”',
+  'On the day after the rescue Hughes had to make a speech in the town hall. “I would rather go down that mine half-a-dozen times than face this audience,” he said. The Italians of the goldfields gave him a gold medal. In a theatre in Perth, the Italian consul wrote, Varischetti was hugged and kissed by everybody, men and women, small and great.',
+  'He had his own plans. “I intend to go to work in the mine again.”',
 ];
 export default [
   fol('Bonnievale, Western Australia, March 1907'),
-  pic('k07-five', 10, 18, 230, 192),
-  set(['“Give me a', 'big hammer,', 'and', 'tobacco—in', 'a bottle,', 'because', 'otherwise', 'it would be', 'all wet.”'], 246, 17, 76, 133, 38, { color: RED, leading: 1.05 }),
-  note(['Modesto Varischetti, in a letter from the flooded mine.'], 246, 152, 76, 13, { size: 11.6, weight: 700, color: INK }),
-  note(['The divers Tom Hearne (second from left) and Frank Hughes (with the round plate on his chest), with the diver John Curtis (left), a helper and the inspector of mines. Left page: candles at 900 feet, by F. Martyn. Photographs, 1907: State Library of Western Australia.'], 246, 173, 76, 37, { size: 11, color: INK }),
+  pic('k07-five', 10, 18, 230, 184),
+  set(['“Give me', 'a big hammer,', 'and tobacco', '—in a bottle,', 'because', 'otherwise it', 'would be', 'all wet.”'], 246, 17, 76, 112, 36.5, { leading: 1.07 }),
+  note(['Modesto Varischetti, in a letter from the flooded mine'], 246, 130, 76, 13, { size: 11.6, weight: 700, color: INK }),
+  note(['From the left: the diver John Curtis; the diver Tom Hearne; the inspector of mines; the diver Frank Hughes; his helper. Photograph, 1907: State Library of Western Australia.'], 246, 176, 76, 27, { size: 11, color: INK }),
   set('Knock knock knock knock knock knock knock knock knock knock', 10, 212, 312, 17, 33.4, { color: RED }),
-  set(['to shake a buried', 'man’s hand.'], 10, 227, 312, 66, 86, { leading: 1.02 }),
+  set(['“I shook hands with him …', 'but could not see his face.”'], 10, 229, 312, 64, 77, { color: RED, leading: 1.08 }),
+  note('Varischetti, on the diver who found him', 10, 286.5, 200, 7, { size: 11.6, weight: 700 }),
   text(T, 10, 295, 312, 170, 4, { size: 15.25, leading: 1.355, gutter: 6 }),
 ];

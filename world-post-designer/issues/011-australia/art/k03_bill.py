@@ -14,7 +14,7 @@ def tone(g,lo,hi): return np.clip((g-lo)/(hi-lo),0,1)
 a=np.asarray(Image.open(D+'dl-G/nla-blue.jpg').convert('L'),float)
 k=4261/900; x0,x1=int(176*k),int(560*k); h=round((x1-x0)*138/108); y0=int(133*k); a=a[y0:y0+h,x0:x1]
 t=tone(a,85,178)[...,None]; Image.fromarray((INK*(1-t)+CREAM*t).astype('uint8')).save(O+'k03-blue.jpg',quality=92); print('blue',t.shape)
-b=np.asarray(Image.open(D+'dl-F/matters-slv.jpg').convert('L'),float)[22:22+round(560*67/86),40:600]
+b=np.asarray(Image.open(D+'dl-F/matters-slv.jpg').convert('L'),float)[22:22+round(560*54/86),40:600]
 b=ndi.zoom(ndi.gaussian_filter(b,.9),2,order=3); t=(tone(b,38,222)**.9)[...,None]; Image.fromarray((INK*(1-t)+CREAM*t).clip(0,255).astype('uint8')).save(O+'k03-matters.jpg',quality=92); print('matters',t.shape)
 g=np.asarray(Image.open(D+'dl-G/slq-battery-of-s.jpg').convert('L'),float); t=tone(g,22,236)[...,None]
 Image.fromarray((INK*(1-t)+CREAM*t).astype('uint8')).save(O+'k03-guns.jpg',quality=93)

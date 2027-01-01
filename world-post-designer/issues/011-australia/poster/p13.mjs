@@ -1,28 +1,25 @@
-import { fol, flood, head, set, text, note, pic, INK, RED, CREAM } from '../../../scripts/poster-kit.mjs';
-// Ganter 2018, pp. 255-264, and La Trobe Journal 89, pp. 59-60; Macassan History and Heritage, 2013, chs 1, 2, 3, 6, 10, 12; Spillett, The Beagle 6(1), 1989, p. 242 (he was on board); McIntosh (he was on the beach); Cleland, Muslims in Australia (the newspaper, 1985).
-// Notes: research_notes/D, story 2, and R, hole 4. Not to say: what the captain said on hearing; who waited on the beach in 1907; "golden age"; that one law in one day ended the trade; that she had never met any of them; what was said in 1988; 16 January; Garngarr's story.
-const A = 124, o = { size: 15, leading: 1.33, gap: 0, indent: false, hyphens: false };
-const step = (y, dx, year, l, r) => [set(year[0], 10 + dx, y, A, 9.5, 21, { color: RED, leading: 1 }), text(l, 10 + dx, y + 8.6, A, 29, 1, o), set(year[1], 198 - dx, y, A, 9.5, 21, { color: RED, leading: 1 }), text(r, 198 - dx, y + 8.6, A, 29, 1, o)];
+import { fol, flood, set, text, note, pic, INK, RED, CREAM } from '../../../scripts/poster-kit.mjs';
+// Ganter 2018, pp. 255-264 (Saribanong, born 1904: two names, "implored Spillett to find her Aboriginal family for her, which he did; the following year she met Laklak Burarrwanga and her cousins"), and La Trobe Journal 89, pp. 59-60; Macassan History and Heritage, 2013, chs 1, 2, 3, 6, 10, 12; Spillett, The Beagle 6(1), 1989, p. 242 (he was on board); McIntosh (he was on the beach); Cleland, Muslims in Australia (the newspaper, 1985, aged 81; the eleven students).
+// Notes: research_notes/D, story 2, and R, hole 4. Not to say: what the captain said on hearing; who waited on the beach in 1907; "golden age"; that one law in one day ended the trade; that she had never met any of them; what was said in 1986 or 1988; 16 January; Garngarr's story.
+// "Eighty years late": the boats came in December and January; the last season was 1906-07; the next boat came in January 1988.
+const T = [
+  'Saribanong was 81, and she knew that she had brothers and sisters in Australia. She could still name two of them.',
+  'It was 1985, and she lived in Makassar, a port in Indonesia. That year she asked for help through a newspaper in Darwin, in the north of Australia. Did anybody know her relatives? And she begged a historian from the museum there, Peter Spillett, to find them.',
+  'Her father, Husein Daeng Rangka, had been a captain, and captains lived by the wind. For more than a century, when it turned towards Australia in December, the boats left Makassar, and when it turned back they came home. All summer the crews camped on the beaches of Arnhem Land, where they boiled and dried sea cucumbers to sell to China. Some of them married there. Saribanong’s father had about ten children on that shore.',
+  'In 1906 the Australians decided to stop the boats. “I cannot believe it is really true,” a merchant in Makassar wrote to them. He sent one boat to find out. Its captain was Saribanong’s father, and he took a son of about ten along. It was true. Before he sailed for home he and his friend Dayngmangu, a leader of the Yolngu people, exchanged gifts, so that they “would remember each other”. After that the boats stopped coming. Saribanong was about three.',
+  'In Arnhem Land the captain’s children had children, and grandchildren. Old people told them about the Mangatharra, who used to come in boats. It sounded like a legend.',
+  'In June 1986 a group of Yolngu students crossed the sea. In Makassar they heard words and names that they knew from home. They saw the sails that they knew from the paintings at home. The people in the old stories were real.',
+  'And Spillett had done what she asked. That year Saribanong met Laklak Burarrwanga and her cousins. They were her family, from the other side of the sea. Whether she lived to hear of what came next, our books do not say.',
+  'A boat was built in Makassar in the old way, out of wood. In December 1987 it sailed for Australia, with thirteen sailors and Spillett on board. One of the sailors was Mansyur, the captain’s grandson. He brought a bag of rice, as the boats used to. On a beach in Arnhem Land he was introduced to Matjuwi, the captain’s great-grandson. “A great family re-union took place,” Spillett wrote.',
+  'It was January, the right time of year for the boats. This one was eighty years late.',
+];
 export default [
-  fol('Makassar and Arnhem Land, 1906 to 1997. Read it to somebody'),
-  head(['Her father had two families. At 81', 'she went looking for the other one.'], 10, 20, 312, 58, { leading: 1.04 }),
-  pic('k13-boat', 10, 75, 312, 131),
-  text('For more than a century boats came every year from Makassar, now in Indonesia, to Arnhem Land in the north of Australia. The crews gathered sea cucumbers and dried them for China. Some of them married Yolngu women, of the people who live there. Captain Husein Daeng Rangka had children on both sides of the sea.', 10, 207, 312, 27, 1, { size: 16.6, leading: 1.36, gap: 0, indent: false, hyphens: false }),
-  ...step(238, 0, ['In Makassar, 1906', 'In Arnhem Land, 1907'],
-    'The Australians decided to stop the boats. “I cannot believe it is really true,” wrote a merchant. He sent one boat to find out. Its captain was Husein.',
-    'It was true. Before the captain sailed home he and his friend Dayngmangu exchanged gifts, so that they “would remember each other”.'),
-  ...step(276, 12, ['1927', 'The years between'],
-    'The captain died. His daughter Saribanong knew that she had brothers and sisters in Australia. At 81 she could still name two of them.',
-    'The captain’s children had children, and so did they. Old stories told of the Mangatharra, the people who used to come in boats.'),
-  ...step(314, 24, ['1985', '1986'],
-    'Saribanong appealed through the Northern Territory News, a newspaper in Darwin. Did anybody know her relatives?',
-    'A group of Yolngu students crossed the sea to Makassar. They heard words and names like their own, and they met her.'),
-  flood(10, 354, 312, 111, RED),
-  set('January 1988', 20, 357, 292, 31, 74, { color: CREAM, leading: 1 }),
-  text([
-    'A wooden boat, built in the old way, came in to a beach in Arnhem Land. On board was Mansyur, the captain’s grandson. On the beach was Matjuwi, the captain’s great-grandson. Mansyur had brought a bag of rice, as the boats used to.',
-    'At Elcho Island, the next stop, a scholar saw the sailors welcomed “as if they were coming home after a long absence”.',
-    'Then artists from both shores made an opera about it. In 1997 they performed it in Makassar, in front of about 9,000 people.',
-  ], 20, 388, 292, 66, 2, { size: 17, leading: 1.36, color: CREAM, gutter: 8 }),
-  note('The picture: a boat from Makassar off Arnhem Land. William Westall, pencil, 1803. National Library of Australia.', 20, 455, 292, 7, { size: 11, color: CREAM }),
+  fol('Makassar and Arnhem Land, 1906 to 1988. Read it to somebody'),
+  pic('k13-boat', 10, 18, 312, 176),
+  set(['Her father had', 'two families. At 81', 'she went looking', 'for the other one.'], 160, 20, 162, 100, 62, { leading: 1.05 }),
+  note('A boat from Makassar off Arnhem Land. William Westall drew it there in 1803, about a century before this story. National Library of Australia.', 240, 141, 82, 26, { size: 11.4 }),
+  text(T, 10, 194, 312, 212, 3, { size: 16.4, leading: 1.37, gutter: 7 }),
+  flood(10, 408, 312, 57, RED),
+  set(['They were welcomed “as if they were', 'coming home after a long absence”.'], 18, 410, 298, 42, 53, { color: CREAM, leading: 1.05 }),
+  note('Ian McIntosh, an anthropologist who was on the beach at the next stop, Elcho Island. In 1997 the story was sung as an opera in Makassar.', 19, 451, 294, 12, { size: 11.4, color: CREAM }),
 ];

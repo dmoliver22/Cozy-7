@@ -4,7 +4,7 @@ import sys, random
 from PIL import Image, ImageOps
 S='/tmp/claude-0/s/504754327388/scratchpad/australia/dl-P/daw_0003.jpg'; o=sys.argv[1]
 im=Image.open(S).convert('RGB'); k=3505/1100
-im=im.crop((round(308*k),round(276*k),round(804*k),round(988*k))); g=ImageOps.grayscale(im); g=ImageOps.autocontrast(g,cutoff=(.3,.4)); g.save(o+'/k12-chief.jpg',quality=93); print(g.size)
+im=im.crop((round(330*k),round(988*k)-round(474*k*196/155),round(804*k),round(988*k))); g=ImageOps.grayscale(im); g=ImageOps.autocontrast(g,cutoff=(.3,.4)); g.save(o+'/k12-chief.jpg',quality=93); print(g.size)
 R=random.Random(1881); W,H=296,98
 def notch(x,y,f,h=7.2,w=1.25):
     a,b,c,d=[R.uniform(-.14,.14) for _ in range(4)]; t=R.uniform(-.5,.5)

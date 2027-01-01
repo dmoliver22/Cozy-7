@@ -43,9 +43,12 @@ o = [area(shelf.intersection(sheet), RED), area(other.intersection(shelf.buffer(
 # islands too small to see at this size get a dot of their own: the Torres Strait and the reef islands
 small = [g.centroid for q, g in land if mine(q) and g.area < .5 and sheet.contains(g.centroid) and g.centroid.within(shelf.buffer(3)) and q.centroid.x > 141.3 and q.centroid.y > -11]
 o += [circ(p.x, p.y, .55, INK) for p in small]
-P = {k: pt(*v) for k, v in dict(noongar=(115.5, -32.0), gaagudju=(133.0, -12.3), pennefather=(141.72, -12.23), mer=(144.05, -9.92), yidinji=(145.99, -16.93), moreton=(153.43, -27.37), albert=(146.69, -38.67), cox=(146.23, -43.49), boandik=(140.70, -38.05), ngurunderi=(138.7, -35.6)).items()}
-P['gaagudju'] = (338.5, P['gaagudju'][1]); P['cox'] = (P['cox'][0], 427.5)          # the first is moved 5 mm off the fold, the second 2 mm up from the foot
+P = {k: pt(*v) for k, v in dict(noongar=(115.5, -32.0), gaagudju=(133.0, -12.3), pennefather=(141.72, -12.23), mer=(144.05, -9.92), yidinji=(145.99, -16.93), albert=(146.69, -38.67), cox=(146.23, -43.49), boandik=(140.70, -38.05), ngurunderi=(138.7, -35.6)).items()}
+P['noongar'] = (P['noongar'][0] - 4, P['noongar'][1]); P['gaagudju'] = (338.5, P['gaagudju'][1]); P['cox'] = (P['cox'][0], 427.5)          # the first is moved 5 mm off the fold, the second 2 mm up from the foot
 print({k: (round(x), round(y)) for k, (x, y) in P.items()})
+C = {k: pt(*v) for k, v in dict(Perth=(115.86, -31.95), Darwin=(130.84, -12.46), Brisbane=(153.03, -27.47), Sydney=(151.21, -33.87), Melbourne=(144.96, -37.81), Adelaide=(138.60, -34.93)).items()}
+print({k: (round(x, 1), round(y, 1)) for k, (x, y) in C.items()})
+o += [circ(x, y, 1.15, CREAM) for x, y in C.values()]
 o += [circ(x, y, 5.1, mix(1), INK, .5) for x, y in P.values()]
 body = ''.join(o)
 for nm, x in (('k08-map', 0), ('k09-map', 322)):
