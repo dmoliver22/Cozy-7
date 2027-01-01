@@ -6,7 +6,7 @@ OUT = sys.argv[1]; W, H = 296, 112
 half = [(3, 30), (80, 52), (293, 25)]                         # from the head (left) to the foot: distance from the middle line
 def hexa(k, x0=0.): L = [(x + (x0 if x < 50 else (-x0 if x > 200 else 0)), h - k) for x, h in half]; return [(x, 56 - h) for x, h in L] + [(x, 56 + h) for x, h in L[::-1]]
 # --- the coffin
-it = [shape(hexa(0), CREAM), shape(hexa(3.2, 3.0), 'none', INK, .55), shape(hexa(7.6, 7.4), 'none', INK, .3)]
+it = [shape(hexa(0), WHITE), shape(hexa(3.2, 3.0), 'none', INK, .55), shape(hexa(7.6, 7.4), 'none', INK, .3)]
 def screw(x, y): return f'<circle cx="{x}" cy="{y}" r="1.9" fill="{INK}"/><path d="M{x-1.1} {y-.7}L{x+1.1} {y+.7}" stroke="{CREAM}" stroke-width=".45"/>'
 for x, h in ((9, 29.6), (80, 46.6), (186, 33.2), (287, 20.6)): it += [screw(x, 56 - h + .1), screw(x, 56 + h - .1)]
 open(f'{OUT}/n01-coffin.svg', 'w').write(svg(W, H, it))

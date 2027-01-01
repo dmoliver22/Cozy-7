@@ -13,13 +13,16 @@ lake = ''.join(ring(p.exterior) for f in feats('ne_10m_lakes') if f['properties'
 from shapely.ops import transform, unary_union
 from shapely.geometry import box
 mm = lambda g: transform(lambda lo, la, *z: XY(la, lo), g)
-LABELS = unary_union([box(*b) for b in ((280, 179, 318, 189), (354, 141, 386, 151), (270, 206, 298, 216), (345, 312, 378, 322), (367, 389, 400, 399), (392, 299, 424, 309), (418, 411, 444, 421))])      # the rivers stop where the names stand
+LABELS = unary_union([box(*b) for b in ((280, 179, 318, 189), (354, 141, 386, 151), (270, 206, 298, 216), (345, 312, 378, 322), (367, 389, 400, 399), (392, 299, 431, 309), (418, 411, 444, 421), (446, 404, 464, 421))])      # the rivers stop where the names stand
 riv = []
 inner = mm(peru).buffer(-2.2)      # a river that is itself the border is left to the border
 for f in feats('ne_10m_rivers_lake_centerlines'):
     if f['geometry'] is None: continue
     for l in polys(mm(geo(f['geometry'])).intersection(inner).difference(LABELS)):
-        if l.geom_type == 'LineString' and l.length > 26: riv.append('M' + 'L'.join('%.2f %.2f' % c[:2] for c in l.coords))
+        if l.is_empty: continue
+        b = l.bounds; span = math.hypot(b[2] - b[0], b[3] - b[1])
+        if os.environ.get('V'): print('river', round(l.length), round(span), [round(v) for v in b])      # short loose pieces are left out
+        if l.geom_type == 'LineString' and span > 30: riv.append('M' + 'L'.join('%.2f %.2f' % c[:2] for c in l.coords))
 R = random.Random(4); S = json.load(open(f'{POST}/n08-stops.json'))
 def g(x, y, items, r=0, s=1): return f'<g transform="translate({x} {y}) rotate({r}) scale({s})">{"".join(items)}</g>'
 W_ = 1.1
@@ -85,7 +88,7 @@ def layer(off):
         x, y = XY(q['lat'], q['lon'])
         if q['draw'] == 'beads': s += ''.join(beads(x, y))
         else:
-            ox, oy = q['at']; s += line([(x, y), (ox, oy)], .9, INK); s += g(ox, oy, DRAW[q['draw']](), q.get('turn', 0), q.get('scale', 1))
+            ox, oy = q['at']; s += line([(x, y), *map(tuple, q.get('via', [])), tuple(q.get('tip', (ox, oy)))], .9, INK); s += g(ox, oy, DRAW[q['draw']](), q.get('turn', 0), q.get('scale', 1))
     for q in S: x, y = XY(q['lat'], q['lon']); k = .55 if q['name'] in ('Lima', 'Huachipa') else 1; s += circ(x, y, 2.5 * k, WHITE) + circ(x, y, 1.7 * k, INK)      # Lima and Huachipa lie 2.6 mm apart
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{off} 18 322 447" width="322mm" height="447mm"><defs><clipPath id="c"><rect x="{off}" y="18" width="322" height="447"/></clipPath></defs><g clip-path="url(#c)">{s}</g></svg>'
 st = R.getstate()

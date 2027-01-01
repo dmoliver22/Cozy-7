@@ -6,7 +6,7 @@ const P = [
   'The old man was Juan Bautista Túpac Amaru. He was about sixty-six, and his crime was his brother.',
   'In 1780 that brother, José Gabriel, had raised the Andes against the king of Spain. Juan Bautista went with him. He carried his brother’s bed, and witnesses swore that he never gave an order. An old neighbour remembered him as a baby, being carried about on José Gabriel’s back. In May 1781 José Gabriel was put to death in the square of Cusco, with his wife and their eldest son. In July Juan Bautista was given two hundred lashes, in the streets, and ten years.',
   'He was let go, and taken again. In 1783 the judge in Cusco wanted the whole family out of Peru, and he told the viceroy why. “In truth,” he wrote, “they have no other crime than to bear the ill-omened name of Túpamaro, or to be connected with it.”',
-  'Seventy-eight prisoners set out in chains for the coast. Some were small children. His mother, Ventura Monxarras, begged for water for three days and died on the road. At Callao they were put on a warship. His wife, Susana Aguirre, was on the same ship, in chains like him, and he could not get to her. She died a week after they had sailed. Of twenty-nine prisoners on board, eighteen never saw Spain.',
+  'Seventy-eight prisoners set out in chains for the coast. Some were small children. His mother, Ventura Monxarras, begged for water for three days and died on the road. At Callao the family was put on two warships. His wife, Susana Aguirre, was on his, in chains like him, and he could not get to her. She died a week after they had sailed. Of the twenty-nine prisoners on that ship, eighteen never saw Spain.',
   'When the rudder broke, a French prisoner said that he could mend it if they took off the chains. They took off the chains. He mended it. They put the chains back on.',
   'At Cádiz Juan Bautista was led to a castle with a chain on him that weighed more than eleven kilos, and he was there three years. Then came Ceuta, where he first lived in a house, until he spat on the wrong part of the floor. The landlady gave him such a scolding that he asked to live alone. So he had the garden. “To that kind of death,” he says, “I owe my survival.”',
   'The friar’s name was Marcos Durán Martel. He had once been a carpenter. In 1812 he had led a rising in the town of Huánuco, and they had pulled him out of a cave. He had been given ten years abroad, and was forbidden ever to see Peru again.',
@@ -14,9 +14,10 @@ const P = [
 ];
 export default [
   fol('Ceuta, 1813. A friendship'),
-  head(['Forty years a prisoner for his brother’s war.'], 10, 18, 312, 30),
-  text(P, 10, 53, 312, 215, 4, { size: 16.6, leading: 1.38, indent: true, gutter: 6.5 }),
-  pic('n06-strokes', 10, 284, 312, 170),
-note('One stroke for every year from 1781 to 1822. In 1813 a friend arrives.', 10, 272, 312, 10, { size: 15, weight: 700 }),
-  pic('n-bead', 197.4, 360.0, 4, 4),      // one of the ten lost beads (page 15)
+  set(['He carried his brother’s bed to war,', 'and lost forty years for it.'], 10, 18, 312, 48, 57, { leading: 1.06 }),
+  text(P, 10, 67, 312, 207, 3, { size: 16.2, leading: 1.36, indent: true, gutter: 7.5 }),
+  pic('n06-strokes', 10, 288.5, 312, 170),
+  note('1781', 10, 284.2, 24, 7, { size: 13, weight: 700, align: 'center' }), note('1813', 10 + 4.5 * 312 / 14 - 12, 455, 24, 7, { size: 13, weight: 700, align: 'center' }), note('1822', 322 - 312 / 28 - 11, 455, 22, 7, { size: 13, weight: 700, align: 'center' }),
+note('One stroke for every year from 1781 to 1822. In 1813 a friend arrives.', 10, 273, 312, 10, { size: 15, weight: 700 }),
+  pic('n-bead', 197.4, 364.5, 4, 4),      // one of the ten lost beads (page 15)
 ];

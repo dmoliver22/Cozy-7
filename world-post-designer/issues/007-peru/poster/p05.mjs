@@ -13,11 +13,12 @@ const P = [
   'He asked again. In one day he would fly from Lima to Portobelo, he wrote, in another to Havana, and on the third he would be in Madrid, with the post. The answer came on 6 February 1763: refused.',
   'They put him into a rude song, and made a puppet of him. In 1943 the National Library of Peru burned. The book he had written came out of the fire. In it a condor is the teacher, and he is the pupil.',
 ];
+const T = { size: 14.2, leading: 1.32, indent: true, color: CREAM }, LN = 14.2 * .3528 * 1.32, CUT = P.findIndex((p) => p.startsWith('The professor, Cosme'));
 export default [
   fol('Lima, 1761. Four in the afternoon'),
   flood(10, 18, 312, 447, RED),
   set(['All Lima climbed onto the roofs to see', 'him fly. He had never promised he would.'], 18, 25, 296, 46, 50, { color: CREAM, leading: 1.08, align: 'center' }),
-  text(P, 18, 76, 92, 386, 1, { size: 14.2, leading: 1.32, indent: true, color: CREAM }),
+  text(P.slice(0, CUT), 18, 76, 92, 32 * LN + 2, 1, T), text(P.slice(CUT), 18, 76 + 33 * LN, 92, 462 - 76 - 33 * LN, 1, T),      // one empty line before the professor: the first part is 32 lines long
   pic('n05-wings', 114, 76, 202, 307),
   set(['“By my wit I could have flown over the heights,', 'if envious poverty did not hold me down.”'], 118, 394, 196, 32, 27, { color: CREAM, leading: 1.14 }),
   note('He copied that, in Latin, from a famous book of emblems, and set it under this picture of himself. One hand lifts a pair of wings. The other holds a stone.', 118, 424, 192, 30, { size: 15, color: CREAM, leading: 1.34 }),

@@ -354,3 +354,10 @@ Every tone in a drawing is a mix of the ink and the cream, or the one red. Brown
 10. **Direct speech in a headline has quotation marks,** or the reader does not know who is talking.
 11. **Day and month stay together** on a line (a hard space), and so do "page" and its number.
 12. **Check the page number in every teaser after the last move.** The egg was on page 7.
+13. **Follow the thing in the headline to the end of the story.** Letters in a sock: did they arrive? If nobody knows, print that nobody knows.
+14. **Whoever makes a repair may not tick it off.** A pot was moved and its white band, with the bead on it, was left behind. After a move look again at everything that lay on the thing; then a second person looks.
+15. **Draw things, not bodies.** Our drawn people look stiff. A shadow against the light and two red socks did what a man with ears and knees could not.
+16. **Vary the music.** Not more than half the headlines in two sentences with a turn, not more than three short flat endings, not more than four times "we do not know".
+17. **Plan the leaves as well as the spreads.** Know what is printed on the back of every page, above all of one that asks to be held up to the light.
+18. **One great picture in every issue, chosen first,** a whole page that makes people stop talking. And one puzzle that takes ten minutes.
+19. **A warning from the builder is true until the last word of the box has been read in the proof.** Two puzzle answers had dropped off the foot of page 16, and the column looked full.

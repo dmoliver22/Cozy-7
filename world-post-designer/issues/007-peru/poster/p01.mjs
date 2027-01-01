@@ -11,5 +11,5 @@ export default [
   rule(10, 404, 312, { thickness: 1.2 }),
   set(['A friar begged a ship’s', 'captain to save his dying', 'friend, and got', 'one egg. [red]Page 7[/]'], 10, 409, 101, 56, 27.5, { leading: 1.08 }),
   set(['Twenty-two men in a', 'sunken submarine took', 'a vote: wait for help,', 'or swim? [red]Page 10[/]'], 115, 409, 103, 56, 27.5, { leading: 1.08 }),
-  set(['Peru had a president,', 'but it was his wife who', 'gave the orders. [red]Page 12[/]'], 221, 409, 101, 56, 27.5, { leading: 1.08 }),
+  set(['Her husband was only', 'the president. She gave', 'the orders. [red]Page 12[/]'], 221, 409, 101, 56, 27.5, { leading: 1.08 }),
 ];

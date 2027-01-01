@@ -26,6 +26,7 @@ Everything below is out of copyright by age (Peru: the maker's life and seventy 
 | 15 | n15-letter | the letter in numbers, as printed in 1868 | M. F. Paz Soldán, Historia del Perú independiente, primer período, Lima 1868, p. 120; archive.org/details/bub_gb_6LICAAAAYAAJ; public domain |
 | 15 | n15-escape | a hat, green fodder, scissors, a bed, a visiting card, tobacco, a sock | drawn by us |
 | 15 | n15-song | two lines of the Tonada del Chimo, engraved by us from the manuscript of the 1780s; the treble clef is a letter of the free font GNU FreeSerif | codex Trujillo del Perú, vol. II, fol. 180 (Real Biblioteca, Madrid), read in the copy archive.org/details/codex-martinez-companon |
+| 16 | n16-names | two red lines under the two names in the cave, placed by Bloch's reading of 1906 | drawn by us |
 | 16 | n16-cave | the writing in the Jogimara cave, photogravure; cropped, the grain softened, printed in ink | Archaeological Survey of India, Annual Report 1903-04, Calcutta 1906, plate XLIII b; archive.org/details/in.ernet.dli.2015.207529; public domain |
 | 2 to 7, 10, 12 to 15 | n-bead | a rosary bead, lost on ten pages and shown on page 15 | drawn by us |
 

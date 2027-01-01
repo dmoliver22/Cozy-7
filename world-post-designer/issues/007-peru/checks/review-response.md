@@ -14,7 +14,7 @@ Each list, its scores and its corrections stand in the file of the same number. 
 6. *Pages 2 and 12 start at the action.* Done, both. The Chile paragraph and the last Flora paragraph are cut. La Fuente's escape now stands beside the doctor he sent.
 7. *The half-cut date on page 3.* Changed differently. The picture now ends above the printed date, so that the face and the name are larger. The date opens the story below, and the caption says what the booklet is.
 8. *A food page to cook from.* Partly. The end of Clorinda's story follows her recipe, the calendar lost its empty lines, the star is told for one city, and Gorriti, for whom both soups were written down, has her face on the page. No quantities were added: the book of 1890 gives hardly any, nobody here has cooked the soups, and invented amounts would be worse than none. Page 16 says so.
-9. *"Things", and the map.* Done. Twelve secrets, eleven shown. The map carries numbers and names only. The loose ends of rivers are gone, and no. 7 is written again around the altar.
+9. *"Things", and the map.* Done. Twelve secrets, eleven shown. The map carries numbers and names only. The loose ends of rivers are gone (that was not true of page 9: two were left, and went after the second review), and no. 7 is written again around the altar.
 10. *More faces.* Done: General Cáceres on page 2, Bishop Goyeneche on page 4, Gorriti on page 14. A portrait of Antonia Moreno exists, but we could not show who made it or when, so it is not used.
 
 **Plainly wrong**
@@ -48,3 +48,24 @@ Each list, its scores and its corrections stand in the file of the same number. 
 - 16: new line over the cave. On-sale date: open, as above.
 
 **The lessons about the whole issue.** Too many headlines with a full stop in the middle: pages 2, 10 and 14 and the submarine line on the front are now one sentence, and the cave is a question; pages 1, 3, 4, 5, 6–7, 8, 11, 12 and 13 keep the turn, because fresh readers preferred it there. Too much church: the nun is off the front page, where a fresh reader took the paper for a church paper; inside it is still true, and it cannot be mended in this issue without throwing out its best stories. It goes into the house rules, and India is planned with it in mind.
+
+## Second independent review (independent-review-2.md, 8 / 10, passed, no page under 7)
+The issue had passed. These corrections were made all the same, before the PDF.
+
+**The top ten**
+1. *Page 10, finish the story of the letters.* Done. Nobody has written down whether they arrived, and the page now says so, with the one thing that is known: everybody who had written one came up too. The flare comes before the roll call. The nun is shorter. The swimmer is drawn again as a black shape against the light; only the two red socks and the papers have colour.
+2. *Pages 15 and 16, the danger and the meaning.* Done. The introduction says that a man is in prison and will die unless he gives a name. Six Spanish words with their English stand under the key, three of them false trails. On page 16 the silversmith has his own small headline, and the last word about him is the historian Mendiburu's.
+3. *The trick and the leaves.* The coffin is bare paper now. Whether a gun shows through, and whether the black and red pages 1, 5, 10 and 12 show through behind pages 2, 6, 9 and 11, can only be seen on real newsprint: it goes to the owner as a test for the printer. If the test fails, the line on the front becomes "Now turn the page."
+4. *Page 3, show the date.* Not possible. The scan itself cuts the left edge of the booklet: it reads "9 de Mayo" and "909", without the 2 and the 1. A cut date over a story about a wrong date would look like our mistake.
+5. *Pages 6 and 7, headlines that work alone.* Done, with a new reader: page 6 as proposed, page 7 "They freed the friar but not his friend, so the friar stayed." The years 1781, 1813 and 1822 stand at their strokes.
+6. *Page 14, headline and pot.* The proposed headline scored 6 and 6 with a new reader. Printed is "Her recipe for soup ends with theologians buzzing round God like flies." The bead lies in its gap again. The thin Moon of 6 July is out, and Clorinda's ending has larger type. The tea soup is not cooked: there is no kitchen here, and page 16 says that nobody has cooked the soup.
+7. *Page 16, point to the names.* Done: a red line under each.
+8. *Page 11, one column in each half.* Done.
+9. *The map.* Done: both scraps are gone, Huachipa's line comes from below and Lima's from above, the line to Huarochirí passes outside the candle. No. 1 and no. 9 are told again, no. 12 is larger under a rule of its own.
+10. *Page 1, the better teaser.* Done; 9 and 9 with a new reader.
+
+**Plainly wrong:** all ten repaired. The prisoners of page 6: the family was put on two warships on 13 April 1784, and the twenty-nine were on his. Times are written 3.23 and 22.19.
+
+**Smaller:** page 2, how Lima came to be taken, in one clause; page 3, a new paragraph when the soldiers break in; page 4, the sentence about the body and the caption; page 5, a line of space before the professor; page 7, "They were free" alone in its paragraph; page 12, "He owed her nothing", and the hour of her death.
+
+**Not done.** Price, month, barcode, publisher and how to subscribe: open, the owner has to give them.

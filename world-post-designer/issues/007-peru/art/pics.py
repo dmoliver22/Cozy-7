@@ -39,8 +39,8 @@ if want('n04'):
     c = a.crop((490, 262, 490 + 2470, 262 + round(2470 * 142 / 312))); save(duo(c, 48, 196, WHITE), 'n04-arequipa')
 # page 7: "Landing Place", aquatint by G. Maile and J. Bluck after E. E. Vidal, 1820 (archive.org, picturesqueillus00vida, Getty Research Institute); a little of the sky and the edge cropped; its own colours, the paper a little lighter
 if want('n07'):
-    a = Image.open(f'{SRC}/dl-Z/vidal_landing.jpg').convert('RGB').rotate(-90, expand=True); c = a.crop((306, 112, 306 + 3080, 112 + round(3080 * 226 / 312)))
-    f = np.asarray(c, float); yy, xx = np.mgrid[0:f.shape[0], 0:f.shape[1]]; cx, cy = 2950, 260; m = np.clip((62 - np.hypot(xx - cx, yy - cy)) / 22, 0, 1)[..., None]; g = np.roll(f, 130, 0); f = f * (1 - m) + g * m      # one grey stain in the sky is covered with the sky beside it
+    a = Image.open(f'{SRC}/dl-Z/vidal_landing.jpg').convert('RGB').rotate(-90, expand=True); c = a.crop((306, 270, 306 + 3080, 270 + round(3080 * 210 / 312)))
+    f = np.asarray(c, float); yy, xx = np.mgrid[0:f.shape[0], 0:f.shape[1]]; cx, cy = 2950, 102; m = np.clip((62 - np.hypot(xx - cx, yy - cy)) / 22, 0, 1)[..., None]; g = np.roll(f, -130, 0); f = f * (1 - m) + g * m      # one grey stain in the sky is covered with the sky beside it
     f = np.clip((f - np.array([14, 12, 10])) * np.array([1.07, 1.06, 1.10]), 0, 255); save(Image.fromarray(f.astype(np.uint8)), 'n07-landing', 86)
 # page 15: the letter in numbers, M. F. Paz Soldan, Historia del Peru independiente, primer periodo, Lima 1868, p. 120 (archive.org, bub_gb_6LICAAAAYAAJ); only the block of the letter
 if want('n15'):
