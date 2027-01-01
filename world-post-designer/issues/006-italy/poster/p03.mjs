@@ -32,7 +32,7 @@ export default [
     'But eleven years later Florence was about to win back the town of Pisa, and was in a good mood. On 6 June 1509 a chemist, Luca Landucci, wrote in his diary that the bell had been sent home.'], 117, 337.5, 89, 126, 1, T),
   flood(212, 301, 110, 164, INK),
   set(['The cyclist hid in haylofts', 'and punctured his own tyres,', 'to come last.'], 218, 305, 101, 38, 24.6, { ...H, color: WHITE }),
-  text(['In the Giro d’Italia of the 1940s the last rider wore a black jersey, and people loved him. They sent him hams and money. Luigi Malabrocca could ride. He did all he could not to. A farmer, they say, found him in a dry well. “I’m riding the Giro d’Italia.” “Oh yes? In my well?”',
+  text(['In the Giro d’Italia of the 1940s the last rider wore a black jersey, and people loved him. They sent him hams and money. Luigi Malabrocca could ride. He did all he could to hide it. A farmer, they say, found him in a dry well. “I’m riding the Giro d’Italia.” “Oh yes? In my well?”',
     'He was last in 1946 and in 1947. In 1949 a bricklayer, Sante Carollo, was two hours further behind. So on the last day Malabrocca sat down in an inn. When he rolled in, two hours late, the timekeepers had given up. They wrote him down with all the others.',
     'He came last but one.'], 218, 337.5, 99, 126, 1, { ...T, color: WHITE, size: 15.3 }),
 ];

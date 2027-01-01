@@ -37,7 +37,7 @@ export default [
   set(['June 2027'], 16, 401, 90, 13, 29, {}),
   ...[['2, Wed', 'Republic Day. In June 1946 Italy voted on whether to keep its king. He lost.'],
     ['21, Mon', 'The longest day. In Rome the sun is up for 15 hours and 14 minutes.'],
-    ['24, Thu', 'St John, a holiday in Florence, Genoa and Turin. By tradition Florence plays its old football for a white calf. Once it was slaughtered, now it is a symbol.'],
+    ['24, Thu', 'St John, a holiday in Florence, Genoa and Turin. By tradition Florence plays its old football. The prize used to be a cow.'],
     ['27, Sun', 'By tradition, at Nola, near Naples, eight “lilies”, towers of wood and papier-mâché, are carried through the town on people’s shoulders.']]
     .reduce((a, [d, t]) => { const n = lines(t, 172, 13.2), h = n * 13.2 * .3528 * 1.27; a.o.push(text([d], 16, a.y, 22, 7, 1, { ...T, size: 13.2, leading: 1.27, indent: false, color: RED, weight: 700 }), text([t], 38, a.y, 174, h + 2, 1, { ...T, size: 13.2, leading: 1.27, indent: false })); a.y += h + 1.1; return a; }, { o: [], y: 414 }).o,
   flood(219, 404, .35, 55, INK),

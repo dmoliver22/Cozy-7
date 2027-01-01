@@ -8,7 +8,7 @@ const P = [
   '“In a moment nobody saw the border or the border guards any more,” wrote a Slovene newspaper in Trieste. “The whole crowd flowed into one single sea of heads and bodies.” They cried and shouted and kissed.',
   'And since they were there, they went shopping. It was a Sunday, but all over town the shutters flew up. One of the things that people wanted most was a plain broom. At home they were hard to get.',
   'They did not have enough lire. They paid with what they had carried over: butter, chickens, brandy, eggs. Some dealers asked a whole kilo of butter for one broom, which was worth half of that. For a ball they asked twenty eggs, five times its worth.',
-  'Then most of them hurried to the houses of friends and relatives, or sat down at an inn with a cold beer. Before long police cars drove round and took the guests back to the barrier. Seventy years on, some old people still remembered how they marched back, with the brooms on their shoulders.',
+  'Then most of them hurried to the houses of friends and relatives, or sat down at an inn with a cold beer. Before long police cars drove round and took the guests back to the barrier. Seventy years on, some old people still remembered how the guests marched back, with the brooms on their shoulders.',
   'The border closed. That evening, the paper wrote, the town was quiet and desolate again. It was five years before the neighbours could come and go, with a pass. But on both sides the day still has the same name. It is the Sunday of the Brooms.',
 ];
 export default [
