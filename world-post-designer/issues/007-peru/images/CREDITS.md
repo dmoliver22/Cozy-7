@@ -6,21 +6,25 @@ Everything below is out of copyright by age (Peru: the maker's life and seventy 
 |---|---|---|---|
 | 1 | n01-coffin | a closed coffin, seen from above; held up to the light it lies over the cannon of page 2 | drawn by us |
 | 2 | n02-gun | a small mountain gun in pieces inside the same outline; nobody recorded the real gun | drawn by us |
+| 2 | n02-caceres | General Andrés Cáceres, photograph; cropped to the waist, enlarged, printed in ink | M. R. Wright, The Old and the New Peru, Philadelphia 1908, p. 155; archive.org/details/oldnewperustoryo00wriguoft; published 1908, more than seventy years old |
 | 2 | n02-burial | a burial in the cemetery of Lima, wood engraving; cropped, printed in ink | E. G. Squier, Peru: Incidents of Travel and Exploration in the Land of the Incas, New York 1877, p. 53; Getty Research Institute, archive.org/details/gri_peruincident00squi; public domain |
 | 3 | n03-leguia | Augusto B. Leguía, the upper part of the cover of the booklet Leguía, 29 de Mayo 1909-1925, Lima 1925; its own colours, the paper a little lighter; worm holes and pencil as they are | University of North Carolina at Chapel Hill, archive.org/details/legua29demayo19000unse; published 1925 |
 | 3 | n03-broom | a red broom | drawn by us |
-| 4 | n04-arequipa | Arequipa and the volcano Misti, wood engraving; the sky and the foreground cropped, printed in ink | Squier, as above; archive.org/details/peruincidentsoft00squi; public domain |
+| 4 | n04-nun | a Carmelite nun of Lima, kneeling, wood engraving; enlarged twice, printed in ink | M. A. Fuentes, Lima; or, Sketches of the Capital of Peru, London and Paris 1866, p. 33; archive.org/details/limaorsketcheso00fuenrich; public domain |
+| 4 | n04-goyeneche | José Sebastián de Goyeneche, archbishop of Lima when this was drawn, lithograph, printed by Lemercier, Paris; cropped, printed in ink | Fuentes, as above; public domain |
 | 5 | n05-wings | Santiago de Cárdenas's own drawing of himself in his manuscript of the 1760s; the lines traced, the ground red | the manuscript is in the National Library of Peru; drawing by a man of the eighteenth century, public domain; traced by us |
 | 6 | n06-strokes | a stroke for every year | drawn by us |
 | 7 | n07-landing | "Landing Place", Buenos Aires, aquatint by G. Maile and J. Bluck after E. E. Vidal; a little sky and the edge cropped, one grey stain in the sky covered, its own colours, the paper a little lighter | E. E. Vidal, Picturesque Illustrations of Buenos Ayres and Monte Video, London 1820; Getty Research Institute, archive.org/details/picturesqueillus00vida; public domain |
-| 8, 9 | n08-peru, n09-peru | Peru with its land border and rivers, and eleven objects | border, rivers and lake from Natural Earth, public domain, nothing altered; the objects drawn by us |
-| 10 | n10-socks | two legs, two socks, letters | drawn by us |
+| 8, 9 | n08-peru, n09-peru | Peru with its land border and rivers, and eleven objects | border, rivers and lake from Natural Earth, public domain, the border unaltered, the shorter rivers left out; positions of the places from GeoNames (www.geonames.org, CC BY 4.0), credited on page 16; the objects drawn by us |
+| 10 | n10-swimmer | a man swimming up to a light, his socks full of letters; not a likeness | drawn by us |
 | 11 | n11-coat | a coat with four boys in it | drawn by us |
 | 12 | n12-hat | somebody in a priest's hat and cloak; not a likeness | drawn by us |
 | 13 | n13-pot | five goals growing out of a flowerpot | drawn by us |
 | 14 | n14-matto | Clorinda Matto de Turner, drawn by Evaristo San Cristóval; two worm holes, a pencil line and a stain taken out, printed in ink | El Perú Ilustrado, no. 22, Lima, 8 October 1887, cover; archive.org/details/elperuilustrado1887lima; public domain |
+| 14 | n14-gorriti | an old woman writing by lamplight, the frontispiece of Gorriti's own book; the plate carries no name, and a life of her follows it; photograph signed T. del Castillo, drawn by P. Ross; the edge cropped, printed in ink | J. M. Gorriti, Veladas literarias de Lima, Buenos Aires 1892; archive.org/details/veladasliteraria00gorr; public domain |
 | 14 | n14-tureen | a soup tureen | drawn by us |
 | 15 | n15-letter | the letter in numbers, as printed in 1868 | M. F. Paz Soldán, Historia del Perú independiente, primer período, Lima 1868, p. 120; archive.org/details/bub_gb_6LICAAAAYAAJ; public domain |
+| 15 | n15-escape | a hat, green fodder, scissors, a bed, a visiting card, tobacco, a sock | drawn by us |
 | 15 | n15-song | two lines of the Tonada del Chimo, engraved by us from the manuscript of the 1780s; the treble clef is a letter of the free font GNU FreeSerif | codex Trujillo del Perú, vol. II, fol. 180 (Real Biblioteca, Madrid), read in the copy archive.org/details/codex-martinez-companon |
 | 16 | n16-cave | the writing in the Jogimara cave, photogravure; cropped, the grain softened, printed in ink | Archaeological Survey of India, Annual Report 1903-04, Calcutta 1906, plate XLIII b; archive.org/details/in.ernet.dli.2015.207529; public domain |
 | 2 to 7, 10, 12 to 15 | n-bead | a rosary bead, lost on ten pages and shown on page 15 | drawn by us |

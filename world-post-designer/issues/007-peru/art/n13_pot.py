@@ -15,7 +15,7 @@ def leaf(x, y, a, l):
     return [blob([T(0, 0), T(l * .3, -l * .17), T(l * .68, -l * .13), T(l, 0), T(l * .66, l * .13), T(l * .28, l * .15)], INK, k=8), line([T(l * .08, 0), T(l * .86, 0)], .6, WHITE)]
 o.append(line([(2, Y(45)), (194, Y(45))], .7, INK))      # half-time
 # goals: minute, x, petals, the leaves on its stem
-G = [(13, 38, INK, 9.5), (50, 66, INK, 10.5), (51, 150, RED, 11.5), (56, 116, RED, 11.5), (73, 96, RED, 13)]
+G = [(13, 38, INK, 9.5), (50, 58, INK, 10.5), (51, 160, RED, 11.5), (56, 109, RED, 11.5), (73, 92, RED, 13)]
 for m, x, c, r in G:
     x0 = 97 + (x - 97) * .30; y = Y(m); pts = [(x0, 318), (x0 + (x - x0) * .25, 300 - (300 - y) * .30), (x0 + (x - x0) * .8, 300 - (300 - y) * .66), (x, y)]; o.append(curve(pts, 2.1))
     q = smooth(pts, 10, False)

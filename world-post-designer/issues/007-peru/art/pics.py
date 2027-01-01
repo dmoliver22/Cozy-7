@@ -11,14 +11,23 @@ HOLES = [(980, 380, 42, 96, 20), (1446, 1268, 26, 0, 80), (828, 1706, 46, 0, 110
 def want(n): return not only or n in only
 # page 3: the cover of the booklet "Leguia, 29 de Mayo 1909-1925", Lima 1925 (archive.org, legua29demayo19000unse, University of North Carolina at Chapel Hill); the upper part, its own colours, the paper lighter; the worm holes are in the original
 if want('n03'):
-    a = Image.open(f'{SRC}/dl-F/leguia-cover.jpg').convert('RGB'); c = a.crop((0, 24, 2640, 24 + round(2640 * 131 / 312)))
-    f = np.asarray(c, float); f = np.clip((f - np.array([22, 14, 12])) * np.array([1.30, 1.34, 1.36]), 0, 255); save(Image.fromarray(f.astype(np.uint8)), 'n03-leguia', 88)
+    a = Image.open(f'{SRC}/dl-F/leguia-cover.jpg').convert('RGB'); w = 1990; c = a.crop((672, 30, 672 + w, 30 + round(w * 131 / 312)))
+    f = np.asarray(c, float); f = np.clip((f - np.array([22, 14, 12])) * np.array([1.30, 1.34, 1.36]), 0, 255); save(Image.fromarray(f.astype(np.uint8)), 'n03-leguia', 90)
+# page 2: "General Andres A. Caceres", halftone, M. R. Wright, The Old and the New Peru, Philadelphia 1908, p. 155 (archive.org); the upper half of a full-length photograph, ink on white
+if want('n02c'):
+    a = Image.open(f'{SRC}/dl-P/crops/19_caceres.jpg').convert('L'); w = 760; c = a.crop((270, 150, 270 + w, 150 + round(w * 80 / 73))); c = c.resize((w * 3 // 2, c.height * 3 // 2), Image.LANCZOS); save(duo(c, 30, 205, WHITE), 'n02-caceres', 90)
 # page 2: "View in the Cemetery, Lima", wood engraving, E. G. Squier, Peru, New York 1877, p. 53 (archive.org, gri_peruincident00squi, Getty Research Institute); ink on white
 if want('n02'):
-    a = Image.open(f'{SRC}/dl-P/crops/06_burial_lima_cemetery.jpg').convert('L'); c = a.crop((8, 40, 1417, 40 + round(1409 * 105 / 152.5))); save(duo(c, 46, 214, WHITE), 'n02-burial', 90)
+    a = Image.open(f'{SRC}/dl-P/crops/06_burial_lima_cemetery.jpg').convert('L'); c = a.crop((8, 266, 1417, 266 + round(1409 * 78 / 152.5))); save(duo(c, 46, 214, WHITE), 'n02-burial', 90)
 # page 4: a Carmelite nun of Lima, wood engraving, M. A. Fuentes, Lima; or, Sketches of the Capital of Peru, Paris 1866, p. 33 (archive.org, limaorsketcheso00fuenrich); enlarged twice, ink on white
-if 'n04nun' in only:      # not used in the issue
+if want('n04nun'):
     a = Image.open(f'{SRC}/dl-P/crops/10_carmelite_nun.jpg').convert('L'); a = a.resize((a.width * 2, a.height * 2), Image.LANCZOS).filter(ImageFilter.UnsharpMask(2.2, 120, 2)); save(duo(a, 58, 212, WHITE), 'n04-nun', 90)
+# page 4: "Monsenor J. S. de Goyeneche, Archbishop of Lima", lithograph "Anatole et Bocquin", Lemercier, Paris, in the same book of 1866; he was bishop of Arequipa in 1831
+if want('n04b'):
+    a = Image.open(f'{SRC}/dl-P/crops/09_bishop_goyeneche.jpg').convert('L'); save(duo(a.crop((250, 130, 1500, 130 + round(1250 * 54 / 46))), 40, 226, WHITE), 'n04-goyeneche', 90)
+# page 14: Juana Manuela Gorriti, photograph by T. del Castillo, drawn by P. Ross, frontispiece of her Veladas literarias de Lima, Buenos Aires 1892 (archive.org); printed on solid black in the book
+if want('n14g'):
+    a = Image.open(f'{SRC}/dl-P/crops/11_gorriti_writing.jpg').convert('L'); save(duo(a.crop((14, 20, 1410, 1996)), 30, 232, CREAM), 'n14-gorriti', 90)
 # page 14: "Senora Clorinda Matto de Turner", drawn on stone by E. San Cristoval, El Peru Ilustrado no. 22, Lima, 8 October 1887, cover (archive.org, elperuilustrado1887lima); two wormholes, a pencil line and a stain in the empty paper taken out, ink on white
 if want('n14'):
     a = Image.open(f'{SRC}/dl-P/crops/16_matto_de_turner.jpg').convert('L'); a = a.resize((a.width * 2, a.height * 2), Image.LANCZOS); f = np.asarray(a, float); yy, xx = np.mgrid[0:f.shape[0], 0:f.shape[1]]
@@ -38,4 +47,4 @@ if want('n15'):
     a = Image.open(f'{SRC}/dl-B/ps_0146.jpg').convert('L'); save(duo(a.crop((368, 676, 2152, 1768)), 60, 235, WHITE), 'n15-letter', 92)
 # page 16: the writing in the Jogimara cave, photogravure, "Cave Inscriptions in Ramgarh Hill", plate XLIII b, Archaeological Survey of India, Annual Report 1903-04, Calcutta 1906 (archive.org, in.ernet.dli.2015.207529, leaf 223); the edges cropped, the grain softened a little
 if want('n16'):
-    a = Image.open(f'{SRC}/dl-N/asi223full.jpg').convert('L'); c = a.crop((440, 1972, 440 + 4060, 1972 + round(4060 * 138 / 312))).filter(ImageFilter.GaussianBlur(3.2)).resize((3000, round(3000 * 138 / 312)), Image.LANCZOS); save(duo(c, 12, 238, CREAM, gamma=.95), 'n16-cave', 86)
+    a = Image.open(f'{SRC}/dl-N/asi223full.jpg').convert('L'); c = a.crop((440, 2110, 440 + 4060, 2110 + round(4060 * 118 / 312))).filter(ImageFilter.GaussianBlur(3.2)).resize((3000, round(3000 * 118 / 312)), Image.LANCZOS); save(duo(c, 12, 238, CREAM, gamma=.95), 'n16-cave', 86)
