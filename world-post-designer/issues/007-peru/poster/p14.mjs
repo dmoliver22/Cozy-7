@@ -27,7 +27,7 @@ export default [
     'Meanwhile I beg you: make use, yourself, of this powerful agent of life, so that, with me, this Lima may see you again, which loves you and misses you.”'], 140, 224.5, 182, 112, 2, { size: 13.4, leading: 1.33, indent: true, gutter: 7 }),
   text(['In the end it was Clorinda who had to go. In March 1895, in a civil war, her house was attacked and her press destroyed. In April she left Peru for Buenos Aires.'], 140, 335, 182, 17, 1, { size: 14.2, leading: 1.34, indent: false, gap: 0 }),
   pic('n14-gorriti', 10, 290, 118, 118 * 1976 / 1396),
-  note('Juana Manuela Gorriti by lamplight: the frontispiece of her book of 1892.', 10, 457.5, 118, 7.5, { size: 10.5 }),
+  note('Juana Manuela Gorriti by lamplight, from her own book of 1892.', 10, 457.5, 118, 7.5, { size: 10.5 }),
   rule(140, 354, 182, { thickness: 1.2 }),
   set(['Gorriti would drink no', 'ordinary tea, so a friend', 'made her a soup of it.'], 140, 358, 87, 31, 23.5, { leading: 1.08 }),
   text(['Eulalia Deheza de Carreño of Lima sent this one to the same book. Cover the bottom of the tureen with slices of buttered bread. Sprinkle them with sugar, cinnamon and a very little clove. Pour on a very strong tea, and twice as much good milk.',

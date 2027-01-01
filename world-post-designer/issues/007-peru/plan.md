@@ -7,19 +7,19 @@ Research: `research_notes/new-look/` A to N and P. Each page file begins with it
 | Page | Story | Year | Fresh abroad? | Layout (used by no other page here, nor in the last four issues) | Feeling |
 |---|---|---|---|---|---|
 | 1 | Front: the funeral with a cannon in the coffin | 1881 | yes | black; one coffin seen from above, as wide as the page. Hold the page up to the light and the gun of page 2 appears inside it | mischief |
-| 2 | How the cannon got out of Lima, and whose son was dead | 1881–1916 | yes | white; the gun in pieces, laid out like a body, exactly behind the coffin | a laugh, then a blow |
+| 2 | How the cannon got out of Lima, and whose son was dead | 1881–1916 | yes | white; the gun in pieces, laid out like a body, exactly behind the coffin; the general's portrait | a laugh, then a blow |
 | 3 | Six short true things | 1549–2000 | yes, five of six | white; six different shapes, one picture large | laughs |
-| 4 | The nun who needed a body: Dominga Gutiérrez and María Hurtado | 1831–1878 | yes | white; the city engraved across the page; at the foot one name, as large as the page allows | a chill, then shame |
+| 4 | The nun who needed a body: Dominga Gutiérrez and María Hurtado | 1831–1878 | yes | white; a veiled nun of her order, large, and the bishop who tried her, small; at the foot one name, as large as the page allows | a chill, then shame |
 | 5 | "Fly, or we kill you with stones": Santiago de Cárdenas | 1761 | yes | red; his own drawing of himself, traced, the height of the page | a laugh, then respect |
 | 6–7 | THE LONG STORY: Juan Bautista Túpac Amaru and Fray Marcos Durán Martel | 1781–1827 | yes | white; landing in the river, 312 mm wide; one egg at its real size; forty strokes along the foot | tears |
 | 8–9 | THE MAP: twelve things hidden in Peru | 1549–1995 | most | red country, twelve hiding places; the twelfth has no dot | wonder |
-| 10 | The submarine Pacocha and the lieutenant's socks | 1988 | partly | black; a pair of socks as tall as the page, stuffed with letters | held breath |
-| 11 | VOICE: the boy Garcilaso | 1544–1609 | the boy, yes | white; the story is printed inside the fat man's coat, laced down the middle, with eight feet below | charm, then an ache |
+| 10 | The submarine Pacocha and the lieutenant's socks | 1988 | partly | black; a swimmer from behind, rising to a light, his red socks full of letters | held breath |
+| 11 | VOICE: the boy Garcilaso, four memories | 1544–1609 | the boy, yes | white; the story is printed inside the fat man's coat, laced down the middle, with eight feet below | charm, then an ache |
 | 12 | The general's wife and the priest's hat; the traveller who slept in her cabin | 1831–1835 | yes | red; one flat black hat and cloak | chase, comedy, pity |
 | 13 | PLAIN HAPPINESS: the flowerpot of León | 1970 | the pot, yes | white; five goals grow out of a red pot on a scale of minutes | joy |
-| 14 | THE TABLE: theologians' soup; the month ahead | 1890 | yes | cream; the recipe as a document | wicked laugh |
-| 15 | GAMES: a letter in numbers (1821); play the song (MUSIC) | 1821 | yes | numbers as large as the page | play |
-| 16 | NEXT MONTH: India | | | black; a name cut in rock at its real size | promise |
+| 14 | THE TABLE: theologians' soup; a soup of tea; the month ahead | 1890 | yes | white; five words falling into a tureen, and the old writer by lamplight | wicked laugh |
+| 15 | GAMES: a letter in numbers (1821); a song to sing (MUSIC); seven escapes; lost beads | 1821 | yes | numbers as large as the page | play |
+| 16 | NEXT MONTH: India; the whole secret letter in English | | | black; two names cut in rock | promise |
 
 **Floods:** 1 black, 5 red, 10 black, 12 red, 16 black. Never two in a row.
 **Women at the centre:** 1–2 (Antonia Moreno, Gregoria Laínez), 3 (Ángela Carranza, the Inca bride, the listeners), 4, 12, 14, 16.

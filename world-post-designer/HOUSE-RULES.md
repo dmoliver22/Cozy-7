@@ -339,3 +339,18 @@ Every tone in a drawing is a mix of the ink and the cream, or the one red. Brown
 15. **Read each page aloud and listen to the beat.** No more than a quarter of the sentences under seven words, at least three over twenty. Short ones are kept for the blows. When two are joined, the new word between them (because, so, when) is a new claim and is checked.
 16. **One hand on a page:** modelled or flat, never both. A person who cannot be drawn well becomes a silhouette, or something from the record. Never a pointed helmet or hood in a light colour: it reads as something else.
 17. **More found pictures, fewer made objects, and one view of the country in every issue.** An old guidebook has it: a valley, a street, the sea. Look for it while the stories are chosen, not after the last review. The catalogue's date of an old book is not proof; read the prices, the hotels and the back of the title.
+
+## Lessons of Issue 007, rebuilt (1 January 2027)
+
+1. **The fold is the front page.** The whole sentence, and enough of the picture to stop a stranger, stand in the top 237 mm. Look at a picture of the front folded in half before anything else is judged. And the front never gives away what the reader is asked to find out.
+2. **The moment in the headline comes within the first sixty words.** The egg, the coffin and the crowd all stood half-way down their pages. What came before fits in one sentence after the scene.
+3. **At most half the headlines have a full stop in the middle,** and never all the small lines on the front. Statement, full stop, twist: each was good, and by page 10 the reader heard the machine. One sentence, a question or a quotation does the same work.
+4. **The picture shows this story, not its city.** A view of Arequipa stood over a woman who had burned a stranger's face. A nun of her order and the bishop who tried her were in a book we had already opened.
+5. **One setting is a theme too.** Friars, nuns and bishops stood on eleven of sixteen pages. Count the places and the trades as well as the subjects, on the plan, while it can still be changed.
+6. **A game can be solved from the paper, pays off, and does not show its answer.** Answers stand on another page. If the prize is in another language, the whole of it is printed in English.
+7. **The best story may be lying in the answers.** A silversmith who was given the nation's silver stood in eleven-point type under a puzzle.
+8. **Say who wrote a report.** "The engineers" were two doctors. Look at the title page.
+9. **Long quotation: four scenes with names, not seven without.** Every cut mark is a small stumble. Thirty in a page is a reason to choose other passages.
+10. **Direct speech in a headline has quotation marks,** or the reader does not know who is talking.
+11. **Day and month stay together** on a line (a hard space), and so do "page" and its number.
+12. **Check the page number in every teaser after the last move.** The egg was on page 7.
