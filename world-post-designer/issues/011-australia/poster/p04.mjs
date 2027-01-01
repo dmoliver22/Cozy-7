@@ -12,7 +12,7 @@ const C = ['Simpson went straight to the office of the minister, Lord Sydney. He
   'The great man did not want to listen. Then he did listen, and was greatly moved. The child would go back to his mother, he promised at once.',
   'So Simpson asked for the father as well.',
   'He got him too. The couple should marry, said Lord Sydney, and he would pay the fees himself.',
-  'Simpson had not slept for three days and nights.'];
+  'Simpson had travelled three days and nights without sleep.'];
 const D = ['He went home to Norwich, told the father, and took him and the baby to Plymouth. From there he wrote to a gentleman in Bath:'];
 const E = ['“… it would take an abler pen than mine to describe the joy that the mother received her infant and her intended husband with … the tears which flowed from their eyes, with the innocent smiles of the babe, on sight of the mother, who had saved her milk for it, drew the tears likewise from my eyes; and it was with the utmost regret that I parted with the child, after having travelled with it on my lap for upwards of 700 miles backwards and forwards. But the blessings I received at the different inns on the road have amply paid me.”'];
 const F = ['In July 1788 the chaplain who had married them wrote from a new town called Sydney, after the man on the stairs. Kind people had sent the couple off with a parcel. It was lost, so they took a ship’s captain to court, and won. “The child is still living,” he added, “of a weakly constitution, but a fine boy.”'];
