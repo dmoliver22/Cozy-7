@@ -14,10 +14,10 @@
  "accent": "#B5121B",
  "pages": [
   {
-   "id": "9za5filzed0",
+   "id": "murxg3nojo8",
    "blocks": [
     {
-     "id": "1f9d1vx5ecg",
+     "id": "vaudqjxdjn5",
      "type": "masthead",
      "x": 10,
      "y": 10,
@@ -35,7 +35,7 @@
      "color": "ink"
     },
     {
-     "id": "x13usw06ecg",
+     "id": "5enf81vnjn5",
      "type": "image",
      "x": 10,
      "y": 55.5,
@@ -56,7 +56,7 @@
      "naturalH": 16518
     },
     {
-     "id": "iigzn7wced0",
+     "id": "8icyuhcajnp",
      "type": "headline",
      "x": 135,
      "y": 63,
@@ -75,7 +75,7 @@
      "fit": false
     },
     {
-     "id": "cctrb47bed0",
+     "id": "mssub711jnp",
      "type": "headline",
      "x": 135,
      "y": 254,
@@ -94,26 +94,26 @@
      "fit": false
     },
     {
-     "id": "jmth9uzged0",
+     "id": "zpekoyg4jnp",
      "type": "headline",
      "x": 135,
-     "y": 300,
+     "y": 302,
      "w": 184,
-     "h": 14,
+     "h": 30,
      "locked": false,
-     "text": "Whose voice was it? Turn the page.",
-     "size": 28,
+     "text": "Turn the page for\nthe next eleven hours.",
+     "size": 32,
      "align": "left",
      "font": "headline",
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 0.92,
+     "leading": 1.12,
      "color": "#faf4e6",
      "fit": false
     },
     {
-     "id": "oc8abysaed0",
+     "id": "q97pienojnp",
      "type": "rule",
      "x": 10,
      "y": 404,
@@ -126,14 +126,14 @@
      "color": "#141211"
     },
     {
-     "id": "m6etcr0fed0",
+     "id": "rtdst2onjnp",
      "type": "headline",
      "x": 10,
      "y": 409,
      "w": 103,
      "h": 56,
      "locked": false,
-     "text": "For 45 years he measured\nthe sky with a stick. Then\nsomeone showed him\na telescope. [red]Page 5[/]",
+     "text": "There is a moon in here\nalmost as wide as this\npage. [red]Page 5[/]",
      "size": 24,
      "align": "left",
      "font": "headline",
@@ -145,14 +145,14 @@
      "fit": false
     },
     {
-     "id": "1ro58xr6ed0",
+     "id": "49v9a69pjnp",
      "type": "headline",
      "x": 119,
      "y": 409,
      "w": 92,
      "h": 56,
      "locked": false,
-     "text": "Why did this soldier\nalways eat alone?\n[red]Page 11[/]",
+     "text": "Why did one soldier\nalways eat alone?\n[red]Page 11[/]",
      "size": 24,
      "align": "left",
      "font": "headline",
@@ -164,14 +164,35 @@
      "fit": false
     },
     {
-     "id": "wocuzz3ded0",
+     "id": "krpwzfksjnp",
+     "type": "image",
+     "x": 217,
+     "y": 410.5,
+     "w": 84,
+     "h": 24,
+     "locked": false,
+     "src": "issues/008-india/images/n15-name.png",
+     "fit": "cover",
+     "posX": 50,
+     "posY": 50,
+     "caption": "",
+     "credit": "",
+     "border": 0,
+     "treatment": "none",
+     "captionSize": 8,
+     "showCaption": false,
+     "naturalW": 1176,
+     "naturalH": 336
+    },
+    {
+     "id": "8o8fw9iajo8",
      "type": "headline",
      "x": 217,
-     "y": 409,
+     "y": 437,
      "w": 105,
-     "h": 56,
+     "h": 28,
      "locked": false,
-     "text": "Two names, cut in rock\ntwo thousand years ago.\nYou can read them yourself.\n[red]Page 15[/]",
+     "text": "Over 2,000 years old. You\nwill read it on [red]page 15[/].",
      "size": 24,
      "align": "left",
      "font": "headline",
@@ -185,10 +206,10 @@
    ]
   },
   {
-   "id": "645k82vfed9",
+   "id": "9jtsifyyjoc",
    "blocks": [
     {
-     "id": "jh5wsnpsed0",
+     "id": "od1kw5gjjo8",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -204,14 +225,14 @@
      "color": "ink"
     },
     {
-     "id": "1xx10vqked0",
+     "id": "6dxonp3zjo8",
      "type": "headline",
      "x": 10,
      "y": 19,
      "w": 312,
      "h": 56,
      "locked": false,
-     "text": "One man confessed to the call.\nBut he could not do the voice.",
+     "text": "The man who confessed to the call\ncould not have done the voice.",
      "size": 62,
      "align": "left",
      "font": "headline",
@@ -223,7 +244,7 @@
      "fit": false
     },
     {
-     "id": "6nkajlbled0",
+     "id": "0ohquhp9jo8",
      "type": "rule",
      "x": 10,
      "y": 81,
@@ -236,7 +257,7 @@
      "color": "#141211"
     },
     {
-     "id": "rmd3obd2ed0",
+     "id": "zlby1sdjjo8",
      "type": "headline",
      "x": 10,
      "y": 84,
@@ -255,7 +276,7 @@
      "fit": false
     },
     {
-     "id": "omcsl3lred0",
+     "id": "q5e1wxq5jo8",
      "type": "body",
      "x": 62,
      "y": 84.5,
@@ -277,7 +298,7 @@
      "color": "ink"
     },
     {
-     "id": "39pjsxwyed0",
+     "id": "bcyzphmajo8",
      "type": "rule",
      "x": 10,
      "y": 143,
@@ -290,7 +311,7 @@
      "color": "#141211"
     },
     {
-     "id": "a638u3fhed0",
+     "id": "ss5elttwjo8",
      "type": "headline",
      "x": 10,
      "y": 146,
@@ -309,7 +330,7 @@
      "fit": false
     },
     {
-     "id": "wva20n3sed0",
+     "id": "z71qdfm1jo8",
      "type": "body",
      "x": 62,
      "y": 146.5,
@@ -331,7 +352,7 @@
      "color": "ink"
     },
     {
-     "id": "6hc35qc6ed0",
+     "id": "zi48ziuojo8",
      "type": "rule",
      "x": 10,
      "y": 205,
@@ -344,7 +365,7 @@
      "color": "#141211"
     },
     {
-     "id": "7uffbuwued0",
+     "id": "iqhwfyhejo8",
      "type": "headline",
      "x": 10,
      "y": 208,
@@ -363,7 +384,7 @@
      "fit": false
     },
     {
-     "id": "hho6dv8bed0",
+     "id": "wlvgqm8kjo8",
      "type": "body",
      "x": 62,
      "y": 208.5,
@@ -385,7 +406,7 @@
      "color": "ink"
     },
     {
-     "id": "qa57bu74ed0",
+     "id": "yayhdfd8jo8",
      "type": "rule",
      "x": 10,
      "y": 253,
@@ -398,7 +419,7 @@
      "color": "#141211"
     },
     {
-     "id": "4jdin13zed0",
+     "id": "8qsk6wvrjo8",
      "type": "headline",
      "x": 10,
      "y": 256,
@@ -417,7 +438,7 @@
      "fit": false
     },
     {
-     "id": "17day6joed0",
+     "id": "afq7ylgjjo8",
      "type": "body",
      "x": 62,
      "y": 256.5,
@@ -439,7 +460,7 @@
      "color": "ink"
     },
     {
-     "id": "2sifvhb3ed0",
+     "id": "sr7ms8p7jo8",
      "type": "rule",
      "x": 10,
      "y": 315,
@@ -452,7 +473,7 @@
      "color": "#141211"
     },
     {
-     "id": "r8eit40qed0",
+     "id": "qim9sb4hjo8",
      "type": "headline",
      "x": 10,
      "y": 318,
@@ -471,7 +492,7 @@
      "fit": false
     },
     {
-     "id": "ff3f2jm6ed0",
+     "id": "h714trfajo8",
      "type": "body",
      "x": 62,
      "y": 318.5,
@@ -493,14 +514,14 @@
      "color": "ink"
     },
     {
-     "id": "apr3x705ed0",
+     "id": "ru6y84rljo8",
      "type": "body",
      "x": 214,
      "y": 81,
      "w": 108,
      "h": 182,
      "locked": false,
-     "text": "Three days later Nagarwala confessed. He had played a joke, he said, and done both voices. He was tried and sentenced the same day.\nIn parliament the Finance Minister was asked how the cashier could have known the voice. “The Prime Minister’s voice is known to every living person in this country,” he said, “because she talks in public meetings, on the radio and so on.”\n“And to so many dead people also,” said Piloo Mody, from the benches opposite.\nThe sentence was set aside. Nagarwala was waiting for a new trial when his heart failed, on his fiftieth birthday.\nIn 1977 Indira Gandhi lost power, and the new government, made up of her opponents, put a judge on the case. Some said that the money had been hers, and the call too. He looked in her own account and found 150 rupees. And he was sure of two things. She had not telephoned. And Nagarwala could not have been the woman: he was no good at women’s voices.\nSo there was somebody else. Who, the judge could not find out.",
+     "text": "Two days later, in parliament, the Finance Minister was asked how the cashier could have known the voice. “The Prime Minister’s voice is known to every living person in this country,” he said, “because she talks in public meetings, on the radio and so on.”\n“And to so many dead people also,” said Piloo Mody, from the benches opposite.\nThe next day Nagarwala confessed. He had played a joke, he said, and done both voices. He was tried and sentenced the same day. That sentence was set aside. A second trial had begun when his heart failed, on his fiftieth birthday.\nIn 1977 Indira Gandhi lost power, and the new government, made up of her opponents, put a judge on the case. Some said that the money had been hers, and the call too. He looked in her own account and found 150 rupees. And he was sure of three things. She had not telephoned. Nagarwala had not confessed freely. And he could not have been the woman: he was no good at women’s voices.\nSo there was somebody else. Who, the judge could not find out.",
      "size": 14.6,
      "leading": 1.36,
      "columns": 1,
@@ -515,7 +536,7 @@
      "color": "ink"
     },
     {
-     "id": "i7b2xtwbed0",
+     "id": "mne7bxv4jo8",
      "type": "image",
      "x": 216,
      "y": 264,
@@ -536,7 +557,7 @@
      "naturalH": 4992
     },
     {
-     "id": "xepfg6h0ed9",
+     "id": "5860frldjoc",
      "type": "box",
      "x": 10,
      "y": 378,
@@ -552,14 +573,14 @@
      "frame": "none"
     },
     {
-     "id": "u36es1x8ed9",
+     "id": "r39ind2njoc",
      "type": "headline",
      "x": 18,
      "y": 384,
      "w": 150,
      "h": 50,
      "locked": false,
-     "text": "There was one more\ntelephone call that day.",
+     "text": "There was another\ntelephone call that day.",
      "size": 42,
      "align": "left",
      "font": "headline",
@@ -571,7 +592,7 @@
      "fit": false
     },
     {
-     "id": "bqi10m71ed9",
+     "id": "nud85ibbjoc",
      "type": "body",
      "x": 172,
      "y": 385,
@@ -595,10 +616,10 @@
    ]
   },
   {
-   "id": "aoqzpeikeeh",
+   "id": "lzdw6d2hjpf",
    "blocks": [
     {
-     "id": "odaiv754ed9",
+     "id": "ve29bm4rjoc",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -614,7 +635,7 @@
      "color": "ink"
     },
     {
-     "id": "qmkepl4jed9",
+     "id": "80lq9o4ejoc",
      "type": "image",
      "x": 165,
      "y": 19,
@@ -635,7 +656,7 @@
      "naturalH": 2510
     },
     {
-     "id": "kw5sudboeeh",
+     "id": "gwabvonjjpe",
      "type": "headline",
      "x": 10,
      "y": 19,
@@ -654,14 +675,14 @@
      "fit": false
     },
     {
-     "id": "522udbzseeh",
+     "id": "9vtz8cusjpf",
      "type": "body",
      "x": 10,
      "y": 115,
      "w": 146,
      "h": 150,
      "locked": false,
-     "text": "Binodini was the star of the Calcutta stage. In 1883 her friends needed a new theatre, and a rich man would build one if she would be his. She said yes.\nThe man she was leaving came into her bedroom at six in the morning with a sword. He offered her ten thousand rupees to give up the plan, then ten thousand more. “Keep your money!” she said. “I have earned money; money has never earned me.” He struck at her head. She dropped down beside the harmonium, and the blade went three fingers deep into its lid.\nThe new man offered her fifty thousand to forget the theatre. She refused again. She carried earth for the building herself, in baskets. It would be called the B, her friends told her, and her name would outlive her.\nA few weeks before the opening they came back from registering it. What was it called? “Star,” one of them said cheerfully. She sat down. For two minutes she could not speak. Then she said: “Good!”",
+     "text": "Binodini was the star of the Calcutta stage. About 1883 her friends needed a new theatre, and a rich man would build one if she would be his. She said yes.\nThe man she was leaving came into her bedroom at six in the morning with a sword. He offered her ten thousand rupees to give up the plan, then ten thousand more. “Keep your money!” she said. “I have earned money; money has never earned me.” He struck at her head. She dropped down beside the harmonium, and the blade went three fingers deep into its lid.\nThe new man offered her fifty thousand to forget the theatre. She refused again. She carried earth for the building herself, in baskets. It would be called the B, her friends told her, and her name would outlive her.\nA few weeks before the opening they came back from registering it. What was it called? “Star,” one of them said cheerfully. She sat down. For two minutes she could not speak. Then she said: “Good!”",
      "size": 15.4,
      "leading": 1.36,
      "columns": 1,
@@ -676,7 +697,7 @@
      "color": "ink"
     },
     {
-     "id": "ne2mwc07eeh",
+     "id": "o8c8z2cnjpf",
      "type": "body",
      "x": 246,
      "y": 259,
@@ -700,7 +721,7 @@
      "align": "right"
     },
     {
-     "id": "o9er86eqeeh",
+     "id": "w0tf7cpxjpf",
      "type": "box",
      "x": 10,
      "y": 272,
@@ -716,14 +737,14 @@
      "frame": "none"
     },
     {
-     "id": "3n3dbdcfeeh",
+     "id": "gvn2wo5bjpf",
      "type": "headline",
      "x": 16,
      "y": 276,
      "w": 90,
      "h": 84,
      "locked": false,
-     "text": "When their\nhouses were\ntaxed, 20,000\npeople walked\nout and sat on\nthe ground.",
+     "text": "Their houses\nwere taxed, so\n20,000 people\nleft them and\nsat down in\nthe open.",
      "size": 33,
      "align": "left",
      "font": "headline",
@@ -735,14 +756,14 @@
      "fit": false
     },
     {
-     "id": "8x6ncd7neeh",
+     "id": "34d6kbyvjpf",
      "type": "body",
      "x": 16,
      "y": 359,
      "w": 87,
      "h": 104,
      "locked": false,
-     "text": "Benares, the end of 1810. Shops shut, barbers and boatmen stopped work, and outside the town the tax collector found more than twenty thousand people sitting by trades. He tried to win over the blacksmiths. They were “one and indivisible”, they said. They would march to Calcutta! But who would pay for the journey? A tax on houses, somebody proposed, and a great many got up and went home. So a bishop heard it told. The real tax was never properly collected. In 1812 it was abolished.",
+     "text": "Benares, the end of 1810. Shops shut, barbers and boatmen stopped work, and outside the town the tax collector was told of more than twenty thousand people sitting by trades. He tried to win over the blacksmiths. They were “one and indivisible”, they said. They would march to the governor in Calcutta! But who would pay for the journey? A tax on houses, somebody proposed, and a great many got up and went home. So a bishop heard it told. The real tax was never properly collected. In 1812 it was abolished.",
      "size": 14.4,
      "leading": 1.37,
      "columns": 1,
@@ -757,14 +778,14 @@
      "color": "#faf4e6"
     },
     {
-     "id": "or3rc28beeh",
+     "id": "2a8bfovmjpf",
      "type": "headline",
      "x": 117,
      "y": 273,
      "w": 98,
      "h": 32.5,
      "locked": false,
-     "text": "Sit in the privy for a year,\nsaid the holy man, and\nyou will be rich.",
+     "text": "Whisper this in a lavatory\nfor a year, said the holy\nman, and you will be rich.",
      "size": 25,
      "align": "left",
      "font": "headline",
@@ -776,14 +797,14 @@
      "fit": false
     },
     {
-     "id": "594jdieyeeh",
+     "id": "inmj6h37jpf",
      "type": "body",
      "x": 117,
      "y": 305.075,
      "w": 98,
      "h": 60,
      "locked": false,
-     "text": "Banarasidas was sixteen, and fond of money. Whisper this spell in there every day, he was told, tell nobody, and after a year there will be gold on your doorstep each morning. He did the whole year. He went to the door. Nothing. The next day, nothing. He stopped eating. At last a friend told him it had all been a lie. “The worry went,” he wrote in 1641, “and the hunger came back.”",
+     "text": "Banarasidas was fifteen, and fond of money. Whisper this spell in there every day, he was told, tell nobody, and after a year there will be gold on your doorstep each morning. He did the whole year. He went to the door. Nothing. The next day, nothing. He stopped eating. At last his teacher, a monk, told him it had all been a lie. “The worry went,” he wrote in 1641, “and the hunger came back.”",
      "size": 13.6,
      "leading": 1.36,
      "columns": 1,
@@ -798,14 +819,14 @@
      "color": "ink"
     },
     {
-     "id": "v2j6mqn2eeh",
+     "id": "n2diqagljpf",
      "type": "headline",
      "x": 117,
      "y": 372,
      "w": 98,
      "h": 32.5,
      "locked": false,
-     "text": "She came to vote for\nthe buffalo. There was\nno buffalo.",
+     "text": "She would vote only for\nthe buffalo, and no\ncandidate was a buffalo.",
      "size": 25,
      "align": "left",
      "font": "headline",
@@ -817,14 +838,14 @@
      "fit": false
     },
     {
-     "id": "c4uz35ineeh",
+     "id": "c0xr7ssmjpf",
      "type": "body",
      "x": 117,
      "y": 404.075,
      "w": 98,
      "h": 60,
      "locked": false,
-     "text": "In the election of 1957 the parties had pictures, for the many who could not read. In Rajasthan a blind woman asked for the buffalo. Her husband had voted for the camel, she explained, and those were the only two animals they had at home. There was no party of the buffalo. She would take no other, and went away disappointed.",
+     "text": "In the election of 1957 every candidate had a picture, for the many who could not read. In Rajasthan a blind woman asked for the buffalo. Her husband had voted for the camel, she explained, and those were the only two animals they had at home. No candidate had the buffalo. She would take no other, and went away disappointed.",
      "size": 13.6,
      "leading": 1.36,
      "columns": 1,
@@ -839,7 +860,7 @@
      "color": "ink"
     },
     {
-     "id": "n80btmcxeeh",
+     "id": "e5jj4hnfjpf",
      "type": "headline",
      "x": 224,
      "y": 273,
@@ -858,7 +879,7 @@
      "fit": false
     },
     {
-     "id": "qznxmi3eeeh",
+     "id": "yk1u9tfwjpf",
      "type": "body",
      "x": 224,
      "y": 305.075,
@@ -880,7 +901,7 @@
      "color": "ink"
     },
     {
-     "id": "31fga2sjeeh",
+     "id": "06lxqmsqjpf",
      "type": "headline",
      "x": 224,
      "y": 372,
@@ -899,14 +920,14 @@
      "fit": false
     },
     {
-     "id": "0cm0xkrfeeh",
+     "id": "06x38kdcjpf",
      "type": "body",
      "x": 224,
      "y": 394.55,
      "w": 98,
      "h": 70,
      "locked": false,
-     "text": "Bombay, 1949. For one film song a girl of nineteen had to sound as if she were coming nearer. So she walked from the corner of the studio to the microphone, singing, again and again, all day. The record gave the singer as Kamini: that was only the woman in the film. Listeners asked the radio who she was. The radio found out, and told them: Lata Mangeshkar. She became the most famous singer in India.",
+     "text": "Bombay, 1949. For one film song a girl of nineteen had to sound as if she were coming nearer. So she walked from the corner of the studio to the microphone, singing, again and again, all day. The record gave the singer as Kamini: that was only the woman in the film. Who was she? At last the radio announced it: Lata Mangeshkar. She became the most famous singer in India.",
      "size": 13.6,
      "leading": 1.36,
      "columns": 1,
@@ -923,10 +944,10 @@
    ]
   },
   {
-   "id": "y8kkh3pdef6",
+   "id": "i7spjet6jqe",
    "blocks": [
     {
-     "id": "rn3d4hfyeeh",
+     "id": "8leefim6jpf",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -942,14 +963,14 @@
      "color": "ink"
     },
     {
-     "id": "dgxl40w8eeh",
+     "id": "6hrfnyxkjpf",
      "type": "headline",
      "x": 10,
      "y": 19,
      "w": 312,
      "h": 46,
      "locked": false,
-     "text": "The governor announced victory twice\nthat day. Then two of his men walked in.",
+     "text": "Two men came back from the battle\nthat the governor said they had won.",
      "size": 51,
      "align": "left",
      "font": "headline",
@@ -961,14 +982,14 @@
      "fit": false
     },
     {
-     "id": "imbq2wkdeeh",
+     "id": "jwf3sh0bjpf",
      "type": "body",
      "x": 10,
      "y": 72,
      "w": 104,
      "h": 393,
      "locked": false,
-     "text": "“Our people took Cuddalore last night,” said the governor. It was the morning of 29 June 1748, in Pondicherry, a French town on the coast of south India. France was at war with England, and Cuddalore, the next town along, was English. Governor Dupleix was overjoyed. His wife had arranged it all with her own spies. The king of France would honour her for this, he said, and so would the Emperor.\nAnanda Ranga Pillai, his chief agent, said whatever would please him. Then he went off to his own office, and there he heard the rest. The soldiers had marched in the dark until they ran into the town wall. The English had been awake. The army had fled.\nThat evening the governor sent for him again. Yes, his men had been beaten last night. But this morning, in revenge, they had gone back and taken the town after all! An officer had climbed onto the hospital roof and seen clouds of smoke through a telescope. Some thirty officers and councillors stood about, delighted. “Have you heard the news, Ranga Pillai?” Madame Dupleix called to him joyfully. She had not spoken to him for a year.\nHe had heard it. But before he could tell her what, a horse-keeper called Antony came in from the army with a kettledrummer. Were our people in Cuddalore? asked the governor. No, they said. They did not know where our people were.\n“Liar! how dare you say such things?” said Madame, in Tamil, and went to her room. The governor wrung his hands. “What news! what cursed news!” he said, and went out by the south door. Ranga Pillai went out by the opposite one.\nMen had been killed that night and many were hurt. Those who got away had been robbed down to their rags. But the two who came in had a comfort for the governor. “We have escaped,” they told him, “because God designs greater fortune for you.”\nRanga Pillai kept a diary for some twenty-five years. That night he put down why he had only dropped hints. If he had contradicted the governor and been wrong, he would have suffered for it. “And, if I had proved right, I should have gained nothing.”",
+     "text": "“Our people took Cuddalore last night,” said the governor. It was the morning of 29 June 1748, in Pondicherry, a French town on the coast of south India. France was at war with England, and Cuddalore, the next town along, was English. Governor Dupleix was overjoyed. His wife had arranged it all with her own spies. The king of France would honour her for this, he thought, and so would the Emperor in Delhi.\nAnanda Ranga Pillai, his chief agent, said whatever would please him. Then he went off to his own office, and there he heard the rest. The soldiers had climbed the town wall on ladders in the night. The English had been waiting for them. The army had fled.\nThat evening the governor sent for him again. Yes, his men had been beaten last night. But this morning, in revenge, they had gone back and taken the town after all! A clerk had climbed onto the hospital roof and seen clouds of smoke through a telescope. Some thirty officers, clerks and councillors stood about. “Have you heard the news, Ranga Pillai?” Madame Dupleix called to him joyfully. She had not spoken to him for a year.\nHe had heard it. But before he could tell her what, a horse-keeper called Antony came in from the army with a kettledrummer. Were our people in Cuddalore? asked the governor. No, they said. They did not know where our people were.\n“Liar! how dare you say such things?” said Madame, in Tamil, and went to her room. The governor wrung his hands. “What news! what cursed news!” he said, and went out by the south door. Ranga Pillai went out by the opposite one.\nMen had been killed that night and many were hurt. Many who got away had been robbed, and left with hardly a rag. But the two who came in had a comfort for the governor. “We have escaped,” they told him, “because God designs greater fortune for you.”\nRanga Pillai kept a diary for some twenty-five years. That night he put down why he had only dropped hints. If he had contradicted the governor and been wrong, he would have suffered for it. “And, if I had proved right, I should have gained nothing.”",
      "size": 15.2,
      "leading": 1.365,
      "columns": 1,
@@ -983,7 +1004,7 @@
      "color": "ink"
     },
     {
-     "id": "r09ytfl4eeh",
+     "id": "7ujg86yejpf",
      "type": "image",
      "x": 124,
      "y": 73,
@@ -1004,7 +1025,7 @@
      "naturalH": 2046
     },
     {
-     "id": "hwsk32kaef6",
+     "id": "7z4psm1kjqe",
      "type": "headline",
      "x": 124,
      "y": 330,
@@ -1023,14 +1044,14 @@
      "fit": false
     },
     {
-     "id": "oq43lm0wef6",
+     "id": "seiz8yr5jqe",
      "type": "body",
      "x": 124,
      "y": 412,
      "w": 198,
      "h": 52,
      "locked": false,
-     "text": "Ananda Ranga Pillai, on how far to trust the news. His family told a story about this portrait. A French merchant, they said, had it made in secret and hung it where the bedroom mirror had been. Ranga Pillai undressed for the night, looked up, and saw himself with all his clothes on.",
+     "text": "Ananda Ranga Pillai, on how far to trust the news. His family told a story about this portrait. A French merchant, they said, painted it in secret and hung it where the bedroom mirror had been. Ranga Pillai, half undressed for the night, looked up and saw himself in quite different clothes.",
      "size": 16.6,
      "leading": 1.36,
      "columns": 1,
@@ -1047,10 +1068,10 @@
    ]
   },
   {
-   "id": "hd8uu8dpeg7",
+   "id": "xabzj6z3jrn",
    "blocks": [
     {
-     "id": "unkmiljtef6",
+     "id": "rtg3wwqbjqe",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1066,7 +1087,7 @@
      "color": "ink"
     },
     {
-     "id": "5ymnklgeef6",
+     "id": "jl2648lljqe",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -1082,14 +1103,14 @@
      "frame": "none"
     },
     {
-     "id": "z1rqfqd4ef6",
+     "id": "475ivqmwjqe",
      "type": "headline",
      "x": 18,
      "y": 325,
      "w": 296,
      "h": 46,
      "locked": false,
-     "text": "An astronomer measured the sky with\na stick for 45 years. Then he saw this.",
+     "text": "An astronomer measured the sky with\na stick for 45 years before he saw this.",
      "size": 49,
      "align": "left",
      "font": "headline",
@@ -1101,7 +1122,7 @@
      "fit": false
     },
     {
-     "id": "ljloy7kref6",
+     "id": "2axwl04gjqe",
      "type": "image",
      "x": 20.4,
      "y": 21.4,
@@ -1122,7 +1143,7 @@
      "naturalH": 2260
     },
     {
-     "id": "ys5ndvsmeg4",
+     "id": "ad9us3l2jri",
      "type": "image",
      "x": 18,
      "y": 281,
@@ -1143,7 +1164,7 @@
      "naturalH": 173
     },
     {
-     "id": "6852avoueg7",
+     "id": "p5z983fljrn",
      "type": "body",
      "x": 18,
      "y": 289,
@@ -1166,7 +1187,7 @@
      "hyphens": false
     },
     {
-     "id": "kg1f9k0qeg7",
+     "id": "4i4xe9d7jrn",
      "type": "body",
      "x": 254,
      "y": 289,
@@ -1190,14 +1211,14 @@
      "align": "right"
     },
     {
-     "id": "6hya8hwgeg7",
+     "id": "13p7h9aijrn",
      "type": "body",
      "x": 18,
      "y": 371,
      "w": 296,
      "h": 92,
      "locked": false,
-     "text": "One evening in Orissa some educated gentlemen decided to test a visitor from the hills. Samanta Chandrasekhar was about sixty, and was said to know the sky. Mars and Venus were shining in the west. Could he measure how far apart they were, with anything he liked?\nHe thought for a moment, made a T out of a stick and a short piece of wood, did the sines and cosines in his head, and was ready in a few minutes.\nHe had begun at fifteen, when he saw that the planets did not stand where the old books put them. Nobody near him made instruments, so he made his own. He fell ill, and into debt, and the raja, his nephew, was ashamed of him. But the great temple at Puri kept its calendar by him, and in London the journal Nature would soon set his figures beside those of Tycho Brahe.\nThat evening he saw a telescope for the first time. He looked at the moon, and went on looking. How strong was it? he asked. Find out for yourself, if you can, said its owner, Joges Chandra Ray, who did not expect an answer. About a hundred times, said the visitor. He had compared this moon with the moon he knew. The telescope was set to eighty.\nThen he turned it to Jupiter himself, and followed the planet until he had seen its belts and its moons “to his heart’s content”. “It was at this moment,” Ray wrote, “that he gave vent to his bitter regret that he had not had the advantage of such instruments in his younger days.”",
+     "text": "One evening in Orissa a professor’s friends decided to test a visitor from the hills. Samanta Chandrasekhar was about sixty, and was said to know the sky. Mars and Venus were shining in the west. Could he measure how far apart they were, with anything he liked?\nHe thought for a moment, made a T out of a stick and a short piece of wood, did the sines and cosines in his head, and was ready in a few minutes.\nHe had begun at fifteen, when he saw that the planets did not stand where the old books put them. Nobody near him made instruments, so he made his own. He fell ill, and into debt, and the raja, his cousin’s son, was ashamed of him. But the great temple at Puri kept its calendar by him, and in London the journal Nature would soon place him above Tycho Brahe, the great Danish astronomer.\nThat evening he saw a telescope for the first time. He looked at the moon, and went on looking. How strong was it? he asked. Find out for yourself, if you can, said the professor, Joges Chandra Ray, who did not expect an answer. About a hundred times, said the visitor. He had compared this moon with the moon he knew. The telescope was set to eighty.\nThen he himself turned it to Jupiter, and followed the planet until he had seen its belts and its moons “to his heart’s content”. “It was at this moment,” Ray wrote, “that he gave vent to his bitter regret that he had not had the advantage of such instruments in his younger days.”",
      "size": 13.6,
      "leading": 1.36,
      "columns": 3,
@@ -1214,10 +1235,10 @@
    ]
   },
   {
-   "id": "3iu8hb2yegb",
+   "id": "lu4eqc7xjrr",
    "blocks": [
     {
-     "id": "zzelk56beg7",
+     "id": "mce8lkuyjrn",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1233,7 +1254,7 @@
      "color": "ink"
     },
     {
-     "id": "0n3nfxkheg7",
+     "id": "zewydry0jrn",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -1255,7 +1276,7 @@
      "fold": true
     },
     {
-     "id": "u9djig3aegb",
+     "id": "fr12kdssjrr",
      "type": "headline",
      "x": 10,
      "y": 19,
@@ -1274,14 +1295,14 @@
      "fit": false
     },
     {
-     "id": "76ixy4mmegb",
+     "id": "fv6d0orhjrr",
      "type": "body",
      "x": 10,
      "y": 209,
      "w": 168,
      "h": 226,
      "locked": false,
-     "text": "There was one rupee left in the house and nothing to eat. It was in Nagpur, in the middle of India, in the early 1890s. Lakshmibai Tilak sent her husband to the bazaar for rice. He was back at once, smiling, and he had no rice. From his pocket he took a pretty glass inkpot, and set it down in front of her.\n“Look! What a beautiful inkpot!”\n“And now? Shall I put the inkpot on to cook?”\nHe picked it up, marched upstairs, threw it out of the window into the street and shouted down to her: “You do not understand psychology!”\nShe did not, she wrote when she was old, and she still did not. She supposed that the wife of Socrates had not understood it either.\nNarayan Tilak was a poet. He sat down and in two hours wrote a poem that brought in twenty-five rupees. They had been married since she was eleven. He gave away whatever came into his hands, and when he had nothing he borrowed. He made the debts, she said, and she paid them.\nOnce he vanished for a month, and left her without a coin to look after a servant, a monkey, herself and a small boy. She told the milkwoman that she could not pay. The milkwoman put two rupees down in front of her, and went on bringing milk. One of the two rupees bought a telegram: his wife was ill. He was there the next day. Ill with what?\n“I twisted my foot.”\nIt was not always funny. One night she followed him to see where he went. He chased her home, and she bolted herself in. When she opened the door, he hit her. The next day he saw her back, and was ashamed.\nHe had been going to read the Bible with a European. In February 1895 he was baptised in Bombay. He had not told her, and it broke their household apart: in a family like hers, nobody could eat with him now. Her brother came to break the news, and began with the faithful wives of the scriptures. She cut him short.\n“I know all the scriptures. He is alive, isn’t he? Tell me that first.”",
+     "text": "There was one rupee left in the house and nothing to eat. It was in Nagpur, in the middle of India, in the early 1890s. Lakshmibai Tilak sent her husband to the bazaar for rice. He was back at once, smiling, and he had no rice. From his pocket he took a pretty glass inkpot, and set it down in front of her.\n“Look! What a beautiful inkpot!”\n“And now? Shall I put the inkpot on to cook?”\nHe picked it up, marched upstairs, threw it out of the window into the street and shouted down to her: “You do not understand psychology!”\nShe did not, she wrote when she was old, and she still did not. She supposed that the wife of Socrates had not understood it either.\nNarayan Tilak was a poet. He sat down and in two hours wrote a poem that brought in twenty-five rupees. They had been married since she was eleven. He gave away whatever came into his hands, and when he had nothing he borrowed. He made the debts, she said, and she paid them.\nOnce he vanished for a month, and left her without a coin to look after a servant, a monkey, herself and a small boy. She told the milkwoman that she could not pay. The milkwoman put two rupees down in front of her, and went on bringing milk. One of the two rupees bought a telegram: his wife was ill. He was there the next day. Ill with what?\n“I twisted my foot.”\nIt was not always funny. One night she followed him to see where he went. He chased her home, and she bolted herself in. When she opened the door, he hit her. The next day he saw her back, and was ashamed.\nHe had been going to read the Bible with a European. In February 1895 he was baptised in Bombay. He had not told her, and it broke their household apart: in a family like hers, nobody could eat with him now. Her brother came to break the news, and began with the faithful wives of the scriptures. She cut him short.\n“I know all the scriptures,” she said. “He is alive, isn’t he? Tell me that first.”",
      "size": 14.6,
      "leading": 1.36,
      "columns": 2,
@@ -1296,7 +1317,7 @@
      "color": "ink"
     },
     {
-     "id": "29ns7fn0egb",
+     "id": "dricj1uejrr",
      "type": "headline",
      "x": 222,
      "y": 306,
@@ -1317,10 +1338,10 @@
    ]
   },
   {
-   "id": "vjn72f6qegd",
+   "id": "39v30ti3jru",
    "blocks": [
     {
-     "id": "2wmb7bfqegb",
+     "id": "v8f6t58qjrr",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1336,7 +1357,7 @@
      "color": "ink"
     },
     {
-     "id": "cxv7b0ufegb",
+     "id": "l8zpmobajrr",
      "type": "image",
      "x": 0,
      "y": 18,
@@ -1358,14 +1379,14 @@
      "fold": true
     },
     {
-     "id": "ly77ed9gegd",
+     "id": "wc9fz2m4jru",
      "type": "body",
      "x": 10,
      "y": 22,
      "w": 206,
      "h": 150,
      "locked": false,
-     "text": "For five years they lived apart, by post. He wrote almost every day. When he was too angry for words he sent her an empty sheet of paper, and she sat and cried over it. The neighbours thought there must be a secret message in it.\nShe did not know that he was waiting too. When a carriage passed his window at night, he got up to see whether she and the boy had come. Friends showed him a beautiful girl to marry instead. He answered with a poem. He did not want a string of stars, only that one flower.\nBy then she was living with his brother in Pandharpur, and the relatives gave her no peace. In the temple she told her story to an old woman whose only son had died. The old woman and her husband were moving on to another holy town, for good. Take me with you, she asked, like a daughter. They would leave the next evening. Then a telegram came, in English, with no name on it.",
+     "text": "For nearly five years they lived apart, mostly by post. He wrote almost every day. When he was too angry for words he sent her an empty sheet of paper, and she sat and cried over it. The neighbours thought there must be a secret message in it.\nHe was waiting too. One night a carriage passed, and he opened the window to see whether she and the boy had come. Somebody showed him a beautiful girl to marry instead. He answered with a poem. He did not want a string of stars, only that one flower.\nBy then she was living with his brother in Pandharpur, and the relatives gave her no peace. In the temple she told her story to an old woman whose only son had died. The old woman and her husband were moving on to another holy town, for good. Take me with you, she asked, like a daughter. They would leave the next evening. Then a telegram came, in English, with no name on it.",
      "size": 17.6,
      "leading": 1.37,
      "columns": 2,
@@ -1380,7 +1401,7 @@
      "color": "ink"
     },
     {
-     "id": "tm6swc9uegd",
+     "id": "dsqst9gujru",
      "type": "body",
      "x": 226,
      "y": 154,
@@ -1404,15 +1425,15 @@
      "align": "center"
     },
     {
-     "id": "hf8l31qdegd",
+     "id": "6h54gl30jru",
      "type": "headline",
      "x": 16,
-     "y": 201,
+     "y": 194,
      "w": 300,
-     "h": 40,
+     "h": 30,
      "locked": false,
      "text": "“Gosavi’s father coming.”",
-     "size": 77,
+     "size": 70,
      "align": "center",
      "font": "headline",
      "weight": 700,
@@ -1423,14 +1444,33 @@
      "fit": false
     },
     {
-     "id": "ixgrbrrdegd",
+     "id": "8ril9zu3jru",
+     "type": "headline",
+     "x": 16,
+     "y": 223,
+     "w": 300,
+     "h": 14,
+     "locked": false,
+     "text": "So said the telegram. Nobody in the house knew any Gosavi.",
+     "size": 30,
+     "align": "center",
+     "font": "headline",
+     "weight": 700,
+     "italic": false,
+     "upper": false,
+     "leading": 0.92,
+     "color": "#faf4e6",
+     "fit": false
+    },
+    {
+     "id": "p0viuns4jru",
      "type": "body",
      "x": 22,
      "y": 243,
      "w": 290,
      "h": 214,
      "locked": false,
-     "text": "A gosavi is a wandering holy man. Nobody in the house knew one, still less his father. They were still puzzling when, the next morning, her husband stood at the door.\nHe had been praying, he said, and was told to go. So he had wired: “Go, says Father. Coming.” But who in a telegraph office, she wrote, thinks of God, or of his messages? Twelve hours later, and she would have been gone.\nHe gave her until half past five to make up her mind. She went with him, and took her own kitchen and her own gods. He lived across the house and came to her table to eat. A year or so later, in her own time, she became a Christian too. They filled the house with other people’s children.\nOne night in 1919 he woke her at three. “I have given you a great deal of trouble until today,” he said. “Forgive me.” Soon afterwards he died. When I meet him in heaven, she used to say, the first thing I shall do is quarrel with him, and properly.\nShe wrote it all down. She could hardly manage a pen, a playwright told a packed theatre in 1935: much of the book was written with the end of a matchstick.\nThat winter she had influenza. Her son told her to rest, and she promised. At nine that evening the children came running: Grandmother had gone to the pictures! He was so angry that for a day he did not speak to her. When he did, she told him that she had been again last night.\nThe fever came back that same night, and she died of it. “Just as Mother felt like quarrelling with Papa,” he wrote, “so today I feel like quarrelling with her.”",
+     "text": "A gosavi is a wandering holy man. They were still puzzling over him, and over his father, when the next morning her husband stood at the door.\nHe had been praying, he said, and was told to go. So he had wired: “Go, says Father. Coming.” But who in a telegraph office, she wrote, thinks of God, or of his messages? Twelve hours later, and she would have been gone.\nSome days later he gave her until half past five to make up her mind. She went with him, and took her own kitchen and her own gods. He lived in rooms of his own and came to her table to eat. A year or so later, in her own time, she became a Christian too. They filled the house with other people’s children.\nOne night near the end he woke her at three. “I have given you a great deal of trouble until today,” he said. “Forgive me.” He died in May 1919. When I meet him in heaven, she used to say, the first thing I shall do is quarrel with him, and properly.\nShe wrote it all down. She could hardly manage a pen, a playwright told a packed theatre in 1935: much of the book was written with the end of a matchstick.\nThat winter she had influenza. Her son told her to rest, and she promised. One evening about nine the children came running: Grandmother had gone to the pictures! He was so angry that for a day he did not speak to her. When he did, she told him that she had been again last night.\nThe fever came back that same night. Some days later, after an operation, she died. “Just as Mother felt like quarrelling with Papa,” he wrote, “so today I feel like quarrelling with her.”",
      "size": 19.4,
      "leading": 1.36,
      "columns": 3,
@@ -1447,10 +1487,10 @@
    ]
   },
   {
-   "id": "0pnt007legn",
+   "id": "q2q4xni0js4",
    "blocks": [
     {
-     "id": "azev0trzegd",
+     "id": "biy8ax4mjru",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1466,7 +1506,7 @@
      "color": "ink"
     },
     {
-     "id": "8h5x7ie1egd",
+     "id": "wu47r0l0jru",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -1488,7 +1528,7 @@
      "fold": true
     },
     {
-     "id": "qv76facyegn",
+     "id": "978faqphjs4",
      "type": "headline",
      "x": 10,
      "y": 20,
@@ -1507,14 +1547,14 @@
      "fit": false
     },
     {
-     "id": "tacwzwe5egn",
+     "id": "9nqz015vjs4",
      "type": "headline",
      "x": 186,
      "y": 107,
      "w": 46,
      "h": 44,
      "locked": false,
-     "text": "Twelve\nmessages,\nand how they\ngot there.",
+     "text": "Twelve\nmessages, by\nrocket, leaf\nand pigeon.",
      "size": 24,
      "align": "left",
      "font": "headline",
@@ -1526,14 +1566,14 @@
      "fit": false
     },
     {
-     "id": "8c0ytqbzegn",
+     "id": "mto2jcn5js4",
      "type": "headline",
      "x": 10,
      "y": 158,
      "w": 88,
      "h": 19,
      "locked": false,
-     "text": "[red]1[/]  Ujjain\na letter with one dot too many",
+     "text": "[red]1[/]  Ujjain\nthe dot, and the king’s son",
      "size": 20,
      "align": "left",
      "font": "headline",
@@ -1545,14 +1585,14 @@
      "fit": false
     },
     {
-     "id": "cll652amegn",
+     "id": "t7l27l3vjs4",
      "type": "body",
      "x": 10,
      "y": 176.4,
      "w": 88,
      "h": 130,
      "locked": false,
-     "text": "Adhiyau, let him study, wrote King Ashoka to the town where his small son Kunala was growing up. While he was thinking of something else, another of his wives picked the letter up. She wanted her own son to be king. She wetted an eye-pencil and set one dot. Now it said amdhiyau, let him be blinded. The king sealed the letter without reading it again.\nIn Ujjain the readers wept and would not say the word. So the boy read it himself, and obeyed.\nYears later a blind singer sang to the king from behind a curtain, and the song said whose son he was. The king tore the curtain down. So a monk told it, some 1,400 years later.",
+     "text": "“Adhiyau”, let him study, wrote King Ashoka to the town where his small son Kunala was growing up. While he was thinking of something else, another of his wives picked the letter up. She wanted her own son to be king. She wetted an eye-pencil and set one dot. Now it said “amdhiyau”, let him be blinded. The king sealed the letter without reading it again.\nIn Ujjain the reader wept and would not say the word. So the boy read it himself, and obeyed.\nYears later a blind singer sang to the king from behind a curtain, and the song said whose son he was. The king swept the curtain aside. So a monk told it, some 1,400 years later.",
      "size": 15,
      "leading": 1.32,
      "columns": 1,
@@ -1567,14 +1607,14 @@
      "color": "ink"
     },
     {
-     "id": "h2xp4e8eegn",
+     "id": "iqyr44jhjs4",
      "type": "headline",
      "x": 10,
      "y": 309,
      "w": 88,
      "h": 19,
      "locked": false,
-     "text": "[red]2[/]  Naigaon\na letter with two people",
+     "text": "[red]2[/]  Naigaon\na letter about two lovers",
      "size": 20,
      "align": "left",
      "font": "headline",
@@ -1586,14 +1626,14 @@
      "fit": false
     },
     {
-     "id": "hdbmn2h9egn",
+     "id": "9yhoo7x0js4",
      "type": "body",
      "x": 10,
      "y": 327.4,
      "w": 88,
      "h": 70,
      "locked": false,
-     "text": "In 1868 a village was about to kill two lovers. Ganesh was a Brahman. Sharja, six months pregnant, came from a caste others refused to touch. Savitribai Phule, a teacher, ran there and told the crowd what the law did to murderers. Then she sent the pair to her husband, with this letter. What became of them we have not found.",
+     "text": "In 1868 a village was about to kill two lovers. Ganesh was a Brahman. Sharja, six months pregnant, came from a caste others refused to touch. Savitribai Phule, a teacher, ran there and told the crowd what the law did to murderers. Then she sent the pair to her husband, and wrote to him. We have found no trace of them.",
      "size": 15,
      "leading": 1.32,
      "columns": 1,
@@ -1608,14 +1648,14 @@
      "color": "ink"
     },
     {
-     "id": "rsrxivxqegn",
+     "id": "a2x5y747js4",
      "type": "headline",
      "x": 106,
      "y": 158,
      "w": 88,
      "h": 19,
      "locked": false,
-     "text": "[red]3[/]  Delhi\na prisoner’s letter",
+     "text": "[red]3[/]  Delhi\na letter that ended up in court",
      "size": 20,
      "align": "left",
      "font": "headline",
@@ -1627,14 +1667,14 @@
      "fit": false
     },
     {
-     "id": "csvw9wttegn",
+     "id": "as5cintzjs4",
      "type": "body",
      "x": 106,
      "y": 176.4,
      "w": 88,
      "h": 58,
      "locked": false,
-     "text": "Sunil Batra was in jail here, under sentence of death. In 1979 he wrote to a judge of the Supreme Court, and not about himself. A warder, he said, was torturing another prisoner for money. The court took the letter as a case, and ordered boxes for complaints, open to every prisoner.",
+     "text": "Sunil Batra was in jail here, under sentence of death. In 1979 he wrote to a judge of the Supreme Court, and not about himself. A warder, he said, had tortured another prisoner for money. The court took the letter as a case, and ordered boxes for complaints, open to every prisoner.",
      "size": 15,
      "leading": 1.32,
      "columns": 1,
@@ -1649,7 +1689,7 @@
      "color": "ink"
     },
     {
-     "id": "5bil0yyqegn",
+     "id": "asj7k8fkjs4",
      "type": "headline",
      "x": 106,
      "y": 235,
@@ -1668,14 +1708,14 @@
      "fit": false
     },
     {
-     "id": "q4kbvshzegn",
+     "id": "r3vecdtajs4",
      "type": "body",
      "x": 106,
      "y": 253.4,
      "w": 88,
      "h": 65,
      "locked": false,
-     "text": "In 1681 Prince Akbar rose against his father, the Emperor Aurangzeb, with the Rajputs on his side. Well done, his father wrote, you have led them into my trap. The letter was meant to be caught, said the camp, and was. Their leader came at midnight to ask. The guards would not wake the prince. By dawn his army was gone.",
+     "text": "In 1681 Prince Akbar rose against his father, Emperor Aurangzeb, with the Rajputs on his side. Well done, his father wrote, you led them into my trap. The letter was meant to be caught, said the camp, and was. The Rajputs’ leader came at midnight to ask. The prince’s servants would not wake him. By dawn his army was gone.",
      "size": 15,
      "leading": 1.32,
      "columns": 1,
@@ -1690,14 +1730,14 @@
      "color": "ink"
     },
     {
-     "id": "8v2693veegn",
+     "id": "sq3axlfujs4",
      "type": "headline",
      "x": 106,
      "y": 318,
      "w": 88,
      "h": 19,
      "locked": false,
-     "text": "[red]5[/]  Indore\na warning, and four bows",
+     "text": "[red]5[/]  Indore\na widow sends a warning",
      "size": 20,
      "align": "left",
      "font": "headline",
@@ -1709,7 +1749,7 @@
      "fit": false
     },
     {
-     "id": "xmb7npfaegn",
+     "id": "emqza4dtjs4",
      "type": "body",
      "x": 106,
      "y": 336.4,
@@ -1731,7 +1771,7 @@
      "color": "ink"
     },
     {
-     "id": "xgdgf4emegn",
+     "id": "oov2nxpzjs4",
      "type": "headline",
      "x": 25,
      "y": 400.5,
@@ -1750,7 +1790,7 @@
      "fit": false
     },
     {
-     "id": "fol0qbsfegn",
+     "id": "2zz7oukcjs4",
      "type": "headline",
      "x": 10,
      "y": 415,
@@ -1769,14 +1809,14 @@
      "fit": false
     },
     {
-     "id": "v3br80ahegn",
+     "id": "c7th0d12js4",
      "type": "body",
      "x": 10,
      "y": 433.4,
      "w": 232,
      "h": 31,
      "locked": false,
-     "text": "Vasco da Gama had brought the ruler here washbasins, hats, sugar and honey, and the court had laughed. When he sailed for home in August 1498 he was given this for the king of Portugal, written with an iron pen on a palm leaf. He took something else as well: some of the ruler’s people, by force.",
+     "text": "Vasco da Gama had brought the ruler here washbasins, hats, sugar and honey, and his officers had laughed. When he sailed for home in August 1498 he was given this for the king of Portugal, written with an iron pen on a palm leaf. He took something else as well: some of the ruler’s people, by force.",
      "size": 15,
      "leading": 1.32,
      "columns": 2,
@@ -1791,14 +1831,14 @@
      "color": "ink"
     },
     {
-     "id": "4dxnt1ylegn",
+     "id": "j6xvzpfnjs4",
      "type": "body",
-     "x": 276,
-     "y": 33,
-     "w": 44,
-     "h": 14,
+     "x": 224,
+     "y": 24,
+     "w": 40,
+     "h": 24,
      "locked": false,
-     "text": "Held by Pakistan, claimed by India",
+     "text": "Held by Pakistan, its north-eastern edge by China; claimed by India",
      "size": 12,
      "leading": 1.35,
      "columns": 1,
@@ -1812,10 +1852,10 @@
      "gap": 0,
      "color": "#141211",
      "hyphens": false,
-     "align": "center"
+     "align": "right"
     },
     {
-     "id": "e9jvos9megn",
+     "id": "mna1eeqejs4",
      "type": "body",
      "x": 288,
      "y": 56,
@@ -1838,7 +1878,7 @@
      "hyphens": false
     },
     {
-     "id": "ijjckza2egn",
+     "id": "89svr8h8js4",
      "type": "body",
      "x": 206,
      "y": 330,
@@ -1862,7 +1902,31 @@
      "align": "center"
     },
     {
-     "id": "phg8p39kegn",
+     "id": "6dc7wbc7js4",
+     "type": "body",
+     "x": 206,
+     "y": 340,
+     "w": 50,
+     "h": 14,
+     "locked": false,
+     "text": "The outer frontier is drawn as India claims it.",
+     "size": 11,
+     "leading": 1.35,
+     "columns": 1,
+     "gutter": 7,
+     "justify": false,
+     "dropcap": false,
+     "columnRules": false,
+     "fill": "balance",
+     "font": "label",
+     "indent": false,
+     "gap": 0,
+     "color": "#141211",
+     "hyphens": false,
+     "align": "center"
+    },
+    {
+     "id": "pd1p1z2ajs4",
      "type": "body",
      "x": 301,
      "y": 205.4,
@@ -1887,7 +1951,7 @@
      "weight": 700
     },
     {
-     "id": "kd3iifnzegn",
+     "id": "cticiltyjs4",
      "type": "body",
      "x": 296,
      "y": 140,
@@ -1912,7 +1976,7 @@
      "weight": 700
     },
     {
-     "id": "oxj7mbm7egn",
+     "id": "1cort0xejs4",
      "type": "body",
      "x": 289.5,
      "y": 161,
@@ -1937,7 +2001,7 @@
      "weight": 700
     },
     {
-     "id": "8qkei4h0egn",
+     "id": "50ddwclnjs4",
      "type": "body",
      "x": 301,
      "y": 213,
@@ -1962,7 +2026,7 @@
      "weight": 700
     },
     {
-     "id": "7b1yr1m8egn",
+     "id": "wvmx8dfejs4",
      "type": "body",
      "x": 276,
      "y": 274.5,
@@ -1987,7 +2051,7 @@
      "weight": 700
     },
     {
-     "id": "nl5rde96egn",
+     "id": "zpwqd6rjjs4",
      "type": "body",
      "x": 246,
      "y": 367.5,
@@ -2014,10 +2078,10 @@
    ]
   },
   {
-   "id": "y5tzji74egv",
+   "id": "zf5sguymjse",
    "blocks": [
     {
-     "id": "pa11ufejegn",
+     "id": "kusnab0ijs4",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2033,7 +2097,7 @@
      "color": "ink"
     },
     {
-     "id": "dupa3noqegn",
+     "id": "pnkg0isyjs4",
      "type": "image",
      "x": 0,
      "y": 18,
@@ -2055,14 +2119,14 @@
      "fold": true
     },
     {
-     "id": "s8f52yuoegv",
+     "id": "i4nn9xnnjse",
      "type": "headline",
      "x": 60,
      "y": 21,
      "w": 73,
      "h": 19,
      "locked": false,
-     "text": "[red]7[/]  Sera Badoli\na box for letters",
+     "text": "[red]7[/]  Sera Badoli\nsweets for a post box",
      "size": 20,
      "align": "left",
      "font": "headline",
@@ -2074,14 +2138,14 @@
      "fit": false
     },
     {
-     "id": "3ow6kqpaegv",
+     "id": "l6q8ucsjjse",
      "type": "body",
      "x": 60,
      "y": 39.4,
      "w": 73,
      "h": 78,
      "locked": false,
-     "text": "Letters took up to a month to reach these six villages. Parvati Devi, in her seventies, had to ride a jeep to another district for her widow’s pension. A reporter wrote it down. Soon after, in 2016, they had a post office of their own, and handed round sweets. “We celebrated the arrival of a post box!”",
+     "text": "Letters came by way of another district, and took up to a month to reach these six villages. Job offers arrived too late. A reporter wrote it down. Soon after, in 2016, they had a post office of their own, and handed round sweets. “In our case,” one of them said, “we celebrated the arrival of a post box!”",
      "size": 15,
      "leading": 1.32,
      "columns": 1,
@@ -2096,7 +2160,7 @@
      "color": "ink"
     },
     {
-     "id": "2ioe4dt8egv",
+     "id": "f6jvpnz1jse",
      "type": "headline",
      "x": 168,
      "y": 21,
@@ -2115,14 +2179,14 @@
      "fit": false
     },
     {
-     "id": "hfbd7j0eegv",
+     "id": "1bsyjlrcjse",
      "type": "body",
      "x": 168,
      "y": 39.4,
      "w": 73,
      "h": 72,
      "locked": false,
-     "text": "In 1935 Stephen Smith, a dentist, shot the post across the rivers of Sikkim, then a kingdom. The Maharaja fired some himself. Food flew too, and a cock. In another he sent up a snake, with an apple in case it got hungry. Snake, apple and mail came down whole.",
+     "text": "In 1935 Stephen Smith, a dentist, shot the post across the rivers of Sikkim, then a kingdom. The Maharaja fired some himself. Food flew too, and a cock. In a later rocket he sent up a snake, with an apple in case it got hungry. Snake, apple and mail came down whole.",
      "size": 15,
      "leading": 1.32,
      "columns": 1,
@@ -2137,14 +2201,14 @@
      "color": "ink"
     },
     {
-     "id": "ke71fz8oegv",
+     "id": "nlgglb7fjse",
      "type": "headline",
      "x": 249,
      "y": 21,
      "w": 73,
      "h": 19,
      "locked": false,
-     "text": "[red]9[/]  Guwahati\nseeds against sand",
+     "text": "[red]9[/]  Guwahati\nan answer made of sand",
      "size": 20,
      "align": "left",
      "font": "headline",
@@ -2156,14 +2220,14 @@
      "fit": false
     },
     {
-     "id": "v2wpbqv9egv",
+     "id": "pwo1r9utjse",
      "type": "body",
      "x": 249,
      "y": 39.4,
      "w": 73,
      "h": 84,
      "locked": false,
-     "text": "About 1670 a general sent Lachit Barphukan a bag of poppy seeds. So many are my men: leave. Back came a tube of sand. Seeds can be ground to paste, sand cannot. Then an arrow brought a false letter: you took our money, why are you still armed? The king believed it, but not his minister.",
+     "text": "About 1670 a Mughal general sent Lachit Barphukan, who held this town for the king of Assam, a bag of poppy seeds. So many are my men: leave. Back came a tube of sand. Seeds can be ground to paste, sand cannot. Then an arrow brought a false letter: you took our money, why are you still armed? The king believed it, but not his minister.",
      "size": 15,
      "leading": 1.32,
      "columns": 1,
@@ -2178,14 +2242,14 @@
      "color": "ink"
     },
     {
-     "id": "iz38sutwegv",
+     "id": "f2n6dd79jse",
      "type": "headline",
      "x": 234,
      "y": 150,
      "w": 88,
      "h": 19,
      "locked": false,
-     "text": "[red]10[/]  Imphal\na telegram, arm in arm",
+     "text": "[red]10[/]  Imphal\na telegram he had to send",
      "size": 20,
      "align": "left",
      "font": "headline",
@@ -2197,14 +2261,14 @@
      "fit": false
     },
     {
-     "id": "r00adbhaegv",
+     "id": "hgu3vrr4jse",
      "type": "body",
      "x": 234,
      "y": 168.4,
      "w": 88,
      "h": 86,
      "locked": false,
-     "text": "People were short of rice, and merchants were sending it away. On 12 December 1939 the market women told the head of the council to wire the Maharaja. He wanted to take his car. He walked, arm in arm with one of them, and they kept him there until midnight. Troops came, and twenty-one women were hurt. The answer came next day at half past one: no more rice was to go.",
+     "text": "Rice had grown dear, and merchants were sending it away. On 12 December 1939 the market women told the head of the council to forbid it. Only the Maharaja could, he said; he would wire. He wanted to take his car. He walked, arm in arm with one of them. Troops came, and twenty-one women were hurt. They kept him there until nearly midnight. The answer came next day at half past one: no more rice was to go.",
      "size": 15,
      "leading": 1.32,
      "columns": 1,
@@ -2219,7 +2283,7 @@
      "color": "ink"
     },
     {
-     "id": "6cfdp2zuegv",
+     "id": "769hev8djse",
      "type": "headline",
      "x": 112,
      "y": 256,
@@ -2238,14 +2302,14 @@
      "fit": false
     },
     {
-     "id": "7pb43h2begv",
+     "id": "vhjxosmljse",
      "type": "body",
      "x": 112,
      "y": 274.4,
      "w": 88,
      "h": 66,
      "locked": false,
-     "text": "In April 1948 Jawaharlal Nehru had something to tell Cuttack, 250 kilometres away, and it could not wait. A police pigeon took it there in just under five and a half hours. It was about his next speech. Would they please not put the speaker too far from the crowd?",
+     "text": "In April 1948 Jawaharlal Nehru had something to tell Cuttack, some 250 kilometres away, and it could not wait. A police pigeon took it there in just under five and a half hours. It was about his next speech. Would they please not put the speaker too far from the crowd?",
      "size": 15,
      "leading": 1.32,
      "columns": 1,
@@ -2260,14 +2324,14 @@
      "color": "ink"
     },
     {
-     "id": "1ja845r0egv",
+     "id": "5xgbywdfjse",
      "type": "headline",
      "x": 234,
      "y": 330,
      "w": 88,
      "h": 19,
      "locked": false,
-     "text": "[red]12[/]  The Nicobar Islands\na date, in knots",
+     "text": "[red]12[/]  The Nicobar Islands\nfifteen days, in knots",
      "size": 20,
      "align": "left",
      "font": "headline",
@@ -2279,7 +2343,7 @@
      "fit": false
     },
     {
-     "id": "htcu79aiegv",
+     "id": "zjlrrdz1jse",
      "type": "body",
      "x": 234,
      "y": 348.4,
@@ -2301,7 +2365,7 @@
      "color": "ink"
     },
     {
-     "id": "x0za12oxegv",
+     "id": "0vg3j3ygjse",
      "type": "body",
      "x": 24,
      "y": 44,
@@ -2324,7 +2388,7 @@
      "hyphens": false
     },
     {
-     "id": "zfybgu1oegv",
+     "id": "51s14i40jse",
      "type": "body",
      "x": 23,
      "y": 62,
@@ -2347,7 +2411,20 @@
      "hyphens": false
     },
     {
-     "id": "qw005tw4egv",
+     "id": "6mo4mmn8jse",
+     "type": "rule",
+     "x": 18.8,
+     "y": 121.4,
+     "w": 11.8,
+     "h": 1,
+     "locked": false,
+     "orientation": "h",
+     "thickness": 0.5,
+     "style": "solid",
+     "color": "#B5121B"
+    },
+    {
+     "id": "bzpzemwrjse",
      "type": "body",
      "x": 82,
      "y": 350,
@@ -2371,7 +2448,7 @@
      "align": "center"
     },
     {
-     "id": "wef2jdlvegv",
+     "id": "wwohwr25jse",
      "type": "body",
      "x": 33,
      "y": 132,
@@ -2396,7 +2473,7 @@
      "weight": 700
     },
     {
-     "id": "3rsxwvt5egv",
+     "id": "vngf16t2jse",
      "type": "body",
      "x": 123.5,
      "y": 148,
@@ -2421,7 +2498,7 @@
      "weight": 700
     },
     {
-     "id": "g593r3s4egv",
+     "id": "2k8lpddwjse",
      "type": "body",
      "x": 158.5,
      "y": 168.5,
@@ -2446,9 +2523,9 @@
      "weight": 700
     },
     {
-     "id": "6nkwtdk2egv",
+     "id": "vygkwx32jse",
      "type": "body",
-     "x": 194,
+     "x": 197.5,
      "y": 179.5,
      "w": 30,
      "h": 7.6,
@@ -2471,7 +2548,7 @@
      "weight": 700
     },
     {
-     "id": "mmjwffcfegv",
+     "id": "7rb4q442jse",
      "type": "body",
      "x": 31,
      "y": 229.8,
@@ -2496,7 +2573,7 @@
      "weight": 700
     },
     {
-     "id": "cx1m2w2cegv",
+     "id": "k4axirq5jse",
      "type": "body",
      "x": 55,
      "y": 246,
@@ -2521,7 +2598,7 @@
      "weight": 700
     },
     {
-     "id": "m22vqubgegv",
+     "id": "kuds5wkmjse",
      "type": "body",
      "x": 201,
      "y": 407.5,
@@ -2548,10 +2625,10 @@
    ]
   },
   {
-   "id": "0a46f3n6ekj",
+   "id": "klk5flmwjw8",
    "blocks": [
     {
-     "id": "dz5hcyx9egv",
+     "id": "xbtbinogjse",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2567,7 +2644,7 @@
      "color": "ink"
     },
     {
-     "id": "w6c1hrwjegv",
+     "id": "kfu55tw3jse",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -2588,15 +2665,15 @@
      "naturalH": 4224
     },
     {
-     "id": "2l1pt1jdekf",
+     "id": "z3j8ahmujw3",
      "type": "headline",
      "x": 18,
      "y": 23,
      "w": 300,
      "h": 108,
      "locked": false,
-     "text": "A satellite gave 2,330\nvillages television.\nOne year later it left.",
-     "size": 96,
+     "text": "Television came from\nspace to 2,330 villages,\nand then it went away.",
+     "size": 90,
      "align": "left",
      "font": "headline",
      "weight": 700,
@@ -2607,7 +2684,7 @@
      "fit": false
     },
     {
-     "id": "hcz6ivazekf",
+     "id": "m72qsv1bjw3",
      "type": "body",
      "x": 18,
      "y": 178,
@@ -2630,7 +2707,7 @@
      "hyphens": false
     },
     {
-     "id": "ithmdljwekf",
+     "id": "wj3jk4mbjw3",
      "type": "image",
      "x": 21,
      "y": 262,
@@ -2651,14 +2728,14 @@
      "naturalH": 9578
     },
     {
-     "id": "64vxmd6uekj",
+     "id": "4sqt9189jw8",
      "type": "body",
      "x": 37,
      "y": 277,
      "w": 218,
      "h": 161,
      "locked": false,
-     "text": "On 2 August 1976 the people of Khedli, in Rajasthan, asked the man who lived beside the television to switch it on. They knew it was over. They had been told, and told again on the radio. Two days had gone by without a programme. He switched it on, and nothing came. Only then were they sure.\nIt had been agreed from the start: NASA would lend India a satellite for one year. So 2,330 villages were given a set that took its pictures straight from space, through a dish of chicken wire three metres wide. The neighbours called them the villages with the umbrella. Some people, and above all the women, asked why the government did not send grain.\nPeople watched from roofs, from walls, from trees. Some stood at the back with the harvest on their heads until it was over. The screen was not much bigger than this page turned on its side.\nIn Pauta the set had never once worked at night. A repairman got a picture at ten past eight, and wanted to switch off and finish the job. They would not let him.\nThere were programmes about farming and health, and, for this was the Emergency, a song in praise of Indira Gandhi. In Khedli a fire broke out and everybody ran for water. “Throw sand not water on the fire,” shouted an old man who could not read, “don’t you remember that it was shown on TV”. They threw sand.\nHoward Galloway, NASA’s man in India, ended his reports by counting. “Be of good cheer,” says the last one we have, from January. “SITE in day 174, 192 days left only.” SITE was the experiment. He died, suddenly, before it was over.\nAnd then it was over. A man in Ismailpur, in Bihar, compared it to a death in the family. Children said that their food had lost its taste. Their mothers were not all so sad. In the evenings they no longer had to go out looking for them.",
+     "text": "On 2 August 1976 the people of Khedli, in Rajasthan, asked the researcher who lived in the village to switch the television on. They knew it was over. They had been told, and told again on the radio. One evening had gone by without a programme. He switched it on, and nothing came. Only then were they sure.\nIt had been agreed from the start: NASA would lend India a satellite for one year. So 2,330 villages were given a set that took its pictures straight from space, through a dish of chicken wire three metres wide. The neighbours called them the villages with the umbrella. Some people, and above all the women, asked why the government did not send grain.\nPeople watched from roofs, from walls, from trees. Some stood at the back with the harvest on their heads until it was over. The screen was not much bigger than this page turned on its side.\nIn Pauta the set had never once worked at night. A repairman got a picture at ten past eight, and wanted to switch off and finish the job. They would not let him.\nThere were programmes about farming and health, and, since the government was ruling by emergency powers, a song in praise of Indira Gandhi. In Khedli a fire broke out and everybody ran for water. “Throw sand not water on the fire,” shouted an old man who could not read, “don’t you remember that it was shown on TV”. They threw sand.\nHoward Galloway, NASA’s man in India, ended his reports by counting. “Be of good cheer,” says the last one we have, from January. “SITE in day 174, 192 days left only.” SITE was the experiment. He died, suddenly, before it was over.\nAnd then it was over. A man in Ismailpur, in Bihar, compared it to a death in the family. Children said that their food had lost its taste. Their mothers were not all so sad. In the evenings they no longer had to go out looking for them.",
      "size": 14.4,
      "leading": 1.33,
      "columns": 3,
@@ -2675,10 +2752,10 @@
    ]
   },
   {
-   "id": "5dwgdpv1elf",
+   "id": "dc5laqenjx9",
    "blocks": [
     {
-     "id": "4pprhwyaekj",
+     "id": "q9pma9vcjw8",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2694,7 +2771,7 @@
      "color": "ink"
     },
     {
-     "id": "peni8l3zekj",
+     "id": "j2b9p3cxjw8",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -2715,7 +2792,7 @@
      "naturalH": 1590
     },
     {
-     "id": "x7wj4nxtelf",
+     "id": "8ogwypshjx9",
      "type": "headline",
      "x": 10,
      "y": 255,
@@ -2734,7 +2811,7 @@
      "fit": false
     },
     {
-     "id": "v6kxke68elf",
+     "id": "8r3ato5sjx9",
      "type": "body",
      "x": 10,
      "y": 444,
@@ -2757,14 +2834,14 @@
      "hyphens": false
     },
     {
-     "id": "83szyf2oelf",
+     "id": "elvdbuobjx9",
      "type": "body",
      "x": 168,
      "y": 257,
      "w": 154,
      "h": 207,
      "locked": false,
-     "text": "In 1808 a young soldier followed another one to the bathing place. He was curious. For two or three years Jooruor Singh had served beside him in the army of Daulat Rao Scindia, one of the great rulers of India. Singh was quiet, did his duty, and was liked by officers and men. But Singh always cooked alone, ate alone and washed alone. Now the young man saw why. Jooruor Singh was a woman.\nThe whole camp talked of it, and she went on serving. “From the moment when her sex was discovered,” wrote Captain Thomas Broughton, an Englishman who lived in the camp, “she met only with increased respect and attention from her comrades, not an individual presuming to utter a word that might insult her.”\nScindia’s wife offered her a place in her own household. She declined. Scindia offered her promotion. She declined. Broughton asked to see her, and one of his soldiers, who knew her, brought her to his tent. She was about twenty-two, and spoke freely of her work, neither bashful nor bold.\nIn the end the reason came out. She had one brother, and he was in prison in Bhopal, for debt. She had taken a man’s name and a soldier’s pay to buy him free.\nWhen Scindia heard this he let her go, with a handsome present of money and a letter to the ruler of Bhopal, asking him to look after them both. That is the last we hear of her. The captain did not write down her real name.",
+     "text": "In 1808 a young soldier followed another one to the bathing place. He was curious. For two or three years Jooruor Singh had served beside him in the army of Daulat Rao Scindia, one of the great rulers of India. Singh was quiet, did his duty, and was liked by officers and men. But Singh always cooked alone, ate alone and washed alone. Now the young man saw why. Jooruor Singh was a woman.\nThe whole camp talked of it, and she went on serving. “From the moment when her sex was discovered,” wrote Captain Thomas Broughton, an Englishman who lived in the camp, “she met only with increased respect and attention from her comrades, not an individual presuming to utter a word that might insult her (…).”\nScindia’s wife offered her a place in her own household. She declined. Scindia offered her promotion. She declined. Broughton asked to see her, and one of his soldiers, who knew her, brought her to his tent. She was about twenty-two, and spoke freely of her work, neither bashful nor bold.\nIn the end the reason came out. She had one brother, and he was in prison in Bhopal, for debt. She had taken a man’s name and a soldier’s pay to buy him free.\nWhen Scindia heard this he let her go, with a handsome present of money and a letter to the ruler of Bhopal, asking him to look after them both. That is the last we hear of her. The captain did not write down her real name.",
      "size": 16,
      "leading": 1.38,
      "columns": 1,
@@ -2781,10 +2858,10 @@
    ]
   },
   {
-   "id": "z5avk833em6",
+   "id": "tatwmj9fjy0",
    "blocks": [
     {
-     "id": "2ck6d05celf",
+     "id": "7ha4hq1ajx9",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2800,7 +2877,7 @@
      "color": "ink"
     },
     {
-     "id": "5wczj2luelf",
+     "id": "63x4sbp7jx9",
      "type": "image",
      "x": 181,
      "y": 80.5,
@@ -2821,7 +2898,7 @@
      "naturalH": 3519
     },
     {
-     "id": "tsx50sq8em1",
+     "id": "cabop41fjxv",
      "type": "headline",
      "x": 10,
      "y": 20,
@@ -2840,14 +2917,14 @@
      "fit": false
     },
     {
-     "id": "40n6chumem1",
+     "id": "i6hc1eeujxv",
      "type": "body",
-     "x": 263,
+     "x": 224,
      "y": 21,
-     "w": 59,
-     "h": 70,
+     "w": 98,
+     "h": 56,
      "locked": false,
-     "text": "Ghulam Rassul Galwan led caravans for foreign travellers. One of them told him to write his life, and gave him a Bible to learn English from. It took fourteen years. They corrected him a little, and put his own words back where it showed.\nCambridge, 1923: “A Book to be Read Aloud”. Do that here.",
+     "text": "Ghulam Rassul Galwan led caravans for foreign travellers. One of them encouraged him to write his life, and gave him a Bible to learn English from. It took fourteen years. The traveller and his wife cut and corrected it, and put his own words back where that showed. His great-grandfather was a famous robber.\nCambridge, 1923: “A Book to be Read Aloud”. Do that here.",
      "size": 12,
      "leading": 1.36,
      "columns": 1,
@@ -2863,7 +2940,7 @@
      "hyphens": false
     },
     {
-     "id": "q5gibac7em1",
+     "id": "gvao7jgyjxv",
      "type": "image",
      "x": 10,
      "y": 134,
@@ -2884,14 +2961,14 @@
      "naturalH": 355
     },
     {
-     "id": "0h4ho7piem6",
+     "id": "7aosyy4gjy0",
      "type": "body",
      "x": 10,
      "y": 166,
      "w": 165,
      "h": 211,
      "locked": false,
-     "text": "King and Queen and ladies and gentlemen who will read this poor boy’s book: (…) In the much travelling I was very tired, but, for my children, food wanted again and again, and other work I had no learning for, beside travel. I wanted very much to write a book, but was not able.\nThen I made some sahibs and mem sahibs. Their faces made with white dobe, their hats and boots with bocha (mean one thing make oil from). Myself was servant to sahib. That time our house-master put new roof one side our house, that side where tailor-man lived with family. That tailor-man was of Kashmir. Plenty time I played on that new roof. Sometime, when went into fields with young goats, did take my sahib and memsahib, and played, making myself servant of sahib. Plenty I spoke with my sahib. Then always found good money. Always sahib like me. In my play, too, found for myself good wife. One day, in the nice thinking-time, in the fields, came my brother very quickly. He said: “Come quick.” He made angry. I did ask to him: “Why want me?” He said: “You made plenty different things on roof; to-day found bad luck.” Another word not say. I thinking: “What matter is?” When I came home, near our house were very many people, and wazir. Middle them was mother. Mother catch to me, put me quickly in. What was that trouble, I not know then. After, I know that new roof, where I made sahib and chairs and table, fall down. There died, in that tailor’s family, two women and four children. My mother first in thinking I died too. (…) I did not make any more that sort work from that day.\nWhen mother done her bread, then said me: “Take care, Rassul, don’t let the goats eat the bread.” Then mother went out room. (…) In this business I did forget the bread and door and goats. One time I heard the noise of goats from our room. I did came down into room. There were all our goats. They had reached, while before, and had gone the bread, all. These our goats were robber, like our grandfather.",
+     "text": "King and Queen and ladies and gentlemen who will read this poor boy’s book: (…) In the much travelling I was very tired, but, for my children, food wanted again and again, and other work I had no learning for, beside travel. I wanted very much to write a book, but was not able. (…)\nThen I made some sahibs and mem sahibs. Their faces made with white dobe, their hats and boots with bocha (mean one thing make oil from). Myself was servant to sahib. That time our house-master put new roof one side our house, that side where tailor-man lived with family. That tailor-man was of Kashmir. Plenty time I played on that new roof. Sometime, when went into fields with young goats, did take my sahib and memsahib, and played, making myself servant of sahib. Plenty I spoke with my sahib. Then always found good money. Always sahib like me. In my play, too, found for myself good wife. One day, in the nice thinking-time, in the fields, came my brother very quickly. He said: “Come quick.” He made angry. I did ask to him: “Why want me?” He said: “You made plenty different things on roof; to-day found bad luck.” Another word not say. I thinking: “What matter is?” When I came home, near our house were very many people, and wazir. Middle them was mother. Mother catch to me, put me quickly in. What was that trouble, I not know then. After, I know that new roof, where I made sahib and chairs and table, fall down. There died, in that tailor’s family, two women and four children. My mother first in thinking I died too. (…) I did not make any more that sort work from that day. (…)\nWhen mother done her bread, then said me: “Take care, Rassul, don’t let the goats eat the bread.” Then mother went out room. (…) In this business I did forget the bread and door and goats. One time I heard the noise of goats from our room. I did came down into room. There were all our goats. They had reached, while before, and had gone the bread, all. These our goats were robber, like our grandfather.",
      "size": 14.7,
      "leading": 1.36,
      "columns": 1,
@@ -2907,7 +2984,7 @@
      "hyphens": false
     },
     {
-     "id": "khqqzs5iem6",
+     "id": "sibmll9jjy0",
      "type": "body",
      "x": 10,
      "y": 378,
@@ -2931,7 +3008,7 @@
      "weight": 700
     },
     {
-     "id": "h8lrfep0em6",
+     "id": "kkj2e4mdjy0",
      "type": "body",
      "x": 10,
      "y": 385.5,
@@ -2956,10 +3033,10 @@
    ]
   },
   {
-   "id": "ftfygd2vemc",
+   "id": "padjpv8ajy5",
    "blocks": [
     {
-     "id": "wf5vtrgfem6",
+     "id": "f895z4cgjy0",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -2975,7 +3052,7 @@
      "frame": "none"
     },
     {
-     "id": "83e69hwoem6",
+     "id": "ux5a5xzijy0",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2991,15 +3068,15 @@
      "color": "ink"
     },
     {
-     "id": "4hyee55rem6",
+     "id": "ayt3vnozjy0",
      "type": "headline",
      "x": 18,
-     "y": 24,
+     "y": 27,
      "w": 296,
-     "h": 92,
+     "h": 84,
      "locked": false,
-     "text": "She lost money on the\nbicycle every evening, and\nhired it again the next.",
-     "size": 77,
+     "text": "She could not afford a bicycle,\nso every evening she hired\nhalf an hour of freedom.",
+     "size": 65,
      "align": "left",
      "font": "headline",
      "weight": 700,
@@ -3010,7 +3087,7 @@
      "fit": false
     },
     {
-     "id": "iuc0j8l5em6",
+     "id": "l3mjmymljy0",
      "type": "image",
      "x": 18,
      "y": 114,
@@ -3031,14 +3108,14 @@
      "naturalH": 10006
     },
     {
-     "id": "28voa5bcemc",
+     "id": "4s7ec954jy5",
      "type": "body",
      "x": 106,
      "y": 124,
      "w": 52,
      "h": 12,
      "locked": false,
-     "text": "Greens and fruit to sell in the next village.",
+     "text": "Produce to sell in the next villages.",
      "size": 12,
      "leading": 1.28,
      "columns": 1,
@@ -3055,7 +3132,7 @@
      "weight": 700
     },
     {
-     "id": "kd8w9e22emc",
+     "id": "natamcr5jy5",
      "type": "body",
      "x": 143,
      "y": 155,
@@ -3079,7 +3156,7 @@
      "weight": 700
     },
     {
-     "id": "ah2hmmwiemc",
+     "id": "c9n8mb66jy5",
      "type": "body",
      "x": 248,
      "y": 122,
@@ -3103,14 +3180,14 @@
      "weight": 700
     },
     {
-     "id": "1ulhdp6eemc",
+     "id": "6evh3nxyjy5",
      "type": "body",
      "x": 138.5,
      "y": 207,
      "w": 44,
      "h": 24,
      "locked": false,
-     "text": "Two pots of water, sometimes three. The well could be four kilometres off.",
+     "text": "Two pots of water, sometimes three. The water could be four kilometres off.",
      "size": 12,
      "leading": 1.28,
      "columns": 1,
@@ -3127,14 +3204,14 @@
      "weight": 700
     },
     {
-     "id": "lpjvb3r3emc",
+     "id": "1lj34lcwjy5",
      "type": "body",
      "x": 18,
      "y": 328,
      "w": 296,
      "h": 134,
      "locked": false,
-     "text": "Fatima was a schoolteacher in Pudukkottai, a poor, dry district in the far south of India. She could not afford a bicycle, so every evening she paid for one by the half hour. What did she earn by it? “I lose money,” she told the reporter P. Sainath. “But I hire one every evening just to feel that goodness, that independence.”\nIt had begun as a reading campaign. In 1991 thousands of unpaid teachers set out to teach the women of the district their letters. Its chief officer, Sheela Rani Chunkath, added something to the lessons: cycling. How else would women get from village to village? She pressed the banks to lend money for bicycles.\nThey came to the first lessons in their Sunday best. Those who had learned stayed to teach the next ones, for nothing. When the ladies’ bicycles ran out they took men’s, and some found them better: you can sit a child on the bar. People made dirty remarks. “I paid no attention,” said Jameela Bibi. In a single week of 1992 more than 70,000 women showed in public how well they rode.\nOne dealer sold more than four times as many ladies’ bicycles as the year before. He gave out the figure with great caution. For all he knew, the reporter was from the tax office.\nSome years later, men still owned nearly all the bicycles in the villages. But they had stopped making jokes about a woman on one. And what did Rajamani, of the village of Manjanviduthi, use hers for? “I ride a cycle just for fun,” she said. “I put the children on the cycle and give them a ride.”",
+     "text": "Fatima was a schoolteacher in Pudukkottai, a poor, dry district in the far south of India. She could not afford a bicycle, so every evening she paid for one by the half hour. What did she earn by it? “I lose money,” she told the reporter P. Sainath. “But I hire one every evening just to feel that goodness, that independence.”\nIt had begun as a reading campaign. In 1991 thousands of unpaid teachers set out to teach the district its letters. Most of the pupils were women. The district’s chief officer, Sheela Rani Chunkath, added something to the lessons: cycling. How else would women get from village to village? She pressed the banks to lend money for bicycles.\nIn one village they all came to the lesson in their Sunday best. Many who had learned came back to teach the next ones, for nothing. When the ladies’ bicycles ran out they took men’s, and some found them better: you can sit a child on the bar. People made dirty remarks. “I paid no attention,” said Jameela Bibi. In a single week of 1992, by Sainath’s count, more than 70,000 women showed in public how well they rode.\nOne dealer sold more than four times as many ladies’ bicycles as the year before. He gave out the figure with great caution. For all he knew, the reporter was from the tax office.\nSome years later, men still owned nearly all the bicycles in the villages. But they had stopped making jokes about a woman on one. And why did Rajamani, of the village of Manjanviduthi, ride? “I ride a cycle just for fun,” she said. “I put the children on the cycle and give them a ride. I only use it sometimes for work.”",
      "size": 15.9,
      "leading": 1.36,
      "columns": 3,
@@ -3151,10 +3228,10 @@
    ]
   },
   {
-   "id": "n70qzkp9emi",
+   "id": "qs532siyjyc",
    "blocks": [
     {
-     "id": "dgh2ukpoemc",
+     "id": "ye9cx3bojy5",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -3170,7 +3247,7 @@
      "frame": "none"
     },
     {
-     "id": "iiknb704emc",
+     "id": "7r2c9qjsjy5",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3186,15 +3263,15 @@
      "color": "ink"
     },
     {
-     "id": "pis9asb9emc",
+     "id": "lugjjf7rjy5",
      "type": "headline",
      "x": 18,
      "y": 23,
      "w": 296,
      "h": 54,
      "locked": false,
-     "text": "This pudding is called\nAny Old How. It feeds twelve.",
-     "size": 68,
+     "text": "It is hard to go wrong with\na pudding called Any Old How.",
+     "size": 66,
      "align": "left",
      "font": "headline",
      "weight": 700,
@@ -3205,7 +3282,7 @@
      "fit": false
     },
     {
-     "id": "witmyckuemc",
+     "id": "a92zy3v8jy5",
      "type": "image",
      "x": 18,
      "y": 79,
@@ -3226,7 +3303,7 @@
      "naturalH": 10006
     },
     {
-     "id": "wdnz9wekemi",
+     "id": "fhjnn23hjyb",
      "type": "body",
      "x": 10,
      "y": 299,
@@ -3250,7 +3327,7 @@
      "weight": 700
     },
     {
-     "id": "kldnjuyfemi",
+     "id": "dza89f2fjyb",
      "type": "body",
      "x": 10,
      "y": 309,
@@ -3272,14 +3349,14 @@
      "color": "ink"
     },
     {
-     "id": "m2wo6coqemi",
+     "id": "drrz0nnpjyc",
      "type": "body",
      "x": 10,
      "y": 424,
      "w": 98,
      "h": 40,
      "locked": false,
-     "text": "By her own table a ser is about two pounds, or 930 grams, and a chhatak two ounces. Rabri is milk boiled down until it is thick. Rosogollas are soft white balls of fresh cheese in syrup. Lady Cannings, the four dark ones, are fried. We print it as she wrote it, and have not cooked it.",
+     "text": "By her own table a ser is about two pounds, or 930 grams, and a chhatak two ounces. Rabri is milk boiled down until it is thick. Rosogollas are soft white balls of fresh cheese in syrup. Lady Cannings, the four dark ones, are fried. The translation is ours, and we have not cooked it.",
      "size": 12,
      "leading": 1.36,
      "columns": 1,
@@ -3295,14 +3372,14 @@
      "hyphens": false
     },
     {
-     "id": "ibk873tlemi",
+     "id": "z741idasjyc",
      "type": "body",
      "x": 117,
      "y": 299,
      "w": 98,
      "h": 166,
      "locked": false,
-     "text": "Pragyasundari Devi, a niece of the poet Tagore, cooked every dish before she wrote it down. Her cookbook came out in Calcutta, from 1900 on, in three volumes. She wanted feasts in Bengal to have a printed menu, like the ones in Europe. Bengali had no word for it. She made one.\nHer first child was called Surabhi. She was not afraid of the dark, and at three or four she could say “tunikol, tunikol, litol star” right through to the end. She died at exactly five, of diphtheria, in a day and a night. It was the year of the first volume.\nHer mother says nothing of it in the book. The preface to the second volume does: “One of the recipes bears the name of her daughter (…) That child, in her fifth year, (…) had asked that this recipe be tried.”",
+     "text": "Pragyasundari Devi, a niece of the poet Tagore, cooked every dish before she wrote it down. Her cookbook came out from 1900 to 1907, in three volumes. She wanted feasts in Bengal to have a printed menu, like the ones in Europe. Bengali had no word for it. She made one.\nHer first child was called Surabhi. She was not afraid of the dark, and at three or four she could say “tunikol, tunikol, litol star” right through to the end. She died at exactly five, of diphtheria, within a single day. It was the year of the first volume.\nHer mother says nothing of it in the book. The preface to the second volume, by another hand, does: “One of the recipes bears the name of her daughter (…) That child, in her fifth year, (…) had asked that this recipe be tried.”",
      "size": 14.9,
      "leading": 1.36,
      "columns": 1,
@@ -3317,7 +3394,7 @@
      "color": "ink"
     },
     {
-     "id": "ph7avwkpemi",
+     "id": "x0p3fp91jyc",
      "type": "body",
      "x": 224,
      "y": 299,
@@ -3341,7 +3418,7 @@
      "weight": 700
     },
     {
-     "id": "ni42rpwcemi",
+     "id": "d77sllkpjyc",
      "type": "body",
      "x": 224,
      "y": 309,
@@ -3363,10 +3440,10 @@
      "color": "ink"
     },
     {
-     "id": "c0udgg94emi",
+     "id": "s36kzinpjyc",
      "type": "rule",
      "x": 224,
-     "y": 352,
+     "y": 347.6,
      "w": 98,
      "h": 1,
      "locked": false,
@@ -3376,10 +3453,10 @@
      "color": "#141211"
     },
     {
-     "id": "kyxecds7emi",
+     "id": "h4uxkzkfjyc",
      "type": "body",
      "x": 224,
-     "y": 353.5,
+     "y": 349.1,
      "w": 36,
      "h": 10,
      "locked": false,
@@ -3400,14 +3477,14 @@
      "weight": 700
     },
     {
-     "id": "ixjk0ghwemi",
+     "id": "49qhdc8jjyc",
      "type": "body",
      "x": 261,
-     "y": 353.5,
+     "y": 349.1,
      "w": 61,
-     "h": 10,
+     "h": 15,
      "locked": false,
-     "text": "Independence Day. Parsi New Year. Milad, if the moon allows",
+     "text": "Independence Day. Parsi New Year. Milad, the Prophet’s birthday, if the moon allows",
      "size": 11.5,
      "leading": 1.2,
      "columns": 1,
@@ -3423,10 +3500,10 @@
      "hyphens": false
     },
     {
-     "id": "sdsjh2gqemi",
+     "id": "4zv3km3sjyc",
      "type": "rule",
      "x": 224,
-     "y": 363.4,
+     "y": 364,
      "w": 98,
      "h": 1,
      "locked": false,
@@ -3436,10 +3513,10 @@
      "color": "#141211"
     },
     {
-     "id": "ezwxfmsqemi",
+     "id": "rkpjxidmjyc",
      "type": "body",
      "x": 224,
-     "y": 364.9,
+     "y": 365.5,
      "w": 36,
      "h": 10,
      "locked": false,
@@ -3460,14 +3537,14 @@
      "weight": 700
     },
     {
-     "id": "7f5k7brbemi",
+     "id": "ajscpzq2jyc",
      "type": "body",
      "x": 261,
-     "y": 364.9,
+     "y": 365.5,
      "w": 61,
      "h": 10,
      "locked": false,
-     "text": "Raksha Bandhan. Full moon",
+     "text": "Raksha Bandhan: sisters tie brothers a thread. Full moon",
      "size": 11.5,
      "leading": 1.2,
      "columns": 1,
@@ -3483,10 +3560,10 @@
      "hyphens": false
     },
     {
-     "id": "x1gtuph3emi",
+     "id": "323szibgjyc",
      "type": "rule",
      "x": 224,
-     "y": 374.8,
+     "y": 375.40000000000003,
      "w": 98,
      "h": 1,
      "locked": false,
@@ -3496,10 +3573,10 @@
      "color": "#141211"
     },
     {
-     "id": "82b4kmcwemi",
+     "id": "nvseeck8jyc",
      "type": "body",
      "x": 224,
-     "y": 376.3,
+     "y": 376.90000000000003,
      "w": 36,
      "h": 10,
      "locked": false,
@@ -3520,10 +3597,10 @@
      "weight": 700
     },
     {
-     "id": "fgddsvb0emi",
+     "id": "07le5tvxjyc",
      "type": "body",
      "x": 261,
-     "y": 376.3,
+     "y": 376.90000000000003,
      "w": 61,
      "h": 10,
      "locked": false,
@@ -3543,10 +3620,10 @@
      "hyphens": false
     },
     {
-     "id": "8uwd4igpemi",
+     "id": "8lci6asojyc",
      "type": "rule",
      "x": 224,
-     "y": 386.2,
+     "y": 386.8,
      "w": 98,
      "h": 1,
      "locked": false,
@@ -3556,10 +3633,10 @@
      "color": "#141211"
     },
     {
-     "id": "4n8phnxtemi",
+     "id": "fc2u3ihmjyc",
      "type": "body",
      "x": 224,
-     "y": 387.7,
+     "y": 388.3,
      "w": 36,
      "h": 10,
      "locked": false,
@@ -3580,10 +3657,10 @@
      "weight": 700
     },
     {
-     "id": "q3fqk0w9emi",
+     "id": "8942u2b2jyc",
      "type": "body",
      "x": 261,
-     "y": 387.7,
+     "y": 388.3,
      "w": 61,
      "h": 10,
      "locked": false,
@@ -3603,10 +3680,10 @@
      "hyphens": false
     },
     {
-     "id": "ip6zn4l2emi",
+     "id": "2g5yrnyujyc",
      "type": "rule",
      "x": 224,
-     "y": 397.6,
+     "y": 398.20000000000005,
      "w": 98,
      "h": 1,
      "locked": false,
@@ -3616,10 +3693,10 @@
      "color": "#141211"
     },
     {
-     "id": "0jo73n9pemi",
+     "id": "jagmc97bjyc",
      "type": "body",
      "x": 224,
-     "y": 399.1,
+     "y": 399.70000000000005,
      "w": 36,
      "h": 10,
      "locked": false,
@@ -3640,10 +3717,10 @@
      "weight": 700
     },
     {
-     "id": "g80oj3k7emi",
+     "id": "xxkjgi04jyc",
      "type": "body",
      "x": 261,
-     "y": 399.1,
+     "y": 399.70000000000005,
      "w": 61,
      "h": 10,
      "locked": false,
@@ -3663,10 +3740,10 @@
      "hyphens": false
     },
     {
-     "id": "u1mhuzpjemi",
+     "id": "aasq3h1ojyc",
      "type": "rule",
      "x": 224,
-     "y": 409,
+     "y": 409.6,
      "w": 98,
      "h": 1,
      "locked": false,
@@ -3676,10 +3753,10 @@
      "color": "#141211"
     },
     {
-     "id": "6etbup5demi",
+     "id": "ioudv08ejyc",
      "type": "body",
      "x": 224,
-     "y": 410.5,
+     "y": 411.1,
      "w": 36,
      "h": 10,
      "locked": false,
@@ -3700,14 +3777,14 @@
      "weight": 700
     },
     {
-     "id": "deocxgwfemi",
+     "id": "qyhnsndpjyc",
      "type": "body",
      "x": 261,
-     "y": 410.5,
+     "y": 411.1,
      "w": 61,
      "h": 10,
      "locked": false,
-     "text": "Janmashtami, the birth of Krishna",
+     "text": "Janmashtami, Krishna’s birthday",
      "size": 11.5,
      "leading": 1.2,
      "columns": 1,
@@ -3723,10 +3800,10 @@
      "hyphens": false
     },
     {
-     "id": "mig33s2lemi",
+     "id": "zyhf3e3gjyc",
      "type": "rule",
      "x": 224,
-     "y": 420.4,
+     "y": 421,
      "w": 98,
      "h": 1,
      "locked": false,
@@ -3736,10 +3813,10 @@
      "color": "#141211"
     },
     {
-     "id": "b81k6i1jemi",
+     "id": "8jelswvxjyc",
      "type": "body",
      "x": 224,
-     "y": 421.9,
+     "y": 422.5,
      "w": 36,
      "h": 10,
      "locked": false,
@@ -3760,10 +3837,10 @@
      "weight": 700
     },
     {
-     "id": "xcfyopdcemi",
+     "id": "oddkm9dpjyc",
      "type": "body",
      "x": 261,
-     "y": 421.9,
+     "y": 422.5,
      "w": 61,
      "h": 10,
      "locked": false,
@@ -3783,10 +3860,10 @@
      "hyphens": false
     },
     {
-     "id": "kujjma4uemi",
+     "id": "qjcc6h6bjyc",
      "type": "rule",
      "x": 224,
-     "y": 431.8,
+     "y": 432.40000000000003,
      "w": 98,
      "h": 1,
      "locked": false,
@@ -3796,10 +3873,10 @@
      "color": "#141211"
     },
     {
-     "id": "qja8rlejemi",
+     "id": "u6o14qpcjyc",
      "type": "body",
      "x": 224,
-     "y": 433.3,
+     "y": 433.90000000000003,
      "w": 36,
      "h": 10,
      "locked": false,
@@ -3820,14 +3897,14 @@
      "weight": 700
     },
     {
-     "id": "zmnwb6upemi",
+     "id": "w8c2fdf8jyc",
      "type": "body",
      "x": 261,
-     "y": 433.3,
+     "y": 433.90000000000003,
      "w": 61,
      "h": 10,
      "locked": false,
-     "text": "Ganesh Chaturthi",
+     "text": "Ganesh Chaturthi, the birthday of Ganesha",
      "size": 11.5,
      "leading": 1.2,
      "columns": 1,
@@ -3843,10 +3920,10 @@
      "hyphens": false
     },
     {
-     "id": "8zqwrbseemi",
+     "id": "nfzfpgatjyc",
      "type": "rule",
      "x": 224,
-     "y": 443.2,
+     "y": 443.8,
      "w": 98,
      "h": 1,
      "locked": false,
@@ -3856,10 +3933,10 @@
      "color": "#141211"
     },
     {
-     "id": "8iw883o7emi",
+     "id": "duk3mmlpjyc",
      "type": "body",
      "x": 224,
-     "y": 444.7,
+     "y": 445.3,
      "w": 36,
      "h": 10,
      "locked": false,
@@ -3880,14 +3957,14 @@
      "weight": 700
     },
     {
-     "id": "dosxvzfpemi",
+     "id": "vww0aycvjyc",
      "type": "body",
      "x": 261,
-     "y": 444.7,
+     "y": 445.3,
      "w": 61,
      "h": 10,
      "locked": false,
-     "text": "Onam, the harvest feast of Kerala",
+     "text": "Onam, Kerala’s harvest feast",
      "size": 11.5,
      "leading": 1.2,
      "columns": 1,
@@ -3903,7 +3980,7 @@
      "hyphens": false
     },
     {
-     "id": "8w4y0cqdemi",
+     "id": "v0ygth8yjyc",
      "type": "body",
      "x": 224,
      "y": 455.5,
@@ -3928,10 +4005,10 @@
    ]
   },
   {
-   "id": "4unrk51geo1",
+   "id": "fxjefk6djzm",
    "blocks": [
     {
-     "id": "6hbs9k2gemi",
+     "id": "ppfcpstdjyc",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3947,15 +4024,15 @@
      "color": "ink"
     },
     {
-     "id": "khwu8oqzemi",
+     "id": "ntqq6r90jyc",
      "type": "headline",
      "x": 10,
      "y": 19,
      "w": 158,
-     "h": 86,
+     "h": 66,
      "locked": false,
-     "text": "He loved her, or\nshe made this place.\nIt all hangs on\none word.",
-     "size": 53,
+     "text": "Is this a 2,000-year-old\nlove letter, or a sign\nfor a place to rest?",
+     "size": 50,
      "align": "left",
      "font": "headline",
      "weight": 700,
@@ -3966,16 +4043,16 @@
      "fit": false
     },
     {
-     "id": "cm9og273emi",
+     "id": "x4ysi0s4jyc",
      "type": "body",
      "x": 10,
-     "y": 108,
+     "y": 88,
      "w": 152,
-     "h": 92,
+     "h": 110,
      "locked": false,
-     "text": "Over two thousand years ago somebody cut two names into the rock of a cave, in the forest hills of Sarguja. Hers comes first: Sutanuka, a dancer in the service of a god. His is in the last line: Devadinna, a maker of images.\nBetween them stands one word, kamayitha. In 1904 a French scholar took it to mean “he loved”: “The excellent among young men loved her.” But it may come from the word for work, said Theodor Bloch, who had climbed up to copy the rock. Then it is she who did something: “Sutanuka by name, a Devadasi, made this resting place for girls.” And he was only the painter.\nNobody has settled it. Now read it yourself. This is the start of the first long line, sign by sign:",
-     "size": 14.6,
-     "leading": 1.36,
+     "text": "Over two thousand years ago somebody cut two names into the rock of a cave, in the forest hills of Sarguja. Hers comes first: Sutanuka, a dancer in the service of a god. His is in the last line: Devadinna, a maker of images.\nBetween them stands one word, kamayitha. In 1904 a French scholar took it to mean “he loved”: “The excellent among young men loved her.” That is the natural reading, said Theodor Bloch, who had climbed up to copy the rock. But it may come from the word for work. Then it is she who did something: “Sutanuka by name, a Devadasi, made this resting place for girls.” And he was only the painter.\nBloch left it open. Now read it yourself. This is the start of the first long line, sign by sign:",
+     "size": 15.6,
+     "leading": 1.37,
      "columns": 1,
      "gutter": 7,
      "justify": false,
@@ -3988,7 +4065,7 @@
      "color": "ink"
     },
     {
-     "id": "z5lozhq0emi",
+     "id": "18ns18oejyc",
      "type": "image",
      "x": 10,
      "y": 199.5,
@@ -4009,7 +4086,7 @@
      "naturalH": 336
     },
     {
-     "id": "ijj1ao00emp",
+     "id": "75adef4wjyc",
      "type": "body",
      "x": 17,
      "y": 244.5,
@@ -4033,7 +4110,7 @@
      "weight": 700
     },
     {
-     "id": "fy95q6y9emp",
+     "id": "wbcfikhdjyc",
      "type": "body",
      "x": 39,
      "y": 244.5,
@@ -4057,7 +4134,7 @@
      "weight": 700
     },
     {
-     "id": "686japh9emp",
+     "id": "3ansy8wqjyc",
      "type": "body",
      "x": 64,
      "y": 244.5,
@@ -4081,7 +4158,7 @@
      "weight": 700
     },
     {
-     "id": "5qpv6ambemp",
+     "id": "cdcji9wujyc",
      "type": "body",
      "x": 88,
      "y": 244.5,
@@ -4105,7 +4182,7 @@
      "weight": 700
     },
     {
-     "id": "z4cjjc2semp",
+     "id": "qxaguihvjyc",
      "type": "body",
      "x": 112,
      "y": 244.5,
@@ -4129,7 +4206,7 @@
      "weight": 700
     },
     {
-     "id": "und7kp0cemp",
+     "id": "rfdxwtvvjyc",
      "type": "body",
      "x": 137,
      "y": 244.5,
@@ -4153,7 +4230,7 @@
      "weight": 700
     },
     {
-     "id": "x7veizcqemp",
+     "id": "xy94ku7cjyc",
      "type": "body",
      "x": 10,
      "y": 254.5,
@@ -4177,14 +4254,14 @@
      "weight": 700
     },
     {
-     "id": "u95jk0d8emp",
+     "id": "b8c6j23sjyc",
      "type": "headline",
      "x": 172,
      "y": 19,
      "w": 150,
      "h": 12,
      "locked": false,
-     "text": "Read this like a horse",
+     "text": "Read this poem like a horse",
      "size": 28,
      "align": "left",
      "font": "headline",
@@ -4196,7 +4273,7 @@
      "fit": false
     },
     {
-     "id": "cvoxpo3jemp",
+     "id": "zkgkpf0kjyc",
      "type": "body",
      "x": 172,
      "y": 31.5,
@@ -4218,7 +4295,7 @@
      "color": "ink"
     },
     {
-     "id": "zwxdg8i2emp",
+     "id": "83s1pdx1jyc",
      "type": "image",
      "x": 172,
      "y": 61,
@@ -4239,7 +4316,7 @@
      "naturalH": 3600
     },
     {
-     "id": "0tsiyqgqemr",
+     "id": "p7aict09jyf",
      "type": "body",
      "x": 172,
      "y": 67.3,
@@ -4264,7 +4341,7 @@
      "align": "center"
     },
     {
-     "id": "8x5ymconems",
+     "id": "fmskfcg8jyf",
      "type": "body",
      "x": 190.75,
      "y": 67.3,
@@ -4289,7 +4366,7 @@
      "align": "center"
     },
     {
-     "id": "52tn6nifems",
+     "id": "es1ilwcgjyf",
      "type": "body",
      "x": 209.5,
      "y": 67.3,
@@ -4314,7 +4391,7 @@
      "align": "center"
     },
     {
-     "id": "tmp1ivfmems",
+     "id": "umftb8r8jyf",
      "type": "body",
      "x": 228.25,
      "y": 67.3,
@@ -4339,7 +4416,7 @@
      "align": "center"
     },
     {
-     "id": "cia3i97nems",
+     "id": "2sw8unv6jyf",
      "type": "body",
      "x": 247,
      "y": 67.3,
@@ -4364,7 +4441,7 @@
      "align": "center"
     },
     {
-     "id": "28936z17ems",
+     "id": "yv2rlkyojyf",
      "type": "body",
      "x": 265.75,
      "y": 67.3,
@@ -4389,7 +4466,7 @@
      "align": "center"
     },
     {
-     "id": "8qnk05o1ems",
+     "id": "za6ia7fhjyf",
      "type": "body",
      "x": 284.5,
      "y": 67.3,
@@ -4414,7 +4491,7 @@
      "align": "center"
     },
     {
-     "id": "qtk0iktdems",
+     "id": "u3qku7s7jyf",
      "type": "body",
      "x": 303.25,
      "y": 67.3,
@@ -4439,7 +4516,7 @@
      "align": "center"
     },
     {
-     "id": "6aqx6yj3ems",
+     "id": "00sgqo6bjyf",
      "type": "body",
      "x": 172,
      "y": 86.05,
@@ -4464,7 +4541,7 @@
      "align": "center"
     },
     {
-     "id": "pw5n8g25ems",
+     "id": "me2b7d13jyf",
      "type": "body",
      "x": 190.75,
      "y": 86.05,
@@ -4489,7 +4566,7 @@
      "align": "center"
     },
     {
-     "id": "shy1w3neems",
+     "id": "gbzncac8jyf",
      "type": "body",
      "x": 209.5,
      "y": 86.05,
@@ -4514,7 +4591,7 @@
      "align": "center"
     },
     {
-     "id": "p4n6c8gaems",
+     "id": "3weiw6r6jyf",
      "type": "body",
      "x": 228.25,
      "y": 86.05,
@@ -4539,7 +4616,7 @@
      "align": "center"
     },
     {
-     "id": "7vcccgj6ems",
+     "id": "bqlfrlwajyf",
      "type": "body",
      "x": 247,
      "y": 86.05,
@@ -4564,7 +4641,7 @@
      "align": "center"
     },
     {
-     "id": "h50evjivems",
+     "id": "j4uk7kxnjyf",
      "type": "body",
      "x": 265.75,
      "y": 86.05,
@@ -4589,7 +4666,7 @@
      "align": "center"
     },
     {
-     "id": "dmkhhii3ems",
+     "id": "16i1odbdjyf",
      "type": "body",
      "x": 284.5,
      "y": 86.05,
@@ -4614,7 +4691,7 @@
      "align": "center"
     },
     {
-     "id": "sqz4xqptems",
+     "id": "zvgayv5ljyf",
      "type": "body",
      "x": 303.25,
      "y": 86.05,
@@ -4639,7 +4716,7 @@
      "align": "center"
     },
     {
-     "id": "blcijewnems",
+     "id": "7zfjxb26jyf",
      "type": "body",
      "x": 172,
      "y": 104.8,
@@ -4664,7 +4741,7 @@
      "align": "center"
     },
     {
-     "id": "hyk84jumems",
+     "id": "5r61iux4jyf",
      "type": "body",
      "x": 190.75,
      "y": 104.8,
@@ -4689,7 +4766,7 @@
      "align": "center"
     },
     {
-     "id": "qb6fpcr5ems",
+     "id": "k3ylz9dijyf",
      "type": "body",
      "x": 209.5,
      "y": 104.8,
@@ -4714,7 +4791,7 @@
      "align": "center"
     },
     {
-     "id": "wi6z04l4ems",
+     "id": "wi32nzxbjyf",
      "type": "body",
      "x": 228.25,
      "y": 104.8,
@@ -4739,7 +4816,7 @@
      "align": "center"
     },
     {
-     "id": "82artt1cems",
+     "id": "kes7hohkjyf",
      "type": "body",
      "x": 247,
      "y": 104.8,
@@ -4764,7 +4841,7 @@
      "align": "center"
     },
     {
-     "id": "ufkvyfofems",
+     "id": "2p5cv1cmjyf",
      "type": "body",
      "x": 265.75,
      "y": 104.8,
@@ -4789,7 +4866,7 @@
      "align": "center"
     },
     {
-     "id": "g0j4i6wlems",
+     "id": "g4g2vmlbjyf",
      "type": "body",
      "x": 284.5,
      "y": 104.8,
@@ -4814,7 +4891,7 @@
      "align": "center"
     },
     {
-     "id": "50wn1camems",
+     "id": "3qeq8lkjjyf",
      "type": "body",
      "x": 303.25,
      "y": 104.8,
@@ -4839,7 +4916,7 @@
      "align": "center"
     },
     {
-     "id": "ktkrw32oems",
+     "id": "rvvoxjgajyf",
      "type": "body",
      "x": 172,
      "y": 123.55,
@@ -4864,7 +4941,7 @@
      "align": "center"
     },
     {
-     "id": "grn8cfj0ems",
+     "id": "ig99fme6jyf",
      "type": "body",
      "x": 190.75,
      "y": 123.55,
@@ -4889,7 +4966,7 @@
      "align": "center"
     },
     {
-     "id": "ycxp53hbems",
+     "id": "e75v6d2ejyf",
      "type": "body",
      "x": 209.5,
      "y": 123.55,
@@ -4914,7 +4991,7 @@
      "align": "center"
     },
     {
-     "id": "eim143yuems",
+     "id": "hf41fyr3jyf",
      "type": "body",
      "x": 228.25,
      "y": 123.55,
@@ -4939,7 +5016,7 @@
      "align": "center"
     },
     {
-     "id": "taoy1uv7ems",
+     "id": "2xj2pismjyf",
      "type": "body",
      "x": 247,
      "y": 123.55,
@@ -4964,7 +5041,7 @@
      "align": "center"
     },
     {
-     "id": "ff5pcvkeems",
+     "id": "hp1tcyqyjyf",
      "type": "body",
      "x": 265.75,
      "y": 123.55,
@@ -4989,7 +5066,7 @@
      "align": "center"
     },
     {
-     "id": "qu72vfdqems",
+     "id": "419050p5jyf",
      "type": "body",
      "x": 284.5,
      "y": 123.55,
@@ -5014,7 +5091,7 @@
      "align": "center"
     },
     {
-     "id": "gjavi8z7ems",
+     "id": "id8lssxfjyf",
      "type": "body",
      "x": 303.25,
      "y": 123.55,
@@ -5039,14 +5116,14 @@
      "align": "center"
     },
     {
-     "id": "00wrkrm9ems",
+     "id": "a2zr850ojyf",
      "type": "body",
      "x": 172,
      "y": 139.5,
      "w": 150,
      "h": 32,
      "locked": false,
-     "text": "We made that one. Rudrata, a poet of the ninth century, made one with four syllables only. Read his straight or ride it like a horse: it comes out the same. Try it aloud. It begins senā līlīlīnā nālī.",
+     "text": "We made that one. Rudrata, a poet of the ninth century, made one out of only four different syllables. Read his straight or ride it like a horse: it comes out the same. Try it aloud. It begins senā līlīlīnā nālī.",
      "size": 14.6,
      "leading": 1.34,
      "columns": 1,
@@ -5061,7 +5138,7 @@
      "color": "ink"
     },
     {
-     "id": "us797tf9ems",
+     "id": "0ygh9gf3jyf",
      "type": "rule",
      "x": 172,
      "y": 174,
@@ -5074,14 +5151,14 @@
      "color": "#141211"
     },
     {
-     "id": "30yknifnems",
+     "id": "kvvf3fqwjyf",
      "type": "headline",
      "x": 172,
      "y": 177,
      "w": 150,
      "h": 12,
      "locked": false,
-     "text": "Buy a diamond without a word",
+     "text": "Buy a diamond without speaking",
      "size": 28,
      "align": "left",
      "font": "headline",
@@ -5093,14 +5170,14 @@
      "fit": false
     },
     {
-     "id": "nk3d17ldems",
+     "id": "3zrm6z64jyf",
      "type": "body",
      "x": 172,
      "y": 190,
      "w": 150,
      "h": 86,
      "locked": false,
-     "text": "In the 1600s, at the mine of Raolconda, a seller and a buyer sat face to face like two tailors, hands hidden under a cloth. “All passes in complete silence,” wrote the jeweller Tavernier. The seller took your whole hand: 1,000, and again each time he pressed it. Five fingers, 500. One finger, 100. Half a finger, 50. The fingertip, 10.\nYou feel this: whole hand, pressed twice. Five fingers. One finger, one finger. Half a finger. A fingertip. What does the diamond cost? (Page 16)\nNow play it. Our rule: whoever speaks first loses the stone.",
+     "text": "In the 1600s, at the mine of Raolconda, a seller and a buyer sat face to face like two tailors, hands hidden under a cloth. “All passes in complete silence,” wrote the jeweller Tavernier. The seller took your whole hand, and each press was 1,000. Five fingers, 500. One finger, 100. Half a finger, 50. The fingertip, 10.\nYou feel this: whole hand, pressed twice. Five fingers. One finger, one finger. Half a finger. A fingertip. What does the diamond cost? (Page 16)\nNow play it. Our rule: whoever speaks first loses the stone.",
      "size": 14.6,
      "leading": 1.34,
      "columns": 1,
@@ -5115,7 +5192,7 @@
      "color": "ink"
     },
     {
-     "id": "grsy364vems",
+     "id": "chx8l1pbjyf",
      "type": "body",
      "x": 172,
      "y": 269,
@@ -5138,7 +5215,7 @@
      "hyphens": false
     },
     {
-     "id": "1y6fusgyems",
+     "id": "g3ibzdkkjyf",
      "type": "image",
      "x": 10,
      "y": 279,
@@ -5161,10 +5238,10 @@
    ]
   },
   {
-   "id": "90fzpod5eof",
+   "id": "h39v7h63k01",
    "blocks": [
     {
-     "id": "xo6fx1q3eo1",
+     "id": "hooe3kawjzm",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -5180,7 +5257,7 @@
      "color": "ink"
     },
     {
-     "id": "1abcoy69eo1",
+     "id": "oetn6aymjzm",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -5196,7 +5273,7 @@
      "frame": "none"
     },
     {
-     "id": "23r9kyfpeo1",
+     "id": "fj984p1ujzm",
      "type": "image",
      "x": 10,
      "y": 20,
@@ -5217,7 +5294,7 @@
      "naturalH": 7089
     },
     {
-     "id": "6dhmdybeeo6",
+     "id": "medd5boyjzs",
      "type": "headline",
      "x": 40,
      "y": 23.2,
@@ -5236,7 +5313,7 @@
      "fit": false
     },
     {
-     "id": "s5nkz0peeo6",
+     "id": "gcss57tfjzs",
      "type": "headline",
      "x": 40,
      "y": 59.2,
@@ -5255,7 +5332,7 @@
      "fit": false
     },
     {
-     "id": "hmg82i9peo6",
+     "id": "lmh6kythjzs",
      "type": "headline",
      "x": 40,
      "y": 95.2,
@@ -5274,7 +5351,7 @@
      "fit": false
     },
     {
-     "id": "biabcjfaeo6",
+     "id": "jk5m9bzyjzs",
      "type": "headline",
      "x": 48,
      "y": 131.2,
@@ -5293,14 +5370,14 @@
      "fit": false
     },
     {
-     "id": "7e9qej4leo6",
+     "id": "m8xmi7y5jzs",
      "type": "body",
      "x": 180,
      "y": 134,
      "w": 110,
      "h": 28,
      "locked": false,
-     "text": "A night on the new railway. The telegraph clerk was under the roof. The lion was on it. The red marks are his seven words, in Morse.",
+     "text": "A night on the new railway. The telegraph clerk was under the roof. The lion was on it. The red marks are the clerk’s seven words, in Morse.",
      "size": 14.4,
      "leading": 1.33,
      "columns": 1,
@@ -5316,7 +5393,7 @@
      "hyphens": false
     },
     {
-     "id": "0kvi01qoeo6",
+     "id": "ysh8a8hvjzs",
      "type": "box",
      "x": 18,
      "y": 176,
@@ -5332,7 +5409,7 @@
      "frame": "none"
     },
     {
-     "id": "wb680kezeo6",
+     "id": "mi9bte50jzs",
      "type": "headline",
      "x": 18,
      "y": 180,
@@ -5351,7 +5428,7 @@
      "fit": false
     },
     {
-     "id": "72nqcbgreo6",
+     "id": "5kph65uwjzs",
      "type": "body",
      "x": 18,
      "y": 203,
@@ -5374,14 +5451,14 @@
      "hyphens": false
     },
     {
-     "id": "g6i4j7aleo6",
+     "id": "cdeohwitjzs",
      "type": "headline",
      "x": 176,
      "y": 180,
      "w": 140,
      "h": 22,
      "locked": false,
-     "text": "Kenya’s highest flag\nwas an old T-shirt.",
+     "text": "The highest flag in Kenya\nwas an old T-shirt.",
      "size": 24.6,
      "align": "left",
      "font": "headline",
@@ -5393,7 +5470,7 @@
      "fit": false
     },
     {
-     "id": "qwhazfbueo6",
+     "id": "3wipxof9jzs",
      "type": "body",
      "x": 176,
      "y": 203,
@@ -5416,7 +5493,7 @@
      "hyphens": false
     },
     {
-     "id": "g0f6r0k1eo6",
+     "id": "3t8agcknjzs",
      "type": "box",
      "x": 10,
      "y": 233,
@@ -5432,7 +5509,7 @@
      "frame": "none"
     },
     {
-     "id": "329matgceo6",
+     "id": "shd5xokujzs",
      "type": "headline",
      "x": 18,
      "y": 236,
@@ -5451,7 +5528,7 @@
      "fit": false
     },
     {
-     "id": "hzdt2de0eo6",
+     "id": "qo5s0iwfjzs",
      "type": "headline",
      "x": 10,
      "y": 260.5,
@@ -5470,7 +5547,7 @@
      "fit": false
     },
     {
-     "id": "td56rgjmeo6",
+     "id": "s8v3coxijzs",
      "type": "body",
      "x": 74,
      "y": 261.5,
@@ -5492,7 +5569,7 @@
      "color": "ink"
     },
     {
-     "id": "ljhcu58feo6",
+     "id": "wfuz45qnjzs",
      "type": "body",
      "x": 10,
      "y": 279,
@@ -5515,14 +5592,14 @@
      "weight": 700
     },
     {
-     "id": "b48ez7nneo6",
+     "id": "znp32qqsjzs",
      "type": "body",
      "x": 22,
      "y": 279,
      "w": 86,
      "h": 27.707388,
      "locked": false,
-     "text": "The High Court of Delhi, 1971; the debates of the Lok Sabha, 1971 and 1972; the Reddy Commission, in Committees and Commissions in India, 1977; Saleem Kidwai and Sanjay Patra.",
+     "text": "The High Court of Delhi, 1971; the debates of the Lok Sabha, 1971 and 1972; the Reddy Commission, in Committees and Commissions in India, 1977; Rasheed Kidwai and Prakash Patra, 2024.",
      "size": 12.1,
      "leading": 1.27,
      "columns": 1,
@@ -5538,7 +5615,7 @@
      "hyphens": false
     },
     {
-     "id": "4ksi9x05eo6",
+     "id": "06ac9udfjzs",
      "type": "body",
      "x": 10,
      "y": 307.607388,
@@ -5561,7 +5638,7 @@
      "weight": 700
     },
     {
-     "id": "38u8mo0weo6",
+     "id": "pz6r49q3jzs",
      "type": "body",
      "x": 22,
      "y": 307.607388,
@@ -5584,7 +5661,7 @@
      "hyphens": false
     },
     {
-     "id": "2897lbyweo6",
+     "id": "vsb8ufsfjzs",
      "type": "body",
      "x": 10,
      "y": 347.05773120000003,
@@ -5607,7 +5684,7 @@
      "weight": 700
     },
     {
-     "id": "n0inmt7qeo6",
+     "id": "rpp2ix0gjzs",
      "type": "body",
      "x": 22,
      "y": 347.05773120000003,
@@ -5630,7 +5707,7 @@
      "hyphens": false
     },
     {
-     "id": "xcv1i5xieo6",
+     "id": "hws91fowjzs",
      "type": "body",
      "x": 10,
      "y": 359.40068640000004,
@@ -5653,7 +5730,7 @@
      "weight": 700
     },
     {
-     "id": "lz6k385meo6",
+     "id": "xfd4ypjcjzs",
      "type": "body",
      "x": 22,
      "y": 359.40068640000004,
@@ -5676,7 +5753,7 @@
      "hyphens": false
     },
     {
-     "id": "ipi8ckkheo6",
+     "id": "m5lamvlcjzs",
      "type": "body",
      "x": 10,
      "y": 377.16511920000005,
@@ -5699,7 +5776,7 @@
      "weight": 700
     },
     {
-     "id": "w1adsss7eo6",
+     "id": "l9mdfoz3jzs",
      "type": "body",
      "x": 22,
      "y": 377.16511920000005,
@@ -5722,7 +5799,7 @@
      "hyphens": false
     },
     {
-     "id": "75354kmteo6",
+     "id": "xnuc9536jzs",
      "type": "body",
      "x": 10,
      "y": 394.92955200000006,
@@ -5745,14 +5822,14 @@
      "weight": 700
     },
     {
-     "id": "9unx6lyeeo6",
+     "id": "t0sz6gsdjzs",
      "type": "body",
      "x": 22,
      "y": 394.92955200000006,
      "w": 86,
      "h": 49.393298400000006,
      "locked": false,
-     "text": "In order: Hemachandra, 12th century; Savitribai Phule, translated by Sunil Sardar; the Supreme Court of India, 1979; Jadunath Sarkar, 1916; John Malcolm, 1824; the journal of Vasco da Gama’s voyage; the People’s Archive of Rural India, 2016; Jal Cooper, 1942; S. K. Bhuyan, 1947; the official papers on the women’s war at Imphal; Outlook, 1997; E. H. Man, 1895.",
+     "text": "In order: Hemachandra, 12th century; Savitribai Phule, in A Forgotten Liberator; the Supreme Court of India, 1979; Jadunath Sarkar, 1916; John Malcolm, 1824; the journal of Vasco da Gama’s voyage; the People’s Archive of Rural India, 2016; Jal Cooper, 1942; S. K. Bhuyan, 1947; the official papers on the women’s war at Imphal; Outlook, 1997; E. H. Man, 1895.",
      "size": 12.1,
      "leading": 1.27,
      "columns": 1,
@@ -5768,7 +5845,7 @@
      "hyphens": false
     },
     {
-     "id": "vsytbj3oeo6",
+     "id": "5f6tedg2jzs",
      "type": "body",
      "x": 10,
      "y": 445.2228504000001,
@@ -5791,7 +5868,7 @@
      "weight": 700
     },
     {
-     "id": "kll7cimreo6",
+     "id": "mdtgl3nhjzs",
      "type": "body",
      "x": 22,
      "y": 445.2228504000001,
@@ -5814,7 +5891,7 @@
      "hyphens": false
     },
     {
-     "id": "4n5q16xxeo6",
+     "id": "1ngv8esvjzs",
      "type": "body",
      "x": 117,
      "y": 279,
@@ -5837,7 +5914,7 @@
      "weight": 700
     },
     {
-     "id": "clzjvdgleo6",
+     "id": "xiu1t9ufjzs",
      "type": "body",
      "x": 129,
      "y": 279,
@@ -5860,7 +5937,7 @@
      "hyphens": false
     },
     {
-     "id": "po8nddbbeo6",
+     "id": "fctfbc5qjzs",
      "type": "body",
      "x": 117,
      "y": 291.3429552,
@@ -5883,7 +5960,7 @@
      "weight": 700
     },
     {
-     "id": "hz328d5beo6",
+     "id": "r3xjz027jzs",
      "type": "body",
      "x": 129,
      "y": 291.3429552,
@@ -5906,7 +5983,7 @@
      "hyphens": false
     },
     {
-     "id": "vf6wj7o0eo6",
+     "id": "lqld80qdjzs",
      "type": "body",
      "x": 117,
      "y": 298.2644328,
@@ -5929,7 +6006,7 @@
      "weight": 700
     },
     {
-     "id": "j6mirhejeo6",
+     "id": "h2bn5ya6jzs",
      "type": "body",
      "x": 129,
      "y": 298.2644328,
@@ -5952,7 +6029,7 @@
      "hyphens": false
     },
     {
-     "id": "uf7ciwkseo6",
+     "id": "e11h201yjzs",
      "type": "body",
      "x": 117,
      "y": 316.0288656,
@@ -5975,7 +6052,7 @@
      "weight": 700
     },
     {
-     "id": "yz79s9smeo6",
+     "id": "w9qygn37jzs",
      "type": "body",
      "x": 129,
      "y": 316.0288656,
@@ -5998,7 +6075,7 @@
      "hyphens": false
     },
     {
-     "id": "w2wfup5meo6",
+     "id": "duf23jbsjzs",
      "type": "body",
      "x": 117,
      "y": 339.21477600000003,
@@ -6021,7 +6098,7 @@
      "weight": 700
     },
     {
-     "id": "1s261brzeo6",
+     "id": "yuitb9hnjzs",
      "type": "body",
      "x": 129,
      "y": 339.21477600000003,
@@ -6044,7 +6121,7 @@
      "hyphens": false
     },
     {
-     "id": "ny28gkhpeo6",
+     "id": "sgd2h08zjzs",
      "type": "body",
      "x": 117,
      "y": 356.97920880000004,
@@ -6067,14 +6144,14 @@
      "weight": 700
     },
     {
-     "id": "kqilqb1meo6",
+     "id": "a35hifycjzs",
      "type": "body",
      "x": 129,
      "y": 356.97920880000004,
      "w": 86,
-     "h": 16.864432800000003,
+     "h": 11.4429552,
      "locked": false,
-     "text": "J. H. Patterson, 1907; a judgment of the High Court in London, 2012; Peter Fullerton; The Standard, Nairobi.",
+     "text": "J. H. Patterson, 1907; a judgment of the High Court in London, 2012; Peter Fullerton.",
      "size": 12.1,
      "leading": 1.27,
      "columns": 1,
@@ -6090,10 +6167,10 @@
      "hyphens": false
     },
     {
-     "id": "zpvtz7yyeo6",
+     "id": "w51yt4gzjzs",
      "type": "body",
      "x": 117,
-     "y": 375.04364160000006,
+     "y": 369.62216400000005,
      "w": 98,
      "h": 7,
      "locked": false,
@@ -6113,12 +6190,12 @@
      "weight": 700
     },
     {
-     "id": "sv8ushyleo6",
+     "id": "g8suy3r9jzs",
      "type": "body",
      "x": 117,
-     "y": 380.24364160000005,
+     "y": 374.82216400000004,
      "w": 98,
-     "h": 84.75635839999994,
+     "h": 90.17783599999994,
      "locked": false,
      "text": "3: Binodini, from her book of 1914. 4: Pillai, from his diary, 1904. 5: NASA. 8, 9: borders from Natural Earth, drawn as India claims them; the word in Rozha One. 10: NASA, Expedition 74. 11: J. A. Atkinson, in Broughton, 1813, Wellcome Collection. 12: from his book. 15, 16: the Archaeological Survey of India, 1906. The other drawings are ours.",
      "size": 12.1,
@@ -6136,7 +6213,7 @@
      "hyphens": false
     },
     {
-     "id": "4tr5pggfeo6",
+     "id": "1iy9fchfjzs",
      "type": "headline",
      "x": 224,
      "y": 259.6,
@@ -6155,7 +6232,7 @@
      "fit": false
     },
     {
-     "id": "v9esjf10eo6",
+     "id": "q4zk0aegjzs",
      "type": "body",
      "x": 224,
      "y": 274,
@@ -6179,7 +6256,7 @@
      "weight": 700
     },
     {
-     "id": "3v64uojceo6",
+     "id": "6ujddk48jzs",
      "type": "body",
      "x": 224,
      "y": 280.5,
@@ -6202,7 +6279,7 @@
      "hyphens": false
     },
     {
-     "id": "yjj8h9iheo6",
+     "id": "5pab0zynjzs",
      "type": "image",
      "x": 224,
      "y": 296,
@@ -6223,7 +6300,7 @@
      "naturalH": 440
     },
     {
-     "id": "znlfqdbaeoe",
+     "id": "48wqhuylk01",
      "type": "body",
      "x": 230,
      "y": 333,
@@ -6247,9 +6324,9 @@
      "weight": 700
     },
     {
-     "id": "6m05vcpgeoe",
+     "id": "x2xjesztk01",
      "type": "body",
-     "x": 251,
+     "x": 246,
      "y": 333,
      "w": 12,
      "h": 7,
@@ -6271,7 +6348,7 @@
      "weight": 700
     },
     {
-     "id": "hu5wdch0eoe",
+     "id": "s3bmo0m3k01",
      "type": "body",
      "x": 261,
      "y": 333,
@@ -6295,7 +6372,7 @@
      "weight": 700
     },
     {
-     "id": "fuch3gtneoe",
+     "id": "wgoyp5ink01",
      "type": "body",
      "x": 276,
      "y": 333,
@@ -6319,7 +6396,7 @@
      "weight": 700
     },
     {
-     "id": "ga908na5eoe",
+     "id": "6m6yjyavk01",
      "type": "body",
      "x": 293,
      "y": 333,
@@ -6343,7 +6420,7 @@
      "weight": 700
     },
     {
-     "id": "0o85k6a9eof",
+     "id": "7ocwlz0uk01",
      "type": "body",
      "x": 310,
      "y": 333,
@@ -6367,7 +6444,7 @@
      "weight": 700
     },
     {
-     "id": "24826axieof",
+     "id": "6i86f7bmk01",
      "type": "body",
      "x": 224,
      "y": 345,
@@ -6391,7 +6468,7 @@
      "weight": 700
     },
     {
-     "id": "t4teenuqeof",
+     "id": "7nzq8lexk01",
      "type": "headline",
      "x": 224,
      "y": 352,
@@ -6410,7 +6487,7 @@
      "fit": false
     },
     {
-     "id": "lcrh3p5seof",
+     "id": "88sdmxivk01",
      "type": "body",
      "x": 224,
      "y": 390,
@@ -6434,7 +6511,7 @@
      "weight": 700
     },
     {
-     "id": "d340pwezeof",
+     "id": "yx64jp9gk01",
      "type": "body",
      "x": 224,
      "y": 396.5,
@@ -6457,7 +6534,7 @@
      "hyphens": false
     },
     {
-     "id": "ltx8skoceof",
+     "id": "nh0i62wxk01",
      "type": "body",
      "x": 224,
      "y": 413,
@@ -6481,7 +6558,7 @@
      "weight": 700
     },
     {
-     "id": "jmcki86neof",
+     "id": "7fxad795k01",
      "type": "body",
      "x": 224,
      "y": 419.5,
@@ -6504,7 +6581,7 @@
      "hyphens": false
     },
     {
-     "id": "vgtx5xoheof",
+     "id": "45acm2fmk01",
      "type": "body",
      "x": 224,
      "y": 448,
@@ -6531,6 +6608,6 @@
  ],
  "library": {
   "key": "008-india",
-  "revision": "2027-01-01T11:43:28Z"
+  "revision": "2027-01-01T11:55:15Z"
  }
 }

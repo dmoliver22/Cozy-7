@@ -10,20 +10,19 @@ const T = [
 ];
 const H = [62, 62, 48, 62, 24], Y = []; H.reduce((y, h, i) => (Y[i] = y, y + h), 84);
 const P = [
-  'Three days later Nagarwala confessed. He had played a joke, he said, and done both voices. He was tried and sentenced the same day.',
-  'In parliament the Finance Minister was asked how the cashier could have known the voice. “The Prime Minister’s voice is known to every living person in this country,” he said, “because she talks in public meetings, on the radio and so on.”',
+  'Two days later, in parliament, the Finance Minister was asked how the cashier could have known the voice. “The Prime Minister’s voice is known to every living person in this country,” he said, “because she talks in public meetings, on the radio and so on.”',
   '“And to so many dead people also,” said Piloo Mody, from the benches opposite.',
-  'The sentence was set aside. Nagarwala was waiting for a new trial when his heart failed, on his fiftieth birthday.',
-  'In 1977 Indira Gandhi lost power, and the new government, made up of her opponents, put a judge on the case. Some said that the money had been hers, and the call too. He looked in her own account and found 150 rupees. And he was sure of two things. She had not telephoned. And Nagarwala could not have been the woman: he was no good at women’s voices.',
+  'The next day Nagarwala confessed. He had played a joke, he said, and done both voices. He was tried and sentenced the same day. That sentence was set aside. A second trial had begun when his heart failed, on his fiftieth birthday.',
+  'In 1977 Indira Gandhi lost power, and the new government, made up of her opponents, put a judge on the case. Some said that the money had been hers, and the call too. He looked in her own account and found 150 rupees. And he was sure of three things. She had not telephoned. Nagarwala had not confessed freely. And he could not have been the woman: he was no good at women’s voices.',
   'So there was somebody else. Who, the judge could not find out.',
 ];
 export default [
   fol('New Delhi, Monday 24 May 1971'),
-  set(['One man confessed to the call.', 'But he could not do the voice.'], 10, 19, 312, 56, 62, { leading: 1.08 }),
+  set(['The man who confessed to the call', 'could not have done the voice.'], 10, 19, 312, 56, 62, { leading: 1.08 }),
   ...T.flatMap(([t, s], i) => [rule(10, Y[i] - 3, 192, { thickness: .35 }), set([t], 10, Y[i], 52, 24, 48, { color: RED }), text([s], 62, Y[i] + .5, 140, H[i] - 4, 1, { size: 16.6, leading: 1.36, gap: 0 })]),
   text(P, 214, 81, 108, 182, 1, { size: 14.6, leading: 1.36, indent: true }),
   pic('n02-tyre', 216, 264, 104, 104),
   flood(10, 378, 312, 86.7, INK),
-  set(['There was one more', 'telephone call that day.'], 18, 384, 150, 50, 42, { color: CREAM, leading: 1.08 }),
+  set(['There was another', 'telephone call that day.'], 18, 384, 150, 50, 42, { color: CREAM, leading: 1.08 }),
   text(['At seven that evening, before Nagarwala came home, the telephone rang at the rest house. A policeman picked it up. A woman asked for Nagarwala, and she would not say who she was.', 'Neither would he.'], 172, 385, 142, 78, 1, { size: 20, leading: 1.36, color: CREAM }),
 ];

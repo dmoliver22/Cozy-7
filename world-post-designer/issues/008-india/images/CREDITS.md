@@ -15,7 +15,7 @@ Everything below is free in India and in the United States, or drawn by The Worl
 | 8 | n08-map (the word) | the word अंधीयउ, set as outlines, its dot in red | Rozha One, Indian Type Foundry, SIL Open Font License 1.1 (npm @fontsource/rozha-one) |
 | 10 | n10-night | the west coast of India at night with fishing boats, 25 December 2025; cropped | NASA, Expedition 74, iss074e0044675 (images-assets.nasa.gov); not subject to copyright |
 | 10 | n10-set | a television set, no maker’s mark | drawn by us |
-| 11 | n11-camp | “A Bazar in Seendhiya’s Camp”, aquatint by J. A. Atkinson after a drawing by Deen Alee; turned upright, the upper edge cropped, the yellow cast of the scan lifted evenly, its own colours | T. D. Broughton, Letters Written in a Mahratta Camp, London 1813; Wellcome Collection b22011389, Public Domain Mark |
+| 11 | n11-camp | “A Bazar in Seendhiya’s Camp”, coloured plate, J. A. Atkinson; turned upright, the upper edge cropped, the yellow cast of the scan lifted evenly, its own colours | T. D. Broughton, Letters Written in a Mahratta Camp, London 1813; Wellcome Collection b22011389, Public Domain Mark |
 | 12 | n12-rassul | Ghulam Rassul Galwan, photograph, maker not named; the plate as the scan gives it, pure black and white; specks of dust and the printed caption taken out | Servant of Sahibs, Heffer, Cambridge 1923, frontispiece; archive.org/details/dli.ernet.523542; published before 1931 |
 | 12 | n12-hand | two lines of his handwriting; specks taken out | the same book, printing of 1924, p. xviii; archive.org/details/in.ernet.dli.2015.173801 |
 | 13 | n13-bicycle | a heavy Indian roadster with a basket, pots, a folded towel, flags and a bell; in proportion | drawn by us |

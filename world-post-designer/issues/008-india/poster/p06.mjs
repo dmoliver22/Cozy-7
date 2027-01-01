@@ -12,7 +12,7 @@ const P = [
   '“I twisted my foot.”',
   'It was not always funny. One night she followed him to see where he went. He chased her home, and she bolted herself in. When she opened the door, he hit her. The next day he saw her back, and was ashamed.',
   'He had been going to read the Bible with a European. In February 1895 he was baptised in Bombay. He had not told her, and it broke their household apart: in a family like hers, nobody could eat with him now. Her brother came to break the news, and began with the faithful wives of the scriptures. She cut him short.',
-  '“I know all the scriptures. He is alive, isn’t he? Tell me that first.”',
+  '“I know all the scriptures,” she said. “He is alive, isn’t he? Tell me that first.”',
 ];
 export default [
   fol('Nagpur, in the early 1890s. A marriage in two telegrams'),
