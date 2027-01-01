@@ -16,7 +16,7 @@ const HK = [
   ['11', 'Il Post, 2019; the diary archive at Pieve Santo Stefano; l’Unità, 1986 and 2013; Martyn Lyons, 2013; Natalia Cangi, 2015.'],
   ['12', 'The words on the paintings, and the Wellcome’s records; Henry Alford, 1865.'],
   ['13', 'Primorski dnevnik, the Slovene daily of Trieste, quoting its own report of 1950; the border towns’ joint site, euro-go.eu; the girl who moved house: Alessandro Cattunar in Storicamente, 2009.'],
-  ['14', 'The notebook, shortened, as printed by F. M. Clapp in 1916; Vasari; Scappi, 1570. The feasts of June: Treccani and Il Post. The daylight: our own sum.'],
+  ['14', 'The notebook, shortened, as printed by F. M. Clapp in 1916; Vasari; Scappi, 1570; on the omelette’s name, Finestre sull’Arte. The feasts of June: Treccani and Il Post. The daylight: our own sum.'],
   ['15', 'Straparola, in the English of W. G. Waters, 1894. The board and the finger puzzle are ours.'],
   ['16', 'Ricardo Palma, 1894, who quotes Cárdenas; Cosme Bueno; a pamphlet printed in Arequipa in 1832; Clorinda Matto de Turner’s life of Zubiaga.'],
 ];
@@ -42,5 +42,5 @@ export default [
   text(['Every story comes from a record that you can look up. Some records give only one side, and some were written down long afterwards. The English is ours, except where the record itself, or the edition that we name, is in English.'], 117, 285, 205, 20, 1, { size: 14, leading: 1.3, gap: 0, indent: false }),
   ...LIST,
   text(['Pictures'], 224, YP, 98, 7, 1, { size: S, leading: LD, gap: 0, indent: false, weight: 700, color: RED }),
-  text(['4: Mundo Argentino, 1934. 5: the book of 1820, Getty Research Institute. 6 (CC BY 4.0, cropped, in one colour) and 12: Wellcome Collection, London. 10: La Domenica del Corriere and L’Illustrazione Italiana, 1902. 8, 9: the coast from Natural Earth. The chains, the card, the trousers, the bell, the smear, the stone, the crowns, Maria, the sheet, the brooms, the plates, the riddles and the wings are ours.'], 224, YP + 5.4, 98, 465 - YP - 5.4, 1, { size: S, leading: LD, gap: .3, indent: false, hyphens: false }),
+  text(['4: Mundo Argentino, 1934. 5: the book of 1820, Getty Research Institute. 6 (CC BY 4.0, cropped, in one colour) and 12: Wellcome Collection, London. 10: La Domenica del Corriere and L’Illustrazione Italiana, 1902. 8, 9: the coast from Natural Earth; Gressoney from F. Casanova’s guide, Turin. The chains, the card, the trousers, the bell, the smear, the stone, the crowns, Maria, the sheet, the brooms, the plates, the riddles and the wings are ours.'], 224, YP + 5.4, 98, 465 - YP - 5.4, 1, { size: S, leading: LD, gap: .3, indent: false, hyphens: false }),
 ];

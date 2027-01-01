@@ -18,7 +18,7 @@ The owner on the design: "the design is what makes it remarkable, and the layout
 Fixed parts of every issue: front page (p1), a page of short true stories (p3), the map across the centre spread (pp8–9), food (p14), games (p15), next month (p16). Readers mostly read 2–3, 4–5, 6–7 … as spreads.
 
 Constraints the issue must keep, so make your suggestions possible within them:
-- Pictures: only public domain, CC0/CC BY/CC BY-SA, or drawn for the paper. Old photographs only where the copyright rule of the country and the US allow (the issue's credits say which years). No flags, emblems or banknotes where the law or the colour rule forbids. The paper prints in black, one red, cream and white only. No drawn animals.
+- Pictures: only public domain, CC0/CC BY/CC BY-SA, or drawn for the paper. Old photographs only where the copyright rule of the country and the US allow (the issue's credits say which years). No flags, emblems or banknotes where the law or the colour rule forbids. Everything the paper draws or sets is in black, one red, cream and white; old paintings, documents and coloured prints keep their own colours. No drawn animals.
 - Every fact must come from a source the editor has read; suggestions to ADD facts are fine, but say they need sourcing.
 - Copy is in British English.
 

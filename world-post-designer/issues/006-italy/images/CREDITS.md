@@ -6,21 +6,22 @@ Everything below is out of copyright by age (Italy: the maker's life and seventy
 |---|---|---|---|
 | 1 | n01-chain | a chain and a padlock | drawn by us |
 | 2 | n02-days, n02-card | 743 links; the words of her card in our lettering | drawn by us |
-| 3 | n03-breeches | seven pairs of waxed breeches on a line | drawn by us |
-| 4 | n04-prison, n04-passport | the two portraits that stood side by side in Mundo Argentino, Buenos Aires, 21 November 1934, p. 70; enlarged, the screen of the old print left as it is, printed in ink and cream | archive.org/details/RevistaMundoArgentino_1244. Italian identity photographs of the 1920s, long free in Italy and in Argentina |
+| 3 | n03-breeches, n03-bell | seven pairs of waxed breeches on a line; a church bell, not a likeness of the bell of San Marco | drawn by us |
+| 4 | n04-prison, n04-passport | the two portraits that stood side by side in Mundo Argentino, Buenos Aires, 21 November 1934, p. 70; enlarged, the screen of the old print left as it is, printed in ink and cream; one white hole of the old print, in the hair of the left-hand portrait, filled from beside it | archive.org/details/RevistaMundoArgentino_1244. Italian identity photographs of the 1920s, long free in Italy and in Argentina |
 | 5 | n05-grasso | Manetto Ammannatini, the Fat Woodcarver, as imagined by an engraver in 1820; the lines only, without the stains of the paper | frontispiece of the Novella del Grasso legnajuolo, Florence 1820; Getty Research Institute, archive.org/details/novelladelgrasso00more; public domain |
 | 6 | n06-smear | four fingers of ink | drawn by us |
 | 6 | n06-column | the right edge of the sheet about the punishment of the two men; cropped, printed in ink | Wellcome Collection 1999i, CC BY 4.0: cropped and printed in one colour |
-| 7 | n07-stone | a stone and an iron beam; Maria from behind, as we imagine her; the heads of the soldiers | drawn by us |
+| 7 | n07-stone | a stone and an iron beam; the heads and shoulders of soldiers, and among them, in cream, Maria, whose face nobody knows | drawn by us |
 | 8, 9 | n08-italy, n09-italy | the coast and the land border of Italy | Natural Earth, public domain; redrawn by us |
 | 9 | n09-crown | a crown on a cushion | drawn by us |
+| 9 | n09-gressoney | Gressoney-La-Trinité, the church, the houses and the ice; a photograph by F. Casanova (so the back of the title says), cropped to the picture, printed in ink | F. Casanova, Guida illustrata della Valle d'Aosta: Gressoney, 4th edition, Turin, printed by V. Bona, leaf 77; archive.org/details/gressoneyivreapo00casa. The catalogue says 1882, which is the date of a law named on the back of the title; the book itself speaks of hotels opened in May and June 1897 and of a list to be sent out in the spring of 1898. Plain photograph, free in Italy seventy years after it was made; published before 1931 |
 | 10 | n10-strike | the strike of the piscinine, drawn from life by Achille Beltrame (1871-1945); the lower part of the picture only; bands of false colour, made by the old screen and the scanner, smoothed away | La Domenica del Corriere, 29 June 1902, front page; public domain |
 | 10 | n10-general | "The General", one of the strikers; photograph "fot. Treves", cropped | L'Illustrazione Italiana, 6 July 1902, p. 9; archive.org; public domain |
 | 11 | n11-sheet | a sheet with red bows. It is not Clelia Marchi's, which belongs to the Archivio Diaristico Nazionale | drawn by us |
 | 12 | n12-latini, -oxcart, -cart, -birth, -ernesto, -lucia, -king | seven votive paintings, 1843 to 1895 (cart and lucia have no date); colours kept, two of them (king and cart) cleared of haze; the edges of three and the top and foot of a fourth cropped | Wellcome Collection, London, works ubxcptqh, pxyfqj2j, r7apu9yc, wwtbhsje, vkuyhr72, szgu8wq5, rcu67arc, in that order; Public Domain Mark |
 | 13 | n13-brooms | brooms over a low wall | drawn by us |
 | 14 | n14-plates | eight suppers that the diary names, April to November 1555; the fifty figs are fifty | drawn by us |
-| 15 | n15-board, n15-letters | eight riddles in pictures; the letters are the paper's own | drawn by us |
+| 15 | n15-board, n15-letters | eight riddles in pictures, drawn flat; the letters are the paper's own | drawn by us |
 | 16 | n16-wings | a man under wings of twenty varas, to scale | drawn by us |
 
 No flag, emblem, coin or banknote is shown, no photograph made in Italy after 1956, and no object photographed in an Italian state or town museum.

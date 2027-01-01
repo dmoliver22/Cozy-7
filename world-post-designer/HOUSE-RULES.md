@@ -82,7 +82,7 @@ A reader who had not seen the stories scored 290 of our headlines: 71 would have
 - **Air.** Body columns are not all filled to the brim; white space is set on purpose: around headlines, between stories, inside boxes.
 - **Every issue's layouts are its own.** No two story pages share a layout, and none repeats one from the last four issues.
 - **The six regulars stay where readers expect them:** front p1, STRANGE BUT TRUE p3, THE MAP pp8–9, THE TABLE p14, GAMES p15, NEXT MONTH p16.
-- **The colour rule** for drawings: INK, RED, SOFT, PALE, SAND, CRUMB, CLAY, GRAVEL, PINK, white. No drawn animals.
+- **The colour rule** for drawings: INK, RED, SOFT, PALE, SAND, CRUMB, CLAY, GRAVEL, PINK, white. No drawn animals. (The names are those of the old Society design. In the Poster design there are four: INK, RED, CREAM and white, and mixtures of ink and cream.) **Old paintings, documents and coloured prints keep their own colours**, so an issue that holds one is printed in four-colour process; the printer is told which pages.
 
 ## Lessons of Issue 009, both looks (they hold for every issue)
 
@@ -333,3 +333,9 @@ Every tone in a drawing is a mix of the ink and the cream, or the one red. Brown
 9. **Measure the pattern of an old print before smoothing it.** Bands of false colour come from two screens laid over each other; find their width, take out that width, and leave the rest of the picture alone.
 10. **One manner of drawing in an issue:** flat and graphic, like the brooms and the plates. Soft shine looks like stock art beside an engraving.
 11. **Ask what a word means in this country and this month.** In an issue about Italy, "strikers" are footballers.
+12. **A corrected page is a new page.** Proof it whole: headline against text, numbers against each other, every margin. One round of corrections broke a headline, a number, a margin, a picture and the sense of a recipe, each on a different page.
+13. **Lay the caption, the small print and the story side by side.** A number, a name or a document that is printed twice on a page agrees with itself, or the page says why it does not. Two passports in two names need one sentence.
+14. **Every place and every great name gets half a line the first time.** "Gorizia, in the far north-east of Italy." "Boccaccio, who wrote the Decameron about 1350."
+15. **Read each page aloud and listen to the beat.** No more than a quarter of the sentences under seven words, at least three over twenty. Short ones are kept for the blows. When two are joined, the new word between them (because, so, when) is a new claim and is checked.
+16. **One hand on a page:** modelled or flat, never both. A person who cannot be drawn well becomes a silhouette, or something from the record. Never a pointed helmet or hood in a light colour: it reads as something else.
+17. **More found pictures, fewer made objects, and one view of the country in every issue.** An old guidebook has it: a valley, a street, the sea. Look for it while the stories are chosen, not after the last review. The catalogue's date of an old book is not proof; read the prices, the hotels and the back of the title.

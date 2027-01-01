@@ -30,6 +30,9 @@ if want('n05'):
 # page 6: the right edge of the old print of the execution (Wellcome Collection 1999i, CC BY 4.0)
 if want('n06'):
     a = Image.open(f'{SRC}/dl-D/w_1999i.jpg').convert('L'); c = a.crop((5170, 110, 6790, 110 + round(4900 * .9655))); c = c.resize((int(c.width * .78), int(c.height * .78)), Image.LANCZOS); save(duo(c, 48, 206, WHITE), 'n06-column')
+# page 9: Gressoney-La-Trinite, photograph by the bookseller F. Casanova in his own guide, 4th edition, Turin (printed 1897 or 1898; the catalogue's 1882 is the date of a law on its back of the title); in the paper's ink
+if want('n09'):
+    a = Image.open(f'{SRC}/dl-X/gress77.jpg').convert('L').rotate(-90, expand=True).rotate(.3, resample=Image.BICUBIC).crop((822, 268, 3794, 2478)); a = a.resize((1500, round(a.height * 1500 / a.width)), Image.LANCZOS); save(duo(a, 42, 182, CREAM, gamma=.74), 'n09-gressoney', 87)
 # page 10: La Domenica del Corriere, 29 June 1902, front page, drawn by Achille Beltrame (Google scan); the picture only, colours as printed
 if want('strike') or want('c10'):      # afterwards art/deband.py takes out the last bands: never run one without the other
     a = Image.open(f'{SRC}/dl-X/dc0398.jpg').convert('RGB').crop((172, 3590, 5625, 7935)); 
