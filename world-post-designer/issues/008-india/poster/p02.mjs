@@ -1,0 +1,29 @@
+import { fol, flood, set, text, note, pic, rule, RED, INK, CREAM } from '../../../scripts/poster-kit.mjs';
+// New Delhi, 24 May 1971. HC = Delhi High Court, 24 Nov 1971 (indiankanoon 1463941); LS71 = Lok Sabha Debates, 26 May 1971, cols. 155-168 (checked on the page images); RC = Reddy Commission, conclusions, in Committees and Commissions in India 1977, pp. 429-447 (text layer only: nothing from it stands in quotation marks here); LS72 = Lok Sabha Debates, 30 May 1972; KP = Kidwai and Patra, extract. Notes: research_notes/new-look/A, story 1.
+// Not to say: that she phoned; that it was her money; that he imitated her; that anybody was murdered; restaurant, suitcase, a trial of ten minutes; "Bar-at-law".
+const T = [
+  ['11.30', 'Ved Prakash Malhotra, chief cashier of the State Bank of India, picks up his telephone. A man says he is the Prime Minister’s secretary. She needs six million rupees for Bangladesh, and nobody may know. Malhotra hesitates. Then speak to her yourself, says the man, and a woman comes on. Malhotra believes he is talking to Indira Gandhi.'],
+  ['12.30', 'Porters carry a box out of the strong room. In it are 60,000 hundred-rupee notes, some 62 kilos of them. His colleagues ask for a receipt. He will give them one soon. He takes no guard, drives the bank’s car himself, and stops for a man in the street who knows the password. The box goes off in a taxi.'],
+  ['2.30', 'Malhotra has been to the Prime Minister’s house for his receipt, and then to parliament, where he found the real secretary. Nobody had telephoned. “I’m dead! I’m robbed!” cries Malhotra. Now he is telling the police.'],
+  ['8.00', 'Rustom Nagarwala, once an army captain, comes home to the rest house where he lives. Since lunch he has had his face shaved and his hair dyed. He is carrying a scooter tyre with 30,000 rupees in it. The police are waiting. The newspapers said that he bargained for a reward before he told them where the rest was.'],
+  ['10.30', 'All the money is back, except for 57 notes.'],
+];
+const H = [62, 62, 48, 62, 24], Y = []; H.reduce((y, h, i) => (Y[i] = y, y + h), 84);
+const P = [
+  'Three days later Nagarwala confessed. He had played a joke, he said, and done both voices. He was tried and sentenced the same day.',
+  'In parliament the Finance Minister was asked how the cashier could have known the voice. “The Prime Minister’s voice is known to every living person in this country,” he said, “because she talks in public meetings, on the radio and so on.”',
+  '“And to so many dead people also,” said Piloo Mody, from the benches opposite.',
+  'The sentence was set aside. Nagarwala was waiting for a new trial when his heart failed, on his fiftieth birthday.',
+  'In 1977 Indira Gandhi lost power, and the new government, made up of her opponents, put a judge on the case. Some said that the money had been hers, and the call too. He looked in her own account and found 150 rupees. And he was sure of two things. She had not telephoned. And Nagarwala could not have been the woman: he was no good at women’s voices.',
+  'So there was somebody else. Who, the judge could not find out.',
+];
+export default [
+  fol('New Delhi, Monday 24 May 1971'),
+  set(['One man confessed to the call.', 'But he could not do the voice.'], 10, 19, 312, 56, 62, { leading: 1.08 }),
+  ...T.flatMap(([t, s], i) => [rule(10, Y[i] - 3, 192, { thickness: .35 }), set([t], 10, Y[i], 52, 24, 48, { color: RED }), text([s], 62, Y[i] + .5, 140, H[i] - 4, 1, { size: 16.6, leading: 1.36, gap: 0 })]),
+  text(P, 214, 81, 108, 182, 1, { size: 14.6, leading: 1.36, indent: true }),
+  pic('n02-tyre', 216, 264, 104, 104),
+  flood(10, 378, 312, 86.7, INK),
+  set(['There was one more', 'telephone call that day.'], 18, 384, 150, 50, 42, { color: CREAM, leading: 1.08 }),
+  text(['At seven that evening, before Nagarwala came home, the telephone rang at the rest house. A policeman picked it up. A woman asked for Nagarwala, and she would not say who she was.', 'Neither would he.'], 172, 385, 142, 78, 1, { size: 20, leading: 1.36, color: CREAM }),
+];

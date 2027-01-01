@@ -1,0 +1,25 @@
+import { fol, set, text, note, pic, CREAM } from '../../../scripts/poster-kit.mjs';
+// Smritichitre: the diary, the poem, Pandharpur and the telegram pp. 63-66 (p. 64 on the page), "Forgive me" p. 144; the son's chapters pp. 178-182 (179, 180, 181 on the page). The empty letter: I Follow After, ch. "Our brother-in-law has sent us an offering". The son is Devdatt Narayan Tilak; his sentence is quoted, no more.
+// The telegram is given as she remembered it. The year of the reunion is open (1899 or 1900). Her words about heaven: said again and again after his death, not on her deathbed.
+const A = [
+  'For five years they lived apart, by post. He wrote almost every day. When he was too angry for words he sent her an empty sheet of paper, and she sat and cried over it. The neighbours thought there must be a secret message in it.',
+  'She did not know that he was waiting too. When a carriage passed his window at night, he got up to see whether she and the boy had come. Friends showed him a beautiful girl to marry instead. He answered with a poem. He did not want a string of stars, only that one flower.',
+  'By then she was living with his brother in Pandharpur, and the relatives gave her no peace. In the temple she told her story to an old woman whose only son had died. The old woman and her husband were moving on to another holy town, for good. Take me with you, she asked, like a daughter. They would leave the next evening. Then a telegram came, in English, with no name on it.',
+];
+const B = [
+  'A gosavi is a wandering holy man. Nobody in the house knew one, still less his father. They were still puzzling when, the next morning, her husband stood at the door.',
+  'He had been praying, he said, and was told to go. So he had wired: “Go, says Father. Coming.” But who in a telegraph office, she wrote, thinks of God, or of his messages? Twelve hours later, and she would have been gone.',
+  'He gave her until half past five to make up her mind. She went with him, and took her own kitchen and her own gods. He lived across the house and came to her table to eat. A year or so later, in her own time, she became a Christian too. They filled the house with other people’s children.',
+  'One night in 1919 he woke her at three. “I have given you a great deal of trouble until today,” he said. “Forgive me.” Soon afterwards he died. When I meet him in heaven, she used to say, the first thing I shall do is quarrel with him, and properly.',
+  'She wrote it all down. She could hardly manage a pen, a playwright told a packed theatre in 1935: much of the book was written with the end of a matchstick.',
+  'That winter she had influenza. Her son told her to rest, and she promised. At nine that evening the children came running: Grandmother had gone to the pictures! He was so angry that for a day he did not speak to her. When he did, she told him that she had been again last night.',
+  'The fever came back that same night, and she died of it. “Just as Mother felt like quarrelling with Papa,” he wrote, “so today I feel like quarrelling with her.”',
+];
+export default [
+  fol('Pandharpur, about 1899'),
+  pic('n07-pool', 0, 18, 322, 447, { fold: true }),
+  text(A, 10, 22, 206, 150, 2, { size: 17.6, leading: 1.37, indent: true, gutter: 7 }),
+  note(['A letter from her husband'], 226, 154, 90, 8, { size: 11.5, align: 'center' }),
+  set(['“Gosavi’s father coming.”'], 16, 201, 300, 40, 77, { color: CREAM, align: 'center', leading: 1.06 }),
+  text(B, 22, 243, 290, 214, 3, { size: 19.4, leading: 1.36, indent: true, gutter: 8, color: CREAM }),
+];
