@@ -249,3 +249,6 @@ KNOWN: on the Australian Memory of the World register (2017), often retold. Reco
 3. Does Bugg's petition survive in her own handwriting?
 4. Matters: one leaflet must survive somewhere (London Museum, LSE Women's Library). Colour, words, size?
 5. Where exactly does the lent grille hang in Adelaide, and how large is it?
+
+---
+Editor's note, 1 January 2027: the fountain. Queensland Heritage Register 600421 (host outside our network; wording seen only in a search extract): "drinking-fountain memorial", public subscription 1885, built 1886, designed by Ernest Greenway, 165 pounds. Monument Australia (also by search) gives 25 February 1886. Printed on page 11 as "In 1886 the town of Cooktown put up a monument to Mary Watson. It is a drinking fountain."
