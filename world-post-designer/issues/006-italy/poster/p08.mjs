@@ -2,9 +2,9 @@ import { fol, flood, set, text, note, pic, INK, CREAM, RED } from '../../../scri
 import { voices, nums } from './n08-voices.mjs';
 // Sources: see n08-voices.mjs. Papanti's own words: his preface, pp. vii-ix.
 export default [
-  fol('Eleven towns, one sentence'),
+  fol('One lazy king, and how to wake him'),
   flood(10, 18, 322, 447, CREAM, { fold: true }), pic('n08-italy', 10, 18, 322, 447, { fold: true }),
-  set(['One lazy king.'], 18, 23, 304, 26, 62.5, { color: INK }),
+  set(['Eleven Italian towns, one sentence.'], 18, 24, 304, 26, 56, { color: INK }),
   ...voices(8), ...nums(8),
   text(['It began in Livorno. Giovanni Papanti, who collected books, asked people all over the country. Priests, doctors and lawyers answered him. Others refused. Their dialect, they thought, was “so ugly that it should not be let loose in the world”.'], 18, 180, 172, 52, 1, { size: 17, leading: 1.31, indent: false, hyphens: false }),
 ];

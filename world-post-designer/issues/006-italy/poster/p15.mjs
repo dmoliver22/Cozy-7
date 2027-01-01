@@ -1,7 +1,6 @@
 import { fol, flood, set, text, note, pic, rule, INK, CREAM, RED, WHITE } from '../../../scripts/poster-kit.mjs';
 // Riddles: G. F. Straparola, Le piacevoli notti, Venice 1550, as put into English verse by W. G. Waters, The Nights of Straparola, London 1894, I (read): pigeons, night 1, Arianna; blacksmith, night 1, Cateruzza; linen, night 2, Lionora. Each answer stands in the book.
-// The Verona riddle: Treccani, "Indovinello veronese" (read): 8th or 9th century, found in 1924 by Luigi Schiaparelli. English ours; "se pareba" is translated in different ways. Not to say: the oldest Italian (argued about).
-// The board and the finger puzzle are our own. Puzzle run by script over every possibility: one answer (Renzo 3, 4, 5; Lucia 1, 5, 3). Renzo and Lucia are the lovers in Manzoni's The Betrothed, where two men play morra in an inn (ch. 7).
+// The board and the finger puzzle are our own. Puzzle run by script over every possibility, with the two totals and the own-hand rule only: one answer (Renzo 3, 4, 5; Lucia 1, 5, 3). Renzo and Lucia are the lovers in Manzoni's The Betrothed, where two men play morra in an inn (ch. 7).
 const T = { size: 14.6, leading: 1.31, gap: 0, hyphens: false }, V = { ...T, size: 14.2, indent: false }, BY = 272;
 const CELL = ['VERONA', '', '', '', '', '', '', ''], N = [6, 6, 4, 4, 7, 7, 10, 8];
 export default [
@@ -15,13 +14,13 @@ export default [
   flood(212, 18, 110, 236, RED),
   set(['Ten fingers,', 'two voices'], 218, 22, 100, 37, 42, { color: WHITE, leading: 1.1 }),
   text(['Morra needs no cards and no board. Two people each throw out one hand, with one to five fingers. At the same moment both shout a number: their guess at all the fingers on the two hands. Right guess, one point. Both right or both wrong: no point, go on, louder.',
-    'Renzo and Lucia play three rounds. In the second and the third neither of them repeats a number of fingers that they have shown before.'], 218, 61, 99, 82, 1, { ...T, size: 15.2, color: WHITE }),
-  ...[['1', 'Seven!', 'Six!', 'Nobody'], ['2', 'Five!', 'Nine!', 'Lucia'], ['3', 'Eight!', 'Seven!', 'Renzo']].flatMap((r, i) => { const y = 152 + i * 12.5; return [rule(218, y - 1.6, 98, { thickness: .4, color: WHITE }), ...r.map((t, j) => set([t], [218, 230, 259, 288][j], y, [10, 28, 28, 29][j], 10, 21, { color: WHITE }))]; }),
-  ...['Renzo shouts', 'Lucia shouts', 'Who wins'].map((t, j) => note(t, [230, 259, 288][j], 144.5, 29, 6, { size: 10.2, color: WHITE })),
-  rule(218, 187.9, 98, { thickness: .4, color: WHITE }),
-  text(['In the three rounds together Renzo showed twelve fingers, and Lucia nine. Neither ever shouted a number that their own hand made impossible.', 'What did each hand show?'], 218, 190.5, 99, 42, 1, { ...T, size: 15.2, color: WHITE }),
+    'Renzo and Lucia play three rounds. They play well: nobody shouts a number that their own hand makes impossible. With one finger out, you never shout seven.'], 218, 61, 99, 92, 1, { ...T, size: 15.2, color: WHITE }),
+  ...[['1', 'Seven!', 'Six!', 'Nobody'], ['2', 'Five!', 'Nine!', 'Lucia'], ['3', 'Eight!', 'Seven!', 'Renzo']].flatMap((r, i) => { const y = 161.5 + i * 12.5; return [rule(218, y - 1.6, 98, { thickness: .4, color: WHITE }), ...r.map((t, j) => set([t], [218, 230, 259, 288][j], y, [10, 28, 28, 29][j], 10, 21, { color: WHITE }))]; }),
+  ...['Renzo shouts', 'Lucia shouts', 'Who wins'].map((t, j) => note(t, [230, 259, 288][j], 154, 29, 6, { size: 10.2, color: WHITE })),
+  rule(218, 197.4, 98, { thickness: .4, color: WHITE }),
+  text(['In the three rounds together Renzo showed twelve fingers, and Lucia nine.', 'What did each hand show?'], 218, 200, 99, 30, 1, { ...T, size: 15.2, color: WHITE }),
   text(['They are named after the lovers in Manzoni’s novel “The Betrothed”. In it two men play morra at an inn.'], 218, 234, 98, 19, 1, { ...T, size: 12.6, color: WHITE, indent: false }),
-  set(['Say what you see, out loud. You will be in Italy.'], 10, 241, 200, 13, 27, {}),
+  set(['There is a name in every picture. Read it out loud.'], 10, 241, 200, 13, 27, {}),
   note('Seven towns and a painter. Number 1 is VER on A: VERONA. The figure is how many letters to find. Two of the eight are in this paper.', 10, 256, 312, 8, { size: 12 }),
   pic('n15-board', 10, BY - 7, 312, 164), pic('n15-letters', 10, BY - 7, 312, 164),
   ...N.flatMap((n, i) => { const x = 10 + (i % 4) * 78, y = BY - 7 + Math.floor(i / 4) * 82; return [note(String(i + 1), x + 2.6, y + 2.2, 8, 7, { size: 13, color: (i % 4 + Math.floor(i / 4)) % 2 ? RED : WHITE })]; }),

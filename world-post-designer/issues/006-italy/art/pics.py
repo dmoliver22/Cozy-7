@@ -26,7 +26,10 @@ if want('n06'):
     a = Image.open(f'{SRC}/dl-D/w_1999i.jpg').convert('L'); c = a.crop((5170, 110, 6790, 110 + round(4900 * .9655))); c = c.resize((int(c.width * .78), int(c.height * .78)), Image.LANCZOS); save(duo(c, 48, 206, WHITE), 'n06-column')
 # page 10: La Domenica del Corriere, 29 June 1902, front page, drawn by Achille Beltrame (Google scan); the picture only, colours as printed
 if want('n10') or want('c10'):
-    a = Image.open(f'{SRC}/dl-X/dc0398.jpg').convert('RGB').crop((172, 3590, 5625, 7935)); a = a.resize((3000, round(a.height * 3000 / a.width)), Image.LANCZOS); save(a, 'n10-strike', 88)
+    a = Image.open(f'{SRC}/dl-X/dc0398.jpg').convert('RGB').crop((172, 3590, 5625, 7935)); 
+    from scipy.ndimage import gaussian_filter as gf, median_filter   # the coloured screen of 1902 would shimmer through the screen of our own press: the colour is smoothed, the drawn line is kept
+    Y, B, R = [np.asarray(c, float) for c in a.convert('YCbCr').split()]; B, R = (gf(median_filter(c, 9), 7) for c in (B, R)); s = gf(Y, 2.6); e = np.clip((gf(np.abs(Y - gf(Y, 9)), 5) - 16) / 22, 0, 1); dark = np.clip((105 - gf(Y, 1.3)) / 55, 0, 1); k = np.clip(.15 + .5 * e + .6 * dark, 0, 1); Y = k * gf(Y, 1.1) + (1 - k) * s
+    a = Image.merge('YCbCr', [Image.fromarray(np.clip(c, 0, 255).round().astype('uint8')) for c in (Y, B, R)]).convert('RGB'); a = a.resize((3000, round(a.height * 3000 / a.width)), Image.LANCZOS).filter(ImageFilter.UnsharpMask(1.6, 70, 2)); save(a, 'n10-strike', 90)
 # page 10: the strike of the errand girls, L'Illustrazione Italiana, 6 July 1902, pp. 8-10 (Internet Archive); photographs "fot. Treves", drawings R. Salvadori; enlarged, the screen of the old print left as it is
 if want('n10'):
     def page(n):

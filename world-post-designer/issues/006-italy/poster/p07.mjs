@@ -14,7 +14,7 @@ const N = 'Francesco Petrarca to Cardinal Giovanni Colonna, 23 November 1343; sh
 export default [
   fol('Pozzuoli, near Naples, 1343. A woman called Maria.'),
   pic('n07-stone', 10, 18, 312, 447),
-  set(['The soldiers came to test', 'her strength. She let them', 'all go first.'], 18, 199, 296, 76, 63, { color: CREAM, leading: 1.07 }),
+  set(['She let the soldiers', 'throw the stone first.', 'All of them.'], 18, 198, 296, 77, 66, { color: CREAM, leading: 1.07 }),
   set(['The poet Petrarch climbed the hill with them. This is what he wrote.'], 18, 275, 296, 9, 20, { color: CREAM }),
   text(P, 18, 288, 296, 98, 4, { size: 13.5, leading: 1.3, indent: true, color: CREAM, gutter: 6 }),
   note(N, 18, 25, 64, 66, { size: 10.5, color: CREAM }),

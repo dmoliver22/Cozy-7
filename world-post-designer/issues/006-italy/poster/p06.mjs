@@ -17,7 +17,7 @@ const P = [
 export default [
   fol('Milan, 1630. In the middle of a plague.'),
   pic('n06-smear', 10, 19, 312, 70),
-  set(['She saw a man wipe', 'his hand on a wall.', 'Two men died of it.'], 10, 95, 184, 72, 62, { leading: 1.07 }),
+  set(['He wiped his hand on a', 'wall. A woman saw him.', 'Two men were executed.'], 10, 101.5, 187, 64, 52, { leading: 1.07 }),
   text(P, 10, 172, 181, 286, 2, { size: 14.8, leading: 1.335, indent: true, gutter: 7 }),
   pic('n06-column', 200, 96, 122, 122 * 3822 / 1263 * .9655),
   note('The column and the sentence, on a sheet that was printed to make people hate the two men. Detail. Wellcome Collection, CC BY 4.0.', 200, 455, 122, 10, { size: 9.4 }),

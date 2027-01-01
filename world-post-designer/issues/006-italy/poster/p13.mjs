@@ -13,7 +13,7 @@ const P = [
 ];
 export default [
   fol('Gorizia, 13 August 1950. A Sunday.'),
-  set(['One Sunday they burst through', 'the border, hugged their', 'families and bought brooms.'], 10, 21, 312, 78, 63, { leading: 1.07 }),
+  set(['One Sunday a crowd from Yugoslavia', 'burst into Italy, hugged their', 'families and bought brooms.'], 10, 22, 312, 76, 58.5, { leading: 1.07 }),
   pic('n13-brooms', 10, 96, 312, 262),
   text(P, 10, 364, 312, 96, 4, { size: 12.9, leading: 1.3, indent: true, gutter: 6 }),
 ];

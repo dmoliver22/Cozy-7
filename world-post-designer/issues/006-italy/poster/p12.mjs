@@ -7,9 +7,9 @@ const LH = R(2000, 1443, 196);
 export default [
   fol('Rome, mostly. Thank-you letters, in oil.'),
   flood(10, 18, 312, 447, RED),
-  set(['They should have died.', 'They hired a painter instead.'], 18, 24, 296, 46, 57, { color: CREAM, leading: 1.06 }),
+  set(['Would you pay a painter to paint', 'the worst moment of your life?'], 18, 24, 296, 46, 57, { color: CREAM, leading: 1.06 }),
   ...f('n12-latini', 19.3, 75, 196, LH),
-  cap(['Rome, 28 August 1895. Clemente Latini, aged 35, is at work on a bridge over the Tiber. In the middle of the picture he is still in the air. Nobody on the bridge seems to have noticed. Somebody has glued a letter to the painting. It says that he crashed on to the barges, broke a leg and a good deal else, and was carried off on a bier.', '“And now,” it says, “he finds himself perfectly in health.”', 'If you thought that heaven had saved you, this is what you did. You had the worst moment of your life painted, and hung it up in church. P.G.R. stands for per grazia ricevuta: for grace received.'], 18, 220, 198.6, 47, 2),
+  cap(['Rome, 28 August 1895. Clemente Latini, aged 35, is at work on a bridge over the Tiber. In the middle of the picture he is still in the air. Nobody on the bridge seems to have noticed. Somebody has glued a letter to the painting. It says that he crashed on to the barges, broke a leg and a good deal else, and was carried off on a bier.', '“And now,” it says, “he finds himself perfectly in health.”', 'If you thought that heaven had saved you, this was how you said thank you. The picture hung in church, for everybody to see. P.G.R. stands for per grazia ricevuta: for grace received.'], 18, 220, 198.6, 47, 2),
   ...f('n12-oxcart', 224.7, 75, 88, R(1000, 996, 88)),
   cap('8 January 1848. A boy lies between a gig and a hay cart in Via Tordinona. His hat has rolled under the gig.', 223.4, 166, 90.6, 17),
   ...f('n12-cart', 224.7, 189, 88, R(1000, 614, 88)),

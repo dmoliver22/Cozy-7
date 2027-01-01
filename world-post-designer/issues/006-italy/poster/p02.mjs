@@ -24,7 +24,7 @@ export default [
   ev('Easter 1989: the photograph', 150, 451.6, 82, { align: 'center' }),
   ev('14 June 1989: her chain', 22, 451.6, 70),
   ev(['Christmas', '1989:', 'the trap'], 17.5, 86.5, 24, { h: 15 }),
-  set(['She sat down in the village square,', 'with a chain like her son’s.'], 20, 40, 292, 50, 47.5, { align: 'center', leading: 1.12 }),
+  set(['Kidnappers chained up her son. So she', 'put on a chain and came to find him.'], 20, 40, 292, 50, 47.5, { align: 'center', leading: 1.12 }),
   pic('n02-card', 73, 92, 186, 186 * 84 / 196, { }),
   note('“My son has been chained like this for 510 days.” Her card, in our lettering. The true count was 513.', 66, 173.5, 200, 12, { size: 11, align: 'center' }),
   text(P, 24, 187, 284, 251, 4, { size: 16.2, leading: 1.335, indent: true, gap: 0, gutter: 6 }),
