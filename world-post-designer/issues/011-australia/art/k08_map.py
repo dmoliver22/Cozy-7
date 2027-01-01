@@ -35,7 +35,7 @@ deep = Polygon()
 for rings in shp(SHELF):
     for k in rings: deep = deep.symmetric_difference(Polygon(k).buffer(0).intersection(W))
 sh = unary_union([q for q in polys(W.difference(deep)) if q.contains(Point(134, -24)) or q.intersects(Point(146.5, -42).buffer(.2))])
-shelf = tf(pj, sh); shelf = unary_union([Polygon(q.exterior, [h for h in q.interiors if Polygon(h).area > 45]) for q in polys(shelf)]); sheet = sbox(0, 0, 644, 447)
+shelf = tf(pj, sh); shelf = unary_union([Polygon(q.exterior, [h for h in q.interiors if Polygon(h).area > 45]) for q in polys(shelf)]).buffer(-.08, join_style=2).buffer(.08, join_style=2); sheet = sbox(0, 0, 644, 447)
 print('shelf', [round(v) for v in shelf.bounds], 'Australia', [round(v) for v in max(land, key=lambda t: t[1].area if t[0].centroid.y < -12 else 0)[1].bounds])
 def mine(q): c = q.centroid; return (c.y < -10.75 and not (c.x > 147 and c.y > -12)) or (c.y < -9.15 and 141.5 < c.x < 144.6)           # Australia and its islands; the rest is New Guinea, Timor and their neighbours
 au = unary_union([g for q, g in land if mine(q) and q.intersects(sh.buffer(.6))]); other = unary_union([g for q, g in land if not mine(q)])
@@ -49,7 +49,7 @@ print({k: (round(x), round(y)) for k, (x, y) in P.items()})
 C = {k: pt(*v) for k, v in dict(Perth=(115.86, -31.95), Darwin=(130.84, -12.46), Brisbane=(153.03, -27.47), Sydney=(151.21, -33.87), Melbourne=(144.96, -37.81), Adelaide=(138.60, -34.93)).items()}
 print({k: (round(x, 1), round(y, 1)) for k, (x, y) in C.items()})
 o += [circ(x, y, 1.15, CREAM) for x, y in C.values()]
-a, b = (302, 356.5), P['ngurunderi']; o.append(f'<path d="M{a[0]} {a[1]} L{b[0]:.1f} {b[1]:.1f}" stroke="{INK}" stroke-width=".45"/>')     # story 9 stands on the other page: a line leads to its number
+a, b = (267, 356), P['ngurunderi']; o.append(f'<path d="M{a[0]} {a[1]} L{b[0]:.1f} {b[1]:.1f}" stroke="{INK}" stroke-width=".45"/>')     # story 9 stands on the other page: a line leads to its number
 o += [circ(x, y, 5.1, mix(1), INK, .5) for x, y in P.values()]
 body = ''.join(o)
 for nm, x in (('k08-map', 0), ('k09-map', 322)):

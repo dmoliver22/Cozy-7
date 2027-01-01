@@ -21,7 +21,7 @@ def strip(pts,w):                                                               
     P(line(L+Rr[::-1])+'Z',C,I,7); P(line(A),'none',R,30); P(line(B),'none',R,13)
 r0=92; pts=[(X-r0-10*math.sin(d/60),190+d) for d in range(330,0,-14)]+[(X-r0*math.cos(a/12*math.pi),190-r0*math.sin(a/12*math.pi)) for a in range(13)]+[(X+r0+12*math.sin(d/52),190+d) for d in range(14,262,14)]
 strip(pts,54)
-P(f'M{X} 6 L{X+13} 120 L{X-13} 120Z',C,I,5)
+s.append(f'<ellipse cx="{X}" cy="106" rx="25" ry="11" fill="{I}"/>'); P(f'M{X} 4 L{X+13} 104 Q{X} 114 {X-13} 104Z',C)          # the point comes out through a hole in the rasher
 # the cutlets
 for i,(y,w,h) in enumerate(((590,112,150),(790,128,158),(1000,106,150),(1205,124,160),(1415,114,150))):
     a=random.uniform(-7,7)
@@ -36,6 +36,7 @@ for i,(y,w,h) in enumerate(((590,112,150),(790,128,158),(1000,106,150),(1205,124
 def tear(x,y,r): P(f'M{x} {y-r*2.1} C{x+r*.35} {y-r*1.1} {x+r} {y-r*.5} {x+r} {y+r*.15} C{x+r} {y+r*.9} {x+r*.5} {y+r*1.2} {x} {y+r*1.2} C{x-r*.5} {y+r*1.2} {x-r} {y+r*.9} {x-r} {y+r*.15} C{x-r} {y-r*.5} {x-r*.35} {y-r*1.1} {x} {y-r*2.1}Z',C)
 for x,y,r in ((X+112,520,17),(X-162,790,14),(X+165,760,17),(X+150,1040,14),(X-150,1100,17),(X-162,1370,13),(X+160,1330,15),(X-70,1680,17),(X+62,1760,14),(X-58,1900,13)): tear(x,y,r)
 # the fire
+P('M20 4125 H520 V4200 H20Z',I)
 def flame(x,b,w,h,f,l=0): P(f'M{x-w} {b} C{x-w*1.25} {b-h*.34} {x-w*.35+l*.4} {b-h*.42} {x-w*.3+l*.6} {b-h*.66} C{x-w*.2+l*.8} {b-h*.8} {x+l} {b-h*.9} {x+l*1.1} {b-h} C{x+w*.5+l*.7} {b-h*.78} {x+w*.75+l*.5} {b-h*.56} {x+w*.55+l*.3} {b-h*.42} C{x+w*1.3} {b-h*.34} {x+w*1.2} {b-h*.12} {x+w} {b}Z',f)
 for x,w,h,l in ((120,105,560,26),(255,130,900,50),(395,110,640,46)): flame(x,4130,w,h,I,l)
 for x,w,h,l in ((130,70,360,18),(262,88,610,34),(388,72,410,30)): flame(x,4130,w,h,C,l)

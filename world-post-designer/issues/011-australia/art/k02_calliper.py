@@ -24,7 +24,7 @@ it.append(f'<rect x="{bx0}" y="{by}" width="{bx1-bx0}" height="{bh}" rx="3" fill
 for x in (bx0+7,bx0+9.4,bx1-7,bx1-9.4): it.append(f'<rect x="{x-.45}" y="{by}" width=".9" height="{bh}" fill="{CREAM}"/>')
 # arms, bar, hinge
 for s in (-1,1): it.append(f'<path d="{arm(s)}" fill="{INK}"/>')
-for s in (-1,1): it.append(f'<circle cx="{64+s*53.2}" cy="{by+bh/2}" r="4.1" fill="{INK}"/>')
+for s in (-1,1): it.append(f'<circle cx="{64+s*54.3}" cy="{by+bh/2-2}" r="5.2" fill="{INK}"/>')
 # the curved scale across the arms, with its marks
 it.append(f'<path d="M14 72 Q64 52 114 72 L112.6 79.5 Q64 59.5 15.4 79.5Z" fill="{INK}"/>')
 for i in range(1,40):

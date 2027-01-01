@@ -62,3 +62,9 @@ It passes: 8 overall, no page under 7. Page 13 stood exactly on 7. Everything th
 **The cover line.** Review 1 had asked for "the same books" and was not answered, which was a mistake. Three cold readers preferred "their books", but it says more than we know: he had read Spencer and Gillen, who did not measure him. The cover now says: "He had read the same books they had." The three readings are in cold-read-7.md.
 
 **Page 6.** The headline is now "One miner did not come up. So they knocked." The reviewer's own line ("Nine knocks asked …") pulled readers in but made them stop at "knocks asked".
+
+## Fact check 4 and the eye check
+
+Fact check 4 found nothing wrong, three statements that said too much and four unclear ones. Corrected: the three men spoke on 1 December, one day after they found the two (page 5; three earlier checks had missed it); the trade was one reason for stopping the boats, not the only one; the houses in the print of 1846 are "houses like these"; Mansyur was taken into the Yirritja family; the cover line. The sentence on the sea 7,000 years ago stays: it was checked by a search of the literature (Lewis and others, 2008 and 2013), not in a source on disk.
+
+The eye check found no fault that must be mended and about forty small ones. Mended: the W on white paper and the crowded titles on the map, the line from story 9, the y tails on page 3, letters against the steps on page 4, the red bar and the names on page 5, a book title's calliper, the point of the stick, the seal without a chain, its number, the frilled shirt and the steaming cup (both led players astray), the columns on page 16, and others. **Left:** scuffs and scratches of 1907 on the photographs; single short words at the ends of paragraphs; the specks of old type on page 16. The checker solved all twelve words of the thieves' letter without seeing the answers.

@@ -15,7 +15,7 @@ export default [
   fol('Western Victoria, about 1835 to 1881'),
   flood(10, 18, 312, 447, INK),
   set('1,000', 15, 14, 168, 88, 226, { color: CREAM, leading: 1 }),
-  set(['people came when', 'the chief called.', 'He lived to see', 'only 4 remain.'], 184, 24, 134, 84, 49.5, { color: CREAM, leading: 1.1 }),
+  set(['people came when', 'the chief called.', 'He lived to see', 'only 4 remain.'], 181, 24, 137, 84, 49.5, { color: CREAM, leading: 1.1 }),
   pic('k12-chief', 18, 112, 155, 196),
   note(['Kaawirn Kuunawarn, chief of the Kirrae Wuurong. His name means Hissing Swan. From James Dawson’s book, Australian Aborigines, 1881. We have kept Dawson’s spelling.'], 18, 311, 155, 20, { size: 11.6, color: CREAM }),
   text(T, 181, 110, 133, 226, 1, { size: 15.1, leading: 1.35, color: CREAM }),

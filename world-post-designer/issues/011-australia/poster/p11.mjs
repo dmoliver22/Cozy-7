@@ -7,7 +7,7 @@ const T = [
   'She found the iron tank that sea cucumbers were boiled in. It was half of a ship’s water tank, 130 centimetres long. All three got in and rowed it out to sea.',
   'For days they drifted over the Great Barrier Reef. They landed on one island after another, and on none of them could they find water. She had left her diary in the house, so she wrote on loose sheets. This is the last one. Even the month is wrong. It is October, and she writes September.',
   'All three died of thirst.',
-  'The colonists took revenge. In the words of the State Library of Queensland, there were attacks “on Aboriginal people in the area, resulting in numerous deaths”. No official count is known. So people were killed for the death of a woman whom nobody had killed.',
+  'The colonists took revenge. In the words of the State Library of Queensland, there were attacks “on Aboriginal people in the area, resulting in numerous deaths”. How many is not known. So people were killed for the death of a woman whom nobody had killed.',
   'The tank is in a museum now. In 1886 the town of Cooktown put up a monument to Mary Watson. It is a drinking fountain.',
 ];
 export default [

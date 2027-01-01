@@ -16,15 +16,15 @@ const T = [
 export default [
   fol('Bonnievale, Western Australia, March 1907'),
   pic('k07-five', 10, 18, 230, 184),
-  set(['“Give me', 'a big hammer,', 'and tobacco—', 'in a bottle,', 'because', 'otherwise it', 'would be', 'all wet.”'], 246, 17, 76, 112, 36.5, { leading: 1.07 }),
+  set(['“Give me', 'a big hammer,', 'and tobacco –', 'in a bottle,', 'because', 'otherwise it', 'would be', 'all wet.”'], 246, 17, 76, 112, 36.5, { leading: 1.07 }),
   note(['Modesto Varischetti, in a letter from the flooded mine'], 246, 130, 76, 13, { size: 11.6, weight: 700, color: INK }),
   pic('k07-section', 246, 144.5, 76, 31),
   note('Level 9', 248, 147.5, 30, 6, { size: 11, weight: 700 }),
   note('He was here', 265, 158.8, 40, 6, { size: 11, weight: 700, color: CREAM }),
   note('Level 10', 248, 167.4, 30, 6, { size: 11, weight: 700, color: CREAM }),
-  note(['Red is water. Not to scale. In the photograph, from the left: the divers John Curtis and Tom Hearne; the inspector of mines; the diver Frank Hughes; his helper. State Library of Western Australia, 1907.'], 246, 176.6, 76, 27, { size: 10.6, color: INK }),
+  note(['Red is water. Not to scale. In the photograph, from the left: the divers John Curtis and Tom Hearne; the inspector of mines; the diver Frank Hughes; his helper. State Library of Western Australia, 1907.'], 246, 177, 76, 27, { size: 10.6, color: INK }),
   set('Knock knock knock knock knock knock knock knock knock knock', 10, 212, 312, 17, 33.4, { color: RED }),
   set(['“I shook hands with him …', 'but could not see his face.”'], 10, 229, 312, 64, 77, { color: RED, leading: 1.08 }),
-  note('Varischetti, on the diver who found him', 10, 286.5, 200, 7, { size: 11.6, weight: 700 }),
+  note('Varischetti, on the diver who found him', 10, 287.8, 200, 6.6, { size: 11.6, weight: 700 }),
   text(T, 10, 295, 312, 170, 4, { size: 15.25, leading: 1.355, gutter: 6 }),
 ];

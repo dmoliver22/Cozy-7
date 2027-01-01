@@ -32,7 +32,7 @@ def stone(x,y,r,f):
     n=random.choice((5,6,7)); import math
     p=[(x+r*random.uniform(.78,1.12)*math.cos(6.283*i/n+.4),y+r*.74*random.uniform(.8,1.1)*math.sin(6.283*i/n+.4)) for i in range(n)]
     return '<path d="M'+' L'.join(f'{a:.0f} {b:.0f}' for a,b in p)+f'Z" fill="{f}" stroke="{I}" stroke-width="5" stroke-linejoin="round"/>'
-rows=[(372,300,560,9),(408,210,660,14),(446,110,760,18),(486,30,840,22)]
+rows=[(372,300,560,9),(408,210,660,14),(446,110,760,18),(482,48,812,21)]
 for y,a_,b_,n in rows:
     for i in range(n): s.append(stone(a_+(b_-a_)*i/(n-1)+random.uniform(-8,8),y+random.uniform(-8,8),random.uniform(26,36),random.choice((C,C,M,C))))
 s.append('</svg>'); open(O+'k03-dummy.svg','w').write(''.join(s))
