@@ -14,20 +14,24 @@ def want(n): return not only or n in only
 if want('n04'):
     a = Image.open(f'{SRC}/dl-X/ma_0068.jpg').convert('L')
     for name, box, ang in (('n04-prison', (1456, 1458, 2054, 2072), -.35), ('n04-passport', (2140, 820, 2734, 1430), -.5)):
-        c = a.crop(box); c = c.resize((c.width * 2, c.height * 2), Image.LANCZOS); save(duo(c, 62, 205), name, 86)
+        c = a.crop(box); c = c.resize((c.width * 2, c.height * 2), Image.LANCZOS); 
+        if name == 'n04-prison':                                        # one white hole in the old print, in the hair: filled with the hair beside it
+            f = np.asarray(c).copy(); h_, w_ = f.shape; cy, cx = int(.0645 * h_), int(.3525 * w_); R_ = 20; yy, xx = np.mgrid[-R_:R_ + 1, -R_:R_ + 1]; m = np.clip((R_ - np.hypot(yy, xx)) / 7, 0, 1); p_ = f[cy - R_:cy + R_ + 1, cx - R_:cx + R_ + 1].astype(float); q_ = f[cy + 24:cy + 24 + 2 * R_ + 1, cx - R_ - 14:cx + R_ + 1 - 14].astype(float); f[cy - R_:cy + R_ + 1, cx - R_:cx + R_ + 1] = (p_ * (1 - m) + q_ * m).round().astype(np.uint8); c = Image.fromarray(f)
+        save(duo(c, 62, 205), name, 86)
 # page 5: the frontispiece of the Novella, Florence 1820 (Getty copy); the lines only, without the stains of the paper
 if want('n05'):
     g = Image.open(f'{SRC}/dl-X/grasso6.jpg').convert('L').crop((350, 640, 3060, 3470)); f = np.asarray(g, float)
     small = g.resize((g.width // 8, g.height // 8), Image.BOX); bg = small.filter(ImageFilter.MaxFilter(15)).filter(ImageFilter.GaussianBlur(7)).resize(g.size, Image.BICUBIC)      # the paper, without the lines
     n = Image.fromarray(np.clip(f / np.maximum(np.asarray(bg, float), 90) * 235, 0, 255).astype(np.uint8)); n = n.resize((n.width * 5 // 4, n.height * 5 // 4), Image.LANCZOS)
     from scipy import ndimage as nd      # dust: anything small that stands alone, away from the drawing, goes
-    a = np.asarray(n).astype(float); ink = a < 150; lab, k = nd.label(nd.binary_dilation(ink, iterations=9)); size = nd.sum(ink, lab, range(k + 1)); alone = (size < 1500)[lab] & (lab > 0); a[alone | (lab == 0)] = 255; a = a[:int(a.shape[0] * .968)]
+    a = np.asarray(n).astype(float); ink = a < 150; lab, k = nd.label(nd.binary_dilation(ink, iterations=9)); size = nd.sum(ink, lab, range(k + 1)); alone = (size < 1500)[lab] & (lab > 0); from PIL import ImageDraw; kp = Image.new('L', n.size, 0); ImageDraw.Draw(kp).polygon([((x - 350) * 1.25, (y - 640) * 1.25) for x, y in ((1180, 1180), (1225, 960), (1330, 838), (1540, 712), (1690, 685), (2010, 678), (2230, 810), (2380, 1150))], fill=255); cap = np.asarray(kp) > 0      # the dotted line of the cap is not dust
+    a[(alone | (lab == 0)) & ~cap] = 255; a = a[:int(a.shape[0] * .968)]
     save(duo(a, 84, 184, WHITE), 'n05-grasso', 86)
 # page 6: the right edge of the old print of the execution (Wellcome Collection 1999i, CC BY 4.0)
 if want('n06'):
     a = Image.open(f'{SRC}/dl-D/w_1999i.jpg').convert('L'); c = a.crop((5170, 110, 6790, 110 + round(4900 * .9655))); c = c.resize((int(c.width * .78), int(c.height * .78)), Image.LANCZOS); save(duo(c, 48, 206, WHITE), 'n06-column')
 # page 10: La Domenica del Corriere, 29 June 1902, front page, drawn by Achille Beltrame (Google scan); the picture only, colours as printed
-if want('n10') or want('c10'):
+if want('strike') or want('c10'):      # afterwards art/deband.py takes out the last bands: never run one without the other
     a = Image.open(f'{SRC}/dl-X/dc0398.jpg').convert('RGB').crop((172, 3590, 5625, 7935)); 
     from scipy.ndimage import gaussian_filter as gf, median_filter, uniform_filter as uf   # the coloured screen of 1902 and the scanner made bands of colour, 40 to 80 px wide: the colour is smoothed inside each shape and not across its edge; the drawn line is kept
     Y, B, R = [np.asarray(c, float) for c in a.convert('YCbCr').split()]
@@ -44,7 +48,7 @@ if want('n10'):
         g = Image.open(f'{SRC}/dl-E/ill27/RAV0070589_1902_00027_0{n}.jpg').convert('RGB').split()[1]; f = np.asarray(g, float); bg = np.asarray(g.resize((g.width // 12, g.height // 12), Image.BOX).filter(ImageFilter.MaxFilter(41)).filter(ImageFilter.GaussianBlur(14)).resize(g.size, Image.BICUBIC), float)
         return Image.fromarray(np.clip(f / bg * 240, 0, 255).astype(np.uint8))
     P = {n: page(n) for n in ('08', '09', '10')}
-    for name, n, box, k, lo, hi, ga in (('n10-general', '09', (176, 1274, 505, 1899), 2.4, 16, 190, .72),):
+    for name, n, box, k, lo, hi, ga in (('n10-general', '09', (176, 1282, 505, 1748), 3.2, 16, 190, .72),):
         c = P[n].crop(box); c = c.resize((int(c.width * k), int(c.height * k)), Image.LANCZOS).filter(ImageFilter.UnsharpMask(2.2, 60, 2)); save(duo(c, lo, hi, WHITE, gamma=ga), name, 87)
 # page 12: seven painted thanks, Wellcome Collection, London, all Public Domain Mark (ubxcptqh, pxyfqj2j, rcu67arc, wwtbhsje, vkuyhr72, r7apu9yc, szgu8wq5); colours kept, the two dark ones made a little lighter
 if want('n12'):

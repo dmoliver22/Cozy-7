@@ -41,15 +41,9 @@ def smooth(p, n=6):
     return q + [p[-1]]
 CURV = set('CDGORS50')
 def word(s, k): return sum(WD[ch] + 2.6 if ch != ' ' else 5.2 for ch in s) * k - 2.6 * k
-# a piece of a cardboard box, torn off by hand: the upper layer white, the torn inside grey along the edge
-def torn(m, seed, amp):
-    q = random.Random(seed); P = []
-    for (x0, y0), (x1, y1) in (((m, m), (CW - m, m)), ((CW - m, m), (CW - m, CH - m)), ((CW - m, CH - m), (m, CH - m)), ((m, CH - m), (m, m))):
-        L = math.hypot(x1 - x0, y1 - y0); n = int(L / 2.1); nx, ny = -(y1 - y0) / L, (x1 - x0) / L; lo = q.uniform(0, 6)
-        for i in range(n): t = i / n; w = amp * (.55 * math.sin(t * 7 + lo) + q.uniform(-.5, .5)); P.append((x0 + (x1 - x0) * t + nx * w, y0 + (y1 - y0) * t + ny * w))
-    return P
-c += [f'<path d="{d(torn(1.9, 3, 1.5))}" fill="#9d9992"/>', f'<path d="{d(torn(3.3, 8, 1.7))}" fill="#ffffff"/>']
-for yy in range(7, int(CH) - 5, 4): c.append(f'<path d="M6 {yy} H{CW - 6:.0f}" stroke="#141211" stroke-width=".25" opacity=".07"/>')
+E = [(3.0, 3.6), (CW - 4.6, 2.2), (CW - 2.6, CH - 4.4), (4.2, CH - 2.8)]                       # a piece of card, cut in a hurry: no edge quite straight, one corner bent
+def card(dx, dy, f): return f'<path d="{d([(x + dx, y + dy) for x, y in E[:2]] + [(E[2][0] + dx - .5, E[2][1] + dy - 7.5), (E[2][0] + dx - 8.5, E[2][1] + dy + .3)] + [(E[3][0] + dx, E[3][1] + dy)])}" fill="{f}"/>'
+c += [card(1.5, 1.7, '#c9c3b8'), card(0, 0, '#faf4e6'), f'<path d="{d([(E[2][0] - .5, E[2][1] - 7.5), (E[2][0] - 7.3, E[2][1] - 6.4), (E[2][0] - 8.5, E[2][1] + .3)])}" fill="#e3ddd0" stroke="#141211" stroke-width=".3" stroke-linejoin="round"/>']
 def put(s, y, k, col, sw, seed, slope):
     """Each stroke gone over three times with the same pen, in a hurry; no two letters the same height."""
     q = random.Random(seed); x = (CW - word(s, k)) / 2

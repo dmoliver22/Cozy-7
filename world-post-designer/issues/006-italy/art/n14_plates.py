@@ -56,6 +56,10 @@ def fan(r, seed, span=88):                                                      
 o.append(put(fan(20, 11, 70), x - 14.5, y + 9.0, -16)); o.append(put(fan(19, 12, 70), x - 2.5, y + 16.5, -52))
 # 3. Tuesday 7 May: a lamb's heart
 x, y = cell(2, 1); o.append(plate(x, y)); o.append(put(bread(12.5, 9), x - 8.0, y + 5.0, -26))
+def slice_(seed):                                                                             # a thin slice of dried meat: dark lean, a pale rim and two streaks of fat
+    q = random.Random(seed); b = [(6.2 * math.cos(t) * (1 + q.uniform(-.06, .06)), 3.9 * math.sin(t) * (1 + q.uniform(-.08, .08))) for t in [2 * math.pi * i / 11 for i in range(11)]]
+    return [shape(smooth(b, 8), redmix(.62), INK, .5), light([swell(smooth([(-4.6, -1.2), (-1.2, -2.0), (3.6, -1.0)], 8, False), [.75 * math.sin(math.pi * (i + .5) / 16) for i in range(16)], .1), swell(smooth([(-3.4, 1.5), (.4, .9), (4.2, 1.5)], 8, False), [.6 * math.sin(math.pi * (i + .5) / 16) for i in range(16)], .1)], mix(.86))]
+for i, (dx, dy, an) in enumerate([(-13.6, -5.2, -62), (-9.8, -9.6, -38), (-5.0, -12.9, -16)]): o.append(put([shade(slice_(40 + i)[:1], .7, .9)] + slice_(40 + i), x + dx, y + dy, an, .98))
 h = smooth([(-7.6, -7.2), (-10.2, -1.5), (-8.6, 5.2), (-3.6, 11.6), (1.6, 14.2), (5.2, 11.0), (8.9, 4.6), (9.8, -2.2), (7.4, -7.6), (2.0, -9.4), (-3.0, -8.8)], 12); tube = lambda p, w: line(p, w + 1.0, INK) + line(p, w, RED) + line([(q[0] - w * .22, q[1]) for q in p], w * .18, '#e4747a')
 def vein(p, w0): return swell(smooth(p, 8, False), [w0 * (1 - .8 * i / (8 * (len(p) - 1))) for i in range(8 * (len(p) - 1))], .05)
 o.append(put([shade([shape(h, INK)], 1.2, 1.5), tube([(-3.4, -8), (-4.8, -12.6)], 3.3), tube([(1.6, -8), (1.4, -14.4), (4.4, -16.0)], 3.9), tube([(5.4, -7), (8.0, -11.4)], 2.9), shape(h, RED, INK, .6), light([d(smooth([(-9.0, -3.5), (-6.4, -5.6), (-1.6, -5.2), (3.2, -6.2), (8.6, -4.0), (4.0, -4.3), (-1.2, -3.4), (-6.0, -3.6)], 8))], mix(.86)), light([vein([(-1.6, -3.6), (-1.0, 1.6), (.8, 6.6), (2.4, 11.0)], 1.0), vein([(-1.1, .6), (-4.0, 3.8), (-5.0, 7.4)], .7), vein([(-.2, 4.2), (3.4, 6.2), (5.2, 8.6)], .6), vein([(4.6, -3.8), (5.8, .8), (5.4, 4.4)], .7)], INK), light([swell(smooth([(-8.4, -.6), (-7.8, 2.8), (-5.9, 6.2)], 8, False), [1.1 * math.sin(math.pi * (i + .5) / 16) for i in range(16)], .1)], '#f0b9ba')], x + 3.4, y + 1.6, 14, 1.02))
@@ -68,7 +72,7 @@ def artichoke():                                                                
     for k, (s_, tn) in enumerate(((1, .24), (.86, .44), (.72, .30), (.58, .54))):
         for u in ((-1, -.55, .55, 1) if k < 2 else (-.8, 0, .8)): a = u * (1.0 - .12 * k); g.append(put([shape(smooth([(0, 0), (-2.0 * s_, -4.4 * s_), (0, -12.6 * s_), (2.0 * s_, -4.4 * s_)], 8), mix(tn), CREAM, .30)], 0, 4.2, math.degrees(a * .78)))
     g += [shape(smooth([(-4.2, 3.9), (-2.6, .8), (0, -.2), (2.6, .8), (4.2, 3.9), (1.4, 6.6), (-1.4, 6.6)], 8), CREAM, INK, .35), light([swell([(u * .55, 1.0), (u * .95, -2.8)], [.3, .2]) for u in (-2.4, -1.6, -.8, 0, .8, 1.6, 2.4)], RED)]; g += [line([(u * .55, 1.0), (u * 1.0, -3.0)], .32, RED) for u in (-2.6, -1.8, -1.0, -.3, .4, 1.1, 1.9, 2.6)]; return g
-o.append(put(artichoke(), x + 11.2, y + 3.2, 24, .92)); o.append(put(artichoke(), x + 1.6, y + 10.2, -62, .86)); o.append(put(egg(), x - 11.0, y + 9.6, -30, .92))
+o.append(put(artichoke(), x + 11.2, y + 3.2, 24, .92)); o.append(put(artichoke(), x + 1.6, y + 10.2, -62, .86)); o.append(put(egg(), x - 11.0, y + 9.6, -30, .92)); o.append(put(egg(), x - 5.2, y + 15.0, 12, .88))
 # 5. Sunday 12 May: no supper
 x, y = cell(0, 2); o.append(plate(x, y))
 # 6. Sunday 14 July: a bunch of grapes, and nothing else

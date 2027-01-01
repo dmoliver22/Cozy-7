@@ -47,5 +47,5 @@ def bow(cx, cy, sc, ang):
         else: e = (a - 6.5 - V * .42); tone = .80 - .40 * np.exp(-V / 5) + .22 * np.exp(-((e - .8) / 1.3) ** 2) - .20 * np.exp(-((e + 2.2) / 1.0) ** 2) - .12 * np.clip((V - 18) / 8, 0, 1)
         put(mk, tone + tw * .3)
     k = layer(smooth([(-3.5, -3.0), (0, -3.9), (3.5, -3.0), (3.9, .2), (3.2, 3.5), (0, 4.1), (-3.2, 3.5), (-3.9, .2)], 12)); edge = gaussian_filter(k, .55 * K * sc); put(k, .52 + .60 * np.clip(edge * 2 - 1, 0, 1) * np.clip(1 - np.abs(U + .9) / 3.4, 0, 1) + .08 * np.sin(U * 4) - .10 * V / 4)
-bow(60, 33, .96, .03); bow(156, 31.5, 1.04, -.02); bow(252, 33, .96, -.05);
+bow(61, 31.5, .92, -.17); bow(158, 33.5, 1.06, .07); bow(250, 31, .97, .21);
 Image.fromarray(np.clip(img, 0, 255).round().astype('uint8')).save(f'{OUT}/n11-sheet.jpg', quality=90, subsampling=0); print('n11-sheet', PW, PH)

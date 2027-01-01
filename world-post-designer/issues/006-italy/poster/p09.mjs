@@ -5,5 +5,5 @@ export default [
   flood(0, 18, 322, 447, CREAM, { fold: true }), pic('n09-italy', 0, 18, 322, 447, { fold: true }),
   set(['Not one of them says it in Italian.'], 10, 24, 306, 26, 49.5, { color: INK }),
   ...voices(9), ...nums(9),
-  pic('n09-crown', 110, 318, 202, 146.9),
+  pic('n09-crown', 146, 330, 172, 172 * 104 / 150),
 ];
