@@ -8,9 +8,9 @@ const P = [
   'Then Javier Aramburú Menchaca, who was travelling with the team, came into the dressing room with earth in his hands. “Lads,” he said, as the midfielder Roberto Chale remembered it, “earth of Peru: kiss it!” They were hardly more than boys. They kissed it. “And we went out,” said Chale, “and played like beasts.”',
   'The earth took its time. Five minutes after the break Bulgaria had a free kick. The ball slid through the hands of Peru’s goalkeeper and rolled slowly, slowly into the net. 2–0.',
   'One minute later Alberto Gallardo scored. Five minutes after that, Héctor Chumpitaz scored. And in the seventy-third minute young Teófilo Cubillas went past three men and it was 3–2. His team-mates pulled at him so hard that they tore his shirt.',
-  'In Lima people ran out into the streets. Cars hooted, and lorries went by full of people shouting “Arriba Perú!” It was two days after the earthquake. “Thank God we could give that joy back to the people of Peru,” Cubillas said long afterwards. “That made us, in part, happy.”',
+  'In Lima people ran out into the streets. Cars hooted, and lorries went by full of people shouting “Arriba Perú!”, “Up with Peru!” It was two days after the earthquake. “Thank God we could give that joy back to the people of Peru,” Cubillas said long afterwards. “That made us, in part, happy.”',
   'Some time later the players found out about the earth. There had been a flowerpot outside the dressing-room door.',
-  'They have told the story for years, laughing, and never quite the same way twice. In one version Aramburú smashes the pot on the floor and shouts at them to step on it. In another the earth is from the ruins. Only one thing never changes. It was from Mexico.',
+  'They have told the story for years, laughing, and never quite the same way twice. In one version Aramburú smashes the pot on the floor and shouts at them to step on it. In another he tells them that it comes from the ruins. Only one thing never changes. It was from Mexico.',
 ];
 export default [
   fol('León, Mexico, 1970. Ninety minutes'),

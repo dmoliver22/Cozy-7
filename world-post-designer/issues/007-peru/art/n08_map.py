@@ -13,7 +13,7 @@ lake = ''.join(ring(p.exterior) for f in feats('ne_10m_lakes') if f['properties'
 from shapely.ops import transform, unary_union
 from shapely.geometry import box
 mm = lambda g: transform(lambda lo, la, *z: XY(la, lo), g)
-LABELS = unary_union([box(*b) for b in ((281, 137, 331, 152), (354, 140, 416, 155), (342, 254, 406, 268.5), (345, 311, 408, 325.5), (364, 387, 424, 401.5), (376, 297, 424, 311.5), (422, 410, 490, 424.5))])      # the rivers stop where the names stand
+LABELS = unary_union([box(*b) for b in ((280, 178, 331, 193), (354, 140, 416, 155), (342, 254, 406, 268.5), (345, 311, 408, 325.5), (364, 387, 424, 401.5), (376, 297, 424, 311.5), (416, 410, 482, 424.5))])      # the rivers stop where the names stand
 riv = []
 inner = mm(peru).buffer(-2.2)      # a river that is itself the border is left to the border
 for f in feats('ne_10m_rivers_lake_centerlines'):
@@ -86,7 +86,7 @@ def layer(off):
         if q['draw'] == 'beads': s += ''.join(beads(x, y))
         else:
             ox, oy = q['at']; s += line([(x, y), (ox, oy)], .9, INK); s += g(ox, oy, DRAW[q['draw']](), q.get('turn', 0), q.get('scale', 1))
-    for q in S: x, y = XY(q['lat'], q['lon']); s += circ(x, y, 2.5, INK) + circ(x, y, 1.5, WHITE)
+    for q in S: x, y = XY(q['lat'], q['lon']); s += circ(x, y, 2.5, WHITE) + circ(x, y, 1.7, INK)
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{off} 18 322 447" width="322mm" height="447mm"><defs><clipPath id="c"><rect x="{off}" y="18" width="322" height="447"/></clipPath></defs><g clip-path="url(#c)">{s}</g></svg>'
 st = R.getstate()
 for n, off in (('n08-peru', 10), ('n09-peru', 332)): R.setstate(st); open(f'{OUT}/{n}.svg', 'w').write(layer(off))

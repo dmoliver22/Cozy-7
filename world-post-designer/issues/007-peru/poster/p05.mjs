@@ -8,18 +8,18 @@ const P = [
   'Cárdenas made hats and gloves. As a boy he had worked on ships, where he watched the frigatebirds hang on the wind. Later, for years, he climbed the hills around Lima to study the condor. He lay on his back with meat around him and played dead, so that the great birds would come down to look at him, and he could look at them. He dissected sixty-six. What he learned was that a big bird does not flap its way across the sky. It holds still. All that matters is how much wing it has for its weight.',
   'So he asked the viceroy to help him build wings for a man. The viceroy sent the letter to a professor. And somebody, out of idleness or malice, told the town that it was today.',
   'At four o’clock nobody flew. When the crowd found out, it surrounded him outside the cathedral. “Fly,” they said, “or we kill you with stones.” The viceroy had to send soldiers to walk him to the palace.',
-  'The professor, Cosme Bueno, did his sum. A condor of thirty pounds has wings four varas across. A man weighs as much as five condors. So a man needs five times the wing: twenty varas, almost seventeen metres. Impossible. And whoever did find out how to fly, he added, ought to be thrown out of this world, because thieves would be the first to use it.',
+  'The professor, Cosme Bueno, did his sum. A condor of thirty pounds has wings four varas across, more than three metres. A man weighs as much as five condors. So a man needs five times the wing: twenty varas, almost seventeen metres. Impossible. And whoever did find out how to fly, he wrote, ought to be thrown out of this world before he could teach it, because thieves would use it.',
   'But a wing carries by its surface, not by its length, and on the professor’s own figures we make it seven and a half metres. That was the very thing the hatter had been trying to tell them.',
   'He asked again. In one day he would fly from Lima to Portobelo, he wrote, in another to Havana, and on the third he would be in Madrid, with the post. The answer came on 6 February 1763: refused.',
-  'They made up a rude song about him, and a puppet. He wrote a book, in which a condor is the teacher and he is the pupil. In 1943 the National Library burned. The book came out of the fire. In 2023 Peru declared it part of the heritage of the nation.',
+  'They put him into a rude song, and made a puppet of him. He wrote a book, in which a condor is the teacher and he is the pupil. In 1943 the National Library burned. The book came out of the fire. In 2023 Peru declared it part of the heritage of the nation.',
 ];
 export default [
   fol('Lima, 1761. Four in the afternoon'),
   flood(10, 18, 312, 447, RED),
-  set(['All Lima climbed onto the roofs to see', 'him fly. He had never said he would.'], 18, 25, 296, 46, 50, { color: CREAM, leading: 1.08, align: 'center' }),
+  set(['All Lima climbed onto the roofs to see', 'him fly. He had never promised he would.'], 18, 25, 296, 46, 50, { color: CREAM, leading: 1.08, align: 'center' }),
   text(P, 18, 76, 92, 386, 1, { size: 13.8, leading: 1.325, indent: true, color: CREAM }),
   pic('n05-wings', 114, 76, 202, 307),
   set(['“By my wit I could have flown over the heights,', 'if envious poverty did not hold me down.”'], 118, 394, 196, 32, 27, { color: CREAM, leading: 1.14 }),
-  note('That is what he wrote, in Latin, under this picture of himself in his own book. In one hand he holds up a pair of wings. In the other there is a stone.', 118, 424, 192, 30, { size: 15, color: CREAM, leading: 1.34 }),
+  note('He copied that, in Latin, from a famous book of emblems, under this picture of himself. In one hand he holds up a pair of wings. In the other there is a stone.', 118, 424, 192, 30, { size: 15, color: CREAM, leading: 1.34 }),
   pic('n-bead', 186.0, 305.0, 4, 4),      // one of the ten lost beads (page 15)
 ];
