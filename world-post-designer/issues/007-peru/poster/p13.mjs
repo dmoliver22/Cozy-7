@@ -14,7 +14,7 @@ const P = [
 ];
 export default [
   fol('León, Mexico, 1970. Ninety minutes'),
-  set(['“Lads, earth of Peru: kiss it!” They did.', 'It came from a flowerpot in Mexico.'], 10, 20, 312, 46, 55, { leading: 1.1 }),
+  set(['The players kissed the soil of Peru.', 'It came from a flowerpot in Mexico.'], 10, 20, 312, 46, 55, { leading: 1.1 }),
   pic('n13-pot', 128, 68, 194, 397),
   note('13', 130, 344, 36, 9, { size: 17, weight: 700, align: 'left' }), note('Dermendzhiev', 130, 350.6, 36, 7, { size: 13, align: 'left' }),
   note('50', 130, 199, 42, 9, { size: 17, weight: 700, align: 'left' }), note('Bonev', 130, 205.6, 42, 7, { size: 13, align: 'left' }),

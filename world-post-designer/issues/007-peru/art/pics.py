@@ -17,7 +17,7 @@ if want('n03'):
 if want('n02'):
     a = Image.open(f'{SRC}/dl-P/crops/06_burial_lima_cemetery.jpg').convert('L'); c = a.crop((8, 40, 1417, 40 + round(1409 * 105 / 152.5))); save(duo(c, 46, 214, WHITE), 'n02-burial', 90)
 # page 4: a Carmelite nun of Lima, wood engraving, M. A. Fuentes, Lima; or, Sketches of the Capital of Peru, Paris 1866, p. 33 (archive.org, limaorsketcheso00fuenrich); enlarged twice, ink on white
-if want('n04nun'):
+if 'n04nun' in only:      # not used in the issue
     a = Image.open(f'{SRC}/dl-P/crops/10_carmelite_nun.jpg').convert('L'); a = a.resize((a.width * 2, a.height * 2), Image.LANCZOS).filter(ImageFilter.UnsharpMask(2.2, 120, 2)); save(duo(a, 58, 212, WHITE), 'n04-nun', 90)
 # page 14: "Senora Clorinda Matto de Turner", drawn on stone by E. San Cristoval, El Peru Ilustrado no. 22, Lima, 8 October 1887, cover (archive.org, elperuilustrado1887lima); two wormholes, a pencil line and a stain in the empty paper taken out, ink on white
 if want('n14'):

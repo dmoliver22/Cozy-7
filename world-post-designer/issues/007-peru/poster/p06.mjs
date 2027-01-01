@@ -14,7 +14,7 @@ const P = [
 ];
 export default [
   fol('Ceuta, 1813. A friendship'),
-  head(['The friar was free to go home.'], 10, 18, 312, 30),
+  head(['Forty years a prisoner because of his brother.'], 10, 18, 312, 30),
   text(P, 10, 53, 312, 215, 4, { size: 16, leading: 1.37, indent: true, gutter: 6.5 }),
   pic('n06-strokes', 10, 279, 312, 170),
   note('One stroke for every year from 1781 to 1822. From 1813 there are two.', 10, 453, 312, 10, { size: 15 }),

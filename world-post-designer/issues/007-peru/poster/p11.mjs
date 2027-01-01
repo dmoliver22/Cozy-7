@@ -15,7 +15,7 @@ const Q = [
 const W = P[3].split(' A merchant … '), T = { size: 13.2, leading: 1.31, indent: true, gutter: 6.5 };      // the wedding runs on from the left half of the coat into the right half
 export default [
   fol('Cusco, about 1550. A boy is watching'),
-  set(['Four of us climbed inside one man’s', 'coat. There was room for a fifth.'], 10, 19, 312, 46, 58, { leading: 1.06 }),
+  set(['Don Pedro’s new coat was so wide that', 'four of us boys stood inside it.'], 10, 19, 312, 46, 58, { leading: 1.06 }),
   text(['The Inca Garcilaso de la Vega, son of a Spanish captain and an Inca princess, remembers his boyhood in Cusco.'], 10, 64, 312, 8, 1, { size: 15.4, gap: 0, indent: false }),
   pic('n11-coat', 13.5, 75, 305, 390),
   text([...P.slice(0, 3), W[0]], 38, 150, 115.5, 272, 2, T),

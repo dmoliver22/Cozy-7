@@ -12,7 +12,7 @@ export default [
   ...[['1', 'Who told the writer the bad news? [red]48 42 16 26 32[/]'], ['2', 'What must the dear one be careful with? Near the end: [red]32 42 50   44 10 44 18 32 18 50[/]'], ['3', 'And what must be done, for God’s sake? See the headline. Two words.'], ['4', 'The dear one has a number too: 180. Who is she?']].map(([n, t], i) => set([t], 196, [142, 153.5, 172, 190][i], 126, 15, 18, { leading: 1.14 })),
   flood(10, 203, 312, 23, INK),
   ...KEY.flatMap((k, i) => { const x = 12 + i * 11.4; return [set([k], x, 204.5, 11.4, 11, 24, { color: CREAM, align: 'center', leading: 1 }), note(String(10 + 2 * i), x, 216.5, 11.4, 7, { size: 13.5, color: CREAM, align: 'center', weight: 700 })]; }),
-  set(['Sing this tonight. Nobody alive can tell you all it means.'], 10, 233, 312, 16, 37),
+  set(['Sing this tonight. Nobody alive understands all the words.'], 10, 233, 312, 16, 37),
   text(['In the 1780s the bishop of Trujillo had his whole diocese painted, and its songs written down. This one is in Mochica, the old language of the north coast. A hundred years later a German doctor found a married couple in Eten who still spoke it when they were alone.', 'In the twentieth century Simón Quesquén of Eten had some of it from the lips of his grandmother, Lela Nuntón. You have to make yours round, he showed people. Today Eten is teaching it again.'], 10, 250, 312, 34, 3, { size: 14.2, leading: 1.33, indent: true, gutter: 7 }),
   pic('n15-song', 10, 284, 312, 78),
   ...SYL.map(([s, x, t]) => note(t, 10 + x - 14, 284 + (s ? 73.6 : 33.6), 28, 7, { size: 14, align: 'center' })),

@@ -13,7 +13,7 @@ const MONTH = [
 ];
 export default [
   fol('The table, and the month ahead'),
-  set(['It took five animals to make this soup.', 'It was meant to explain God.'], 10, 20, 312, 46, 55, { leading: 1.1 }),
+  set(['Five kinds of animal went into this', 'soup, to help the friars explain God.'], 10, 20, 312, 46, 55, { leading: 1.1 }),
   ...A.map((t, i) => set([t], 10, 72 + i * 29.2, 118, 34, 88, { align: 'center', leading: 1, ...(i === 9 ? { color: RED } : {}) })),
   pic('n14-tureen', 10, 207, 118, 72),
   pic('n14-matto', 228, 74, 94, 94 * 2010 / 1560),
