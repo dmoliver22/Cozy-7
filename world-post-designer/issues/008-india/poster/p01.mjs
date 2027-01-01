@@ -8,7 +8,7 @@ export default [
   set(['It said it was', 'the Prime Minister.'], 135, 254, 184, 46, 50, { color: CREAM, leading: 1.06 }),
   set(['Whose voice was it? Turn the page.'], 135, 300, 184, 14, 28, { color: CREAM }),
   rule(10, 404, 312, { thickness: 1.2 }),
-  set(['For sixty years he measured', 'the sky with a stick. Then', 'someone showed him', 'a telescope. [red]Page 5[/]'], 10, 409, 103, 56, 24, { leading: 1.1 }),
+  set(['For 45 years he measured', 'the sky with a stick. Then', 'someone showed him', 'a telescope. [red]Page 5[/]'], 10, 409, 103, 56, 24, { leading: 1.1 }),
   set(['Why did this soldier', 'always eat alone?', '[red]Page 11[/]'], 119, 409, 92, 56, 24, { leading: 1.1 }),
   set(['Two names, cut in rock', 'two thousand years ago.', 'You can read them yourself.', '[red]Page 15[/]'], 217, 409, 105, 56, 24, { leading: 1.1 }),
 ];

@@ -1,2 +1,21 @@
-import { fol } from '../../../scripts/poster-kit.mjs';
-export default [ fol('x') ];
+import { fol, flood, set, text, note, pic, rule, CREAM, RED } from '../../../scripts/poster-kit.mjs';
+// Pudukkottai, 1991-98. P. Sainath, "Where there is a wheel" (Everybody Loves a Good Drought, 1996; ruralindiaonline.org), for Fatima, the camps, the flags and bells, the dealer, the bar, the pots, the 70,000 and his 100,000; L. S. Saraswathi in Paradigms of Learning (Karlekar ed.), pp. 145-148, after Nitya Rao 1998, for how it was later and for Rajamani. Notes: research_notes/new-look/F, section 2.
+// Not to say: that 100,000 learned, as fact; that every woman owned one; the author of the song; the veil; that it was the first time a woman rode there.
+const L = (t, x, y, w, o = {}) => note(t, x, y, w, o.h ?? 16, { size: 12, color: CREAM, weight: 700, leading: 1.28, ...o });
+export default [
+  flood(10, 18, 312, 447, RED),
+  fol('Pudukkottai, 1992. Plain happiness'),
+  set(['She lost money on the', 'bicycle every evening, and', 'hired it again the next.'], 18, 24, 296, 92, 77, { color: CREAM, leading: 1.06 }),
+  pic('n13-bicycle', 18, 114, 296, 208.8),
+  L('Greens and fruit to sell in the next village.', 106, 124, 52, { h: 12 }),
+  L('A child sits here.', 143, 155, 20, { h: 12 }),
+  L('Flags and bells: 1,500 women took over the town on 8 March 1992.', 248, 122, 62, { h: 18 }),
+  L('Two pots of water, sometimes three. The well could be four kilometres off.', 138.5, 207, 44, { h: 24 }),
+  text([
+    'Fatima was a schoolteacher in Pudukkottai, a poor, dry district in the far south of India. She could not afford a bicycle, so every evening she paid for one by the half hour. What did she earn by it? “I lose money,” she told the reporter P. Sainath. “But I hire one every evening just to feel that goodness, that independence.”',
+    'It had begun as a reading campaign. In 1991 thousands of unpaid teachers set out to teach the women of the district their letters. Its chief officer, Sheela Rani Chunkath, added something to the lessons: cycling. How else would women get from village to village? She pressed the banks to lend money for bicycles.',
+    'They came to the first lessons in their Sunday best. Those who had learned stayed to teach the next ones, for nothing. When the ladies’ bicycles ran out they took men’s, and some found them better: you can sit a child on the bar. People made dirty remarks. “I paid no attention,” said Jameela Bibi. In a single week of 1992 more than 70,000 women showed in public how well they rode.',
+    'One dealer sold more than four times as many ladies’ bicycles as the year before. He gave out the figure with great caution. For all he knew, the reporter was from the tax office.',
+    'Some years later, men still owned nearly all the bicycles in the villages. But they had stopped making jokes about a woman on one. And what did Rajamani, of the village of Manjanviduthi, use hers for? “I ride a cycle just for fun,” she said. “I put the children on the cycle and give them a ride.”',
+  ], 18, 328, 296, 134, 3, { size: 15.9, leading: 1.36, gap: 0, gutter: 7, color: CREAM }),
+];
