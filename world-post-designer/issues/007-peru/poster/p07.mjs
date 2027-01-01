@@ -12,7 +12,7 @@ const P = [
 ];
 export default [
   fol('Buenos Aires, 1822'),
-  head(['Then a friar would not go home without him.'], 10, 18, 312, 30),
+  head(['And one friar would not go home without him.'], 10, 18, 312, 30),
   pic('n07-landing', 10, 52, 312, 226),
   note('The landing place at Buenos Aires, two years before they came. Aquatint after Emeric Essex Vidal, London, 1820.', 10, 279.5, 312, 8, { size: 11, align: 'right' }),
   text(P, 10, 290, 312, 175, 4, { size: 15.4, leading: 1.36, indent: true, gutter: 6.5 }),

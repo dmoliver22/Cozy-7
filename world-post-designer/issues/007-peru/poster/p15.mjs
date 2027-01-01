@@ -7,6 +7,7 @@ const KEY = 'a b c d e f g h i j k l ll m n ñ o p q r s t u v x y z'.split(' ')
 export default [
   fol('Games. Answers at the foot of the page'),
   set(['“For God’s sake, my dear:', '[red]46 54 18 36 18 52 42 16 42[/]”'], 10, 20, 312, 62, 73, { leading: 1.08 }),
+  set(['A secret letter and its key. Finish the sentence.'], 10, 76, 312, 11, 24),
   pic('n15-letter', 10, 88, 176, 176 * 1092 / 1784),
   text(['Lima, about February 1821. A note is brought to a house. The king’s army holds the city, and General San Martín’s is waiting up the coast to take it. “To be read at once,” it says. “Dearest of my life …”', 'Then it turns into numbers. Here is the key its writer used. You need no Spanish to begin.'], 196, 88, 126, 48, 1, { size: 15.6, leading: 1.35, indent: true }),
   ...[['1', 'Who told the writer the bad news? [red]48 42 16 26 32[/]'], ['2', 'What must the dear one be careful with? Near the end: [red]32 42 50   44 10 44 18 32 18 50[/]'], ['3', 'And what must be done, for God’s sake? See the headline. Two words.'], ['4', 'The dear one has a number too: 180. Who is she?']].map(([n, t], i) => set([t], 196, [142, 153.5, 172, 190][i], 126, 15, 18, { leading: 1.14 })),

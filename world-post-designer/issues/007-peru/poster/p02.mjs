@@ -18,7 +18,7 @@ const P = [
 ];
 export default [
   fol('Lima, 1881. A city under guard'),
-  set(['Ambrosio Navarro led a false funeral', 'through Lima. He had a real son to mourn.'], 10, 20, 312, 44, 51, { leading: 1.08 }),
+  set(['The funeral was fake.', 'Ambrosio Navarro’s grief was real.'], 10, 19, 312, 46, 58, { leading: 1.08 }),
   pic('n02-gun', 18, 66, 296, 112),
   note('This is what lay in the coffin on page 1. No source we have read says what the cannon looked like. We have drawn a small mountain gun, in pieces.', 10, 180.5, 312, 6, { size: 11.5, align: 'center' }),
   text(P.slice(0, 9), 10, 192, 152.75, 273, 2, { size: 15.8, leading: 1.36, indent: true, gutter: 6.5 }), text(P.slice(9), 169.25, 192, 152.75, 153, 2, { size: 15.8, leading: 1.36, indent: true, gutter: 6.5 }),

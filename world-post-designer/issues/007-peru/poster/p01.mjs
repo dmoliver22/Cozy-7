@@ -8,7 +8,7 @@ export default [
   set(['They carried', 'the coffin past', 'the enemy. Inside', 'it was a cannon.'], 18, 184, 296, 190, 118, { align: 'center', color: CREAM, leading: 1.04 }),
   set(['Hold this page up to the light. Then turn to page 2.'], 18, 380, 296, 12, 27, { align: 'center', color: CREAM }),
   rule(10, 404, 312, { thickness: 1.2 }),
-  set(['His friend was dying', 'at sea. He begged the', 'captain, and got one egg.', '[red]Page 6[/]'], 10, 409, 101, 56, 27.5, { leading: 1.08 }),
+  set(['Marcos begged the ship’s', 'captain to save his', 'dying friend. He got', 'one egg.', '[red]Page 6[/]'], 10, 409, 101, 56, 27.5, { leading: 1.08 }),
   set(['Who shut the hatch of', 'the sunken submarine?', 'The navy says the sea.', 'One man says a nun.', '[red]Page 10[/]'], 115, 409, 103, 56, 27.5, { leading: 1.08 }),
-  set(['Her husband was', 'only the president.', 'She gave the orders.', '[red]Page 12[/]'], 221, 409, 101, 56, 27.5, { leading: 1.08 }),
+  set(['She gave the orders.', 'The president was only', 'her husband.', '[red]Page 12[/]'], 221, 409, 101, 56, 27.5, { leading: 1.08 }),
 ];
