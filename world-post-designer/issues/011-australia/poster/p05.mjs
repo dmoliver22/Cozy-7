@@ -18,7 +18,7 @@ export default [
   fol('The Abrolhos Islands, Western Australia, 1727 and 1728'),
   flood(10, 18, 312, 447, INK),
   pic('k05-sea', 18, 20, 296, 172),
-  set(['Two boys were left', 'on two islands, and', 'listed between the', 'dead and the living.'], 18, 20, 240, 112, 72, { color: CREAM, leading: 1.04 }),
+  set(['Two boys were left', 'on two islands. The', 'skipper listed them', 'between dead and living.'], 18, 20, 270, 112, 72, { color: CREAM, leading: 1.04 }),
   set(['Pieter Engelse'], 38, 177.5, 80, 13, 25, { color: CREAM }),
   set(['Adriaan Spoor'], 235, 87, 79, 13, 25, { color: CREAM, align: 'right' }),
   text(T, 18, 200, 147, 262, 2, { size: 16, leading: 1.37, color: CREAM, gutter: 7 }),

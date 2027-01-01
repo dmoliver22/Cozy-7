@@ -12,7 +12,7 @@ export default [
   fol('Lake Tyrrell, Victoria, about 1850'),
   pic('k10-star', 10, 18, 312, 322),
   flood(10, 340, 312, 125, INK),
-  head(['The crow’s wife vanished from the', 'sky, and now she is coming back.'], 18, 20, 296, 60, { color: CREAM, leading: 1.04 }),
+  head(['This star vanished, and now she is', 'coming back. She is the crow’s wife.'], 18, 20, 296, 60, { color: CREAM, leading: 1.04 }),
   flood(165.7, 192, .5, 22, CREAM),
   set('She is here', 126, 214, 80, 12, 27, { color: CREAM, align: 'center' }),
   set(['“All the small stars around', 'her are her children.”'], 18, 288, 200, 38, 45, { color: CREAM, leading: 1.08 }),

@@ -12,7 +12,7 @@ export default [
   text(['In the 1840s Louisa Anne Meredith was crossing Tasmania with her baby. A lonely inn on the road was full of “rather riotous guests”. So they lit a fire on the next hill, and there she learned to cook a sticker-up.'], 20, 82, 212, 34, 1, { size: 18.5, leading: 1.34, color: CREAM, gap: 0, indent: false, hyphens: false }),
   note('In her own words', 20, 116, 212, 7, { size: 12, weight: 700, color: CREAM }),
   text(['“The orthodox material here is of course kangaroo … The next requisite is a straight clean stick, about four feet long, sharpened at both ends. On the narrow part of this … the cutlets are spitted at intervals, and on the end is placed a piece of delicately rosy fat bacon … Then the bacon on the summit of the spit, speedily softening in the genial blaze, drops a lubricating shower of rich and savoury tears on the leaner kangaroo cutlets below …”'], 20, 124, 212, 72, 1, { size: 20, leading: 1.38, color: CREAM, gap: 0, indent: false, hyphens: false }),
-  set(['But their basket had been', 'packed in town, so theirs', '“consisted only of ham”.'], 20, 205, 212, 72, 50, { color: CREAM, leading: 1.08 }),
+  set(['Mrs Meredith had no', 'kangaroo. Her sticker-up', '“consisted only of ham”.'], 20, 205, 212, 72, 50, { color: CREAM, leading: 1.08 }),
   note('We print the recipe as she wrote it and have not cooked it. Cook the meat and the bacon right through. Use a metal skewer, because some wood is poisonous. Light no fire when fires are banned.', 20, 284, 212, 16, { size: 12.4, color: CREAM }),
   flood(20, 308, 206, 124, CREAM),
   set('Look up', 28, 311, 190, 16, 38, { leading: 1 }),

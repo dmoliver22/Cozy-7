@@ -8,10 +8,10 @@ export default [
     'Then the ice melted, and the sea took most of what is red on this map.',
     'Ask the peoples who live round the coast, and some of them will tell you whose fault it was.',
   ], 10, 22, 158, 92, 1, { size: 17, leading: 1.38 }),
-  set(['Who let', 'the sea in?'], 148, 152, 174, 92, 117, { color: CREAM, leading: .98 }),
-  set(['Nine stories of how the coast was made. In five', 'the sea comes in. In one, a woman sends it back.'], 150, 237, 170, 20, 22, { color: CREAM, leading: 1.14 }),
+  set(['Who let', 'the sea in?'], 148, 149, 174, 92, 117, { color: CREAM, leading: .98 }),
+  set(['Most of the red was land, thousands of years ago.', 'Nine stories from the peoples of the coast: in five', 'the sea comes in, and in one a woman sends it back.'], 150, 233.5, 170, 30, 22, { color: CREAM, leading: 1.14 }),
   ...place(8),
-  set(['Can a story last', '7,000 years?'], 10, 360, 170, 44, 55, { color: RED, leading: 1.04 }),
+  set(['Can a story last', '7,000 years?'], 10, 357.5, 170, 44, 55, { color: RED, leading: 1.04 }),
   text('The geographer Patrick Nunn and the linguist Nicholas Reid think so. They have collected stories like these from 21 places, and believe that people saw the sea come and never stopped telling it. Other scholars say that nobody can prove it.', 10, 403, 172, 42, 1, { size: 15, leading: 1.36, gap: 0, indent: false }),
   note('Red: sea that is less than 200 metres deep today. Map data: Natural Earth. The stories belong to the peoples named beside them. Most were printed between 1842 and 1914 by white writers who did not say who had told them; number 7 is from an official’s notes of the 1830s.', 10, 447, 200, 16, { size: 11, color: INK }),
 ];

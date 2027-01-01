@@ -16,7 +16,7 @@ const T = [
 ];
 export default [
   fol('Wünsdorf, near Berlin, 1918'),
-  head(['Prisoners of war elected him president.', 'At home he was asked to leave the pub.'], 10, 18, 312, 45, { leading: 1.05 }),
+  head(['Fellow prisoners elected him president,', 'but at home he was asked to leave a pub.'], 10, 18, 312, 45, { leading: 1.05 }),
   text(T, 10, 68, 176, 397, 2, { size: 15.45, leading: 1.38, gutter: 7 }),
   pic('k02-calliper', 194, 66, 128, 262),
   set(['The scholars', 'learned almost', 'nothing from', 'him “that we', 'did not already', 'know from the', 'literature”.'], 207, 153, 102, 101, 36, { color: RED, align: 'center', leading: 1.1 }),
