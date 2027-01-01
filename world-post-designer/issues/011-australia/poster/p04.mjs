@@ -2,7 +2,7 @@ import { fol, set, text, pic, INK, RED } from '../../../scripts/poster-kit.mjs';
 // The Gentleman's Magazine, December 1786, pp. 1138-1140 (read on the page); Rev. Richard Johnson to Evan Nepean, 12 July 1788, Historical Records of New South Wales I/2, p. 181. Notes: research_notes/C, story 1.
 // The report names nobody but Simpson; Susannah Holmes and Henry Kable are known from the Sydney court case of 1788. The staircase is drawn by the paper.
 // Not to say: her words or his; "saved from suicide"; married before they sailed; "first court case"; £20 and £15.
-const A = ['In November 1786 John Simpson, a jailer at Norwich in the east of England, took three women to the port of Plymouth. They were to be sent to Botany Bay, to start a prison colony on the far side of the world. One of them, Susannah Holmes, had a son five months old. His father, Henry Kable, was a prisoner too. He had asked to marry her, and to go with her. He was told no.'];
+const A = ['In the autumn of 1786 John Simpson, a jailer at Norwich in the east of England, took three women to the port of Plymouth. They were to be sent to Botany Bay, to start a prison colony on the far side of the world. One of them, Susannah Holmes, had a son five months old. His father, Henry Kable, was a prisoner too. He had asked to marry her, and to go with her. He was told no.'];
 const B = ['The captain of the prison ship kept them waiting for three hours in an open boat. Then he saw the baby. He had no orders to take children, he said. Simpson begged him to keep the boy just until somebody could ask the minister. The captain would not.',
   'The mother was led to her cell. She vowed to end her life as soon as she had the means.',
   'Simpson had done what he was paid to do. He took the first coach to London, with the baby on his knee, and fed him at the inns on the way “as well as he could”.'];
@@ -19,7 +19,7 @@ const o = { size: 15.4, leading: 1.38, gap: 0 };
 export default [
   fol('Norwich, Plymouth, London, 1786'),
   pic('k04-stairs', 10, 114, 312, 222),
-  set(['The captain would not', 'take the baby. So the', 'jailer took it', 'to London.'], 10, 18, 312, 132, 86, { leading: 1.04 }),
+  set(['A jailer carried a', 'convict’s baby', '700 miles, to give', 'it back to her.'], 10, 18, 312, 132, 86, { leading: 1.04 }),
   text(A, 10, 339.5, 72, 125.5, 1, { ...o, indent: false }),
   text(B, 90, 288.5, 72, 176.5, 1, o),
   text(C, 170, 237.5, 72, 227.5, 1, o),
