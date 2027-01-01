@@ -20,5 +20,5 @@ export default [
   note(['The divers Tom Hearne (second from left) and Frank Hughes (with the round plate on his chest), with helpers and the inspector of mines. Left: candles at 900 feet, the divers behind. Photographs: F. Martyn, 1907. State Library of Western Australia.'], 246, 173, 76, 37, { size: 11, color: INK }),
   set('Knock knock knock knock knock knock knock knock knock knock', 10, 212, 312, 17, 33.4, { color: RED }),
   set(['to shake a buried', 'man’s hand.'], 10, 227, 312, 66, 86, { leading: 1.02 }),
-  text(T, 10, 295, 312, 170, 4, { size: 15, leading: 1.36, gutter: 6 }),
+  text(T, 10, 295, 312, 170, 4, { size: 15.25, leading: 1.355, gutter: 6 }),
 ];

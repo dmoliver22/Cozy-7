@@ -1,0 +1,32 @@
+import { fol, flood, head, text, note, pic, rule, INK, RED, CREAM } from '../../../scripts/poster-kit.mjs';
+// Notes: P part 1 (Moondyne Joe, Federici, Samuels: each read in full in the paper of the time), G stories 1 and 2 with R (rain guns; Billy Blue: Pybus 2008 and her records), F story 2 (Matters: Hansard, 28 October 1908, and the League's own book, 1913).
+// Not to say. Joe: that he broke out of the cell itself; "the Governor promised"; the promise kept in 1871 (one book, unread). Federici: the curtain call; his age. Samuels: innocent; Parramatta; the year he drowned. Blue: proved to have been there; "laughed at". Guns: which two burst; "nobody was ever hurt". Matters: first woman to speak in Parliament; leaflets on the King.
+const o = { size: 13.2, leading: 1.35, gap: .3, indent: false, hyphens: false };
+const L = 18, M = 112, R = 228, W = 86;
+const act = (x, y, w, h, lines, where, t, th, c = INK, size = 13.2, lead = 1.07) => [head(lines, x, y, w, h, { color: c, leading: lead }), note(where, x, y + h, w, 6.5, { size: 11, weight: 700, align: 'center' }), text(t, x, y + h + 7.5, w, th, 1, { ...o, size })];
+export default [
+  fol('Six acts. Every one of them happened'),
+  flood(10, 18, 312, 447, CREAM),
+  head('Every word of this is true', L, 20, 296, 32, { color: RED }),
+  rule(L, 53, 296, { thickness: 1.1 }), rule(L, 55, 296),
+  ...act(L, 58, W, 39, ['Escape from this cell,', 'he was told, and you', 'will be forgiven'], 'Fremantle prison, 1867',
+    'Moondyne Joe had escaped so often that the prison built him a cell of his own. Mr Hampton is said to have told him that if he got out again he would forgive him. The doctor said Joe needed air, so he was sent to break stones in the yard. The heap grew until the warder could see only his top half. One afternoon the warder took him by the arm. It was a hammer, some umbrella wire and Joe’s jacket. Joe had gone through the wall behind the heap.', 77),
+  pic('k03-dummy', L, 183, W, 52),
+  rule(L, 239, W),
+  ...act(L, 240, W, 49, ['The Devil sank', 'through the stage', 'and never sang again'], 'Melbourne, 3 March 1888',
+    'It was the first night of Faust. Frederick Federici sang the Devil, in red. At the end a trapdoor took him down in a cloud of steam, and he fell on to the shoulders of the man who worked it. His heart had stopped. The audience went home and did not know. At the grave the clergyman fainted, and an actor finished the funeral.', 54, RED, 13.2, 1.16),
+  pic('k03-blue', M, 58, 108, 138),
+  ...act(M, 198, 108, 37, ['Everybody salute', 'the Commodore'], 'Sydney, until 1834',
+    ['In London, Billy Blue was caught four times in one day taking sugar off a ship under his smock. It cost him seven years and a voyage to Australia. There he ran a ferry, and told the governor that he would like some land. He got 80 acres. “We were just like two children playing,” he said.', 'When he was old he walked the town in a top hat. Men had to salute him, and women had to curtsy. He swore at those who did not.', 'He also said that he had fought at Quebec and been a spy at Yorktown. Historians called it lying. Then one checked, and found that he knew things only a man who was there would know.'], 106, INK, 14),
+  ...act(R, 58, W, 44, ['Three ropes were', 'not enough to hang', 'Joseph Samuels'], 'Sydney, 26 September 1803',
+    'He was to hang for robbery. The first rope broke, and he fell on his face. The second unwound until his feet touched the ground. The third snapped close to his neck. An officer rode to the governor and came back with a reprieve. Later that day they tested the rope. It held 178 kilograms. Samuels remembered nothing. He went on stealing, and was lost off the coast, trying to escape.', 66, RED),
+  rule(R, 176, W),
+  ...act(R, 178, W, 43, ['Nobody could free her,', 'so the ironwork had', 'to leave with her'], 'London, 28 October 1908',
+    'Women could watch Parliament only from behind an iron screen. Muriel Matters, of Adelaide, chained herself to it and began a speech. In the end the officials took the screen down, “with the lady still attached to it”. Four months later she went up in an airship with VOTES FOR WOMEN on its side.', 52),
+  pic('k03-matters', R, 283, W, 67),
+  rule(L, 353, 296), rule(L, 355, 296, { thickness: 1.1 }),
+  pic('k03-guns', L, 359, 143, 102),
+  ...act(168, 358, 146, 44, ['A town bought six guns', 'and shot at a cloud'], 'Charleville, Queensland, 26 September 1902',
+    'In Austria, farmers fired guns at the clouds to stop hail. Queensland had been dry for years, and its weather man, Clement Wragge, thought that guns might bring rain. Charleville paid for six, five metres tall. One had the Premier’s name on it, and one had Wragge’s. At noon each fired ten shots, and a few drops fell. At half past four they tried again. Nothing. Then two of the guns exploded.', 46),
+  note('Pictures: National Library of Australia (Billy Blue, by Charles Rodius, 1834); State Library Victoria; State Library of Queensland. The dummy is our drawing.', 168, 455, 146, 9, { size: 8.6 }),
+];

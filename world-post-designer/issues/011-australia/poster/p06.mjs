@@ -17,5 +17,5 @@ export default [
   pic('k06-under', 10, 18, 312, 192),
   set('Knock knock knock knock knock knock knock knock knock', 10, 212, 312, 17, 33.4),
   set(['A diver walked through', 'a drowned gold mine'], 10, 227, 312, 66, 86, { leading: 1.02 }),
-  text(T, 10, 295, 312, 170, 4, { size: 15, leading: 1.36, gutter: 6 }),
+  text(T, 10, 295, 312, 170, 4, { size: 15.25, leading: 1.355, gutter: 6 }),
 ];
