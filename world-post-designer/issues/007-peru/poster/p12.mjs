@@ -8,7 +8,7 @@ const P = [
   'Flora met her some weeks later. It was in the harbour of Callao, on an English ship, and Francisca, the terrible doña Pancha, was sitting on deck, smoking a cigar. She was a prisoner now, thrown out of the country by the very men whom she had commanded for three years. “It is because I could not bend my untameable pride to brute force,” she said, “that you see me a prisoner here.” Then she threw the cigar into the sea and clenched her teeth.',
   'The next day, on the ship for Chile, Flora began to cry. “You are young,” the prisoner told her. “There is still life in you. Weep for me, who have no more tears; for me, who am nothing now; for me, who am dead.”',
   'They put her ashore in Chile, at Valparaíso, where hardly anyone came to call. When she fell very ill, somebody had a doctor fetched from a warship. She asked him to tell her the truth. A very few days, he said, and she thanked him.',
-  'The man who had sent the doctor was General La Fuente. One night in 1831, when he was vice-president of Peru, soldiers of her party had come for him too. His wife kept the officer talking, and he got away over the roof. He owed her nothing.',
+  'The man who had sent the doctor was General La Fuente. One night in 1831, when he was vice-president of Peru, soldiers of her party had come for him too. His wife kept the officer talking, and he got away over the roof. He sent the doctor all the same.',
   'Francisca asked not to be disturbed until the next afternoon. Then she put on a white dress, combed her hair and scented the room. She died in the small hours. It was May 1835, and she was about thirty-one.',
 ];
 export default [

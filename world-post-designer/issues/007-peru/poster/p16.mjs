@@ -24,12 +24,12 @@ const LIST = list(); let YP = Y0; for (const [, b] of LIST) if (b.x > 110) YP = 
 const T = { size: 15, leading: 1.33, gap: 0, color: CREAM, indent: false, hyphens: false };
 const ANS = [
   'Who goes with what: 1B, 2D, 3F, 4E, 5C, 6G, 7A. Beads: pages 2, 3, 4, 5, 6, 7, 10, 12, 13 and 14.',
-  'The letter: 1 Rodil, an officer of the king. 2 Los papeles, the papers. 3 Queme todo: burn everything. 4 Still shut, for us. In full:',
+  'The letter: 1 Rodil, an officer of the king. 2 Los papeles, the papers. 3 Queme todo: burn everything. 4 Still shut, for us. The rest of the letter:',
   '“To be read at once; answer me at three. Dearest of my life, 180: talking to Rodil about Portocarrero, I was told that he is held for disloyalty and is going to die, unless he names a gentleman who has the task of winning over and helping the patriots. This man has at his disposal, says Rodil, 60,000 pesos for the commissions of San Martín. For God’s sake, my dear, burn everything. Be ready to deny it firmly, whatever happens. Make yourself safe, be careful, be firm; for God’s sake look what you are doing; find somewhere for us to hide in any case. I will tell you all that happens. For God’s sake, for God’s sake, careful with the papers. Through that man’s brother, warn him to deny everything. Do not make light of this warning, and count on 288.”',
 ];
 const BOQUI = [
   'Number 180 was José Boqui, a silversmith, San Martín’s secret agent in Lima. Number 288 was a colonel inside the king’s own fortress. Their plot failed. When the money for the prisoners ran out, Boqui’s daughter Josefa took off her diamond earrings and gave them to be sold.',
-  'In July San Martín entered Lima, and the silversmith was made director of the mint. Two years later the king’s army came back. The government gave Boqui its silver, to save it from the Spaniards. He put it on a ship and sailed with it to Europe. It was saved from their hands, wrote the historian Mendiburu, and lost in Boqui’s.',
+  'In July San Martín entered Lima, and Boqui was made director of the mint. Two years later the king’s army came back. The government gave him its silver, to save it. He put it on a ship and sailed with it to Europe. What was to be saved from Spanish hands, wrote the historian Mendiburu, was lost in Boqui’s.',
 ];
 const AT = { size: 12, leading: 1.25, gap: 0, indent: true }, YA = 271 + ANS.reduce((s, t) => s + lines(t, 97.5, 12), 0) * 12 * .3528 * 1.25;
 export default [
@@ -51,6 +51,6 @@ export default [
   text(['2: M. R. Wright, The Old and the New Peru, 1908; E. G. Squier, Peru, 1877. 3: a booklet of 1925, University of North Carolina. 4: M. A. Fuentes, Lima, 1866. 5: Cárdenas, traced. 7: E. E. Vidal, 1820, Getty. 8, 9: borders from Natural Earth, places from GeoNames (CC BY 4.0). 14: El Perú Ilustrado, 1887; Gorriti, Veladas literarias, 1892 (T. del Castillo, P. Ross). 15: Paz Soldán. 16: the Survey. The other drawings are ours.'], 117, YP + 5.2, 98, 465 - YP - 5.2, 1, { size: S, leading: LD, gap: .3, indent: false, hyphens: false }),
   set(['Answers to page 15'], 224, 260.5, 98, 12, 26, { leading: 1.0 }),
   text(ANS, 224, 271, 98, YA - 271 + .8, 1, AT),
-  set(['“Dearest of my life”, the letter began.', 'It was one spy warning another.'], 224, YA + 3, 98, 14, 16.6, { leading: 1.1 }),
-  text(BOQUI, 224, YA + 17.2, 98, 465 - YA - 17.2, 1, AT),
+  set(['“Dearest of my life”, the letter began.', 'It was one spy warning another.'], 224, YA - 2.2, 98, 14, 16.6, { leading: 1.1 }),
+  text(BOQUI, 224, YA + 11.8, 98, 465 - YA - 11.8, 1, AT),
 ];
