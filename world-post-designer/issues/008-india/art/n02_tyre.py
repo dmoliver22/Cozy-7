@@ -5,9 +5,9 @@ W = H = 150; C = 75; random.seed(5)
 def ring(r, a0=0, a1=360, n=180): return [(C + r * math.cos(math.radians(a0 + (a1 - a0) * i / n)), C + r * math.sin(math.radians(a0 + (a1 - a0) * i / n))) for i in range(n + 1)]
 it = []
 tread = []
-for i in range(72):
-    a = i * 5
-    for k, r in ((0, 73.6), (1.6, 73.6), (1.9, 70.5), (4.7, 70.5)): q = math.radians(a + k); tread.append((C + r * math.cos(q), C + r * math.sin(q)))
+for i in range(90):
+    a = i * 4
+    for k, r in ((0, 73.6), (2.9, 73.6), (3.1, 72.2), (3.8, 72.2)): q = math.radians(a + k); tread.append((C + r * math.cos(q), C + r * math.sin(q)))
 it.append(f'<path fill-rule="evenodd" d="{d(tread)}{d(ring(39.5))}" fill="{INK}"/>')
 for r, w, k in ((66.5, .7, .34), (63.6, .35, .28), (47.5, .5, .30), (44, 1.0, .45)): it.append(circ(C, C, r, 'none', mix(k), w))
 # light on the wall of the tyre

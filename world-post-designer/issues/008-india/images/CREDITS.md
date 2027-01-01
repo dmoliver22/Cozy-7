@@ -5,18 +5,19 @@ Everything below is free in India and in the United States, or drawn by The Worl
 | Page | File | What it is | From |
 |---|---|---|---|
 | 1 | n01-receiver | a telephone receiver of the 1970s, a general type, no maker’s mark | drawn by us |
-| 2 | n02-tyre | a taxi’s wheel and its track | drawn by us |
+| 1 | n01-face | the head of Ananda Ranga Pillai, cropped from n04-pillai | as page 4 |
+| 2 | n02-tyre | a scooter tyre with notes inside it, a general type | drawn by us |
 | 3 | n03-binodini | Binodini Dasi, photograph, maker not named; cropped, enlarged, printed in ink | her own book, Amar katha, Calcutta, printing of 1914; published before 1931, the maker unnamed: free in India (anonymous, more than sixty years) and in the USA |
 | 4 | n04-pillai | Ananda Ranga Pillai, frontispiece; cropped, printed in ink | The Private Diary of Ananda Ranga Pillai, vol. 1, Madras 1904 (Government Press); public domain |
 | 5 | n05-moon | the near side of the Moon, cut to the disc, printed at 290 mm | NASA Goddard, GSFC_20171208_Archive_e001861 (images-assets.nasa.gov); not subject to copyright |
 | 5 | n05-dot | the Moon as the bare eye sees it at reading distance | drawn by us |
-| 6, 7 | n06-inkpot, n07-pool | an inkpot falling, and the ink | drawn by us |
-| 8, 9 | n08-map, n09-map | India with twelve objects; the frontier as India claims it, the parts held by Pakistan and China tinted, the Line of Control and the Line of Actual Control dashed | land, borders, lines and islands from Natural Earth 1:10m, public domain; the objects drawn by us |
+| 6, 7 | n06-inkpot, n07-pool | an inkpot poured out, and the ink | drawn by us |
+| 8, 9 | n08-map, n09-map | India with nine messages and their objects; the frontier as India claims it, the parts held by Pakistan and China tinted, the Line of Control and the Line of Actual Control dashed | land, borders, lines and islands from Natural Earth 1:10m, public domain; the objects drawn by us |
 | 8 | n08-map (the word) | the word अंधीयउ, set as outlines, its dot in red | Rozha One, Indian Type Foundry, SIL Open Font License 1.1 (npm @fontsource/rozha-one) |
 | 10 | n10-night | the west coast of India at night with fishing boats, 25 December 2025; cropped | NASA, Expedition 74, iss074e0044675 (images-assets.nasa.gov); not subject to copyright |
 | 10 | n10-set | a television set, no maker’s mark | drawn by us |
-| 11 | n11-camp | “A Bazar in Seendhiya’s Camp”, coloured plate, J. A. Atkinson; turned upright, the upper edge cropped, the yellow cast of the scan lifted evenly, its own colours | T. D. Broughton, Letters Written in a Mahratta Camp, London 1813; Wellcome Collection b22011389, Public Domain Mark |
-| 12 | n12-rassul | Ghulam Rassul Galwan, photograph, maker not named; the plate as the scan gives it, pure black and white; specks of dust and the printed caption taken out | Servant of Sahibs, Heffer, Cambridge 1923, frontispiece; archive.org/details/dli.ernet.523542; published before 1931 |
+| 11 | n11-camp | “A Bazar in Seendhiya’s Camp”, coloured plate, J. A. Atkinson; turned upright, the upper edge cropped, the yellow cast of the scan lifted evenly, seven brown spots of damp in the sky taken out, its own colours | T. D. Broughton, Letters Written in a Mahratta Camp, London 1813; Wellcome Collection b22011389, Public Domain Mark |
+| 12 | n12-rassul | Ghulam Rassul Galwan, photograph, maker not named; the free scan is pure black and white, without greys: its dots are blurred back into soft edges, nothing redrawn; specks of dust and the printed caption taken out | Servant of Sahibs, Heffer, Cambridge 1923, frontispiece; archive.org/details/dli.ernet.523542; published before 1931 |
 | 12 | n12-hand | two lines of his handwriting; specks taken out | the same book, printing of 1924, p. xviii; archive.org/details/in.ernet.dli.2015.173801 |
 | 13 | n13-bicycle | a heavy Indian roadster with a basket, pots, a folded towel, flags and a bell; in proportion | drawn by us |
 | 14 | n14-sweets | twenty rosogollas and four Lady Cannings in a dish | drawn by us |

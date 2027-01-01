@@ -15,7 +15,6 @@ def pot(x, y, k=1.):
             curve([(x - 17.5 * k, y - 4 * k), (x, y - .5 * k), (x + 17.5 * k, y - 4 * k)], .9), curve([(x - 18.6 * k, y - .6 * k), (x, y + 3 * k), (x + 18.6 * k, y - .6 * k)], .9),
             curve([(x - 13 * k, y + 4 * k), (x - 11.5 * k, y + 10 * k), (x - 7 * k, y + 15 * k)], 1.2, mix(.72)), curve([(x - 16 * k, y + 3.4 * k), (x - 14.4 * k, y + 10 * k), (x - 11 * k, y + 14 * k)], .7, mix(.72))]
 o = [line([(28, 198), (320, 198)], .9, C)]
-o += pot(109, 119, .84)                                                                        # the third pot, on the far side
 o += wheel(RH) + wheel(FH)
 for c, a, b in ((RH, 186, 322), (FH, 196, 318)): o += [line(arc(c, r + 3.2, a, b), 3, K)]           # mudguards
 o += [line([(RH[0], RH[1]), (46, 90)], 1.6), line([(RH[0], RH[1]), (70, 88)], 1.6), line([(RH[0], RH[1]), (125, 88)], 1.6), line([(34, 88), (128, 88)], 3.2)]   # carrier

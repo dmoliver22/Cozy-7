@@ -1,20 +1,27 @@
-import { fol, set, text, note, pic, RED, INK } from '../../../scripts/poster-kit.mjs';
+import { fol, set, text, note, pic, rule, RED, INK } from '../../../scripts/poster-kit.mjs';
 // Pondicherry, 29 June 1748. The Private Diary of Ananda Ranga Pillai, vol. 5, Madras 1917, pp. 78-87 (p. 85 on the scan, the rest in the text layer), p. 91 (the wall); the portrait and its tale: vol. 1, 1904, frontispiece and introduction. Notes: research_notes/new-look/G, story 2.
 // Not to say: that Madame lost the battle; that the guide was certainly a spy; that nobody was hurt; that the mirror tale is true; that he wrote every day.
 const P = [
-  '“Our people took Cuddalore last night,” said the governor. It was the morning of 29 June 1748, in Pondicherry, a French town on the coast of south India. France was at war with England, and Cuddalore, the next town along, was English. Governor Dupleix was overjoyed. His wife had arranged it all with her own spies. The king of France would honour her for this, he thought, and so would the Emperor in Delhi.',
-  'Ananda Ranga Pillai, his chief agent, said whatever would please him. Then he went off to his own office, and there he heard the rest. The soldiers had climbed the town wall on ladders in the night. The English had been waiting for them. The army had fled.',
-  'That evening the governor sent for him again. Yes, his men had been beaten last night. But this morning, in revenge, they had gone back and taken the town after all! A clerk had climbed onto the hospital roof and seen clouds of smoke through a telescope. Some thirty officers, clerks and councillors stood about. “Have you heard the news, Ranga Pillai?” Madame Dupleix called to him joyfully. She had not spoken to him for a year.',
-  'He had heard it. But before he could tell her what, a horse-keeper called Antony came in from the army with a kettledrummer. Were our people in Cuddalore? asked the governor. No, they said. They did not know where our people were.',
-  '“Liar! how dare you say such things?” said Madame, in Tamil, and went to her room. The governor wrung his hands. “What news! what cursed news!” he said, and went out by the south door. Ranga Pillai went out by the opposite one.',
-  'Men had been killed that night and many were hurt. Many who got away had been robbed, and left with hardly a rag. But the two who came in had a comfort for the governor. “We have escaped,” they told him, “because God designs greater fortune for you.”',
-  'Ranga Pillai kept a diary for some twenty-five years. That night he put down why he had only dropped hints. If he had contradicted the governor and been wrong, he would have suffered for it. “And, if I had proved right, I should have gained nothing.”',
+  'It was evening in Pondicherry, a French town on the coast of south India, and some thirty officers, clerks and councillors were standing round Governor Dupleix. France was at war with England. And the next town along the coast, English Cuddalore, was his, he told them.',
+  '“Have you heard the news, Ranga Pillai?” his wife called out joyfully to his chief agent. She had not spoken to him for a year.',
+  'Ananda Ranga Pillai had heard it twice. In the morning the governor had told him that the town was taken. Madame had arranged it all with her own spies. Then, all day long, he had heard another story from people on the road. The soldiers had climbed the wall on ladders in the night, and the English had been waiting for them. The army had thrown away its arms and run. Some were dead, many were hurt, and many had been robbed, and left with hardly a rag.',
+  'Now the governor had a new report. Yes, his men had been beaten last night. But this morning, in revenge, they had gone back and taken the town after all! A clerk had climbed onto the hospital roof and seen clouds of smoke through a telescope.',
+  'He was still talking joyfully about his wife’s cleverness when two men came in from the army: Antony, who kept the horses, and a kettledrummer. Were our people in Cuddalore? the governor asked them. No, they said. They did not know where our people were.',
+];
+const Q = [
+  'So said Madame, in Tamil, and went to her room. The governor wrung his hands. “What news! what cursed news!” he said, and went out by the south door. Ranga Pillai went out by the opposite one.',
+  'That night he wrote in his diary why he had said so little. If he had contradicted the governor and been wrong, he would have suffered for it. “And, if I had proved right, I should have gained nothing.”',
 ];
 export default [
   fol('Pondicherry, Saturday 29 June 1748'),
-  set(['Two men came back from the battle', 'that the governor said they had won.'], 10, 19, 312, 46, 51, { leading: 1.08 }),
-  text(P, 10, 72, 104, 393, 1, { size: 15.2, leading: 1.365, indent: true }),
-  pic('n04-pillai', 124, 73, 198, 248.8),
-  set(['“In half an hour there', 'would be a hundred', 'different reports.”'], 124, 330, 198, 70, 55, { color: RED, leading: 1.07 }),
-  text(['Ananda Ranga Pillai, on how far to trust the news. His family told a story about this portrait. A French merchant, they said, painted it in secret and hung it where the bedroom mirror had been. Ranga Pillai, half undressed for the night, looked up and saw himself in quite different clothes.'], 124, 412, 198, 52, 1, { size: 16.6, leading: 1.36, indent: false, gap: 0 }),
+  set(['The governor was still enjoying his victory', 'when the drummer came home without the army.'], 10, 19, 312, 44, 44, { leading: 1.14 }),
+  text(P, 10, 65, 104, 288, 1, { size: 15.5, leading: 1.38, indent: true }),
+  set(['“Liar! how dare you', 'say such things?”'], 10, 355, 104, 26, 32, { color: RED, leading: 1.07 }),
+  text(Q, 10, 384, 104, 81, 1, { size: 15.5, leading: 1.38, indent: true }),
+  pic('n04-pillai', 124, 66, 198, 248.8),
+  set(['“In half an hour there', 'would be a hundred', 'different reports.”'], 124, 321, 198, 62, 50, { color: RED, leading: 1.07 }),
+  note('Ananda Ranga Pillai, on how far to trust the news', 124, 382, 198, 8, { size: 13, color: INK, weight: 700 }),
+  rule(124, 395, 198, { thickness: .5 }),
+  set(['He looked in the mirror and saw a painting.'], 124, 400, 198, 13, 30),
+  text(['Or so his family told it. A French merchant painted this portrait in secret, and hung it where the bedroom mirror had been. Ranga Pillai, half undressed for the night, looked up and saw himself in quite different clothes.'], 124, 416, 198, 48, 1, { size: 17.4, leading: 1.37, indent: false, gap: 0 }),
 ];

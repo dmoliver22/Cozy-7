@@ -8,8 +8,8 @@ export default [
   set(['It said it was', 'the Prime Minister.'], 135, 254, 184, 46, 50, { color: CREAM, leading: 1.06 }),
   set(['Turn the page for', 'the next eleven hours.'], 135, 302, 184, 30, 32, { color: CREAM, leading: 1.12 }),
   rule(10, 404, 312, { thickness: 1.2 }),
-  set(['There is a moon in here', 'almost as wide as this', 'page. [red]Page 5[/]'], 10, 409, 103, 56, 24, { leading: 1.1 }),
-  set(['Why did one soldier', 'always eat alone?', '[red]Page 11[/]'], 119, 409, 92, 56, 24, { leading: 1.1 }),
-  pic('n15-name', 217, 410.5, 84, 24),
-  set(['Over 2,000 years old. You', 'will read it on [red]page 15[/].'], 217, 437, 105, 28, 24, { leading: 1.1 }),
+  set(['There is a moon in here', 'almost as wide as this', 'page. [red]Page 5[/]'], 10, 410, 104, 54, 27, { leading: 1.12 }),
+  set(['Why did one soldier', 'always eat alone?', '[red]Page 11[/]'], 124, 410, 88, 54, 27, { leading: 1.12 }),
+  pic('n01-face', 220, 410, 38.5, 55),
+  set(['The governor', 'announced', 'a victory. This', 'man knew', 'better. [red]Page 4[/]'], 262, 410, 60, 55, 24, { leading: 1.1 }),
 ];
