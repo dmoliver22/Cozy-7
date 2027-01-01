@@ -5,7 +5,7 @@ W, H, R, RED_ = 296, 206, 20.1, '#B5121B'; rnd = random.Random(606)
 o, balls = [], []
 base = 176
 for j, n in enumerate((7, 6, 5, 4, 2)):
-    for i in range(n): balls.append((W / 2 + (i - (n - 1) / 2) * 2 * R, base - j * R * 1.732, j, i))
+    for i in range(n): balls.append((W / 2 + (i - (n - 1) / 2) * 2 * R - (R if n == 2 else 0), base - j * R * 1.732, j, i))  # the top two lie in the hollows, half a place to the left
 brown = {(0, 2), (1, 4), (2, 1), (3, 3)}
 def ball(x, y, b, n):
     c = f'b{n}'; main, shade, pore = (mix(.27), mix(.17), mix(.12)) if b else ('#ffffff', mix(.86), mix(.74)); k = [circ(x, y, R - .35, main)]

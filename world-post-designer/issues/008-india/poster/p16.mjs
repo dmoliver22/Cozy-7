@@ -12,7 +12,7 @@ const HK = [
   ['11', 'T. D. Broughton, Letters Written in a Mahratta Camp, 1813.'],
   ['12', 'Servant of Sahibs, 1923.'],
   ['13', 'P. Sainath, Everybody Loves a Good Drought, 1996; L. S. Saraswathi; Nitya Rao.'],
-  ['14', 'Amish o Niramish Ahar; Lakshminath Bezbaroa’s own story; the Government of India’s list of feasts. We have translated the recipe, not cooked it.'],
+  ['14', 'Amish o Niramish Ahar; Lakshminath Bezbaroa’s own story; the Government of India’s list of feasts. We have translated the recipe, not made it. Its name is set in Tiro Bangla.'],
   ['15', 'Theodor Bloch, 1906; Rudrata, Kavyalankara; Jean-Baptiste Tavernier.'],
   ['16', 'J. H. Patterson, 1907; the High Court in London, 2012; Peter Fullerton.'],
 ];
@@ -21,7 +21,7 @@ const list = () => { const o = []; let c = 0, y = Y0; const X = () => 10 + c * 1
 const LIST = list(); let YP = Y0; for (const [, b] of LIST) if (b.x > 110) YP = Math.max(YP, b.y + b.h + 1.2);
 const T = { size: 15, leading: 1.33, gap: 0, color: CREAM, indent: false, hyphens: false }, AT = { size: 13, leading: 1.3, gap: 0, indent: false, hyphens: false };
 const tape = (t, i) => set([t], i === 3 ? 48 : 40, 23.2 + i * 36, 240, 27, 73, { color: INK });
-const SIGN = [['de', 6], ['va', 22], ['di', 37], ['ne', 52], ['na', 69], ['ma', 86]];
+const SIGN = [['de', 5], ['va', 21], ['di', 37], ['ne', 52], ['na', 69], ['ma', 86]];
 export default [
   fol('What comes next, and how we know'),
   flood(10, 18, 312, 264, RED),
@@ -41,13 +41,13 @@ export default [
   text(['1, 4: Pillai, from his diary, 1904. 3: Binodini, from her book of 1914. 5: NASA. 8, 9: borders from Natural Earth, drawn as India claims them; the word in Rozha One. 10: NASA, Expedition 74. 11: J. A. Atkinson, in Broughton, 1813, Wellcome Collection. 12: from his book. 15, 16: the Archaeological Survey of India, 1906. The other drawings are ours.'], 117, YP + 5.2, 98, 465 - YP - 5.2, 1, { size: S, leading: LD, gap: .3, indent: false, hyphens: false }),
   set(['Answers to page 15'], 224, 286.6, 98, 12, 26, { leading: 1.0 }),
   note('The rock', 224, 302, 98, 7, { size: 13, color: RED, weight: 700 }),
-  text(['His name begins the last long line, at the left: de-va-di-ne na-ma, “Devadinna by name”.'], 224, 308.5, 98, 14, 1, AT),
-  pic('n16-his-name', 224, 324.5, 98, 36.2),
-  ...SIGN.map(([s, x]) => note(s, 224 + x, 361.6, 12, 7, { size: 13, color: RED, weight: 700 })),
-  note('The poem', 224, 375, 98, 7, { size: 13, color: RED, weight: 700 }),
-  set(['I had no horse so I rode words', 'from white to black from square to square', 'and each one took me to the next', 'till I looked up and you were there'], 224, 382, 98, 38, 16.4, { leading: 1.24 }),
-  note('The diamond', 224, 422, 98, 7, { size: 13, color: RED, weight: 700 }),
-  text(['2,000, 500, 200, 50 and 10: 2,760 rupees.'], 224, 428.5, 98, 14, 1, AT),
-  note('The lie', 224, 443, 98, 7, { size: 13, color: RED, weight: 700 }),
-  text(['Number 5: 57 notes were missing that night.'], 224, 449.5, 98, 14, 1, AT),
+  text(['His name begins the last long line, at the left. The rock spells him Devadine. Read: de-va-di-ne na-ma, “Devadine by name”.'], 224, 308.5, 98, 19, 1, AT),
+  pic('n16-his-name', 224, 328.5, 98, 45.3),
+  ...SIGN.map(([s, x]) => note(s, 224 + x, 374.6, 12, 7, { size: 13, color: RED, weight: 700 })),
+  note('The poem', 224, 385, 98, 7, { size: 13, color: RED, weight: 700 }),
+  set(['I had no horse so I rode words', 'from white to black from square to square', 'and each one took me to the next', 'till I looked up and you were there'], 224, 391.5, 98, 36, 16.4, { leading: 1.22 }),
+  note('The diamond', 224, 430, 98, 7, { size: 13, color: RED, weight: 700 }),
+  text(['2,000, 500, 200, 50 and 10: 2,760 rupees.'], 224, 436, 98, 8, 1, AT),
+  note('The lie', 224, 447, 98, 7, { size: 13, color: RED, weight: 700 }),
+  text(['Number 5: 57 notes were missing that night.'], 224, 453, 98, 8, 1, AT),
 ];

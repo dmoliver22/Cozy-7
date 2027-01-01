@@ -17,5 +17,5 @@ export default [
     'He had begun at fifteen, when he saw that the planets did not stand where the old books put them. Nobody near him made instruments, so he made his own. The one he always used was just such a T, a thin stick with a crosspiece. He fell ill, and into debt, and the raja, his cousin’s son, was ashamed of him. But the great temple at Puri kept its calendar by him, and in London the journal Nature would soon place him above Tycho Brahe, the great Danish astronomer.',
     'That evening he saw a telescope for the first time. He looked at the moon, and went on looking. How strong was it? he asked. Find out for yourself, if you can, said the professor, Joges Chandra Ray, who did not expect an answer. About a hundred times, said the visitor. He had compared this moon with the moon he knew. The telescope was set to eighty.',
     'Then he himself turned it to Jupiter, and followed the planet until he had seen its belts and its moons “to his heart’s content”. “It was at this moment,” Ray wrote, “that he gave vent to his bitter regret that he had not had the advantage of such instruments in his younger days.”',
-  ], 18, 371, 296, 92, 3, { size: 13.6, leading: 1.36, indent: true, color: CREAM, gutter: 7 }),
+  ], 18, 371, 296, 93, 3, { size: 14.1, leading: 1.36, indent: true, color: CREAM, gutter: 7 }),
 ];

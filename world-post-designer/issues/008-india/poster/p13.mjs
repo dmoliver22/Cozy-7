@@ -10,12 +10,13 @@ export default [
   L('Produce to sell in the next villages.', 106, 124, 52, { h: 12 }),
   L('A child sits here.', 143, 155, 20, { h: 12 }),
   L('Flags and a bell, for the ride into town.', 250, 124, 54, { h: 12 }),
-  L('Two pots of water, sometimes three. The water could be four kilometres off.', 138.5, 207, 44, { h: 24 }),
+  L('Two pots of water, sometimes three. The water could be four kilometres off.', 138.5, 207, 44, { h: 24 }), rule(112, 222, 24, { thickness: .5, color: CREAM }),
+  set(['On 8 March 1992 more than 1,500 women rode through the town,', 'flags on the handlebars, bells ringing. The town was stunned.'], 18, 327, 300, 26, 32, { color: CREAM, leading: 1.1 }),
   text([
-    '“I lose money,” Fatima told the reporter. “I can’t afford a bicycle. But I hire one every evening just to feel that goodness, that independence.” The look she gave him, P. Sainath wrote, made him feel rather stupid. She rode for half an hour each time. “There is freedom in cycling,” she said. She was a schoolteacher in Pudukkottai, a poor, dry district in the far south of India.',
-    'It had begun as a reading campaign. In 1991 thousands of unpaid teachers set out to teach the district its letters. Most of the pupils were women. The district’s chief officer, Sheela Rani Chunkath, added something to the lessons: cycling. How else would women get from village to village? She pressed the banks to lend money for bicycles.',
-    'In one village they all came to the lesson in their Sunday best. Many who had learned came back to teach the next ones, for nothing. When the ladies’ bicycles ran out they took men’s, and some found them better: you can sit a child on the bar. People made dirty remarks. “I paid no attention,” said Jameela Bibi. On 8 March 1992 more than 1,500 women rode through Pudukkottai town together, flags on the handlebars, bells ringing. The town was stunned.',
+    '“Of course it’s not economic,” said Fatima, and she gave the reporter a look that made him feel rather stupid. “What money do I make from cycling? I lose money. I can’t afford a bicycle. But I hire one every evening just to feel that goodness, that independence.” She rode for half an hour each time. “There is freedom in cycling,” she said. She was a schoolteacher in Pudukkottai, a poor, dry district in the far south of India.',
+    'It had begun as a reading campaign. In 1991 thousands of unpaid teachers set out to teach the district its letters. Most of the pupils were women. The district’s chief officer, Sheela Rani Chunkath, added something to the lessons: cycling. How else would women get from village to village?',
+    'In one village they all came to the lesson in their Sunday best. Many who had learned came back to teach the next ones, for nothing. When the ladies’ bicycles ran out they took men’s, and some found them better: you can sit a child on the bar. People made dirty remarks. “I paid no attention,” said Jameela Bibi.',
     'One dealer sold more than four times as many ladies’ bicycles as the year before. He gave out the figure with great caution. For all he knew, the reporter was from the tax office.',
     'Some years later, men still owned nearly all the bicycles in the villages. But they had stopped making jokes about a woman on one. And why did Rajamani, of the village of Manjanviduthi, ride? “I ride a cycle just for fun,” she said. “I put the children on the cycle and give them a ride. I only use it sometimes for work.”',
-  ], 18, 328, 296, 134, 3, { size: 15.9, leading: 1.36, gap: 0, gutter: 7, color: CREAM }),
+  ], 18, 355, 296, 107, 3, { size: 15.3, leading: 1.36, gap: 0, gutter: 7, color: CREAM }),
 ];

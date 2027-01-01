@@ -4,7 +4,7 @@ import { fol, set, text, note, pic, INK, RED } from '../../../scripts/poster-kit
 export default [
   fol('Scindia’s camp, 1808'),
   pic('n11-camp', 10, 18, 312, 228),
-  set(['She became', 'a soldier', 'to buy her', 'brother out', 'of prison.'], 10, 255, 146, 156, 80, { color: RED, leading: 1.08 }),
+  set(['She became', 'a soldier', 'to buy her', 'brother out', 'of prison.'], 10, 255, 150, 170, 86, { color: RED, leading: 1.08 }),
   note(['“A Bazar in Seendhiya’s Camp”, from Captain', 'Broughton’s book, 1813. We know of no', 'picture of her.'], 10, 444, 144, 20, { size: 12, color: INK, leading: 1.36 }),
   text([
     'In 1808 a young soldier followed another one to the bathing place. He was curious. For two or three years Jooruor Singh had served beside him in the army of Daulat Rao Scindia, one of the great rulers of India. Singh was quiet, did his duty, and was liked by officers and men. But Singh always cooked alone, ate alone and washed alone. Now the young man saw why. Jooruor Singh was a woman.',

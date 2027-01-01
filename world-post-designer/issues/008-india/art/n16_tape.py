@@ -30,4 +30,4 @@ for i, s in enumerate(ROWS):
                 x += n * 1.3
             print(w, 'ends', round(x, 1))
 save('n16-tape', W, H, back + o)
-im = Image.open(sys.argv[2]).convert('L'); x0, y0, w, h = 940, 1215, 1190, 440; s = im.crop((x0, y0, x0 + w, y0 + h)).point([round(0x14 + (255 - 0x14) * v / 255) for v in range(256)]); s.save(sys.argv[1] + '/n16-his-name.png', optimize=True); print('his name', w, h)
+im = Image.open(sys.argv[2]).convert('L'); x0, y0, w, h = 940, 1150, 1125, 520; s = im.crop((x0, y0, x0 + w, y0 + h)).point([round(0x14 + (255 - 0x14) * v / 255) for v in range(256)]); s.save(sys.argv[1] + '/n16-his-name.png', optimize=True); print('his name', w, h)
