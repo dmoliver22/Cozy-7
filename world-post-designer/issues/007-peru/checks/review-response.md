@@ -1,6 +1,6 @@
 # Issue 007 · Peru, rebuilt: what was done with every point
 
-## Cold headline reads 1 to 5, fact checks 1 to 4
+## Cold headline reads 1 to 7, fact checks 1 to 4
 Each list, its scores and its corrections stand in the file of the same number. Every point marked WRONG is corrected; the STRETCHED points are corrected in the checkers' words, or closer to the source.
 
 ## First independent review (independent-review.md, 7.5 / 10; pages 11, 14 and 15 under the bar)
@@ -20,10 +20,10 @@ Each list, its scores and its corrections stand in the file of the same number. 
 **Plainly wrong**
 - Egg, page number: corrected. Picture crop, caption: see 7.
 - *Full colour on pages 3 and 7.* Kept. The house rule lets photographs, paintings, documents and coloured prints keep their own colours; the brief for reviewers now says so.
-- Forty years / fifty: "some fifty years afterwards".
+- Forty years / fifty: "some forty years afterwards": the piece first ran in a weekly founded in 1876; the events are of 1834.
 - Navarro: "He was shot through the chest and killed."
 - "Not one of them came home": cut.
-- Erauso's hair: "cut off the long hair and dressed as a man".
+- Erauso's hair: "cut the hair short and dressed as a man".
 - "Who is she?" cut; the bad news is printed.
 - Scraps of river: short rivers are left out. Flowers on page 13: moved apart. Envelopes on page 10: the drawing was made again. LAMB: the word stands clear of the pot.
 - Four proofs two pixels taller: a rounding in the proofs. The pages of the PDF are measured before delivery.
@@ -32,7 +32,7 @@ Each list, its scores and its corrections stand in the file of the same number. 
 - *Price, date, barcode, publisher, how to subscribe.* Open. The owner has to give them; they are on the list for the printer.
 
 **Page by page**
-- 1: "Doctors say the sea" is used.
+- 1: the line about the hatch was printed, then failed a cold read, which found it unclear and too churchy. The submarine men who took a vote stand there now (10 for clear, 9 for pull).
 - 2: a line says why Chile was in Lima. The caption now explains first. Headline: see below.
 - 3: the silver mine is out; Dora Mayer, who died at ninety and printed her love story in 1925, is in. Four of the six shorts now happen after 1900. The rule of the dice is told again. "Almost half of them were women" is cut.
 - 4: only one María is left in the escape. Page 12 is named beside Flora Tristan.
@@ -44,7 +44,7 @@ Each list, its scores and its corrections stand in the file of the same number. 
 - 11: the coat is still empty at the shoulders, because that is where a coat has no room for lines. The type is 16 points.
 - 13: flowers and label moved.
 - 14: new lines over both soups.
-- 15: a second puzzle that needs only the paper itself (seven escapes). Hyphens and a slur in the song. No guide to saying "llunch": we found none that we could trust in the books we read. The beads stay as easy as they are, for the children.
+- 15: a second puzzle that needs only the paper itself (seven people who got away). Hyphens and a slur in the song. No guide to saying "llunch": we found none that we could trust in the books we read. The beads stay as easy as they are, for the children.
 - 16: new line over the cave. On-sale date: open, as above.
 
-**The lessons about the whole issue.** Too many headlines with a full stop in the middle: the front-page lines, pages 2, 10, 11, 14 and the cave were recast as one sentence or a question. Too much church: true, and it cannot be mended in this issue without throwing out its best stories. It goes into the house rules, and India is planned with it in mind.
+**The lessons about the whole issue.** Too many headlines with a full stop in the middle: pages 2, 10 and 14 and the submarine line on the front are now one sentence, and the cave is a question; pages 1, 3, 4, 5, 6–7, 8, 11, 12 and 13 keep the turn, because fresh readers preferred it there. Too much church: the nun is off the front page, where a fresh reader took the paper for a church paper; inside it is still true, and it cannot be mended in this issue without throwing out its best stories. It goes into the house rules, and India is planned with it in mind.

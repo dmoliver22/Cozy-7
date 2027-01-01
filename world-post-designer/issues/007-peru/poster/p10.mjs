@@ -4,7 +4,7 @@ import { fol, flood, set, text, note, pic, RED, INK, CREAM } from '../../../scri
 const P = [
   'Friday 26 August 1988, just after sunset. The submarine Pacocha is going home to Callao, on the surface, with her hatches open. In ten minutes she will be in port. A Japanese fishing ship, “lit up like a Christmas tree”, runs into her from behind. In about five minutes she is on the bottom of the sea, forty-three metres down.',
   'There were forty-nine men aboard. Twenty-three got out into the cold water, and twenty of those lived. The captain, Daniel Nieva, died closing the hatch of the bridge, and three men in the flooded rooms at the stern. At nine that night somebody in the dark of the forward rooms called the roll. Twenty-two men answered.',
-  'The navy had not known. At ten to nine the men below had fired a red flare, and its light showed swimmers in the water and no ship. Divers came and knocked on the hull. The men knocked back. Nobody could make out what was meant, so in the night they began to push notes out through the signal tube.',
+  'The navy was searching, and knew nothing for certain. At ten to nine the men below had fired a red flare, and its light showed swimmers in the water and no submarine. Divers came and knocked on the hull. The men knocked back. Nobody could make out what was meant, so in the night they began to push notes out through the signal tube.',
   'At six they had breakfast: a cake and thirteen bottles of pop. It was all there was.',
   'A rescue bell was on its way from the United States, and kept on being on its way. By ten the air was so foul that the men were panting. They voted, and all but one were for swimming.',
   'Lieutenant Franz Gómez was the most experienced diver among them, and would go first. “It was simple,” he said. “We died below or we died above.” So the others wrote to their families, on scraps of paper, and gave them all to him. He put them in his socks.',
@@ -17,7 +17,7 @@ const P = [
 export default [
   fol('Off Callao, 1988. Twenty-three hours'),
   flood(10, 18, 312, 447, INK),
-  set(['The men in the sunken submarine', 'wrote letters home. One of them put', 'the letters in his socks and swam.'], 18, 23, 296, 62, 51, { color: CREAM, leading: 1.08 }),
+  set(['A lieutenant swam up from the', 'sunken submarine with everyone’s', 'letters in his socks.'], 18, 22, 296, 62, 53, { color: CREAM, leading: 1.08 }),
   pic('n10-swimmer', 190, 92, 124, 366),
   text(P, 18, 92, 168, 368, 2, { size: 15.2, leading: 1.36, indent: true, color: CREAM, gutter: 6 }),
   pic('n-bead', 294.0, 400.0, 4, 4),      // one of the ten lost beads (page 15)

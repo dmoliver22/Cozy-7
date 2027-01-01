@@ -5,37 +5,37 @@ import { lines } from './read-widths.mjs';
 // The rebuilt Issue 008 must carry all three. Not to say here: that he loved her; that they are a couple; a date; what the theatre was called; who won.
 const HK = [
   ['1, 2', 'The memoirs of General Cáceres; Eduardo Mendoza, 1993; the essays on Antonia Moreno, Lima, 2023; the report of the Chilean commander, Patricio Lynch.'],
-  ['3', 'Leguía: a student’s account, 1925; Jorge Basadre. The hostage: Luis Giampietri on RPP radio; the Inter-American Court, 2015. Carranza: her trial. The bride: Garcilaso, 1617. Dora Mayer: her own book, Zulen y yo, 1925. The dice: Frank Salomon, 2002.'],
+  ['3', 'Leguía: a student’s account, 1925; Jorge Basadre. The hostage: Luis Giampietri on RPP radio; the Inter-American Court, 2015. Carranza: her trial. The bride: Garcilaso, 1617. Dora Mayer: her own book, Zulen y yo, 1925; El Peruano, 2018. The dice: Frank Salomon, 2002.'],
   ['4', 'The papers of the church court, printed by M. J. Bustamante de la Fuente; a pamphlet of 1832; Flora Tristan, 1838.'],
   ['5', 'Cárdenas in his own words, printed by Ricardo Palma, 1894; Cosme Bueno; El Comercio, 2018 and 2019; the Ministry of Culture, 2023.'],
   ['6, 7', 'The old man’s memoir, Buenos Aires, about 1825; the papers of his trial and his voyage, and those of the rising at Huánuco, printed by the state of Peru.'],
   ['8, 9', 'In order: Andina, 2026; Humboldt, 1814; Daniel O’Leary; Yoshio Onuki, 1999; Bernabé Cobo; Jean-Pierre Tardieu, 2018; Pablo José de Arriaga, 1621; Tschudi; Erauso’s own story; El Comercio, 2015; Clements Markham, 1862; the Ministry of Culture, 2026.'],
   ['10', 'The United States Navy’s report of 1989; Franz Gómez and Roger Cotrina in El Comercio and La República; the Vatican.'],
   ['11', 'Garcilaso, Lisbon, 1609, and Córdoba, 1617.'],
-  ['12', 'Clorinda Matto de Turner, 1884; Flora Tristan, 1838, who met her; Nemesio Vargas; Clements Markham, 1892.'],
-  ['13', 'El Comercio, 3 June 1970; the players in Andina and El Peruano, 2015 to 2020.'],
+  ['12', 'Clorinda Matto de Turner, 1876, in her book of 1884; Flora Tristan, 1838, who met her; Nemesio Vargas; Clements Markham, 1892.'],
+  ['13', 'El Comercio, 1970 and 2020; the players in Andina and El Peruano, 2015 to 2020.'],
   ['14', 'Cocina ecléctica, Buenos Aires, 1890; Sara Beatriz Guardia, 2023. The feasts: Andina. The sky: our own sum. Nobody here has cooked the soup.'],
   ['15', 'Mariano Felipe Paz Soldán, 1868; Manuel de Mendiburu, 1876. The song: the bishop’s book, now in Madrid; E. W. Middendorf, 1894; Luis Andrade, 1999.'],
-  ['16', 'The Archaeological Survey of India, 1906; Binodini Dasi’s own story, 1912; the magistrate’s letters.'],
+  ['16', 'The Archaeological Survey of India, 1906; Binodini Dasi’s own story, 1912; the officials’ letters.'],
 ];
 const S = 12.1, LD = 1.27, L = S * .3528 * LD, W = 98, IN = 12, Y0 = 284, YB = 464.5, n = t => lines(t, W - IN + .8, S);
 const list = () => { const o = []; let c = 0, y = Y0; const X = () => 10 + c * 107; for (const [p, t] of HK) { const h = n(t) * L; if (y + h > YB) { c++; y = Y0; } o.push(text([p], X(), y, IN, L + 2, 1, { size: S, leading: LD, gap: 0, indent: false, weight: 700, color: RED }), text([t], X() + IN, y, W - IN, h + .6, 1, { size: S, leading: LD, gap: 0, indent: false, hyphens: false })); y += h + 1.5; } console.log('p16 list ends', c, y.toFixed(1)); return o; };
 const LIST = list(); let YP = Y0; for (const [, b] of LIST) if (b.x > 110) YP = Math.max(YP, b.y + b.h + 1.2);
 const T = { size: 15, leading: 1.33, gap: 0, color: CREAM, indent: false, hyphens: false };
 const ANS = [
-  '1 Rodil, an officer of the king. 2 Los papeles, the papers. 3 Queme todo: burn everything. 4 Nobody has opened it, as far as we know. The whole letter:',
-  '“To be read at once; answer me by three. Dearest of my life, 180: talking to Rodil about Portocarrero, I was told that he is held for disloyalty and is going to die, unless he names a gentleman who has the task of winning over and helping the patriots. This man has at his disposal, he assures me, 60,000 pesos for the commissions of San Martín. For God’s sake, my dear, burn everything. Be ready to deny it firmly, whatever happens. Be sure, be careful, be firm; for God’s sake look what you are doing; find somewhere to hide in any case. I will tell you all that happens. For God’s sake, for God’s sake, careful with the papers. Warn him, through that man’s brother: deny everything. Do not make light of this warning, and count on 288.”',
+  '1 Rodil, an officer of the king. 2 Los papeles, the papers. 3 Queme todo: burn everything. 4 The historian who printed it in 1868 did not explain it. The whole letter:',
+  '“To be read at once; answer me at three. Dearest of my life, 180: talking to Rodil about Portocarrero, I was told that he is held for disloyalty and is going to die, unless he names a gentleman who has the task of winning over and helping the patriots. This man has at his disposal, says Rodil, 60,000 pesos for the commissions of San Martín. For God’s sake, my dear, burn everything. Be ready to deny it firmly, whatever happens. Make yourself safe, be careful, be firm; for God’s sake look what you are doing; find somewhere to hide in any case. I will tell you all that happens. For God’s sake, for God’s sake, careful with the papers. Through that man’s brother, warn him to deny everything. Do not make light of this warning, and count on 288.”',
   'The dearest of his life was a man. Number 180 was José Boqui, a silversmith, General San Martín’s secret agent in Lima. Number 288 was a colonel inside the king’s own fortress. Their plot failed. When the money for the prisoners ran out, Boqui’s daughter Josefa took off her diamond earrings and gave them to be sold.',
   'In July San Martín entered Lima, and the silversmith was made director of the mint. Two years later the king’s army came back. The government gave Boqui its silver, to save it from the enemy. He put it on a ship and sailed with it to Europe.',
-  'Escapes: 1 B, 2 D, 3 F, 4 E, 5 C, 6 G, 7 A.',
+  'Who goes with what: 1 B, 2 D, 3 F, 4 E, 5 C, 6 G, 7 A.',
   'Beads: pages 2, 3, 4, 5, 6, 7, 10, 12, 13 and 14.',
 ];
 export default [
   fol('What comes next, and how we know'),
   flood(10, 18, 312, 244, INK),
   pic('n16-cave', 10, 18, 312, 118),
-  set(['Two names, cut in rock two', 'thousand years ago. What is', 'the word between them?'], 18, 141, 210, 58, 40, { color: CREAM, leading: 1.06 }),
-  text(['A cave in the forests of central India. Her name, Sutanuka, opens the first of the three large lines; his, Devadinna, the last. People still argue about one word in the middle.'], 229, 142.5, 86, 50, 1, T),
+  set(['Two names, cut in rock two', 'thousand years ago. What', 'were they to each other?'], 18, 141, 210, 58, 40, { color: CREAM, leading: 1.06 }),
+  text(['A cave in the forests of central India. Her name, Sutanuka, opens the first of the three large lines; his, Devadinna, the last. Scholars have argued about one word in the middle.'], 229, 142.5, 86, 50, 1, T),
   flood(18, 196, 296, .35, CREAM),
   set(['They promised to name the theatre after', 'her. Then she asked what it was called.'], 18, 200, 150, 22, 23.4, { color: CREAM, leading: 1.08 }),
   text(['Calcutta, 1883. The actress Binodini had turned down fifty thousand rupees to get it built.'], 18, 223, 142, 16, 1, T),

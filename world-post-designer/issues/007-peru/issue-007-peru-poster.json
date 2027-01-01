@@ -14,10 +14,10 @@
  "accent": "#B5121B",
  "pages": [
   {
-   "id": "hxo9xrmojua",
+   "id": "ln5jt1y98fb",
    "blocks": [
     {
-     "id": "98afkc8ejtz",
+     "id": "w9bn2ana8ex",
      "type": "masthead",
      "x": 10,
      "y": 10,
@@ -35,7 +35,7 @@
      "color": "ink"
     },
     {
-     "id": "w0v46gwlju0",
+     "id": "aaieww6x8ex",
      "type": "box",
      "x": 10,
      "y": 55.5,
@@ -51,7 +51,7 @@
      "frame": "none"
     },
     {
-     "id": "d3v5b74rju0",
+     "id": "ra2ttpy58ex",
      "type": "headline",
      "x": 18,
      "y": 60,
@@ -70,7 +70,7 @@
      "fit": false
     },
     {
-     "id": "fsty3va0ju0",
+     "id": "tncnocrj8ex",
      "type": "image",
      "x": 18,
      "y": 156,
@@ -91,7 +91,7 @@
      "naturalH": 5399
     },
     {
-     "id": "ubmg64ctjua",
+     "id": "z2vqpyl18fb",
      "type": "headline",
      "x": 18,
      "y": 275,
@@ -110,7 +110,7 @@
      "fit": false
     },
     {
-     "id": "i761solmjua",
+     "id": "rnh98q308fb",
      "type": "headline",
      "x": 18,
      "y": 381,
@@ -129,7 +129,7 @@
      "fit": false
     },
     {
-     "id": "8cfi2q0hjua",
+     "id": "4z84cb2j8fb",
      "type": "rule",
      "x": 10,
      "y": 404,
@@ -142,14 +142,14 @@
      "color": "#141211"
     },
     {
-     "id": "4flplh2rjua",
+     "id": "0e1p3vea8fb",
      "type": "headline",
      "x": 10,
      "y": 409,
      "w": 101,
      "h": 56,
      "locked": false,
-     "text": "A friar begged a ship’s\ncaptain to save his dying\nfriend, and was given\none egg. [red]Page 7[/]",
+     "text": "A friar begged a ship’s\ncaptain to save his dying\nfriend, and got\none egg. [red]Page 7[/]",
      "size": 27.5,
      "align": "left",
      "font": "headline",
@@ -161,14 +161,14 @@
      "fit": false
     },
     {
-     "id": "hz3lb3pzjua",
+     "id": "28te5r3l8fb",
      "type": "headline",
      "x": 115,
      "y": 409,
      "w": 103,
      "h": 56,
      "locked": false,
-     "text": "Who shut the sunken\nsubmarine’s hatch?\nDoctors say the sea. One\nman says a nun. [red]Page 10[/]",
+     "text": "Twenty-two men in a\nsunken submarine took\na vote: wait for help,\nor swim? [red]Page 10[/]",
      "size": 27.5,
      "align": "left",
      "font": "headline",
@@ -180,7 +180,7 @@
      "fit": false
     },
     {
-     "id": "vki7iiw3jua",
+     "id": "xg2ooyis8fb",
      "type": "headline",
      "x": 221,
      "y": 409,
@@ -201,10 +201,10 @@
    ]
   },
   {
-   "id": "eo6q7qb8jvu",
+   "id": "hvcqi5qc8gb",
    "blocks": [
     {
-     "id": "d1vxzrhwjua",
+     "id": "zav5xplc8fb",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -220,26 +220,26 @@
      "color": "ink"
     },
     {
-     "id": "f6f33szmjua",
+     "id": "u8zjedzq8fb",
      "type": "headline",
      "x": 10,
-     "y": 19,
+     "y": 18,
      "w": 312,
-     "h": 46,
+     "h": 50,
      "locked": false,
-     "text": "The funeral was fake.\nAmbrosio Navarro’s grief was real.",
-     "size": 58,
+     "text": "At the fake funeral,\none man’s grief was real.",
+     "size": 63,
      "align": "left",
      "font": "headline",
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 1.08,
+     "leading": 1.06,
      "color": "ink",
      "fit": false
     },
     {
-     "id": "as2xyhfxjua",
+     "id": "872qn34q8fb",
      "type": "body",
      "x": 10,
      "y": 70,
@@ -261,7 +261,7 @@
      "color": "ink"
     },
     {
-     "id": "s0nngzsujub",
+     "id": "fl0l8t1k8fc",
      "type": "image",
      "x": 248.9,
      "y": 70,
@@ -282,7 +282,7 @@
      "naturalH": 1249
     },
     {
-     "id": "x04ak5xkjv3",
+     "id": "u542p2wv8fn",
      "type": "body",
      "x": 248.9,
      "y": 150.8,
@@ -305,7 +305,7 @@
      "hyphens": false
     },
     {
-     "id": "k95ahd9pjv3",
+     "id": "2t8dnkmp8fn",
      "type": "image",
      "x": 18,
      "y": 156,
@@ -326,7 +326,7 @@
      "naturalH": 5399
     },
     {
-     "id": "vt1139bkjv8",
+     "id": "iuzprkdj8fr",
      "type": "body",
      "x": 10,
      "y": 269.5,
@@ -350,7 +350,7 @@
      "align": "center"
     },
     {
-     "id": "12dgxx8bjv8",
+     "id": "3aj8dr2e8fr",
      "type": "body",
      "x": 10,
      "y": 281,
@@ -372,7 +372,7 @@
      "color": "ink"
     },
     {
-     "id": "dayeh6d6jv8",
+     "id": "dm8ed7ne8fr",
      "type": "body",
      "x": 169.25,
      "y": 281,
@@ -394,7 +394,7 @@
      "color": "ink"
     },
     {
-     "id": "kvtqds9ijv8",
+     "id": "xfodg5978fr",
      "type": "image",
      "x": 169.5,
      "y": 379,
@@ -415,7 +415,7 @@
      "naturalH": 721
     },
     {
-     "id": "l8n3p8sljvr",
+     "id": "j2wqkbs48g6",
      "type": "body",
      "x": 169.5,
      "y": 458,
@@ -438,7 +438,7 @@
      "hyphens": false
     },
     {
-     "id": "zpqwm752jvr",
+     "id": "lnzi2yux8g7",
      "type": "image",
      "x": 230.7,
      "y": 176,
@@ -461,10 +461,10 @@
    ]
   },
   {
-   "id": "32qbqsp7jwk",
+   "id": "8810lskm8gw",
    "blocks": [
     {
-     "id": "eebwpkxzjvu",
+     "id": "5zz7erm58gb",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -480,7 +480,7 @@
      "color": "ink"
     },
     {
-     "id": "8wpul9injvu",
+     "id": "5e8jqdad8gb",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -501,7 +501,7 @@
      "naturalH": 836
     },
     {
-     "id": "2rulekbhjwf",
+     "id": "nimctvzf8gs",
      "type": "body",
      "x": 160,
      "y": 137,
@@ -525,7 +525,7 @@
      "align": "right"
     },
     {
-     "id": "rnyjltsojwf",
+     "id": "paqaifmb8gs",
      "type": "headline",
      "x": 10,
      "y": 152.5,
@@ -544,7 +544,7 @@
      "fit": false
     },
     {
-     "id": "xt0ot5y3jwf",
+     "id": "jq6eylr38gs",
      "type": "body",
      "x": 10,
      "y": 196,
@@ -566,7 +566,7 @@
      "color": "ink"
     },
     {
-     "id": "dnnut8r7jwf",
+     "id": "gbpnmvj48gs",
      "type": "rule",
      "x": 10,
      "y": 238.5,
@@ -579,14 +579,14 @@
      "color": "#141211"
     },
     {
-     "id": "51ajk3y1jwf",
+     "id": "jdr4thx88gs",
      "type": "headline",
      "x": 10,
      "y": 243,
      "w": 92,
      "h": 52,
      "locked": false,
-     "text": "The hostage told the\nbrooms: “If you can\nhear me, play\nLa Cucaracha.”",
+     "text": "The hostage said to\nthe brooms: if you\ncan hear me, play\nLa Cucaracha.",
      "size": 32,
      "align": "left",
      "font": "headline",
@@ -598,7 +598,7 @@
      "fit": false
     },
     {
-     "id": "ayr5vmlpjwf",
+     "id": "c4wx4c2m8gs",
      "type": "body",
      "x": 10,
      "y": 298.5,
@@ -620,7 +620,7 @@
      "color": "ink"
     },
     {
-     "id": "e41hkf3xjwf",
+     "id": "a1td5wu78gs",
      "type": "image",
      "x": 104.5,
      "y": 242,
@@ -641,14 +641,14 @@
      "naturalH": 10546
     },
     {
-     "id": "uej1ardtjwk",
+     "id": "l9jemp2w8gw",
      "type": "headline",
      "x": 133,
      "y": 243,
      "w": 92,
      "h": 34,
      "locked": false,
-     "text": "She sent her rosaries up\nto heaven to be blessed.\nSome came back late.",
+     "text": "She sent rosaries up\nto heaven to be blessed.\nSome came back late.",
      "size": 25.5,
      "align": "left",
      "font": "headline",
@@ -660,7 +660,7 @@
      "fit": false
     },
     {
-     "id": "5eo1g1i7jwk",
+     "id": "zw9bxqzr8gw",
      "type": "body",
      "x": 133,
      "y": 277.5,
@@ -682,7 +682,7 @@
      "color": "ink"
     },
     {
-     "id": "9rer5im7jwk",
+     "id": "i35v4pir8gw",
      "type": "headline",
      "x": 230,
      "y": 243,
@@ -701,7 +701,7 @@
      "fit": false
     },
     {
-     "id": "lb1wiqxpjwk",
+     "id": "hhb4drbn8gw",
      "type": "body",
      "x": 230,
      "y": 277.5,
@@ -723,14 +723,14 @@
      "color": "ink"
     },
     {
-     "id": "vsq3an5njwk",
+     "id": "h1xcxzii8gw",
      "type": "headline",
      "x": 133,
      "y": 355,
      "w": 92,
      "h": 34,
      "locked": false,
-     "text": "She signed as the wife of\nthe man who had told her\nno for fourteen years.",
+     "text": "He told her no for\nthirteen years. She\nsigned herself his wife.",
      "size": 25.5,
      "align": "left",
      "font": "headline",
@@ -742,14 +742,14 @@
      "fit": false
     },
     {
-     "id": "svgyie6xjwk",
+     "id": "h0ytsgs08gw",
      "type": "body",
      "x": 133,
      "y": 389.5,
      "w": 92,
      "h": 75.4,
      "locked": false,
-     "text": "Dora Mayer of Callao wrote in four languages and fought for the rights of Peru’s Indigenous people. So did Pedro Zulen, a philosopher. She loved him. He did not love her, and for fourteen years he told her so. She followed him to New York, and waited at his door. “That woman is nothing to me,” he said there in 1922, by her account. He died in January 1925. In October she printed her proof that they were married before God, with his denials in it, and signed it Dora Mayer de Zulen. She died at ninety.",
+     "text": "Dora Mayer of Callao wrote in four languages and fought for the rights of Peru’s Indigenous people. So did Pedro Zulen, a philosopher. She loved him. He did not love her, and told her so. She followed him to New York. In Lima she waited at his family’s door. “That woman is nothing to me,” he said there in 1922, by her account. He died in January 1925. In October she finished her proof that they were married before God, with his denials in it, and signed it Dora Mayer de Zulen. She died at ninety.",
      "size": 13.2,
      "leading": 1.33,
      "columns": 1,
@@ -764,7 +764,7 @@
      "color": "ink"
     },
     {
-     "id": "ri1fwmp0jwk",
+     "id": "qy5saxxa8gw",
      "type": "headline",
      "x": 230,
      "y": 355,
@@ -783,14 +783,14 @@
      "fit": false
     },
     {
-     "id": "ix6orksujwk",
+     "id": "9pkoo18p8gw",
      "type": "body",
      "x": 230,
      "y": 389.5,
      "w": 92,
      "h": 75.4,
      "locked": false,
-     "text": "Pacota, in the mountains above Lima, 1 January 2000. The old council and the new one stand at two ends of the square, none too sober, and throw two wooden dice. A die that falls flat says nothing. One that lands standing up promises rain, and where it stands is where the rain will fall. A puma and a soldier, both men in costume, announce the result. In the next village a visitor asked who would plan the year by it. Most would. “The game tells the truth more often than not.”",
+     "text": "Pacota, in the mountains above Lima, 1 January 2000. The old council and the new one stand at two ends of the square, none too sober, and throw two wooden dice. A die that falls flat says nothing. One that lands standing up promises rain, for the coast or for the mountains, depending on where it stands. A puma and a soldier, both men in costume, announce the result. In the next village a visitor asked who would plan the year by it. Most would. “The game tells the truth more often than not.”",
      "size": 13.2,
      "leading": 1.33,
      "columns": 1,
@@ -805,7 +805,7 @@
      "color": "ink"
     },
     {
-     "id": "y0zwq8hzjwk",
+     "id": "y9st88078gw",
      "type": "image",
      "x": 114.4,
      "y": 407,
@@ -828,10 +828,10 @@
    ]
   },
   {
-   "id": "cad3ydlsjyd",
+   "id": "tc9jv7tc8i6",
    "blocks": [
     {
-     "id": "tbbygk63jwk",
+     "id": "0k3ex6gu8gw",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -847,7 +847,7 @@
      "color": "ink"
     },
     {
-     "id": "sq7lxov3jwk",
+     "id": "boqvx1vi8gw",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -868,7 +868,7 @@
      "naturalH": 2240
     },
     {
-     "id": "85ch3ypgjxs",
+     "id": "2epfs0vu8hr",
      "type": "headline",
      "x": 154,
      "y": 18,
@@ -887,7 +887,7 @@
      "fit": false
     },
     {
-     "id": "fhmn1stkjxs",
+     "id": "cbq7vu2j8hr",
      "type": "image",
      "x": 154,
      "y": 145,
@@ -908,7 +908,7 @@
      "naturalH": 1467
     },
     {
-     "id": "q6stdi5cjyc",
+     "id": "7hkv5fxp8i6",
      "type": "body",
      "x": 206,
      "y": 153,
@@ -930,7 +930,7 @@
      "color": "ink"
     },
     {
-     "id": "1cd7nwimjyd",
+     "id": "8jvxnhn38i6",
      "type": "body",
      "x": 206,
      "y": 180,
@@ -953,14 +953,14 @@
      "hyphens": false
     },
     {
-     "id": "ukw42076jyd",
+     "id": "ixrf1uoq8i6",
      "type": "body",
      "x": 10,
      "y": 206,
      "w": 312,
      "h": 214,
      "locked": false,
-     "text": "On the morning of 7 March 1831 the bells of the convent of Santa Teresa in Arequipa began to toll for a dead nun, Dominga Gutiérrez. In a shop across the street Dominga Gutiérrez sat and listened to them.\nShe had been fourteen when she went in, and it was for life. Twice she meant to get out, and twice something stopped her. After ten years she found another way.\nTwo women helped her, one inside the walls and one outside. They went to the hospital of San Juan de Dios, where a woman called María Hurtado lay dead, said that she was their relative, and took her away as if to bury her. That night they carried her into the convent. Dominga dressed the dead woman in her own habit and laid her in her own bed. Then she burned the face, so that nobody would know it. The nuns were to think that she had had a fit and knocked over the light.\nAt eleven she walked out, and she did not go far. The women had rented that shop. There she waited, the bishop wrote, “to see whether her sisters truly believed her dead”.\n“Last night the Lord was pleased to take our daughter Dominga,” the prioress wrote to him. Later she swore that she had not had the courage to look at the body. Those who had looked said that it looked like Dominga, it was so wasted. On 8 March the convent buried María Hurtado with all the pomp due to a nun, and Dominga’s family in mourning. People were still weeping, says a pamphlet of the next year, when the whisper began: she is alive.\nThe bishop opened a case against her. The mayor believed that she was not free to speak, and a judge came at night to set her free. She asked him whether they were all mad. She was with her own family and needed no rescue. Then she must sign for everything she had said, he told her. “I’ll give you twenty signatures,” said Dominga.\nShe asked Rome to undo her vows, and gave her reasons. Under the long letter she added one more in her own hand, because she could not trust it to the clerk: “the terror, the panic, I have had of my mother”. Her family, the mayor wrote, was mourning her life more than it had mourned her death.\nRome let her live outside, but held her to her vow of chastity. In 1834 the French traveller Flora Tristan, whom you will meet again on page 12, found her in a dress of pink silk. “The woollen veil I married is still there on my head,” Dominga told her. “It parts me from the world for ever.”\nIn the end she got away to Lima. There was an old doctor there, and there was a girl, Dolores. When the girl married, the parish was told that she was the child of the doctor and of Dominga. In her will Dominga declared that she was “by divine mercy” still a virgin and had never adopted a child, and left the girl everything. Years later, in Spain, Dolores called Dominga her mother.\nAnd the woman in the grave? A judge found that to burn her body had been “no crime whatever”. No doctor had looked at her, said the pamphlet, and nobody knew what she had died of. The burning of a woman deserved better, it thought, “however poor and wretched she was”. She was buried under another woman’s name. This was hers.",
+     "text": "On the morning of 7 March 1831 the bells of the convent of Santa Teresa in Arequipa began to toll for a dead nun, Dominga Gutiérrez. In a shop across the street Dominga Gutiérrez sat and listened to them.\nShe had been fourteen when she went in, and it was for life. Twice she meant to get out, and twice something stopped her. After ten years she found another way.\nTwo women helped her, one inside the walls and one outside. They went to the hospital of San Juan de Dios, where a woman called María Hurtado lay dead, said that she was their relative, and took her away as if to bury her. That night they carried her into the convent. Dominga dressed the dead woman in her own habit and laid her in her own bed. Then she burned the face, so that nobody would know it. The nuns were to think that she had had a fit and knocked over the light.\nAt eleven she walked out, and she did not go far. The women had rented that shop. There she waited, the bishop wrote, “to see whether her sisters truly believed her dead”.\n“Last night the Lord was pleased to take our daughter Dominga,” the prioress wrote to him. Later she swore that she had not had the courage to look at the body. Those who had looked said that it looked like Dominga, it was so wasted. On 8 March the convent buried María Hurtado with all the pomp due to a nun, and Dominga’s family in mourning. People were still weeping, says a pamphlet of the next year, when the whisper began: she is alive.\nThe bishop opened a case against her. The mayor believed that she was not free to speak, and a judge came at night to set her free. She asked him whether they were all mad. She was with her own family and needed no rescue. Then she must sign for everything she had said, he told her. “I’ll give you twenty signatures,” said Dominga.\nShe asked Rome to undo her vows, and gave her reasons. Under the long letter she added one more in her own hand, because she could not trust it to the clerk: “the terror, the panic, I have had of my mother”. Her family, the mayor wrote, was mourning her life more than it had mourned her death.\nRome let her live outside, but held her to her vow of chastity. In 1834 the French traveller Flora Tristan, whom you will meet again on page 12, found her in a dress of pink silk. “The woollen veil I married is still there on my head,” Dominga told her. “It parts me from the world for ever.”\nIn the end she got away to Lima. There was an old doctor there, and there was a girl, Dolores. When the girl married, the parish was told that she was the child of the doctor and of Dominga. In her will Dominga declared that she was “by divine mercy” still a virgin and had never adopted a child, and left the girl everything. Years later, in Spain, Dolores called Dominga her mother.\nAnd the woman in the grave? A judge found that to burn her body had been “no crime whatever”. No doctor had looked at her, said the pamphlet, and nobody knew what she had died of. The death and burning of a woman deserved the city’s alarm, it thought, “however poor and wretched she was”. She was buried under another woman’s name. This was hers.",
      "size": 14.7,
      "leading": 1.34,
      "columns": 4,
@@ -975,7 +975,7 @@
      "color": "ink"
     },
     {
-     "id": "9m55djhujyd",
+     "id": "9l1ypfuz8i6",
      "type": "headline",
      "x": 10,
      "y": 422,
@@ -994,7 +994,7 @@
      "fit": false
     },
     {
-     "id": "nnbzkomhjyd",
+     "id": "8g5zwm4m8i6",
      "type": "image",
      "x": 120.9,
      "y": 113,
@@ -1017,10 +1017,10 @@
    ]
   },
   {
-   "id": "5kzc14afjyk",
+   "id": "tg5hpsoz8if",
    "blocks": [
     {
-     "id": "gvxjxdugjyd",
+     "id": "yzw6lijl8i6",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1036,7 +1036,7 @@
      "color": "ink"
     },
     {
-     "id": "ba6sunb9jyd",
+     "id": "qyrbdjnp8i6",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -1052,7 +1052,7 @@
      "frame": "none"
     },
     {
-     "id": "dadut67ijyd",
+     "id": "wkeo2wdm8i6",
      "type": "headline",
      "x": 18,
      "y": 25,
@@ -1071,7 +1071,7 @@
      "fit": false
     },
     {
-     "id": "i5gd3ucwjyd",
+     "id": "yac20dod8i6",
      "type": "body",
      "x": 18,
      "y": 76,
@@ -1093,7 +1093,7 @@
      "color": "#faf4e6"
     },
     {
-     "id": "fb4rft0zjyd",
+     "id": "i2kod0zf8i6",
      "type": "image",
      "x": 114,
      "y": 76,
@@ -1114,7 +1114,7 @@
      "naturalH": 14691
     },
     {
-     "id": "a6hqiwqbjyk",
+     "id": "t3uqdyge8if",
      "type": "headline",
      "x": 118,
      "y": 394,
@@ -1133,7 +1133,7 @@
      "fit": false
     },
     {
-     "id": "034720aujyk",
+     "id": "aodggq9h8if",
      "type": "body",
      "x": 118,
      "y": 424,
@@ -1156,7 +1156,7 @@
      "hyphens": false
     },
     {
-     "id": "nmw91umnjyk",
+     "id": "292afg1d8if",
      "type": "image",
      "x": 186,
      "y": 305,
@@ -1179,10 +1179,10 @@
    ]
   },
   {
-   "id": "43obb59ojyp",
+   "id": "14u48yyr8ik",
    "blocks": [
     {
-     "id": "dunawm4ajyk",
+     "id": "p3jskkzp8if",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1198,7 +1198,7 @@
      "color": "ink"
     },
     {
-     "id": "ganrvunhjyk",
+     "id": "otmddeb98if",
      "type": "headline",
      "x": 10,
      "y": 18,
@@ -1217,14 +1217,14 @@
      "fit": true
     },
     {
-     "id": "z1t6lnqqjyk",
+     "id": "43h0tl3t8if",
      "type": "body",
      "x": 10,
      "y": 53,
      "w": 312,
      "h": 215,
      "locked": false,
-     "text": "In the town of Ceuta, on the African side of the Strait of Gibraltar, an old man lived alone and grew his own vegetables. He had rented the garden so that he would not have to meet anybody. Spain had sent him there, a prisoner, in 1788. On 1 June 1813, twenty-five years to the day after he had landed, a stranger came to him: a friar, a prisoner too, and a Peruvian like himself.\nThe old man was Juan Bautista Túpac Amaru. He was about sixty-six, and his crime was his brother.\nIn 1780 that brother, José Gabriel, had raised the Andes against the king of Spain. Juan Bautista went with him. He carried his brother’s bed, and witnesses swore that he never gave an order. An old neighbour remembered him as a baby, being carried about on José Gabriel’s back. In May 1781 José Gabriel was put to death in the square of Cusco, with his wife and their eldest son. In July Juan Bautista was given two hundred lashes, in the streets, and ten years.\nHe was let go, and taken again. In 1783 the judge in Cusco wanted the whole family out of Peru, and he told the viceroy why. “In truth,” he wrote, “they have no other crime than to bear the ill-omened name of Túpamaro, or to be connected with it.”\nSeventy-eight prisoners set out in chains for the coast. Some were small children. His mother, Ventura Monxarras, begged for water for three days and died on the road. At Callao they were put on a warship. His wife, Susana Aguirre, was on the same ship, in chains like him, and he could not get to her. She died a week after they had sailed. Of twenty-nine prisoners on board, eighteen never saw Spain.\nWhen the rudder broke, a French prisoner said that he could mend it if they took off the chains. They took off the chains. He mended it. They put the chains back on.\nJuan Bautista was three years in a castle at Cádiz, with a chain on him that weighed more than eleven kilos. Then came Ceuta, where he first lived in a house, until he spat on the wrong part of the floor. The landlady gave him such a scolding that he asked to live alone. So he had the garden. “To that kind of death,” he says, “I owe my survival.”\nThe friar’s name was Marcos Durán Martel. He had once been a carpenter. In 1812 he had led a rising in the town of Huánuco, and they had pulled him out of a cave. He had been given ten years abroad, and was forbidden ever to see Peru again.\nThe old man offered him his house. “We held everything in common,” he says, “like brothers.” The friar took over the digging. And Juan Bautista had, he says, “new and sweet sensations that I had not had for forty years”.",
+     "text": "In the town of Ceuta, on the African side of the Strait of Gibraltar, an old man lived alone and grew his own vegetables. He had rented the garden so that he would not have to meet anybody. Spain had sent him there, a prisoner, in 1788. On 1 June 1813, twenty-five years to the day after he had landed, a stranger came to him: a friar, a prisoner too, and a Peruvian like himself.\nThe old man was Juan Bautista Túpac Amaru. He was about sixty-six, and his crime was his brother.\nIn 1780 that brother, José Gabriel, had raised the Andes against the king of Spain. Juan Bautista went with him. He carried his brother’s bed, and witnesses swore that he never gave an order. An old neighbour remembered him as a baby, being carried about on José Gabriel’s back. In May 1781 José Gabriel was put to death in the square of Cusco, with his wife and their eldest son. In July Juan Bautista was given two hundred lashes, in the streets, and ten years.\nHe was let go, and taken again. In 1783 the judge in Cusco wanted the whole family out of Peru, and he told the viceroy why. “In truth,” he wrote, “they have no other crime than to bear the ill-omened name of Túpamaro, or to be connected with it.”\nSeventy-eight prisoners set out in chains for the coast. Some were small children. His mother, Ventura Monxarras, begged for water for three days and died on the road. At Callao they were put on a warship. His wife, Susana Aguirre, was on the same ship, in chains like him, and he could not get to her. She died a week after they had sailed. Of twenty-nine prisoners on board, eighteen never saw Spain.\nWhen the rudder broke, a French prisoner said that he could mend it if they took off the chains. They took off the chains. He mended it. They put the chains back on.\nAt Cádiz Juan Bautista was led to a castle with a chain on him that weighed more than eleven kilos, and he was there three years. Then came Ceuta, where he first lived in a house, until he spat on the wrong part of the floor. The landlady gave him such a scolding that he asked to live alone. So he had the garden. “To that kind of death,” he says, “I owe my survival.”\nThe friar’s name was Marcos Durán Martel. He had once been a carpenter. In 1812 he had led a rising in the town of Huánuco, and they had pulled him out of a cave. He had been given ten years abroad, and was forbidden ever to see Peru again.\nThe old man offered him his house. “We held everything in common,” he says, “like brothers.” The friar took over the digging. And Juan Bautista had, he says, “new and sweet sensations that I had not had for forty years”.",
      "size": 16.6,
      "leading": 1.38,
      "columns": 4,
@@ -1239,7 +1239,7 @@
      "color": "ink"
     },
     {
-     "id": "qyk8d6c6jyk",
+     "id": "q9dvpqdt8if",
      "type": "image",
      "x": 10,
      "y": 284,
@@ -1260,7 +1260,7 @@
      "naturalH": 8169
     },
     {
-     "id": "e83q58evjyp",
+     "id": "tza168ns8ik",
      "type": "body",
      "x": 10,
      "y": 272,
@@ -1284,7 +1284,7 @@
      "weight": 700
     },
     {
-     "id": "hi30m7fejyp",
+     "id": "2pxvsv4c8ik",
      "type": "image",
      "x": 197.4,
      "y": 360,
@@ -1307,10 +1307,10 @@
    ]
   },
   {
-   "id": "n09vspxkk05",
+   "id": "8ikaez4q8jr",
    "blocks": [
     {
-     "id": "lbw0mjs5jyp",
+     "id": "rici3f4o8ik",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1326,7 +1326,7 @@
      "color": "ink"
     },
     {
-     "id": "8hixhva2jyp",
+     "id": "j8zpbgyj8ik",
      "type": "headline",
      "x": 10,
      "y": 18,
@@ -1345,7 +1345,7 @@
      "fit": true
     },
     {
-     "id": "o3q9y8uhjyp",
+     "id": "df0u9y7o8ik",
      "type": "image",
      "x": 10,
      "y": 52,
@@ -1366,7 +1366,7 @@
      "naturalH": 2231
     },
     {
-     "id": "xe77cflhk05",
+     "id": "kmxdp0x68jr",
      "type": "body",
      "x": 10,
      "y": 279.5,
@@ -1390,14 +1390,14 @@
      "align": "right"
     },
     {
-     "id": "kd8mdg1xk05",
+     "id": "c4l80yaf8jr",
      "type": "body",
      "x": 10,
      "y": 290,
      "w": 312,
      "h": 175,
      "locked": false,
-     "text": "In August 1822 Juan Bautista lay dying on the deck of a ship in the Atlantic. He was seventy-five or so, and seasick, and could not chew the ship’s biscuit. The captain had built a shelter for his dog, and none for him. The friar went to the captain and begged, and begged again, and came back with an egg.\n“It restored me to life,” says Juan Bautista. The captain asked the others on board what great personage this was, to deserve so much from his companion.\nThe companion need not have been there at all. In 1820 there was a revolution in Spain, and the new parliament let the Americans go: everyone who was locked up for his opinions. The friar was free. The old man asked, and was refused. So the friar gave up his own freedom until his friend should have the same.\nThen they were to cross the strait together, to Algeciras. On the way to the quay Juan Bautista fell down eleven steep steps and broke his arm. Go, he told the friar, go without me. The friar was offended. How could he be asked to rob his friend of his care at the very moment when he needed it most? He would never go back to America, he said, if it meant leaving him among his enemies, and losing the pleasure of serving him. For twenty days he cooked, and carried the food to the hospital.\nIn Algeciras a man sold them promises for eighteen months. Then they wrote one letter to a politician who had been a prisoner in Ceuta himself. The licence came by return of post. They sailed on 3 August 1822. Their stores for the voyage were five pounds of tobacco.\nAfter seventy days, and one egg, they came to Buenos Aires, where the river is so shallow that the passengers were fetched from their boats in carts. They were free. The government gave Juan Bautista a house, food and a pension, on condition that he tell his life. In 1781 he had not been able to sign his name; now the friar helped him. He told it in thirty-eight pages. They are full of anger at Spain and its kings, and of wonder at one man. “He has given me back to life.”\nHe was still not home. In May 1825 he wrote to Simón Bolívar that he hoped to breathe the air of his own country, and was only waiting for the road over the mountains to open. We have found no answer. He died in Buenos Aires on 2 September 1827, about eighty years old, and nobody knows where in the cemetery he lies.\nWhat became of the friar we could not find out. When we last see him he has been granted a house, food and a pension together with the old man, and he is still at his friend’s side.",
+     "text": "In August 1822 Juan Bautista lay dying on the deck of a ship in the Atlantic. He was seventy-five or so, and seasick, and could not chew the ship’s biscuit. The captain had built a shelter for his dog, and none for him. The friar went to the captain and begged, and begged again, and came back with an egg.\n“It restored me to life,” says Juan Bautista. The captain asked the others on board what great personage this was, to deserve so much from his companion.\nThe companion need not have been there at all. In 1820 there was a revolution in Spain, and the new parliament let the Americans go: everyone who was locked up for his opinions. The friar was free. He gave up his own freedom until his friend should have the same. The old man asked, and was refused.\nThen they were to cross the strait together, to Algeciras. On the way to the quay Juan Bautista fell down eleven steep steps and broke his arm. Go, he told the friar, go without me. The friar was offended. How could he be asked to rob his friend of his care at the very moment when he needed it most? He would never go back to America, he said, if it meant leaving him among his enemies, and losing the pleasure of serving him. For twenty days he cooked, and carried the food to the hospital.\nIn Algeciras a man sold them promises for eighteen months. Then they wrote one letter to a politician who had been a prisoner in Ceuta himself. The licence came by return of post. They sailed on 3 August 1822. Their stores for the voyage were five pounds of tobacco.\nAfter seventy days, and one egg, they came to Buenos Aires, where the river is so shallow that the passengers were fetched from their boats in carts. They were free. The government gave Juan Bautista a house, food and a pension, on condition that he tell his life. In 1781 he had not been able to sign his name; now the friar helped him. He told it in thirty-eight pages. They are full of anger at Spain and its kings, and of wonder at one man. “He has given me back to life.”\nHe was still not home. In May 1825 he wrote to Simón Bolívar that he hoped to breathe the air of his own country, and was only waiting for the road over the mountains to open. We have found no answer. He died in Buenos Aires on 2 September 1827, about eighty years old, and nobody knows where in the cemetery he lies.\nWhat became of the friar we could not find out. When we last see him he has been granted a house, food and a pension together with the old man, and he is still at his friend’s side.",
      "size": 15.4,
      "leading": 1.36,
      "columns": 4,
@@ -1412,7 +1412,7 @@
      "color": "ink"
     },
     {
-     "id": "cpnyki7hk05",
+     "id": "bukkyfku8jr",
      "type": "image",
      "x": 186.2,
      "y": 199.6,
@@ -1435,10 +1435,10 @@
    ]
   },
   {
-   "id": "x9rp7kwyk0h",
+   "id": "4kvukicj8k2",
    "blocks": [
     {
-     "id": "h0vf4d43k05",
+     "id": "a3rmvccj8jr",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1454,7 +1454,7 @@
      "color": "ink"
     },
     {
-     "id": "e2ffp6n2k05",
+     "id": "l8vvka518jr",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -1476,7 +1476,7 @@
      "fold": true
     },
     {
-     "id": "8gz33ibyk0h",
+     "id": "jo4rdzzv8k2",
      "type": "headline",
      "x": 10,
      "y": 19,
@@ -1495,14 +1495,14 @@
      "fit": false
     },
     {
-     "id": "5io68n4gk0h",
+     "id": "dpu39m328k2",
      "type": "headline",
      "x": 10,
      "y": 134,
      "w": 86,
      "h": 20,
      "locked": false,
-     "text": "[red]1[/]  La Jalca\nan answer, in a dice",
+     "text": "[red]1[/]  La Jalca\nan answer, in a die",
      "size": 21.5,
      "align": "left",
      "font": "headline",
@@ -1514,7 +1514,7 @@
      "fit": false
     },
     {
-     "id": "gdo3f4pek0h",
+     "id": "dj4ox2uu8k2",
      "type": "body",
      "x": 10,
      "y": 153.5,
@@ -1536,7 +1536,7 @@
      "color": "ink"
     },
     {
-     "id": "yu506033k0h",
+     "id": "xny9ta3g8k2",
      "type": "headline",
      "x": 102,
      "y": 134,
@@ -1555,7 +1555,7 @@
      "fit": false
     },
     {
-     "id": "yots0ak5k0h",
+     "id": "cfiib66p8k2",
      "type": "body",
      "x": 102,
      "y": 153.5,
@@ -1577,7 +1577,7 @@
      "color": "ink"
     },
     {
-     "id": "a7ofp23lk0h",
+     "id": "4mjgdrt58k2",
      "type": "headline",
      "x": 10,
      "y": 245,
@@ -1596,7 +1596,7 @@
      "fit": false
     },
     {
-     "id": "0gruqfurk0h",
+     "id": "ghlivk7l8k2",
      "type": "body",
      "x": 10,
      "y": 264.5,
@@ -1618,7 +1618,7 @@
      "color": "ink"
     },
     {
-     "id": "h4dwkp6ik0h",
+     "id": "kni0pch48k2",
      "type": "headline",
      "x": 102,
      "y": 245,
@@ -1637,7 +1637,7 @@
      "fit": false
     },
     {
-     "id": "dvr7atmxk0h",
+     "id": "4vj7xat88k2",
      "type": "body",
      "x": 102,
      "y": 264.5,
@@ -1659,7 +1659,7 @@
      "color": "ink"
     },
     {
-     "id": "3rgxy1d8k0h",
+     "id": "1fybmcyx8k2",
      "type": "headline",
      "x": 10,
      "y": 356,
@@ -1678,7 +1678,7 @@
      "fit": false
     },
     {
-     "id": "hy9zxivqk0h",
+     "id": "59xjdam98k2",
      "type": "body",
      "x": 10,
      "y": 375.5,
@@ -1700,7 +1700,7 @@
      "color": "ink"
     },
     {
-     "id": "rtj3qa68k0h",
+     "id": "ov1nzegy8k2",
      "type": "headline",
      "x": 102,
      "y": 356,
@@ -1719,7 +1719,7 @@
      "fit": false
     },
     {
-     "id": "hdhe69sdk0h",
+     "id": "cbeeo03n8k2",
      "type": "body",
      "x": 102,
      "y": 375.5,
@@ -1741,7 +1741,7 @@
      "color": "ink"
     },
     {
-     "id": "w26xvfzrk0h",
+     "id": "qucht4tk8k2",
      "type": "body",
      "x": 282.6,
      "y": 180.5,
@@ -1766,7 +1766,7 @@
      "weight": 700
     },
     {
-     "id": "7w3uj4o9k0h",
+     "id": "8mjr6zqu8k2",
      "type": "body",
      "x": 190,
      "y": 237,
@@ -1791,7 +1791,7 @@
      "weight": 700
     },
     {
-     "id": "3sxbgtmek0h",
+     "id": "5w3mh4hx8k2",
      "type": "body",
      "x": 271,
      "y": 207,
@@ -1816,7 +1816,7 @@
      "weight": 700
     },
     {
-     "id": "kwaedqfek0h",
+     "id": "kwf3aeu38k2",
      "type": "body",
      "x": 186,
      "y": 286,
@@ -1841,7 +1841,7 @@
      "weight": 700
     },
     {
-     "id": "3c64u5u0k0h",
+     "id": "6yyskham8k2",
      "type": "body",
      "x": 192,
      "y": 336,
@@ -1866,7 +1866,7 @@
      "weight": 700
     },
     {
-     "id": "otzvqskrk0h",
+     "id": "7hinz9f08k2",
      "type": "body",
      "x": 246,
      "y": 360,
@@ -1891,7 +1891,7 @@
      "weight": 700
     },
     {
-     "id": "kdxl86b7k0h",
+     "id": "vuh3m2j78k2",
      "type": "body",
      "x": 205,
      "y": 420,
@@ -1915,7 +1915,7 @@
      "align": "center"
     },
     {
-     "id": "ouajd7ztk0h",
+     "id": "nh7lwm4i8k2",
      "type": "body",
      "x": 236,
      "y": 70,
@@ -1941,10 +1941,10 @@
    ]
   },
   {
-   "id": "qt2mldlvk0r",
+   "id": "earf2ipw8kc",
    "blocks": [
     {
-     "id": "c1ay6qiek0h",
+     "id": "agk0ogpr8k2",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -1960,7 +1960,7 @@
      "color": "ink"
     },
     {
-     "id": "e6pmjxz2k0h",
+     "id": "xf6vzkhj8k2",
      "type": "image",
      "x": 0,
      "y": 18,
@@ -1982,7 +1982,7 @@
      "fold": true
     },
     {
-     "id": "079johbck0r",
+     "id": "c8pja0858kc",
      "type": "headline",
      "x": 184,
      "y": 19,
@@ -2001,14 +2001,14 @@
      "fit": false
     },
     {
-     "id": "gk2haffjk0r",
+     "id": "5q12nt708kc",
      "type": "body",
      "x": 184,
      "y": 38.5,
      "w": 138,
      "h": 54,
      "locked": false,
-     "text": "The priests saw no harm in the feast of the Virgin, with its old dances. About 1610 they found out that it was also the feast of Chupixamor, an idol in the shape of a woman. In other villages small old holy things sat under the altar itself. The sacristan had put them there. Whoever knelt to the one knelt to the other. The Church broke what it found, and punished the people.",
+     "text": "The priests saw no harm in the feast of the Virgin, with its old dances. About 1610 they found out that it was also the feast of Chupixamor, an idol in the shape of a woman. In one church old holy things sat under the altar itself. The sacristan had put them there. Whoever knelt to the altar knelt to them. The Church broke what it found, and punished the people.",
      "size": 14.6,
      "leading": 1.33,
      "columns": 1,
@@ -2023,7 +2023,7 @@
      "color": "ink"
     },
     {
-     "id": "98ah6yv7k0r",
+     "id": "z77waile8kc",
      "type": "headline",
      "x": 184,
      "y": 93.5,
@@ -2042,14 +2042,14 @@
      "fit": false
     },
     {
-     "id": "tkzerb4rk0r",
+     "id": "ao3ofywb8kc",
      "type": "body",
      "x": 184,
      "y": 113,
      "w": 138,
      "h": 54,
      "locked": false,
-     "text": "A friar deep in gambling debts begged an Indigenous friend to show him where his silver came from. He was carried there by night, blindfolded. On the way home he dropped the beads of his rosary, one by one. Two hours later his friend was at the door with a handful of beads. “Father, you dropped your rosary on the way.” (Not all of them: page 15.) A traveller heard it about 1840.",
+     "text": "A friar deep in gambling debts begged an Indigenous friend to show him where his silver came from. He was carried there by night, blindfolded. On the way home he dropped the beads of his rosary, one by one. Two hours later his friend was at the door with a handful of beads. “Father, you dropped your rosary on the way.” (Look for ten more: page 15.) A traveller heard it about 1840.",
      "size": 14.6,
      "leading": 1.33,
      "columns": 1,
@@ -2064,7 +2064,7 @@
      "color": "ink"
     },
     {
-     "id": "pkn92vo3k0r",
+     "id": "dx1k5le98kc",
      "type": "headline",
      "x": 184,
      "y": 168,
@@ -2083,14 +2083,14 @@
      "fit": false
     },
     {
-     "id": "1errr4qtk0r",
+     "id": "1kmod18b8kc",
      "type": "body",
      "x": 184,
      "y": 187.5,
      "w": 138,
      "h": 54,
      "locked": false,
-     "text": "About 1619 a soldier wanted for killing was caught here, and the bishop asked for a life story. In the end he got the true one. Catalina de Erauso had been brought up in a convent in Spain, had run away, cut off the long hair and dressed as a man. “I went to sea, landed, carried, killed, wounded, cheated, wandered.” The bishop listened until one o’clock without a word, and wept.",
+     "text": "About 1619 a soldier wanted for killing was caught here, and the bishop asked for a life story. In the end he got the true one. Catalina de Erauso had been brought up in a convent in Spain, had run away, cut the hair short and dressed as a man. “I went to sea, landed, carried, killed, wounded, cheated, wandered.” The bishop listened until one o’clock without a word, and wept.",
      "size": 14.6,
      "leading": 1.33,
      "columns": 1,
@@ -2105,7 +2105,7 @@
      "color": "ink"
     },
     {
-     "id": "llp4mqyyk0r",
+     "id": "17e9oj5u8kc",
      "type": "headline",
      "x": 184,
      "y": 242.5,
@@ -2124,7 +2124,7 @@
      "fit": false
     },
     {
-     "id": "sge0at14k0r",
+     "id": "wufec7aw8kc",
      "type": "body",
      "x": 184,
      "y": 262,
@@ -2146,7 +2146,7 @@
      "color": "ink"
     },
     {
-     "id": "fol2jpy4k0r",
+     "id": "lwzyafx88kc",
      "type": "headline",
      "x": 184,
      "y": 317,
@@ -2165,7 +2165,7 @@
      "fit": false
     },
     {
-     "id": "x9zbkyh8k0r",
+     "id": "fxinzljd8kc",
      "type": "body",
      "x": 184,
      "y": 336.5,
@@ -2187,7 +2187,7 @@
      "color": "ink"
     },
     {
-     "id": "3mcqzljik0r",
+     "id": "rwmm5ljp8kc",
      "type": "headline",
      "x": 184,
      "y": 391.5,
@@ -2206,7 +2206,7 @@
      "fit": false
     },
     {
-     "id": "unjlkp5hk0r",
+     "id": "idfs6u9r8kc",
      "type": "body",
      "x": 184,
      "y": 411,
@@ -2228,7 +2228,7 @@
      "color": "ink"
     },
     {
-     "id": "zjklepyfk0r",
+     "id": "f46ky6c58kc",
      "type": "body",
      "x": 24,
      "y": 143,
@@ -2253,7 +2253,7 @@
      "weight": 700
     },
     {
-     "id": "mzm6cftuk0r",
+     "id": "7lpvcs5o8kc",
      "type": "body",
      "x": 15,
      "y": 314,
@@ -2278,7 +2278,7 @@
      "weight": 700
     },
     {
-     "id": "rhcn2z4ok0r",
+     "id": "aptbm0eu8kc",
      "type": "body",
      "x": 37,
      "y": 391,
@@ -2303,7 +2303,7 @@
      "weight": 700
     },
     {
-     "id": "49ztarm8k0r",
+     "id": "bmvjulvc8kc",
      "type": "body",
      "x": 46,
      "y": 300.5,
@@ -2328,7 +2328,7 @@
      "weight": 700
     },
     {
-     "id": "ibux942wk0r",
+     "id": "a990pq4x8kc",
      "type": "body",
      "x": 88,
      "y": 413,
@@ -2353,7 +2353,7 @@
      "weight": 700
     },
     {
-     "id": "e4lua5x7k0r",
+     "id": "smc39wrj8kc",
      "type": "headline",
      "x": 88,
      "y": 389.5,
@@ -2372,7 +2372,7 @@
      "fit": false
     },
     {
-     "id": "ale3c1o8k0r",
+     "id": "d40rpeq48kc",
      "type": "body",
      "x": 92,
      "y": 52,
@@ -2395,7 +2395,7 @@
      "hyphens": false
     },
     {
-     "id": "l82p9nyjk0r",
+     "id": "gvb1rwea8kc",
      "type": "body",
      "x": 104,
      "y": 212,
@@ -2418,7 +2418,7 @@
      "hyphens": false
     },
     {
-     "id": "iq2zlrgkk0r",
+     "id": "cjxqsxoh8kc",
      "type": "body",
      "x": 160,
      "y": 424,
@@ -2441,7 +2441,7 @@
      "hyphens": false
     },
     {
-     "id": "wm1kavtkk0r",
+     "id": "u6hrida08kc",
      "type": "body",
      "x": 138,
      "y": 456,
@@ -2466,10 +2466,10 @@
    ]
   },
   {
-   "id": "y1xgd4i8k0x",
+   "id": "8kutk74w8kh",
    "blocks": [
     {
-     "id": "zzmxaaw6k0r",
+     "id": "bi0dp3uv8kc",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2485,7 +2485,7 @@
      "color": "ink"
     },
     {
-     "id": "nprgr8czk0r",
+     "id": "5oj1kdw68kc",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -2501,15 +2501,15 @@
      "frame": "none"
     },
     {
-     "id": "9czsnyewk0r",
+     "id": "e8vrquxx8kc",
      "type": "headline",
      "x": 18,
-     "y": 23,
+     "y": 22,
      "w": 296,
      "h": 62,
      "locked": false,
-     "text": "The men in the sunken submarine\nwrote letters home. One of them put\nthe letters in his socks and swam.",
-     "size": 51,
+     "text": "A lieutenant swam up from the\nsunken submarine with everyone’s\nletters in his socks.",
+     "size": 53,
      "align": "left",
      "font": "headline",
      "weight": 700,
@@ -2520,7 +2520,7 @@
      "fit": false
     },
     {
-     "id": "nv3ui8yak0r",
+     "id": "744cddoa8kc",
      "type": "image",
      "x": 190,
      "y": 92,
@@ -2541,14 +2541,14 @@
      "naturalH": 17506
     },
     {
-     "id": "qhc1a9j4k0x",
+     "id": "5ggf90ek8kh",
      "type": "body",
      "x": 18,
      "y": 92,
      "w": 168,
      "h": 368,
      "locked": false,
-     "text": "Friday 26 August 1988, just after sunset. The submarine Pacocha is going home to Callao, on the surface, with her hatches open. In ten minutes she will be in port. A Japanese fishing ship, “lit up like a Christmas tree”, runs into her from behind. In about five minutes she is on the bottom of the sea, forty-three metres down.\nThere were forty-nine men aboard. Twenty-three got out into the cold water, and twenty of those lived. The captain, Daniel Nieva, died closing the hatch of the bridge, and three men in the flooded rooms at the stern. At nine that night somebody in the dark of the forward rooms called the roll. Twenty-two men answered.\nThe navy had not known. At ten to nine the men below had fired a red flare, and its light showed swimmers in the water and no ship. Divers came and knocked on the hull. The men knocked back. Nobody could make out what was meant, so in the night they began to push notes out through the signal tube.\nAt six they had breakfast: a cake and thirteen bottles of pop. It was all there was.\nA rescue bell was on its way from the United States, and kept on being on its way. By ten the air was so foul that the men were panting. They voted, and all but one were for swimming.\nLieutenant Franz Gómez was the most experienced diver among them, and would go first. “It was simple,” he said. “We died below or we died above.” So the others wrote to their families, on scraps of paper, and gave them all to him. He put them in his socks.\nTo get out, you stood in a small chamber while the sea came in, and then opened the door and went up with no air but what was in you. The water was so cold that the first men were sure it would kill them. They stood there and argued for at least ten minutes about who should go. Then they went.\nThere were six groups, and it took until evening. Lieutenant Roger Cotrina brought up two men who could not swim. “I saw only bubbles,” he said. The last three reached the light at five past six. All twenty-two were out, twenty-three hours after the ship went down. Twenty of them were ill from coming up too fast. Carlos Grande died the next day, and Alberto Reyes two years later.\nAnd one question stayed behind. When the sea came in, Cotrina had been on the ladder, trying to shut the hatch over those twenty-two men. Open, it would have drowned them all. The water threw him down. Then the hatch shut.\nThe American navy doctors who questioned the survivors think that the sea slammed it. Cotrina, as he fell, had called on a Croatian nun whom he had read about, Marija Petković, who died in 1966. Seven months later the Americans wrote in their report: “Lieutenant Cotrina considered this a miracle.” The Church looked into it for years and came to think so too. In 2003 John Paul II declared her blessed.\nThe doctors say the sea. Cotrina says the nun. They agree on one thing. It shut.",
+     "text": "Friday 26 August 1988, just after sunset. The submarine Pacocha is going home to Callao, on the surface, with her hatches open. In ten minutes she will be in port. A Japanese fishing ship, “lit up like a Christmas tree”, runs into her from behind. In about five minutes she is on the bottom of the sea, forty-three metres down.\nThere were forty-nine men aboard. Twenty-three got out into the cold water, and twenty of those lived. The captain, Daniel Nieva, died closing the hatch of the bridge, and three men in the flooded rooms at the stern. At nine that night somebody in the dark of the forward rooms called the roll. Twenty-two men answered.\nThe navy was searching, and knew nothing for certain. At ten to nine the men below had fired a red flare, and its light showed swimmers in the water and no submarine. Divers came and knocked on the hull. The men knocked back. Nobody could make out what was meant, so in the night they began to push notes out through the signal tube.\nAt six they had breakfast: a cake and thirteen bottles of pop. It was all there was.\nA rescue bell was on its way from the United States, and kept on being on its way. By ten the air was so foul that the men were panting. They voted, and all but one were for swimming.\nLieutenant Franz Gómez was the most experienced diver among them, and would go first. “It was simple,” he said. “We died below or we died above.” So the others wrote to their families, on scraps of paper, and gave them all to him. He put them in his socks.\nTo get out, you stood in a small chamber while the sea came in, and then opened the door and went up with no air but what was in you. The water was so cold that the first men were sure it would kill them. They stood there and argued for at least ten minutes about who should go. Then they went.\nThere were six groups, and it took until evening. Lieutenant Roger Cotrina brought up two men who could not swim. “I saw only bubbles,” he said. The last three reached the light at five past six. All twenty-two were out, twenty-three hours after the ship went down. Twenty of them were ill from coming up too fast. Carlos Grande died the next day, and Alberto Reyes two years later.\nAnd one question stayed behind. When the sea came in, Cotrina had been on the ladder, trying to shut the hatch over those twenty-two men. Open, it would have drowned them all. The water threw him down. Then the hatch shut.\nThe American navy doctors who questioned the survivors think that the sea slammed it. Cotrina, as he fell, had called on a Croatian nun whom he had read about, Marija Petković, who died in 1966. Seven months later the Americans wrote in their report: “Lieutenant Cotrina considered this a miracle.” The Church looked into it for years and came to think so too. In 2003 John Paul II declared her blessed.\nThe doctors say the sea. Cotrina says the nun. They agree on one thing. It shut.",
      "size": 15.2,
      "leading": 1.36,
      "columns": 2,
@@ -2563,7 +2563,7 @@
      "color": "#faf4e6"
     },
     {
-     "id": "h4sle81hk0x",
+     "id": "xqiv7clc8kh",
      "type": "image",
      "x": 294,
      "y": 400,
@@ -2586,10 +2586,10 @@
    ]
   },
   {
-   "id": "0fnvoz2ak13",
+   "id": "paj1jh8v8kp",
    "blocks": [
     {
-     "id": "f8ct7mksk0x",
+     "id": "sloed95c8kh",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2605,14 +2605,14 @@
      "color": "ink"
     },
     {
-     "id": "f97pmsqhk0x",
+     "id": "1j1o93368kh",
      "type": "headline",
      "x": 10,
      "y": 19,
      "w": 312,
      "h": 46,
      "locked": false,
-     "text": "Don Pedro’s new coat was so big\nthat four of us boys fitted inside it.",
+     "text": "The fattest man I ever saw had\na new coat. Four of us fitted inside.",
      "size": 56,
      "align": "left",
      "font": "headline",
@@ -2624,7 +2624,7 @@
      "fit": false
     },
     {
-     "id": "duyiq92hk0x",
+     "id": "33fid01s8kh",
      "type": "body",
      "x": 10,
      "y": 64,
@@ -2646,7 +2646,7 @@
      "color": "ink"
     },
     {
-     "id": "qpcvim65k0x",
+     "id": "zjfcmiln8kh",
      "type": "image",
      "x": 13.5,
      "y": 75,
@@ -2667,7 +2667,7 @@
      "naturalH": 18769
     },
     {
-     "id": "frk8niytk13",
+     "id": "j74iyiq68ko",
      "type": "headline",
      "x": 42,
      "y": 133,
@@ -2686,14 +2686,14 @@
      "fit": false
     },
     {
-     "id": "2tmgw93wk13",
+     "id": "ae4d4mid8ko",
      "type": "body",
      "x": 42,
      "y": 143.5,
      "w": 114,
      "h": 125,
      "locked": false,
-     "text": "Don Pedro de Cabrera was the stoutest man I have seen, there or here, above all in the belly. … A Black man, my father’s slave, a fine tailor, was making him a leather coat, trimmed with many gold braids. … Three boys came into the master’s room, and I with them, all of us ten or eleven years old, and we found the coat on a table, closed in front with a silk cord. Seeing it so wide, and being naughty boys, all four of us got into it and stood against its walls, and in the middle there was still room for another boy of our size.",
+     "text": "Don Pedro de Cabrera was the fattest man I have seen, there or here, above all in the belly. … A Black man, my father’s slave, a fine tailor, was making him a leather coat, trimmed with many gold braids. … Three boys came into the master’s room, and I with them, all of us ten or eleven years old, and we found the coat on a table, closed in front with a silk cord. Seeing it so wide, and being naughty boys, all four of us got into it and stood against its walls, and in the middle there was still room for another boy of our size.",
      "size": 16,
      "leading": 1.34,
      "columns": 2,
@@ -2708,7 +2708,7 @@
      "color": "ink"
     },
     {
-     "id": "jlt6j6nnk13",
+     "id": "60r9a70r8ko",
      "type": "headline",
      "x": 42,
      "y": 272,
@@ -2727,7 +2727,7 @@
      "fit": false
     },
     {
-     "id": "poet8fq5k13",
+     "id": "6qlowixx8ko",
      "type": "body",
      "x": 42,
      "y": 282.5,
@@ -2749,7 +2749,7 @@
      "color": "ink"
     },
     {
-     "id": "2drgu9lvk13",
+     "id": "6fybhuco8ko",
      "type": "headline",
      "x": 176,
      "y": 133,
@@ -2768,7 +2768,7 @@
      "fit": false
     },
     {
-     "id": "c1bs0j0jk13",
+     "id": "fh0hb5p58ko",
      "type": "body",
      "x": 176,
      "y": 143.5,
@@ -2790,7 +2790,7 @@
      "color": "ink"
     },
     {
-     "id": "orxaii05k13",
+     "id": "z2ehpxke8ko",
      "type": "headline",
      "x": 176,
      "y": 243,
@@ -2809,14 +2809,14 @@
      "fit": false
     },
     {
-     "id": "6kxxkergk13",
+     "id": "yijdtvwt8ko",
      "type": "body",
      "x": 176,
      "y": 253.5,
      "w": 114,
      "h": 165,
      "locked": false,
-     "text": "They arrested all those of mixed blood in Cusco who were twenty or older. … An Indian woman went to see her son in prison … and said to him in a loud voice: “I know that they are going to torture you. Bear it like an honest man, and accuse nobody.” … She cried … that if they meant to kill the sons, they should kill the mothers too, for having borne them. … The viceroy, seeing that she was right, gave up his plan. … But he gave them another death, longer and more painful: he banished them.\nOne of them was Juan Arias Maldonado. … He was in exile in Spain for more than ten years. … At last they gave him leave to go to Peru, for three years. … When he came to Paita, which is where Peru begins, from pure gladness at seeing himself in his own country he died within three days.",
+     "text": "They arrested all those of mixed blood in Cusco who were twenty or older [for plotting]. … An Indian woman went to see her son in prison … and said to him in a loud voice: “I know that they are going to torture you. Bear it like an honest man, and accuse nobody.” … She cried … that if they meant to kill the sons, they should kill the mothers too, for having borne them. … The viceroy, seeing that she was right, gave up his plan. … But he gave them another death, longer and more painful: he banished them.\nOne of them was Juan Arias Maldonado. … He was in exile in Spain for more than ten years. … At last they gave him leave to go to Peru, for three years. … When he came to Paita, which is where Peru begins, from pure gladness at seeing himself in his own country he died within three days.",
      "size": 16,
      "leading": 1.34,
      "columns": 2,
@@ -2831,7 +2831,7 @@
      "color": "ink"
     },
     {
-     "id": "24kzkcvak13",
+     "id": "rgtn5wm48kp",
      "type": "body",
      "x": 113,
      "y": 433,
@@ -2857,10 +2857,10 @@
    ]
   },
   {
-   "id": "axliv6sxk16",
+   "id": "6tzegpu78ks",
    "blocks": [
     {
-     "id": "t9chwhzik13",
+     "id": "jmqn48298kp",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2876,7 +2876,7 @@
      "color": "ink"
     },
     {
-     "id": "t4w4kzmvk13",
+     "id": "qmfmb2mj8kp",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -2892,7 +2892,7 @@
      "frame": "none"
     },
     {
-     "id": "16wiwhvak13",
+     "id": "epr9gxcp8kp",
      "type": "headline",
      "x": 18,
      "y": 24,
@@ -2911,7 +2911,7 @@
      "fit": false
     },
     {
-     "id": "acux8kc8k13",
+     "id": "cuo5ksr18kp",
      "type": "image",
      "x": 10,
      "y": 74,
@@ -2932,14 +2932,14 @@
      "naturalH": 18720
     },
     {
-     "id": "c1rhdfm0k16",
+     "id": "le5m5q448ks",
      "type": "body",
      "x": 46,
      "y": 213,
      "w": 240,
      "h": 248,
      "locked": false,
-     "text": "On Sunday 18 May 1834 the crowd in Arequipa turned on the house where Francisca Zubiaga was staying. Her husband, General Agustín Gamarra, had been president of Peru, and everybody knew who gave the orders. Now there was civil war. He was away, and the city had paid too much for his army.\nShe jumped, says her first biographer, from the flat roof into the yard next door. In that house she found a priest’s hat and cloak. She put them on, and although the people there begged her not to, she walked out of the front door, into the street, and across it. Then she sat down in the house opposite and watched them look for her, “with the greatest coolness”.\nThat is how Peru tells it. It was written down some fifty years afterwards, by Clorinda Matto de Turner, whom you will meet on page 14. A French traveller, Flora Tristan, had it much sooner from letters, and she has no priest: only a woman hiding in the house next door. All agree that the crowd did not find her, and that some days later she was gone.\nFlora met her that winter. It was in the harbour of Callao, on an English ship, and the terrible doña Pancha was sitting on deck, smoking a cigar. She was a prisoner now, thrown out of the country by the very men whom she had commanded for three years. “It is because I could not bend my untameable pride to brute force,” she said, “that you see me a prisoner here.” Then she threw the cigar into the sea and clenched her teeth.\nThe next day, on the ship for Chile, Flora began to cry. “You are young,” the prisoner told her. “There is still life in you. Weep for me, who have no more tears; for me, who am nothing now; for me, who am dead.”\nThey put her ashore in Chile, at Valparaíso, where hardly anyone came to call. When she fell very ill, somebody had a doctor fetched from a warship. She asked him to tell her the truth. A very few days, he said, and she thanked him.\nThe man who had sent the doctor was General La Fuente. One night in 1831, when he was vice-president of Peru, soldiers of her party had come for him too. His wife kept the officer talking, and he got away over the roof.\nShe asked not to be disturbed until the next afternoon. Then she put on a white dress, combed her hair and scented the room. It was May 1835. She was about thirty-one.",
+     "text": "On Sunday 18 May 1834 the crowd in Arequipa turned on the house where Francisca Zubiaga was staying. Her husband, General Agustín Gamarra, had been president of Peru, and everybody knew who gave the orders. Now there was civil war. He was away, and the city had paid too much for his army.\nShe jumped, says her first biographer, from the flat roof into the yard next door. In that house she found a priest’s hat and cloak. She put them on, and although the people there begged her not to, she walked out of the front door, into the street, and across it. Then she sat down in the house opposite and watched them look for her, “with the greatest coolness”.\nThat is how Peru tells it. It was written down some forty years afterwards, by Clorinda Matto de Turner, whom you will meet on page 14. A French traveller, Flora Tristan, had it much sooner from letters, and she has no priest: only a woman hiding in the house next door. All agree that the crowd did not find her, and that some days later she was gone.\nFlora met her some weeks later. It was in the harbour of Callao, on an English ship, and the terrible doña Pancha was sitting on deck, smoking a cigar. She was a prisoner now, thrown out of the country by the very men whom she had commanded for three years. “It is because I could not bend my untameable pride to brute force,” she said, “that you see me a prisoner here.” Then she threw the cigar into the sea and clenched her teeth.\nThe next day, on the ship for Chile, Flora began to cry. “You are young,” the prisoner told her. “There is still life in you. Weep for me, who have no more tears; for me, who am nothing now; for me, who am dead.”\nThey put her ashore in Chile, at Valparaíso, where hardly anyone came to call. When she fell very ill, somebody had a doctor fetched from a warship. She asked him to tell her the truth. A very few days, he said, and she thanked him.\nThe man who had sent the doctor was General La Fuente. One night in 1831, when he was vice-president of Peru, soldiers of her party had come for him too. His wife kept the officer talking, and he got away over the roof.\nFrancisca asked not to be disturbed until the next afternoon. Then she put on a white dress, combed her hair and scented the room. It was May 1835. She was about thirty-one.",
      "size": 16.4,
      "leading": 1.36,
      "columns": 3,
@@ -2954,7 +2954,7 @@
      "color": "#faf4e6"
     },
     {
-     "id": "xit29kobk16",
+     "id": "s7dthfu78ks",
      "type": "image",
      "x": 163.9,
      "y": 203,
@@ -2977,10 +2977,10 @@
    ]
   },
   {
-   "id": "rebkwh1ik1c",
+   "id": "rjmsv1838kz",
    "blocks": [
     {
-     "id": "nbc2rcsvk16",
+     "id": "our3rtj88ks",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -2996,7 +2996,7 @@
      "color": "ink"
     },
     {
-     "id": "nu27yvozk16",
+     "id": "zjbgueku8ks",
      "type": "headline",
      "x": 10,
      "y": 19,
@@ -3015,7 +3015,7 @@
      "fit": false
     },
     {
-     "id": "whrhye9lk16",
+     "id": "u1gtftna8ks",
      "type": "image",
      "x": 128,
      "y": 68,
@@ -3036,7 +3036,7 @@
      "naturalH": 19134
     },
     {
-     "id": "q4imyqp3k1c",
+     "id": "5anisvay8ky",
      "type": "body",
      "x": 130,
      "y": 344,
@@ -3061,7 +3061,7 @@
      "align": "left"
     },
     {
-     "id": "hu6s2jjsk1c",
+     "id": "zjimuzj78ky",
      "type": "body",
      "x": 130,
      "y": 350.6,
@@ -3085,7 +3085,7 @@
      "align": "left"
     },
     {
-     "id": "xh489aozk1c",
+     "id": "6lomc7ad8kz",
      "type": "body",
      "x": 130,
      "y": 199,
@@ -3110,7 +3110,7 @@
      "align": "left"
     },
     {
-     "id": "4y23oca3k1c",
+     "id": "yttd6tl28kz",
      "type": "body",
      "x": 130,
      "y": 205.6,
@@ -3134,7 +3134,7 @@
      "align": "left"
     },
     {
-     "id": "q5lwaqttk1c",
+     "id": "8k6k4knx8kz",
      "type": "body",
      "x": 297,
      "y": 163,
@@ -3159,7 +3159,7 @@
      "align": "left"
     },
     {
-     "id": "lrpddz5nk1c",
+     "id": "ir6w3iin8kz",
      "type": "body",
      "x": 297,
      "y": 169.6,
@@ -3183,7 +3183,7 @@
      "align": "left"
     },
     {
-     "id": "hyfsclfck1c",
+     "id": "0vxrubig8kz",
      "type": "body",
      "x": 262,
      "y": 157,
@@ -3208,7 +3208,7 @@
      "align": "left"
     },
     {
-     "id": "rliplqjpk1c",
+     "id": "sh2isty28kz",
      "type": "body",
      "x": 262,
      "y": 163.6,
@@ -3232,7 +3232,7 @@
      "align": "left"
     },
     {
-     "id": "1nceqy2yk1c",
+     "id": "jsnocejh8kz",
      "type": "body",
      "x": 250,
      "y": 112,
@@ -3257,7 +3257,7 @@
      "align": "left"
     },
     {
-     "id": "0dc7xgaek1c",
+     "id": "mkbzf48l8kz",
      "type": "body",
      "x": 250,
      "y": 118.6,
@@ -3281,7 +3281,7 @@
      "align": "left"
     },
     {
-     "id": "z88czlpyk1c",
+     "id": "wrasmv578kz",
      "type": "body",
      "x": 130,
      "y": 225,
@@ -3305,7 +3305,7 @@
      "weight": 700
     },
     {
-     "id": "t7oklyktk1c",
+     "id": "eam7i02r8kz",
      "type": "body",
      "x": 130,
      "y": 420,
@@ -3328,7 +3328,7 @@
      "hyphens": false
     },
     {
-     "id": "fyd0kv0tk1c",
+     "id": "ktquh79i8kz",
      "type": "body",
      "x": 10,
      "y": 76,
@@ -3351,7 +3351,7 @@
      "hyphens": false
     },
     {
-     "id": "b6b3hekxk1c",
+     "id": "2sxpzpni8kz",
      "type": "image",
      "x": 165,
      "y": 371,
@@ -3374,10 +3374,10 @@
    ]
   },
   {
-   "id": "f84acpf0k2n",
+   "id": "78a5n7wn8mp",
    "blocks": [
     {
-     "id": "cyh1b60kk1c",
+     "id": "xpoi60578kz",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -3393,14 +3393,14 @@
      "color": "ink"
     },
     {
-     "id": "wvzsszgfk1c",
+     "id": "hbrldl6a8kz",
      "type": "headline",
      "x": 10,
      "y": 19,
      "w": 312,
      "h": 47,
      "locked": false,
-     "text": "To talk about God, the friars needed\nfive kinds of meat in one soup.",
+     "text": "Full of this soup, the theologians\nfluttered around God like flies.",
      "size": 57,
      "align": "left",
      "font": "headline",
@@ -3412,7 +3412,7 @@
      "fit": false
     },
     {
-     "id": "bh50iw68k1c",
+     "id": "30zxodqk8kz",
      "type": "headline",
      "x": 10,
      "y": 69,
@@ -3431,7 +3431,7 @@
      "fit": false
     },
     {
-     "id": "su7dgvcmk1c",
+     "id": "lsbukudx8kz",
      "type": "headline",
      "x": 10,
      "y": 97.6,
@@ -3450,7 +3450,7 @@
      "fit": false
     },
     {
-     "id": "dam4fagwk1c",
+     "id": "qz29z09l8kz",
      "type": "headline",
      "x": 10,
      "y": 126.2,
@@ -3469,7 +3469,7 @@
      "fit": false
     },
     {
-     "id": "1kww4g4dk1c",
+     "id": "mtjvrpas8kz",
      "type": "headline",
      "x": 10,
      "y": 154.8,
@@ -3488,7 +3488,7 @@
      "fit": false
     },
     {
-     "id": "sfuywze2k1c",
+     "id": "h3kueeoy8kz",
      "type": "headline",
      "x": 10,
      "y": 183.4,
@@ -3507,7 +3507,7 @@
      "fit": false
     },
     {
-     "id": "wf5vi1cxk1c",
+     "id": "h4n6naaq8kz",
      "type": "image",
      "x": 10,
      "y": 212,
@@ -3528,7 +3528,7 @@
      "naturalH": 3454
     },
     {
-     "id": "far9gjhlk1g",
+     "id": "ytgmnsc18l3",
      "type": "image",
      "x": 228,
      "y": 74,
@@ -3549,7 +3549,7 @@
      "naturalH": 2010
     },
     {
-     "id": "e8omz6jfk21",
+     "id": "5d8fu9lr8lu",
      "type": "body",
      "x": 228,
      "y": 197,
@@ -3572,14 +3572,14 @@
      "hyphens": false
     },
     {
-     "id": "y5nx0hu8k21",
+     "id": "qxxbc6ae8lu",
      "type": "body",
      "x": 140,
      "y": 74,
      "w": 80,
      "h": 136,
      "locked": false,
-     "text": "Clorinda Matto de Turner of Cusco edited a weekly in Lima, and had written a novel about a village ill-treated by its own priests and officials. Her magazine printed a Brazilian story about Christ and Mary Magdalene. In August 1890 the archbishop condemned her and forbade people to read the magazine.\nThat October a cookbook came out in Buenos Aires. Her friend, the old writer Juana Manuela Gorriti, had asked women for their best dishes. Clorinda sent a soup. We do not know if she sent it before the trouble, or after.",
+     "text": "Clorinda Matto de Turner of Cusco edited a weekly in Lima, and had written a novel about a village ill-treated by its own priests and officials. Her magazine printed a Brazilian story about Christ and Mary Magdalene. In August 1890 the archbishop condemned her and forbade people to read the magazine.\nThat October a cookbook came out in Buenos Aires. Her friend there, the old writer Juana Manuela Gorriti, had asked women for their best dishes. Clorinda sent a soup. We do not know if she sent it before the trouble, or after.",
      "size": 15,
      "leading": 1.36,
      "columns": 1,
@@ -3594,7 +3594,7 @@
      "color": "ink"
     },
     {
-     "id": "ett2e7hlk22",
+     "id": "oda68w0z8lu",
      "type": "rule",
      "x": 140,
      "y": 210,
@@ -3607,7 +3607,7 @@
      "color": "#141211"
     },
     {
-     "id": "bjt4b7dpk22",
+     "id": "1ahiaky38lu",
      "type": "headline",
      "x": 140,
      "y": 212.5,
@@ -3626,7 +3626,7 @@
      "fit": false
     },
     {
-     "id": "h34yjw4wk22",
+     "id": "vu4pj3lz8lu",
      "type": "body",
      "x": 140,
      "y": 224.5,
@@ -3648,14 +3648,14 @@
      "color": "ink"
     },
     {
-     "id": "m5jcm8lmk22",
+     "id": "dpa0ikgh8lu",
      "type": "body",
      "x": 140,
      "y": 335,
      "w": 182,
      "h": 17,
      "locked": false,
-     "text": "In the end it was Clorinda who had to go. In March 1895, in a civil war, her house was attacked and her press destroyed. In April she left Peru for Buenos Aires.",
+     "text": "In the end it was Clorinda who went to Buenos Aires. In March 1895, in a civil war, her house was attacked and her press destroyed. In April she left Peru.",
      "size": 14.2,
      "leading": 1.34,
      "columns": 1,
@@ -3670,7 +3670,7 @@
      "color": "ink"
     },
     {
-     "id": "ygkwl2nqk22",
+     "id": "i8jxtq6k8lu",
      "type": "image",
      "x": 10,
      "y": 290,
@@ -3691,14 +3691,14 @@
      "naturalH": 1976
     },
     {
-     "id": "7hcw5i6ik2n",
+     "id": "qswcduv28mo",
      "type": "body",
      "x": 10,
      "y": 457.5,
      "w": 118,
      "h": 7.5,
      "locked": false,
-     "text": "Juana Manuela Gorriti by lamplight, from her own book of 1892.",
+     "text": "Juana Manuela Gorriti at her desk, from her own book of 1892.",
      "size": 10.5,
      "leading": 1.35,
      "columns": 1,
@@ -3714,7 +3714,7 @@
      "hyphens": false
     },
     {
-     "id": "5pu88uo9k2n",
+     "id": "ukbc5ns68mo",
      "type": "rule",
      "x": 140,
      "y": 354,
@@ -3727,14 +3727,14 @@
      "color": "#141211"
     },
     {
-     "id": "tx3r7fu9k2n",
+     "id": "ypwf5gzy8mo",
      "type": "headline",
      "x": 140,
      "y": 358,
      "w": 87,
-     "h": 31,
+     "h": 40,
      "locked": false,
-     "text": "Gorriti would drink no\nordinary tea, so a friend\nmade her a soup of it.",
+     "text": "The old writer refused\nordinary tea. Her friend\nsent her soup instead:\ntea soup.",
      "size": 23.5,
      "align": "left",
      "font": "headline",
@@ -3746,12 +3746,12 @@
      "fit": false
     },
     {
-     "id": "vs1gies6k2n",
+     "id": "4o90jsbm8mo",
      "type": "body",
      "x": 140,
-     "y": 390,
+     "y": 399,
      "w": 87,
-     "h": 75,
+     "h": 66,
      "locked": false,
      "text": "Eulalia Deheza de Carreño of Lima sent this one to the same book. Cover the bottom of the tureen with slices of buttered bread. Sprinkle them with sugar, cinnamon and a very little clove. Pour on a very strong tea, and twice as much good milk.\nGorriti had once tasted a tea so fine that she could drink no other. “You shall take it in this soup,” Eulalia told her.",
      "size": 13.8,
@@ -3768,14 +3768,14 @@
      "color": "ink"
     },
     {
-     "id": "x82rb9rrk2n",
+     "id": "h1iqc8he8mo",
      "type": "headline",
      "x": 235,
      "y": 358,
      "w": 87,
      "h": 11,
      "locked": false,
-     "text": "July 2027: look up",
+     "text": "July and August 2027",
      "size": 23.5,
      "align": "left",
      "font": "headline",
@@ -3787,7 +3787,7 @@
      "fit": false
     },
     {
-     "id": "u94qwp6qk2n",
+     "id": "a3gbpapc8mo",
      "type": "body",
      "x": 235,
      "y": 370.5,
@@ -3811,7 +3811,7 @@
      "weight": 700
     },
     {
-     "id": "k95j7eewk2n",
+     "id": "hm69oclb8mo",
      "type": "body",
      "x": 235,
      "y": 376.5,
@@ -3833,7 +3833,7 @@
      "color": "ink"
     },
     {
-     "id": "978hd417k2n",
+     "id": "1ep7v7ki8mo",
      "type": "body",
      "x": 235,
      "y": 392.1,
@@ -3857,7 +3857,7 @@
      "weight": 700
     },
     {
-     "id": "sjcwa0vsk2n",
+     "id": "z8ucknil8mp",
      "type": "body",
      "x": 235,
      "y": 398.1,
@@ -3879,7 +3879,7 @@
      "color": "ink"
     },
     {
-     "id": "ljsz9hsdk2n",
+     "id": "5rpuy4rj8mp",
      "type": "body",
      "x": 235,
      "y": 413.70000000000005,
@@ -3903,7 +3903,7 @@
      "weight": 700
     },
     {
-     "id": "2na7vyj9k2n",
+     "id": "huu0s2zw8mp",
      "type": "body",
      "x": 235,
      "y": 419.70000000000005,
@@ -3925,7 +3925,7 @@
      "color": "ink"
     },
     {
-     "id": "gmbhwfu4k2n",
+     "id": "qexwv6fw8mp",
      "type": "body",
      "x": 235,
      "y": 435.30000000000007,
@@ -3949,7 +3949,7 @@
      "weight": 700
     },
     {
-     "id": "eem1s6y3k2n",
+     "id": "2zpfz8om8mp",
      "type": "body",
      "x": 235,
      "y": 441.30000000000007,
@@ -3971,7 +3971,7 @@
      "color": "ink"
     },
     {
-     "id": "4vxw0xb6k2n",
+     "id": "2yaureaw8mp",
      "type": "image",
      "x": 91.8,
      "y": 233,
@@ -3994,10 +3994,10 @@
    ]
   },
   {
-   "id": "6d0xqnnmk3a",
+   "id": "v048dq4a8oa",
    "blocks": [
     {
-     "id": "0oy0aa83k2n",
+     "id": "8lwu8gu38mp",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -4013,7 +4013,7 @@
      "color": "ink"
     },
     {
-     "id": "up9n76v6k2n",
+     "id": "4ypzs35a8mp",
      "type": "headline",
      "x": 10,
      "y": 20,
@@ -4032,14 +4032,14 @@
      "fit": false
     },
     {
-     "id": "yrx1hjizk2n",
+     "id": "gypbxi9t8mp",
      "type": "headline",
      "x": 10,
      "y": 76,
      "w": 312,
      "h": 11,
      "locked": false,
-     "text": "A secret letter and its key. Finish the sentence.",
+     "text": "This secret letter is written in numbers. Use the key to finish its sentence.",
      "size": 24,
      "align": "left",
      "font": "headline",
@@ -4051,7 +4051,7 @@
      "fit": false
     },
     {
-     "id": "4brxgrilk2n",
+     "id": "rojssk8i8mp",
      "type": "image",
      "x": 10,
      "y": 88,
@@ -4072,7 +4072,7 @@
      "naturalH": 1092
     },
     {
-     "id": "rpfcbmh7k31",
+     "id": "nri2w95v8na",
      "type": "body",
      "x": 196,
      "y": 88,
@@ -4094,7 +4094,7 @@
      "color": "ink"
     },
     {
-     "id": "cww4cc9vk31",
+     "id": "fgojnqa18na",
      "type": "headline",
      "x": 196,
      "y": 139,
@@ -4113,7 +4113,7 @@
      "fit": false
     },
     {
-     "id": "ec0odw1ik31",
+     "id": "tg9hyqoe8na",
      "type": "headline",
      "x": 196,
      "y": 150,
@@ -4132,7 +4132,7 @@
      "fit": false
     },
     {
-     "id": "34anacz2k31",
+     "id": "6dclq23s8na",
      "type": "headline",
      "x": 196,
      "y": 167.5,
@@ -4151,7 +4151,7 @@
      "fit": false
     },
     {
-     "id": "5jriqxzyk31",
+     "id": "5szjmf4b8na",
      "type": "headline",
      "x": 196,
      "y": 185,
@@ -4170,7 +4170,7 @@
      "fit": false
     },
     {
-     "id": "si0530ynk31",
+     "id": "cqshnbh08na",
      "type": "box",
      "x": 10,
      "y": 203,
@@ -4186,7 +4186,7 @@
      "frame": "none"
     },
     {
-     "id": "268d1d06k31",
+     "id": "ee9xeeql8na",
      "type": "headline",
      "x": 12,
      "y": 204.5,
@@ -4205,7 +4205,7 @@
      "fit": false
     },
     {
-     "id": "o7mv9hs3k31",
+     "id": "0msrv5ka8na",
      "type": "body",
      "x": 12,
      "y": 216.5,
@@ -4230,7 +4230,7 @@
      "weight": 700
     },
     {
-     "id": "1cghfzqsk31",
+     "id": "loednbr88na",
      "type": "headline",
      "x": 23.4,
      "y": 204.5,
@@ -4249,7 +4249,7 @@
      "fit": false
     },
     {
-     "id": "hutz362fk31",
+     "id": "qyb5kcd98na",
      "type": "body",
      "x": 23.4,
      "y": 216.5,
@@ -4274,7 +4274,7 @@
      "weight": 700
     },
     {
-     "id": "ed3ospbnk31",
+     "id": "kjidkth38na",
      "type": "headline",
      "x": 34.8,
      "y": 204.5,
@@ -4293,7 +4293,7 @@
      "fit": false
     },
     {
-     "id": "p1ampnusk31",
+     "id": "044w5ho78na",
      "type": "body",
      "x": 34.8,
      "y": 216.5,
@@ -4318,7 +4318,7 @@
      "weight": 700
     },
     {
-     "id": "ydnyb7ivk31",
+     "id": "cmkz7tht8na",
      "type": "headline",
      "x": 46.2,
      "y": 204.5,
@@ -4337,7 +4337,7 @@
      "fit": false
     },
     {
-     "id": "1sjtpww4k31",
+     "id": "ly9dwah08na",
      "type": "body",
      "x": 46.2,
      "y": 216.5,
@@ -4362,7 +4362,7 @@
      "weight": 700
     },
     {
-     "id": "b5wujk8ok31",
+     "id": "32yq2goo8na",
      "type": "headline",
      "x": 57.6,
      "y": 204.5,
@@ -4381,7 +4381,7 @@
      "fit": false
     },
     {
-     "id": "25obc21nk31",
+     "id": "81hbtfm28na",
      "type": "body",
      "x": 57.6,
      "y": 216.5,
@@ -4406,7 +4406,7 @@
      "weight": 700
     },
     {
-     "id": "gn0ftwn0k31",
+     "id": "89fewkmp8na",
      "type": "headline",
      "x": 69,
      "y": 204.5,
@@ -4425,7 +4425,7 @@
      "fit": false
     },
     {
-     "id": "hzqla6kck31",
+     "id": "4qmlk4fh8na",
      "type": "body",
      "x": 69,
      "y": 216.5,
@@ -4450,7 +4450,7 @@
      "weight": 700
     },
     {
-     "id": "ukpj4o4mk31",
+     "id": "npdrr4hd8na",
      "type": "headline",
      "x": 80.4,
      "y": 204.5,
@@ -4469,7 +4469,7 @@
      "fit": false
     },
     {
-     "id": "gdv8byiuk31",
+     "id": "ad9hlwif8na",
      "type": "body",
      "x": 80.4,
      "y": 216.5,
@@ -4494,7 +4494,7 @@
      "weight": 700
     },
     {
-     "id": "matq03tmk31",
+     "id": "ydojp75c8na",
      "type": "headline",
      "x": 91.8,
      "y": 204.5,
@@ -4513,7 +4513,7 @@
      "fit": false
     },
     {
-     "id": "vywlmx0ek31",
+     "id": "pf1h9ifi8na",
      "type": "body",
      "x": 91.8,
      "y": 216.5,
@@ -4538,7 +4538,7 @@
      "weight": 700
     },
     {
-     "id": "ue6vvidyk31",
+     "id": "iz08ylxs8na",
      "type": "headline",
      "x": 103.2,
      "y": 204.5,
@@ -4557,7 +4557,7 @@
      "fit": false
     },
     {
-     "id": "bvypia8uk31",
+     "id": "7rjsf79j8na",
      "type": "body",
      "x": 103.2,
      "y": 216.5,
@@ -4582,7 +4582,7 @@
      "weight": 700
     },
     {
-     "id": "mf5ib5tjk31",
+     "id": "o46njnrg8na",
      "type": "headline",
      "x": 114.60000000000001,
      "y": 204.5,
@@ -4601,7 +4601,7 @@
      "fit": false
     },
     {
-     "id": "37jf5xtwk31",
+     "id": "fzpra55z8na",
      "type": "body",
      "x": 114.60000000000001,
      "y": 216.5,
@@ -4626,7 +4626,7 @@
      "weight": 700
     },
     {
-     "id": "unju6uvdk31",
+     "id": "a3cicalh8na",
      "type": "headline",
      "x": 126,
      "y": 204.5,
@@ -4645,7 +4645,7 @@
      "fit": false
     },
     {
-     "id": "5lb3grd8k31",
+     "id": "k9nlyl938na",
      "type": "body",
      "x": 126,
      "y": 216.5,
@@ -4670,7 +4670,7 @@
      "weight": 700
     },
     {
-     "id": "t70y463hk31",
+     "id": "egpy145w8na",
      "type": "headline",
      "x": 137.4,
      "y": 204.5,
@@ -4689,7 +4689,7 @@
      "fit": false
     },
     {
-     "id": "hnw7w8v5k31",
+     "id": "uai59qfy8na",
      "type": "body",
      "x": 137.4,
      "y": 216.5,
@@ -4714,7 +4714,7 @@
      "weight": 700
     },
     {
-     "id": "owa5fm42k31",
+     "id": "1y7p2ab48na",
      "type": "headline",
      "x": 148.8,
      "y": 204.5,
@@ -4733,7 +4733,7 @@
      "fit": false
     },
     {
-     "id": "d9246c1ek31",
+     "id": "yq0fz6f08na",
      "type": "body",
      "x": 148.8,
      "y": 216.5,
@@ -4758,7 +4758,7 @@
      "weight": 700
     },
     {
-     "id": "4gdt0v1ok31",
+     "id": "tatd7fez8na",
      "type": "headline",
      "x": 160.20000000000002,
      "y": 204.5,
@@ -4777,7 +4777,7 @@
      "fit": false
     },
     {
-     "id": "izxwbfgck31",
+     "id": "uoq07i0l8na",
      "type": "body",
      "x": 160.20000000000002,
      "y": 216.5,
@@ -4802,7 +4802,7 @@
      "weight": 700
     },
     {
-     "id": "glgmvcwjk31",
+     "id": "u5q3w2s88na",
      "type": "headline",
      "x": 171.6,
      "y": 204.5,
@@ -4821,7 +4821,7 @@
      "fit": false
     },
     {
-     "id": "cc4czytvk31",
+     "id": "khqgh4hy8na",
      "type": "body",
      "x": 171.6,
      "y": 216.5,
@@ -4846,7 +4846,7 @@
      "weight": 700
     },
     {
-     "id": "clx1mll5k31",
+     "id": "2vjotqxy8na",
      "type": "headline",
      "x": 183,
      "y": 204.5,
@@ -4865,7 +4865,7 @@
      "fit": false
     },
     {
-     "id": "1i6q4jv8k31",
+     "id": "28pzoqio8na",
      "type": "body",
      "x": 183,
      "y": 216.5,
@@ -4890,7 +4890,7 @@
      "weight": 700
     },
     {
-     "id": "2qwvox87k31",
+     "id": "dz36ab5h8na",
      "type": "headline",
      "x": 194.4,
      "y": 204.5,
@@ -4909,7 +4909,7 @@
      "fit": false
     },
     {
-     "id": "5dfc52x4k31",
+     "id": "v2p39za98na",
      "type": "body",
      "x": 194.4,
      "y": 216.5,
@@ -4934,7 +4934,7 @@
      "weight": 700
     },
     {
-     "id": "m1hi26e0k31",
+     "id": "s0jiaxzs8na",
      "type": "headline",
      "x": 205.8,
      "y": 204.5,
@@ -4953,7 +4953,7 @@
      "fit": false
     },
     {
-     "id": "ft6su96nk31",
+     "id": "7hiyfd0g8na",
      "type": "body",
      "x": 205.8,
      "y": 216.5,
@@ -4978,7 +4978,7 @@
      "weight": 700
     },
     {
-     "id": "u6upi89uk31",
+     "id": "5b2ilfbe8na",
      "type": "headline",
      "x": 217.20000000000002,
      "y": 204.5,
@@ -4997,7 +4997,7 @@
      "fit": false
     },
     {
-     "id": "nzah7gs4k31",
+     "id": "ps6bwuab8na",
      "type": "body",
      "x": 217.20000000000002,
      "y": 216.5,
@@ -5022,7 +5022,7 @@
      "weight": 700
     },
     {
-     "id": "h5sjh81ik31",
+     "id": "34esupn58na",
      "type": "headline",
      "x": 228.6,
      "y": 204.5,
@@ -5041,7 +5041,7 @@
      "fit": false
     },
     {
-     "id": "edqt71byk31",
+     "id": "o7p49r4r8na",
      "type": "body",
      "x": 228.6,
      "y": 216.5,
@@ -5066,7 +5066,7 @@
      "weight": 700
     },
     {
-     "id": "0wf3llyhk31",
+     "id": "av68hy7u8na",
      "type": "headline",
      "x": 240,
      "y": 204.5,
@@ -5085,7 +5085,7 @@
      "fit": false
     },
     {
-     "id": "pqfyscruk31",
+     "id": "tqtetijh8na",
      "type": "body",
      "x": 240,
      "y": 216.5,
@@ -5110,7 +5110,7 @@
      "weight": 700
     },
     {
-     "id": "oo36qo6rk31",
+     "id": "3sktbmrz8na",
      "type": "headline",
      "x": 251.4,
      "y": 204.5,
@@ -5129,7 +5129,7 @@
      "fit": false
     },
     {
-     "id": "44otay0mk31",
+     "id": "ewyc67628na",
      "type": "body",
      "x": 251.4,
      "y": 216.5,
@@ -5154,7 +5154,7 @@
      "weight": 700
     },
     {
-     "id": "euyghmnik31",
+     "id": "q0h7wf7m8na",
      "type": "headline",
      "x": 262.8,
      "y": 204.5,
@@ -5173,7 +5173,7 @@
      "fit": false
     },
     {
-     "id": "3oxn288vk31",
+     "id": "1nv7xzlf8na",
      "type": "body",
      "x": 262.8,
      "y": 216.5,
@@ -5198,7 +5198,7 @@
      "weight": 700
     },
     {
-     "id": "b7qo2ng8k31",
+     "id": "7ej7md8o8na",
      "type": "headline",
      "x": 274.2,
      "y": 204.5,
@@ -5217,7 +5217,7 @@
      "fit": false
     },
     {
-     "id": "ywtlfwkwk31",
+     "id": "w772mmy18na",
      "type": "body",
      "x": 274.2,
      "y": 216.5,
@@ -5242,7 +5242,7 @@
      "weight": 700
     },
     {
-     "id": "0vsgn09uk31",
+     "id": "v265lktu8na",
      "type": "headline",
      "x": 285.6,
      "y": 204.5,
@@ -5261,7 +5261,7 @@
      "fit": false
     },
     {
-     "id": "h4upe5iak31",
+     "id": "z3p1v9qv8na",
      "type": "body",
      "x": 285.6,
      "y": 216.5,
@@ -5286,7 +5286,7 @@
      "weight": 700
     },
     {
-     "id": "og02y2stk31",
+     "id": "aq34rf5f8na",
      "type": "headline",
      "x": 297,
      "y": 204.5,
@@ -5305,7 +5305,7 @@
      "fit": false
     },
     {
-     "id": "r0pgegdhk31",
+     "id": "r9n1e2ua8na",
      "type": "body",
      "x": 297,
      "y": 216.5,
@@ -5330,7 +5330,7 @@
      "weight": 700
     },
     {
-     "id": "yfhexvcfk31",
+     "id": "hh8wvhcr8na",
      "type": "headline",
      "x": 308.40000000000003,
      "y": 204.5,
@@ -5349,7 +5349,7 @@
      "fit": false
     },
     {
-     "id": "dzpipccpk31",
+     "id": "87rbuuz98na",
      "type": "body",
      "x": 308.40000000000003,
      "y": 216.5,
@@ -5374,7 +5374,7 @@
      "weight": 700
     },
     {
-     "id": "o5k6ppn4k31",
+     "id": "5l5us7j18na",
      "type": "headline",
      "x": 10,
      "y": 230,
@@ -5393,7 +5393,7 @@
      "fit": false
     },
     {
-     "id": "k9zy9ifhk31",
+     "id": "8djuufsm8na",
      "type": "body",
      "x": 10,
      "y": 247,
@@ -5415,7 +5415,7 @@
      "color": "ink"
     },
     {
-     "id": "mlx4lygtk31",
+     "id": "wu1yx8jx8na",
      "type": "image",
      "x": 10,
      "y": 282,
@@ -5436,7 +5436,7 @@
      "naturalH": 3744
     },
     {
-     "id": "1bhsx4qzk35",
+     "id": "fxumrl2n8nj",
      "type": "body",
      "x": 33.5,
      "y": 315.6,
@@ -5460,7 +5460,7 @@
      "align": "center"
     },
     {
-     "id": "226o38cqk35",
+     "id": "w3ub85648nj",
      "type": "body",
      "x": 55.94,
      "y": 315.6,
@@ -5484,7 +5484,7 @@
      "align": "center"
     },
     {
-     "id": "j6uieiylk35",
+     "id": "pjk725438nj",
      "type": "body",
      "x": 71.81,
      "y": 315.6,
@@ -5508,7 +5508,7 @@
      "align": "center"
     },
     {
-     "id": "77znjknfk35",
+     "id": "b0u0z4rr8nj",
      "type": "body",
      "x": 94.68,
      "y": 315.6,
@@ -5532,7 +5532,7 @@
      "align": "center"
     },
     {
-     "id": "j01nx2dnk35",
+     "id": "5cr3krpe8nj",
      "type": "body",
      "x": 114.50999999999999,
      "y": 315.6,
@@ -5556,7 +5556,7 @@
      "align": "center"
     },
     {
-     "id": "v4a167egk35",
+     "id": "nlzeb1nb8nj",
      "type": "body",
      "x": 125.96000000000001,
      "y": 315.6,
@@ -5580,7 +5580,7 @@
      "align": "center"
     },
     {
-     "id": "q4tjvupbk35",
+     "id": "vss644d98nj",
      "type": "body",
      "x": 155.85,
      "y": 315.6,
@@ -5604,7 +5604,7 @@
      "align": "center"
     },
     {
-     "id": "ijztkojck35",
+     "id": "ew7u3zge8nj",
      "type": "body",
      "x": 174.38,
      "y": 315.6,
@@ -5628,7 +5628,7 @@
      "align": "center"
     },
     {
-     "id": "hl7isuhyk35",
+     "id": "akqfm9j28nj",
      "type": "body",
      "x": 187.49,
      "y": 315.6,
@@ -5652,7 +5652,7 @@
      "align": "center"
     },
     {
-     "id": "7f27i5i3k35",
+     "id": "erya4azw8nj",
      "type": "body",
      "x": 200.59,
      "y": 315.6,
@@ -5676,7 +5676,7 @@
      "align": "center"
     },
     {
-     "id": "ks3cfkeyk35",
+     "id": "yp8zouej8nj",
      "type": "body",
      "x": 219.12,
      "y": 315.6,
@@ -5700,7 +5700,7 @@
      "align": "center"
     },
     {
-     "id": "67eqa9gvk35",
+     "id": "svis7p9t8nj",
      "type": "body",
      "x": 232.22,
      "y": 315.6,
@@ -5724,7 +5724,7 @@
      "align": "center"
     },
     {
-     "id": "7z2f5mdik35",
+     "id": "ywrdg1et8nj",
      "type": "body",
      "x": 252.32,
      "y": 315.6,
@@ -5748,7 +5748,7 @@
      "align": "center"
     },
     {
-     "id": "mmzhv1a1k35",
+     "id": "nffd6c518nj",
      "type": "body",
      "x": 283.6,
      "y": 315.6,
@@ -5772,7 +5772,7 @@
      "align": "center"
     },
     {
-     "id": "751k0y02k35",
+     "id": "mry2qrih8nj",
      "type": "body",
      "x": 26.5,
      "y": 355.6,
@@ -5796,7 +5796,7 @@
      "align": "center"
     },
     {
-     "id": "74kcuwkak35",
+     "id": "nmslztya8nj",
      "type": "body",
      "x": 49.74,
      "y": 355.6,
@@ -5820,7 +5820,7 @@
      "align": "center"
     },
     {
-     "id": "i537o6qxk35",
+     "id": "2bhc8zj98nj",
      "type": "body",
      "x": 63.17,
      "y": 355.6,
@@ -5844,7 +5844,7 @@
      "align": "center"
     },
     {
-     "id": "5pvhe8xek35",
+     "id": "ppuhcay18nj",
      "type": "body",
      "x": 82.14,
      "y": 355.6,
@@ -5868,7 +5868,7 @@
      "align": "center"
     },
     {
-     "id": "6f29oyfuk35",
+     "id": "9b39l7c98nj",
      "type": "body",
      "x": 108.12,
      "y": 355.6,
@@ -5892,7 +5892,7 @@
      "align": "center"
     },
     {
-     "id": "cbva41p7k35",
+     "id": "0jfm9qfa8nj",
      "type": "body",
      "x": 130.62,
      "y": 355.6,
@@ -5916,7 +5916,7 @@
      "align": "center"
     },
     {
-     "id": "p978cr70k35",
+     "id": "u6gx88nz8nj",
      "type": "body",
      "x": 143.61,
      "y": 355.6,
@@ -5940,7 +5940,7 @@
      "align": "center"
     },
     {
-     "id": "udf11r0sk35",
+     "id": "w1rk611n8nj",
      "type": "body",
      "x": 176.58,
      "y": 355.6,
@@ -5964,7 +5964,7 @@
      "align": "center"
     },
     {
-     "id": "w73614smk35",
+     "id": "k37cwbc58nj",
      "type": "body",
      "x": 202.04,
      "y": 355.6,
@@ -5988,7 +5988,7 @@
      "align": "center"
     },
     {
-     "id": "pd1wmmnek35",
+     "id": "1fog6u4v8nl",
      "type": "body",
      "x": 220.04,
      "y": 355.6,
@@ -6012,7 +6012,7 @@
      "align": "center"
     },
     {
-     "id": "jntlu62rk35",
+     "id": "brw7ibrc8nl",
      "type": "body",
      "x": 245.03999999999996,
      "y": 355.6,
@@ -6036,7 +6036,7 @@
      "align": "center"
     },
     {
-     "id": "t7ks3fa5k35",
+     "id": "y2h9hy4p8nl",
      "type": "body",
      "x": 267.54,
      "y": 355.6,
@@ -6060,7 +6060,7 @@
      "align": "center"
     },
     {
-     "id": "673lqn9ck35",
+     "id": "2jtbfnvc8nl",
      "type": "body",
      "x": 280.52,
      "y": 355.6,
@@ -6084,7 +6084,7 @@
      "align": "center"
     },
     {
-     "id": "ziwh2tp1k35",
+     "id": "a56sj5c78nl",
      "type": "rule",
      "x": 10,
      "y": 366,
@@ -6097,14 +6097,14 @@
      "color": "#141211"
     },
     {
-     "id": "o1ejxxs4k35",
+     "id": "kp5y7xto8nl",
      "type": "headline",
      "x": 10,
      "y": 369.5,
      "w": 312,
      "h": 15,
      "locked": false,
-     "text": "Seven people in this newspaper escaped. Who got away with what?",
+     "text": "Seven people in this newspaper got away. Who goes with what?",
      "size": 32,
      "align": "left",
      "font": "headline",
@@ -6116,7 +6116,7 @@
      "fit": false
     },
     {
-     "id": "0777w35lk35",
+     "id": "o19fggzr8nl",
      "type": "image",
      "x": 10,
      "y": 385,
@@ -6137,7 +6137,7 @@
      "naturalH": 1897
     },
     {
-     "id": "k2suxxa9k39",
+     "id": "4lfz0ovx8o3",
      "type": "body",
      "x": 10,
      "y": 426,
@@ -6162,7 +6162,7 @@
      "align": "center"
     },
     {
-     "id": "q0cbp4cnk39",
+     "id": "1pods5u38o3",
      "type": "body",
      "x": 54.57142857142857,
      "y": 426,
@@ -6187,7 +6187,7 @@
      "align": "center"
     },
     {
-     "id": "6al2ui7qk3a",
+     "id": "yndsmpvt8o3",
      "type": "body",
      "x": 99.14285714285714,
      "y": 426,
@@ -6212,7 +6212,7 @@
      "align": "center"
     },
     {
-     "id": "kwxooovok3a",
+     "id": "1n25ptz78o3",
      "type": "body",
      "x": 143.71428571428572,
      "y": 426,
@@ -6237,7 +6237,7 @@
      "align": "center"
     },
     {
-     "id": "rlcijmyek3a",
+     "id": "lyr5iqm98o3",
      "type": "body",
      "x": 188.28571428571428,
      "y": 426,
@@ -6262,7 +6262,7 @@
      "align": "center"
     },
     {
-     "id": "nuf37jb9k3a",
+     "id": "mikkru418o3",
      "type": "body",
      "x": 232.85714285714286,
      "y": 426,
@@ -6287,7 +6287,7 @@
      "align": "center"
     },
     {
-     "id": "46zdev3rk3a",
+     "id": "r3mqvt648o3",
      "type": "body",
      "x": 277.42857142857144,
      "y": 426,
@@ -6312,7 +6312,7 @@
      "align": "center"
     },
     {
-     "id": "abpekx79k3a",
+     "id": "xvq66mmx8o3",
      "type": "body",
      "x": 188.28571428571428,
      "y": 399.5,
@@ -6336,7 +6336,7 @@
      "align": "center"
     },
     {
-     "id": "09bmy9gfk3a",
+     "id": "blyqlgkv8o3",
      "type": "body",
      "x": 188.28571428571428,
      "y": 404.5,
@@ -6360,7 +6360,7 @@
      "align": "center"
     },
     {
-     "id": "gnd5d987k3a",
+     "id": "r1njmcx28o3",
      "type": "body",
      "x": 10,
      "y": 436,
@@ -6383,7 +6383,7 @@
      "align": "center"
     },
     {
-     "id": "tlji4is6k3a",
+     "id": "pq2pak728o3",
      "type": "rule",
      "x": 10,
      "y": 446,
@@ -6396,33 +6396,33 @@
      "color": "#141211"
     },
     {
-     "id": "5a0pb3dkk3a",
+     "id": "y2v3xjdg8o3",
      "type": "headline",
      "x": 10,
-     "y": 449.5,
+     "y": 447.6,
      "w": 130,
-     "h": 13,
+     "h": 17.3,
      "locked": false,
-     "text": "“Father, you dropped your rosary.”",
-     "size": 26,
+     "text": "Ten beads of a friar’s rosary are\nlost in this newspaper. Find them.",
+     "size": 20.5,
      "align": "left",
      "font": "headline",
      "weight": 700,
      "italic": false,
      "upper": false,
-     "leading": 1,
+     "leading": 1.12,
      "color": "ink",
      "fit": false
     },
     {
-     "id": "5wsaq0oek3a",
+     "id": "3gmn6m118o3",
      "type": "body",
      "x": 142,
      "y": 449,
      "w": 168,
      "h": 15.9,
      "locked": false,
-     "text": "The friar on page 9 lost more beads than we have drawn there. Ten are hidden on other pages of this newspaper, one to a page. They look like this one:",
+     "text": "It is the friar of no. 8 on page 9. He dropped more beads than we have drawn there: no page has more than one of them. They look like this:",
      "size": 14,
      "leading": 1.33,
      "columns": 1,
@@ -6437,7 +6437,7 @@
      "color": "ink"
     },
     {
-     "id": "rzqlyw3qk3a",
+     "id": "wvg5upcw8o3",
      "type": "image",
      "x": 312,
      "y": 456.4,
@@ -6460,10 +6460,10 @@
    ]
   },
   {
-   "id": "wv3w1q7pk3w",
+   "id": "xmvp7xi18oz",
    "blocks": [
     {
-     "id": "jc70h4d9k3a",
+     "id": "t2vjxdmw8oa",
      "type": "folio",
      "x": 10,
      "y": 10,
@@ -6479,7 +6479,7 @@
      "color": "ink"
     },
     {
-     "id": "pbn8owi6k3a",
+     "id": "srm551hc8oa",
      "type": "box",
      "x": 10,
      "y": 18,
@@ -6495,7 +6495,7 @@
      "frame": "none"
     },
     {
-     "id": "8tk9eal2k3a",
+     "id": "p06ekqh38oa",
      "type": "image",
      "x": 10,
      "y": 18,
@@ -6516,14 +6516,14 @@
      "naturalH": 1135
     },
     {
-     "id": "zgmt5q90k3w",
+     "id": "62u0zoyu8oz",
      "type": "headline",
      "x": 18,
      "y": 141,
      "w": 210,
      "h": 58,
      "locked": false,
-     "text": "Two names, cut in rock two\nthousand years ago. What is\nthe word between them?",
+     "text": "Two names, cut in rock two\nthousand years ago. What\nwere they to each other?",
      "size": 40,
      "align": "left",
      "font": "headline",
@@ -6535,14 +6535,14 @@
      "fit": false
     },
     {
-     "id": "pglzcohtk3w",
+     "id": "rvdn3p0k8oz",
      "type": "body",
      "x": 229,
      "y": 142.5,
      "w": 86,
      "h": 50,
      "locked": false,
-     "text": "A cave in the forests of central India. Her name, Sutanuka, opens the first of the three large lines; his, Devadinna, the last. People still argue about one word in the middle.",
+     "text": "A cave in the forests of central India. Her name, Sutanuka, opens the first of the three large lines; his, Devadinna, the last. Scholars have argued about one word in the middle.",
      "size": 15,
      "leading": 1.33,
      "columns": 1,
@@ -6558,7 +6558,7 @@
      "hyphens": false
     },
     {
-     "id": "2akgs56rk3w",
+     "id": "5iuc94ns8oz",
      "type": "box",
      "x": 18,
      "y": 196,
@@ -6574,7 +6574,7 @@
      "frame": "none"
     },
     {
-     "id": "rvs415vyk3w",
+     "id": "ikq9zyud8oz",
      "type": "headline",
      "x": 18,
      "y": 200,
@@ -6593,7 +6593,7 @@
      "fit": false
     },
     {
-     "id": "7vft6mqqk3w",
+     "id": "cytskzwp8oz",
      "type": "body",
      "x": 18,
      "y": 223,
@@ -6616,7 +6616,7 @@
      "hyphens": false
     },
     {
-     "id": "mbogp22dk3w",
+     "id": "bwx82d1y8oz",
      "type": "headline",
      "x": 172,
      "y": 200,
@@ -6635,7 +6635,7 @@
      "fit": false
     },
     {
-     "id": "spp36103k3w",
+     "id": "zob8ljfy8oz",
      "type": "body",
      "x": 172,
      "y": 223,
@@ -6658,7 +6658,7 @@
      "hyphens": false
     },
     {
-     "id": "uii6nxv7k3w",
+     "id": "6cbrpvi88oz",
      "type": "box",
      "x": 10,
      "y": 244,
@@ -6674,7 +6674,7 @@
      "frame": "none"
     },
     {
-     "id": "4ijtpgryk3w",
+     "id": "moo0uiw78oz",
      "type": "headline",
      "x": 18,
      "y": 246.5,
@@ -6693,7 +6693,7 @@
      "fit": false
     },
     {
-     "id": "179wygw7k3w",
+     "id": "a7ol0wpi8oz",
      "type": "headline",
      "x": 10,
      "y": 266,
@@ -6712,7 +6712,7 @@
      "fit": false
     },
     {
-     "id": "ea08msljk3w",
+     "id": "868mfg498oz",
      "type": "body",
      "x": 74,
      "y": 267,
@@ -6734,7 +6734,7 @@
      "color": "ink"
     },
     {
-     "id": "uoonircnk3w",
+     "id": "js47s8t98oz",
      "type": "body",
      "x": 10,
      "y": 284,
@@ -6757,7 +6757,7 @@
      "weight": 700
     },
     {
-     "id": "zs7dfj6sk3w",
+     "id": "nwnay0898oz",
      "type": "body",
      "x": 22,
      "y": 284,
@@ -6780,7 +6780,7 @@
      "hyphens": false
     },
     {
-     "id": "aa0em5d5k3w",
+     "id": "erlgqkzs8oz",
      "type": "body",
      "x": 10,
      "y": 307.1859104,
@@ -6803,14 +6803,14 @@
      "weight": 700
     },
     {
-     "id": "mzens9eyk3w",
+     "id": "b7cgqxb18oz",
      "type": "body",
      "x": 22,
      "y": 307.1859104,
      "w": 86,
-     "h": 33.128865600000005,
+     "h": 38.5503432,
      "locked": false,
-     "text": "Leguía: a student’s account, 1925; Jorge Basadre. The hostage: Luis Giampietri on RPP radio; the Inter-American Court, 2015. Carranza: her trial. The bride: Garcilaso, 1617. Dora Mayer: her own book, Zulen y yo, 1925. The dice: Frank Salomon, 2002.",
+     "text": "Leguía: a student’s account, 1925; Jorge Basadre. The hostage: Luis Giampietri on RPP radio; the Inter-American Court, 2015. Carranza: her trial. The bride: Garcilaso, 1617. Dora Mayer: her own book, Zulen y yo, 1925; El Peruano, 2018. The dice: Frank Salomon, 2002.",
      "size": 12.1,
      "leading": 1.27,
      "columns": 1,
@@ -6826,10 +6826,10 @@
      "hyphens": false
     },
     {
-     "id": "nczlatdnk3w",
+     "id": "3ht0zjjw8oz",
      "type": "body",
      "x": 10,
-     "y": 341.21477600000003,
+     "y": 346.63625360000003,
      "w": 12,
      "h": 7.4214776,
      "locked": false,
@@ -6849,10 +6849,10 @@
      "weight": 700
     },
     {
-     "id": "k3xq5jqek3w",
+     "id": "371gmfoa8oz",
      "type": "body",
      "x": 22,
-     "y": 341.21477600000003,
+     "y": 346.63625360000003,
      "w": 86,
      "h": 16.864432800000003,
      "locked": false,
@@ -6872,10 +6872,10 @@
      "hyphens": false
     },
     {
-     "id": "w4lyig3sk3w",
+     "id": "pdo7lxgx8oz",
      "type": "body",
      "x": 10,
-     "y": 358.97920880000004,
+     "y": 364.40068640000004,
      "w": 12,
      "h": 7.4214776,
      "locked": false,
@@ -6895,10 +6895,10 @@
      "weight": 700
     },
     {
-     "id": "ldefu88nk3w",
+     "id": "g6j292fs8oz",
      "type": "body",
      "x": 22,
-     "y": 358.97920880000004,
+     "y": 364.40068640000004,
      "w": 86,
      "h": 22.285910400000002,
      "locked": false,
@@ -6918,10 +6918,10 @@
      "hyphens": false
     },
     {
-     "id": "vwuav7shk3w",
+     "id": "3kwekfnz8oz",
      "type": "body",
      "x": 10,
-     "y": 382.16511920000005,
+     "y": 387.58659680000005,
      "w": 12,
      "h": 7.4214776,
      "locked": false,
@@ -6941,10 +6941,10 @@
      "weight": 700
     },
     {
-     "id": "37ydo5x5k3w",
+     "id": "vmh5xi8u8oz",
      "type": "body",
      "x": 22,
-     "y": 382.16511920000005,
+     "y": 387.58659680000005,
      "w": 86,
      "h": 22.285910400000002,
      "locked": false,
@@ -6964,10 +6964,10 @@
      "hyphens": false
     },
     {
-     "id": "2xka79esk3w",
+     "id": "0mw8ccul8oz",
      "type": "body",
      "x": 10,
-     "y": 405.35102960000006,
+     "y": 410.77250720000006,
      "w": 12,
      "h": 7.4214776,
      "locked": false,
@@ -6987,10 +6987,10 @@
      "weight": 700
     },
     {
-     "id": "vguehag6k3w",
+     "id": "2ng19g7i8oz",
      "type": "body",
      "x": 22,
-     "y": 405.35102960000006,
+     "y": 410.77250720000006,
      "w": 86,
      "h": 38.5503432,
      "locked": false,
@@ -7010,10 +7010,10 @@
      "hyphens": false
     },
     {
-     "id": "b4dp79oak3w",
+     "id": "f7euc20g8oz",
      "type": "body",
-     "x": 10,
-     "y": 444.8013728000001,
+     "x": 117,
+     "y": 284,
      "w": 12,
      "h": 7.4214776,
      "locked": false,
@@ -7033,10 +7033,10 @@
      "weight": 700
     },
     {
-     "id": "3ctnzlxyk3w",
+     "id": "hnpea7p58oz",
      "type": "body",
-     "x": 22,
-     "y": 444.8013728000001,
+     "x": 129,
+     "y": 284,
      "w": 86,
      "h": 16.864432800000003,
      "locked": false,
@@ -7056,10 +7056,10 @@
      "hyphens": false
     },
     {
-     "id": "2oj1x8gjk3w",
+     "id": "8fesm3yi8oz",
      "type": "body",
      "x": 117,
-     "y": 284,
+     "y": 301.7644328,
      "w": 12,
      "h": 7.4214776,
      "locked": false,
@@ -7079,10 +7079,10 @@
      "weight": 700
     },
     {
-     "id": "70mkvvquk3w",
+     "id": "zzx13c668oz",
      "type": "body",
      "x": 129,
-     "y": 284,
+     "y": 301.7644328,
      "w": 86,
      "h": 6.0214776,
      "locked": false,
@@ -7102,10 +7102,10 @@
      "hyphens": false
     },
     {
-     "id": "qijh0w80k3w",
+     "id": "7teepvmt8oz",
      "type": "body",
      "x": 117,
-     "y": 290.9214776,
+     "y": 308.6859104,
      "w": 12,
      "h": 7.4214776,
      "locked": false,
@@ -7125,14 +7125,14 @@
      "weight": 700
     },
     {
-     "id": "zxe2wo88k3w",
+     "id": "5finqua08oz",
      "type": "body",
      "x": 129,
-     "y": 290.9214776,
+     "y": 308.6859104,
      "w": 86,
      "h": 16.864432800000003,
      "locked": false,
-     "text": "Clorinda Matto de Turner, 1884; Flora Tristan, 1838, who met her; Nemesio Vargas; Clements Markham, 1892.",
+     "text": "Clorinda Matto de Turner, 1876, in her book of 1884; Flora Tristan, 1838, who met her; Nemesio Vargas; Clements Markham, 1892.",
      "size": 12.1,
      "leading": 1.27,
      "columns": 1,
@@ -7148,10 +7148,10 @@
      "hyphens": false
     },
     {
-     "id": "j945wppgk3w",
+     "id": "vgo4rfqa8oz",
      "type": "body",
      "x": 117,
-     "y": 308.6859104,
+     "y": 326.4503432,
      "w": 12,
      "h": 7.4214776,
      "locked": false,
@@ -7171,14 +7171,14 @@
      "weight": 700
     },
     {
-     "id": "uzk869ybk3w",
+     "id": "yv9zq49l8oz",
      "type": "body",
      "x": 129,
-     "y": 308.6859104,
+     "y": 326.4503432,
      "w": 86,
      "h": 11.4429552,
      "locked": false,
-     "text": "El Comercio, 3 June 1970; the players in Andina and El Peruano, 2015 to 2020.",
+     "text": "El Comercio, 1970 and 2020; the players in Andina and El Peruano, 2015 to 2020.",
      "size": 12.1,
      "leading": 1.27,
      "columns": 1,
@@ -7194,10 +7194,10 @@
      "hyphens": false
     },
     {
-     "id": "rgh24b9jk3w",
+     "id": "mmqqaar28oz",
      "type": "body",
      "x": 117,
-     "y": 321.0288656,
+     "y": 338.7932984,
      "w": 12,
      "h": 7.4214776,
      "locked": false,
@@ -7217,10 +7217,10 @@
      "weight": 700
     },
     {
-     "id": "aapyb5uik3w",
+     "id": "env6rv5x8oz",
      "type": "body",
      "x": 129,
-     "y": 321.0288656,
+     "y": 338.7932984,
      "w": 86,
      "h": 22.285910400000002,
      "locked": false,
@@ -7240,10 +7240,10 @@
      "hyphens": false
     },
     {
-     "id": "gghl754kk3w",
+     "id": "jom825pd8oz",
      "type": "body",
      "x": 117,
-     "y": 344.21477600000003,
+     "y": 361.97920880000004,
      "w": 12,
      "h": 7.4214776,
      "locked": false,
@@ -7263,10 +7263,10 @@
      "weight": 700
     },
     {
-     "id": "6t1si2c1k3w",
+     "id": "97tjepkt8oz",
      "type": "body",
      "x": 129,
-     "y": 344.21477600000003,
+     "y": 361.97920880000004,
      "w": 86,
      "h": 22.285910400000002,
      "locked": false,
@@ -7286,10 +7286,10 @@
      "hyphens": false
     },
     {
-     "id": "els95ktck3w",
+     "id": "xk7xq4qu8oz",
      "type": "body",
      "x": 117,
-     "y": 367.40068640000004,
+     "y": 385.16511920000005,
      "w": 12,
      "h": 7.4214776,
      "locked": false,
@@ -7309,14 +7309,14 @@
      "weight": 700
     },
     {
-     "id": "r07kw6jsk3w",
+     "id": "sfshg1g48oz",
      "type": "body",
      "x": 129,
-     "y": 367.40068640000004,
+     "y": 385.16511920000005,
      "w": 86,
      "h": 16.864432800000003,
      "locked": false,
-     "text": "The Archaeological Survey of India, 1906; Binodini Dasi’s own story, 1912; the magistrate’s letters.",
+     "text": "The Archaeological Survey of India, 1906; Binodini Dasi’s own story, 1912; the officials’ letters.",
      "size": 12.1,
      "leading": 1.27,
      "columns": 1,
@@ -7332,10 +7332,10 @@
      "hyphens": false
     },
     {
-     "id": "cbqot8qwk3w",
+     "id": "jc9x3w988oz",
      "type": "body",
      "x": 117,
-     "y": 385.46511920000006,
+     "y": 403.22955200000007,
      "w": 98,
      "h": 7,
      "locked": false,
@@ -7355,12 +7355,12 @@
      "weight": 700
     },
     {
-     "id": "jdec5z9uk3w",
+     "id": "gbrwge8m8oz",
      "type": "body",
      "x": 117,
-     "y": 390.66511920000005,
+     "y": 408.42955200000006,
      "w": 98,
-     "h": 74.33488079999994,
+     "h": 56.57044799999993,
      "locked": false,
      "text": "2: M. R. Wright, The Old and the New Peru, 1908; E. G. Squier, Peru, 1877. 3: a booklet of 1925, University of North Carolina. 4: M. A. Fuentes, Lima, 1866. 5: Cárdenas, traced. 7: E. E. Vidal, 1820, Getty. 8, 9: borders from Natural Earth, places from GeoNames (CC BY 4.0). 14: El Perú Ilustrado, 1887; Gorriti, Veladas literarias, 1892 (T. del Castillo, P. Ross). 15: Paz Soldán. 16: the Survey. The other drawings are ours.",
      "size": 12.1,
@@ -7378,7 +7378,7 @@
      "hyphens": false
     },
     {
-     "id": "cxbg8wq0k3w",
+     "id": "3yrh2eg98oz",
      "type": "headline",
      "x": 224,
      "y": 266,
@@ -7397,14 +7397,14 @@
      "fit": false
     },
     {
-     "id": "mae9t7vkk3w",
+     "id": "3br1ix0m8oz",
      "type": "body",
      "x": 224,
      "y": 277,
      "w": 98,
      "h": 188,
      "locked": false,
-     "text": "1 Rodil, an officer of the king. 2 Los papeles, the papers. 3 Queme todo: burn everything. 4 Nobody has opened it, as far as we know. The whole letter:\n“To be read at once; answer me by three. Dearest of my life, 180: talking to Rodil about Portocarrero, I was told that he is held for disloyalty and is going to die, unless he names a gentleman who has the task of winning over and helping the patriots. This man has at his disposal, he assures me, 60,000 pesos for the commissions of San Martín. For God’s sake, my dear, burn everything. Be ready to deny it firmly, whatever happens. Be sure, be careful, be firm; for God’s sake look what you are doing; find somewhere to hide in any case. I will tell you all that happens. For God’s sake, for God’s sake, careful with the papers. Warn him, through that man’s brother: deny everything. Do not make light of this warning, and count on 288.”\nThe dearest of his life was a man. Number 180 was José Boqui, a silversmith, General San Martín’s secret agent in Lima. Number 288 was a colonel inside the king’s own fortress. Their plot failed. When the money for the prisoners ran out, Boqui’s daughter Josefa took off her diamond earrings and gave them to be sold.\nIn July San Martín entered Lima, and the silversmith was made director of the mint. Two years later the king’s army came back. The government gave Boqui its silver, to save it from the enemy. He put it on a ship and sailed with it to Europe.\nEscapes: 1 B, 2 D, 3 F, 4 E, 5 C, 6 G, 7 A.\nBeads: pages 2, 3, 4, 5, 6, 7, 10, 12, 13 and 14.",
+     "text": "1 Rodil, an officer of the king. 2 Los papeles, the papers. 3 Queme todo: burn everything. 4 The historian who printed it in 1868 did not explain it. The whole letter:\n“To be read at once; answer me at three. Dearest of my life, 180: talking to Rodil about Portocarrero, I was told that he is held for disloyalty and is going to die, unless he names a gentleman who has the task of winning over and helping the patriots. This man has at his disposal, says Rodil, 60,000 pesos for the commissions of San Martín. For God’s sake, my dear, burn everything. Be ready to deny it firmly, whatever happens. Make yourself safe, be careful, be firm; for God’s sake look what you are doing; find somewhere to hide in any case. I will tell you all that happens. For God’s sake, for God’s sake, careful with the papers. Through that man’s brother, warn him to deny everything. Do not make light of this warning, and count on 288.”\nThe dearest of his life was a man. Number 180 was José Boqui, a silversmith, General San Martín’s secret agent in Lima. Number 288 was a colonel inside the king’s own fortress. Their plot failed. When the money for the prisoners ran out, Boqui’s daughter Josefa took off her diamond earrings and gave them to be sold.\nIn July San Martín entered Lima, and the silversmith was made director of the mint. Two years later the king’s army came back. The government gave Boqui its silver, to save it from the enemy. He put it on a ship and sailed with it to Europe.\nWho goes with what: 1 B, 2 D, 3 F, 4 E, 5 C, 6 G, 7 A.\nBeads: pages 2, 3, 4, 5, 6, 7, 10, 12, 13 and 14.",
      "size": 12.2,
      "leading": 1.285,
      "columns": 1,
@@ -7423,6 +7423,6 @@
  ],
  "library": {
   "key": "007-peru",
-  "revision": "2027-01-01T09:20:31Z"
+  "revision": "2027-01-01T09:31:10Z"
  }
 }

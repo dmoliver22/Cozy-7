@@ -18,7 +18,7 @@ const P = [
 const T = { size: 16, leading: 1.35, indent: true, gutter: 6.5 };
 export default [
   fol('Lima, 1881. A city under guard'),
-  set(['The funeral was fake.', 'Ambrosio Navarro’s grief was real.'], 10, 19, 312, 46, 58, { leading: 1.08 }),
+  set(['At the fake funeral,', 'one man’s grief was real.'], 10, 18, 312, 50, 63, { leading: 1.06 }),
   text(P.slice(0, 3), 10, 70, 232.4, 82, 3, T),
   pic('n02-caceres', 248.9, 70, 73.1, 80),
   note('General Cáceres, in a book of 1908.', 248.9, 150.8, 73.1, 7, { size: 11 }),

@@ -12,7 +12,7 @@ const P = [
   'She asked Rome to undo her vows, and gave her reasons. Under the long letter she added one more in her own hand, because she could not trust it to the clerk: “the terror, the panic, I have had of my mother”. Her family, the mayor wrote, was mourning her life more than it had mourned her death.',
   'Rome let her live outside, but held her to her vow of chastity. In 1834 the French traveller Flora Tristan, whom you will meet again on page 12, found her in a dress of pink silk. “The woollen veil I married is still there on my head,” Dominga told her. “It parts me from the world for ever.”',
   'In the end she got away to Lima. There was an old doctor there, and there was a girl, Dolores. When the girl married, the parish was told that she was the child of the doctor and of Dominga. In her will Dominga declared that she was “by divine mercy” still a virgin and had never adopted a child, and left the girl everything. Years later, in Spain, Dolores called Dominga her mother.',
-  'And the woman in the grave? A judge found that to burn her body had been “no crime whatever”. No doctor had looked at her, said the pamphlet, and nobody knew what she had died of. The burning of a woman deserved better, it thought, “however poor and wretched she was”. She was buried under another woman’s name. This was hers.',
+  'And the woman in the grave? A judge found that to burn her body had been “no crime whatever”. No doctor had looked at her, said the pamphlet, and nobody knew what she had died of. The death and burning of a woman deserved the city’s alarm, it thought, “however poor and wretched she was”. She was buried under another woman’s name. This was hers.',
 ];
 export default [
   fol('Arequipa, 1831. Listen for the bells'),
