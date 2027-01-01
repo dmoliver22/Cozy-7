@@ -7,7 +7,7 @@ export default [
   fol('Ask somebody. Do not help.'),
   set(['Three friends had', 'three pigeons.', 'Each ate his pigeon.', 'Two pigeons', 'were left.'], 10, 18.5, 196, 105, 55.5, { leading: 1.06 }),
   text(['How? The riddle is from Venice, and was printed in 1550. In Straparola’s book ten young ladies and some gentlemen spend the last nights of carnival in a palace on the island of Murano, telling stories. Every story has to end with a riddle. Here are two more.'], 10, 126, 192, 29, 2, T),
-  set(['Four at table, or not'], 10, 158, 92, 11, 22, {}),
+  set(['Who went without bread?'], 10, 158, 92, 11, 22, {}),
   text(['A sturdy blacksmith and his wife,', 'Who lived a simple honest life,', 'Sat down to dine; and for their fare', 'A loaf and a half of bread was there.', 'But ere they finished came the priest,', 'And with his sister joined the feast.', 'The loaf in twain the blacksmith cleft,', 'So three half loaves for the four were left.', 'Each ate a half, each was content.', 'Now say what paradox is meant.'], 10, 168, 97, 69, 1, V),
   set(['You are holding its child'], 110, 158, 96, 11, 22, {}),
   text(['I am fine and pure and bright,', 'At my best am snowy white.', 'Maid and matron scourge and flout me,', 'Yet they cannot do without me,', 'For I serve both young and old,', 'Shield their bodies from the cold.', 'A parent mighty mothered me,', 'Mother of all mothers she.', 'And, my time of service past,', 'I’m torn and beaten at the last.'], 110, 168, 94, 69, 1, V),

@@ -319,3 +319,17 @@ Every tone in a drawing is a mix of the ink and the cream, or the one red. Brown
 30. **Say on the map itself where the reader starts, which way to go, and how one knows that one has arrived.**
 31. **A drawing of a hand needs only the lines a woodcutter would keep.** White nails look like stickers; burnt wood fades along its grain.
 32. **A detail from our own notes is not a source.** "In Paris" stood in the notes; the title page said Brussels.
+
+## Lessons of Issue 006, rebuilt (1 January 2027)
+
+1. **Promise and page, by machine and by eye.** The chair on which the girls stood, and the haylofts in which the cyclist hid, were in the headline and not in the story, although rule one for headlines forbids it. `python3 -I scripts/headline-words.py <issue>-poster.json` lists every word of a headline that its page does not hold. Run it before each review and answer every line.
+2. **A spread explains itself at the top left.** Nothing in another language, no number and no name before the reader knows what the game is. On a map the names of the places stand on the map.
+3. **If the story is about a person, show the person.** Petrarch's Maria was missing from her own page: a stone, a beam and a row of hats. A figure from behind is enough, and it is honest when nobody knows the face.
+4. **Rendered food is the last resort.** It looks like plaster. Flat plates with the diary's own words under them made people smile.
+5. **A caption points at one small thing, and puts one line into English.** The man in the boat, the faces over the roof, the last words on the stone.
+6. **Read all sixteen endings in a row, and all the doubts.** "We do not know" stood eight times on seven pages. Once it is moving; by the eighth it is a habit.
+7. **Keep what speaks for the other side,** even when the page is cut: the letters that the man of Collegno may have written to the Bruneris stay, because without them the page decides the case.
+8. **A shortened letter keeps its order.** Cut, mark the cut, never move a sentence, not even to a better place.
+9. **Measure the pattern of an old print before smoothing it.** Bands of false colour come from two screens laid over each other; find their width, take out that width, and leave the rest of the picture alone.
+10. **One manner of drawing in an issue:** flat and graphic, like the brooms and the plates. Soft shine looks like stock art beside an engraving.
+11. **Ask what a word means in this country and this month.** In an issue about Italy, "strikers" are footballers.

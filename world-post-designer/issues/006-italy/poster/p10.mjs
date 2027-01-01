@@ -14,7 +14,7 @@ const P = [
 export default [
   fol('Milan, June 1902. The little ones.'),
   pic('n10-strike', 10, 18, 312, 312 * 2390 / 3000),
-  set(['The strikers were so small', 'that some had to be lifted', 'onto a chair to speak.'], 10, 271, 238, 53, 46, { leading: 1.05 }),
+  set(['Some of the girls on strike', 'had to be lifted onto a chair', 'to speak.'], 10, 269.4, 238, 54, 47, { leading: 1.05 }),
   text(P, 10, 324, 231, 141, 3, { size: 13.1, leading: 1.315, indent: true, gutter: 6 }),
   pic('n10-general', 250, 296, 72, 72 * 1500 / 790),
   note('“The General”: one of the strikers, photographed in 1902. Above, a detail: Achille Beltrame drew them from life for the front page of a Milan weekly.', 250, 435.5, 72, 25, { size: 10.6 }),
