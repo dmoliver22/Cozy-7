@@ -18,7 +18,7 @@ export default [
   pic('k13-boat', 10, 18, 312, 176),
   set(['Her father had', 'two families. At 81', 'she went looking', 'for the other one.'], 160, 20, 162, 100, 62, { leading: 1.05 }),
   note('A boat from Makassar off Arnhem Land. William Westall drew it there in 1803, about a century before this story. National Library of Australia.', 240, 141, 82, 26, { size: 11.4 }),
-  text(T, 10, 194, 312, 212, 3, { size: 16.4, leading: 1.37, gutter: 7 }),
+  text(T, 10, 194, 312, 212, 3, { size: 16.4, leading: 1.44, gutter: 7 }),
   flood(10, 408, 312, 57, RED),
   set(['They were welcomed “as if they were', 'coming home after a long absence”.'], 18, 410, 298, 42, 53, { color: CREAM, leading: 1.05 }),
   note('Ian McIntosh, an anthropologist who was on the beach at the next stop, Elcho Island. In 1997 the story was sung as an opera in Makassar.', 19, 451, 294, 12, { size: 11.4, color: CREAM }),

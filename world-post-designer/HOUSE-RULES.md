@@ -380,3 +380,15 @@ Every tone in a drawing is a mix of the ink and the cream, or the one red. Brown
 11. **After each rewrite run headline-words.py and read the "not to say" list of the page again.** Three mistakes that the first fact checks had corrected came back with the rewriting.
 12. **One first-rate photograph of a person in every issue,** large, in full tone, chosen before the stories are fixed; and one story of 1,200 words or more with that face on it.
 13. **In an overlap of picture and number, move the number.** A label inside a country's narrow tip runs over the coast; outside, with a short line, it is read at once.
+
+## Lessons of Issue 011 (1 January 2027)
+
+1. **Before saying that a record is silent, make sure the copy you read is complete.** "He left them out of his journal" stood in 72 points, and another copy of that journal had the boys in it. The true page, his own sum of the dead and the living, was far stronger.
+2. **The picture in the headline must be in the story, and early.** A warder took an arm made of umbrella wire; the story had no arm.
+3. **A page that asks a question answers it, or says that nobody knows.** "At 81 she went looking" needs "she found them" or "we do not know".
+4. **No more than three headlines of the kind "X. Then Y.", and no more than five across the full width in two lines at the top.** Lay all of them on one sheet before a page is drawn.
+5. **Draw the person or the thing at stake, not the setting.** The baby, not the stairs. Things can stand for a person: a hat, a coat, a ring of keys.
+6. **Name everyone the story depends on, and let no ellipsis hide one of them.** If a line cannot be read, print what can be read and say so.
+7. **Two headlines side by side on a spread are read across the fold.** Each page needs a whole sentence, or a different voice.
+8. **A life in dated boxes is a museum panel.** If the headline is a novel in two lines, the page is prose.
+9. **Every issue has one game that a child can play without reading much.**
