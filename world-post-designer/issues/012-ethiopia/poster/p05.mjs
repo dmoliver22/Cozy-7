@@ -4,7 +4,7 @@ import { fol, set, text, note, pic, rule, INK, RED } from '../../../scripts/post
 const A = [
   '“The king is here. Open!” It was eleven at night. Pauline Flad lay behind a curtain with her children. An officer with a sword and a spear pulled it back, searched the house, found nothing, and wished her “be comforted”. “The king may keep his ‘be comforted’ for himself,” she answered.',
   'She had plenty to hide. She ran the prisoners’ secret post, says her son. Letters went out in hollow walking sticks, between the soles of sandals, and round the necks of donkeys, sewn up in leather like charms.',
-  'Emperor Tewodros had written to Queen Victoria and got no answer. So he put her consul in chains, and other Europeans too. Pauline Flad was a nurse. She and her husband, Martin, were missionaries, who wanted to turn the Jews of Ethiopia into Christians.',
+  'The king was Emperor Tewodros. He had written to Queen Victoria and got no answer. So he put her consul in chains, and other Europeans too. Pauline Flad and her husband, Martin, were missionaries, who wanted to turn the Jews of Ethiopia into Christians.',
   'In April 1866 the emperor needed a man to take a letter to London and come back. Nobody comes back for love of me, he said, but Mr Flad will come back for his wife and children. So Flad went, and they were kept. “Shall we ever see each other again?” she asked herself that night.',
   'The people who helped her risked more than she did. Debtera Sahhelu hid a prisoner’s money. When he was caught, he told the king that it was his own. His hands and feet were cut off, and he died. “The Lord will not forget this act of loyalty,” says her diary.',
   'After a year and ten days Flad was back, and the Queen’s answer was no. “You came back into this fire,” the emperor told him, “not for my sake, but for your wife and children.”',
@@ -14,21 +14,22 @@ const A = [
 const B = [
   'In April 1868, after a battle in Ethiopia, a boy of two or three was left on the field alone. His name was Workneh.',
   'His parents had been prisoners in the fortress of Maqdala, like the people in the story next door. How they lost him, nobody knows. A British colonel picked him up and took him along to India.',
-  'The colonel died three years later. A second one, Charles Martin, paid for his schools, and the boy was called Charles Martin too. A report of 1881 must mean him: “an Abyssinian lad, picked up during the war as an orphan baby, to be made the soldiers’ pet”.',
+  'The colonel died three years later. A second one, Charles Martin, paid for his schools, and the boy was called Charles Martin too.',
   'He studied medicine in Lahore and in Scotland, and became a surgeon in Burma. There, in 1896, he read that Ethiopia had beaten an Italian army at Adwa. He made up his mind to go home.',
   'It took three years. After a night of rain an Englishman rode with him to Emperor Menelik’s palace. They laughed and talked about dogs. Then somebody said “Maqdala”, and the emperor looked serious for a few minutes.',
   'He became the emperor’s doctor. He found an uncle, a merchant, and so a family.',
   'In 1935 Italy was about to attack again, and Ethiopia needed somebody to speak for it in London. It sent the child that the British army had carried away.',
 ];
 export default [
-  fol('Ethiopia, 1866 to 1868'),
+  fol('Ethiopia, 1866 to 1935'),
   pic('e05-cane', 176, 18, 50, 447),
   set(['She hid letters', 'in walking sticks,', 'and named her', 'baby Freedom'], 10, 16, 164, 92, 60, { leading: 1.03 }),
   pic('e05-freed', 10, 112, 186, 113.3),
   note('The freed prisoners leave the British camp in April 1868. Mr and Mrs Flad are here somewhere, says the London paper. It does not say which they are.', 10, 227.5, 186, 12, { size: 11.4 }),
-  text(A, 10, 243, 190, 222, 2, { size: 15.2, leading: 1.37, gutter: 7 }),
+  text(A, 10, 242, 190, 211, 2, { size: 15.5, leading: 1.37, gutter: 7 }),
   set(['How does a', 'small child', 'carried off', 'by soldiers', 'come home', 'a surgeon?'], 234, 16, 88, 106, 46, { leading: 1.05 }),
-  text(B, 234, 123, 88, 290, 1, { size: 15.2, leading: 1.37 }),
-  rule(234, 441, 88, { thickness: .3 }),
-  note(['About 25 gold pieces were once sent to the prisoners inside a bamboo cane. Here they are.'], 234, 445, 88, 20, { size: 12.6, weight: 700 }),
+  text(B, 234, 123, 88, 278, 1, { size: 15.5, leading: 1.37 }),
+  set(['“An Abyssinian lad,', 'picked up during the war', 'as an orphan baby,', 'to be made the', 'soldiers’ pet”'], 234, 405, 88, 44, 22, { color: RED, leading: 1.09 }),
+  note('From a missionary’s report of 1881. It must mean him.', 234, 450, 88, 14, { size: 11.4 }),
+  note(['About 25 gold pieces were once sent to the prisoners inside a bamboo cane. They are in the third window of this one.'], 10, 452.5, 164, 12.5, { size: 11.4, weight: 700 }),
 ];

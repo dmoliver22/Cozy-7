@@ -7,7 +7,7 @@ export default [
   head(['This demon was caught', 'to keep babies alive.'], 18, 55, 296, 78, { color: CREAM, leading: 1.0 }),
   pic('e01-demon', 10, 132, 312, 296),
   note('Painted on a prayer scroll in Ethiopia. The story is on page 2.', 112, 123.6, 201, 8, { size: 14.5, weight: 700, color: CREAM, align: 'right' }),
-  set(['The king was dead,', 'and the town was glad.', 'Then he was back.', '[red]Page 4[/]'], 10, 431, 100, 34, 21.5, { leading: 1.08 }),
-  set(['He chose his bride by', 'telegram. She said yes.', 'Then somebody stepped in.', '[red]Page 6[/]'], 117, 431, 100, 34, 21.5, { leading: 1.08 }),
-  set(['She went down to hell,', 'they say, to offer the', 'devil peace.', '[red]Page 8[/]'], 224, 431, 98, 34, 21.5, { leading: 1.08 }),
+  set(['The king was dead,', 'and the town was glad.', 'Then he was back.', '[red]Page 4[/]'], 10, 429, 100, 36, 23.4, { leading: 1.07 }),
+  set(['He chose his bride by', 'telegram. She said yes.', 'Then somebody stepped in.', '[red]Page 6[/]'], 117, 429, 100, 36, 23.4, { leading: 1.07 }),
+  set(['She went down to hell,', 'they say, to offer the', 'devil peace.', '[red]Page 8[/]'], 224, 429, 98, 36, 23.4, { leading: 1.07 }),
 ];

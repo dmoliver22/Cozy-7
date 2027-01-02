@@ -406,3 +406,11 @@ Every tone in a drawing is a mix of the ink and the cream, or the one red. Brown
 4. **Open on the moment the headline names.** Context comes in paragraph three. If the first hundred words could go without loss, they go.
 5. **Count who is speaking.** At least a third of the voices on a page of shorts come from the country itself, not from travellers.
 6. **Seven stops on a map, told well, beat nine.** Every number is joined to its text by a line, and every drawing stands beside its own story.
+
+From the second review (8.1, passed):
+
+7. **When you correct a page, write down first what was good on it, and check afterwards that it is still there.** Three good lines were lost between the two versions of this issue, and one of them was the best in the paper.
+8. **Whatever stands directly above a headline is read as its picture.** Cover everything else and look at the two together.
+9. **Number things in the order in which the eye meets them,** not from north to south.
+10. **No more than two drawn pages in a row.** Break the run with a photograph, a document or a painting, and show a face. Look for the pictures of the second half before the pages are drawn, not after.
+11. **A budget for the paper's habits:** at most four admissions that we do not know something, and no more than half the headlines beginning with He, She or They.

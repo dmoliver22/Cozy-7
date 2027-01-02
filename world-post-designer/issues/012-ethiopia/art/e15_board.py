@@ -21,7 +21,7 @@ o.append(f'<clipPath id="wood">{rr(1.6, 1.6, W - 3.2, H - 3.2, 25.2, INK)}</clip
 for i in range(6):
     for j in range(2):
         x, y = hole(i, j)
-        o += [circ(x, y, 23.4, mix(.84)), circ(x + .5, y + .9, 22.6, CREAM), circ(x, y, 22, INK), shape([(x + 18.5 * math.cos(t), y + 18.5 * math.sin(t)) for t in [math.radians(a) for a in range(20, 161, 7)]] + [(x + 20.6 * math.cos(t), y + 20.6 * math.sin(t) * .9 + 2.2) for t in [math.radians(a) for a in range(158, 21, -7)]], mix(.17))]
+        o += [circ(x, y, 23.4, mix(.84)), circ(x + .5, y + .9, 22.6, CREAM), circ(x, y, 22, INK), circ(x, y, 20.2, mix(.2)), circ(x - 1.1, y - 1.35, 20.2, INK)]
 save('e15-board', W, H, o)
 
 def bean(x, y, a, s=1.0, f=RED):

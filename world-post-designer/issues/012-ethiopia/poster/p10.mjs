@@ -7,11 +7,11 @@ export default [
   set(['“Send me my son;', 'I will send you your son”'], 10, 27, 214, 60, 59, { leading: 1.03 }),
   text(['So two ships came together until they lay side by side, with a boy in each. Oaths had been sworn. Now both boys had to be handed over in the same moment, “neither first nor last, for fear of treachery and deceit”. The mothers were not on board. Nobody says that they ever met.'], 226, 19.5, 96, 72, 1, { size: 15.6, leading: 1.34, hyphens: false }),
   pic('e10-ships', 10, 92, 312, 236),
-  set('Minas is in this one', 73, 119, 110, 11, 24, { color: CREAM }),
+  set('Minas is in this one', 73, 117.5, 110, 11, 24, { color: CREAM }),
   text([
-    'He was a Christian king’s son. In 1539 he was caught by the Muslim army that held most of Ethiopia. Its leader, Imam Ahmad, ordered him and two cousins to be castrated. The cousins were. Minas was spared, because, the chronicle says, God softened the imam’s heart, “and the heart of his wife”. Her name was Bati del Wambara. She had a boy of her own.',
+    'He was a Christian king’s son. In 1539 he was caught by the Muslim army that held most of Ethiopia. Its leader, Imam Ahmad, ordered him and two cousins to be castrated. The cousins were. Minas was spared, because, the chronicle says, God softened the imam’s heart, “and the heart of his wife”. Her name was Bati del Wambara, Del Wambara for short. She had a boy of her own.',
     '“Let us do him good,” the two of them said, “so that the Lord may give our son a good reward.” Later the imam needed soldiers with guns, and he sent Minas to the Turkish pasha in Yemen as a present. On the way a camel ran off with him, and he was lost for six days. In Del Wambara’s house they cried out loud the day he left, “because she looked on him as her son”.',
-  ], 73, 131, 226, 66, 2, { size: 14.6, leading: 1.33, color: CREAM, gutter: 9 }),
+  ], 73, 129.2, 226, 66, 2, { size: 14.6, leading: 1.33, color: CREAM, gutter: 9 }),
   set('Muhammad is in this one', 32, 230, 130, 11, 24, { color: CREAM }),
   text([
     'He was Del Wambara’s eldest. In 1543 the imam was killed in battle. She got away, and her boy did not. The king, who was Minas’s brother, had him guarded in his house and did not harm him.',
@@ -25,5 +25,5 @@ export default [
     'How the other mother met her son, we have not found written down. Our story comes from the Christian court. Even there, it is Del Wambara who saves the boy.',
     'It did not end the war. They say that she would marry again for one price: the head of the king whose men had killed her husband. Emir Nur of Harar went to get it. In 1559 his army killed that king.',
     'So Ethiopia needed a new one. It took his brother Minas, the boy from the first ship.',
-  ], 10, 364, 312, 101, 3, { size: 18, leading: 1.38, gutter: 8 }),
+  ], 10, 364, 312, 84, 3, { size: 18.8, leading: 1.37, gutter: 8 }),
 ];

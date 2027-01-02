@@ -47,3 +47,49 @@
 - **16.** The stamp of Mexico no longer repeats the headline. The farewell names five people of the year. The sources are in plainer words, with years.
 
 The five lessons are in HOUSE-RULES.md, with a sixth about maps.
+
+# What was done after the second review (8.1 out of 10, passed)
+
+## The ten changes
+
+| Asked for | Done |
+|---|---|
+| 1. Page 14: a real photograph of the food | **Not done yet.** No free picture of the right shape can be fetched from here: the files on Wikimedia Commons have to be sent by the owner. A link to one with a CC0 licence goes to the owner at delivery. Until then the drawn plate stays. The greens are drawn again as cooked leaves, and the speckle of the bread fades out softly instead of stopping on a line. So pages 12 to 15 are still four drawn pages in a row. |
+| 2. Pages 8 and 9: start at 1 | Done. Lake Tana is 1, Debre Damo is 2. The deck is the sentence that was offered. "The Anywaa live on both sides of the border" stands with stop 4. |
+| 3. Page 7: the lost line | Done. "On these two pages their faces are 15 centimetres apart. They never got closer." The drawing credit is under the photograph. |
+| 4. Page 16: say what the page is | Done, at the top, under the question: "Twelve papers, twelve countries. The stories do not go out of date: ask for the others where you found this one." |
+| 5. Page 3: Buh | Done the second way. He has his own headline, "This man was the post", and a space below. The folio says seven. We have no scan of the title page of 1894. |
+| 6. Page 5: 120 words out, and a face | Half done. About 45 words went, the report of 1881 left the text and became a line in large type, and the coin caption stands at the bottom left and says "the third window". No portrait of Workneh that we may print was found. |
+| 7. Page 4: the punchline for everybody | Done, and checked against the printed page of 1790. The line about our Australia issue is gone. The church is called Mountain of the Sun again. |
+| 8. Page 6: blood second | Done. The post is the second paragraph, "Some wrote in blood." stands in large red type, and her family comes after it. |
+| 9. Fewer doubts | Done. Eleven are seven now. The four that the reviewer wanted are among them. The other three are short, and each answers a question that a reader would ask. |
+| 10. Page 14: old friends | Done. Bruce comes from page 4 and Pearce from page 3. |
+
+## Wrong, or not safe
+
+- **3, 5, folios:** seven things; 1866 to 1935.
+- **10:** "Bati del Wambara, Del Wambara for short."
+- **11:** "European notes".
+- **15, rule 7:** "stop, and put the beans in your hand into the next hole". Rule 3 says that the turn ends.
+- **16:** the election of 2024 now has its source: press reports, seen only through a search.
+- **Lone words:** most are gone.
+- **The cane, and Abate's cut-out:** both cleaned. His pole is a third thinner.
+- **Ge'ez on pages 2 and 10, and a lawyer for page 12:** neither can be done here. The owner is told both at delivery, in plain words.
+
+## Page by page
+
+- **1.** The three lines are 9% larger. Four lines of a larger size would run into the margin at the foot.
+- **2.** The sentence about another copy is gone; page 16 says that some details are from Budge, 1930. The red marks are twice as thick, and the caption says which piece they belong to. "So people had his name written down, and wore it." is a break in large red type.
+- **4.** Not done: larger body type. There is no room for it without cutting the story.
+- **5.** "The king was Emperor Tewodros."
+- **6.** The red wire runs at chest height now, not through his mouth.
+- **8, 9.** The lantern stands beside its own number. The necklaces are smaller. **Not done:** the rivers. The Blue Nile would run straight through the text of stop 3.
+- **10.** The last block is larger, and its three columns are of nearly the same length.
+- **11.** The quotation is almost one point larger.
+- **12.** The sentence about the new law is gone.
+- **13.** Nothing changed. We found no source that says they were engaged before Beijing.
+- **14.** Kulubi, Christmas and Timkat come first. The shortest day is gone, and Venus has a line of its own.
+- **15.** The gleam in the holes is a plain crescent.
+- **16.** Each name in the farewell carries the number of its issue.
+
+The reviewer's five lessons are in HOUSE-RULES.md.

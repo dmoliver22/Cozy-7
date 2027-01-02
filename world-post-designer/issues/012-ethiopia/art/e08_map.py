@@ -28,14 +28,14 @@ def stretch(a, b):
     c1, c2 = ring[i:j + 1], ring[j:] + ring[1:i + 1]; L = lambda c: sum(math.dist(c[q][:2], c[q + 1][:2]) for q in range(len(c) - 1)); return LineString([pt(*q[:2]) for q in (c1 if L(c1) < L(c2) else c2)])
 for a, b in (((35.25, 5.49), (35.92, 4.62)), ((41.89, 3.98), (47.98, 8.0))):
     s = stretch(a, b); o.append(ln(s, 2.2, INK)); o.append(ln(s, 1.1, CREAM, ' stroke-dasharray="3.2 3.4"')); print('dashed', round(s.length), 'mm')
-P = {1: pt(39.29, 14.37), 2: pt(36.72, 11.95), 3: pt(38.8, 9.8), 4: pt(34.6, 8.25), 5: pt(36.6, 8.2), 6: pt(40.70, 7.75), 7: pt(42.12, 9.31)}      # the second stands on the west shore of the lake
+P = {2: pt(39.29, 14.37), 1: pt(36.72, 11.95), 3: pt(38.8, 9.8), 4: pt(34.6, 8.25), 5: pt(36.6, 8.2), 6: pt(40.70, 7.75), 7: pt(42.12, 9.31)}      # the first stands on the west shore of the lake
 # journeys nobody walked
 def arc(a, b, h, c): mx, my = (a[0] + b[0]) / 2, (a[1] + b[1]) / 2; dx, dy = b[0] - a[0], b[1] - a[1]; L = math.hypot(dx, dy); q = (mx + dy / L * h, my - dx / L * h); return f'<path d="M{a[0]:.1f} {a[1]:.1f} Q{q[0]:.1f} {q[1]:.1f} {b[0]:.1f} {b[1]:.1f}" fill="none" stroke="{c}" stroke-width="1" stroke-linecap="round" stroke-dasharray=".1 2.6"/>'
 o += [arc(P[7], P[6], -12, RED)]
 lead = lambda *p: line(p, .9, RED)
-o += [lead((166, 138.7), P[2]), lead((109, 260.8), P[4]), lead((314, 209.6), P[3]), lead(P[7], (P[7][0], 276.6), (461, 276.6))]
+o += [lead((166, 138.7), P[1]), lead((109, 260.8), P[4]), lead((314, 209.6), P[3]), lead(P[7], (P[7][0], 276.6), (461, 276.6))]
 T = lambda x, y, k, a, items: f'<g transform="translate({x} {y}) rotate({a}) scale({k})">{"".join(items)}</g>'
-# 1 the broken rope, from the top edge into the air, and six feathers
+# 2 the broken rope, from the top edge into the air, and six feathers
 def rope(x, y0, y1, w, col, dark):
     g = [shape([(x - w / 2, y0), (x + w / 2, y0), (x + w / 2, y1), (x - w / 2, y1)], col)]; y = y0 - w
     while y < y1 + w: g.append(curve([(x - w / 2 - .2, y + w * .95), (x - w * .15, y + w * .62), (x + w * .15, y + w * .33), (x + w / 2 + .2, y)], .75, dark)); y += w * .62
@@ -49,7 +49,7 @@ def feather(x, y, L, a):
     for i in range(7): t = -L * (.16 + i * .1); g += [line([(0, t), (L * .085, t - L * .07)], .25, INK), line([(0, t), (-L * .07, t - L * .07)], .25, INK)]
     g.append(line([(0, 0), (0, L * .18)], .8, '#ffffff')); return T(x, y, 1, a, g)
 o += [feather(*q) for q in ((362, 33, 19, 62), (373, 22, 16, -20), (389, 20, 17, 64), (392, 45, 16, -58), (366, 52, 14, 84), (377, 42, 15, 10))]
-# 2 stairs going down, seen from the side, red at the bottom: nothing else is shown of hell
+# 1 stairs going down, seen from the side, red at the bottom: nothing else is shown of hell
 n = 11; sx, sy, tw, rh, th = 142, 12, 8.4, 8.4, 3.4
 for i in range(n):
     k = i / (n - 1); col = '#%02x%02x%02x' % tuple(round(a + (b - a) * k ** 1.3) for a, b in zip((0xfa, 0xf4, 0xe6), (0xB5, 0x12, 0x1B))); x, y = sx + i * tw, sy + i * rh
@@ -64,15 +64,15 @@ for s_ in (-1, 1):
     o += [circ(X - s_ * 1, 182.5, 3.1, 'none', CREAM, .9), circ(X - s_ * 1, 182.5, 1, CREAM)]
 o += [shape([(dx - 18.5, 214), (dx + 18.5, 214), (dx + 18.5, 216.4), (dx - 18.5, 216.4)], INK)]
 # 4 the two necklaces that came up out of the river, large, and no two beads beside each other alike
-bx, by = 84, 385; cols = (RED, CREAM, mix(.55), '#ffffff', RED, mix(.32))
-for q, (rx, ry, n4, r0) in enumerate(((66, 47, 54, 3.5), (47, 31.5, 44, 3.1))):
+bx, by = 84, 388; cols = (RED, CREAM, mix(.55), '#ffffff', RED, mix(.32))
+for q, (rx, ry, n4, r0) in enumerate(((49, 34.5, 54, 2.6), (35, 23, 44, 2.3))):
     for i in range(n4):
         t = -math.pi / 2 + (i + .5) * 2 * math.pi / n4; s1 = (1 + math.sin(t)) / 2; x, y = bx + rx * math.cos(t) * (.55 + .45 * s1 ** .6), by + ry * math.sin(t); r = r0 * (.62 + .5 * s1); c = cols[(i * 5 + q * 2 + (i // 6)) % 6]
         o += [circ(x, y, r, c), circ(x - r * .32, y - r * .36, r * .24, '#ffffff' if c not in ('#ffffff', CREAM) else mix(.6))] + ([circ(x, y, r * .5, 'none', INK, .3)] if (i + q) % 3 == 0 else [])
 # 5 a guard's lantern, still burning
 lan = [curve([(-6, -14), (-5, -22), (0, -25), (5, -22), (6, -14)], .9, INK), shape([(-7.5, -11), (7.5, -11), (4.5, -15.5), (-4.5, -15.5)], INK), shape([(-7.2, -11), (7.2, -11), (7.2, 10), (-7.2, 10)], INK), shape([(-5.7, -9.6), (5.7, -9.6), (5.7, 8.6), (-5.7, 8.6)], '#ffffff'), blob([(0, -6.5), (2.6, -.5), (2.2, 3.6), (0, 5.2), (-2.2, 3.6), (-2.6, -.5)], RED), blob([(0, -1), (1.1, 2), (0, 4.4), (-1.1, 2)], CREAM), shape([(-1.6, 5), (1.6, 5), (1.6, 8.6), (-1.6, 8.6)], INK), line([(0, -9.6), (0, -7.4)], .3, INK), shape([(-8.4, 10), (8.4, 10), (8.4, 12.6), (-8.4, 12.6)], INK)]
 lan += [line([(math.cos(a) * 11.5, -1 + math.sin(a) * 11.5), (math.cos(a) * 15.5, -1 + math.sin(a) * 15.5)], .6, RED) for a in [math.radians(k) for k in (-28, 0, 28, 152, 180, 208)]]
-o.append(T(212, 292, .95, 0, lan))
+o.append(T(293, 261, .55, 0, lan))
 # 6 the rug, its fringe lifting
 def wob(x, y): return x + .9 * math.sin(y * .22), y + 2.3 * math.sin(x * .13 + .6) + .8 * math.sin(x * .31)
 def quad(x0, y0, x1, y1, c): n = 24; e = [(x0 + (x1 - x0) * i / n, y0) for i in range(n + 1)] + [(x1, y0 + (y1 - y0) * i / 8) for i in range(9)] + [(x1 - (x1 - x0) * i / n, y1) for i in range(n + 1)] + [(x0, y1 - (y1 - y0) * i / 8) for i in range(9)]; return shape([wob(*p) for p in e], c)

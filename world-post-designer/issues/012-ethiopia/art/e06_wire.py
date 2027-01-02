@@ -28,7 +28,7 @@ DARK = nd.gaussian_filter(DARK, (P * .32 / .15, .35 / .15))
 # the supper photograph, from Heruy's own book of 1932 (scan 163, Fesseha Atlaw collection): only the tone is set right, the tear stays
 s = Image.open('/tmp/claude-0/s/504754327388/scratchpad/ethiopia/dl-E/heruy_0163_crop.jpg').convert('L').rotate(.5, resample=Image.BICUBIC, fillcolor=255); sw, sh = s.size; s = s.crop((62, 62, 1962, 1352)); g = np.asarray(s, float); g = np.clip((g - 40) / (226 - 40), 0, 1) ** .88; ink = np.array([20, 18, 17.])
 Image.fromarray((ink + (255 - ink) * g[..., None]).clip(0, 255).astype('uint8')).save(out + '/e07-supper.jpg', quality=90); print('supper', s.size, round(s.size[0] / 205 * 25.4), 'dpi at 205 mm, height', round(205 * s.size[1] / s.size[0], 1))
-n = int(H / P); red = int(sys.argv[6]) if len(sys.argv) > 6 else 74; THIN = .22; pages = ([], []); xs = np.arange(0, W + .01, STEP)
+n = int(H / P); red = int(sys.argv[6]) if len(sys.argv) > 6 else 111; THIN = .22; pages = ([], []); xs = np.arange(0, W + .01, STEP)
 for i in range(n):
     y = (i + .5) * P; row = DARK[min(DARK.shape[0] - 1, int(y / .15))]; t = np.interp(xs, np.arange(DARK.shape[1]) * .15, row); th = THIN + (P * .93 - THIN) * t; th[t < .03] = THIN
     for k, (lo, hi) in enumerate(((0, 322), (322, 644))):

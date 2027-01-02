@@ -19,6 +19,7 @@ for t in (.12, .5, .88): c, q = math.cos(math.pi * t), math.sin(math.pi * t); I 
 I.append(curve([(cx - r + (r + 3.6) * math.cos(t), 27 - (r + 3.6) * math.sin(t)) for t in [math.pi * k / 12 for k in range(2, 11)]], 1, '#ffffff'))
 I.append(shape([(cx - half(y), y) for y in ys] + [(cx + half(y), y) for y in reversed(ys)], INK))
 I.append(shape([(cx - half(y) + .85, y) for y in ys] + [(cx + half(y) - .85, y) for y in reversed(ys)], PALE))
+I.append(rect(cx - R + .85, 54, cx + R - .85, 60.5, PALE))             # no seam where the crook meets the straight part
 I.append(shape([(cx - 6.6, 424), (cx + 6.6, 424), (cx + 4.4, 446), (cx - 4.4, 446)], INK)); I.append(shape([(cx - 8.2, 419), (cx + 8.2, 419), (cx + 8.2, 425), (cx - 8.2, 425)], RED))   # the iron foot
 def chamber(y0, y1): r = R - T; return smooth([(cx - r, y0 + 5), (cx - r * .72, y0 + 1.4), (cx, y0), (cx + r * .72, y0 + 1.4), (cx + r, y0 + 5), (cx + r, (y0 + y1) / 2), (cx + r, y1 - 5), (cx + r * .72, y1 - 1.4), (cx, y1), (cx - r * .72, y1 - 1.4), (cx - r, y1 - 5), (cx - r, (y0 + y1) / 2)], 10)
 def roll(y0, y1, w, tilt=0, tie=True, n=0):                            # a letter rolled up: two curled ends, a few lines of writing showing

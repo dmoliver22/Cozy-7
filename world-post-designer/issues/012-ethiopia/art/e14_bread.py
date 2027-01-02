@@ -15,11 +15,14 @@ o.append(f'<g mask="url(#bite)" transform="translate(2.5,3.5)">{circ(C[0], C[1],
 o.append(f'<g mask="url(#bite)">{circ(C[0], C[1], R, CREAM)}{circ(C[0], C[1], R - 1.2, "none", mix(.8), 2.2)}</g>')
 # the bubbles in the bread: thick at the rim, none where the words are
 def quiet(x, y): return (31 < x < 283 and 28 < y < 238) or (66 < x < 246 and y < 258) or (112 < x < 200 and y < 274.5)
+def away(x, y):                                                       # 0 among the words, 1 from 24 mm outside them: the bubbles thin out softly
+    d = min(math.hypot(max(a - x, 0, x - b), max(0, y - c)) for a, b, c in ((33, 281, 238), (68, 244, 258), (114, 198, 274.5)))
+    return min(1, d / 24)
 mounds = [(C[0] + 128 * math.cos(math.radians(a)), C[1] + 128 * math.sin(math.radians(a))) for a in (151, 120.5, 90, 59.5, 29)]
 n = 0; pts = []
 while n < 1500 and len(pts) < 9000:
     a, r = rng.uniform(0, 2 * math.pi), R * math.sqrt(rng.uniform(.2, .985)); x, y = C[0] + r * math.cos(a), C[1] + r * math.sin(a); pts.append(1)
-    if not inside(x, y, 2.4) or quiet(x, y) or not (3 < x < W - 3): continue
+    if not inside(x, y, 2.4) or not (3 < x < W - 3) or rng.random() > away(x, y) ** 1.5: continue
     if any(math.hypot(x - mx, y - my) < 25 for mx, my in mounds): continue
     s = rng.uniform(.45, 1.15); b = rng.uniform(0, math.pi)
     o.append(f'<ellipse cx="{x:.1f}" cy="{y:.1f}" rx="{s * 1.25:.2f}" ry="{s * .8:.2f}" transform="rotate({math.degrees(b):.0f} {x:.1f} {y:.1f})" fill="{mix(rng.choice([.72, .78, .84]))}"/>'); n += 1
@@ -35,7 +38,17 @@ def grains(x, y, r, n, size, cols, seed, long=1.0):
         got.append((u, v)); out.append(f'<ellipse cx="{u:.1f}" cy="{v:.1f}" rx="{size * long:.2f}" ry="{size:.2f}" transform="rotate({g.uniform(0, 180):.0f} {u:.1f} {v:.1f})" fill="{g.choice(cols)}"/>')
     return out
 m = mounds
-o += [heap(*m[0], 23, mix(.2), 1)] + grains(*m[0], 19.5, 150, 1.3, [mix(.38), mix(.3), INK], 1, 2.0)           # greens
+def leaves(x, y, r, n, seed):                                         # greens: cooked leaves lying over each other, crinkled at the edge, each with its veins
+    g = random.Random(seed); out = []
+    for i in range(n):
+        a, q = 2.4 * i + g.uniform(-.3, .3), r * math.sqrt(1 - i / n) * .86; u, v = x + q * math.cos(a), y + q * math.sin(a); L = g.uniform(5.2, 7); w = L * g.uniform(.5, .62); t0 = a + 3.14 + g.uniform(-.9, .9); c, s_ = math.cos(t0), math.sin(t0); bend = g.uniform(-.12, .12); ph = g.uniform(0, 6.3)
+        R_ = lambda p: (u + p[0] * c - (p[1] + bend * p[0] ** 2 / L * 2) * s_, v + p[0] * s_ + (p[1] + bend * p[0] ** 2 / L * 2) * c)
+        P = [(L * math.cos(t) * (1 + .05 * math.sin(7 * t + ph)), w * math.sin(t) * (1 + .11 * math.sin(9 * t + ph))) for t in [k * math.pi / 24 for k in range(48)]]; m_ = g.choice((.05, .1, .16, .22)); vein = mix(m_ + .3)
+        out += [blob([R_(p) for p in P], mix(m_), INK, .45, 4), curve([R_((-L * .95, 0)), R_((0, 0)), R_((L * .85, 0))], .5, vein)]
+        for k in (-.5, -.1, .3):
+            for s2 in (-1, 1): out.append(curve([R_((L * k, 0)), R_((L * (k + .16), s2 * w * .38)), R_((L * (k + .24), s2 * w * .68))], .28, vein))
+    return out
+o += [heap(*m[0], 21.5, INK, 1)] + leaves(*m[0], 19.5, 46, 1)           # greens
 o += [heap(*m[1], 23.5, RED, 2)] + grains(*m[1], 20, 150, 1.25, ['#d8747a', DARK, '#cb4048'], 2)                # red lentils
 o += [heap(*m[2], 24.5, DARK, 3)] + grains(*m[2], 18, 15, 3.6, [RED, '#a81019'], 3, 1.25)                       # a stew, and an egg in it
 ex, ey = m[2]; o += [f'<ellipse cx="{ex - 2}" cy="{ey - 1}" rx="11.5" ry="9" fill="{CREAM}"/>', shape([(ex - 13.5, ey - 1), (ex + 9.5, ey - 1)], 'none'), curve([(ex - 7, ey - 6), (ex - 2, ey - 7.6), (ex + 4, ey - 6)], .7, mix(.8))]
