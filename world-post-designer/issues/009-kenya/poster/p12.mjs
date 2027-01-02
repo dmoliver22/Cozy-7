@@ -23,7 +23,7 @@ export default [
   set(['He tried to give', 'back the keys. They', 'would not take them.'], 186, 353, 136, 38, 33, { leading: 1.04 }),
   text([
     'The Portuguese had lost the fort before. In 1696 an army from Oman sat down outside the walls. At one time no Portuguese was left inside to command. A Swahili prince, Dau of Faza, held the place with seventeen Swahili, four other Africans, a few women and a Portuguese boy of eleven.',
-    'When help came, he held out the keys. The new commander would not take them. The prince had saved the fort, he said, and must keep it.',
+    'When help came, he held out the keys. At first the new commander would not take them. The prince had defended the fort, he said, and must stay its governor.',
     'It held for thirty-three months in all. In December 1698 it fell. By then there were fifteen people inside.',
   ], 186, 392, 136, 63, 2, { size: 12.6, leading: 1.3, gutter: 6 }),
   note('Mombasa in the 1630s, with the fort and its four corners. Drawn for the King of Portugal by Pedro Barreto de Resende. Public Library of Évora. Rice laid out by The World Post.', 186, 456, 136, 9),

@@ -4,7 +4,7 @@ import { fol, head, set, deck, text, note, pic, INK, RED, CREAM } from '../../..
 export default [
   fol('Two minutes. Somebody should sing it.'),
   pic('n04-record', 10, 18, 312, 447),
-  head(['The girls who gave', 'a dead singer hooves.'], 18, 18.5, 296, 70, { color: CREAM, leading: 1.1, maxSize: 76 }),
+  head(['The girls knew only his voice.', 'So they gave him hooves.'], 18, 18.5, 296, 70, { color: CREAM, leading: 1.1, maxSize: 76 }),
   deck('Jimmie Rodgers died in New York in 1933. In 1950 the girls of a village\nin the west of Kenya were still begging him to come and dance.', 18, 80.5, 296, 18, 19, { color: CREAM }),
   set('Chemirocha', 121, 190, 90, 15, 34, { color: RED, align: 'center' }),
   set('Chemutoi Ketienya and Kipsigis girls', 121, 204.5, 90, 8, 14, { align: 'center' }),

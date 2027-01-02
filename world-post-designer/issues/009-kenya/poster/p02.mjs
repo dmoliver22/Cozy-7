@@ -3,18 +3,18 @@
 import { fol, head, text, note, pic, RED } from '../../../scripts/poster-kit.mjs';
 export default [
   fol('Three minutes. Stay to the last line.'),
-  head(['When the police charged,', 'mothers took off their clothes.'], 10, 19, 312, 80, { leading: 1.1, maxSize: 73 }),
-  head('“Shoot me so that you are happy.”', 10, 96, 312, 36, { color: RED }),
-  pic('n02-candles', 10, 134, 312, 186),
-  note('Fifty-two candles, one for each name on the mothers’ list. Drawn by The World Post.', 10, 320.5, 312, 6),
+  head(['When the police charged,', 'mothers took off their clothes.'], 10, 18, 312, 62, { leading: 1.06, maxSize: 73 }),
+  head('“Shoot me so that you are happy.”', 10, 79, 312, 34, { color: RED }),
+  pic('n02-candles', 10, 113, 312, 186),
+  note('Fifty-two candles, one for each name on the mothers’ list. Drawn by The World Post.', 10, 299.8, 312, 6),
   text([
     'Monica Wamwere began to sing. She was standing under a borrowed canopy in Uhuru Park, in the middle of Nairobi, with a dozen or so other women, and when she smiled you could see that most of her front teeth were gone. Round the women sat a ring of young men with their arms locked together. Round the men stood the riot police. It was Tuesday 3 March 1992, and some of the women had not eaten since Friday.',
     'They wanted their sons back. Three mothers had begun it, Monica Wamwere and two others. Their sons were charged with treason and might hang.',
-    'On the Friday they had gone to the Attorney General about fifty-two prisoners. He told them to go home and wait. They walked to the park, sat down and stopped eating. When it got dark they lit a candle for each prisoner. People came just to stare, said Wangari Maathai, who sat with them: “Look at this bunch of crazy women who are sleeping outside!” Then the strangers began to stand up, one after another, and tell what had been done to them in the cells.',
+    'On the Friday they had gone to the Attorney General about fifty-two prisoners. He told them to go home and wait. They walked to the park, sat down and stopped eating. When it got dark they lit a candle for each prisoner. People came just to stare, said Wangari Maathai, who sat with them: “Look at this bunch of crazy women who are sleeping outside!” Then the strangers began, one after another, to tell what had been done to them in the cells.',
     'On the Tuesday the police charged. Tear gas came into the tent. Even the government’s own news agency reported that a policeman had hit one of the women with a baton. The ring of men fell back on top of the women. Wangari Maathai, who would one day win the Nobel Peace Prize, was taken to hospital, unconscious. And some of the mothers took off their clothes.',
     'Among the Kikuyu, when an old woman bares herself in anger at a man who has wronged her, she lays a terrible curse on him. The policemen covered their faces, the newspapers said, and fell back.',
-    'One mother of seventy was exhausted and half dressed. Two policemen had their guns on her. She put up both her hands in a victory sign. “Shoot me so that you are happy,” she shouted. The will to justice, she told them, breaks even the sturdiest bow.',
+    'One mother of seventy was exhausted and half dressed. Two policemen had their guns on her. She put up both her hands in a victory sign. “Shoot me so that you are happy,” she shouted in Kikuyu. The will to justice, she told them, breaks even the sturdiest bow.',
     'A clergyman told the papers that it was “immoral and shameful”. Late that night armed policewomen took the women away, and the police sent them home, far from Nairobi. Within days they were back, in the basement of the cathedral beside the park. When the High Court ruled against their sons they chained their hands together, and Maathai’s with them, and led a huge procession through the streets. The protest went on for almost eleven months.',
     'In June some of the prisoners came out. The three mothers who had started it were still waiting. On 19 January 1993, without any warning, the state dropped its case, and their sons were free. One of them, Rumba Kinuthia, was ill in hospital, where he had been chained to the bed every night. They took off the chain.',
-  ], 10, 329, 312, 136, 4, { size: 13.1, leading: 1.31 }),
+  ], 10, 308, 312, 157, 4, { size: 14.2, leading: 1.31 }),
 ];

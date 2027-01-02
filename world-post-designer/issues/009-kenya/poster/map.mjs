@@ -1,18 +1,24 @@
-// Pages 8 and 9: one map across the fold. The small line at the top left and every label are one sentence: "This is where … a lion fought a station". Places and wording: art/n08_places.json;
-// drawing: art/n08_map.py. The cave (3.6786 S, 39.7358 E) and Migingo: en.wikipedia.org, read 30 December 2026. The border note: research_notes/I and V2 (Ilemi Triangle, 1914 and 1938 lines, the Court's judgment of 12 October 2021, Migingo).
-import fs from 'fs';
-import { fol, head, set, deck, note, pic, CREAM, INK } from '../../../scripts/poster-kit.mjs';
-const { stories } = JSON.parse(fs.readFileSync(new URL('../art/n08_places.json', import.meta.url)));
-export const map = (page) => {
-  const ox = page === 8 ? 10 : -322, mine = stories.filter((s) => (s.disc[0] < 322) === (page === 8));
-  const out = [fol(page === 8 ? 'Pin it up.' : 'Every place is real.'), pic(page === 8 ? 'n08-map' : 'n09-map', page === 8 ? 10 : 0, 18, 322, 447, { fold: true })];
-  for (const s of mine) {
-    const n = s.t.split('\n').length, x = s.disc[0] + ox, y = s.disc[1] + 18, w = s.side === 'l' ? Math.min(96, x - 9 - 11) : 96;
-    out.push(set(s.t, s.side === 'l' ? x - 9 - w : x + 9, y - (n === 1 ? 5.2 : 10.2), w, n === 1 ? 12 : 23, 26, { leading: 1.07, align: s.side === 'l' ? 'right' : 'left', color: s.dark ? CREAM : INK }));
-  }
-  if (page === 8) out.push(set(['This is', 'where …'], 18, 24, 100, 40, 52, { color: CREAM, leading: 0.98 }));
-  else out.push(deck('Start at Mombasa.\nFollow the railway to the lion.', 71, 428, 130, 20, 21, { color: CREAM }), set(['It all', 'happened', 'here.'], 168, 20, 150, 112, 94, { color: CREAM, align: 'right', leading: 1.05 }),
-    deck('Follow a line.\nThe number is the page.', 160, 101, 80, 20, 21, { color: CREAM, align: 'right' }),
-    note('Borders are shown as they are run on the ground. Kenya runs the Ilemi Triangle, and South Sudan claims it. The dotted line at sea was set by the International Court of Justice in 2021. In Lake Victoria the border follows islands named in a British order of 1926; Kenya and Uganda have quarrelled over the tiny island of Migingo. This map takes no side. Map: The World Post. Frontiers and lakes: Natural Earth. Places and heights: GeoNames, CC BY 4.0.', 224, 429, 90, 34, { color: CREAM }));
-  return out;
-};
+// Pages 8 and 9: one map across the fold, and six things that happened along the railway from Mombasa to Lake Victoria. Places: art/n08_places.json; drawing: art/n08_map.py.
+// Sources, all read: J. H. Patterson, The Man-Eaters of Tsavo, 1907 (Project Gutenberg 3810): the masons' plot, chapter 5, 6 September 1898, and the bowl, 30 January 1899; Ryall at Kimaa, 6 June 1900. C. H. Stigand, The Land of Zinj, 1913, pp. 186-190: Changamwe and Voi.
+// Sir Charles Eliot, The East Africa Protectorate, 1905: wires and giraffes, pp. 262-263; the Nandi, pp. 146-147 and the railway chapter. Each is told as its writer told it. Not said: that the Nandi meant no resistance (only Eliot says so).
+// The cave and Migingo: en.wikipedia.org, read 30 December 2026. The border note: research_notes/I and V2 (Ilemi Triangle, 1914 and 1938 lines, the Court's judgment of 12 October 2021, Migingo).
+import { fol, set, text, note, pic, CREAM } from '../../../scripts/poster-kit.mjs';
+const S = (lines, where, t, x, y, w, size, n, h) => [set(lines, x, y, w, lines.length * size * .395 + 3, size, { color: CREAM, leading: 1.07 }),
+  text([t], x, y + lines.length * size * .3775 + 3, w, h, n, { size: 14.4, leading: 1.32, gap: 0, gutter: 6, indent: false, color: CREAM })];
+export const map = (page) => page === 8 ? [
+  fol('Pin it up.'), pic('n08-map', 10, 18, 322, 447, { fold: true }),
+  set(['Six stops on', 'the line to', 'the lake'], 18, 23, 100, 54, 44, { color: CREAM, leading: 1.05 }),
+  note('Start at Mombasa, on the right.', 18, 73, 90, 7, { size: 12, color: CREAM }),
+  ...S(['The women wore', 'the telegraph.'], '', 'Near the lake the wire and the bolts kept vanishing. The women of the Nandi wore the wire, said Sir Charles Eliot, who ran the country, and the men had found that a railway bolt made a weapon. Imagine a line in Europe, he wrote, with wires of pearls and rails of sporting guns. Soldiers were sent.', 18, 122, 92, 29, 1, 64),
+  ...S(['Why the telegraph was down: giraffes.'], '', 'On the plains near Nairobi, the telegraph men complained, giraffes walked through the line. They made no allowance for the length of their necks. Monkeys used the wires as swings.', 18, 358, 140, 25, 1, 30),
+  ...S(['They signed a plan to kill the engineer', 'and blame a lion.'], '', 'Tsavo, 1898. Many of J. H. Patterson’s masons could not cut stone, so he paid them by the piece. One night they agreed, with fingermarks on a strip of paper: kill him at the quarry, and say that a lion ate him. One of them crept in and told him. He went all the same. They closed in with crowbars and hammers. He jumped on a rock and made a speech. By January he had shot two lions that really were eating the workmen. They gave him a silver bowl.', 18, 397, 190, 27, 2, 42),
+] : [
+  fol('Every stop is real.'), pic('n09-map', 0, 18, 322, 447, { fold: true }),
+  set(['They took the', 'lion’s eyes for', 'glow-worms.'], 128, 21, 190, 92, 80, { color: CREAM, align: 'right', leading: 1.04 }),
+  text(['Kimaa, 6 June 1900. It was the lion of page 3, the one that fought the station. Ryall, a superintendent of police, had his carriage put on a siding, and sat up with two friends to shoot it. They saw only two glow-worms, very bright and steady. So they lay down, one of them on the floor.',
+    'The carriage stood a little crooked. The lion pushed the sliding door open and climbed in. Its weight tipped the floor, and the door slid shut behind it. It stood on the man on the floor to reach Ryall. The third man jumped on its back to get out. Then it broke through a window, and took Ryall with it.',
+    'J. H. Patterson, who tells it, had dined with him in that carriage a few months before.'], 176, 116, 142, 116, 1, { size: 16, leading: 1.33, gap: .2, color: CREAM }),
+  ...S(['One dinner. “A true artist,”', 'wrote one guest. “Such', 'filth,” wrote another.'], '', 'At Voi the train stopped for dinner. The cook was an artist, said the complaint book. Never, except on German ships, had he tasted such filth, said a member of the same party. Over this dinner, thought C. H. Stigand, friendships must have broken, and marriages. What he noticed was the garlic.', 218, 282, 100, 26, 1, 62),
+  ...S(['He ran after the train,', 'taking care not', 'to catch it.'], '', 'Changamwe, the first stop, about 1910. The guard and the station master went on with their quarrel from the last trip, and everybody bought oranges. The orange man took a rupee and went to find change. When the train left he was running behind it with the money, a little too slowly. Then a signal stopped the train.', 99, 374, 108, 28, 1, 56),
+  note('Borders are shown as they were run on the ground in 2027. Kenya ran the Ilemi Triangle, and South Sudan claimed it. The dotted line at sea was set by the International Court of Justice in 2021. The border in Lake Victoria, not drawn here, follows islands named in a British order of 1926; Kenya and Uganda have quarrelled over the tiny island of Migingo. This map takes no side. Map: The World Post. Frontiers and lakes: Natural Earth. Places and heights: GeoNames, CC BY 4.0.', 224, 429, 90, 34, { color: CREAM }),
+];
