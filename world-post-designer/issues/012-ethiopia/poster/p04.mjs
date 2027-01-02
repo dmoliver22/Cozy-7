@@ -18,5 +18,5 @@ export default [
   note(['Last month we tore this page off just before the queen’s answer. Here is the rest of it. In 1790 “I doubt so” meant “I suspect so”, and the long f is an s.'], 163, 94, 148, 26, { size: 13.8, color: CREAM }),
   text(T, 18, 150, 296, 150, 3, { size: 15.4, leading: 1.375, color: CREAM, gutter: 8 }),
   pic('e04-mirrors', 10, 303, 312, 162),
-  note(['The church’s name meant Mountain of the Sun. All 380 mirrors are here.'], 18, 304, 58, 26, { size: 13.8, color: CREAM }),
+  note(['The church’s name meant Mountain of the Sun. All 380 mirrors are here.'], 18, 298, 72, 30, { size: 13.8, color: CREAM }),
 ];

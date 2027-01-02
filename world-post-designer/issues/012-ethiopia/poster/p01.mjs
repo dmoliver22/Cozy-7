@@ -8,5 +8,5 @@ export default [
   pic('e01-demon', 10, 127, 312, 301),
   set(['The king searched the', 'whole kingdom for a', 'woman. She was sitting', 'beside him. [red]Page 4[/]'], 10, 431, 100, 34, 21.5, { leading: 1.08 }),
   set(['He chose her by', 'telegram. She said yes.', 'They never met.', '[red]Page 6[/]'], 117, 431, 100, 34, 21.5, { leading: 1.08 }),
-  set(['She went to hell to', 'make peace with', 'the devil.', '[red]Page 8[/]'], 224, 431, 98, 34, 21.5, { leading: 1.08 }),
+  set(['She went to hell', 'to make peace.', '[red]Page 8[/]'], 224, 431, 98, 34, 21.5, { leading: 1.08 }),
 ];
