@@ -8,11 +8,11 @@ export default [
   fol('Four finals and a wedding, 2004 to 2008'),
   pic('e13-track', 10, 18, 312, 447),
   ...[['Athens', '2004', '4.29'], ['Helsinki', '2005', '0.54'], ['Osaka', '2007', '3.13'], ['Beijing', '2008', '1.60']].flatMap(([a, b, c], i) => [
-    note([a, b], x0 + i * L + .4, 181, L - .8, 13, { size: 10, weight: 700, color: CREAM, align: 'center', leading: 1.25 }),
+    note([a, b], x0 + i * L - (i === 3 ? 0 : .6), 180.5, i === 3 ? L : L + 1.2, 14, { size: 11, weight: 700, color: CREAM, align: 'center', leading: 1.25 }),
     note([c, 'sec'], x0 + i * L + .4, 352, L - .8, 15, { size: 12.5, weight: 700, color: CREAM, align: 'center', leading: 1.25 }),
   ]),
-  note('Sileshi', 10 + L + .4, 291, L - .8, 7, { size: 9.2, weight: 700, color: CREAM, align: 'center' }),
-  note('Tirunesh', 10 + 2 * L + .4, 291, L - .8, 7, { size: 9.2, weight: 700, color: CREAM, align: 'center' }),
+  note('Sileshi', 10 + L - .6, 289.5, L, 7, { size: 11, weight: 700, color: CREAM, align: 'center' }),
+  note('Tirunesh', 10 + 2 * L - 1, 289.5, L + 1.6, 7, { size: 11, weight: 700, color: CREAM, align: 'center' }),
   set(['He came', 'second', 'four times.', 'Then he', 'married the', 'champion.'], 84, 98, 164, 128, 57, { align: 'center', leading: 1.03 }),
   text([
     'Sileshi Sihine ran the 10,000 metres for Ethiopia. In four great finals, two Olympics and two World Championships, he lost to the same man, Kenenisa Bekele. That is forty kilometres of running. Add up all the time he lost by, and it comes to 9.56 seconds.',

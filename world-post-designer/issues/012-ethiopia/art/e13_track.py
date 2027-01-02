@@ -9,6 +9,8 @@ rect = lambda x, y, w, h, f: shape([(x, y), (x + w, y), (x + w, y + h), (x, y + 
 o += [rect(0, 0, W, H, RED)]
 o += [f'<rect x="{d}" y="{d}" width="{W - 2 * d}" height="{H - 2 * d}" rx="{R0 + 68 - d}" fill="none" stroke="{CREAM}" stroke-width=".9"/>' for d in (L * .06, L, L * 2, L * 3)]
 o += [f'<rect x="68" y="68" width="{W - 136}" height="{H - 136}" rx="{R0}" fill="{CREAM}"/>']
+# gaps in the lane lines for the names, so that no letter touches a line (picture coordinates: page x - 10, y - 18)
+o += [rect(W - 67.2, 161, 66.8, 15, RED), rect(18, 271, 35.5, 8, RED)]
 # the finish on the right: a chequered line across the four lanes
 fy = 196; x0 = W - 68
 for i in range(17):

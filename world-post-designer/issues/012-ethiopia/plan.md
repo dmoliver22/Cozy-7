@@ -29,3 +29,9 @@ The four promises on Australia's page 16: the king who feared one name (p 4); th
 - **Respect:** the war of 1529-43 from both sides, and we say that our account comes from one court. Tewodros and the captives, both sides. Beta Israel, Oromo. No flag, no lion of Judah, no tabot, no money drawn. Maps: borders as commonly shown, dashed where not settled, no side taken. Prayer scroll, never "magic".
 - **Left in reserve:** the sixty-four (a third page about captives would be one too many), Gorgoryos and Ludolf, Ras Imru's house, Senedu Gebru, the man who ate seventy-eight people, the king of Kafa.
 - **No layout from issues 005 to 011:** checked against thumbnails of each.
+
+## Changed while building (2 January 2027)
+
+- **No Issue 013.** The user decided that twelve issues are the year's subscription. Page 16 is therefore a finale and not "next month": a sheet of twelve stamps, one for each country, with the line that made people read it; then the answers and the sources. The Brazil notes (research_notes/N) stay on file, unused.
+- Page 13 became a running track seen from above: the four gaps are drawn to scale (25 mm to a second) and add up to 9.56 seconds. Page 15 is white, with a wooden board, because pages 14 and 15 lie side by side.
+- Page 11's mountains are NASA's photograph of the Semien from the Space Station; page 14's bread is drawn.

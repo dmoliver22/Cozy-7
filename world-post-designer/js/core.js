@@ -90,7 +90,10 @@ window.WP = window.WP || {};
       files: { poster: 'issues/010-china/issue-010-china-poster.json' } },
     { key: '011-australia', title: 'Issue 011 · Australia', edition: 'australia',
       note: 'The third new country in the Poster design. An Aboriginal soldier whose skull was measured for science, and who had already read the books; a jailer who carried a convict’s baby 700 miles to give it back to her; two ship’s boys left on two islands; a diver who walked through a drowned gold mine; nine stories of how the coast was made, on a map of the land that the sea took; a star that vanished and is coming back; a last page written in an iron tank; the thousand people who came when a chief called; and a captain’s two families, one on each side of the sea. The pictures are old photographs, prints and documents, or drawn for the issue, each credited on its page. Only page 14’s month ahead, November and December 2027, is dated.',
-      files: { poster: 'issues/011-australia/issue-011-australia-poster.json' } }
+      files: { poster: 'issues/011-australia/issue-011-australia-poster.json' } },
+    { key: '012-ethiopia', title: 'Issue 012 · Ethiopia', edition: 'ethiopia',
+      note: 'The last of the twelve, in the Poster design. A demon caught on a strip of skin to keep babies alive; a prayer at its real size with one woman’s name written over another’s; a queen, a torn page and 380 mirrors; letters in walking sticks and a baby named Freedom; the long story of a couple who chose each other by telegram and never met; a map of nine arrivals by serpent, flying rug and six wings; two mothers, two ships and two boys; the saint who sang on with a spear in his foot; the waitress, the lift and the porter; a runner who lost four finals by 9.56 seconds in all; a flat bread as wide as the page; a board to play on; and a sheet of twelve stamps, one for each country of the year.',
+      files: { poster: 'issues/012-ethiopia/issue-012-ethiopia-poster.json' } }
   ];
 
   WP.ACCENT_PRESETS = WP.EDITIONS.map((e) => ({ name: `${e.color} (${e.name})`, hex: e.accent }))
