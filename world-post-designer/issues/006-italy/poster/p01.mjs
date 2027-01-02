@@ -2,7 +2,7 @@ import { set, note, pic, rule, INK, RED } from '../../../scripts/poster-kit.mjs'
 // Angela Casella, June 1989. l'Unità, 13 June 1989, p. 7 (the interview) and 15 June 1989, pp. 1 and 7 (the chain and the padlock). Notes: research_notes/new-look/A, story 1. The chain is drawn for this issue: art/n01_chain.py.
 // Not to say: that her protest freed him; any size of the chain.
 export default [
-  ['masthead', { x: 10, y: 10, w: 312, h: 45, left: 'Issue 6. True stories you will not have heard, from one country at a time', right: '' }],
+  ['masthead', { x: 10, y: 10, w: 312, h: 45 }],
   pic('n01-chain', 10, 55.5, 312, 342), rule(10, 54.6, 312, { thickness: 2.2 }),
   set(['She hoped her', 'kidnapped son', 'hated her.'], 51, 84, 230, 112, 93, { align: 'center', leading: 1.05 }),
   set(['It might keep him alive.'], 61, 194, 210, 18, 42, { align: 'center', color: RED }),

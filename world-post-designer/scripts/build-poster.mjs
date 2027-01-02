@@ -36,7 +36,8 @@ try {
   await page.waitForFunction(() => window.WP && WP.editor && WP.editor.state.issue);
   const r = await page.evaluate(async ([pages, meta, key, rev]) => {
     const issue = WP.defaultIssue('broadsheet', 'poster'); WP.applyEdition(issue, meta.edition); issue.price = meta.price;
-    await WP.loadDesignFonts(issue); await document.fonts.ready;
+    const faces = WP.designOf(issue).load || []; for (let k = 0; k < 3 && faces.some((f) => !document.fonts.check(f)); k++) await WP.loadDesignFonts(issue);
+    await document.fonts.ready; const lost = faces.filter((f) => !document.fonts.check(f)); // a face that did not load is set in Times and fits nowhere
     for (const spec of pages) {
       const blocks = [];
       for (const [type, over] of spec || [['folio', { x: 10, y: 10, w: 312, h: 7 }]]) {
@@ -87,7 +88,7 @@ try {
     });
     const box = []; // boxes cut: pictures whose frame changes their shape
     issue.pages.forEach((p, pi) => p.blocks.forEach((b) => { if (b.type === 'image' && b.src && b.fit !== 'contain' && !b.crop) { const k = (b.naturalW / b.naturalH) / (b.w / b.h); if (Math.abs(k - 1) > 0.025) box.push(`p${pi + 1} ${b.src.split('/').pop()} shape ${k.toFixed(2)}`); } }));
-    return { issue, pf: pf.filter((i) => i.level !== 'info').map((i) => `${i.level} p${(i.page ?? -1) + 1} ${i.msg}` + (i.blockId ? ` «${String((issue.pages[i.page]?.blocks.find((b) => b.id === i.blockId) || {}).text || '').slice(0, 44).replace(/\n/g, ' / ')}»` : '')), fills, box, over, touch };
+    return { issue, lost, pf: pf.filter((i) => i.level !== 'info').map((i) => `${i.level} p${(i.page ?? -1) + 1} ${i.msg}` + (i.blockId ? ` «${String((issue.pages[i.page]?.blocks.find((b) => b.id === i.blockId) || {}).text || '').slice(0, 44).replace(/\n/g, ' / ')}»` : '')), fills, box, over, touch };
   }, [pages, meta, key, new Date().toISOString().replace(/\.\d{3}Z$/, 'Z')]);
   const out = path.join(dir, `issue-${key}-poster.json`);
   fs.writeFileSync(out, JSON.stringify(r.issue, null, 1));
@@ -101,6 +102,7 @@ try {
   fs.mkdirSync(PROOFS, { recursive: true });
   const sheets = await page.$$('#print-root .sheet');
   for (let i = 0; i < sheets.length; i++) if (!want || want.includes(i + 1)) await sheets[i].screenshot({ path: path.join(PROOFS, `p${String(i + 1).padStart(2, '0')}.png`) });
+  r.lost.forEach((f) => errors.push('TYPEFACE NOT LOADED: ' + f));
   if (errors.length) console.log('page errors:', JSON.stringify(errors.slice(0, 8)));
   console.log(problems + errors.length ? `PROBLEMS: ${problems + errors.length}` : 'CLEAN');
 } finally { await browser.close(); srv.kill(); }

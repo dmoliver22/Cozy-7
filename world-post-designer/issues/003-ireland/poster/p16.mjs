@@ -34,7 +34,7 @@ export default [
   note('An army short of gunpowder, about 1521', 110, 325, 101, 6, { size: 10.6 }),
   set('They weighed the butterflies by hanging stones on the branch in their place.', 221, 296, 101, 30, 24, { leading: 1.07 }),
   note('In the forest of the monarchs, 1976', 221, 325, 101, 6, { size: 10.6 }),
-  text(['Then Iceland, Italy, Peru, India, Kenya and China. Ask for the next one where you found this one.'], 110, 332.5, 212, 7, 1, { size: 13, leading: 1.31, gap: 0, indent: false }),
+  text(['After Mexico: Iceland, Italy, Peru, India, Kenya, China, Australia, Ethiopia. Ask where you found this one.'], 110, 332.5, 212, 7, 1, { size: 13, leading: 1.31, gap: 0, indent: false }),
   rule(10, 342, 312, { weight: .6 }),
   set(['How we know'], 10, 344, 74, 13, 29, { leading: 1.0 }),
   text(['Every story comes from a record that you can look up. Where a record gives only one side, we say so.'], 89.33, 346.5, 232.67, 8, 1, { size: 13, leading: 1.27, gap: 0, indent: false, hyphens: false }),

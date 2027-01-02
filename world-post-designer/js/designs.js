@@ -35,7 +35,7 @@ window.WP = window.WP || {};
       smallcaps: false, front: 'monumental', map: 'spread',
       sectionStyles: { default: 'underline', banner: 'banner', underline: 'underline' },
       blocks: {
-        masthead: { style: 'poster', title: 'The World Post', titleSize: 110, left: 'True stories you will not have heard, from one country at a time', right: 'Issue {issueN}', tagline: '' },
+        masthead: { style: 'poster', title: 'The World Post', titleSize: 110, left: 'Issue {issueN}. True stories you will not have heard, from one country at a time', right: '', tagline: '' },
         sectionhead: { style: 'underline', font: 'label', color: 'ink' },
         folio: { style: 'poster', rule: 'top', left: 'The World Post', center: '', right: '{Destination} {page}', size: 8.4 },
         headline: { font: 'headline', weight: 700, leading: 0.92, fit: true },

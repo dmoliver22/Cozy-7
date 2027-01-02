@@ -35,7 +35,7 @@ export default [
   text(['Dublin, 21 November 1920. The match was about ten minutes old, and Thomas Ryan was going to take a free kick, when the shooting began. He told it in his own words thirty-two years later. The rest is in Issue 3.'], 102, 308, 212, 22, 2, { size: 14.4, leading: 1.3, gap: 0, indent: false, color: WHITE, gutter: 8, hyphens: false }),
   head('Ireland', 94, 338, 108, 46, {}),
   set('Issue 3', 94, 379, 108, 12, 27, { color: RED }),
-  text(['Sixteen big pages of true stories, with a map to pin up. After Ireland come Mexico, Iceland, Italy, Peru, India, Kenya and China. Every issue is made to be kept. Ask for the next one where you found this one.'], 94, 393, 102, 46, 1, { size: 14, leading: 1.31, indent: false }),
+  text(['Sixteen big pages of true stories, with a map to pin up. After Ireland come Mexico, Iceland, Italy, Peru, India, Kenya, China, Australia and Ethiopia. Every issue is made to be kept. Ask for the next one where you found this one.'], 94, 393, 102, 46, 1, { size: 14, leading: 1.31, indent: false }),
   note('ALSO NEXT MONTH', 210, 341, 112, 6, { color: RED, size: 10 }),
   set(['How do you prove', 'that you are seventy?', 'You remember a storm.'], 210, 346, 112, 40, 33, { leading: 1.06, color: RED }),
   set('“I have no knowledge whatever where these jewels are. I only wish I knew.”', 210, 389, 112, 26, 22, { leading: 1.07 }),

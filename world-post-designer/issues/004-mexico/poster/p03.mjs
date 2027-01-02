@@ -19,7 +19,7 @@ const SHORT = [
 export default [
   fol('Six short ones, all true'),
   pic('m03-peralta', 10, 17, 136, 166),
-  set(['They were married', 'for forty-five minutes.', 'He mourned her', 'for eighteen years.'], 153, 18, 169, 76, 49.5, { leading: 1.02 }),
+  set(['They were married', 'for forty-five minutes.', 'He mourned her', 'for eighteen years.'], 153, 17, 169, 77, 48, { leading: 1.05 }),
   text(['Hotel Iturbide, Mazatlán, 30 August 1883, half past nine in the morning. Ángela Peralta, 38, is being married, too ill, says the register, to sign. Some doubt that she knew. As a child she had no piano, and practised on the edge of a table. At 16 she sang opera at La Scala in Milan. They called her the Mexican Nightingale.',
     'Eight days ago her company of thirty-eight landed in a town with yellow fever. Thirty-five of them will catch it.',
     'The bridegroom is her manager, Julián Montiel. He had printed a book of her own music. She was fond of the name that the world had given her, she wrote in it, “not out of pride, but for the tears it has cost me”.',

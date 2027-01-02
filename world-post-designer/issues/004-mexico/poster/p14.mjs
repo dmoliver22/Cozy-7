@@ -19,7 +19,7 @@ export default [
     'A cod is a pod. Achiote dyes it red. Grind it in very hot water till it has “risen to a scum”, he says, “and so drinke it by sups”.'], 10, 434, 204, 31, 2, { ...T, size: 13.2, leading: 1.28, hyphens: false }),
   flood(221.5, 319, .28, 145, INK),
   note('APRIL AND MAY 2027', 229, 319, 93, 6, { color: RED, size: 10.6 }),
-  set(['The day with', 'no shadow'], 229, 324.5, 93, 28, 36, { leading: 1.0 }),
+  set(['The day with', 'no shadow'], 229, 323.5, 93, 30, 36, { leading: 1.07 }),
   text(['Between the tropics, twice a year, the sun stands straight overhead. It never does in London or New York.', 'Stand a bottle in the sun on this day, at this minute by the local clock, and its shadow is gone. The king on page 9 had asked his towns to look for it.'], 229, 354, 93, 57, 1, { size: 15.4, leading: 1.33, gap: .3, indent: false, hyphens: false }),
   ...DAYS.flatMap(([a, b, c], i) => { const y = 412 + i * 7.5, k = { size: 15.4, leading: 1.1, gap: 0, indent: false, hyphens: false }; return [text([a], 229, y, 27, 7, 1, { ...k, color: RED }), text([b], 257, y, 48, 7, 1, k), text([c], 306.5, y, 15.4, 7, 1, k)]; }),
 ];

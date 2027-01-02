@@ -4,7 +4,7 @@ import { fol, flood, head, set, text, note, pic, RED, INK, CREAM, WHITE } from '
 export default [
   fol('On the strikers’ doors'),
   flood(10, 18, 312, 447, RED),
-  set(['Thirty thousand', 'people stopped paying', 'rent, and it began', 'with a mattress.'], 20, 23, 300, 114, 81, { color: WHITE, leading: .98 }),
+  set(['Thirty thousand', 'people stopped paying', 'rent, and it began', 'with a mattress.'], 20, 22, 300, 120, 81, { color: WHITE, leading: 1.03 }),
   pic('m10-heap', 17, 138, 296, 156),
   // the card
   flood(217, 153, 96, 56, INK), flood(215, 151, 96, 56, CREAM, { stroke: INK, strokeWidth: 1.2 }), flood(217.6, 153.6, 90.8, 50.8, 'none', { stroke: INK, strokeWidth: .4 }),

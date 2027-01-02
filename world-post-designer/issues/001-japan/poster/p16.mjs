@@ -28,7 +28,7 @@ export default [
   note('From the rubbish heaps of Oxyrhynchus. Translated by the two men who dug it up, B. P. Grenfell and A. S. Hunt, 1898. The question mark is theirs. What his father did, nobody knows.', 10, 277.5 - D, 312, 5, { size: 9.4 }),
   head('Egypt', 10, 286 - D, 132, 62, {}),
   set('Issue 2', 10, 350 - D, 132, 12, 27, { color: RED }),
-  text(['Sixteen big pages of true stories, with a map to pin up. After Egypt come Ireland, Mexico, Iceland, Italy, Peru, India, Kenya and China. Every issue is made to be kept. Ask for the next one where you found this one.'], 10, 364 - D, 132, 32, 1, { size: 14, leading: 1.31 }),
+  text(['Sixteen big pages of true stories, with a map to pin up. After Egypt come Ireland, Mexico, Iceland, Italy, Peru, India, Kenya, China, Australia and Ethiopia. Every issue is made to be kept. Ask for the next one where you found this one.'], 10, 364 - D, 132, 32, 1, { size: 14, leading: 1.31 }),
   note('ALSO NEXT MONTH', 154, 288 - D, 100, 6, { color: RED, size: 10 }),
   set('You are invited to dinner tomorrow. The table belongs to a god.', 154, 295 - D, 168, 32, 27, { leading: 1.08 }),
   set('The war lasted six days. It left fourteen ships in a lake for eight years.', 154, 328 - D, 168, 32, 27, { leading: 1.08, color: RED }),

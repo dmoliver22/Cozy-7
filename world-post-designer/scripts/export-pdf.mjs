@@ -55,6 +55,8 @@ try {
   await page.addInitScript((data) => { window.__WP_PRINT_ISSUE__ = data; }, issue);
   await page.goto(indexUrl);
   await page.waitForSelector('html[data-print-ready="1"]', { timeout: 120000 });
+  const lost = await page.evaluate((d) => (WP.designOf(d).load || []).filter((f) => !document.fonts.check(f)), issue);
+  if (lost.length) { console.error('Typefaces not loaded, nothing exported: ' + lost.join('; ')); process.exitCode = 1; throw new Error('typefaces'); }
   const n = await page.locator('#print-root .sheet').count();
 
   let pdf = await page.pdf({ width: `${f.w}mm`, height: `${f.h}mm`, printBackground: true, preferCSSPageSize: true, margin: { top: 0, right: 0, bottom: 0, left: 0 } });

@@ -37,7 +37,7 @@ export default [
   set(['They searched the house', 'for the general’s wife.', 'Someone in a priest’s', 'hat watched.'], 224, 191, 92, 46, 24.6, { color: WHITE, leading: 1.08 }),
   text(['Arequipa, 1834. A mob is hunting Francisca Zubiaga. The one under the hat looks on, with the greatest coolness.'], 224, 235, 88, 28, 1, { ...T, size: 14.2 }),
   flood(113, 192, .35, 71, CREAM), flood(219.5, 192, .35, 71, CREAM),
-  text(['Peru is Issue 7. Then come India, Kenya and China. Ask for the next one where you found this one.'], 18, 267, 296, 8, 1, { ...T, size: 15, align: 'center' }),
+  text(['Peru is Issue 7. Then come India, Kenya, China, Australia and Ethiopia. Ask for the next one where you found this one.'], 18, 267, 296, 8, 1, { ...T, size: 15, align: 'center' }),
   set(['How we know'], 10, 284, 98, 14, 32, { leading: 1.0 }),
   text(['Every story comes from a record that you can look up. Some records give only one side, and some were written down long afterwards. The English is ours, except where the record itself, or the edition that we name, is in English.'], 117, 285, 205, 20, 1, { size: 14, leading: 1.3, gap: 0, indent: false }),
   ...LIST,

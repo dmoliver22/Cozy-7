@@ -35,7 +35,7 @@ export default [
   text(['“They must do with my body as they will, but my soul I will keep for my good God.”'], 117, 288, 98, 13, 1, { size: 12.6, leading: 1.27, gap: 0, indent: false }),
   set(['A baby was born on the', 'raiders’ ship. Two of the', 'raiders gave it old shirts.'], 224, 260, 98, 32, 23.6, { leading: 1.07 }),
   text(['At sea, 30 July 1627. He was named after the priest, whom they had killed.'], 224, 288, 98, 13, 1, { size: 12.6, leading: 1.27, gap: 0, indent: false }),
-  text(['Then Italy, Peru, India, Kenya and China. Ask for the next one where you found this one.'], 117, 304, 205, 7, 1, { size: 13, leading: 1.31, gap: 0, indent: false }),
+  text(['Then Italy, Peru, India, Kenya, China, Australia and Ethiopia. Ask where you found this one.'], 117, 304, 205, 7, 1, { size: 13, leading: 1.31, gap: 0, indent: false }),
   rule(10, 315, 312, { thickness: .8 }),
   set(['How we know'], 10, 319, 98, 14, 32, { leading: 1.0 }),
   text(['Every story comes from a record that you can look up. Where a record gives only one side, or was written down long afterwards, we say so. The English is ours, except on pages 12 and 14, and “I am going” on page 3.'], 117, 320.5, 205, 24, 1, { size: 14, leading: 1.3, gap: 0, indent: false }),

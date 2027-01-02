@@ -33,7 +33,7 @@ export default [
   text(['Near Naples, 1343. The poet Petrarch went with them, and wrote it down.'], 117, 279, 98, 13, 1, { size: 12.6, leading: 1.27, gap: 0, indent: false }),
   set(['In a plague year, a woman at', 'her window saw a stranger', 'touch a wall.'], 224, 249, 98, 32, 23.6, { leading: 1.07 }),
   text(['Milan, about half past four in the morning, 21 June 1630. She told the neighbours.'], 224, 279, 98, 13, 1, { size: 12.6, leading: 1.27, gap: 0, indent: false }),
-  text(['Then Peru, India, Kenya and China. Ask for the next one where you found this one.'], 117, 295, 205, 7, 1, { size: 13, leading: 1.31, gap: 0, indent: false }),
+  text(['Then Peru, India, Kenya, China, Australia and Ethiopia. Ask where you found this one.'], 117, 295, 205, 7, 1, { size: 13, leading: 1.31, gap: 0, indent: false }),
   rule(10, 305, 312, { thickness: .8 }),
   set(['How we know'], 10, 308.5, 98, 14, 32, { leading: 1.0 }),
   text(['Every story comes from a record that you can look up. Where a record gives only one side, or was written down long afterwards, we say so. The English is ours, except in Egil’s saga and where the record was in English already.'], 117, 309.5, 205, 21, 1, { size: 14, leading: 1.3, gap: 0, indent: false }),
