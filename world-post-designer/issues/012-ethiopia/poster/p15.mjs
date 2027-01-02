@@ -43,7 +43,7 @@ export default [
     '5. Run as fast as you like, you will not catch it. Here, take it!',
   ], 228, 265, 87, 104, 1, { size: 16, leading: 1.28, color: CREAM, gap: .45, indent: false, hyphens: false }),
   rule(228, 371, 86, { thickness: .5, color: RED }),
-  set('Have you read it all?', 228, 375, 90, 12, 24, { color: CREAM, leading: 1.05 }),
+  set('Read it all? Prove it', 228, 375, 90, 12, 24, { color: CREAM, leading: 1.05 }),
   text([
     '1. What came with five hundred jars of honey?',
     '2. Who taught a boy not to give up?',

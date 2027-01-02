@@ -13,7 +13,7 @@ const T = [
 export default [
   fol('Gondar, in the 1720s'),
   flood(10, 18, 312, 447, RED),
-  set(['He faked his own death', 'to find the one he feared.', 'It was his wife.'], 18, 21, 300, 84, 74, { color: CREAM, leading: 1.03 }),
+  set(['The king faked his death', 'to find out whom to fear.', 'It was his wife.'], 18, 21, 300, 84, 74, { color: CREAM, leading: 1.03 }),
   pic('e04-torn', 18, 105, 250, 100),
   note(['Queen Mentewab answers the king, in James Bruce’s book of 1790. “I doubt so” meant “I suspect so”, and the long f is an s. The other half of this page is in our Australia issue.'], 272, 124, 44, 80, { size: 12.6, color: CREAM }),
   text(T, 18, 211, 296, 134, 3, { size: 15.2, leading: 1.37, color: CREAM, gutter: 8 }),

@@ -17,7 +17,7 @@ export default [
   B('In 1886 a warship stopped a boat bound for Arabia. One of the slaves on board was a girl. Set free and sent to school, she was named Aster Ganno. By 1894 she and Onesimos Nesib, once a slave too, had printed a book of songs and riddles in Oromo, their own language. Its English title page names only him. The one in Oromo names both. Five of the riddles are on page 15.', 10, 248, 100, 68),
   H(['Five hundred jars of honey', 'and twelve cats'], 10, 320, 102),
   B('About 1840 Queen Chamie sent a daughter to the king of Shewa, with two hundred cows, a hundred teams of oxen, horses, enslaved people and five hundred jars of honey. Honey brings mice. So she added twelve cats. The Englishman who wrote this counted the cats, but he did not give the daughter’s name.', 10, 338, 100, 54),
-  H(['The emperor told Portugal', 'that it was too small'], 10, 394, 104),
+  H(['The emperor told the Portuguese', 'that their land was too small'], 10, 394, 104),
   B('About 1524 Emperor Lebna Dengel had his guests from Portugal explain a map of the world. Next day he sent them word. Their king had so little land. Could he really guard the Red Sea? Portugal is small on the map, they said, because it is well known. Ethiopia is large because it is not.', 10, 412, 100, 53),
 
   pic('e03-taytu', 222, 162, 100, 132.74),

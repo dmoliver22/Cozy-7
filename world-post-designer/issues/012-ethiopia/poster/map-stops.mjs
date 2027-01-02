@@ -7,9 +7,9 @@ export const S = [
   [1, 'He held on to a serpent', 'Debre Damo', 'The only way up this cliff is a rope. Aragawi, the Church tells, went up holding the tail of a serpent, and stayed. Centuries later the rope broke under Saint Takla Haymanot. He was given six wings. The monks stood on a rock and watched him fly off.', 332, 75, 84, INK],
   [3, 'Flown out of her wedding', 'Selale', 'A king had carried off Egzi’e Kharaya, a priest’s wife, and was marrying her. Saint Michael flew her home and put her down at the church door in her gold and silk. Her husband did not know her. She covered her face. The wife of a man here was gone, she had heard, and she had come to marry him instead. He will never take another wife, said the priest, and lost his temper. So she uncovered her face. They talked all night.', 220, 153, 92, INK],
   [4, 'The fish that turned into a man', 'The Baro river. Anywaa', 'Two women caught a big fish. In their hands it turned into a snake, then a crocodile, then a man. He lived in the chief’s house until the chief’s younger daughter was expecting his child. Then he went back into the river. Her second son was the first king. Later a necklace came up out of the water, so bright, it is said, that it brings tears to the eyes. Every new king wore it.', 10, 257, 136, CREAM],
-  [5, 'Gone by morning', 'Guma, his home', 'Firrisa, heir to this small kingdom, fought the emperor’s army and lost. He asked to die holding the Koran, and called out that he would not be buried in Ethiopia. All night guards stood round the gallows. In the morning, the storyteller Loransiyos said, the dead man was gone.', 232, 273, 80, INK],
+  [5, 'The dead man got away', 'Guma, his home', 'Firrisa, heir to this small kingdom, fought the emperor’s army and lost. He asked to die holding the Koran, and called out that he would not be buried in Ethiopia. All night guards stood round the gallows. By morning, the storyteller Loransiyos said, he was gone.', 232, 273, 80, INK],
   [6, 'A cloud came for two men', 'Dirre Sheikh Hussein', 'Two holy men sat down on a rug in Harar and prayed to be taken where they could do most good. A cloud lifted them up and set them down on this hill. When Sheikh Hussein died, people here said in 1894, his tomb was built in a single night.', 362, 289, 92, INK],
-  [7, 'One word fetched three men', 'Harar', 'Emir Nur, who walled this city, wanted a descendant of the Prophet to help him build it. (You will meet Nur again on the next page.) He sat on the rock called Harar’s Navel and told his friend, the prophet Khizr, who never dies. Khizr spoke the Great Name of God, and there they stood: a father, his son and one more from Arabia. They stayed.', 464, 272, 98, INK],
+  [7, 'One word, and three men came', 'Harar', 'Emir Nur, who walled this city, wanted a descendant of the Prophet to help him build it. (You will meet Nur again on the next page.) He sat on the rock called Harar’s Navel and told his friend, the prophet Khizr, who never dies. Khizr spoke the Great Name of God, and there they stood: a father, his son and one more from Arabia. They stayed.', 464, 272, 98, INK],
 ];
 const LONG = [
   'In anger, they tell, Krestos Samra once killed a servant. She prayed, and the woman lived again.',
@@ -24,7 +24,7 @@ export const place = (page) => {
   if (page === 8) out.push(
     set(['She offered', 'the devil', 'peace'], 10 + ox, 8 + 18, 130, 74, 62, { color: CREAM, leading: 1.04 }),
     note('2  Lake Tana', 10 + ox, 82 + 18, 100, 8, { size: 14, weight: 700, color: CREAM }),
-    text(LONG, 10 + ox, 91 + 18, 154, 125, 1, { size: 19, leading: 1.34, hyphens: false, color: CREAM }));
+    text(LONG, 10 + ox, 92 + 18, 154, 145, 1, { size: 22, leading: 1.34, hyphens: false, color: CREAM }));
   for (const [n, title, where, t, x, y, w, c] of S) if (mine(x)) {
     const X = x + ox, Y = y + 18;
     out.push(set(`${n}  ${title}`, X, Y, w, 9.8, 21, { color: c, leading: 1 }), note(where, X, Y + 8.8, w, 6.5, { size: 11, weight: 700, color: c }), text(t, X, Y + 14.4, w, 92, 1, { size: 15.4, leading: 1.32, gap: 0, indent: false, hyphens: false, color: c }));
