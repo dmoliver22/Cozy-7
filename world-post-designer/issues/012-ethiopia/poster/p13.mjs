@@ -15,11 +15,11 @@ export default [
   note('Tirunesh', 10 + 2 * L - 1, 289.5, L + 1.6, 7, { size: 11, weight: 700, color: CREAM, align: 'center' }),
   set(['He came', 'second', 'four times.', 'Then he', 'married the', 'champion.'], 84, 98, 164, 128, 57, { align: 'center', leading: 1.03 }),
   text([
-    'Sileshi Sihine ran the 10,000 metres for Ethiopia. In four great finals, two Olympics and two World Championships, he lost to the same man, Kenenisa Bekele. That is forty kilometres of running. Add up all the time he lost by, and it comes to 9.56 seconds.',
+    'Sileshi Sihine ran the 10,000 metres for Ethiopia. In four great finals, two Olympics and two World Championships, he came second to the same man, Kenenisa Bekele. That is forty kilometres of running. Add up all the time he lost by, and it comes to 9.56 seconds.',
     'Tirunesh Dibaba ran for Ethiopia too. In Osaka in 2007 she fell, was in pain all the way, and won. That was the Saturday. On the Monday he came second.',
     'In Beijing in 2008 she won on the Friday. On the Sunday he came second. On the next Friday she won again. No woman had ever won both the 5,000 and the 10,000 metres at one Olympics.',
     'Ten Sundays after his last silver, they were married in Addis Ababa. Thousands came to see it, and it was live on television.',
     'In December 2024 the country’s athletics federation chose a new president. There was a vote. Sileshi Sihine came first.',
   ], 89, 232, 154, 138, 2, { size: 15, leading: 1.36, gutter: 8, hyphens: false }),
-  note('On the track: white is Kenenisa Bekele, black is Sileshi. One second is 25 millimetres.', 106, 375, 120, 14, { size: 11, align: 'center' }),
+  note('On the right: white is Kenenisa Bekele, black is Sileshi, over 10,000 metres. One second is 25 millimetres.', 106, 375, 120, 14, { size: 11, align: 'center' }),
 ];

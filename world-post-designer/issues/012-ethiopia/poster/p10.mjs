@@ -3,8 +3,8 @@ import { fol, set, text, note, pic, deck, INK, RED, CREAM } from '../../../scrip
 // Not to say: that each mother held the other's son; that the mothers met; "1543" for the exchange; that the price of the second marriage is history ("they say").
 export default [
   fol('The sea off Massawa, about 1544'),
-  set(['Two ships, two boys,', 'and neither mother would go first'], 10, 20, 312, 44, 50, { leading: 1.04 }),
-  text(['Two ships came together until they lay side by side. In each of them stood a boy from the other side of a war. Oaths had been sworn. Now both boys had to step across in the same moment, “neither first nor last, for fear of treachery and deceit”. Their mothers were not on board. Nobody says that they ever met.'], 10, 65, 312, 30, 2, { size: 16, leading: 1.34, gutter: 10 }),
+  set(['Two ships met at sea,', 'each with the other’s son'], 10, 18.5, 312, 48, 61, { leading: 1.02 }),
+  text(['Two ships came together until they lay side by side. In each of them stood a boy from the other side of a war. Oaths had been sworn. Now both boys had to be handed over in the same moment, “neither first nor last, for fear of treachery and deceit”. Their mothers were not on board. Nobody says that they ever met.'], 10, 65, 312, 30, 2, { size: 16, leading: 1.34, gutter: 10 }),
   pic('e10-ships', 10, 92, 312, 236),
   set('Minas is in this one', 73, 114, 110, 11, 24, { color: CREAM }),
   text([
@@ -17,12 +17,12 @@ export default [
     'Now each mother’s son was in the hands of the other side. Del Wambara sent the message that you see below. Queen Sabla Wangel answered “with joy and gladness”. But the pasha still had Minas, and did not want to part with him. Del Wambara had to win over the pasha, and the sultan too. Then the pasha asked for a thousand ounces of gold as well. The queen got it from the lords of Tigray.',
   ], 32, 242, 226, 72, 2, { size: 14.6, leading: 1.33, color: CREAM, gutter: 9 }),
   pic('e10-message', 18, 333, 296, 15.65),
-  note('“Send me my son; I will send you your son.” One mother to the other, in Ge’ez', 18, 350, 296, 8, { size: 14, weight: 700 }),
+  note('“Send me my son; I will send you your son.” One mother to the other, as the chronicle has it in Ge’ez', 18, 350, 296, 8, { size: 14, weight: 700 }),
   text([
     'They crossed. The two cousins came home as well.',
     'Minas’s mother had tents put up and carpets laid. She threw her arms round his neck and kissed him all over, “weeping tears like water”. “This my son was dead and lives again,” she told her guests. The feast lasted seven days.',
-    'How the other mother met her son, nobody wrote down. Our story comes from the Christian court. Even there, it is Del Wambara who saves the boy.',
-    'It did not end the war. She married again, and they say that she named a price: the head of the king who had killed her husband. He had once promised his own sister to the man who brought him the imam’s. In 1559 her new husband’s army killed that king.',
-    'So Ethiopia needed another one. It took his brother Minas, the boy on the plank.',
+    'How the other mother met her son, we have not found written down. Our story comes from the Christian court. Even there, it is Del Wambara who saves the boy.',
+    'It did not end the war. They say that she named a price for marrying again: the head of the king who had killed her husband. He had once promised his own sister to the man who brought him the imam’s. In 1559 the army of the man who wanted her killed that king.',
+    'So Ethiopia needed another one. It took his brother Minas, the boy from the first ship.',
   ], 10, 364, 312, 100, 3, { size: 16.6, leading: 1.36, gutter: 8 }),
 ];

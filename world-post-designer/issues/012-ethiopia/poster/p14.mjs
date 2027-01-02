@@ -24,9 +24,9 @@ export default [
   ], 18, 381, 140, 64, 1, { size: 14.4, leading: 1.32, gap: .3, indent: false, hyphens: false, color: CREAM }),
   note('Small, soft pieces, one at a time. Not with children under four. Ask about allergies first.', 18, 448, 138, 12, { size: 11, weight: 700, color: CREAM }),
   set('Look up', 168, 369, 146, 12, 27, { color: CREAM, leading: 1 }),
-  ...day(381.6, '22 Dec', 'The shortest day. Even so, in Addis Ababa the Sun is up for more than eleven and a half hours.', 18),
+  ...day(381.6, '22 Dec', 'The shortest day in the north. Even so, in Addis Ababa the Sun is up for more than eleven and a half hours.', 18),
   ...day(396.4, '29 Dec', 'Pilgrims climb to Saint Gabriel’s church at Kulubi. Some carry a heavy stone.'),
   ...day(411.2, '7 Jan', 'Christmas in Ethiopia. Before dawn the Pole Star and the Southern Cross stand in one sky there, north and south.', 18),
   ...day(426, '20 Jan', 'Timkat, the feast of Christ’s baptism: crowds in white go down to the water.'),
-  note('Dates for 2027 and 2028. All these weeks Venus is the bright one in the west after sunset.', 168, 448, 146, 12, { size: 11, weight: 700, color: CREAM }),
+  note('Dates for 2027 and 2028. All these weeks Venus is the bright one low in the west or south-west after sunset.', 168, 448, 146, 12, { size: 11, weight: 700, color: CREAM }),
 ];

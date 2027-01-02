@@ -3,12 +3,12 @@ import { fol, flood, set, text, note, pic, INK, RED, CREAM } from '../../../scri
 // Not to say: that the hunt for the name is history; that the mirrors made people ill (the chronicle says so); "first queen"; "thirty years" without Bruce.
 const T = [
   'On the roof lay a red cloth, and on the cloth were 380 mirrors. From far off, people asked if the church was on fire. Several in the town fell ill from the glare, says the royal chronicle. The queen who put them there was Mentewab.',
-  'That was not her only name. She told James Bruce, a Scottish traveller, that her husband King Bakaffa once heard a prophecy: a woman called Welleta Georgis would rule after him. So he had the name hunted for. He never found it. Mentewab asked him to tell her all of it again. Her answer is on the torn page.',
+  'That was not her only name. She told James Bruce, a Scottish traveller, that her husband King Bakaffa once heard a prophecy: somebody called Welleta Georgis would rule after him. So he had the name hunted for. Eleven princes died for it, says Bruce. He never found the right one. Mentewab asked him to tell her all of it again. Her answer is on the torn page.',
   'Was it true? The chronicle has no hunt in it. There she is crowned after the king is dead, because her small son asks for it. But it does say what name she was baptised with. It is the one in Bruce’s book.',
-  'In December 1732 nobody was laughing. Rebels had fetched another prince from the mountain where the royal princes were kept, and now they stood round the palace at Gondar. Inside were the queen and her boy. Some of her lords wanted to march out at once. She did not. The chronicle has her say: “I have something else, another plan, and the moment has not yet come. I must not seem to you a weak woman. By nature I am a woman. But the gift I had from God equals that of the male of males.”',
-  'So they waited, and grew hungry. The fighters told each other what they would like to eat. “I,” said one, called Semon, “should like some help.”',
-  'It came on the last day of the year. She had sent for a general, and he beat the rebels. His men also burned the Muslim quarter and killed many people there. The other prince was sent back to his mountain. The bishop, who had cursed her side, was forgiven.',
-  'Then the queen went back to her church. It still needed a roof.',
+  'In December 1732 nobody was laughing. Rebels had attacked the palace at Gondar and been driven off. Now they had gone to fetch another prince from the mountain where the royal princes were kept. Some of the queen’s lords wanted to march out after them. She did not. The chronicle has her say: “I have something else, another plan, but the moment has not yet come.” And then: “I must not seem to you a weak woman. By nature I am a woman. But the gift I had from God equals that of the male of males.”',
+  'So they waited. The rebels came back with their prince, and the palace grew hungry. The fighters told each other what they would like to eat. “I,” said one, called Semon, “should like some help.”',
+  'It came on 31 December. She had sent for a general, and he beat the rebels. His men also burned the Muslim quarter and killed many people there. The other prince was sent back to his mountain. The bishop, who had cursed her side, was forgiven.',
+  'Then the queen went back to her church. It still needed walls and a roof.',
 ];
 export default [
   fol('Gondar, 1732'),

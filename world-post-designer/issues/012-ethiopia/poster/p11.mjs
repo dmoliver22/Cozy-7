@@ -14,9 +14,9 @@ export default [
   set(['This music began', 'with a caterpillar'], 242, 118.5, 78, 17, 20, { color: CREAM, leading: 1.12 }),
   text([
     'Yared could not learn. His teacher beat him, and he ran away and sat under a tree. A caterpillar was climbing it. Half way up it fell off. It set out again, and fell again, many times. Yared went back to school, and learned the whole Bible in a day.',
-    'In those days people only murmured their hymns. Three birds came from the Garden of Eden, talked to him like human beings, and took him up to heaven. There he heard how the priests sing. Back in Aksum he cried out Hallelujah, and the king, the queen and the bishop came running and listened all day.',
+    'In those days people only murmured their hymns. Three birds came from the Garden of Eden, talked to him like human beings, and took him up to heaven. There he learned how the priests of heaven sing. Back in Aksum he cried out Hallelujah, and the king, the queen and the bishop came running and listened all day.',
     'So his Church tells it. He got his wish, and nobody knows where his grave is. In Ethiopia and Eritrea they sing his songs still.',
   ], 242, 137, 74, 156, 1, { size: 13.6, leading: 1.3, color: CREAM }),
   pic('e11-semien', 10, 297, 312, 168),
-  note('The Semien mountains from the Space Station, 2007. In one telling he went to live down there.', 18, 288, 210, 7, { size: 11.6, color: CREAM }),
+  note('The Semien mountains from the Space Station, 2007. In one translation he went to live down there.', 18, 288, 210, 7, { size: 11.6, color: CREAM }),
 ];
