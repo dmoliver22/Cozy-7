@@ -11,10 +11,9 @@ o += [f'<rect x="{d}" y="{d}" width="{W - 2 * d}" height="{H - 2 * d}" rx="{R0 +
 o += [f'<rect x="68" y="68" width="{W - 136}" height="{H - 136}" rx="{R0}" fill="{CREAM}"/>']
 # gaps in the lane lines for the names, so that no letter touches a line (picture coordinates: page x - 10, y - 18)
 o += [rect(W - 67.2, 161, 66.8, 15, RED), rect(18, 271, 35.5, 8, RED)]
-# the finish on the right: a chequered line across the four lanes
+# the finish on the right: a plain white line across the four lanes
 fy = 196; x0 = W - 68
-for i in range(17):
-    for j in range(2): o.append(rect(x0 + i * 4, fy - 8 + j * 4, 4, 4, CREAM if (i + j) % 2 else INK))
+o.append(rect(x0, fy - 3, 68, 3, '#ffffff'))
 def runner(x, y, f, ring=None, back=0, up=True):                      # a dot, and the air behind it
     s = 1 if up else -1; g = []
     if back: g += [shape([(x - 4.2, y), (x + 4.2, y), (x + .5, y + s * back), (x - .5, y + s * back)], f, extra='fill-opacity=".28"')]

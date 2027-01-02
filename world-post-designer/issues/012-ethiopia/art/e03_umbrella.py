@@ -3,7 +3,7 @@ And three pictures from old books (all free by age): Liqe Mekwas Abate and the E
 import sys, os, math; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from flat import *
 import numpy as np
-from PIL import Image
+from PIL import Image, ImageDraw
 from scipy import ndimage as nd
 S = '/tmp/claude-0/s/504754327388/scratchpad/ethiopia/dl-P/'; out = sys.argv[1]
 RED = '#B5121B'; DEEP = '#8f1519'
@@ -14,7 +14,7 @@ def dome(u): # u -1..1 across -> y of the cloth's silhouette
     return edge - (edge - top) * (1 - abs(u) ** 2.35) ** .62
 items = []
 # pole first, behind everything
-items.append(shape([(cx - 1.5, 60), (cx + 1.5, 60), (cx + 1.5, 447), (cx - 1.5, 447)], INK))
+items.append(shape([(cx - 1.15, 60), (cx + 1.15, 60), (cx + 1.15, 447), (cx - 1.15, 447)], INK))
 # inside of the far edge (seen below the cloth): a dark ellipse
 N = 14                                                      # panels on the near side
 sil = [(cx + R * (i / 120 - 1), dome(i / 120 - 1)) for i in range(241)]
@@ -52,7 +52,7 @@ def grey(im, lo, hi, g=1.0):
 def tint(a):
     ink = np.array([20, 18, 17]); return Image.fromarray((ink + (255 - ink) * a[..., None]).clip(0, 255).astype('uint8'))
 t = Image.open(S + 'van_0095.jpg'); box = (106, 262, 1566, 2200); a = grey(t.crop(box), 28, 190, .86); tint(a).save(out + '/e03-taytu.jpg', quality=90); print('taytu', a.shape)
-b = Image.open(S + 'ler_171.jpg'); box = (52, 1110, 1745, 2397); a = grey(b.crop(box), 30, 225, .9); tint(a).save(out + '/e03-buh.jpg', quality=90); print('buh', a.shape)
+b = Image.open(S + 'ler_171.jpg'); box = (52, 1292, 1745, 2172); a = grey(b.crop(box), 30, 225, .9); tint(a).save(out + '/e03-buh.jpg', quality=90); print('buh', a.shape)
 # Abate: the paper taken out to white, the engraver's strokes kept; the pole of the umbrella comes down behind his shoulder
 c = Image.open(S + 'van_0125.jpg').crop((985, 600, 1885, 2265)); a = grey(c, 30, 172, 1.0)
 h, w = a.shape; W0, H0 = 98., 98. * h / w; k = w / W0; px = int(.625 * w)
@@ -60,5 +60,11 @@ yy, xx = np.mgrid[0:h, 0:w]
 paper = nd.uniform_filter(a, 15) > .93; a = np.where(paper, 1, a)
 for e in (xx, w - 1 - xx, yy, h - 1 - yy): a = 1 - (1 - a) * np.clip(e / 30, 0, 1)
 col = nd.uniform_filter1d(a[:, px - 12:px + 12].mean(1), 25); stop = 200 + int(np.argmax(col[200:] < .55)); print('pole stops at row', stop)
-pole = (abs(xx - px) < 1.5 * k) & (yy < stop + 6); a = np.where(pole, 0, a)
+# the torn hatching of the old background goes; the man and the ground under his feet stay
+def poly(P, s): m = Image.new('L', (w, h), 0); ImageDraw.Draw(m).polygon([(x * w / 900, y * h / 1665) for x, y in P], fill=255); return nd.gaussian_filter(np.asarray(m, float) / 255, s)
+man = poly([(316, 190), (322, 128), (358, 92), (412, 92), (458, 128), (466, 180), (448, 250), (442, 284), (500, 306), (545, 322), (600, 346), (660, 386), (702, 428), (724, 500), (742, 620), (757, 780), (777, 950), (784, 1068), (692, 1092), (690, 1164), (622, 1216), (600, 1330), (300, 1330), (200, 1290), (70, 1160), (48, 1112), (76, 960), (100, 850), (118, 720), (168, 500), (196, 380), (236, 328), (330, 282), (344, 240)], 1.2)
+ground = poly([(622, 1216), (740, 1236), (800, 1330), (806, 1420), (740, 1480), (600, 1530), (470, 1570), (330, 1520), (215, 1400), (120, 1330), (72, 1250), (72, 1130), (300, 1150)], 11)
+a = 1 - (1 - a) * np.maximum(man, ground)
+# the pole stands behind him: seen above the shoulder, and again on the ground under the cloak
+pole = (abs(xx - px) < 1.1 * k) & ((yy < 345 * h / 1665) | ((yy > 1262 * h / 1665) & (yy < 1478 * h / 1665))); a = np.where(pole, 0, a)
 tint(a).save(out + '/e03-abate.jpg', quality=92); print('abate', a.shape, 'mm', W0, round(H0, 2), 'pole at', round(px / k, 2))

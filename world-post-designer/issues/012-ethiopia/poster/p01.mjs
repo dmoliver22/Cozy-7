@@ -6,7 +6,8 @@ export default [
   flood(10, 55.5, 312, 78, INK),
   head(['This demon was caught', 'to keep babies alive.'], 18, 55, 296, 78, { color: CREAM, leading: 1.0 }),
   pic('e01-demon', 10, 132, 312, 296),
-  set(['The king feared one', 'name above all others.', 'It was his wife’s.', '[red]Page 4[/]'], 10, 431, 100, 34, 21.5, { leading: 1.08 }),
-  set(['He chose her by', 'telegram. She said yes.', 'They never met.', '[red]Page 6[/]'], 117, 431, 100, 34, 21.5, { leading: 1.08 }),
-  set(['She went down to hell,', 'they say, to offer the', 'devil peace. [red]Page 8[/]'], 224, 431, 98, 34, 21.5, { leading: 1.08 }),
+  note('Painted on a prayer scroll in Ethiopia. The story is on page 2.', 112, 123.6, 201, 8, { size: 14.5, weight: 700, color: CREAM, align: 'right' }),
+  set(['The king was dead,', 'and the town was glad.', 'Then he was back.', '[red]Page 4[/]'], 10, 431, 100, 34, 21.5, { leading: 1.08 }),
+  set(['He chose her by', 'telegram. She said yes.', 'Then somebody stepped in.', '[red]Page 6[/]'], 117, 431, 100, 34, 21.5, { leading: 1.08 }),
+  set(['She went down to hell,', 'they say, to offer the', 'devil peace.', '[red]Page 8[/]'], 224, 431, 98, 34, 21.5, { leading: 1.08 }),
 ];

@@ -41,3 +41,18 @@ W3, H3 = 96, 36; o = [rr(.5, .5, W3 - 1, H3 - 1, 9, mix(.84), INK, 1)]
 for i in range(6):
     for j in range(2): o.append(circ(10.5 + 15 * i, 10 + 16 * j, 7, INK))
 save('e15-small', W3, H3, o)
+
+# one move, before and after: the red hole is emptied to the right, round the corner; the last bean falls in the hole at the top right
+W4, H4 = 200, 40; o = []
+for q, X in enumerate((0, 104)):
+    o.append(rr(X + .5, 4.5, W3 - 1, H3 - 1, 9, mix(.84), INK, 1))
+    for i in range(6):
+        for j in range(2):
+            hot = (i, j) == (2, 1); new = q and ((j == 1 and i > 2) or (i, j) == (5, 0))
+            o.append(circ(X + 10.5 + 15 * i, 14 + 16 * j, 7, RED if hot and not q else ('none' if hot else INK), RED if new or hot else None, 1.3 if new or hot else 0))
+# the way the beans go: four hops
+def hop(a, b, c): return [curve([a, c, b], .9, RED)]
+def tip(x, y, t): u, v = math.cos(t), math.sin(t); return shape([(x + 1.6 * u, y + 1.6 * v), (x - 1.6 * u - 1.5 * v, y - 1.6 * v + 1.5 * u), (x - 1.6 * u + 1.5 * v, y - 1.6 * v - 1.5 * u)], RED)
+for i in (2, 3, 4): x = 10.5 + 15 * i; o += hop((x + 4.5, 36), (x + 10.5, 36), (x + 7.5, 38)) + [tip(x + 11, 35.6, -.5)]
+o += hop((91.5, 26.5), (91.5, 17.5), (94, 22)) + [tip(91, 17, -2)]
+save('e15-move', W4, H4, o)

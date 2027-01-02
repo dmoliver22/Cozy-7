@@ -6,7 +6,7 @@ from PIL import Image
 from scipy import ndimage as ndi
 out = sys.argv[1]; RED = '#B5121B'; N = 380
 # They are set out as a rising sun, because the church's name means Mountain of the Sun: 19 rings of 20 mirrors, every second ring shifted by half a step, each ring smaller than the one outside it.
-W, H, CX, CY = 312, 162, 156, 156.5; STEP = math.pi / 20; Q = (1 + .433 * STEP) / (1 - .433 * STEP)
+W, H, CX, CY = 226, 117, 113, 113.5; STEP = math.pi / 20; Q = (1 + .433 * STEP) / (1 - .433 * STEP)
 rng = random.Random(11); items = []; n = 0; big = []
 def mirror(x, y, r):
     a = rng.uniform(-.35, .35); R = r * .74; g = [circ(x, y, r, CREAM), circ(x, y, r * .87, 'none', RED, r * .075), circ(x, y, R, mix(.84))]
@@ -18,7 +18,7 @@ def mirror(x, y, r):
         return P
     g.append(shape(chord(R * (-.1 + a), R * (.42 + a)), '#ffffff')); g.append(shape(chord(R * (.56 + a), R * (.68 + a)), '#ffffff')); return ''.join(g)
 def star(x, y, L): return shape([(x + math.cos(t * math.pi / 4) * (L if t % 2 == 0 else L * .07), y + math.sin(t * math.pi / 4) * (L if t % 2 == 0 else L * .07)) for t in range(8)], '#ffffff') + circ(x, y, L * .12, '#ffffff')
-R0 = 145.2
+R0 = 104.6
 for k in range(19):
     r = R0 / Q ** k; m = r * STEP / 2 * .9
     for i in range(20):
@@ -27,7 +27,7 @@ for k in range(19):
 assert n == N; keep = []
 for g in rng.sample(big, len(big)):
     L = g[2] * 1.9
-    if len(keep) < 9 and L < g[0] < W - L and L < g[1] < H - L and all(math.hypot(g[0] - q[0], g[1] - q[1]) > 42 for q in keep): keep.append(g)
+    if len(keep) < 9 and L < g[0] < W - L and L < g[1] < H - L and all(math.hypot(g[0] - q[0], g[1] - q[1]) > 30 for q in keep): keep.append(g)
 for x, y, m in keep: items.append(star(x - m * .2, y - m * .2, m * 1.9))
 open(out + '/e04-mirrors.svg', 'w').write(svg(W, H, items)); print(n, 'mirrors,', len(keep), 'glints; smallest', round(R0 / Q ** 18 * STEP * .9, 2), 'mm across, top at', round(CY - R0 - R0 * STEP / 2 * .9, 1))
 # the torn page: from "-stinctly did" to "regent of the / kingdom"

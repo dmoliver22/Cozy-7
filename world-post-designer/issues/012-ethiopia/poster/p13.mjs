@@ -21,5 +21,5 @@ export default [
     'Ten Sundays after his last silver, they were married in Addis Ababa. Thousands came to see it, and it was live on television.',
     'In December 2024 the country’s athletics federation chose a new president. There was a vote. Sileshi Sihine came first.',
   ], 89, 232, 154, 138, 2, { size: 15, leading: 1.36, gutter: 8, hyphens: false }),
-  note('On the right: white is Kenenisa Bekele, black is Sileshi, over 10,000 metres. One second is 25 millimetres.', 106, 375, 120, 14, { size: 11, align: 'center' }),
+  note('On the right, the end of each 10,000 metres. White is the winner, black is Sileshi. One second is 25 millimetres.', 106, 375, 120, 14, { size: 11, align: 'center' }),
 ];
