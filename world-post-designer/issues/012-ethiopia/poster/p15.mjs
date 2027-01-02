@@ -47,7 +47,7 @@ export default [
   text([
     '1. What came with five hundred jars of honey?',
     '2. Who taught a boy not to give up?',
-    '3. How many mirrors shine in the queen’s church?',
+    '3. How many mirrors shine on the queen’s church?',
     '4. Where did a young mother hide her letters?',
     '5. How can you tell a thief at the table?',
   ], 228, 387, 87, 66, 1, { size: 13.6, leading: 1.28, color: CREAM, gap: .35, indent: false, hyphens: false }),

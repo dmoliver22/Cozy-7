@@ -1,16 +1,16 @@
 import { fol, set, text, note, pic, rule, INK, RED } from '../../../scripts/poster-kit.mjs';
 // Wellcome Collection, MS Ethiopian 3 (b23978090), Public Domain Mark: 1,195 x 72 mm, two consecutive owners, "Prayer for protecting suckling infants and their mothers, containing the legend of St. Susenyos". Notes: research_notes/H, 3.
-// The tale: this scroll as summed up by Strelcyn 1972, p. 30 (the son, the weeping wife, the horse, the spear); the sister, the old woman, the garden and the oath from another copy, Budge 1930, pp. 182-185.
+// The tale: this scroll holds it in a short form (Strelcyn 1972, p. 30); wife, son, horse, spear, old woman, garden, devils and oath are our own reading of the photographs (not checked by a reader of Ge'ez). The sister, the tree and the spear through her side from another copy, Budge 1930, pp. 182-185.
 // The places where the names stand were read by us on the photographs; no Ge'ez reader has checked them. Not to say: that either woman was a mother; magic; looted; how tall she was; that the demon at the end is Werzelya.
 const T = [
   'Saint Susenyos found his wife crying. A demon had come and killed their little son.',
   'The demon was called Werzelya. Some said she was the saint’s own sister. He got on his horse and took his spear. An old woman told him which way she had gone. He found her in a garden, under a tree, with a crowd of devils round her. He got down and prayed with his face to the ground. Then he got up on his horse again, and drove the spear through her side.',
   'Dying, she swore an oath. She would never again go to any place, or to any person, where his name was found.',
   'So people had his name written down, and wore it.',
-  'This is one of those prayers. It was written on a strip of skin in the 1700s or 1800s, for babies at the breast and for their mothers. It has the story in it. The ending we took from another copy.',
+  'This is such a prayer. It was written on a strip of skin in the 1700s or 1800s, for babies at the breast and for their mothers. It has the story in it. A few details we took from another copy.',
   'The black figure at the foot is a demon too. “Captured demon”, says the catalogue. So is the face on our front page, which comes from a longer scroll.',
-  'Two women had this one, first one and then the other. Walatta means “daughter of”. It was made for Walatta Hanna Tekku. The next was Walatta Mikael, so only half of the name had to change. Somebody dipped a pen in black ink and wrote “Mikael” on top of the red. Further down, the first name was left as it was.',
-  'Such a prayer was often made as long as its owner was tall, to protect all of her. This one is only 1.2 metres long, and nobody says why. It is printed here at its real size. Lay your arm along it.',
+  'Two women had this one, first one and then the other. Walatta means “daughter of”. The prayer was made for Walatta Hanna Tekku. The next was Walatta Mikael, so only half of the name had to change. Somebody dipped a pen in black ink and wrote “Mikael” on top of the red. Further down, the first name still stands.',
+  'Such a prayer was often made as long as its owner was tall, to protect all of her. This one is only 1.2 metres long. We do not know why. It is printed here at its real size. Lay your arm along it.',
   'Nobody wrote down if it worked. But somebody else wanted it.',
 ];
 export default [
@@ -22,7 +22,7 @@ export default [
   pic('e02-3', 251.65, 53.8, 70.35, 411.2),
   rule(173.1, 250.6, 4.2, { thickness: 1.3, color: RED }),
   rule(173.1, 334.2, 5.6, { thickness: 1.3, color: RED }),
-  note(['This is one long strip. To get it onto the page we cut it twice. Read down, then go on at the top of the next piece.'], 255, 18, 67, 30, { size: 11.4 }),
+  note(['This is one long scroll. To get it onto the page we cut it twice. Read down, then go on at the top of the next piece.'], 255, 18, 67, 30, { size: 11.4 }),
   note(['The two red marks show where these stand. Here they are twice as large.'], 97, 396, 75, 12, { size: 11.4, weight: 700 }),
   pic('e02-name', 97, 409, 75, 15),
   note(['Walatta Mikael, new ink over old'], 97, 425, 75, 7, { size: 11.4 }),
