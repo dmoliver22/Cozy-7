@@ -9,7 +9,7 @@ export default [
   pic('e14-bread', 10, 18, 312, 447),
   set(['Only thieves', 'chew quietly'], 53, 55, 226, 82, 103, { align: 'center', leading: 1.03 }),
   text([
-    'No great man in Gondar fed himself. James Bruce, who told us about the king on page 4, sat at their tables about 1770. The lord sat between two women. He bent forward and opened his mouth. They rolled up his food and stuffed it in.',
+    'No great man in Gondar fed himself. James Bruce, who told us about the king on page 4, sat at their tables about 1770 and wrote it down. The lord sat between two women. He bent forward and opened his mouth. They rolled up his food and stuffed it in.',
     '“The greater the man would seem to be, the larger piece he takes in his mouth; and the more noise he makes in chewing it, the more polite he is thought to be. They have, indeed, a proverb that says, ‘Beggars and thieves only eat small pieces, or without making a noise.’”',
     'Then the lord rolled two pieces himself, and fed both women at once, one with each hand.',
     'Forty years later Nathaniel Pearce, the sailor from page 3, ate with Ras Wolde Selassie, who ruled Tigray. If the Ras thought his dish was better than yours, “he could not rest till he had given every one a taste”.',
@@ -29,6 +29,6 @@ export default [
   ...day(381.6, '29 Dec', 'Pilgrims climb to Saint Gabriel’s church at Kulubi. Some carry a heavy stone.'),
   ...day(396.4, '7 Jan', 'Christmas in Ethiopia. Before dawn the Pole Star and the Southern Cross stand in one sky there, north and south.', 18),
   ...day(411.2, '20 Jan', 'Timkat, the feast of Christ’s baptism: crowds in white go down to the water.'),
-  ...day(426, 'Evenings', 'All these weeks Venus is the bright one low in the west or south-west, soon after sunset.'),
+  ...day(426, 'Evenings', 'All these weeks Venus is the bright one in the west or south-west, soon after sunset.'),
   note('Dates for December 2027 and January 2028.', 168, 448, 146, 7, { size: 11, weight: 700, color: CREAM }),
 ];

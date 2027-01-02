@@ -12,7 +12,7 @@ export default [
   text([
     '“One day whilst Saint Yared was singing by the footstool of King Gabra Maskal, the king was so deeply absorbed in listening to his voice, that he drove his spear into the flat part of Yared’s foot with such force that much blood spurted out; but Saint Yared did not know of it until he had finished his song. And when the king saw this he was dismayed, and he drew his spear out of his foot, and said unto him, ‘Ask me whatever reward thou wishest for in return for this thy blood which hath been shed’; and Saint Yared said unto him, ‘Swear to me that thou wilt not refuse me.’ And when the king had sworn Saint Yared said unto him, ‘Send me away that I may become a monk.’ When the king heard this he was exceedingly sad, and his nobles likewise, but he was afraid to prevent him because of his oath.”',
   ], 18, 222.5, 200, 76, 2, { size: 14.7, leading: 1.3, color: CREAM, gutter: 8 }),
-  note('From the Book of the Saints, in the English of 1928', 18, 296, 150, 7, { size: 11.6, weight: 700, color: CREAM }),
+  note('From the Book of the Saints, in the English of 1928, one date left out', 18, 296, 150, 7, { size: 11.6, weight: 700, color: CREAM }),
   set(['This music', 'began with', 'a caterpillar'], 242, 122, 76, 40, 32, { color: CREAM, leading: 1.08 }),
   text([
     'Yared could not learn. His teacher beat him, and he ran away and sat under a tree. A caterpillar was climbing it. Halfway up it fell off. It set out again, and fell again, many times. Yared went back to school, and in one day he learned the whole Bible.',

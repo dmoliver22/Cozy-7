@@ -93,3 +93,7 @@ The five lessons are in HOUSE-RULES.md, with a sixth about maps.
 - **16.** Each name in the farewell carries the number of its issue.
 
 The reviewer's five lessons are in HOUSE-RULES.md.
+
+## The last fact check (fact-check-3.md): what was done
+
+A fresh checker went over every sentence changed after the second review: 1 wrong, 4 stretched, 11 unclear. The wrong one and the four stretched ones are mended as offered. Of the unclear ones, nine are mended; two stand as they are: the comma in the queen's words on page 4 (we modernise Bruce's punctuation, and the old print stands above it), and the letters in blood on page 6, where our main source tells it in the same order.

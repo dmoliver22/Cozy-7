@@ -8,6 +8,6 @@ export default [
   note(['On these two pages their faces are 15 centimetres apart. They never got closer.'], 232, 193, 90, 30, { size: 17, weight: 700 }),
   text(T.slice(10, 12), 10, 243, 98, 222, 1, { size: 17, leading: 1.375 }),
   pic('e07-supper', 117, 243, 205, 139.2),
-  note('The supper in Tokyo, December 1931. Kneeling, from the left: Daba Birru, Teferi Gebre Mariam, Heruy and Araya Abebe. Behind them, Choko Sumioka, in a white shawl, and her husband, the lawyer. Araya’s face above is drawn from this photograph, Masako’s from a newspaper of 1934.', 117, 384, 205, 18, { size: 11.4 }),
+  note('The supper in Tokyo, December 1931. Kneeling, from the left: Daba Birru, Teferi Gebre Mariam, Heruy and Araya Abebe. Behind them, Choko Sumioka, in a white shawl, and her husband, the lawyer. Araya’s drawn face is from this photograph, Masako’s from a newspaper of 1934.', 117, 384, 205, 18, { size: 11.4 }),
   text(T.slice(12), 117, 404, 205, 61, 2, { size: 17, leading: 1.375 }),
 ];

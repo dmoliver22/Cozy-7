@@ -29,7 +29,7 @@ export default [
   text(A, 10, 242, 190, 211, 2, { size: 15.5, leading: 1.37, gutter: 7 }),
   set(['How does a', 'small child', 'carried off', 'by soldiers', 'come home', 'a surgeon?'], 234, 16, 88, 106, 46, { leading: 1.05 }),
   text(B, 234, 123, 88, 278, 1, { size: 15.5, leading: 1.37 }),
-  set(['“An Abyssinian lad,', 'picked up during the war', 'as an orphan baby,', 'to be made the', 'soldiers’ pet”'], 234, 405, 88, 44, 22, { color: RED, leading: 1.09 }),
-  note('From a missionary’s report of 1881. It must mean him.', 234, 450, 88, 14, { size: 11.4 }),
-  note(['About 25 gold pieces were once sent to the prisoners inside a bamboo cane. They are in the third window of this one.'], 10, 452.5, 164, 12.5, { size: 11.4, weight: 700 }),
+  set(['“An Abyssinian lad,', 'picked up during the war', 'as an orphan baby,', 'to be made the', 'soldiers’ pet …”'], 234, 405, 88, 44, 22, { color: RED, leading: 1.09 }),
+  note('A bishop’s chaplain on a boy in an Indian school, 1881. It must be him.', 234, 450, 88, 14, { size: 11.4 }),
+  note(['About 25 gold pieces were once sent to the prisoners inside a bamboo cane. They are in the third window of this one, from the top.'], 10, 452.5, 164, 12.5, { size: 11.4, weight: 700 }),
 ];

@@ -9,7 +9,7 @@ const T = [
   'This is such a prayer. It was written on a strip of skin in the 1700s or 1800s, for babies at the breast and for their mothers. It has the story in it.',
   'The black figure at the foot is a demon too. “Captured demon”, says the catalogue. So is the face on our front page, which comes from a longer scroll.',
   'Two women had this one, first one and then the other. Walatta means “daughter of”. The prayer was made for Walatta Hanna Tekku. The next was Walatta Mikael, so only half of the name had to change. Somebody dipped a pen in black ink and wrote “Mikael” on top of the red. Further down, the first name still stands.',
-  'Such a prayer was often made as long as its owner was tall, to protect all of her. This one is only 1.2 metres long. It is printed here at its real size. Lay your arm along it.',
+  'Such a prayer was often made as long as its owner was tall, to protect all of her. This one is 1.2 metres long. It is printed here at its real size. Lay your arm along it.',
   'Nobody wrote down if it worked. But somebody else wanted it.',
 ];
 export default [
