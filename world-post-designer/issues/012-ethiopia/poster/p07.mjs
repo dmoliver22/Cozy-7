@@ -4,7 +4,7 @@ import { T } from './p06.mjs';
 export default [
   fol('The long story'),
   pic('e07-wire-right', 0, 18, 322, 165, { fold: true }),
-  set(['He chose her by telegram,', 'and she said yes'], 10, 191, 214, 46, 52, { color: RED, leading: 1.06 }),
+  set(['So who kept these', 'two apart?'], 10, 186, 214, 54, 66, { color: RED, leading: 1.03 }),
   note(['On these two pages their faces are 15 centimetres apart. They never got closer.'], 232, 196, 90, 26, { size: 14.6, weight: 700 }),
   text(T.slice(10, 13), 10, 243, 98, 222, 1, { size: 15.6, leading: 1.375 }),
   pic('e07-supper', 117, 243, 205, 139.2),

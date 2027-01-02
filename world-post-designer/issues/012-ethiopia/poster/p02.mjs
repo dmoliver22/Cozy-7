@@ -13,7 +13,7 @@ const T = [
 ];
 export default [
   fol('Ethiopia, 1700s or 1800s'),
-  set(['There is', 'another', 'woman’s', 'name under', 'the name', 'on this', 'prayer.'], 10, 15, 86, 116, 44, { leading: 1.03 }),
+  set(['One woman’s', 'name is', 'written', 'over another', 'woman’s', 'on this', 'prayer'], 10, 15, 86, 116, 44, { leading: 1.03 }),
   text(T, 10, 134, 82, 331, 1, { size: 14.6, leading: 1.375 }),
   pic('e02-1', 97, 18, 75.8, 374.6),
   pic('e02-2', 174.4, 35.6, 75.46, 412.4),

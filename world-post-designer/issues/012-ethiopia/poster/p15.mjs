@@ -25,11 +25,11 @@ export default [
   text(['Each number is a hole with that many beans. The bottom row is yours, and it is your turn. One of your six holes ends in “Wegg!” The other five do not. Which is it?'], 114, 414.5, 96, 40, 1, { size: 13.6, leading: 1.32, indent: false, hyphens: false }),
   note('Answers: page 16. Beans are small: keep them away from children under three.', 10, 455, 200, 8, { size: 11 }),
   flood(220, 222, 102, 243, INK),
-  set(['She was not', 'always free. Can', 'you answer her', 'riddles?'], 228, 228, 90, 48, 28, { color: CREAM, leading: 1.1 }),
+  set(['Five riddles from', 'a girl freed from', 'a slave boat'], 228, 228, 90, 40, 30, { color: CREAM, leading: 1.1 }),
   text([
     'In 1886 a warship stopped a boat that was taking a girl to Arabia as a slave. She was set free, and called Aster Ganno. In 1894 she and Onesimos Nesib, who had been a slave too, printed a book of songs and riddles in Oromo, their own language. These five are in it.',
     'Call “Hibo, hibo!” Whoever dares must answer “Hip!”',
-  ], 228, 277, 87, 66, 1, { size: 13.4, leading: 1.34, color: CREAM, hyphens: false }),
+  ], 228, 271, 87, 66, 1, { size: 13.4, leading: 1.34, color: CREAM, hyphens: false }),
   text([
     '1. By day it is lower than you are. By night it is higher.',
     '2. It lies over the dead and under the living.',

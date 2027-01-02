@@ -1,4 +1,4 @@
-import { fol, head, text, note, pic, INK, RED } from '../../../scripts/poster-kit.mjs';
+import { fol, set, text, note, pic, INK, RED } from '../../../scripts/poster-kit.mjs';
 // The long story, pages 6 and 7. Sources: F. Costantino, Modern Asian Studies 59(1), 2025 (CC BY 4.0), pp. 212-233 and nn. 28, 38-44, 93-97, 124; Heruy Welde Selassie's Amharic book on Japan, 1932, scans 40-43 and 162-169 (Fesseha Atlaw collection, archive.org); Manchuria Daily News, 22 Jan 1934. Notes: research_notes/E, 1.
 // Not to say: prince, nephew, heir; hundreds of applicants; that Italy or Mussolini forbade it; a love story.
 export const T = [
@@ -21,6 +21,6 @@ export const T = [
 export default [
   fol('Tokyo and Addis Ababa, from 1931'),
   pic('e06-wire-left', 10, 18, 322, 165, { fold: true }),
-  head(['Who kept these two apart?'], 10, 187, 312, 50),
+  set(['He chose her by telegram,', 'and she said yes'], 10, 186, 312, 54, 66, { leading: 1.03 }),
   text(T.slice(0, 10), 10, 243, 312, 222, 3, { size: 15.6, leading: 1.375 }),
 ];

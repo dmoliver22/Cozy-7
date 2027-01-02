@@ -5,7 +5,7 @@ export default [
   fol('Addis Ababa and Atlanta, 1977 to 2007'),
   pic('e12-lift', 10, 18, 312, 447),
   ...['G', '2', '3', '4', '5', '6', '7'].map((t, i) => note(t, 100 + i * 20, 31.6, 12, 7, { size: 13, weight: 700, color: CREAM, align: 'center' })),
-  set(['When the', 'lift opened,', 'she knew', 'the porter’s', 'face from', 'the prison'], 109, 66, 114, 132, 57, { color: CREAM, leading: 1.06, align: 'center' }),
+  set(['The hotel', 'porter was', 'the man who', 'had run', 'her prison'], 107, 72, 118, 120, 61, { color: CREAM, leading: 1.06, align: 'center' }),
   text([
     'A waitress walked out of a lift in an Atlanta hotel, and there was one of the porters. Edgegayehu Taye had been tortured in a jail in Ethiopia. He was the man who had been in charge of it.',
     'His name was Kelbessa Negewo. In 1977 soldiers ruled Ethiopia, and they called what they did the Red Terror. He ran a district of Addis Ababa for them. Ten years later he went to America. At the Colony Square Hotel he washed dishes first. Then he carried the bags.',

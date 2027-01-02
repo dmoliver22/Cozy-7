@@ -19,7 +19,7 @@ const X0 = 14, Y0 = 72, PX = 76, PY = 92;
 export default [
   fol('The last of the twelve'),
   flood(10, 18, 312, 334, INK),
-  set(['Twelve countries. Which', 'stamp are you missing?'], 12, 20, 308, 52, 65, { color: CREAM, leading: 1.03, align: 'center' }),
+  set(['Who wrote to his sister', 'on an avocado stone?'], 12, 20, 308, 52, 65, { color: CREAM, leading: 1.03, align: 'center' }),
   pic('e16-sheet', X0, Y0, PX * 4, PY * 3),
   ...S.flatMap(([n, c, t], i) => {
     const x = X0 + (i % 4) * PX + 2, y = Y0 + Math.floor(i / 4) * PY + 2;
@@ -32,7 +32,7 @@ export default [
   }),
   set(['Arrah', 'thawmay', 'glimmacht'], X0 + 2 * PX + 8, Y0 + 11, 60, 42, 35, { color: CREAM, leading: 1.03, align: 'center' }),
   set('The year is full.', 10, 358, 92, 12, 27),
-  text(['This is the twelfth paper. Thank you for coming along.', 'If one of these stamps makes you curious, ask for that issue where you found this one. Each is sixteen big pages with a map to pin up. The stories do not go out of date.'], 10, 372, 88, 60, 1, { size: 14.6, leading: 1.36, hyphens: false }),
+  text(['He is on one of these twelve stamps. There is one for each country of the year, and this paper is the last. Thank you for coming along.', 'If a stamp makes you curious, ask for that issue where you found this one. The stories do not go out of date.'], 10, 372, 88, 60, 1, { size: 14.6, leading: 1.36, hyphens: false }),
   set('The answers to page 15', 108, 358, 84, 12, 21),
   text(['1: a hen, which sleeps up under the roof. 2: the earth. 3: somebody in bed, between two ox-hides. 4: fire. 5: the light of the Sun.', 'The ten-minute one: the fifth hole from the left, with the two beans. You pick up four times and drop 31 beans. The last falls in the hole at the top left, and makes four. Wegg!'], 108, 372, 84, 92, 1, { size: 13.2, leading: 1.33, gap: .4, indent: false, hyphens: false }),
   set('How we know', 202, 358, 118, 12, 21),
