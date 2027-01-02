@@ -15,7 +15,7 @@ export default [
   text([
     'An American law from 1789 let them. Under it a foreigner can sue there for a wrong that breaks the law of nations.',
     'He denied that he had taken part in any torture. In 1993 the judge found against him. He was to pay the women one and a half million dollars, and went bankrupt.',
-    'America had made him a citizen. It took that back, and in 2006 it put him out of the country. He was the first to be charged under a new law against torturers. A court in Ethiopia had already sentenced him to prison for life, and he was told that he could have a new trial. We could not find out if he ever got it.',
+    'America had made him a citizen. It took that back, and in 2006 it put him out of the country. He was the first to be charged under a new law against torturers. A court in Ethiopia had already sentenced him to prison for life. In 2009 a senator said that he was serving it. He was entitled to a new trial. We could not find out if he ever got it.',
     'Hirut was a teenager when she was jailed. She has made an archive of the files that the soldiers left behind, so that anyone can read what was done, and by whom.',
   ], 234, 62, 74, 394, 1, { size: 20, leading: 1.38, hyphens: false }),
 ];

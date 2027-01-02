@@ -45,10 +45,10 @@ export default [
   rule(228, 371, 86, { thickness: .5, color: RED }),
   set('Read it all? Prove it', 228, 375, 90, 12, 24, { color: CREAM, leading: 1.05 }),
   text([
-    '1. What came with five hundred jars of honey?',
+    '1. Who guarded five hundred jars of honey?',
     '2. Who taught a boy not to give up?',
-    '3. How many mirrors shine on the queen’s church?',
-    '4. Where did a young mother hide her letters?',
+    '3. How many mirrors shone on the queen’s church?',
+    '4. Where did baby Freedom’s mother hide letters?',
     '5. How can you tell a thief at the table?',
   ], 228, 387, 87, 66, 1, { size: 13.6, leading: 1.28, color: CREAM, gap: .35, indent: false, hyphens: false }),
   note('The answers are on page 16.', 228, 455, 87, 7, { size: 11.5, weight: 700, color: CREAM }),

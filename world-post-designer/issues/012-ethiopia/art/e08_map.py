@@ -63,9 +63,9 @@ for s_ in (-1, 1):
     for y in (196, 208): o += [line([(X, y - 4.2), (X, y + 4.2)], 1, CREAM), line([(X - 4.2, y), (X + 4.2, y)], 1, CREAM)] + [circ(X + a, y + b, .95, CREAM) for a, b in ((0, -4.2), (0, 4.2), (-4.2, 0), (4.2, 0))]
     o += [circ(X - s_ * 1, 182.5, 3.1, 'none', CREAM, .9), circ(X - s_ * 1, 182.5, 1, CREAM)]
 o += [shape([(dx - 18.5, 214), (dx + 18.5, 214), (dx + 18.5, 216.4), (dx - 18.5, 216.4)], INK)]
-# 4 the necklace that came up out of the river, large: three strands, and no two beads beside each other alike
+# 4 the two necklaces that came up out of the river, large, and no two beads beside each other alike
 bx, by = 84, 385; cols = (RED, CREAM, mix(.55), '#ffffff', RED, mix(.32))
-for q, (rx, ry, n4, r0) in enumerate(((66, 47, 62, 2.9), (54, 38, 54, 2.55), (43, 29.5, 46, 2.2))):
+for q, (rx, ry, n4, r0) in enumerate(((66, 47, 54, 3.5), (47, 31.5, 44, 3.1))):
     for i in range(n4):
         t = -math.pi / 2 + (i + .5) * 2 * math.pi / n4; s1 = (1 + math.sin(t)) / 2; x, y = bx + rx * math.cos(t) * (.55 + .45 * s1 ** .6), by + ry * math.sin(t); r = r0 * (.62 + .5 * s1); c = cols[(i * 5 + q * 2 + (i // 6)) % 6]
         o += [circ(x, y, r, c), circ(x - r * .32, y - r * .36, r * .24, '#ffffff' if c not in ('#ffffff', CREAM) else mix(.6))] + ([circ(x, y, r * .5, 'none', INK, .3)] if (i + q) % 3 == 0 else [])

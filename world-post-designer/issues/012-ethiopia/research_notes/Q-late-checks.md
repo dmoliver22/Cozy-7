@@ -20,3 +20,6 @@ Read for us by a web-reading agent, page by page, unless a file is named. Nothin
 
 ## Page 15
 - The game rules: research_notes/P, 1b; puzzle: our own program (`work2/geb.py` in the scratchpad).
+
+## Page 14, the dishes (checked 2 January 2027)
+The names and colours of the five dishes, and "a flat, sour bread made of teff", were read on the English Wikipedia pages "Ethiopian cuisine" and "Injera" (opened through the web reader). No better source on disk; page 16 says so.
