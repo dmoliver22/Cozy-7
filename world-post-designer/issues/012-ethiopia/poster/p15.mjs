@@ -18,7 +18,7 @@ export default [
     '6. Beans still go into a marked hole, but nobody takes them out. If your last bean falls in one, your turn is over.',
     '7. When nobody can move, count the beans in your marked holes. Most beans wins.',
     'We left out one of the scholar’s rules, and the shout is ours. So are these two. If you cannot move, miss a turn. If one turn goes ten times round the board, drop what is in your hand and stop.',
-  ], 10, 222, 200, 176, 2, { size: 15.8, leading: 1.37, gutter: 9, gap: .45, indent: false, hyphens: false }),
+  ], 10, 222, 200, 178, 2, { size: 16.2, leading: 1.37, gutter: 9, gap: .45, indent: false, hyphens: false }),
   pic('e15-small', 10, 408, 96, 36),
   ...N.flatMap((r, j) => r.map((n, i) => note(String(n), 10 + 10.5 + 15 * i - 7, 408 + 10 + 16 * j - 3.9, 14, 10, { size: 15, weight: 700, color: CREAM, align: 'center' }))),
   set('The ten-minute one', 114, 404, 96, 10, 21, { leading: 1 }),

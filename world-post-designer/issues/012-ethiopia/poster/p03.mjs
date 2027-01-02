@@ -6,7 +6,7 @@ const B = (t, x, y, w, h) => text(t, x, y, w, h, 1, { size: 13.9, leading: 1.345
 export default [
   fol('Six short true things'),
   pic('e03-umbrella', 10, 17, 312, 160),
-  set(['He stood under', 'this umbrella, so that the', 'enemy would aim at him'], 36, 45, 260, 66, 56, { color: CREAM, align: 'center', leading: 1.04 }),
+  set(['He stood under', 'this umbrella so that the', 'enemy would aim at him'], 36, 45, 260, 66, 56, { color: CREAM, align: 'center', leading: 1.04 }),
   flood(164.5, 158, 3, 12, INK),
   pic('e03-abate', 104.75, 168, 98, 181.3),
   B('His name was Abate, and he was chamberlain to Emperor Menelik. On campaign he stood under a scarlet umbrella, embroidered and fringed with gold, the kind that an emperor rides under. The enemy knew that kind of umbrella, and aimed at it. The Emperor was somewhere else, lost among his generals. “Not a post to be envied,” wrote a Frenchman at court in the 1890s. He printed Abate’s picture, and here he is.', 121, 356, 90, 106),
@@ -16,7 +16,7 @@ export default [
   B('January 1901, west of Harar. A French traveller has letters to send home. The post is called Buh. Buh ties them into a corner of the blanket that covers his head at night, lays a rifle on his shoulder and goes, all alone, to the coast. He is given a red leather purse with a silver coin in it. He hides it at once.', 10, 258, 100, 54),
   H(['Five hundred jars of honey', 'and twelve cats'], 10, 315, 102),
   B('When Queen Chamie sent a daughter to the king of Shewa, about 1840, she sent two hundred milk cows, a hundred teams of oxen with their ploughs, horses, enslaved people and five hundred jars of honey. Honey brings mice. So she added twelve cats to guard it. The Englishman who wrote this down counted the cats. He did not give the daughter’s name.', 10, 333, 100, 60),
-  H(['The emperor looked at a map', 'and had doubts about Portugal'], 10, 393, 104),
+  H(['The emperor told Portugal', 'that it was too small'], 10, 393, 104),
   B('About 1524 Emperor Lebna Dengel had his guests from Portugal explain a map of the world. Next day he sent them word. Their king had so little land. Could he really guard the Red Sea? Portugal is small on the map, they said, because it is well known. Ethiopia is large because it is not.', 10, 411, 100, 54),
 
   pic('e03-taytu', 222, 162, 100, 132.74),

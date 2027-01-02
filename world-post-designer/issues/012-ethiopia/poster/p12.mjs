@@ -11,11 +11,11 @@ export default [
     'His name was Kelbessa Negewo. In 1977 soldiers ruled Ethiopia, and they called what they did the Red Terror. He ran a district of Addis Ababa for them. Ten years later he went to America. At the Colony Square Hotel he washed dishes first. Then he carried the bags.',
     'She was not the only one. Elizabeth Demissie had been in his jail too, and so had Hirut Abebe-Jiri, who was living in Canada. In 1990 the three women sued him in Atlanta. They used a law from 1789.',
     'He denied that he had taken part in any torture. In 1993 a judge found against him. He had “both supervised and directly participated in the torture of the women”, as the US Justice Department put it.',
-  ], 24, 62, 74, 394, 1, { size: 18.4, leading: 1.38, hyphens: false }),
+  ], 24, 62, 74, 394, 1, { size: 19.6, leading: 1.38, hyphens: false }),
   text([
     'They were to get one and a half million dollars. He went bankrupt. And America had made him a citizen.',
     'That was undone in October 2004. Then came a new law: a foreigner who has tortured people can be thrown out. He was the first to be charged under it. In October 2006 he was put out of the country and sent back to Ethiopia.',
     'A court there had already sentenced him to prison for life, while he was in America. Was that fair, a senator asked. The answer was that he could have a new trial. In 2009 another senator said that he was serving his sentence. We could not find out if he ever got the trial.',
     'Hirut was a teenager when she was jailed. She has made an archive of the files that the soldiers left behind, so that people can read what was done, and by whom.',
-  ], 234, 62, 74, 394, 1, { size: 18.4, leading: 1.38, hyphens: false }),
+  ], 234, 62, 74, 394, 1, { size: 19.6, leading: 1.38, hyphens: false }),
 ];
