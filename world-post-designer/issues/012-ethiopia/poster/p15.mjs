@@ -21,7 +21,7 @@ export default [
     '7. If you cannot move, miss a turn. If one turn goes ten times round the board, drop what is in your hand and stop.',
     '8. When nobody can move, count the beans in your marked holes. Most beans wins.',
     'Why should the smallest go second? We let a computer play this 20,000 times, moving at random. The second player won almost twice as often.',
-  ], 10, 184, 200, 160, 2, { size: 15.4, leading: 1.35, gutter: 9, gap: .4, indent: false, hyphens: false }),
+  ], 10, 186, 200, 158, 2, { size: 15.4, leading: 1.35, gutter: 9, gap: .4, indent: false, hyphens: false }),
   pic('e15-move', 10, 343, 200, 40),
   ...nums(A, 10, 347), ...nums(B, 114, 347),
   note('One move. Empty the red hole, and drop a bean in each of the next four. The last one makes five, so pick those five up and go on.', 10, 385, 200, 13, { size: 12, weight: 700 }),

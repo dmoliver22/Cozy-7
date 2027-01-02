@@ -397,3 +397,12 @@ Every tone in a drawing is a mix of the ink and the cream, or the one red. Brown
 12. **A colour budget.** Old paintings, prints and documents may keep their colours: at least four pages of every issue use them. The pencil boat on page 13 was true and dull; a print of 1846 showed the same people at work, and it took ten minutes to find.
 13. **Whatever the reader is asked to do, somebody must do first:** cook it, play the game without the answers, read it aloud, look for the star. What cannot be done here (the cooking) is said on the page and told to the publisher at delivery.
 14. **After a correction, read the whole page again: words, picture and small type together.** Nearly every new fault in the second proof of Issue 011 came in with a repair.
+
+## Lessons from Issue 012 · Ethiopia (first review, 7.2)
+
+1. **One story from cover to first paragraph.** The cover line, the headline inside and the first paragraph tell the same story. Three of the four stories sold on this cover were not what the reader landed on.
+2. **Look at every drawing with the words covered.** Ask what it looks like. If anybody sniggers, or cannot say what it is, it is drawn again.
+3. **When a portrait becomes lines or dots, check the skin** against the photograph. No process may lighten a face.
+4. **Open on the moment the headline names.** Context comes in paragraph three. If the first hundred words could go without loss, they go.
+5. **Count who is speaking.** At least a third of the voices on a page of shorts come from the country itself, not from travellers.
+6. **Seven stops on a map, told well, beat nine.** Every number is joined to its text by a line, and every drawing stands beside its own story.
